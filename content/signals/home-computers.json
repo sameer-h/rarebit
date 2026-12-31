@@ -1,0 +1,496 @@
+{
+	"set": "home-computers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"acorn-atom": {
+			"langs": 10,
+			"views": 9378,
+			"so": null,
+			"links": null
+		},
+		"bbc-micro": {
+			"langs": 25,
+			"views": 96858,
+			"so": null,
+			"links": null
+		},
+		"acorn-electron": {
+			"langs": 17,
+			"views": 20940,
+			"so": null,
+			"links": null
+		},
+		"bbc-master": {
+			"langs": 11,
+			"views": 11034,
+			"so": null,
+			"links": null
+		},
+		"acorn-archimedes": {
+			"langs": 23,
+			"views": 51222,
+			"so": null,
+			"links": null
+		},
+		"amstrad-cpc": {
+			"langs": 37,
+			"views": 69738,
+			"so": null,
+			"links": null
+		},
+		"amstrad-pcw": {
+			"langs": 17,
+			"views": 17496,
+			"so": null,
+			"links": null
+		},
+		"amstrad-pc1512": {
+			"langs": 13,
+			"views": 9378,
+			"so": null,
+			"links": null
+		},
+		"apple-i": {
+			"langs": 51,
+			"views": 179790,
+			"so": null,
+			"links": null
+		},
+		"apple-ii": {
+			"langs": 41,
+			"views": 244530,
+			"so": null,
+			"links": null
+		},
+		"apple-ii-plus": {
+			"langs": 15,
+			"views": 31332,
+			"so": null,
+			"links": null
+		},
+		"apple-iie": {
+			"langs": 12,
+			"views": 60840,
+			"so": null,
+			"links": null
+		},
+		"apple-iic": {
+			"langs": 15,
+			"views": 38562,
+			"so": null,
+			"links": null
+		},
+		"apple-iic-plus": {
+			"langs": 9,
+			"views": 16902,
+			"so": null,
+			"links": null
+		},
+		"apple-iigs": {
+			"langs": 20,
+			"views": 59652,
+			"so": null,
+			"links": null
+		},
+		"macintosh": {
+			"langs": 31,
+			"views": 173658,
+			"so": null,
+			"links": null
+		},
+		"sol-20": {
+			"langs": 3,
+			"views": 11268,
+			"so": null,
+			"links": null
+		},
+		"atari-8-bit": {
+			"langs": 28,
+			"views": 77118,
+			"so": null,
+			"links": null
+		},
+		"atari-st": {
+			"langs": 40,
+			"views": 131706,
+			"so": null,
+			"links": null
+		},
+		"commodore-pet": {
+			"langs": 32,
+			"views": 67716,
+			"so": null,
+			"links": null
+		},
+		"vic-20": {
+			"langs": 31,
+			"views": 76428,
+			"so": null,
+			"links": null
+		},
+		"commodore-64": {
+			"langs": 54,
+			"views": 370314,
+			"so": null,
+			"links": null
+		},
+		"commodore-sx-64": {
+			"langs": 15,
+			"views": 11124,
+			"so": null,
+			"links": null
+		},
+		"commodore-16": {
+			"langs": 24,
+			"views": 19026,
+			"so": null,
+			"links": null
+		},
+		"plus-4": {
+			"langs": 18,
+			"views": 14484,
+			"so": null,
+			"links": null
+		},
+		"commodore-128": {
+			"langs": 25,
+			"views": 53502,
+			"so": null,
+			"links": null
+		},
+		"amiga": {
+			"langs": 49,
+			"views": 219408,
+			"so": null,
+			"links": null
+		},
+		"amiga-500": {
+			"langs": 24,
+			"views": 68220,
+			"so": null,
+			"links": null
+		},
+		"amiga-1000": {
+			"langs": 26,
+			"views": 33354,
+			"so": null,
+			"links": null
+		},
+		"coleco-adam": {
+			"langs": 13,
+			"views": 23568,
+			"so": null,
+			"links": null
+		},
+		"dragon-32-64": {
+			"langs": 15,
+			"views": 19800,
+			"so": null,
+			"links": null
+		},
+		"camputers-lynx": {
+			"langs": 8,
+			"views": 5118,
+			"so": null,
+			"links": null
+		},
+		"memotech-mtx": {
+			"langs": 10,
+			"views": 5964,
+			"so": null,
+			"links": null
+		},
+		"enterprise": {
+			"langs": 9,
+			"views": 7752,
+			"so": null,
+			"links": null
+		},
+		"jupiter-ace": {
+			"langs": 10,
+			"views": 7206,
+			"so": null,
+			"links": null
+		},
+		"oric": {
+			"langs": 8,
+			"views": 11274,
+			"so": null,
+			"links": null
+		},
+		"zx80": {
+			"langs": 25,
+			"views": 22920,
+			"so": null,
+			"links": null
+		},
+		"zx81": {
+			"langs": 28,
+			"views": 55506,
+			"so": null,
+			"links": null
+		},
+		"zx-spectrum": {
+			"langs": 55,
+			"views": 213906,
+			"so": null,
+			"links": null
+		},
+		"sinclair-ql": {
+			"langs": 22,
+			"views": 33042,
+			"so": null,
+			"links": null
+		},
+		"timex-sinclair-1000": {
+			"langs": 15,
+			"views": 18834,
+			"so": null,
+			"links": null
+		},
+		"timex-sinclair-2068": {
+			"langs": 11,
+			"views": 7848,
+			"so": null,
+			"links": null
+		},
+		"ti-99-4a": {
+			"langs": 19,
+			"views": 55380,
+			"so": null,
+			"links": null
+		},
+		"trs-80": {
+			"langs": 24,
+			"views": 92880,
+			"so": null,
+			"links": null
+		},
+		"trs-80-color-computer": {
+			"langs": 14,
+			"views": 36270,
+			"so": null,
+			"links": null
+		},
+		"tandy-1000": {
+			"langs": 10,
+			"views": 47238,
+			"so": null,
+			"links": null
+		},
+		"trs-80-mc-10": {
+			"langs": 10,
+			"views": 6678,
+			"so": null,
+			"links": null
+		},
+		"ibm-pc": {
+			"langs": 53,
+			"views": 164472,
+			"so": null,
+			"links": null
+		},
+		"ibm-pcjr": {
+			"langs": 21,
+			"views": 25536,
+			"so": null,
+			"links": null
+		},
+		"msx": {
+			"langs": 32,
+			"views": 128898,
+			"so": null,
+			"links": null
+		},
+		"sharp-x1": {
+			"langs": 18,
+			"views": 15540,
+			"so": null,
+			"links": null
+		},
+		"x68000": {
+			"langs": 20,
+			"views": 56448,
+			"so": null,
+			"links": null
+		},
+		"sharp-mz": {
+			"langs": 10,
+			"views": 13770,
+			"so": null,
+			"links": null
+		},
+		"pc-8000": {
+			"langs": 6,
+			"views": 11226,
+			"so": null,
+			"links": null
+		},
+		"pc-8800": {
+			"langs": 19,
+			"views": 31110,
+			"so": null,
+			"links": null
+		},
+		"pc-6000": {
+			"langs": 14,
+			"views": 5658,
+			"so": null,
+			"links": null
+		},
+		"pc-9800": {
+			"langs": 25,
+			"views": 94638,
+			"so": null,
+			"links": null
+		},
+		"fm-7": {
+			"langs": 15,
+			"views": 14658,
+			"so": null,
+			"links": null
+		},
+		"fm-towns": {
+			"langs": 18,
+			"views": 39072,
+			"so": null,
+			"links": null
+		},
+		"sord-m5": {
+			"langs": 11,
+			"views": 5172,
+			"so": null,
+			"links": null
+		},
+		"spectravideo-sv-318": {
+			"langs": 8,
+			"views": 3276,
+			"so": null,
+			"links": null
+		},
+		"tatung-einstein": {
+			"langs": 8,
+			"views": 5934,
+			"so": null,
+			"links": null
+		},
+		"mattel-aquarius": {
+			"langs": 11,
+			"views": 12252,
+			"so": null,
+			"links": null
+		},
+		"philips-p2000": {
+			"langs": 4,
+			"views": 3792,
+			"so": null,
+			"links": null
+		},
+		"philips-vg5000": {
+			"langs": 5,
+			"views": 2262,
+			"so": null,
+			"links": null
+		},
+		"thomson-to7": {
+			"langs": 8,
+			"views": 3648,
+			"so": null,
+			"links": null
+		},
+		"thomson-mo5": {
+			"langs": 6,
+			"views": 6858,
+			"so": null,
+			"links": null
+		},
+		"tiki-100": {
+			"langs": 8,
+			"views": 1560,
+			"so": null,
+			"links": null
+		},
+		"galaksija": {
+			"langs": 10,
+			"views": 6366,
+			"so": null,
+			"links": null
+		},
+		"electronika-bk": {
+			"langs": 14,
+			"views": 8802,
+			"so": null,
+			"links": null
+		},
+		"microbee": {
+			"langs": 6,
+			"views": 6228,
+			"so": null,
+			"links": null
+		},
+		"abc-80": {
+			"langs": 12,
+			"views": 4728,
+			"so": null,
+			"links": null
+		},
+		"exidy-sorcerer": {
+			"langs": 9,
+			"views": 17760,
+			"so": null,
+			"links": null
+		},
+		"sam-coupe": {
+			"langs": 12,
+			"views": 13002,
+			"so": null,
+			"links": null
+		},
+		"vtech-laser-200": {
+			"langs": 10,
+			"views": 7014,
+			"so": null,
+			"links": null
+		},
+		"colour-genie": {
+			"langs": 7,
+			"views": 2538,
+			"so": null,
+			"links": null
+		},
+		"pmd-85": {
+			"langs": 10,
+			"views": 3486,
+			"so": null,
+			"links": null
+		},
+		"pravetz-82": {
+			"langs": 3,
+			"views": 1920,
+			"so": null,
+			"links": null
+		},
+		"honeywell-kitchen-computer": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sega-sc-3000": {
+			"langs": 12,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"bally-astrocade": {
+			"langs": 17,
+			"views": 720,
+			"so": null,
+			"links": null
+		}
+	}
+}

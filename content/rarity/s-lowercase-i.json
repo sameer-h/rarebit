@@ -1,0 +1,1564 @@
+{
+	"prompt": "s-lowercase-i",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "iphone",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.273711,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ipad",
+			"signals": {
+				"panel": 0.990826,
+				"views": 0.972477,
+				"langs": 0.981651
+			},
+			"composite": 0.985537,
+			"rank": 1,
+			"share": 0.133876,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ios",
+			"signals": {
+				"panel": 0.972477,
+				"views": 0.990826,
+				"langs": 0.990826
+			},
+			"composite": 0.984781,
+			"rank": 2,
+			"share": 0.083584,
+			"auto": 1,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ipod",
+			"signals": {
+				"panel": 0.981651,
+				"views": 0.981651,
+				"langs": 0.972477
+			},
+			"composite": 0.98014,
+			"rank": 3,
+			"share": 0.058792,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "itunes",
+			"signals": {
+				"panel": 0.958716,
+				"views": 0.954128,
+				"langs": 0.963303
+			},
+			"composite": 0.959903,
+			"rank": 4,
+			"share": 0.044393,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "icloud",
+			"signals": {
+				"panel": 0.944954,
+				"views": 0.963303,
+				"langs": 0.944954
+			},
+			"composite": 0.954236,
+			"rank": 5,
+			"share": 0.035135,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "imac",
+			"signals": {
+				"panel": 0.958716,
+				"views": 0.93578,
+				"langs": 0.954128
+			},
+			"composite": 0.953238,
+			"rank": 6,
+			"share": 0.028756,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "imessage",
+			"signals": {
+				"panel": 0.93578,
+				"views": 0.944954,
+				"langs": 0.788991
+			},
+			"composite": 0.916244,
+			"rank": 7,
+			"share": 0.024134,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ipados",
+			"signals": {
+				"panel": 0.880734,
+				"views": 0.917431,
+				"langs": 0.908257
+			},
+			"composite": 0.903832,
+			"rank": 8,
+			"share": 0.020654,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "itunes-store",
+			"signals": {
+				"panel": 0.899083,
+				"views": 0.816514,
+				"langs": 0.93578
+			},
+			"composite": 0.899137,
+			"rank": 9,
+			"share": 0.017954,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "imovie",
+			"signals": {
+				"panel": 0.917431,
+				"views": 0.899083,
+				"langs": 0.811927
+			},
+			"composite": 0.896276,
+			"rank": 10,
+			"share": 0.015807,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "irobot",
+			"signals": {
+				"panel": 0.926606,
+				"views": 0.844037,
+				"langs": 0.834862
+			},
+			"composite": 0.894495,
+			"rank": 11,
+			"share": 0.014065,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ibook",
+			"signals": {
+				"panel": 0.889908,
+				"views": 0.889908,
+				"langs": 0.853211
+			},
+			"composite": 0.883864,
+			"rank": 12,
+			"share": 0.012629,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "iplayer",
+			"signals": {
+				"panel": 0.862385,
+				"views": 0.926606,
+				"langs": 0.770642
+			},
+			"composite": 0.879763,
+			"rank": 13,
+			"share": 0.011426,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "iheartradio",
+			"signals": {
+				"panel": 0.87156,
+				"views": 0.880734,
+				"langs": 0.669725
+			},
+			"composite": 0.842957,
+			"rank": 14,
+			"share": 0.010408,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "iphoto",
+			"signals": {
+				"panel": 0.908257,
+				"views": 0.642202,
+				"langs": 0.844037
+			},
+			"composite": 0.842903,
+			"rank": 15,
+			"share": 0.009535,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "inaturalist",
+			"signals": {
+				"panel": 0.756881,
+				"views": 0.779817,
+				"langs": 0.926606
+			},
+			"composite": 0.840475,
+			"rank": 16,
+			"share": 0.008781,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "iwork",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.761468,
+				"langs": 0.889908
+			},
+			"composite": 0.837777,
+			"rank": 17,
+			"share": 0.008124,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ibooks",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.788991,
+				"langs": 0.87156
+			},
+			"composite": 0.834916,
+			"rank": 18,
+			"share": 0.007547,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "iqiyi",
+			"signals": {
+				"panel": 0.720183,
+				"views": 0.87156,
+				"langs": 0.811927
+			},
+			"composite": 0.811873,
+			"rank": 19,
+			"share": 0.007037,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ilife",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.550459,
+				"langs": 0.899083
+			},
+			"composite": 0.798597,
+			"rank": 20,
+			"share": 0.006583,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "iheartmedia",
+			"signals": {
+				"panel": 0.756881,
+				"views": 0.853211,
+				"langs": 0.669725
+			},
+			"composite": 0.791257,
+			"rank": 21,
+			"share": 0.006177,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "igoogle",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.53211,
+				"langs": 0.87156
+			},
+			"composite": 0.782029,
+			"rank": 22,
+			"share": 0.005812,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "i386",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.834862,
+				"langs": 0.917431
+			},
+			"composite": 0.77048,
+			"rank": 23,
+			"share": 0.005483,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ichat",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.623853,
+				"langs": 0.743119
+			},
+			"composite": 0.761873,
+			"rank": 24,
+			"share": 0.005184,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ifixit",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.715596,
+				"langs": 0.610092
+			},
+			"composite": 0.758851,
+			"rank": 25,
+			"share": 0.004912,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "i486",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.862385,
+				"langs": 0.87156
+			},
+			"composite": 0.75483,
+			"rank": 26,
+			"share": 0.004664,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ical",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.486239,
+				"langs": 0.811927
+			},
+			"composite": 0.744873,
+			"rank": 27,
+			"share": 0.004436,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ifunny",
+			"signals": {
+				"panel": 0.853211,
+				"views": 0.697248,
+				"langs": 0.270642
+			},
+			"composite": 0.725148,
+			"rank": 28,
+			"share": 0.004227,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "iqoo",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.908257,
+				"langs": 0.522936
+			},
+			"composite": 0.717863,
+			"rank": 29,
+			"share": 0.004035,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "isight",
+			"signals": {
+				"panel": 0.756881,
+				"views": 0.541284,
+				"langs": 0.743119
+			},
+			"composite": 0.710227,
+			"rank": 30,
+			"share": 0.003856,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ipaq",
+			"signals": {
+				"panel": 0.720183,
+				"views": 0.706422,
+				"langs": 0.669725
+			},
+			"composite": 0.709039,
+			"rank": 31,
+			"share": 0.003691,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iracing",
+			"signals": {
+				"panel": 0.646789,
+				"views": 0.798165,
+				"langs": 0.550459
+			},
+			"composite": 0.707501,
+			"rank": 32,
+			"share": 0.003538,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "istock",
+			"signals": {
+				"panel": 0.756881,
+				"views": 0.66055,
+				"langs": 0.550459
+			},
+			"composite": 0.703049,
+			"rank": 33,
+			"share": 0.003395,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iptables",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.743119,
+				"langs": 0.811927
+			},
+			"composite": 0.702563,
+			"rank": 34,
+			"share": 0.003262,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "imode",
+			"signals": {
+				"panel": 0.688073,
+				"views": 0.688073,
+				"langs": 0.706422
+			},
+			"composite": 0.6966,
+			"rank": 35,
+			"share": 0.003138,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iad",
+			"signals": {
+				"panel": 0.811927,
+				"views": 0.302752,
+				"langs": 0.610092
+			},
+			"composite": 0.673853,
+			"rank": 36,
+			"share": 0.003021,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iweb",
+			"signals": {
+				"panel": 0.688073,
+				"views": 0.431193,
+				"langs": 0.770642
+			},
+			"composite": 0.673556,
+			"rank": 37,
+			"share": 0.002912,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "i3",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.733945,
+				"langs": 0.743119
+			},
+			"composite": 0.668699,
+			"rank": 38,
+			"share": 0.002809,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iseries",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.825688,
+				"langs": 0.477064
+			},
+			"composite": 0.668538,
+			"rank": 39,
+			"share": 0.002713,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "iriver",
+			"signals": {
+				"panel": 0.646789,
+				"views": 0.56422,
+				"langs": 0.724771
+			},
+			"composite": 0.666028,
+			"rank": 40,
+			"share": 0.002622,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "idrive",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.752294,
+				"langs": 0.577982
+			},
+			"composite": 0.64803,
+			"rank": 41,
+			"share": 0.002536,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "idvd",
+			"signals": {
+				"panel": 0.720183,
+				"views": 0.33945,
+				"langs": 0.706422
+			},
+			"composite": 0.63953,
+			"rank": 42,
+			"share": 0.002454,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ique-player",
+			"signals": {
+				"panel": 0.284404,
+				"views": 0.807339,
+				"langs": 0.770642
+			},
+			"composite": 0.629034,
+			"rank": 43,
+			"share": 0.002377,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "ique-company",
+			"signals": {
+				"panel": 0.330275,
+				"views": 0.770642,
+				"langs": 0.706422
+			},
+			"composite": 0.615003,
+			"rank": 44,
+			"share": 0.002305,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "iterm2",
+			"signals": {
+				"panel": 0.646789,
+				"views": 0.669725,
+				"langs": 0.376147
+			},
+			"composite": 0.613815,
+			"rank": 45,
+			"share": 0.002236,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "itunes-ping",
+			"signals": {
+				"panel": 0.688073,
+				"views": 0.422018,
+				"langs": 0.522936
+			},
+			"composite": 0.606098,
+			"rank": 46,
+			"share": 0.00217,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "itunes-radio",
+			"signals": {
+				"panel": 0.720183,
+				"views": 0.321101,
+				"langs": 0.522936
+			},
+			"composite": 0.605532,
+			"rank": 47,
+			"share": 0.002108,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iflix",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.678899,
+				"langs": 0.477064
+			},
+			"composite": 0.59428,
+			"rank": 48,
+			"share": 0.002048,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ideal",
+			"signals": {
+				"panel": 0.646789,
+				"views": 0.59633,
+				"langs": 0.376147
+			},
+			"composite": 0.591824,
+			"rank": 49,
+			"share": 0.001992,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ipod-hi-fi",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.513761,
+				"langs": 0.610092
+			},
+			"composite": 0.561549,
+			"rank": 50,
+			"share": 0.001938,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ilo",
+			"signals": {
+				"panel": 0.330275,
+				"views": 0.724771,
+				"langs": 0.477064
+			},
+			"composite": 0.554021,
+			"rank": 51,
+			"share": 0.001886,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "iflytek",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.577982,
+				"langs": 0.5
+			},
+			"composite": 0.547005,
+			"rank": 52,
+			"share": 0.001837,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iden",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.449541,
+				"langs": 0.577982
+			},
+			"composite": 0.533405,
+			"rank": 53,
+			"share": 0.00179,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "imazing",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.614679,
+				"langs": 0.201835
+			},
+			"composite": 0.51646,
+			"rank": 54,
+			"share": 0.001745,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "imesh",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.477064,
+				"langs": 0.5
+			},
+			"composite": 0.509714,
+			"rank": 55,
+			"share": 0.001702,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "i860",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.605505,
+				"langs": 0.669725
+			},
+			"composite": 0.508419,
+			"rank": 56,
+			"share": 0.001661,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "izettle",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.522936,
+				"langs": 0.417431
+			},
+			"composite": 0.505559,
+			"rank": 57,
+			"share": 0.001621,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ifood",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.651376,
+				"langs": 0.270642
+			},
+			"composite": 0.502536,
+			"rank": 58,
+			"share": 0.001583,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "i960",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.56422,
+				"langs": 0.669725
+			},
+			"composite": 0.499919,
+			"rank": 59,
+			"share": 0.001547,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "izotope",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.46789,
+				"langs": 0.330275
+			},
+			"composite": 0.47987,
+			"rank": 60,
+			"share": 0.001511,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "isync",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.229358,
+				"langs": 0.550459
+			},
+			"composite": 0.475283,
+			"rank": 61,
+			"share": 0.001478,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "icloud-private-relay",
+			"signals": {
+				"panel": 0.646789,
+				"views": 0.073394,
+				"langs": 0.201835
+			},
+			"composite": 0.455451,
+			"rank": 62,
+			"share": 0.001445,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "iapx-432",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.587156,
+				"langs": 0.637615
+			},
+			"composite": 0.445899,
+			"rank": 63,
+			"share": 0.001414,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "icab",
+			"signals": {
+				"panel": 0.284404,
+				"views": 0.394495,
+				"langs": 0.577982
+			},
+			"composite": 0.443497,
+			"rank": 64,
+			"share": 0.001384,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "i-ready",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.504587,
+				"langs": 0.055046
+			},
+			"composite": 0.442094,
+			"rank": 65,
+			"share": 0.001355,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ia-writer",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.366972,
+				"langs": 0.201835
+			},
+			"composite": 0.437938,
+			"rank": 66,
+			"share": 0.001327,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "icub",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.348624,
+				"langs": 0.610092
+			},
+			"composite": 0.42782,
+			"rank": 67,
+			"share": 0.0013,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "ibot",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.633028,
+				"langs": 0.417431
+			},
+			"composite": 0.417701,
+			"rank": 68,
+			"share": 0.001274,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "ivillage",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.311927,
+				"langs": 0.137615
+			},
+			"composite": 0.416028,
+			"rank": 69,
+			"share": 0.001248,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ipodlinux",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.440367,
+				"langs": 0.637615
+			},
+			"composite": 0.415677,
+			"rank": 70,
+			"share": 0.001224,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "idisk",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.146789,
+				"langs": 0.330275
+			},
+			"composite": 0.413761,
+			"rank": 71,
+			"share": 0.0012,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ihome",
+			"signals": {
+				"panel": 0.646789,
+				"views": 0,
+				"langs": 0
+			},
+			"composite": 0.407097,
+			"rank": 72,
+			"share": 0.001178,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "icade",
+			"signals": {
+				"panel": 0.522936,
+				"views": 0.275229,
+				"langs": 0.055046
+			},
+			"composite": 0.394873,
+			"rank": 73,
+			"share": 0.001156,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "iinet",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.495413,
+				"langs": 0.055046
+			},
+			"composite": 0.388127,
+			"rank": 74,
+			"share": 0.001134,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "itunes-lp",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.165138,
+				"langs": 0.449541
+			},
+			"composite": 0.371344,
+			"rank": 75,
+			"share": 0.001114,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "itunes-remote",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.293578,
+				"langs": 0.376147
+			},
+			"composite": 0.367809,
+			"rank": 76,
+			"share": 0.001093,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iboot",
+			"signals": {
+				"panel": 0.284404,
+				"views": 0.458716,
+				"langs": 0.201835
+			},
+			"composite": 0.358985,
+			"rank": 77,
+			"share": 0.001074,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iliad",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.155963,
+				"langs": 0.417431
+			},
+			"composite": 0.354533,
+			"rank": 78,
+			"share": 0.001055,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iplanet",
+			"signals": {
+				"panel": 0.330275,
+				"views": 0.376147,
+				"langs": 0.330275
+			},
+			"composite": 0.353481,
+			"rank": 79,
+			"share": 0.001037,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "itunes-connect",
+			"signals": {
+				"panel": 0.330275,
+				"views": 0.12844,
+				"langs": 0.449541
+			},
+			"composite": 0.344145,
+			"rank": 80,
+			"share": 0.001019,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iaudio",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.211009,
+				"langs": 0.330275
+			},
+			"composite": 0.343254,
+			"rank": 81,
+			"share": 0.001002,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ipxe",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.385321,
+				"langs": 0.376147
+			},
+			"composite": 0.329412,
+			"rank": 82,
+			"share": 0.000985,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ilike",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.183486,
+				"langs": 0.270642
+			},
+			"composite": 0.327766,
+			"rank": 83,
+			"share": 0.000969,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ipage",
+			"signals": {
+				"panel": 0.389908,
+				"views": 0.247706,
+				"langs": 0.055046
+			},
+			"composite": 0.305478,
+			"rank": 84,
+			"share": 0.000953,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iclone",
+			"signals": {
+				"panel": 0.284404,
+				"views": 0.330275,
+				"langs": 0.270642
+			},
+			"composite": 0.305343,
+			"rank": 85,
+			"share": 0.000938,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ipod-socks",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.40367,
+				"langs": 0.137615
+			},
+			"composite": 0.299406,
+			"rank": 86,
+			"share": 0.000923,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iuniverse",
+			"signals": {
+				"panel": 0.284404,
+				"views": 0.192661,
+				"langs": 0.330275
+			},
+			"composite": 0.286832,
+			"rank": 87,
+			"share": 0.000908,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iwiw",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.412844,
+				"langs": 0.270642
+			},
+			"composite": 0.282137,
+			"rank": 88,
+			"share": 0.000894,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "irmx",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.201835,
+				"langs": 0.417431
+			},
+			"composite": 0.264247,
+			"rank": 89,
+			"share": 0.00088,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "i-opener",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.357798,
+				"langs": 0.055046
+			},
+			"composite": 0.262601,
+			"rank": 90,
+			"share": 0.000867,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ifolder",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.100917,
+				"langs": 0.449541
+			},
+			"composite": 0.258392,
+			"rank": 91,
+			"share": 0.000854,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "igap",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.284404,
+				"langs": 0.201835
+			},
+			"composite": 0.249649,
+			"rank": 92,
+			"share": 0.000841,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "iyogi",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.137615,
+				"langs": 0.376147
+			},
+			"composite": 0.23184,
+			"rank": 93,
+			"share": 0.000828,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ifrogz",
+			"signals": {
+				"panel": 0.330275,
+				"views": 0.06422,
+				"langs": 0.055046
+			},
+			"composite": 0.230167,
+			"rank": 94,
+			"share": 0.000816,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ipass-inc",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.119266,
+				"langs": 0.270642
+			},
+			"composite": 0.222855,
+			"rank": 95,
+			"share": 0.000804,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "iwon",
+			"signals": {
+				"panel": 0.220183,
+				"views": 0.266055,
+				"langs": 0.055046
+			},
+			"composite": 0.21619,
+			"rank": 96,
+			"share": 0.000793,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ipass-taiwan",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.238532,
+				"langs": 0.270642
+			},
+			"composite": 0.203589,
+			"rank": 97,
+			"share": 0.000782,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ibiquity",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.256881,
+				"langs": 0.201835
+			},
+			"composite": 0.191905,
+			"rank": 98,
+			"share": 0.000771,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "istumbler",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.082569,
+				"langs": 0.270642
+			},
+			"composite": 0.171479,
+			"rank": 99,
+			"share": 0.00076,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "isoft",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.220183,
+				"langs": 0.137615
+			},
+			"composite": 0.162763,
+			"rank": 100,
+			"share": 0.000749,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "iwarp",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.091743,
+				"langs": 0.201835
+			},
+			"composite": 0.141392,
+			"rank": 101,
+			"share": 0.000739,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ibasis",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.174312,
+				"langs": 0.055046
+			},
+			"composite": 0.125958,
+			"rank": 102,
+			"share": 0.000729,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ipsc",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.110092,
+				"langs": 0.137615
+			},
+			"composite": 0.115326,
+			"rank": 103,
+			"share": 0.00072,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "iprint",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.055046,
+				"langs": 0.137615
+			},
+			"composite": 0.103994,
+			"rank": 104,
+			"share": 0.00071,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ireview",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.027523,
+				"langs": 0.137615
+			},
+			"composite": 0.098327,
+			"rank": 105,
+			"share": 0.000701,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "istopmotion",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.009174,
+				"langs": 0.137615
+			},
+			"composite": 0.094549,
+			"rank": 106,
+			"share": 0.000692,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "iad-producer",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.045872,
+				"langs": 0.055046
+			},
+			"composite": 0.073368,
+			"rank": 107,
+			"share": 0.000683,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "irip",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.036697,
+				"langs": 0.055046
+			},
+			"composite": 0.071479,
+			"rank": 108,
+			"share": 0.000674,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "igorilla",
+			"signals": {
+				"panel": 0.087156,
+				"views": 0.018349,
+				"langs": 0.055046
+			},
+			"composite": 0.067701,
+			"rank": 109,
+			"share": 0.000665,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

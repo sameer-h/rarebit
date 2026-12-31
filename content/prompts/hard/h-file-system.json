@@ -1,0 +1,185 @@
+{
+	"id": "h-file-system",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a file system",
+	"scope": "A named file system, or file-system protocol, that English Wikipedia's list of file systems names or whose article calls it one, from FAT32 and ext4 to ZFS.",
+	"set": "file-systems",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"file system",
+		"filesystem",
+		"fs",
+		"format"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "partition-tables",
+			"forms": [
+				"gpt",
+				"mbr",
+				"guid partition table",
+				"master boot record",
+				"partition table"
+			],
+			"reason": "A table that divides a disk into partitions; each partition then holds a file system, so the table is not itself a file system",
+			"duringPlay": true
+		},
+		{
+			"id": "volume-managers",
+			"forms": [
+				"lvm",
+				"raid",
+				"logical volume manager",
+				"software raid"
+			],
+			"reason": "A layer that combines or splits disks into volumes; a file system is still placed on top of what it presents",
+			"duringPlay": true
+		},
+		{
+			"id": "fuse",
+			"forms": [
+				"fuse",
+				"filesystem in userspace",
+				"vfs",
+				"virtual file system"
+			],
+			"reason": "A software interface for running file systems outside the kernel, or a layer hiding their differences; not a file system itself",
+			"duringPlay": true
+		},
+		{
+			"id": "storage-platforms",
+			"forms": [
+				"ceph",
+				"cephfs",
+				"s3",
+				"amazon s3",
+				"minio",
+				"mongodb gridfs"
+			],
+			"reason": "Object stores and storage platforms keep data behind a network service; they are not file systems the way a disk format is",
+			"duringPlay": true
+		},
+		{
+			"id": "file-formats",
+			"forms": [
+				"pdf",
+				"zip",
+				"csv",
+				"json",
+				"tar"
+			],
+			"reason": "A way of laying out the contents of a single file or archive, not a way of organising whole disks of files",
+			"duringPlay": true
+		},
+		{
+			"id": "transfer-protocols",
+			"forms": [
+				"ftp",
+				"sftp",
+				"http",
+				"webdav",
+				"rsync"
+			],
+			"reason": "Moves or synchronises whole files between machines, rather than showing a remote disk as local folders the way NFS does",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-systems",
+			"forms": [
+				"linux",
+				"windows",
+				"macos",
+				"unix",
+				"dos",
+				"android",
+				"cp/m",
+				"prodos",
+				"dos 3.3"
+			],
+			"reason": "An operating system, which uses a file system but is not itself a file system",
+			"duringPlay": true
+		},
+		{
+			"id": "cloud-storage",
+			"forms": [
+				"dropbox",
+				"google drive",
+				"onedrive",
+				"icloud",
+				"git"
+			],
+			"reason": "A service that keeps your files online, or a tool that tracks their versions; it runs on a file system rather than being a file system",
+			"duringPlay": true
+		},
+		{
+			"id": "file-managers",
+			"forms": [
+				"windows explorer",
+				"finder",
+				"nautilus",
+				"thunar",
+				"dolphin",
+				"file explorer"
+			],
+			"reason": "A program for browsing and moving files; it shows what a file system holds but does not store anything itself",
+			"duringPlay": true
+		},
+		{
+			"id": "hardware",
+			"forms": [
+				"hard drive",
+				"ssd",
+				"nas",
+				"folder",
+				"c:",
+				"my computer",
+				"root"
+			],
+			"reason": "A device, a drive letter or a folder; a file system is the layout written onto such storage",
+			"duringPlay": true
+		},
+		{
+			"id": "fuse-clients",
+			"forms": [
+				"sshfs",
+				"s3fs",
+				"davfs",
+				"dokan"
+			],
+			"reason": "A driver or client that attaches a remote or foreign store as folders; it leans on a real file system layer",
+			"duringPlay": true
+		},
+		{
+			"id": "unix-concepts",
+			"forms": [
+				"inode",
+				"zpool",
+				"fhs"
+			],
+			"reason": "Part of how Unix systems track or arrange storage (index records, pools, a directory layout); not a file system itself",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"encfs",
+		"gfs2",
+		"xsan"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

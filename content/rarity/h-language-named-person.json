@@ -1,0 +1,503 @@
+{
+	"prompt": "h-language-named-person",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "r-language",
+			"signals": {
+				"panel": 0.90625,
+				"views": 1,
+				"langs": 0.9375,
+				"so": 1
+			},
+			"composite": 0.966094,
+			"rank": 0,
+			"share": 0.247155,
+			"auto": 1,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pascal",
+			"signals": {
+				"panel": 1,
+				"views": 0.9375,
+				"langs": 1,
+				"so": 0.78125
+			},
+			"composite": 0.955156,
+			"rank": 1,
+			"share": 0.133891,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "haskell",
+			"signals": {
+				"panel": 0.9375,
+				"views": 0.90625,
+				"langs": 0.90625,
+				"so": 0.96875
+			},
+			"composite": 0.943594,
+			"rank": 2,
+			"share": 0.089412,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ada-language",
+			"signals": {
+				"panel": 0.96875,
+				"views": 0.96875,
+				"langs": 0.96875,
+				"so": 0.75
+			},
+			"composite": 0.930469,
+			"rank": 3,
+			"share": 0.066134,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "erlang-language",
+			"signals": {
+				"panel": 0.875,
+				"views": 0.875,
+				"langs": 0.8125,
+				"so": 0.90625
+			},
+			"composite": 0.878906,
+			"rank": 4,
+			"share": 0.051981,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "awk",
+			"signals": {
+				"panel": 0.78125,
+				"views": 0.8125,
+				"langs": 0.875,
+				"so": 0.9375
+			},
+			"composite": 0.875156,
+			"rank": 5,
+			"share": 0.042539,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "zsh",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.84375,
+				"langs": 0.71875,
+				"so": 0.875
+			},
+			"composite": 0.798438,
+			"rank": 6,
+			"share": 0.035827,
+			"auto": 2,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eiffel-language",
+			"signals": {
+				"panel": 0.84375,
+				"views": 0.65625,
+				"langs": 0.78125,
+				"so": 0.6875
+			},
+			"composite": 0.785781,
+			"rank": 7,
+			"share": 0.03083,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "wolfram-language",
+			"signals": {
+				"panel": 0.8125,
+				"views": 0.6875,
+				"langs": 0.65625,
+				"so": 0.8125
+			},
+			"composite": 0.772031,
+			"rank": 8,
+			"share": 0.026978,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gnu-octave",
+			"signals": {
+				"panel": 0.515625,
+				"views": 0.71875,
+				"langs": 0.84375,
+				"so": 0.84375
+			},
+			"composite": 0.750234,
+			"rank": 9,
+			"share": 0.023925,
+			"auto": 2,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bourne-shell",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.78125,
+				"langs": 0.75,
+				"so": 0.328125
+			},
+			"composite": 0.685,
+			"rank": 10,
+			"share": 0.021451,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "coq",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.75,
+				"langs": 0.625,
+				"so": 0.328125
+			},
+			"composite": 0.650469,
+			"rank": 11,
+			"share": 0.019408,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "stan-language",
+			"signals": {
+				"panel": 0.515625,
+				"views": 0.53125,
+				"langs": 0.3125,
+				"so": 0.71875
+			},
+			"composite": 0.578203,
+			"rank": 12,
+			"share": 0.017696,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "occam",
+			"signals": {
+				"panel": 0.4375,
+				"views": 0.4375,
+				"langs": 0.6875,
+				"so": 0.328125
+			},
+			"composite": 0.537109,
+			"rank": 13,
+			"share": 0.016242,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "shakespeare",
+			"signals": {
+				"panel": 0.578125,
+				"views": 0.625,
+				"langs": 0.484375,
+				"so": 0.328125
+			},
+			"composite": 0.536953,
+			"rank": 14,
+			"share": 0.014993,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "karel",
+			"signals": {
+				"panel": 0.625,
+				"views": 0.5,
+				"langs": 0.4375,
+				"so": 0.328125
+			},
+			"composite": 0.527109,
+			"rank": 15,
+			"share": 0.013909,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "turing-language",
+			"signals": {
+				"panel": 0.65625,
+				"views": 0.375,
+				"langs": 0.3125,
+				"so": 0.328125
+			},
+			"composite": 0.509141,
+			"rank": 16,
+			"share": 0.012961,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "piet",
+			"signals": {
+				"panel": 0.578125,
+				"views": 0.3125,
+				"langs": 0.578125,
+				"so": 0.328125
+			},
+			"composite": 0.506484,
+			"rank": 17,
+			"share": 0.012125,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jovial",
+			"signals": {
+				"panel": 0.234375,
+				"views": 0.5625,
+				"langs": 0.578125,
+				"so": 0.328125
+			},
+			"composite": 0.448516,
+			"rank": 18,
+			"share": 0.011383,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "curry-language",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.40625,
+				"langs": 0.53125,
+				"so": 0.328125
+			},
+			"composite": 0.444297,
+			"rank": 19,
+			"share": 0.01072,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "max-language",
+			"signals": {
+				"panel": 0.46875,
+				"views": 0,
+				"langs": 0.484375,
+				"so": 0.328125
+			},
+			"composite": 0.402344,
+			"rank": 20,
+			"share": 0.010124,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cangjie",
+			"signals": {
+				"panel": 0.234375,
+				"views": 0.59375,
+				"langs": 0.171875,
+				"so": 0.328125
+			},
+			"composite": 0.385391,
+			"rank": 21,
+			"share": 0.009587,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "euler",
+			"signals": {
+				"panel": 0.40625,
+				"views": 0.1875,
+				"langs": 0.375,
+				"so": 0.328125
+			},
+			"composite": 0.364141,
+			"rank": 22,
+			"share": 0.009099,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "linda-language",
+			"signals": {
+				"panel": 0.234375,
+				"views": 0.46875,
+				"langs": 0.3125,
+				"so": 0.328125
+			},
+			"composite": 0.359375,
+			"rank": 23,
+			"share": 0.008655,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nyquist-language",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.28125,
+				"langs": 0.40625,
+				"so": 0.328125
+			},
+			"composite": 0.299063,
+			"rank": 24,
+			"share": 0.00825,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hope-language",
+			"signals": {
+				"panel": 0.234375,
+				"views": 0.34375,
+				"langs": 0.234375,
+				"so": 0.328125
+			},
+			"composite": 0.295078,
+			"rank": 25,
+			"share": 0.007877,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "franz-lisp",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.21875,
+				"langs": 0.109375,
+				"so": 0.328125
+			},
+			"composite": 0.286875,
+			"rank": 26,
+			"share": 0.007535,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "babbage-language",
+			"signals": {
+				"panel": 0.3125,
+				"views": 0.0625,
+				"langs": 0.109375,
+				"so": 0.328125
+			},
+			"composite": 0.258125,
+			"rank": 27,
+			"share": 0.007219,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "godel-language",
+			"signals": {
+				"panel": 0.15625,
+				"views": 0.125,
+				"langs": 0.234375,
+				"so": 0.328125
+			},
+			"composite": 0.248281,
+			"rank": 28,
+			"share": 0.006926,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "brook",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.25,
+				"langs": 0.171875,
+				"so": 0.328125
+			},
+			"composite": 0.242813,
+			"rank": 29,
+			"share": 0.006655,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hume",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.09375,
+				"langs": 0.03125,
+				"so": 0.328125
+			},
+			"composite": 0.190313,
+			"rank": 30,
+			"share": 0.006402,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "laning-and-zierler-system",
+			"signals": {
+				"panel": 0.015625,
+				"views": 0.15625,
+				"langs": 0.03125,
+				"so": 0.328125
+			},
+			"composite": 0.181563,
+			"rank": 31,
+			"share": 0.006166,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "escher-language",
+			"signals": {
+				"panel": 0.015625,
+				"views": 0.03125,
+				"langs": 0.03125,
+				"so": 0.328125
+			},
+			"composite": 0.168438,
+			"rank": 32,
+			"share": 0.005946,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

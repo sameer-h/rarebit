@@ -1,0 +1,622 @@
+{
+	"set": "video-game-companies",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"tencent-games": {
+			"langs": 13,
+			"views": 129792,
+			"so": null,
+			"links": null
+		},
+		"sony-interactive-entertainment": {
+			"langs": 51,
+			"views": 399396,
+			"so": null,
+			"links": null
+		},
+		"xbox-game-studios": {
+			"langs": 39,
+			"views": 215928,
+			"so": null,
+			"links": null
+		},
+		"nintendo": {
+			"langs": 126,
+			"views": 1183212,
+			"so": null,
+			"links": null
+		},
+		"netease": {
+			"langs": 29,
+			"views": 270822,
+			"so": null,
+			"links": null
+		},
+		"electronic-arts": {
+			"langs": 70,
+			"views": 560016,
+			"so": null,
+			"links": null
+		},
+		"take-two-interactive": {
+			"langs": 41,
+			"views": 638946,
+			"so": null,
+			"links": null
+		},
+		"valve": {
+			"langs": 75,
+			"views": 865224,
+			"so": null,
+			"links": null
+		},
+		"epic-games": {
+			"langs": 53,
+			"views": 534330,
+			"so": null,
+			"links": null
+		},
+		"roblox-corporation": {
+			"langs": 26,
+			"views": 326334,
+			"so": null,
+			"links": null
+		},
+		"mihoyo": {
+			"langs": 26,
+			"views": 294198,
+			"so": null,
+			"links": null
+		},
+		"bandai-namco-entertainment": {
+			"langs": 35,
+			"views": 236178,
+			"so": null,
+			"links": null
+		},
+		"scopely": {
+			"langs": 5,
+			"views": 125232,
+			"so": null,
+			"links": null
+		},
+		"nexon": {
+			"langs": 29,
+			"views": 223926,
+			"so": null,
+			"links": null
+		},
+		"sega": {
+			"langs": 72,
+			"views": 611076,
+			"so": null,
+			"links": null
+		},
+		"garena": {
+			"langs": 22,
+			"views": 160854,
+			"so": null,
+			"links": null
+		},
+		"playtika": {
+			"langs": 6,
+			"views": 32730,
+			"so": null,
+			"links": null
+		},
+		"aristocrat": {
+			"langs": 9,
+			"views": 35826,
+			"so": null,
+			"links": null
+		},
+		"37games": {
+			"langs": 3,
+			"views": 9918,
+			"so": null,
+			"links": null
+		},
+		"krafton": {
+			"langs": 26,
+			"views": 238434,
+			"so": null,
+			"links": null
+		},
+		"konami": {
+			"langs": 59,
+			"views": 373422,
+			"so": null,
+			"links": null
+		},
+		"dream-games": {
+			"langs": 1,
+			"views": 50124,
+			"so": null,
+			"links": null
+		},
+		"playrix": {
+			"langs": 11,
+			"views": 57702,
+			"so": null,
+			"links": null
+		},
+		"netmarble": {
+			"langs": 19,
+			"views": 53052,
+			"so": null,
+			"links": null
+		},
+		"ncsoft": {
+			"langs": 26,
+			"views": 38124,
+			"so": null,
+			"links": null
+		},
+		"square-enix": {
+			"langs": 50,
+			"views": 420714,
+			"so": null,
+			"links": null
+		},
+		"moon-active": {
+			"langs": 3,
+			"views": 19476,
+			"so": null,
+			"links": null
+		},
+		"ubisoft": {
+			"langs": 61,
+			"views": 534324,
+			"so": null,
+			"links": null
+		},
+		"embracer-group": {
+			"langs": 18,
+			"views": 228282,
+			"so": null,
+			"links": null
+		},
+		"cygames": {
+			"langs": 17,
+			"views": 131208,
+			"so": null,
+			"links": null
+		},
+		"capcom": {
+			"langs": 57,
+			"views": 545346,
+			"so": null,
+			"links": null
+		},
+		"netdragon": {
+			"langs": 6,
+			"views": 8550,
+			"so": null,
+			"links": null
+		},
+		"wizards-of-the-coast": {
+			"langs": 27,
+			"views": 247632,
+			"so": null,
+			"links": null
+		},
+		"smilegate": {
+			"langs": 7,
+			"views": 41424,
+			"so": null,
+			"links": null
+		},
+		"perfect-world": {
+			"langs": 15,
+			"views": 48942,
+			"so": null,
+			"links": null
+		},
+		"keywords-studios": {
+			"langs": 4,
+			"views": 40668,
+			"so": null,
+			"links": null
+		},
+		"voodoo": {
+			"langs": 9,
+			"views": 40110,
+			"so": null,
+			"links": null
+		},
+		"kakao-games": {
+			"langs": 10,
+			"views": 20778,
+			"so": null,
+			"links": null
+		},
+		"funplus": {
+			"langs": 2,
+			"views": 29004,
+			"so": null,
+			"links": null
+		},
+		"kingsoft": {
+			"langs": 17,
+			"views": 31674,
+			"so": null,
+			"links": null
+		},
+		"koei-tecmo": {
+			"langs": 21,
+			"views": 114084,
+			"so": null,
+			"links": null
+		},
+		"com2us": {
+			"langs": 5,
+			"views": 20076,
+			"so": null,
+			"links": null
+		},
+		"wemade": {
+			"langs": 8,
+			"views": 1596,
+			"so": null,
+			"links": null
+		},
+		"larian-studios": {
+			"langs": 21,
+			"views": 266784,
+			"so": null,
+			"links": null
+		},
+		"gameloft": {
+			"langs": 42,
+			"views": 136668,
+			"so": null,
+			"links": null
+		},
+		"activision": {
+			"langs": 57,
+			"views": 336054,
+			"so": null,
+			"links": null
+		},
+		"blizzard-entertainment": {
+			"langs": 63,
+			"views": 314412,
+			"so": null,
+			"links": null
+		},
+		"activision-blizzard": {
+			"langs": 42,
+			"views": 269268,
+			"so": null,
+			"links": null
+		},
+		"rockstar-games": {
+			"langs": 69,
+			"views": 1198008,
+			"so": null,
+			"links": null
+		},
+		"bethesda-softworks": {
+			"langs": 43,
+			"views": 372810,
+			"so": null,
+			"links": null
+		},
+		"bungie": {
+			"langs": 30,
+			"views": 373674,
+			"so": null,
+			"links": null
+		},
+		"riot-games": {
+			"langs": 35,
+			"views": 320238,
+			"so": null,
+			"links": null
+		},
+		"cd-projekt": {
+			"langs": 36,
+			"views": 102156,
+			"so": null,
+			"links": null
+		},
+		"mojang-studios": {
+			"langs": 53,
+			"views": 379812,
+			"so": null,
+			"links": null
+		},
+		"atari": {
+			"langs": 49,
+			"views": 252084,
+			"so": null,
+			"links": null
+		},
+		"midway-games": {
+			"langs": 31,
+			"views": 171582,
+			"so": null,
+			"links": null
+		},
+		"sierra-entertainment": {
+			"langs": 33,
+			"views": 184854,
+			"so": null,
+			"links": null
+		},
+		"rare": {
+			"langs": 31,
+			"views": 280842,
+			"so": null,
+			"links": null
+		},
+		"naughty-dog": {
+			"langs": 39,
+			"views": 495780,
+			"so": null,
+			"links": null
+		},
+		"id-software": {
+			"langs": 48,
+			"views": 250410,
+			"so": null,
+			"links": null
+		},
+		"bioware": {
+			"langs": 38,
+			"views": 233424,
+			"so": null,
+			"links": null
+		},
+		"infinity-ward": {
+			"langs": 42,
+			"views": 176886,
+			"so": null,
+			"links": null
+		},
+		"treyarch": {
+			"langs": 38,
+			"views": 117288,
+			"so": null,
+			"links": null
+		},
+		"insomniac-games": {
+			"langs": 32,
+			"views": 367182,
+			"so": null,
+			"links": null
+		},
+		"game-freak": {
+			"langs": 38,
+			"views": 338754,
+			"so": null,
+			"links": null
+		},
+		"fromsoftware": {
+			"langs": 30,
+			"views": 717414,
+			"so": null,
+			"links": null
+		},
+		"taito": {
+			"langs": 32,
+			"views": 87372,
+			"so": null,
+			"links": null
+		},
+		"namco": {
+			"langs": 42,
+			"views": 157056,
+			"so": null,
+			"links": null
+		},
+		"square": {
+			"langs": 33,
+			"views": 153960,
+			"so": null,
+			"links": null
+		},
+		"paradox-interactive": {
+			"langs": 45,
+			"views": 183846,
+			"so": null,
+			"links": null
+		},
+		"maxis": {
+			"langs": 39,
+			"views": 98370,
+			"so": null,
+			"links": null
+		},
+		"interplay-entertainment": {
+			"langs": 30,
+			"views": 105282,
+			"so": null,
+			"links": null
+		},
+		"obsidian-entertainment": {
+			"langs": 34,
+			"views": 379302,
+			"so": null,
+			"links": null
+		},
+		"ensemble-studios": {
+			"langs": 34,
+			"views": 47046,
+			"so": null,
+			"links": null
+		},
+		"supercell": {
+			"langs": 52,
+			"views": 156978,
+			"so": null,
+			"links": null
+		},
+		"rovio-entertainment": {
+			"langs": 33,
+			"views": 135354,
+			"so": null,
+			"links": null
+		},
+		"thq": {
+			"langs": 31,
+			"views": 165864,
+			"so": null,
+			"links": null
+		},
+		"codemasters": {
+			"langs": 30,
+			"views": 133590,
+			"so": null,
+			"links": null
+		},
+		"crytek": {
+			"langs": 32,
+			"views": 111186,
+			"so": null,
+			"links": null
+		},
+		"black-isle-studios": {
+			"langs": 30,
+			"views": 78684,
+			"so": null,
+			"links": null
+		},
+		"zenimax-media": {
+			"langs": 30,
+			"views": 180354,
+			"so": null,
+			"links": null
+		},
+		"pokemon-company": {
+			"langs": 35,
+			"views": 231942,
+			"so": null,
+			"links": null
+		},
+		"2k": {
+			"langs": 35,
+			"views": 203946,
+			"so": null,
+			"links": null
+		},
+		"king": {
+			"langs": 26,
+			"views": 118020,
+			"so": null,
+			"links": null
+		},
+		"zynga": {
+			"langs": 26,
+			"views": 158430,
+			"so": null,
+			"links": null
+		},
+		"snk": {
+			"langs": 28,
+			"views": 154998,
+			"so": null,
+			"links": null
+		},
+		"hal-laboratory": {
+			"langs": 27,
+			"views": 131316,
+			"so": null,
+			"links": null
+		},
+		"hudson-soft": {
+			"langs": 26,
+			"views": 103662,
+			"so": null,
+			"links": null
+		},
+		"popcap-games": {
+			"langs": 28,
+			"views": 123420,
+			"so": null,
+			"links": null
+		},
+		"telltale-games": {
+			"langs": 29,
+			"views": 370470,
+			"so": null,
+			"links": null
+		},
+		"gearbox-software": {
+			"langs": 27,
+			"views": 123462,
+			"so": null,
+			"links": null
+		},
+		"eidos-interactive": {
+			"langs": 27,
+			"views": 134550,
+			"so": null,
+			"links": null
+		},
+		"remedy-entertainment": {
+			"langs": 27,
+			"views": 395124,
+			"so": null,
+			"links": null
+		},
+		"respawn-entertainment": {
+			"langs": 27,
+			"views": 174858,
+			"so": null,
+			"links": null
+		},
+		"crystal-dynamics": {
+			"langs": 27,
+			"views": 137388,
+			"so": null,
+			"links": null
+		},
+		"microprose": {
+			"langs": 27,
+			"views": 87672,
+			"so": null,
+			"links": null
+		},
+		"westwood-studios": {
+			"langs": 27,
+			"views": 82506,
+			"so": null,
+			"links": null
+		},
+		"santa-monica-studio": {
+			"langs": 26,
+			"views": 161310,
+			"so": null,
+			"links": null
+		},
+		"guerrilla-games": {
+			"langs": 27,
+			"views": 139320,
+			"so": null,
+			"links": null
+		},
+		"raven-software": {
+			"langs": 26,
+			"views": 116136,
+			"so": null,
+			"links": null
+		},
+		"warner-bros-games": {
+			"langs": 27,
+			"views": 113532,
+			"so": null,
+			"links": null
+		},
+		"wargaming": {
+			"langs": 28,
+			"views": 81210,
+			"so": null,
+			"links": null
+		}
+	}
+}

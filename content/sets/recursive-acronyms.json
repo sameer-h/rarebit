@@ -1,0 +1,1587 @@
+{
+	"id": "recursive-acronyms",
+	"title": "Recursive acronyms",
+	"rule": "curated",
+	"scope": "A name, whatever kind of thing it names, for which a readable article gives an expansion that contains the name itself, or one of a pair of names that expand to each other, whether the expansion is official, adopted afterwards, unofficial or only a joke the article reports. Names whose given expansion leaves the name out, and names for which no readable article gives an expansion, are not members.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "gnu-project",
+			"label": "GNU",
+			"wikidata": "Q44571",
+			"aliases": [
+				"GNU's Not Unix",
+				"GNU Is Not Unix",
+				"GNU isn't Unix"
+			],
+			"explain": {
+				"hard": "\"GNU's Not Unix\", announced by Richard Stallman in September 1983 as a free, Unix-like system",
+				"standard": "A large collection of free software; its name stands for \"GNU's Not Unix!\" and was chosen with word plays, including a song, \"The Gnu\""
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "php-language",
+			"label": "PHP",
+			"wikidata": "Q59",
+			"aliases": [
+				"PHP Hypertext Preprocessor",
+				"Personal Home Page",
+				"PHP5",
+				"PHP7",
+				"PHP8",
+				"PHP Hypertext Processor",
+				"Hypertext Preprocessor"
+			],
+			"explain": {
+				"hard": "Created by Rasmus Lerdorf in 1993 as \"Personal Home Page\"; the recursive \"PHP: Hypertext Preprocessor\" came with PHP 3"
+			},
+			"link": "https://en.wikipedia.org/wiki/PHP",
+			"facts": {},
+			"lookup": {
+				"wiki": "PHP",
+				"so": "php"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "yaml-language",
+			"label": "YAML",
+			"wikidata": "Q281876",
+			"aliases": [
+				"YAML Ain't Markup Language",
+				"Yet Another Markup Language",
+				"YAML Ain't Another Markup Language",
+				"YML",
+				"YAML isn't Markup Language",
+				"YAML is not Markup Language",
+				"YAML isn't Another Markup Language",
+				"YAML is not Another Markup Language"
+			],
+			"explain": {
+				"hard": "First \"Yet Another Markup Language\", then recast around 2002 into \"YAML Ain't Markup Language\" to stress data over documents"
+			},
+			"link": "https://en.wikipedia.org/wiki/YAML",
+			"facts": {},
+			"lookup": {
+				"wiki": "YAML",
+				"so": "yaml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "wine-compatibility-layer",
+			"label": "Wine",
+			"wikidata": "Q188558",
+			"aliases": [
+				"Wine Is Not an Emulator",
+				"WINE Is Not Emulator",
+				"Wine isn't Emulator",
+				"Wine isn't an Emulator"
+			],
+			"explain": {
+				"hard": "\"Wine Is Not an Emulator\": a compatibility layer, started in 1993, that runs Windows programs on Linux and other Unix-likes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wine_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wine (software)",
+				"so": "wine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lame-encoder",
+			"label": "LAME",
+			"wikidata": "Q902513",
+			"aliases": [
+				"LAME Ain't an MP3 Encoder",
+				"LAME encoder",
+				"LAME MP3 encoder",
+				"LAME Ain't MP3 Encoder",
+				"LAME isn't MP3 Encoder",
+				"LAME is not MP3 Encoder",
+				"LAME is not an MP3 Encoder",
+				"LAME isn't an MP3 Encoder"
+			],
+			"explain": {
+				"hard": "Began in 1998 as patches to another MP3 encoder, so \"LAME Ain't MP3 Encoder\" was true of its first releases"
+			},
+			"link": "https://en.wikipedia.org/wiki/LAME",
+			"facts": {},
+			"lookup": {
+				"wiki": "LAME",
+				"so": "lame"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gnu-hurd",
+			"label": "GNU Hurd",
+			"wikidata": "Q48464",
+			"aliases": [
+				"Hurd",
+				"Hird of Unix-Replacing Daemons",
+				"HURD of Unix-Replacing Daemons"
+			],
+			"explain": {
+				"hard": "In December 1991 its architect described it as \"Hird of Unix-Replacing Daemons\", with Hird in turn \"Hurd of Interfaces Representing Depth\""
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Hurd",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU Hurd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hird",
+			"label": "HIRD",
+			"wikidata": null,
+			"aliases": [
+				"Hurd of Interfaces Representing Depth",
+				"HIRD of Interfaces Representing Depth"
+			],
+			"explain": {
+				"hard": "Its expansion \"Hurd of Interfaces Representing Depth\" names Hurd, whose own expansion names Hird back: a mutually recursive pair"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Hurd#Name_and_logo",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "emacs",
+			"label": "Emacs",
+			"wikidata": "Q189722",
+			"aliases": [
+				"GNU Emacs",
+				"EMACS Makes All Computing Simple"
+			],
+			"explain": {
+				"hard": "Began in the mid-1970s as Editing MACroS; \"EMACS Makes All Computing Simple\" later became a popular recursive reading of the name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Emacs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Emacs",
+				"so": "emacs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mung",
+			"label": "MUNG",
+			"wikidata": "Q1648135",
+			"aliases": [
+				"Mung Until No Good",
+				"Mash Until No Good"
+			],
+			"explain": {
+				"hard": "Hackers' 1960 \"Mash Until No Good\" became \"Mung Until No Good\", a word for wrecking data that lived on as a TECO command"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mung_(computer_term)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mung (computer term)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eine",
+			"label": "EINE",
+			"wikidata": "Q128303510",
+			"aliases": [
+				"EINE Is Not Emacs",
+				"EINE isn't Emacs"
+			],
+			"explain": {
+				"hard": "Lisp-machine editor named \"EINE Is Not Emacs\" in 1977 as a play on TINT; its name is German for one"
+			},
+			"link": "https://en.wikipedia.org/wiki/EINE_and_ZWEI",
+			"facts": {},
+			"lookup": {
+				"wiki": "EINE and ZWEI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zwei",
+			"label": "ZWEI",
+			"wikidata": null,
+			"aliases": [
+				"ZWEI Was Eine Initially"
+			],
+			"explain": {
+				"hard": "Expands to \"ZWEI Was Eine Initially\"; EINE was developed into this editor in the 1980s, and its name is German for two"
+			},
+			"link": "https://en.wikipedia.org/wiki/EINE_and_ZWEI#Naming",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tint",
+			"label": "TINT",
+			"wikidata": null,
+			"aliases": [
+				"TINT Is Not TECO",
+				"TINT isn't TECO"
+			],
+			"explain": {
+				"hard": "In 1977 Ted Anderson coined \"TINT Is Not TECO\" for a MagicSix editor; it inspired EINE and ZWEI, and in turn his retort SINE"
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym#Use_in_computing",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sine",
+			"label": "SINE",
+			"wikidata": null,
+			"aliases": [
+				"SINE is not EINE",
+				"SINE isn't EINE"
+			],
+			"explain": {
+				"hard": "Ted Anderson's retort \"SINE is not EINE\", answering EINE, whose name had played on his TINT"
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym#Use_in_computing",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xinu",
+			"label": "XINU",
+			"wikidata": "Q615787",
+			"aliases": [
+				"XINU Is Not Unix",
+				"XINU isn't Unix"
+			],
+			"explain": {
+				"hard": "\"XINU Is Not Unix\": Douglas Comer's teaching operating system from Purdue, whose name is also Unix spelled backwards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xinu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xinu",
+				"so": "xinu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "nagios",
+			"label": "Nagios",
+			"wikidata": "Q1134360",
+			"aliases": [
+				"Nagios Ain't Gonna Insist On Sainthood",
+				"Nagios Core",
+				"Nagios is not Gonna Insist On Sainthood",
+				"Nagios isn't Gonna Insist On Sainthood"
+			],
+			"explain": {
+				"hard": "NetSaint became Nagios after a 2002 trademark dispute; it reads \"Nagios Ain't Gonna Insist\" and ends in \"On Sainthood\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Nagios",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nagios",
+				"so": "nagios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pip-package-manager",
+			"label": "pip",
+			"wikidata": "Q6541095",
+			"aliases": [
+				"Pip Installs Packages",
+				"Pip Installs Python",
+				"Python pip"
+			],
+			"explain": {
+				"hard": "Ian Bicking introduced it as pyinstall in 2008; he says its later name means \"Pip Installs Packages\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Pip_(package_manager)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pip (package manager)",
+				"so": "pip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rpm-package-manager",
+			"label": "RPM",
+			"wikidata": "Q492650",
+			"aliases": [
+				"RPM Package Manager",
+				"Red Hat Package Manager"
+			],
+			"explain": {
+				"hard": "Originally \"Red Hat Package Manager\", recast as \"RPM Package Manager\"; the name covers both the .rpm format and the program"
+			},
+			"link": "https://en.wikipedia.org/wiki/RPM_Package_Manager",
+			"facts": {},
+			"lookup": {
+				"wiki": "RPM Package Manager",
+				"so": "rpm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sparql-language",
+			"label": "SPARQL",
+			"wikidata": "Q54871",
+			"aliases": [
+				"SPARQL Protocol and RDF Query Language",
+				"Sparkle"
+			],
+			"explain": {
+				"hard": "Pronounced \"sparkle\", its name opens \"SPARQL Protocol and RDF...\" and it became a W3C recommendation for querying RDF data in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/SPARQL",
+			"facts": {},
+			"lookup": {
+				"wiki": "SPARQL",
+				"so": "sparql"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "aros",
+			"label": "AROS",
+			"wikidata": "Q296818",
+			"aliases": [
+				"AROS Research Operating System",
+				"Amiga Research Operating System",
+				"AROS OS"
+			],
+			"explain": {
+				"hard": "Began as \"Amiga Research Operating System\" and was renamed to avoid trademark issues, leaving \"AROS Research Operating System\""
+			},
+			"link": "https://en.wikipedia.org/wiki/AROS_Research_Operating_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "AROS Research Operating System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bird-routing-daemon",
+			"label": "BIRD",
+			"wikidata": "Q4915863",
+			"aliases": [
+				"BIRD Internet Routing Daemon"
+			],
+			"explain": {
+				"hard": "A routing daemon begun as a school project at Charles University in Prague; its name spells out \"BIRD Internet Routing Daemon\""
+			},
+			"link": "https://en.wikipedia.org/wiki/BIRD_Internet_Routing_Daemon",
+			"facts": {},
+			"lookup": {
+				"wiki": "BIRD Internet Routing Daemon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cave-vr",
+			"label": "CAVE",
+			"wikidata": "Q1051821",
+			"aliases": [
+				"Cave Automatic Virtual Environment"
+			],
+			"explain": {
+				"hard": "Expands to \"Cave Automatic Virtual Environment\", a room-sized cube with projectors on three to six walls; also a nod to Plato's Cave"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cave_automatic_virtual_environment",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cave automatic virtual environment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jack-audio",
+			"label": "JACK",
+			"wikidata": "Q1412909",
+			"aliases": [
+				"JACK Audio Connection Kit",
+				"Jack Audio"
+			],
+			"explain": {
+				"hard": "\"JACK Audio Connection Kit\": a sound server that links audio and MIDI between programs with low latency, led by Paul Davis"
+			},
+			"link": "https://en.wikipedia.org/wiki/JACK_Audio_Connection_Kit",
+			"facts": {},
+			"lookup": {
+				"wiki": "JACK Audio Connection Kit",
+				"so": "jack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "grpc",
+			"label": "gRPC",
+			"wikidata": "Q26356541",
+			"aliases": [
+				"gRPC Remote Procedure Calls"
+			],
+			"explain": {
+				"hard": "Google created this RPC framework, whose name expands to \"gRPC Remote Procedure Calls\" and which is now open source"
+			},
+			"link": "https://en.wikipedia.org/wiki/GRPC",
+			"facts": {},
+			"lookup": {
+				"wiki": "GRPC",
+				"so": "grpc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ginac",
+			"label": "GiNaC",
+			"wikidata": "Q1083683",
+			"aliases": [
+				"GiNaC is Not a CAS",
+				"GiNaC isn't CAS",
+				"GiNaC is Not CAS",
+				"GiNaC isn't a CAS"
+			],
+			"explain": {
+				"hard": "\"GiNaC is Not a CAS\" names a free computer algebra system under the GNU GPL and echoes \"GNU's Not Unix\""
+			},
+			"link": "https://en.wikipedia.org/wiki/GiNaC",
+			"facts": {},
+			"lookup": {
+				"wiki": "GiNaC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gne-encyclopedia",
+			"label": "GNE",
+			"wikidata": "Q1486163",
+			"aliases": [
+				"GNE's Not an Encyclopedia",
+				"GNUpedia",
+				"GNE's Not Encyclopedia",
+				"GNE Is Not an Encyclopedia",
+				"GNE Is Not Encyclopedia"
+			],
+			"explain": {
+				"hard": "Stallman proposed it in 2000 as GNUPedia, then renamed it \"GNE's Not an Encyclopedia\" after confusion with Nupedia"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNE_(encyclopedia)",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNE (encyclopedia)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tip-editor",
+			"label": "TIP",
+			"wikidata": null,
+			"aliases": [
+				"TIP Isn't Pico",
+				"TIP is not Pico",
+				"TIP ain't Pico"
+			],
+			"explain": {
+				"hard": "The 1999 name of the editor now called nano: \"TIP Isn't Pico\"; it was renamed in 2000 to avoid the existing Unix utility tip"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_nano#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gpe-palmtop",
+			"label": "GPE",
+			"wikidata": "Q1486424",
+			"aliases": [
+				"GPE Palmtop Environment"
+			],
+			"explain": {
+				"hard": "A discontinued Linux environment for palmtops and PDAs; the name expands to \"GPE Palmtop Environment\""
+			},
+			"link": "https://en.wikipedia.org/wiki/GPE_Palmtop_Environment",
+			"facts": {},
+			"lookup": {
+				"wiki": "GPE Palmtop Environment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mate-desktop",
+			"label": "MATE",
+			"wikidata": "Q194090",
+			"aliases": [
+				"MATE Advanced Traditional Environment",
+				"MATE desktop",
+				"MATE desktop environment"
+			],
+			"explain": {
+				"hard": "Named after yerba mate; most of its community later adopted the backronym \"MATE Advanced Traditional Environment\""
+			},
+			"link": "https://en.wikipedia.org/wiki/MATE_(desktop_environment)",
+			"facts": {},
+			"lookup": {
+				"wiki": "MATE (desktop environment)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minc",
+			"label": "MINC",
+			"wikidata": "Q6716140",
+			"aliases": [
+				"MINC Is Not C",
+				"MINC isn't C"
+			],
+			"explain": {
+				"hard": "Lars Graf wrote this data specification language at Princeton in the mid-1980s and named it \"MINC Is Not C\""
+			},
+			"link": "https://en.wikipedia.org/wiki/MINC",
+			"facts": {},
+			"lookup": {
+				"wiki": "MINC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mint-kernel",
+			"label": "MiNT",
+			"wikidata": "Q1926549",
+			"aliases": [
+				"MiNT is Not TOS",
+				"MiNT isn't TOS"
+			],
+			"explain": {
+				"hard": "\"MiNT is Not TOS\" was Eric Smith's May 1990 name for a partly preemptive multitasking kernel for the Atari ST"
+			},
+			"link": "https://en.wikipedia.org/wiki/MiNT",
+			"facts": {},
+			"lookup": {
+				"wiki": "MiNT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xna",
+			"label": "XNA",
+			"wikidata": "Q949728",
+			"aliases": [
+				"XNA's Not Acronymed",
+				"XNA Is Not Acronymed"
+			],
+			"explain": {
+				"hard": "\"XNA's Not Acronymed\": Microsoft's toolset for game development on .NET, announced in March 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_XNA",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft XNA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nil-liero-clone",
+			"label": "NiL",
+			"wikidata": null,
+			"aliases": [
+				"NiL Isn't Liero",
+				"NiL is not Liero",
+				"NiL ain't Liero"
+			],
+			"explain": {
+				"hard": "\"NiL Isn't Liero\": a clone of the MS-DOS worm game that lifts the original's two-player cap"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liero#NiL",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pips",
+			"label": "P.I.P.S.",
+			"wikidata": "Q2044235",
+			"aliases": [
+				"P.I.P.S. is POSIX on Symbian OS"
+			],
+			"explain": {
+				"hard": "Libraries for moving C code to Symbian phones; the name continues \"Is POSIX on Symbian OS\", with full stops added by its legal department"
+			},
+			"link": "https://en.wikipedia.org/wiki/P.I.P.S.",
+			"facts": {},
+			"lookup": {
+				"wiki": "P.I.P.S."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tikz",
+			"label": "TikZ",
+			"wikidata": "Q2044071",
+			"aliases": [
+				"TikZ ist kein Zeichenprogramm"
+			],
+			"explain": {
+				"hard": "Till Tantau's higher-level drawing macros on PGF, named in German: \"TikZ ist kein Zeichenprogramm\", not a drawing program"
+			},
+			"link": "https://en.wikipedia.org/wiki/PGF/TikZ",
+			"facts": {},
+			"lookup": {
+				"wiki": "PGF/TikZ",
+				"so": "tikz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tresor",
+			"label": "TRESOR",
+			"wikidata": "Q7671315",
+			"aliases": [
+				"TRESOR Runs Encryption Securely Outside RAM"
+			],
+			"explain": {
+				"hard": "A Linux patch that encrypts inside CPU registers instead of RAM to resist cold boot attacks; the name is also German for a safe"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRESOR",
+			"facts": {},
+			"lookup": {
+				"wiki": "TRESOR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zinc-database",
+			"label": "ZINC",
+			"wikidata": "Q8063109",
+			"aliases": [
+				"ZINC is not commercial",
+				"ZINC isn't commercial"
+			],
+			"explain": {
+				"hard": "Expands to \"ZINC is not commercial\", yet it catalogues commercially available chemical compounds for virtual screening"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZINC_database",
+			"facts": {},
+			"lookup": {
+				"wiki": "ZINC database"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xampp",
+			"label": "XAMPP",
+			"wikidata": "Q324073",
+			"aliases": [
+				"XAMPP Apache MariaDB PHP Perl"
+			],
+			"explain": {
+				"hard": "Its \"XAMPP Apache + MariaDB + PHP + Perl\" expansion changed when MariaDB replaced MySQL in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/XAMPP",
+			"facts": {},
+			"lookup": {
+				"wiki": "XAMPP",
+				"so": "xampp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kos-mos",
+			"label": "KOS-MOS",
+			"wikidata": "Q2247980",
+			"aliases": [
+				"Kosmos Obey Strategical Multiple Operation System"
+			],
+			"explain": {
+				"hard": "A Xenosaga character from Monolith Soft whose name unpacks as \"Kosmos Obey Strategical Multiple\" plus \"Operation System\""
+			},
+			"link": "https://en.wikipedia.org/wiki/KOS-MOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "KOS-MOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yopy",
+			"label": "Yopy",
+			"wikidata": "Q8055247",
+			"aliases": [
+				"Your own personal Yopy"
+			],
+			"explain": {
+				"hard": "Linux-based PDAs from GMate Corporation, popular in Korea; the name is read as \"Your own personal Yopy\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Yopy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yopy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yara",
+			"label": "YARA",
+			"wikidata": "Q27627840",
+			"aliases": [
+				"YARA Another Recursive Acronym",
+				"Yet Another Ridiculous Acronym"
+			],
+			"explain": {
+				"hard": "Victor Alvarez's malware-research tool, released in 2013, read as \"YARA: Another Recursive Acronym\" or as \"Yet Another Ridiculous Acronym\""
+			},
+			"link": "https://en.wikipedia.org/wiki/YARA",
+			"facts": {},
+			"lookup": {
+				"wiki": "YARA",
+				"so": "yara"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ping-working-name",
+			"label": "PING",
+			"wikidata": null,
+			"aliases": [
+				"PING is not GIF",
+				"PING isn't GIF"
+			],
+			"explain": {
+				"hard": "Oliver Fromme proposed \"PING is not GIF\" in the 1995 Usenet thread that started the free GIF replacement, which became PNG"
+			},
+			"link": "https://en.wikipedia.org/wiki/PNG#History_and_development",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cygnus-solutions",
+			"label": "Cygnus",
+			"wikidata": "Q2074158",
+			"aliases": [
+				"Cygnus Support",
+				"Cygnus your GNU Support"
+			],
+			"explain": {
+				"hard": "Founded in 1989 to support free software; Stan Kelly-Bootle glossed its name recursively as \"Cygnus, your GNU Support\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Cygnus_Solutions",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cygnus Solutions"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "god-over-djinn",
+			"label": "GOD",
+			"wikidata": null,
+			"aliases": [
+				"GOD Over Djinn"
+			],
+			"explain": {
+				"hard": "Douglas Hofstadter invented \"GOD Over Djinn\" in Gödel, Escher, Bach in 1979 to help explain infinite series"
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ept-zanzibar",
+			"label": "EPT",
+			"wikidata": null,
+			"aliases": [
+				"Education for a Particular Task",
+				"Eptification for Particular Task",
+				"Education for Particular Task"
+			],
+			"explain": {
+				"hard": "In John Brunner's 1968 novel Stand on Zanzibar, \"Education for a Particular Task\" morphs into \"Eptification for Particular Task\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "allegro-library",
+			"label": "Allegro",
+			"wikidata": "Q1503415",
+			"aliases": [
+				"Allegro Low LEvel Game ROutines",
+				"Atari Low-Level Game Routines"
+			],
+			"explain": {
+				"hard": "Shawn Hargreaves began this game library on the Atari ST as \"Atari Low-Level Game Routines\", later \"Allegro Low LEvel Game ROutines\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Allegro_(software_library)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Allegro (software library)",
+				"so": "allegro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fiji-imagej",
+			"label": "Fiji",
+			"wikidata": "Q5425748",
+			"aliases": [
+				"FIJI Is Just ImageJ"
+			],
+			"explain": {
+				"hard": "\"Fiji Is Just ImageJ\": a distribution of ImageJ2 that bundles many plugins and an update system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fiji_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fiji (software)",
+				"so": "fiji"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "joe-editor",
+			"label": "JOE",
+			"wikidata": "Q1691315",
+			"aliases": [
+				"Joe's Own Editor"
+			],
+			"explain": {
+				"hard": "\"Joe's Own Editor\": a Unix text editor built on ncurses and released under the GPL, aimed at being easy to use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joe%27s_Own_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Joe's Own Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kgs-go-server",
+			"label": "KGS",
+			"wikidata": "Q1571154",
+			"aliases": [
+				"KGS Go Server",
+				"Kiseido Go Server"
+			],
+			"explain": {
+				"hard": "\"KGS Go Server\", a Java game server for playing Go established in 2000, was known as the Kiseido Go Server until 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/KGS_Go_Server",
+			"facts": {},
+			"lookup": {
+				"wiki": "KGS Go Server"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lives-editor",
+			"label": "LiVES",
+			"wikidata": "Q951399",
+			"aliases": [
+				"LiVES is Video Editing System",
+				"LiVES Editing System"
+			],
+			"explain": {
+				"hard": "A free video editing and VJ tool for Linux whose name reads \"LiVES is Video Editing System\""
+			},
+			"link": "https://en.wikipedia.org/wiki/LiVES",
+			"facts": {},
+			"lookup": {
+				"wiki": "LiVES"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mint-trac",
+			"label": "MINT Is Not TRAC",
+			"wikidata": null,
+			"aliases": [
+				"MINT TRAC",
+				"MINT isn't TRAC"
+			],
+			"explain": {
+				"hard": "Russ Nelson's \"MINT Is Not TRAC\", an Emacs extension language inspired by TRAC and employed by the FreeDOS editor FreeMACS"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRAC_(programming_language)#Influence_and_usage",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "uira",
+			"label": "UIRA",
+			"wikidata": null,
+			"aliases": [
+				"UIRA Isn't Recursive Acronym",
+				"UIRA is not Recursive Acronym",
+				"UIRA ain't Recursive Acronym"
+			],
+			"explain": {
+				"hard": "\"UIRA Isn't Recursive Acronym\" names the open-source Linux alternative to Adobe Animate that grew out of Flash 4 Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adobe_Flash#Third-party_tools",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tilp",
+			"label": "TiLP",
+			"wikidata": "Q3527973",
+			"aliases": [
+				"TiLP is Linking Program"
+			],
+			"explain": {
+				"hard": "Software for talking to Texas Instruments calculators, whose name reads \"TiLP is Linking Program\""
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata"
+			]
+		},
+		{
+			"id": "xbmc",
+			"label": "XBMC",
+			"wikidata": "Q919760",
+			"aliases": [
+				"XBMC Media Center",
+				"Xbox Media Center"
+			],
+			"explain": {
+				"hard": "\"XBMC Media Center\", first the Xbox Media Center, was renamed Kodi in July 2014 after a 2002 start as a homebrew Xbox player"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kodi_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kodi (software)",
+				"so": "xbmc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bwia",
+			"label": "BWIA",
+			"wikidata": "Q797197",
+			"aliases": [
+				"BWIA West Indies Airways",
+				"British West Indian Airways"
+			],
+			"explain": {
+				"hard": "Trinidad and Tobago's flag carrier, \"BWIA West Indies Airways\", which had earlier been British West Indian Airways"
+			},
+			"link": "https://en.wikipedia.org/wiki/BWIA_West_Indies_Airways",
+			"facts": {},
+			"lookup": {
+				"wiki": "BWIA West Indies Airways"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "him-international-music",
+			"label": "HIM",
+			"wikidata": "Q711447",
+			"aliases": [
+				"HIM International Music"
+			],
+			"explain": {
+				"hard": "\"HIM International Music\": a Taiwanese independent record label founded in 1999 and a member of the IFPI"
+			},
+			"link": "https://en.wikipedia.org/wiki/HIM_International_Music",
+			"facts": {},
+			"lookup": {
+				"wiki": "HIM International Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mega-service",
+			"label": "MEGA",
+			"wikidata": "Q2580273",
+			"aliases": [
+				"MEGA Encrypted Global Access",
+				"MEGA NZ"
+			],
+			"explain": {
+				"hard": "Kim Dotcom launched this file hosting service in January 2013; the name reads \"MEGA Encrypted Global Access\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Mega_(service)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mega (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moms-organic-market",
+			"label": "MOM's",
+			"wikidata": "Q111805642",
+			"aliases": [
+				"MOM's Organic Market"
+			],
+			"explain": {
+				"hard": "A supermarket chain in the eastern United States; \"MOM's Organic Market\" starts with its own name"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata"
+			]
+		},
+		{
+			"id": "tap-air-portugal",
+			"label": "TAP",
+			"wikidata": "Q208232",
+			"aliases": [
+				"TAP Air Portugal",
+				"Transportes Aereos Portugueses",
+				"TAP Portugal"
+			],
+			"explain": {
+				"hard": "Portugal's flag carrier, founded in 1945, formally Transportes Aéreos Portugueses; its brand reads \"TAP Air Portugal\""
+			},
+			"link": "https://en.wikipedia.org/wiki/TAP_Air_Portugal",
+			"facts": {},
+			"lookup": {
+				"wiki": "TAP Air Portugal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "visa-inc",
+			"label": "Visa",
+			"wikidata": "Q328840",
+			"aliases": [
+				"Visa International Service Association",
+				"Visa Inc",
+				"Visa International"
+			],
+			"explain": {
+				"hard": "The name chosen in 1976 when BankAmericard, Barclaycard and other card networks united; read as \"Visa International Service Association\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Visa_Inc.",
+			"facts": {},
+			"lookup": {
+				"wiki": "Visa Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oil-india",
+			"label": "OIL",
+			"wikidata": "Q7081342",
+			"aliases": [
+				"Oil India",
+				"Oil India Limited"
+			],
+			"explain": {
+				"hard": "Indian state oil company founded in 1959 and based in Duliajan; \"Oil India Limited\" opens with its own word, though oil is a plain noun"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oil_India",
+			"facts": {},
+			"lookup": {
+				"wiki": "Oil India"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "die-partei",
+			"label": "Die PARTEI",
+			"wikidata": "Q22748",
+			"aliases": [
+				"PARTEI"
+			],
+			"explain": {
+				"hard": "Titanic's editors founded it in 2004; the P of its name stands for Partei, in \"Partei für Arbeit, Rechtsstaat, Tierschutz...\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Die_PARTEI",
+			"facts": {},
+			"lookup": {
+				"wiki": "Die PARTEI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hqs-quantum-simulations",
+			"label": "HQS",
+			"wikidata": "Q108294069",
+			"aliases": [
+				"HQS Quantum Simulations"
+			],
+			"explain": {
+				"hard": "German maker of quantum-physics simulation software for spectroscopy and NMR; \"HQS Quantum Simulations\" starts with its own initials"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata"
+			]
+		},
+		{
+			"id": "ttp-dilbert",
+			"label": "TTP",
+			"wikidata": null,
+			"aliases": [
+				"The TTP Project"
+			],
+			"explain": {
+				"hard": "A technology project in the Dilbert comic strip whose initials stand for \"The TTP Project\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym#In_media",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grunge-homer",
+			"label": "GRUNGE",
+			"wikidata": null,
+			"aliases": [
+				"Guitar Rock Utilizing Nihilist Grunge Energy"
+			],
+			"explain": {
+				"hard": "Homer Simpson's made-up meaning for the music genre in the episode \"That '90s Show\", with grunge hidden inside its own expansion"
+			},
+			"link": "https://en.wikipedia.org/wiki/That_%2790s_Show_(The_Simpsons)#Plot",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bob-twin-peaks",
+			"label": "BOB",
+			"wikidata": "Q3815215",
+			"aliases": [
+				"Beware of BOB"
+			],
+			"explain": {
+				"hard": "The main antagonist of Twin Peaks, played by Frank Silva, whose name stands for \"Beware of BOB\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Bob_(Twin_Peaks)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bob (Twin Peaks)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "air-yoshimura",
+			"label": "A・I・R",
+			"wikidata": null,
+			"aliases": [
+				"Air in Resort"
+			],
+			"explain": {
+				"hard": "Hiroshi Yoshimura's 1984 album, whose title stands for \"AIR IN RESORT\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Hiroshi_Yoshimura#Studio_albums",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bfb-bfdi",
+			"label": "BFB",
+			"wikidata": null,
+			"aliases": [
+				"Battle for B.F.B."
+			],
+			"explain": {
+				"hard": "The fourth season of the web series Battle for Dream Island was first called \"Battle for B.F.D.I.\", then changed to \"Battle for B.F.B.\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Battle_for_Dream_Island",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "miata-mx5",
+			"label": "MIATA",
+			"wikidata": null,
+			"aliases": [
+				"MIATA is Always the Answer",
+				"Mazda Miata",
+				"MX-5 Miata"
+			],
+			"explain": {
+				"hard": "The US name of Mazda's MX-5, read as \"MIATA is Always the Answer\"; the name really comes from the Old High German word for reward"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mazda_MX-5",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mandelbrot-joke",
+			"label": "Benoit B. Mandelbrot",
+			"wikidata": "Q101740",
+			"aliases": [
+				"Mandelbrot",
+				"Benoit Mandelbrot"
+			],
+			"explain": {
+				"hard": "A joke says the B. in his name stands for \"Benoit B. Mandelbrot\", repeating like the fractals he named and studied"
+			},
+			"link": "https://en.wikipedia.org/wiki/Benoit_Mandelbrot",
+			"facts": {},
+			"lookup": {
+				"wiki": "Benoit Mandelbrot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adam-acronym",
+			"label": "Adam",
+			"wikidata": null,
+			"aliases": [
+				"adam dibbur maaseh"
+			],
+			"explain": {
+				"hard": "Hayyim Vital read the Hebrew word for \"man\", adam, as an acronym of \"adam, dibbur, maaseh\": man, speech, deed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym#Other",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pine-email-client",
+			"label": "Pine",
+			"wikidata": "Q598868",
+			"aliases": [
+				"Pine Is Not Elm",
+				"Pine Is Nearly Elm",
+				"Pine Is No-longer Elm",
+				"Pine isn't Elm"
+			],
+			"explain": {
+				"hard": "One author says the name began as a plain word and his first-choice backronym is \"Pine Is Nearly Elm\", not the common \"Pine Is Not Elm\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Pine_(email_client)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pine (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "png-format",
+			"label": "PNG",
+			"wikidata": "Q178051",
+			"aliases": [
+				"PNG's Not GIF",
+				"Portable Network Graphics",
+				"PNG Is Not GIF",
+				"PNG isn't GIF"
+			],
+			"explain": {
+				"hard": "Officially \"Portable Network Graphics\"; the unofficial \"PNG's Not GIF\" echoes PING, floated in 1995 for the free GIF replacement"
+			},
+			"link": "https://en.wikipedia.org/wiki/PNG",
+			"facts": {},
+			"lookup": {
+				"wiki": "PNG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xnu-kernel",
+			"label": "XNU",
+			"wikidata": "Q14583",
+			"aliases": [
+				"X is Not Unix",
+				"XNU is Not Unix",
+				"XNU's Not Unix",
+				"X isn't Unix",
+				"XNU isn't Unix"
+			],
+			"explain": {
+				"hard": "Apple's kernel for macOS and iOS since 1996; \"X is Not Unix\" is a NeXTSTEP-era name kept after macOS earned Unix certification"
+			},
+			"link": "https://en.wikipedia.org/wiki/XNU",
+			"facts": {},
+			"lookup": {
+				"wiki": "XNU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jini-network",
+			"label": "Jini",
+			"wikidata": "Q1282140",
+			"aliases": [
+				"Jini Is Not Initials",
+				"Jini isn't Initials"
+			],
+			"explain": {
+				"hard": "Sun's team said Jini is no acronym, but developer Ken Arnold quipped \"Jini Is Not Initials\", an anti-acronym that still repeats itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jini",
+			"facts": {},
+			"lookup": {
+				"wiki": "Jini"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sparks-pseudo-language",
+			"label": "SPARKS",
+			"wikidata": null,
+			"aliases": [
+				"Smart Programmers Are Required to Know SPARKS",
+				"Smart Programmers Are Required"
+			],
+			"explain": {
+				"hard": "Pseudo-language of a 1976 data-structures textbook; claimed not to be an acronym, yet \"Smart Programmers Are Required\" was suggested"
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_acronym#Use_in_computing",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"darcs",
+		"ati"
+	]
+}

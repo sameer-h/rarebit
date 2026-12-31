@@ -1,0 +1,892 @@
+{
+	"prompt": "h-hash-function",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "md5",
+			"signals": {
+				"panel": 1,
+				"views": 0.981481,
+				"langs": 1,
+				"so": 0.5,
+				"crowd": 0.981481
+			},
+			"composite": 0.928205,
+			"rank": 0,
+			"share": 0.225855,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sha-2",
+			"signals": {
+				"panel": 0.981481,
+				"views": 1,
+				"langs": 0.962963,
+				"so": 0.5,
+				"crowd": 1
+			},
+			"composite": 0.924217,
+			"rank": 1,
+			"share": 0.122352,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sha-1",
+			"signals": {
+				"panel": 0.962963,
+				"views": 0.962963,
+				"langs": 0.981481,
+				"so": 0.5,
+				"crowd": 0.962963
+			},
+			"composite": 0.908689,
+			"rank": 2,
+			"share": 0.081707,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sha-3",
+			"signals": {
+				"panel": 0.925926,
+				"views": 0.925926,
+				"langs": 0.925926,
+				"so": 0.5,
+				"crowd": 0.944444
+			},
+			"composite": 0.877137,
+			"rank": 3,
+			"share": 0.060434,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "bcrypt",
+			"signals": {
+				"panel": 0.944444,
+				"views": 0.944444,
+				"langs": 0.87963,
+				"so": 0.5,
+				"crowd": 0.925926
+			},
+			"composite": 0.872899,
+			"rank": 4,
+			"share": 0.047501,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "argon2",
+			"signals": {
+				"panel": 0.907407,
+				"views": 0.907407,
+				"langs": 0.833333,
+				"so": 0.5,
+				"crowd": 0.898148
+			},
+			"composite": 0.841097,
+			"rank": 5,
+			"share": 0.038873,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "scrypt",
+			"signals": {
+				"panel": 0.861111,
+				"views": 0.851852,
+				"langs": 0.87963,
+				"so": 0.5,
+				"crowd": 0.851852
+			},
+			"composite": 0.818305,
+			"rank": 6,
+			"share": 0.032739,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ripemd",
+			"signals": {
+				"panel": 0.796296,
+				"views": 0.740741,
+				"langs": 0.907407,
+				"so": 0.5,
+				"crowd": 0.851852
+			},
+			"composite": 0.809188,
+			"rank": 7,
+			"share": 0.028173,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "pbkdf2",
+			"signals": {
+				"panel": 0.861111,
+				"views": 0.888889,
+				"langs": 0.777778,
+				"so": 0.5,
+				"crowd": 0.814815
+			},
+			"composite": 0.80438,
+			"rank": 8,
+			"share": 0.024653,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "md4",
+			"signals": {
+				"panel": 0.777778,
+				"views": 0.777778,
+				"langs": 0.944444,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.790385,
+			"rank": 9,
+			"share": 0.021863,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "whirlpool",
+			"signals": {
+				"panel": 0.814815,
+				"views": 0.833333,
+				"langs": 0.805556,
+				"so": 0.5,
+				"crowd": 0.851852
+			},
+			"composite": 0.789779,
+			"rank": 10,
+			"share": 0.019602,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blake2",
+			"signals": {
+				"panel": 0.888889,
+				"views": 0.37037,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.898148
+			},
+			"composite": 0.734117,
+			"rank": 11,
+			"share": 0.017736,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "md2",
+			"signals": {
+				"panel": 0.759259,
+				"views": 0.611111,
+				"langs": 0.851852,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.733191,
+			"rank": 12,
+			"share": 0.016171,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blake3",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.574074,
+				"langs": 0.527778,
+				"so": 0.5,
+				"crowd": 0.759259
+			},
+			"composite": 0.714423,
+			"rank": 13,
+			"share": 0.014842,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blake",
+			"signals": {
+				"panel": 0.722222,
+				"views": 0.87037,
+				"langs": 0.805556,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.688141,
+			"rank": 14,
+			"share": 0.013701,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "tiger-hash",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.62963,
+				"langs": 0.75,
+				"so": 0.5,
+				"crowd": 0.759259
+			},
+			"composite": 0.684722,
+			"rank": 15,
+			"share": 0.01271,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sm3",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.703704,
+				"langs": 0.62037,
+				"so": 0.5,
+				"crowd": 0.759259
+			},
+			"composite": 0.673255,
+			"rank": 16,
+			"share": 0.011844,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "skein",
+			"signals": {
+				"panel": 0.722222,
+				"views": 0.685185,
+				"langs": 0.62037,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.662144,
+			"rank": 17,
+			"share": 0.01108,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "streebog",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.666667,
+				"langs": 0.527778,
+				"so": 0.5,
+				"crowd": 0.759259
+			},
+			"composite": 0.657799,
+			"rank": 18,
+			"share": 0.010402,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sha-0",
+			"signals": {
+				"panel": 0.722222,
+				"views": 0.722222,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.636467,
+			"rank": 19,
+			"share": 0.009796,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "haval",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.555556,
+				"langs": 0.703704,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.636396,
+			"rank": 20,
+			"share": 0.009252,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "grostl",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.481481,
+				"langs": 0.703704,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.630413,
+			"rank": 21,
+			"share": 0.00876,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "md6",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.759259,
+				"langs": 0.75,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.617415,
+			"rank": 22,
+			"share": 0.008315,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "yescrypt",
+			"signals": {
+				"panel": 0.509259,
+				"views": 0.796296,
+				"langs": 0.527778,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.582407,
+			"rank": 23,
+			"share": 0.007909,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "gost",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.592593,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.580057,
+			"rank": 24,
+			"share": 0.007539,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ascon",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.814815,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.570014,
+			"rank": 25,
+			"share": 0.007199,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "jh",
+			"signals": {
+				"panel": 0.472222,
+				"views": 0.648148,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.638889
+			},
+			"composite": 0.561147,
+			"rank": 26,
+			"share": 0.006886,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "kangarootwelve",
+			"signals": {
+				"panel": 0.509259,
+				"views": 0.092593,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.759259
+			},
+			"composite": 0.553597,
+			"rank": 27,
+			"share": 0.006597,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "snefru",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.444444,
+				"langs": 0.62037,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.53287,
+			"rank": 28,
+			"share": 0.006329,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "panama",
+			"signals": {
+				"panel": 0.407407,
+				"views": 0.277778,
+				"langs": 0.62037,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.481019,
+			"rank": 29,
+			"share": 0.006081,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "n-hash",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.111111,
+				"langs": 0.703704,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.461895,
+			"rank": 30,
+			"share": 0.00585,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "radiogatun",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.5,
+				"langs": 0.62037,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.457087,
+			"rank": 31,
+			"share": 0.005635,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "balloon",
+			"signals": {
+				"panel": 0.472222,
+				"views": 0.518519,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.453454,
+			"rank": 32,
+			"share": 0.005434,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mdc-2",
+			"signals": {
+				"panel": 0.407407,
+				"views": 0.425926,
+				"langs": 0.527778,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.452742,
+			"rank": 33,
+			"share": 0.005245,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lyra2",
+			"signals": {
+				"panel": 0.444444,
+				"views": 0.462963,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.438177,
+			"rank": 34,
+			"share": 0.005068,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "has-160",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.203704,
+				"langs": 0.62037,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.433155,
+			"rank": 35,
+			"share": 0.004902,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "swifft",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.537037,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.40641,
+			"rank": 36,
+			"share": 0.004746,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vsh",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.388889,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.383333,
+			"rank": 37,
+			"share": 0.004598,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kupyna",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.351852,
+				"langs": 0.407407,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.380342,
+			"rank": 38,
+			"share": 0.004459,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cubehash",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.407407,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.362393,
+			"rank": 39,
+			"share": 0.004327,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "quark",
+			"signals": {
+				"panel": 0.407407,
+				"views": 0.148148,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.360897,
+			"rank": 40,
+			"share": 0.004202,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fsb",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.333333,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.35641,
+			"rank": 41,
+			"share": 0.004084,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ecoh",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.314815,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.354915,
+			"rank": 42,
+			"share": 0.003971,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lsh",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.296296,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.353419,
+			"rank": 43,
+			"share": 0.003865,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "simd",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.259259,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.350427,
+			"rank": 44,
+			"share": 0.003763,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fugue-hash",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.222222,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.347436,
+			"rank": 45,
+			"share": 0.003666,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mash-1",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.185185,
+				"langs": 0.240741,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.344444,
+			"rank": 46,
+			"share": 0.003574,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "shabal",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.240741,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.326496,
+			"rank": 47,
+			"share": 0.003485,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "spectral-hash",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.166667,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.320513,
+			"rank": 48,
+			"share": 0.003401,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lane",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.12963,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.317521,
+			"rank": 49,
+			"share": 0.00332,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sandstorm",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.074074,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.313034,
+			"rank": 50,
+			"share": 0.003243,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nasha",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.055556,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.311538,
+			"rank": 51,
+			"share": 0.003169,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "smash",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.037037,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.310043,
+			"rank": 52,
+			"share": 0.003098,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fork-256",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.018519,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.308547,
+			"rank": 53,
+			"share": 0.00303,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "has-v",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0,
+				"langs": 0.074074,
+				"so": 0.5,
+				"crowd": 0.277778
+			},
+			"composite": 0.307051,
+			"rank": 54,
+			"share": 0.002965,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

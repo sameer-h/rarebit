@@ -1,0 +1,258 @@
+{
+	"id": "single-letter-languages",
+	"title": "Programming languages with a one-letter name",
+	"rule": "curated",
+	"scope": "A programming language whose name is a single letter: its article on English Wikipedia is titled that letter followed by a note such as \"(programming language)\", or its article's opening names it by one letter alone (as MUMPS's does with M and Language H's does with H); a name with a sign (C++, C#, F#, A+) or a second letter is not one letter, and only the Kx Systems Q is listed because the equational Q has no article of its own.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "d-language",
+			"label": "D",
+			"wikidata": "Q319268",
+			"aliases": [
+				"dlang"
+			],
+			"explain": {
+				"hard": "Began as a rethink of C++ that keeps its familiar syntax and adds compile-time function execution and string mixins for generating code"
+			},
+			"link": "https://en.wikipedia.org/wiki/D_(programming_language)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "D (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e-language",
+			"label": "E",
+			"wikidata": "Q2658244",
+			"aliases": [],
+			"explain": {
+				"hard": "Built for secure distributed computing: object references act as capabilities, and event loops with promises rule out deadlock"
+			},
+			"link": "https://en.wikipedia.org/wiki/E_(programming_language)",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "E (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e-verification-language",
+			"label": "e (hardware verification language)",
+			"wikidata": "Q5324777",
+			"aliases": [
+				"Specman e"
+			],
+			"explain": {
+				"hard": "Written for chip-verification testbenches, it generates constrained random stimulus and is extended with aspect-oriented code"
+			},
+			"link": "https://en.wikipedia.org/wiki/E_(verification_language)",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "E (verification language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "f-language",
+			"label": "F",
+			"wikidata": "Q5427464",
+			"aliases": [],
+			"explain": {
+				"hard": "A cut-down modern Fortran: a subset of Fortran 95 that was built on top of existing Fortran compilers from NAG, Fujitsu and others"
+			},
+			"link": "https://en.wikipedia.org/wiki/F_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "F (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "j-language",
+			"label": "J",
+			"wikidata": "Q383994",
+			"aliases": [],
+			"explain": {
+				"hard": "Iverson and Hui's rebuild of APL using only plain ASCII, with dots and colons modifying symbols in place of APL's special glyphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/J_(programming_language)",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "J (programming language)",
+				"so": "j"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "k-language",
+			"label": "K",
+			"wikidata": "Q4042031",
+			"aliases": [
+				"K Language"
+			],
+			"explain": {
+				"hard": "A terse APL variant by Arthur Whitney that became the base of the kdb+ in-memory column database used in finance"
+			},
+			"link": "https://en.wikipedia.org/wiki/K_(programming_language)",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "K (programming language)",
+				"so": "k"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "p-language",
+			"label": "P",
+			"wikidata": "Q30599213",
+			"aliases": [],
+			"explain": {
+				"hard": "You describe a system as state machines that pass events to one another, then analyse it and generate C# or C code from it"
+			},
+			"link": "https://en.wikipedia.org/wiki/P_(programming_language)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "P (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "q-language",
+			"label": "Q",
+			"wikidata": "Q7265638",
+			"aliases": [],
+			"explain": {
+				"hard": "A readable, English-like layer over K that serves as the query language of the kdb+ database"
+			},
+			"link": "https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Q (programming language from Kx Systems)",
+				"so": "q"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "s-language",
+			"label": "S",
+			"wikidata": "Q1283865",
+			"aliases": [
+				"S-PLUS"
+			],
+			"explain": {
+				"hard": "Bell Labs' language for statistical analysis, later superseded by its partly compatible offspring R; sold commercially as S-PLUS"
+			},
+			"link": "https://en.wikipedia.org/wiki/S_(programming_language)",
+			"facts": {
+				"year": 1976
+			},
+			"lookup": {
+				"wiki": "S (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "t-language",
+			"label": "T",
+			"wikidata": "Q7672623",
+			"aliases": [],
+			"explain": {
+				"hard": "A Scheme dialect from Yale built to show Scheme could be a practical language whose compiled code competes with C, via its Orbit compiler"
+			},
+			"link": "https://en.wikipedia.org/wiki/T_(programming_language)",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "T (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "v-language",
+			"label": "V",
+			"wikidata": "Q61632937",
+			"aliases": [
+				"vlang"
+			],
+			"explain": {
+				"hard": "Started as the tool for writing a desktop messaging client called Volt; it compiles to C and bans null pointers and globals by default"
+			},
+			"link": "https://en.wikipedia.org/wiki/V_(programming_language)",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "V (programming language)",
+				"so": "vlang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		}
+	],
+	"also": [
+		"b",
+		"c",
+		"mumps",
+		"r-language",
+		"language-h"
+	]
+}

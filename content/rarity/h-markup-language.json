@@ -1,0 +1,972 @@
+{
+	"prompt": "h-markup-language",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "html",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.222753,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "xml",
+			"signals": {
+				"panel": 0.983051,
+				"views": 0.915254,
+				"langs": 0.983051,
+				"so": 0.983051,
+				"crowd": 0.983051
+			},
+			"composite": 0.977575,
+			"rank": 1,
+			"share": 0.120671,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "markdown",
+			"signals": {
+				"panel": 0.966102,
+				"views": 0.983051,
+				"langs": 0.847458,
+				"so": 0.915254,
+				"crowd": 0.966102
+			},
+			"composite": 0.949739,
+			"rank": 2,
+			"share": 0.080584,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "latex",
+			"signals": {
+				"panel": 0.949153,
+				"views": 0.932203,
+				"langs": 0.949153,
+				"so": 0.932203,
+				"crowd": 0.949153
+			},
+			"composite": 0.945502,
+			"rank": 3,
+			"share": 0.059604,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "yaml-language",
+			"signals": {
+				"panel": 0.915254,
+				"views": 0.949153,
+				"langs": 0.737288,
+				"so": 0.949153,
+				"crowd": 0.889831
+			},
+			"composite": 0.904661,
+			"rank": 4,
+			"share": 0.046849,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "xhtml",
+			"signals": {
+				"panel": 0.898305,
+				"views": 0.847458,
+				"langs": 0.898305,
+				"so": 0.881356,
+				"crowd": 0.889831
+			},
+			"composite": 0.890548,
+			"rank": 5,
+			"share": 0.038339,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rss",
+			"signals": {
+				"panel": 0.864407,
+				"views": 0.966102,
+				"langs": 0.966102,
+				"so": 0.898305,
+				"crowd": 0.610169
+			},
+			"composite": 0.880313,
+			"rank": 6,
+			"share": 0.032289,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tex",
+			"signals": {
+				"panel": 0.881356,
+				"views": 0.881356,
+				"langs": 0.881356,
+				"so": 0.79661,
+				"crowd": 0.889831
+			},
+			"composite": 0.873859,
+			"rank": 7,
+			"share": 0.027786,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "xaml",
+			"signals": {
+				"panel": 0.79661,
+				"views": 0.525424,
+				"langs": 0.737288,
+				"so": 0.966102,
+				"crowd": 0.79661
+			},
+			"composite": 0.840385,
+			"rank": 8,
+			"share": 0.024314,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "svg",
+			"signals": {
+				"panel": 0.932203,
+				"views": 0.898305,
+				"langs": 0.932203,
+				"so": 0.20339,
+				"crowd": 0.889831
+			},
+			"composite": 0.824511,
+			"rank": 9,
+			"share": 0.021563,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sgml",
+			"signals": {
+				"panel": 0.830508,
+				"views": 0.745763,
+				"langs": 0.864407,
+				"so": 0.576271,
+				"crowd": 0.889831
+			},
+			"composite": 0.821382,
+			"rank": 10,
+			"share": 0.019333,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "mathml",
+			"signals": {
+				"panel": 0.847458,
+				"views": 0.694915,
+				"langs": 0.830508,
+				"so": 0.728814,
+				"crowd": 0.79661
+			},
+			"composite": 0.80867,
+			"rank": 11,
+			"share": 0.017492,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bbcode",
+			"signals": {
+				"panel": 0.745763,
+				"views": 0.830508,
+				"langs": 0.70339,
+				"so": 0.762712,
+				"crowd": 0.79661
+			},
+			"composite": 0.782823,
+			"rank": 12,
+			"share": 0.015949,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "asciidoc",
+			"signals": {
+				"panel": 0.813559,
+				"views": 0.661017,
+				"langs": 0.474576,
+				"so": 0.745763,
+				"crowd": 0.889831
+			},
+			"composite": 0.781682,
+			"rank": 13,
+			"share": 0.014638,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "kml",
+			"signals": {
+				"panel": 0.70339,
+				"views": 0.779661,
+				"langs": 0.762712,
+				"so": 0.864407,
+				"crowd": 0.610169
+			},
+			"composite": 0.772458,
+			"rank": 14,
+			"share": 0.013512,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "restructuredtext",
+			"signals": {
+				"panel": 0.779661,
+				"views": 0.79661,
+				"langs": 0.550847,
+				"so": 0.813559,
+				"crowd": 0.79661
+			},
+			"composite": 0.767699,
+			"rank": 15,
+			"share": 0.012536,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "org-mode",
+			"signals": {
+				"panel": 0.745763,
+				"views": 0.762712,
+				"langs": 0.40678,
+				"so": 0.847458,
+				"crowd": 0.79661
+			},
+			"composite": 0.753911,
+			"rank": 16,
+			"share": 0.011681,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wikitext",
+			"signals": {
+				"panel": 0.661017,
+				"views": 0.864407,
+				"langs": 0.915254,
+				"so": 0.20339,
+				"crowd": 0.610169
+			},
+			"composite": 0.718123,
+			"rank": 17,
+			"share": 0.010928,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "atom",
+			"signals": {
+				"panel": 0.745763,
+				"views": 0.728814,
+				"langs": 0.813559,
+				"so": 0.779661,
+				"crowd": 0.228814
+			},
+			"composite": 0.694915,
+			"rank": 18,
+			"share": 0.010259,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "xul",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.542373,
+				"langs": 0.788136,
+				"so": 0.830508,
+				"crowd": 0.610169
+			},
+			"composite": 0.692471,
+			"rank": 19,
+			"share": 0.009661,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wml",
+			"signals": {
+				"panel": 0.661017,
+				"views": 0.389831,
+				"langs": 0.788136,
+				"so": 0.5,
+				"crowd": 0.610169
+			},
+			"composite": 0.664472,
+			"rank": 20,
+			"share": 0.009124,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "docbook",
+			"signals": {
+				"panel": 0.661017,
+				"views": 0.457627,
+				"langs": 0.677966,
+				"so": 0.70339,
+				"crowd": 0.610169
+			},
+			"composite": 0.657073,
+			"rank": 21,
+			"share": 0.00864,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "typst",
+			"signals": {
+				"panel": 0.70339,
+				"views": 0.813559,
+				"langs": 0.449153,
+				"so": 0.533898,
+				"crowd": 0.228814
+			},
+			"composite": 0.611636,
+			"rank": 22,
+			"share": 0.008201,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "troff",
+			"signals": {
+				"panel": 0.618644,
+				"views": 0.677966,
+				"langs": 0.40678,
+				"so": 0.474576,
+				"crowd": 0.610169
+			},
+			"composite": 0.591949,
+			"rank": 23,
+			"share": 0.007801,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "smil-markup",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.440678,
+				"langs": 0.644068,
+				"so": 0.644068,
+				"crowd": 0.610169
+			},
+			"composite": 0.583833,
+			"rank": 24,
+			"share": 0.007435,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dita",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.644068,
+				"langs": 0.355932,
+				"so": 0.677966,
+				"crowd": 0.610169
+			},
+			"composite": 0.576206,
+			"rank": 25,
+			"share": 0.0071,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "opml",
+			"signals": {
+				"panel": 0.618644,
+				"views": 0.59322,
+				"langs": 0.644068,
+				"so": 0.20339,
+				"crowd": 0.610169
+			},
+			"composite": 0.570372,
+			"rank": 26,
+			"share": 0.006791,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "x3d",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.576271,
+				"langs": 0.70339,
+				"so": 0.627119,
+				"crowd": 0.228814
+			},
+			"composite": 0.556682,
+			"rank": 27,
+			"share": 0.006506,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tei",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.508475,
+				"langs": 0.508475,
+				"so": 0.59322,
+				"crowd": 0.610169
+			},
+			"composite": 0.554042,
+			"rank": 28,
+			"share": 0.006242,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "geography-markup-language",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.559322,
+				"langs": 0.610169,
+				"so": 0.70339,
+				"crowd": 0.228814
+			},
+			"composite": 0.553031,
+			"rank": 29,
+			"share": 0.005998,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "xbrl",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.627119,
+				"langs": 0.584746,
+				"so": 0.661017,
+				"crowd": 0.228814
+			},
+			"composite": 0.536669,
+			"rank": 30,
+			"share": 0.00577,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "voicexml",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.271186,
+				"langs": 0.508475,
+				"so": 0.533898,
+				"crowd": 0.610169
+			},
+			"composite": 0.52689,
+			"rank": 31,
+			"share": 0.005557,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "textile",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.474576,
+				"langs": 0.288136,
+				"so": 0.559322,
+				"crowd": 0.610169
+			},
+			"composite": 0.51708,
+			"rank": 32,
+			"share": 0.005359,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "abc-notation",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.711864,
+				"langs": 0.584746,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.497164,
+			"rank": 33,
+			"share": 0.005173,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "musicxml",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.610169,
+				"langs": 0.508475,
+				"so": 0.5,
+				"crowd": 0.228814
+			},
+			"composite": 0.488103,
+			"rank": 34,
+			"share": 0.004999,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "xforms",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.254237,
+				"langs": 0.550847,
+				"so": 0.20339,
+				"crowd": 0.610169
+			},
+			"composite": 0.486734,
+			"rank": 35,
+			"share": 0.004835,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ssml",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.423729,
+				"langs": 0.355932,
+				"so": 0.610169,
+				"crowd": 0.228814
+			},
+			"composite": 0.46734,
+			"rank": 36,
+			"share": 0.004681,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "xsl-fo",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.372881,
+				"langs": 0.644068,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.457432,
+			"rank": 37,
+			"share": 0.004535,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pod",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.20339,
+				"langs": 0.313559,
+				"so": 0.20339,
+				"crowd": 0.610169
+			},
+			"composite": 0.450684,
+			"rank": 38,
+			"share": 0.004398,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "creole",
+			"signals": {
+				"panel": 0.237288,
+				"views": 0.355932,
+				"langs": 0.186441,
+				"so": 0.20339,
+				"crowd": 0.610169
+			},
+			"composite": 0.407562,
+			"rank": 39,
+			"share": 0.004268,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "texinfo",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.40678,
+				"langs": 0.449153,
+				"so": 0.440678,
+				"crowd": 0.228814
+			},
+			"composite": 0.407399,
+			"rank": 40,
+			"share": 0.004145,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gemtext",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0,
+				"langs": 0,
+				"so": 0.20339,
+				"crowd": 0.610169
+			},
+			"composite": 0.392047,
+			"rank": 41,
+			"share": 0.004028,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "context",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.491525,
+				"langs": 0.355932,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.382464,
+			"rank": 42,
+			"share": 0.003917,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "sbml",
+			"signals": {
+				"panel": 0.237288,
+				"views": 0.152542,
+				"langs": 0.186441,
+				"so": 0.457627,
+				"crowd": 0.228814
+			},
+			"composite": 0.317992,
+			"rank": 43,
+			"share": 0.003812,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ibm-gml",
+			"signals": {
+				"panel": 0.237288,
+				"views": 0.305085,
+				"langs": 0.40678,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.310495,
+			"rank": 44,
+			"share": 0.003711,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fountain",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.169492,
+				"langs": 0.084746,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.304694,
+			"rank": 45,
+			"share": 0.003616,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cml",
+			"signals": {
+				"panel": 0.271186,
+				"views": 0.186441,
+				"langs": 0.313559,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.266786,
+			"rank": 46,
+			"share": 0.003525,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "fpml",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.118644,
+				"langs": 0.084746,
+				"so": 0.423729,
+				"crowd": 0.228814
+			},
+			"composite": 0.259681,
+			"rank": 47,
+			"share": 0.003437,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ead",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.338983,
+				"langs": 0.271186,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.24749,
+			"rank": 48,
+			"share": 0.003354,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jats",
+			"signals": {
+				"panel": 0.20339,
+				"views": 0.237288,
+				"langs": 0.245763,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.228651,
+			"rank": 49,
+			"share": 0.003275,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hdml",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.288136,
+				"langs": 0.245763,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.224707,
+			"rank": 50,
+			"share": 0.003199,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "scribe",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.322034,
+				"langs": 0.084746,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.215939,
+			"rank": 51,
+			"share": 0.003126,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "openmath",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.101695,
+				"langs": 0.220339,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.188429,
+			"rank": 52,
+			"share": 0.003056,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mei",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.135593,
+				"langs": 0.144068,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.1809,
+			"rank": 53,
+			"share": 0.002989,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "inkml",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.050847,
+				"langs": 0.186441,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.179759,
+			"rank": 54,
+			"share": 0.002924,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "setext",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.220339,
+				"langs": 0.084746,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.179759,
+			"rank": 55,
+			"share": 0.002862,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hytime",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.084746,
+				"langs": 0.144068,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.176793,
+			"rank": 56,
+			"share": 0.002802,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "omdoc",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.067797,
+				"langs": 0.084746,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.167438,
+			"rank": 57,
+			"share": 0.002745,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rtml",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.033898,
+				"langs": 0.025424,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.156714,
+			"rank": 58,
+			"share": 0.00269,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vhml",
+			"signals": {
+				"panel": 0.09322,
+				"views": 0.016949,
+				"langs": 0.025424,
+				"so": 0.20339,
+				"crowd": 0.228814
+			},
+			"composite": 0.155346,
+			"rank": 59,
+			"share": 0.002636,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

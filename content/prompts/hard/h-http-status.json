@@ -1,0 +1,257 @@
+{
+	"id": "h-http-status",
+	"round": "hard",
+	"track": "networks",
+	"text": "Name an HTTP status code",
+	"scope": "A three-digit HTTP response status code defined by an IETF standard and listed in the English Wikipedia list of HTTP status codes under Standard codes, including 306, which is retired, and the April Fools code 418, but not codes that only one server, service or vendor sends.",
+	"set": "http-status-codes",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"error",
+		"code",
+		"status",
+		"http",
+		"response"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "cloudflare-5xx",
+			"forms": [
+				"520",
+				"521",
+				"522",
+				"523",
+				"524",
+				"525",
+				"526",
+				"527",
+				"530",
+				"web server returned an unknown error",
+				"web server is down",
+				"origin is unreachable",
+				"a timeout occurred",
+				"ssl handshake failed",
+				"invalid ssl certificate",
+				"railgun error",
+				"origin dns error"
+			],
+			"reason": "Codes Cloudflare invented for trouble between its proxy and your origin server; no standard defines them",
+			"duringPlay": true
+		},
+		{
+			"id": "nginx-4xx",
+			"forms": [
+				"444",
+				"494",
+				"495",
+				"496",
+				"497",
+				"499",
+				"no response",
+				"client closed request",
+				"ssl certificate error",
+				"ssl certificate required"
+			],
+			"reason": "Extra 4xx codes the nginx server uses, such as closing a connection without replying; no standard defines them",
+			"duringPlay": true
+		},
+		{
+			"id": "iis-4xx",
+			"forms": [
+				"440",
+				"449",
+				"450",
+				"login time-out",
+				"retry with",
+				"blocked by windows parental controls"
+			],
+			"reason": "Extra 4xx codes from Microsoft's IIS server and Windows features; no standard defines them",
+			"duringPlay": true
+		},
+		{
+			"id": "twitter-enhance-your-calm",
+			"forms": [
+				"420",
+				"enhance your calm",
+				"method failure"
+			],
+			"reason": "Twitter's version 1 search API sent it to throttle clients, and Spring uses it for a failed method; no standard defines it",
+			"duringPlay": true
+		},
+		{
+			"id": "laravel-page-expired",
+			"forms": [
+				"419",
+				"page expired"
+			],
+			"reason": "Laravel sends this when a CSRF token is missing or has expired; no standard assigns it",
+			"duringPlay": true
+		},
+		{
+			"id": "bandwidth-limit-exceeded",
+			"forms": [
+				"509",
+				"bandwidth limit exceeded",
+				"bandwidth exceeded"
+			],
+			"reason": "Shared hosting setups use this when an account runs out of bandwidth; no standard assigns it",
+			"duringPlay": true
+		},
+		{
+			"id": "vendor-and-informal-codes",
+			"forms": [
+				"218",
+				"this is fine",
+				"598",
+				"599",
+				"999",
+				"783",
+				"540",
+				"561",
+				"460",
+				"463",
+				"464",
+				"430",
+				"network read timeout error",
+				"network connect timeout error",
+				"unexpected token",
+				"temporarily disabled",
+				"invalid token",
+				"token required",
+				"site is overloaded",
+				"site is frozen"
+			],
+			"reason": "Informal or vendor-specific codes sent by particular proxies, platforms and services; none is defined by a standard",
+			"duringPlay": true
+		},
+		{
+			"id": "status-classes",
+			"forms": [
+				"1xx",
+				"2xx",
+				"3xx",
+				"4xx",
+				"5xx",
+				"client error",
+				"success",
+				"informational",
+				"server error"
+			],
+			"reason": "Names a whole hundreds-series family of codes by what happened; an answer here is one specific code inside a family",
+			"duringPlay": true
+		},
+		{
+			"id": "redirect-in-general",
+			"forms": [
+				"redirect",
+				"redirection"
+			],
+			"reason": "Several codes send a client to another address, so the word alone names none; the answer is one of them, by number or phrase",
+			"duringPlay": true
+		},
+		{
+			"id": "http-methods",
+			"forms": [
+				"get",
+				"post",
+				"put",
+				"delete",
+				"patch",
+				"head",
+				"options",
+				"trace",
+				"connect"
+			],
+			"reason": "The verb a client sends to say what to do with a resource; a status code is the number the server answers with",
+			"duringPlay": true
+		},
+		{
+			"id": "mail-and-ftp-codes",
+			"forms": [
+				"550",
+				"250",
+				"220",
+				"354",
+				"553"
+			],
+			"reason": "Mail and file-transfer servers answer with three-digit replies too, but those belong to other protocols, not HTTP",
+			"duringPlay": true
+		},
+		{
+			"id": "network-level-failures",
+			"forms": [
+				"connection refused",
+				"connection reset",
+				"err connection refused",
+				"dns error",
+				"dns probe finished nxdomain",
+				"ssl error",
+				"no internet"
+			],
+			"reason": "Failures below HTTP: the connection, name lookup or encryption broke before any reply, so no status code came back",
+			"duringPlay": true
+		},
+		{
+			"id": "timeout-in-general",
+			"forms": [
+				"timeout",
+				"time out",
+				"timed out"
+			],
+			"reason": "A timeout is a kind of failure, not one code; the answer is a specific code that reports one",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"http-102"
+	],
+	"picks": [
+		"http-418"
+	],
+	"overrides": [
+		{
+			"id": "http-200",
+			"level": 1,
+			"reason": "The panel puts 200 on 13 of 100 players, second only to 404, and the simulated players typed it more often than any code but 404; its page views are low because few people look up the code that means all is well"
+		},
+		{
+			"id": "http-204",
+			"level": 2,
+			"reason": "The panel rates 204 at 0.78 against 0.57 for 410, and the simulated players typed it 3 times in 300 against 1 for 410; its place on level 3 came from few language editions"
+		},
+		{
+			"id": "http-304",
+			"level": 2,
+			"reason": "The panel rates 304 at 0.78 against 0.57 for 410, and the simulated players typed it twice against 1 for 410; its place on level 3 came from few language editions"
+		},
+		{
+			"id": "http-201",
+			"level": 2,
+			"reason": "The panel rates 201 at 0.84, the highest of the three, against 0.57 for 410, and the simulated players typed it once against none for 303; its place on level 3 came from few language editions"
+		},
+		{
+			"id": "http-303",
+			"level": 3,
+			"reason": "The panel rates 303 at 0.57, below 201, 204 and 304 at 0.78 to 0.84, and the simulated players never typed it in 300; its place on level 2 came from language editions and page views"
+		},
+		{
+			"id": "http-410",
+			"level": 3,
+			"reason": "The panel rates 410 at 0.57, below 201, 204 and 304 at 0.78 to 0.84, and the simulated players typed it once in 300 against 3 for 204; its place on level 2 came from language editions and page views"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

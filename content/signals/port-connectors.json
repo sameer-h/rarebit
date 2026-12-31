@@ -1,0 +1,340 @@
+{
+	"set": "port-connectors",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"usb": {
+			"langs": 90,
+			"views": 424050,
+			"so": null,
+			"links": null
+		},
+		"usb-c": {
+			"langs": 51,
+			"views": 422766,
+			"so": null,
+			"links": null
+		},
+		"usb-a": {
+			"langs": 1,
+			"views": 1962,
+			"so": null,
+			"links": null
+		},
+		"micro-usb": {
+			"langs": 6,
+			"views": 2358,
+			"so": null,
+			"links": null
+		},
+		"mini-usb": {
+			"langs": 4,
+			"views": 516,
+			"so": null,
+			"links": null
+		},
+		"lightning": {
+			"langs": 25,
+			"views": 153822,
+			"so": null,
+			"links": null
+		},
+		"apple-30-pin": {
+			"langs": 5,
+			"views": 15006,
+			"so": null,
+			"links": null
+		},
+		"hdmi": {
+			"langs": 64,
+			"views": 421830,
+			"so": null,
+			"links": null
+		},
+		"mini-hdmi": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"micro-hdmi": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"displayport": {
+			"langs": 38,
+			"views": 346836,
+			"so": null,
+			"links": null
+		},
+		"mini-displayport": {
+			"langs": 13,
+			"views": 41640,
+			"so": null,
+			"links": null
+		},
+		"dvi": {
+			"langs": 37,
+			"views": 87576,
+			"so": null,
+			"links": null
+		},
+		"mini-dvi": {
+			"langs": 10,
+			"views": 6708,
+			"so": null,
+			"links": null
+		},
+		"micro-dvi": {
+			"langs": 8,
+			"views": 3462,
+			"so": null,
+			"links": null
+		},
+		"apple-display-connector": {
+			"langs": 13,
+			"views": 8034,
+			"so": null,
+			"links": null
+		},
+		"dms-59": {
+			"langs": 13,
+			"views": 7782,
+			"so": null,
+			"links": null
+		},
+		"vga": {
+			"langs": 27,
+			"views": 85866,
+			"so": null,
+			"links": null
+		},
+		"mini-vga": {
+			"langs": 12,
+			"views": 5262,
+			"so": null,
+			"links": null
+		},
+		"db13w3": {
+			"langs": 4,
+			"views": 5982,
+			"so": null,
+			"links": null
+		},
+		"thunderbolt": {
+			"langs": 39,
+			"views": 226848,
+			"so": null,
+			"links": null
+		},
+		"firewire": {
+			"langs": 50,
+			"views": 14868,
+			"so": null,
+			"links": null
+		},
+		"ethernet": {
+			"langs": 80,
+			"views": 232710,
+			"so": null,
+			"links": null
+		},
+		"rj45": {
+			"langs": 26,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"rj11": {
+			"langs": 9,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"telephone-jack": {
+			"langs": 12,
+			"views": 20394,
+			"so": null,
+			"links": null
+		},
+		"headphone-jack": {
+			"langs": 26,
+			"views": 126150,
+			"so": null,
+			"links": null
+		},
+		"toslink": {
+			"langs": 22,
+			"views": 55248,
+			"so": null,
+			"links": null
+		},
+		"rca": {
+			"langs": 37,
+			"views": 121602,
+			"so": null,
+			"links": null
+		},
+		"s-video": {
+			"langs": 28,
+			"views": 84810,
+			"so": null,
+			"links": null
+		},
+		"scart": {
+			"langs": 29,
+			"views": 63276,
+			"so": null,
+			"links": null
+		},
+		"bnc": {
+			"langs": 27,
+			"views": 78216,
+			"so": null,
+			"links": null
+		},
+		"ps2": {
+			"langs": 33,
+			"views": 67938,
+			"so": null,
+			"links": null
+		},
+		"serial-port": {
+			"langs": 39,
+			"views": 63930,
+			"so": null,
+			"links": null
+		},
+		"parallel-port": {
+			"langs": 38,
+			"views": 38628,
+			"so": null,
+			"links": null
+		},
+		"de-9": {
+			"langs": 3,
+			"views": 4488,
+			"so": null,
+			"links": null
+		},
+		"db-25": {
+			"langs": 2,
+			"views": 3474,
+			"so": null,
+			"links": null
+		},
+		"d-sub": {
+			"langs": 22,
+			"views": 66450,
+			"so": null,
+			"links": null
+		},
+		"game-port": {
+			"langs": 22,
+			"views": 18708,
+			"so": null,
+			"links": null
+		},
+		"atari-joystick-port": {
+			"langs": 9,
+			"views": 9504,
+			"so": null,
+			"links": null
+		},
+		"din": {
+			"langs": 22,
+			"views": 51528,
+			"so": null,
+			"links": null
+		},
+		"mini-din": {
+			"langs": 20,
+			"views": 17490,
+			"so": null,
+			"links": null
+		},
+		"sata": {
+			"langs": 47,
+			"views": 157110,
+			"so": null,
+			"links": null
+		},
+		"esata": {
+			"langs": 5,
+			"views": 20136,
+			"so": null,
+			"links": null
+		},
+		"m2": {
+			"langs": 28,
+			"views": 144702,
+			"so": null,
+			"links": null
+		},
+		"parallel-ata": {
+			"langs": 41,
+			"views": 59652,
+			"so": null,
+			"links": null
+		},
+		"scsi": {
+			"langs": 2,
+			"views": 16044,
+			"so": null,
+			"links": null
+		},
+		"molex": {
+			"langs": 16,
+			"views": 44292,
+			"so": null,
+			"links": null
+		},
+		"berg": {
+			"langs": 5,
+			"views": 10002,
+			"so": null,
+			"links": null
+		},
+		"magsafe": {
+			"langs": 23,
+			"views": 70764,
+			"so": null,
+			"links": null
+		},
+		"barrel-connector": {
+			"langs": 4,
+			"views": 47502,
+			"so": null,
+			"links": null
+		},
+		"iec-60320": {
+			"langs": 16,
+			"views": 148686,
+			"so": null,
+			"links": null
+		},
+		"pop-port": {
+			"langs": 8,
+			"views": 3312,
+			"so": null,
+			"links": null
+		},
+		"xjack": {
+			"langs": 4,
+			"views": 2148,
+			"so": null,
+			"links": null
+		},
+		"mhl": {
+			"langs": 19,
+			"views": 18498,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,370 @@
+{
+	"set": "markup-languages",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"html": {
+			"langs": 142,
+			"views": 715140,
+			"so": 1185019,
+			"links": null
+		},
+		"xml": {
+			"langs": 80,
+			"views": 205980,
+			"so": 214532,
+			"links": null
+		},
+		"markdown": {
+			"langs": 34,
+			"views": 504462,
+			"so": 9024,
+			"links": null
+		},
+		"latex": {
+			"langs": 69,
+			"views": 324396,
+			"so": 11520,
+			"links": null
+		},
+		"tex": {
+			"langs": 49,
+			"views": 127794,
+			"so": 890,
+			"links": null
+		},
+		"sgml": {
+			"langs": 41,
+			"views": 29184,
+			"so": 139,
+			"links": null
+		},
+		"xhtml": {
+			"langs": 58,
+			"views": 42036,
+			"so": 6717,
+			"links": null
+		},
+		"mathml": {
+			"langs": 32,
+			"views": 20244,
+			"so": 473,
+			"links": null
+		},
+		"kml": {
+			"langs": 27,
+			"views": 33756,
+			"so": 2647,
+			"links": null
+		},
+		"x3d": {
+			"langs": 23,
+			"views": 13554,
+			"so": 177,
+			"links": null
+		},
+		"asciidoc": {
+			"langs": 14,
+			"views": 17610,
+			"so": 513,
+			"links": null
+		},
+		"restructuredtext": {
+			"langs": 16,
+			"views": 40356,
+			"so": 1327,
+			"links": null
+		},
+		"textile": {
+			"langs": 9,
+			"views": 9846,
+			"so": 127,
+			"links": null
+		},
+		"docbook": {
+			"langs": 21,
+			"views": 9762,
+			"so": 352,
+			"links": null
+		},
+		"dita": {
+			"langs": 11,
+			"views": 17010,
+			"so": 344,
+			"links": null
+		},
+		"tei": {
+			"langs": 15,
+			"views": 10782,
+			"so": 156,
+			"links": null
+		},
+		"texinfo": {
+			"langs": 13,
+			"views": 8220,
+			"so": 32,
+			"links": null
+		},
+		"troff": {
+			"langs": 12,
+			"views": 18234,
+			"so": 42,
+			"links": null
+		},
+		"context": {
+			"langs": 11,
+			"views": 10206,
+			"so": null,
+			"links": null
+		},
+		"typst": {
+			"langs": 13,
+			"views": 40500,
+			"so": 115,
+			"links": null
+		},
+		"bbcode": {
+			"langs": 23,
+			"views": 40698,
+			"so": 611,
+			"links": null
+		},
+		"org-mode": {
+			"langs": 12,
+			"views": 29694,
+			"so": 2141,
+			"links": null
+		},
+		"creole": {
+			"langs": 5,
+			"views": 5724,
+			"so": null,
+			"links": null
+		},
+		"pod": {
+			"langs": 10,
+			"views": 3228,
+			"so": null,
+			"links": null
+		},
+		"voicexml": {
+			"langs": 15,
+			"views": 3960,
+			"so": 115,
+			"links": null
+		},
+		"smil-markup": {
+			"langs": 20,
+			"views": 9342,
+			"so": 230,
+			"links": null
+		},
+		"xaml": {
+			"langs": 26,
+			"views": 12618,
+			"so": 62964,
+			"links": null
+		},
+		"xul": {
+			"langs": 28,
+			"views": 13218,
+			"so": 1329,
+			"links": null
+		},
+		"wml": {
+			"langs": 28,
+			"views": 6768,
+			"so": 66,
+			"links": null
+		},
+		"hdml": {
+			"langs": 7,
+			"views": 4314,
+			"so": null,
+			"links": null
+		},
+		"cml": {
+			"langs": 10,
+			"views": 2994,
+			"so": null,
+			"links": null
+		},
+		"musicxml": {
+			"langs": 15,
+			"views": 14484,
+			"so": 66,
+			"links": null
+		},
+		"mei": {
+			"langs": 4,
+			"views": 2214,
+			"so": null,
+			"links": null
+		},
+		"abc-notation": {
+			"langs": 18,
+			"views": 21366,
+			"so": null,
+			"links": null
+		},
+		"sbml": {
+			"langs": 5,
+			"views": 2754,
+			"so": 41,
+			"links": null
+		},
+		"xbrl": {
+			"langs": 18,
+			"views": 16320,
+			"so": 240,
+			"links": null
+		},
+		"fpml": {
+			"langs": 2,
+			"views": 2178,
+			"so": 24,
+			"links": null
+		},
+		"inkml": {
+			"langs": 5,
+			"views": 1188,
+			"so": null,
+			"links": null
+		},
+		"fountain": {
+			"langs": 2,
+			"views": 2988,
+			"so": null,
+			"links": null
+		},
+		"scribe": {
+			"langs": 2,
+			"views": 4896,
+			"so": null,
+			"links": null
+		},
+		"ibm-gml": {
+			"langs": 12,
+			"views": 4386,
+			"so": null,
+			"links": null
+		},
+		"hytime": {
+			"langs": 4,
+			"views": 1212,
+			"so": null,
+			"links": null
+		},
+		"jats": {
+			"langs": 7,
+			"views": 3942,
+			"so": null,
+			"links": null
+		},
+		"ead": {
+			"langs": 8,
+			"views": 5334,
+			"so": null,
+			"links": null
+		},
+		"rss": {
+			"langs": 74,
+			"views": 373194,
+			"so": 7655,
+			"links": null
+		},
+		"atom": {
+			"langs": 31,
+			"views": 21876,
+			"so": 689,
+			"links": null
+		},
+		"ssml": {
+			"langs": 11,
+			"views": 8682,
+			"so": 166,
+			"links": null
+		},
+		"geography-markup-language": {
+			"langs": 19,
+			"views": 13320,
+			"so": 352,
+			"links": null
+		},
+		"setext": {
+			"langs": 2,
+			"views": 3576,
+			"so": null,
+			"links": null
+		},
+		"openmath": {
+			"langs": 6,
+			"views": 1878,
+			"so": null,
+			"links": null
+		},
+		"omdoc": {
+			"langs": 2,
+			"views": 1206,
+			"so": null,
+			"links": null
+		},
+		"xsl-fo": {
+			"langs": 20,
+			"views": 5922,
+			"so": null,
+			"links": null
+		},
+		"vhml": {
+			"langs": 1,
+			"views": 204,
+			"so": null,
+			"links": null
+		},
+		"rtml": {
+			"langs": 1,
+			"views": 402,
+			"so": null,
+			"links": null
+		},
+		"wikitext": {
+			"langs": 67,
+			"views": 64326,
+			"so": null,
+			"links": null
+		},
+		"opml": {
+			"langs": 20,
+			"views": 13878,
+			"so": null,
+			"links": null
+		},
+		"xforms": {
+			"langs": 16,
+			"views": 3954,
+			"so": null,
+			"links": null
+		},
+		"gemtext": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"yaml-language": {
+			"langs": 26,
+			"views": 351522,
+			"so": 15796,
+			"links": null
+		},
+		"svg": {
+			"langs": 68,
+			"views": 176592,
+			"so": null,
+			"links": null
+		}
+	}
+}

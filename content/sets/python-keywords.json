@@ -1,0 +1,677 @@
+{
+	"id": "python-keywords",
+	"title": "Python keywords",
+	"rule": "list",
+	"scope": "The 35 hard keywords and the 5 soft keywords (_, case, match, type, and lazy, added in Python 3.15) that the English Wikipedia articles on Python syntax and semantics and on Python itself give for Python 3 as of version 3.15, and no built-in function, built-in name or keyword of another language.",
+	"sources": [
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "python-false",
+			"label": "False",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Subclassed from 0 when added in Python 2.2.1, and a full keyword since Python 3; comparisons return it or True"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Logical_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-none",
+			"label": "None",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Python's stand-in for no value, which Boolean operators treat as false, like 0, empty strings and []"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Logical_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-true",
+			"label": "True",
+			"wikidata": null,
+			"aliases": [
+				"Ture"
+			],
+			"explain": {
+				"hard": "Behaves as 1, since it was subclassed from 1 in Python 2.2.1, and became a full keyword in Python 3"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Logical_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-and",
+			"label": "and",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Returns the last operand it evaluated, not True or False, so 4 and 5 gives 5; it stops early once the result is settled"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Logical_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-as",
+			"label": "as",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Gives an imported name an alias in import x as y; by convention NumPy is imported as np and PyArrow as pa"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Modules_and_import_statements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-assert",
+			"label": "assert",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Checks a condition while the program runs; starting the interpreter with -O stops it emitting any bytecode for asserts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Assertion_(software_development)",
+			"facts": {},
+			"lookup": {
+				"so": "assert"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-async",
+			"label": "async",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "One of two keywords added in Python 3.5 in 2015 for async/await, as PEP 492 specified; Yury Selivanov wrote and implemented it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Async/await",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-await",
+			"label": "await",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Suspends until a long-running asynchronous result is ready, so the program can run other code in the meantime"
+			},
+			"link": "https://en.wikipedia.org/wiki/Async/await",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"so": "async-await"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-break",
+			"label": "break",
+			"wikidata": null,
+			"aliases": [
+				"brake"
+			],
+			"explain": {
+				"hard": "Leaves a loop early, which also skips the loop's else clause"
+			},
+			"link": "https://en.wikipedia.org/wiki/Control_flow#Early_exit",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-class",
+			"label": "class",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Defines a class; classes are objects too, so each has a class of its own, a metaclass, and ordinary classes are instances of type"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_(programming_language)#Typing",
+			"facts": {},
+			"lookup": {
+				"so": "python-class"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-continue",
+			"label": "continue",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Skips to the next pass of a loop; across languages this is the most common name for that jump, beside skip, cycle and next"
+			},
+			"link": "https://en.wikipedia.org/wiki/Control_flow#Unstructured",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-def",
+			"label": "def",
+			"wikidata": null,
+			"aliases": [
+				"deff"
+			],
+			"explain": {
+				"hard": "Creates a function by giving its name and then its parameters, laid out the way a call to it will look"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_(programming_language)#Function_syntax",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-del",
+			"label": "del",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Removes a name's reference to an object and lowers its reference count, but does not itself call the object's __del__() method"
+			},
+			"link": "https://en.wikipedia.org/wiki/Destructor_(computer_programming)#Python",
+			"facts": {},
+			"lookup": {
+				"so": "del"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-elif",
+			"label": "elif",
+			"wikidata": null,
+			"aliases": [
+				"elfi",
+				"eliff"
+			],
+			"explain": {
+				"hard": "Chains a further condition; it exists because indentation, not braces, marks structure, so else if would indent deeper each time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Conditional_(computer_programming)#Chaining",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-else",
+			"label": "else",
+			"wikidata": null,
+			"aliases": [
+				"els"
+			],
+			"explain": {
+				"hard": "Runs when a condition fails, and also attaches to for and while loops, where it runs only if no break ended the loop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Control_flow#Early_exit",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-except",
+			"label": "except",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Catches an exception raised in a try block; it cannot be used inside a generator expression, a list comprehension or a lambda"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Exceptions",
+			"facts": {},
+			"lookup": {
+				"so": "try-except"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-finally",
+			"label": "finally",
+			"wikidata": null,
+			"aliases": [
+				"finnaly"
+			],
+			"explain": {
+				"hard": "Pairs with try; the with statement, which wraps a block in a context manager, replaces a common try/finally idiom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_(programming_language)#Statements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-for",
+			"label": "for",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Pulls items from an iterable one by one; with a generator, the loop ends when the generator signals by exception that it has no more"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Generators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-from",
+			"label": "from",
+			"wikidata": null,
+			"aliases": [
+				"fro"
+			],
+			"explain": {
+				"hard": "from __future__ import braces raises SyntaxError: not a chance, an Easter egg that answers requests for curly-brace blocks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Easter_eggs",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-global",
+			"label": "global",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Declares a name global so an assignment inside a function rebinds the outer variable instead of making a local one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Closures",
+			"facts": {},
+			"lookup": {
+				"so": "global"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-if",
+			"label": "if",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Starts a conditional block; the rigid split between statements and expressions gives it a twin, the conditional expression"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_(programming_language)#Expressions",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-import",
+			"label": "import",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Loads a module, reusing the copy cached in sys.modules if it was already imported; import this prints the Zen of Python"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Modules_and_import_statements",
+			"facts": {},
+			"lookup": {
+				"so": "python-import"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-in",
+			"label": "in",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A comparison operator spelled as a word and usable on all manner of values, with the negated form not in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Comparison_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-is",
+			"label": "is",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Listed among the comparison operators beside == and in, with the negated two-word form is not"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Comparison_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-lambda",
+			"label": "lambda",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Makes an anonymous function limited to a single expression, so its body cannot contain statements"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#First-class_functions",
+			"facts": {},
+			"lookup": {
+				"so": "lambda"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-nonlocal",
+			"label": "nonlocal",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Lets an inner function reassign a variable of an enclosing function; plain assignment would create a new local instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Closures",
+			"facts": {},
+			"lookup": {
+				"so": "python-nonlocal"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-not",
+			"label": "not",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Turns up in two comparison operators, not in and is not, the negated forms of in and is"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Comparison_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-or",
+			"label": "or",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Short-circuits, so a zero check placed before a division never reaches it; it returns the operand it stopped on, so 4 or 5 gives 4"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Logical_operators",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-pass",
+			"label": "pass",
+			"wikidata": null,
+			"aliases": [
+				"pas",
+				"pss"
+			],
+			"explain": {
+				"hard": "Does nothing when run; it is needed because a class body must be an indented block, even an empty one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Null_statement#Python",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-raise",
+			"label": "raise",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Throws an exception, which can also serve as control flow: the Mailman list software uses it to leave deeply nested logic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Exceptions",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-return",
+			"label": "return",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Ends a function and hands a value back to the caller; a generator uses yield in its place"
+			},
+			"link": "https://en.wikipedia.org/wiki/Return_statement#Overview",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-try",
+			"label": "try",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Opens a block whose errors can be caught; Python style prefers trying first and handling failure, the EAFP motto"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Exceptions",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-while",
+			"label": "while",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Repeats a block while its condition holds, testing before each pass, and like for it can take an else clause"
+			},
+			"link": "https://en.wikipedia.org/wiki/Control_flow#Condition-controlled",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-with",
+			"label": "with",
+			"wikidata": null,
+			"aliases": [
+				"wiht"
+			],
+			"explain": {
+				"hard": "Wraps a block in a context manager so a resource is released even if an exception occurs, calling __enter__ and __exit__"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#With_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-yield",
+			"label": "yield",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Used in place of return to make a generator, whose frame is frozen at the yield and resumed on the next request"
+			},
+			"link": "https://en.wikipedia.org/wiki/Generator_(computer_programming)#Python",
+			"facts": {},
+			"lookup": {
+				"so": "yield"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "python-underscore",
+			"label": "_ (underscore)",
+			"wikidata": null,
+			"aliases": [
+				"single underscore",
+				"wildcard"
+			],
+			"explain": {
+				"hard": "Written as case _, it matches anything and so plays the part that default plays in C's switch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Switch_statement#Python",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-case",
+			"label": "case",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Labels one branch under match; unlike in an if, the or keyword cannot separate cases, and as a soft keyword it can still name a variable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Switch_statement#Python",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-match",
+			"label": "match",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Opens the switch-style statement, with no fall-through between branches; as a soft keyword it is still a valid variable name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Switch_statement#Python",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-lazy",
+			"label": "lazy",
+			"wikidata": null,
+			"aliases": [
+				"lazy import",
+				"lazy imports"
+			],
+			"explain": {
+				"hard": "Python 3.15 added it as a soft keyword for lazy imports; being soft, it stays an ordinary name outside that syntax"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_(programming_language)#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python-type",
+			"label": "type",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Joined the keywords in Python 3.12; the same word is also the metaclass of ordinary classes, and stays usable as an identifier"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Keywords",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

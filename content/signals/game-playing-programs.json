@@ -1,0 +1,292 @@
+{
+	"set": "game-playing-programs",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"deep-blue": {
+			"langs": 57,
+			"views": 141744,
+			"so": null,
+			"links": null
+		},
+		"deep-thought": {
+			"langs": 14,
+			"views": 8544,
+			"so": null,
+			"links": null
+		},
+		"chiptest": {
+			"langs": 6,
+			"views": 2094,
+			"so": null,
+			"links": null
+		},
+		"hitech": {
+			"langs": 4,
+			"views": 1302,
+			"so": null,
+			"links": null
+		},
+		"belle": {
+			"langs": 8,
+			"views": 5388,
+			"so": null,
+			"links": null
+		},
+		"hydra-chess": {
+			"langs": 8,
+			"views": 2046,
+			"so": null,
+			"links": null
+		},
+		"cray-blitz": {
+			"langs": 9,
+			"views": 2316,
+			"so": null,
+			"links": null
+		},
+		"stockfish": {
+			"langs": 30,
+			"views": 234042,
+			"so": null,
+			"links": null
+		},
+		"alphazero": {
+			"langs": 25,
+			"views": 72162,
+			"so": null,
+			"links": null
+		},
+		"komodo": {
+			"langs": 8,
+			"views": 10362,
+			"so": null,
+			"links": null
+		},
+		"houdini": {
+			"langs": 9,
+			"views": 5526,
+			"so": null,
+			"links": null
+		},
+		"fritz": {
+			"langs": 18,
+			"views": 10074,
+			"so": null,
+			"links": null
+		},
+		"shredder": {
+			"langs": 13,
+			"views": 2100,
+			"so": null,
+			"links": null
+		},
+		"crafty": {
+			"langs": 13,
+			"views": 2982,
+			"so": null,
+			"links": null
+		},
+		"gnu-chess": {
+			"langs": 19,
+			"views": 7272,
+			"so": null,
+			"links": null
+		},
+		"junior": {
+			"langs": 11,
+			"views": 2430,
+			"so": null,
+			"links": null
+		},
+		"mac-hack": {
+			"langs": 4,
+			"views": 4710,
+			"so": null,
+			"links": null
+		},
+		"turochamp": {
+			"langs": 10,
+			"views": 15672,
+			"so": null,
+			"links": null
+		},
+		"kaissa": {
+			"langs": 10,
+			"views": 3312,
+			"so": null,
+			"links": null
+		},
+		"chess-4-7": {
+			"langs": 4,
+			"views": 1620,
+			"so": null,
+			"links": null
+		},
+		"rebel": {
+			"langs": 4,
+			"views": 1002,
+			"so": null,
+			"links": null
+		},
+		"zappa": {
+			"langs": 7,
+			"views": 774,
+			"so": null,
+			"links": null
+		},
+		"mittens": {
+			"langs": 5,
+			"views": 15552,
+			"so": null,
+			"links": null
+		},
+		"alphago": {
+			"langs": 39,
+			"views": 112854,
+			"so": null,
+			"links": null
+		},
+		"alphago-zero": {
+			"langs": 14,
+			"views": 18744,
+			"so": null,
+			"links": null
+		},
+		"alphago-master": {
+			"langs": 6,
+			"views": 1662,
+			"so": null,
+			"links": null
+		},
+		"katago": {
+			"langs": 5,
+			"views": 10902,
+			"so": null,
+			"links": null
+		},
+		"leela-zero": {
+			"langs": 8,
+			"views": 3474,
+			"so": null,
+			"links": null
+		},
+		"zen": {
+			"langs": 2,
+			"views": 750,
+			"so": null,
+			"links": null
+		},
+		"crazy-stone": {
+			"langs": 4,
+			"views": 1140,
+			"so": null,
+			"links": null
+		},
+		"gnu-go": {
+			"langs": 12,
+			"views": 3666,
+			"so": null,
+			"links": null
+		},
+		"fine-art": {
+			"langs": 4,
+			"views": 1038,
+			"so": null,
+			"links": null
+		},
+		"darkforest": {
+			"langs": 2,
+			"views": 1596,
+			"so": null,
+			"links": null
+		},
+		"chinook": {
+			"langs": 11,
+			"views": 3912,
+			"so": null,
+			"links": null
+		},
+		"libratus": {
+			"langs": 5,
+			"views": 6624,
+			"so": null,
+			"links": null
+		},
+		"pluribus": {
+			"langs": 2,
+			"views": 18960,
+			"so": null,
+			"links": null
+		},
+		"cepheus": {
+			"langs": 2,
+			"views": 4278,
+			"so": null,
+			"links": null
+		},
+		"claudico": {
+			"langs": 1,
+			"views": 1398,
+			"so": null,
+			"links": null
+		},
+		"polaris": {
+			"langs": 2,
+			"views": 1194,
+			"so": null,
+			"links": null
+		},
+		"watson": {
+			"langs": 36,
+			"views": 67602,
+			"so": null,
+			"links": null
+		},
+		"alphastar": {
+			"langs": 3,
+			"views": 19800,
+			"so": null,
+			"links": null
+		},
+		"openai-five": {
+			"langs": 13,
+			"views": 33120,
+			"so": null,
+			"links": null
+		},
+		"rog-o-matic": {
+			"langs": 3,
+			"views": 1674,
+			"so": null,
+			"links": null
+		},
+		"td-gammon": {
+			"langs": 3,
+			"views": 5796,
+			"so": null,
+			"links": null
+		},
+		"elmo": {
+			"langs": 3,
+			"views": 2556,
+			"so": null,
+			"links": null
+		},
+		"yaneuraou": {
+			"langs": 2,
+			"views": 2322,
+			"so": null,
+			"links": null
+		},
+		"samuels-checkers": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,1102 @@
+{
+	"prompt": "s-online-marketplace",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "amazon",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.283194,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ebay",
+			"signals": {
+				"panel": 0.985915,
+				"views": 0.985915,
+				"langs": 0.985915,
+				"crowd": 0.985915
+			},
+			"composite": 0.985915,
+			"rank": 1,
+			"share": 0.138515,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "temu",
+			"signals": {
+				"panel": 0.943662,
+				"views": 0.957746,
+				"langs": 0.957746,
+				"crowd": 0.943662
+			},
+			"composite": 0.951745,
+			"rank": 2,
+			"share": 0.08648,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "alibaba",
+			"signals": {
+				"panel": 0.901408,
+				"views": 0.943662,
+				"langs": 0.971831,
+				"crowd": 0.922535
+			},
+			"composite": 0.941396,
+			"rank": 3,
+			"share": 0.06083,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "etsy",
+			"signals": {
+				"panel": 0.971831,
+				"views": 0.887324,
+				"langs": 0.802817,
+				"crowd": 0.971831
+			},
+			"composite": 0.938396,
+			"rank": 4,
+			"share": 0.045931,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "aliexpress",
+			"signals": {
+				"panel": 0.915493,
+				"views": 0.873239,
+				"langs": 0.943662,
+				"crowd": 0.957746
+			},
+			"composite": 0.932884,
+			"rank": 5,
+			"share": 0.036352,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "craigslist",
+			"signals": {
+				"panel": 0.929577,
+				"views": 0.915493,
+				"langs": 0.866197,
+				"crowd": 0.922535
+			},
+			"composite": 0.918432,
+			"rank": 6,
+			"share": 0.029753,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "shein",
+			"signals": {
+				"panel": 0.887324,
+				"views": 0.929577,
+				"langs": 0.929577,
+				"crowd": 0.894366
+			},
+			"composite": 0.91286,
+			"rank": 7,
+			"share": 0.02497,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rakuten",
+			"signals": {
+				"panel": 0.809859,
+				"views": 0.901408,
+				"langs": 0.915493,
+				"crowd": 0.816901
+			},
+			"composite": 0.869626,
+			"rank": 8,
+			"share": 0.02137,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "flipkart",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.971831,
+				"langs": 0.901408,
+				"crowd": 0.485915
+			},
+			"composite": 0.80594,
+			"rank": 9,
+			"share": 0.018576,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "wayfair",
+			"signals": {
+				"panel": 0.873239,
+				"views": 0.774648,
+				"langs": 0.485915,
+				"crowd": 0.816901
+			},
+			"composite": 0.800796,
+			"rank": 10,
+			"share": 0.016354,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jd-com",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.830986,
+				"langs": 0.830986,
+				"crowd": 0.816901
+			},
+			"composite": 0.794121,
+			"rank": 11,
+			"share": 0.014553,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wish-shopping",
+			"signals": {
+				"panel": 0.859155,
+				"views": 0.535211,
+				"langs": 0.683099,
+				"crowd": 0.816901
+			},
+			"composite": 0.78071,
+			"rank": 12,
+			"share": 0.013066,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "taobao",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.746479,
+				"langs": 0.887324,
+				"crowd": 0.485915
+			},
+			"composite": 0.744581,
+			"rank": 13,
+			"share": 0.011822,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "groupon",
+			"signals": {
+				"panel": 0.838028,
+				"views": 0.647887,
+				"langs": 0.830986,
+				"crowd": 0.485915
+			},
+			"composite": 0.743938,
+			"rank": 14,
+			"share": 0.010768,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "vinted",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.859155,
+				"langs": 0.739437,
+				"crowd": 0.485915
+			},
+			"composite": 0.735273,
+			"rank": 15,
+			"share": 0.009866,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zappos",
+			"signals": {
+				"panel": 0.809859,
+				"views": 0.633803,
+				"langs": 0.605634,
+				"crowd": 0.485915
+			},
+			"composite": 0.699051,
+			"rank": 16,
+			"share": 0.009086,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "facebook-marketplace",
+			"signals": {
+				"panel": 0.957746,
+				"views": 0,
+				"langs": 0.112676,
+				"crowd": 0.894366
+			},
+			"composite": 0.697551,
+			"rank": 17,
+			"share": 0.008406,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "shopee",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.816901,
+				"langs": 0.739437,
+				"crowd": 0.485915
+			},
+			"composite": 0.685303,
+			"rank": 18,
+			"share": 0.007808,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mercadolibre",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.478873,
+				"langs": 0.65493,
+				"crowd": 0.816901
+			},
+			"composite": 0.684017,
+			"rank": 19,
+			"share": 0.00728,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "chewy",
+			"signals": {
+				"panel": 0.838028,
+				"views": 0.71831,
+				"langs": 0.246479,
+				"crowd": 0.485915
+			},
+			"composite": 0.683497,
+			"rank": 20,
+			"share": 0.006811,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pinduoduo",
+			"signals": {
+				"panel": 0.408451,
+				"views": 0.84507,
+				"langs": 0.774648,
+				"crowd": 0.485915
+			},
+			"composite": 0.664605,
+			"rank": 21,
+			"share": 0.006391,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "olx",
+			"signals": {
+				"panel": 0.471831,
+				"views": 0.690141,
+				"langs": 0.830986,
+				"crowd": 0.485915
+			},
+			"composite": 0.659094,
+			"rank": 22,
+			"share": 0.006013,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mercari",
+			"signals": {
+				"panel": 0.774648,
+				"views": 0.591549,
+				"langs": 0.429577,
+				"crowd": 0.485915
+			},
+			"composite": 0.652051,
+			"rank": 23,
+			"share": 0.005673,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "depop",
+			"signals": {
+				"panel": 0.774648,
+				"views": 0.661972,
+				"langs": 0.246479,
+				"crowd": 0.485915
+			},
+			"composite": 0.640478,
+			"rank": 24,
+			"share": 0.005364,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "overstock",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.15493,
+				"langs": 0.429577,
+				"crowd": 0.816901
+			},
+			"composite": 0.638151,
+			"rank": 25,
+			"share": 0.005082,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "carvana",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.704225,
+				"langs": 0.485915,
+				"crowd": 0.485915
+			},
+			"composite": 0.634354,
+			"rank": 26,
+			"share": 0.004826,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zalando",
+			"signals": {
+				"panel": 0.471831,
+				"views": 0.605634,
+				"langs": 0.788732,
+				"crowd": 0.485915
+			},
+			"composite": 0.628414,
+			"rank": 27,
+			"share": 0.00459,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "poshmark",
+			"signals": {
+				"panel": 0.774648,
+				"views": 0.450704,
+				"langs": 0.176056,
+				"crowd": 0.485915
+			},
+			"composite": 0.599755,
+			"rank": 28,
+			"share": 0.004374,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "newegg",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.521127,
+				"langs": 0.429577,
+				"crowd": 0.485915
+			},
+			"composite": 0.595407,
+			"rank": 29,
+			"share": 0.004174,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "offerup",
+			"signals": {
+				"panel": 0.619718,
+				"views": 0.211268,
+				"langs": 0.112676,
+				"crowd": 0.816901
+			},
+			"composite": 0.590998,
+			"rank": 30,
+			"share": 0.00399,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tmall",
+			"signals": {
+				"panel": 0.507042,
+				"views": 0.28169,
+				"langs": 0.760563,
+				"crowd": 0.485915
+			},
+			"composite": 0.575811,
+			"rank": 31,
+			"share": 0.003819,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "stockx",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.507042,
+				"langs": 0.246479,
+				"crowd": 0.485915
+			},
+			"composite": 0.570974,
+			"rank": 32,
+			"share": 0.003661,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "asos",
+			"signals": {
+				"panel": 0.690141,
+				"views": 0.112676,
+				"langs": 0.65493,
+				"crowd": 0.485915
+			},
+			"composite": 0.560686,
+			"rank": 33,
+			"share": 0.003513,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lazada",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.577465,
+				"langs": 0.711268,
+				"crowd": 0.485915
+			},
+			"composite": 0.550306,
+			"rank": 34,
+			"share": 0.003375,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wildberries",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.802817,
+				"langs": 0.866197,
+				"crowd": 0.105634
+			},
+			"composite": 0.535915,
+			"rank": 35,
+			"share": 0.003246,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "coupang",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.788732,
+				"langs": 0.683099,
+				"crowd": 0.105634
+			},
+			"composite": 0.532823,
+			"rank": 36,
+			"share": 0.003126,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "trade-me",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.309859,
+				"langs": 0.112676,
+				"crowd": 0.816901
+			},
+			"composite": 0.528843,
+			"rank": 37,
+			"share": 0.003013,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ozon",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.676056,
+				"langs": 0.711268,
+				"crowd": 0.485915
+			},
+			"composite": 0.520729,
+			"rank": 38,
+			"share": 0.002907,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "abebooks",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.549296,
+				"langs": 0.605634,
+				"crowd": 0.485915
+			},
+			"composite": 0.50147,
+			"rank": 39,
+			"share": 0.002807,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bol",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.225352,
+				"langs": 0.359155,
+				"crowd": 0.816901
+			},
+			"composite": 0.501408,
+			"rank": 40,
+			"share": 0.002712,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pets-com",
+			"signals": {
+				"panel": 0.471831,
+				"views": 0.732394,
+				"langs": 0.246479,
+				"crowd": 0.105634
+			},
+			"composite": 0.495346,
+			"rank": 41,
+			"share": 0.002623,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 8
+		},
+		{
+			"id": "myntra",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.760563,
+				"langs": 0.246479,
+				"crowd": 0.485915
+			},
+			"composite": 0.491794,
+			"rank": 42,
+			"share": 0.002539,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "kijiji",
+			"signals": {
+				"panel": 0.408451,
+				"views": 0.464789,
+				"langs": 0.528169,
+				"crowd": 0.485915
+			},
+			"composite": 0.48166,
+			"rank": 43,
+			"share": 0.00246,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "gumtree",
+			"signals": {
+				"panel": 0.471831,
+				"views": 0.408451,
+				"langs": 0.359155,
+				"crowd": 0.485915
+			},
+			"composite": 0.455266,
+			"rank": 44,
+			"share": 0.002384,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "woot",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.394366,
+				"langs": 0.528169,
+				"crowd": 0.105634
+			},
+			"composite": 0.449786,
+			"rank": 45,
+			"share": 0.002313,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "autotrader-com",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.323944,
+				"langs": 0.035211,
+				"crowd": 0.485915
+			},
+			"composite": 0.4485,
+			"rank": 46,
+			"share": 0.002245,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "dhgate",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.492958,
+				"langs": 0.359155,
+				"crowd": 0.485915
+			},
+			"composite": 0.429088,
+			"rank": 47,
+			"share": 0.002181,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "carscom",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.183099,
+				"langs": 0.035211,
+				"crowd": 0.485915
+			},
+			"composite": 0.427067,
+			"rank": 48,
+			"share": 0.002119,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "joom",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.352113,
+				"langs": 0.605634,
+				"crowd": 0.485915
+			},
+			"composite": 0.426883,
+			"rank": 49,
+			"share": 0.002061,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "thredup",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.070423,
+				"langs": 0.112676,
+				"crowd": 0.485915
+			},
+			"composite": 0.419351,
+			"rank": 50,
+			"share": 0.002005,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "redbubble",
+			"signals": {
+				"panel": 0.56338,
+				"views": 0.338028,
+				"langs": 0.302817,
+				"crowd": 0.105634
+			},
+			"composite": 0.413778,
+			"rank": 51,
+			"share": 0.001952,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "allegro",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.239437,
+				"langs": 0.605634,
+				"crowd": 0.485915
+			},
+			"composite": 0.409737,
+			"rank": 52,
+			"share": 0.001901,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gumroad",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.43662,
+				"langs": 0.246479,
+				"crowd": 0.485915
+			},
+			"composite": 0.404685,
+			"rank": 53,
+			"share": 0.001852,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "snapdeal",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.619718,
+				"langs": 0.56338,
+				"crowd": 0.105634
+			},
+			"composite": 0.397244,
+			"rank": 54,
+			"share": 0.001806,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "the-realreal",
+			"signals": {
+				"panel": 0.408451,
+				"views": 0.380282,
+				"langs": 0.035211,
+				"crowd": 0.485915
+			},
+			"composite": 0.396111,
+			"rank": 55,
+			"share": 0.001761,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "trendyol",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.56338,
+				"langs": 0.549296,
+				"crowd": 0.105634
+			},
+			"composite": 0.370055,
+			"rank": 56,
+			"share": 0.001718,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "tokopedia",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.422535,
+				"langs": 0.605634,
+				"crowd": 0.105634
+			},
+			"composite": 0.368157,
+			"rank": 57,
+			"share": 0.001677,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "thriftbooks",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.267606,
+				"langs": 0.035211,
+				"crowd": 0.485915
+			},
+			"composite": 0.353246,
+			"rank": 58,
+			"share": 0.001638,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "reverb",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.140845,
+				"langs": 0.176056,
+				"crowd": 0.485915
+			},
+			"composite": 0.351102,
+			"rank": 59,
+			"share": 0.0016,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "carousell",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.197183,
+				"langs": 0.359155,
+				"crowd": 0.485915
+			},
+			"composite": 0.337385,
+			"rank": 60,
+			"share": 0.001564,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "bookshop-org",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.084507,
+				"langs": 0.035211,
+				"crowd": 0.485915
+			},
+			"composite": 0.325383,
+			"rank": 61,
+			"share": 0.001529,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "jumia",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.366197,
+				"langs": 0.485915,
+				"crowd": 0.105634
+			},
+			"composite": 0.309094,
+			"rank": 62,
+			"share": 0.001495,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cdiscount",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.028169,
+				"langs": 0.302817,
+				"crowd": 0.485915
+			},
+			"composite": 0.304807,
+			"rank": 63,
+			"share": 0.001463,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "half-com",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.042254,
+				"langs": 0.176056,
+				"crowd": 0.485915
+			},
+			"composite": 0.291519,
+			"rank": 64,
+			"share": 0.001432,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "jet-com",
+			"signals": {
+				"panel": 0.408451,
+				"views": 0.295775,
+				"langs": 0.035211,
+				"crowd": 0.105634
+			},
+			"composite": 0.29057,
+			"rank": 65,
+			"share": 0.001402,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "zazzle",
+			"signals": {
+				"panel": 0.408451,
+				"views": 0.098592,
+				"langs": 0.176056,
+				"crowd": 0.105634
+			},
+			"composite": 0.27771,
+			"rank": 66,
+			"share": 0.001373,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wallapop",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.056338,
+				"langs": 0.485915,
+				"crowd": 0.105634
+			},
+			"composite": 0.261941,
+			"rank": 67,
+			"share": 0.001345,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "boo-com",
+			"signals": {
+				"panel": 0,
+				"views": 0.253521,
+				"langs": 0.429577,
+				"crowd": 0.105634
+			},
+			"composite": 0.239039,
+			"rank": 68,
+			"share": 0.001318,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "catawiki",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.169014,
+				"langs": 0.359155,
+				"crowd": 0.105634
+			},
+			"composite": 0.225628,
+			"rank": 69,
+			"share": 0.001292,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "leboncoin",
+			"signals": {
+				"panel": 0.119718,
+				"views": 0.126761,
+				"langs": 0.359155,
+				"crowd": 0.105634
+			},
+			"composite": 0.219198,
+			"rank": 70,
+			"share": 0.001266,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cafepress",
+			"signals": {
+				"panel": 0.302817,
+				"views": 0.014085,
+				"langs": 0.112676,
+				"crowd": 0.105634
+			},
+			"composite": 0.199724,
+			"rank": 71,
+			"share": 0.001242,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

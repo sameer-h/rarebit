@@ -1,0 +1,287 @@
+{
+	"id": "s-peripheral",
+	"round": "standard",
+	"track": "gadgets",
+	"text": "Name a device you plug into or pair with a computer",
+	"scope": "A kind of device that sits outside a computer's case and connects to it by a cable, a port or a wireless link, counted when English Wikipedia's articles on peripherals, input devices and output devices name it as an example, or its own article describes it as a computer peripheral or an accessory that connects to a computer; not a brand or model, a part fitted inside the case, a computer or phone in its own right, a cable or a connection standard, and not a bare sensor.",
+	"set": "peripherals",
+	"only": null,
+	"help": "Plugs into or pairs with a computer. A part inside its case does not count.",
+	"affixes": [
+		"computer",
+		"pc",
+		"wireless",
+		"bluetooth",
+		"peripheral",
+		"device",
+		"gaming"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"webcam": [
+			"Camera",
+			"Computer camera",
+			"USB webcam"
+		],
+		"monitor": [
+			"Screen",
+			"Display",
+			"Computer screen",
+			"Monitors",
+			"LCD"
+		],
+		"mouse": [
+			"Wireless mouse",
+			"Mice",
+			"USB mouse"
+		],
+		"vr-headset": [
+			"VR"
+		],
+		"keyboard": [
+			"USB keyboard"
+		],
+		"printer": [
+			"USB printer"
+		],
+		"speakers": [
+			"USB speakers"
+		],
+		"external-hard-drive": [
+			"USB hard drive",
+			"USB external drive"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "internal-drive",
+			"forms": [
+				"hard drive",
+				"hard disk",
+				"hdd",
+				"ssd",
+				"solid state drive",
+				"optical drive",
+				"cd drive",
+				"dvd drive",
+				"disc drive",
+				"disk drive",
+				"floppy drive"
+			],
+			"reason": "Usually fitted inside the computer's case, so it counts as a part of the machine rather than something you plug in or pair",
+			"duringPlay": true
+		},
+		{
+			"id": "internal-part",
+			"forms": [
+				"cpu",
+				"processor",
+				"ram",
+				"motherboard",
+				"graphics card",
+				"gpu",
+				"video card",
+				"sound card",
+				"network card",
+				"power supply",
+				"cooling fan"
+			],
+			"reason": "Fits inside the computer's case and is part of the machine itself, not a separate device that you connect",
+			"duringPlay": true
+		},
+		{
+			"id": "phone",
+			"forms": [
+				"phone",
+				"smartphone",
+				"mobile phone",
+				"cell phone",
+				"iphone",
+				"tablet",
+				"ipad",
+				"smartwatch"
+			],
+			"reason": "A small computer in its own right; it can connect to a computer, but it is not an add-on made to be used with one",
+			"duringPlay": true
+		},
+		{
+			"id": "console",
+			"forms": [
+				"game console",
+				"console",
+				"xbox",
+				"playstation",
+				"nintendo switch"
+			],
+			"reason": "A computer built for games; it can pair with a PC, but it is a machine in its own right, not an add-on",
+			"duringPlay": true
+		},
+		{
+			"id": "laptop",
+			"forms": [
+				"laptop",
+				"notebook",
+				"desktop",
+				"macbook"
+			],
+			"reason": "A whole computer, so it is the thing being plugged into rather than something you plug in",
+			"duringPlay": true
+		},
+		{
+			"id": "connection",
+			"forms": [
+				"usb port",
+				"hdmi",
+				"wifi",
+				"wi-fi",
+				"ethernet",
+				"thunderbolt",
+				"port"
+			],
+			"reason": "A standard or a socket for connecting things; it names the link between devices, not a device that does a job",
+			"duringPlay": true
+		},
+		{
+			"id": "cable",
+			"forms": [
+				"cable",
+				"usb cable",
+				"hdmi cable",
+				"ethernet cable",
+				"power cable",
+				"charger"
+			],
+			"reason": "Carries power or signals between devices, but does nothing with the information itself",
+			"duringPlay": true
+		},
+		{
+			"id": "mouse-pad",
+			"forms": [
+				"mouse pad",
+				"mousepad",
+				"mouse mat",
+				"wrist rest"
+			],
+			"reason": "A mat for the mouse to slide on; it has no electronics and does not connect to the computer",
+			"duringPlay": true
+		},
+		{
+			"id": "brand-or-model",
+			"forms": [
+				"airpods",
+				"airpods pro",
+				"earpods",
+				"beats",
+				"wacom",
+				"wacom tablet",
+				"wd passport",
+				"seagate drive",
+				"yubikey",
+				"blue yeti",
+				"yeti mic",
+				"playstation controller",
+				"oculus",
+				"meta quest",
+				"quest 2",
+				"stream deck",
+				"elgato stream deck",
+				"logitech",
+				"logitech mouse",
+				"razer",
+				"apple pencil",
+				"gopro"
+			],
+			"reason": "A brand or a single model; the question asks for a kind of device, not who makes it",
+			"duringPlay": true
+		},
+		{
+			"id": "power-or-light",
+			"forms": [
+				"phone charger",
+				"power bank",
+				"battery",
+				"ups",
+				"surge protector",
+				"extension cord",
+				"power strip",
+				"ring light",
+				"usb light"
+			],
+			"reason": "Gives power or light but does not exchange anything with the computer, so it is not a device you plug in to use with one",
+			"duringPlay": true
+		},
+		{
+			"id": "adapter-or-network",
+			"forms": [
+				"dongle",
+				"usb dongle",
+				"wifi adapter",
+				"usb wifi adapter",
+				"ethernet adapter",
+				"network switch",
+				"nas",
+				"security key"
+			],
+			"reason": "A small adapter or key, or a box that shares files or links on a network; it extends a connection rather than doing a job for you",
+			"duringPlay": true
+		},
+		{
+			"id": "own-computer",
+			"forms": [
+				"steam deck",
+				"apple watch",
+				"fitbit",
+				"kindle",
+				"apple tv",
+				"chromecast",
+				"fire stick",
+				"smart tv",
+				"android phone",
+				"drone",
+				"tv",
+				"television"
+			],
+			"reason": "A gadget that works by itself, with its own chips, software or tuner, rather than an add-on made for a computer",
+			"duringPlay": true
+		},
+		{
+			"id": "camera-alone",
+			"forms": [
+				"action cam",
+				"dash cam"
+			],
+			"reason": "A recorder that films to its own storage and works without a computer",
+			"duringPlay": true
+		},
+		{
+			"id": "not-hardware",
+			"forms": [
+				"vpn",
+				"software",
+				"the cloud",
+				"the internet",
+				"raid"
+			],
+			"reason": "Software, a service, a network or a way of arranging drives; not a physical device you plug in",
+			"duringPlay": true
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"thermal-printer",
+		"racing-wheel",
+		"midi-controller"
+	],
+	"picks": [],
+	"overrides": [],
+	"status": "ready",
+	"revision": 1,
+	"flags": []
+}

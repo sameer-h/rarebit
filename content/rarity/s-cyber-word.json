@@ -1,0 +1,728 @@
+{
+	"prompt": "s-cyber-word",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "cybersecurity",
+			"signals": {
+				"panel": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.294628,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cyberpunk",
+			"signals": {
+				"panel": 0.978723,
+				"views": 1,
+				"langs": 0.97619,
+				"crowd": 0.978723
+			},
+			"composite": 0.988036,
+			"rank": 1,
+			"share": 0.144107,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cyberbullying",
+			"signals": {
+				"panel": 0.914894,
+				"views": 0.880952,
+				"langs": 0.952381,
+				"crowd": 0.925532
+			},
+			"composite": 0.927481,
+			"rank": 2,
+			"share": 0.089972,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cybertruck",
+			"signals": {
+				"panel": 0.957447,
+				"views": 0.97619,
+				"langs": 0.857143,
+				"crowd": 0.702128
+			},
+			"composite": 0.907088,
+			"rank": 3,
+			"share": 0.063286,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cybercrime",
+			"signals": {
+				"panel": 0.893617,
+				"views": 0.904762,
+				"langs": 0.928571,
+				"crowd": 0.851064
+			},
+			"composite": 0.902284,
+			"rank": 4,
+			"share": 0.047785,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cybernetics",
+			"signals": {
+				"panel": 0.851064,
+				"views": 0.952381,
+				"langs": 1,
+				"crowd": 0.702128
+			},
+			"composite": 0.902097,
+			"rank": 5,
+			"share": 0.03782,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cyberspace",
+			"signals": {
+				"panel": 0.93617,
+				"views": 0.666667,
+				"langs": 0.880952,
+				"crowd": 0.957447
+			},
+			"composite": 0.898705,
+			"rank": 6,
+			"share": 0.030954,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cyberattack",
+			"signals": {
+				"panel": 0.87234,
+				"views": 0.761905,
+				"langs": 0.833333,
+				"crowd": 0.851064
+			},
+			"composite": 0.846901,
+			"rank": 7,
+			"share": 0.025979,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cyberwarfare",
+			"signals": {
+				"panel": 0.819149,
+				"views": 0.714286,
+				"langs": 0.904762,
+				"crowd": 0.851064
+			},
+			"composite": 0.845126,
+			"rank": 8,
+			"share": 0.022233,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cybercafe",
+			"signals": {
+				"panel": 0.712766,
+				"crowd": 0.925532
+			},
+			"composite": 0.840426,
+			"rank": 9,
+			"share": 0.019326,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cyberman",
+			"signals": {
+				"panel": 0.765957,
+				"views": 0.738095,
+				"langs": 0.678571,
+				"crowd": 0.851064
+			},
+			"composite": 0.792152,
+			"rank": 10,
+			"share": 0.017015,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cybersex",
+			"signals": {
+				"panel": 0.819149,
+				"views": 0.857143,
+				"langs": 0.809524,
+				"crowd": 0.5
+			},
+			"composite": 0.776878,
+			"rank": 11,
+			"share": 0.01514,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cyber-shot",
+			"signals": {
+				"panel": 0.712766,
+				"views": 0.571429,
+				"langs": 0.642857,
+				"crowd": 0.851064
+			},
+			"composite": 0.749491,
+			"rank": 12,
+			"share": 0.013594,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cyberstalking",
+			"signals": {
+				"panel": 0.787234,
+				"views": 0.595238,
+				"langs": 0.72619,
+				"crowd": 0.606383
+			},
+			"composite": 0.717561,
+			"rank": 13,
+			"share": 0.012299,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cyberchase",
+			"signals": {
+				"panel": 0.617021,
+				"views": 0.928571,
+				"langs": 0.619048,
+				"crowd": 0.361702
+			},
+			"composite": 0.711519,
+			"rank": 14,
+			"share": 0.011203,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cyberterrorism",
+			"signals": {
+				"panel": 0.680851,
+				"views": 0.5,
+				"langs": 0.785714,
+				"crowd": 0.606383
+			},
+			"composite": 0.683957,
+			"rank": 15,
+			"share": 0.010264,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cybersquatting",
+			"signals": {
+				"panel": 0.659574,
+				"views": 0.619048,
+				"langs": 0.761905,
+				"crowd": 0.5
+			},
+			"composite": 0.667424,
+			"rank": 16,
+			"share": 0.009453,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cyberlink",
+			"signals": {
+				"panel": 0.617021,
+				"views": 0.285714,
+				"langs": 0.52381,
+				"crowd": 0.776596
+			},
+			"composite": 0.63227,
+			"rank": 17,
+			"share": 0.008745,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cyberdyne",
+			"signals": {
+				"panel": 0.744681,
+				"views": 0.428571,
+				"langs": 0.035714,
+				"crowd": 0.776596
+			},
+			"composite": 0.625671,
+			"rank": 18,
+			"share": 0.008124,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cyberark",
+			"signals": {
+				"panel": 0.329787,
+				"views": 0.809524,
+				"langs": 0.130952,
+				"crowd": 0.606383
+			},
+			"composite": 0.573014,
+			"rank": 19,
+			"share": 0.007574,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cybergoth",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.642857,
+				"langs": 0.5,
+				"crowd": 0.361702
+			},
+			"composite": 0.539342,
+			"rank": 20,
+			"share": 0.007086,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberdeck",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.690476,
+				"langs": 0.083333,
+				"crowd": 0.5
+			},
+			"composite": 0.535404,
+			"rank": 21,
+			"share": 0.006649,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cyberagent",
+			"signals": {
+				"panel": 0.329787,
+				"views": 0.785714,
+				"langs": 0.380952,
+				"crowd": 0.138298
+			},
+			"composite": 0.507207,
+			"rank": 22,
+			"share": 0.006256,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cyberlaw",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.5
+			},
+			"composite": 0.5,
+			"rank": 23,
+			"share": 0.005902,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberconnect2",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.833333,
+				"langs": 0.547619,
+				"crowd": 0.138298
+			},
+			"composite": 0.494635,
+			"rank": 24,
+			"share": 0.00558,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cyberball",
+			"signals": {
+				"panel": 0.276596,
+				"views": 0.309524,
+				"langs": 0.321429,
+				"crowd": 0.702128
+			},
+			"composite": 0.49243,
+			"rank": 25,
+			"share": 0.005288,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberjaya",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.547619,
+				"langs": 0.678571,
+				"crowd": 0.5
+			},
+			"composite": 0.48672,
+			"rank": 26,
+			"share": 0.00502,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberchondria",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.333333,
+				"langs": 0.583333,
+				"crowd": 0.361702
+			},
+			"composite": 0.484528,
+			"rank": 27,
+			"share": 0.004776,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberduck",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.404762,
+				"langs": 0.440476,
+				"crowd": 0.361702
+			},
+			"composite": 0.453006,
+			"rank": 28,
+			"share": 0.00455,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberflashing",
+			"signals": {
+				"panel": 0.617021,
+				"views": 0.47619,
+				"langs": 0.083333,
+				"crowd": 0.138298
+			},
+			"composite": 0.443201,
+			"rank": 29,
+			"share": 0.004343,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cyberfeminism",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.52381,
+				"langs": 0.72619,
+				"crowd": 0.138298
+			},
+			"composite": 0.437129,
+			"rank": 30,
+			"share": 0.004151,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cybertext",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.238095,
+				"langs": 0.190476,
+				"crowd": 0.702128
+			},
+			"composite": 0.424175,
+			"rank": 31,
+			"share": 0.003973,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cyberdog",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.095238,
+				"langs": 0.380952,
+				"crowd": 0.5
+			},
+			"composite": 0.423913,
+			"rank": 32,
+			"share": 0.003808,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cyberware",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.452381,
+				"langs": 0.035714,
+				"crowd": 0.361702
+			},
+			"composite": 0.410977,
+			"rank": 33,
+			"share": 0.003655,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cyberpsychology",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.261905,
+				"langs": 0.583333,
+				"crowd": 0.138298
+			},
+			"composite": 0.404371,
+			"rank": 34,
+			"share": 0.003511,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cybernoid",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.047619,
+				"langs": 0.261905,
+				"crowd": 0.702128
+			},
+			"composite": 0.403885,
+			"rank": 35,
+			"share": 0.003377,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cyberport",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.214286,
+				"langs": 0.261905,
+				"crowd": 0.606383
+			},
+			"composite": 0.38304,
+			"rank": 36,
+			"share": 0.003252,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cyberweapon",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.166667,
+				"langs": 0.440476,
+				"crowd": 0.138298
+			},
+			"composite": 0.375979,
+			"rank": 37,
+			"share": 0.003134,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cyberethics",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.071429,
+				"langs": 0.47619,
+				"crowd": 0.361702
+			},
+			"composite": 0.370995,
+			"rank": 38,
+			"share": 0.003024,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cybereason",
+			"signals": {
+				"panel": 0.276596,
+				"views": 0.190476,
+				"langs": 0.190476,
+				"crowd": 0.361702
+			},
+			"composite": 0.29408,
+			"rank": 39,
+			"share": 0.00292,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cybergeddon",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0,
+				"langs": 0.261905,
+				"crowd": 0.138298
+			},
+			"composite": 0.265279,
+			"rank": 40,
+			"share": 0.002822,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cybermorph",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.357143,
+				"langs": 0.321429,
+				"crowd": 0.138298
+			},
+			"composite": 0.251777,
+			"rank": 41,
+			"share": 0.002729,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cyberdelic",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.380952,
+				"langs": 0.130952,
+				"crowd": 0.138298
+			},
+			"composite": 0.239355,
+			"rank": 42,
+			"share": 0.002642,
+			"auto": 7,
+			"flags": [
+				"pick?"
+			],
+			"level": 7
+		},
+		{
+			"id": "cyberlocker",
+			"signals": {
+				"panel": 0.276596,
+				"crowd": 0.138298
+			},
+			"composite": 0.235106,
+			"rank": 43,
+			"share": 0.002559,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cyberocracy",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.119048,
+				"langs": 0.380952,
+				"crowd": 0.138298
+			},
+			"composite": 0.229935,
+			"rank": 44,
+			"share": 0.002481,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cybersource",
+			"signals": {
+				"panel": 0.234043,
+				"views": 0.142857,
+				"langs": 0,
+				"crowd": 0.138298
+			},
+			"composite": 0.174191,
+			"rank": 45,
+			"share": 0.002406,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cyberinfrastructure",
+			"signals": {
+				"panel": 0.106383,
+				"views": 0.02381,
+				"langs": 0.190476,
+				"crowd": 0.138298
+			},
+			"composite": 0.135111,
+			"rank": 46,
+			"share": 0.002336,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cyberlibertarianism",
+			"signals": {
+				"panel": 0.106383,
+				"crowd": 0.138298
+			},
+			"composite": 0.125532,
+			"rank": 47,
+			"share": 0.002269,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

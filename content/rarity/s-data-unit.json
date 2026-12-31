@@ -1,0 +1,1054 @@
+{
+	"prompt": "s-data-unit",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "byte",
+			"signals": {
+				"panel": 0.986301,
+				"views": 1,
+				"langs": 0.986301
+			},
+			"composite": 0.993231,
+			"rank": 0,
+			"share": 0.282512,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "gigabyte",
+			"signals": {
+				"panel": 1,
+				"views": 0.972603,
+				"langs": 0.945205
+			},
+			"composite": 0.985334,
+			"rank": 1,
+			"share": 0.138181,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "bit",
+			"signals": {
+				"panel": 0.945205,
+				"views": 0.986301,
+				"langs": 1
+			},
+			"composite": 0.97913,
+			"rank": 2,
+			"share": 0.086272,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "megabyte",
+			"signals": {
+				"panel": 0.972603,
+				"views": 0.958904,
+				"langs": 0.972603
+			},
+			"composite": 0.969782,
+			"rank": 3,
+			"share": 0.060683,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "kilobyte",
+			"signals": {
+				"panel": 0.931507,
+				"views": 0.945205,
+				"langs": 0.958904
+			},
+			"composite": 0.947059,
+			"rank": 4,
+			"share": 0.04582,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "terabyte",
+			"signals": {
+				"panel": 0.958904,
+				"views": 0.835616,
+				"langs": 0.931507
+			},
+			"composite": 0.929009,
+			"rank": 5,
+			"share": 0.036265,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "petabyte",
+			"signals": {
+				"panel": 0.917808,
+				"views": 0.821918,
+				"langs": 0.917808
+			},
+			"composite": 0.898066,
+			"rank": 6,
+			"share": 0.029681,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nibble",
+			"signals": {
+				"panel": 0.863014,
+				"views": 0.917808,
+				"langs": 0.856164
+			},
+			"composite": 0.889605,
+			"rank": 7,
+			"share": 0.02491,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "word",
+			"signals": {
+				"panel": 0.808219,
+				"views": 0.931507,
+				"langs": 0.890411
+			},
+			"composite": 0.884126,
+			"rank": 8,
+			"share": 0.021318,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "exabyte",
+			"signals": {
+				"panel": 0.863014,
+				"views": 0.808219,
+				"langs": 0.90411
+			},
+			"composite": 0.87083,
+			"rank": 9,
+			"share": 0.018531,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "megabit",
+			"signals": {
+				"panel": 0.90411,
+				"views": 0.726027,
+				"langs": 0.808219
+			},
+			"composite": 0.851652,
+			"rank": 10,
+			"share": 0.016315,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "yottabyte",
+			"signals": {
+				"panel": 0.835616,
+				"views": 0.739726,
+				"langs": 0.876712
+			},
+			"composite": 0.834972,
+			"rank": 11,
+			"share": 0.014517,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zettabyte",
+			"signals": {
+				"panel": 0.863014,
+				"views": 0.712329,
+				"langs": 0.856164
+			},
+			"composite": 0.830862,
+			"rank": 12,
+			"share": 0.013035,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "kibibyte",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.890411,
+				"langs": 0.835616
+			},
+			"composite": 0.820467,
+			"rank": 13,
+			"share": 0.011794,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "octet",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.90411,
+				"langs": 0.773973
+			},
+			"composite": 0.817244,
+			"rank": 14,
+			"share": 0.010742,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gigabit",
+			"signals": {
+				"panel": 0.890411,
+				"views": 0.657534,
+				"langs": 0.712329
+			},
+			"composite": 0.813135,
+			"rank": 15,
+			"share": 0.009842,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mebibyte",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.876712,
+				"langs": 0.821918
+			},
+			"composite": 0.811281,
+			"rank": 16,
+			"share": 0.009064,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "kilobit",
+			"signals": {
+				"panel": 0.821918,
+				"views": 0.69863,
+				"langs": 0.773973
+			},
+			"composite": 0.788638,
+			"rank": 17,
+			"share": 0.008385,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gibibyte",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.794521,
+				"langs": 0.773973
+			},
+			"composite": 0.761805,
+			"rank": 18,
+			"share": 0.00779,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "terabit",
+			"signals": {
+				"panel": 0.787671,
+				"views": 0.575342,
+				"langs": 0.643836
+			},
+			"composite": 0.720266,
+			"rank": 19,
+			"share": 0.007263,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nat",
+			"signals": {
+				"panel": 0.479452,
+				"views": 0.863014,
+				"langs": 0.643836
+			},
+			"composite": 0.700564,
+			"rank": 20,
+			"share": 0.006794,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "shannon",
+			"signals": {
+				"panel": 0.547945,
+				"views": 0.849315,
+				"langs": 0.541096
+			},
+			"composite": 0.699275,
+			"rank": 21,
+			"share": 0.006375,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "tebibyte",
+			"signals": {
+				"panel": 0.547945,
+				"views": 0.753425,
+				"langs": 0.773973
+			},
+			"composite": 0.695286,
+			"rank": 22,
+			"share": 0.005999,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "petabit",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.60274,
+				"langs": 0.582192
+			},
+			"composite": 0.664021,
+			"rank": 23,
+			"share": 0.005659,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hartley",
+			"signals": {
+				"panel": 0.479452,
+				"views": 0.780822,
+				"langs": 0.479452
+			},
+			"composite": 0.63191,
+			"rank": 24,
+			"share": 0.005351,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "quettabyte",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.493151,
+				"langs": 0.452055
+			},
+			"composite": 0.620024,
+			"rank": 25,
+			"share": 0.00507,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pebibyte",
+			"signals": {
+				"panel": 0.479452,
+				"views": 0.616438,
+				"langs": 0.712329
+			},
+			"composite": 0.615874,
+			"rank": 26,
+			"share": 0.004814,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ronnabyte",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.465753,
+				"langs": 0.438356
+			},
+			"composite": 0.612127,
+			"rank": 27,
+			"share": 0.004579,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tryte",
+			"signals": {
+				"panel": 0.609589,
+				"views": 0.630137,
+				"langs": 0.40411
+			},
+			"composite": 0.58614,
+			"rank": 28,
+			"share": 0.004363,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "exbibyte",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.767123,
+				"langs": 0.739726
+			},
+			"composite": 0.582111,
+			"rank": 29,
+			"share": 0.004164,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "yottabit",
+			"signals": {
+				"panel": 0.547945,
+				"views": 0.479452,
+				"langs": 0.643836
+			},
+			"composite": 0.578405,
+			"rank": 30,
+			"share": 0.00398,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zettabit",
+			"signals": {
+				"panel": 0.609589,
+				"views": 0.438356,
+				"langs": 0.582192
+			},
+			"composite": 0.569823,
+			"rank": 31,
+			"share": 0.00381,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "trit",
+			"signals": {
+				"panel": 0.609589,
+				"views": 0.547945,
+				"langs": 0.424658
+			},
+			"composite": 0.566438,
+			"rank": 32,
+			"share": 0.003652,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "exabit",
+			"signals": {
+				"panel": 0.609589,
+				"views": 0.452055,
+				"langs": 0.541096
+			},
+			"composite": 0.565874,
+			"rank": 33,
+			"share": 0.003504,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "brontobyte",
+			"signals": {
+				"panel": 0.787671,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.555278,
+			"rank": 34,
+			"share": 0.003367,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dword",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.184932,
+				"langs": 0.369863
+			},
+			"composite": 0.54303,
+			"rank": 35,
+			"share": 0.003239,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "qword",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.184932,
+				"langs": 0.369863
+			},
+			"composite": 0.54303,
+			"rank": 36,
+			"share": 0.003118,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hellabyte",
+			"signals": {
+				"panel": 0.705479,
+				"views": 0.184932,
+				"langs": 0.308219
+			},
+			"composite": 0.532877,
+			"rank": 37,
+			"share": 0.003006,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zebibyte",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.589041,
+				"langs": 0.712329
+			},
+			"composite": 0.524496,
+			"rank": 38,
+			"share": 0.0029,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "yobibyte",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.643836,
+				"langs": 0.684932
+			},
+			"composite": 0.523046,
+			"rank": 39,
+			"share": 0.0028,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kibibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.561644,
+				"langs": 0.643836
+			},
+			"composite": 0.487027,
+			"rank": 40,
+			"share": 0.002706,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hextet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.684932,
+				"langs": 0.40411
+			},
+			"composite": 0.485254,
+			"rank": 41,
+			"share": 0.002617,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 8
+		},
+		{
+			"id": "mebibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.520548,
+				"langs": 0.643836
+			},
+			"composite": 0.478566,
+			"rank": 42,
+			"share": 0.002533,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "syllable",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.671233,
+				"langs": 0.308219
+			},
+			"composite": 0.46253,
+			"rank": 43,
+			"share": 0.002454,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "tebibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.534247,
+				"langs": 0.582192
+			},
+			"composite": 0.45274,
+			"rank": 44,
+			"share": 0.002379,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gibibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.506849,
+				"langs": 0.582192
+			},
+			"composite": 0.447099,
+			"rank": 45,
+			"share": 0.002307,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "block",
+			"signals": {
+				"panel": 0.547945,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.404392,
+			"rank": 46,
+			"share": 0.00224,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "page",
+			"signals": {
+				"panel": 0.547945,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.404392,
+			"rank": 47,
+			"share": 0.002175,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pebibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.39726,
+				"langs": 0.520548
+			},
+			"composite": 0.39589,
+			"rank": 48,
+			"share": 0.002114,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "exbibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.39726,
+				"langs": 0.506849
+			},
+			"composite": 0.389525,
+			"rank": 49,
+			"share": 0.002056,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "yobibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.424658,
+				"langs": 0.479452
+			},
+			"composite": 0.382434,
+			"rank": 50,
+			"share": 0.002,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zebibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.39726,
+				"langs": 0.479452
+			},
+			"composite": 0.376793,
+			"rank": 51,
+			"share": 0.001947,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "dibit",
+			"signals": {
+				"panel": 0.479452,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.361281,
+			"rank": 52,
+			"share": 0.001896,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "tribit",
+			"signals": {
+				"panel": 0.479452,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.361281,
+			"rank": 53,
+			"share": 0.001848,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "robibyte",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.369863
+			},
+			"composite": 0.282151,
+			"rank": 54,
+			"share": 0.001801,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "decabit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.308219
+			},
+			"composite": 0.253505,
+			"rank": 55,
+			"share": 0.001757,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "quebibyte",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.308219
+			},
+			"composite": 0.253505,
+			"rank": 56,
+			"share": 0.001714,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "quettabit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.308219
+			},
+			"composite": 0.253505,
+			"rank": 57,
+			"share": 0.001673,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ronnabit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.308219
+			},
+			"composite": 0.253505,
+			"rank": 58,
+			"share": 0.001634,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "deciban",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 59,
+			"share": 0.001596,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "declet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 60,
+			"share": 0.00156,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "doublet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 61,
+			"share": 0.001525,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "heptad",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 62,
+			"share": 0.001492,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hexlet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 63,
+			"share": 0.001459,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "nonet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 64,
+			"share": 0.001428,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "octlet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 65,
+			"share": 0.001398,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "paragraph",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 66,
+			"share": 0.001369,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "parcel",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 67,
+			"share": 0.001342,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pentad",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 68,
+			"share": 0.001315,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "quadlet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 69,
+			"share": 0.001289,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "quebibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 70,
+			"share": 0.001263,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "robibit",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 71,
+			"share": 0.001239,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sextet",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 72,
+			"share": 0.001216,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "slab",
+			"signals": {
+				"panel": 0.219178,
+				"views": 0.184932,
+				"langs": 0.130137
+			},
+			"composite": 0.197462,
+			"rank": 73,
+			"share": 0.001193,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		}
+	]
+}

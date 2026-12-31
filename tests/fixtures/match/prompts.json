@@ -1,0 +1,1035 @@
+{
+	"languages": {
+		"text": "Name a programming language",
+		"match": {
+			"id": "languages",
+			"affixes": ["programming", "language", "lang"],
+			"blocked": ["schema"],
+			"invalid": [
+				{
+					"id": "html",
+					"forms": ["HTML", "HTML5"],
+					"reason": "HTML is a markup language, not a programming language."
+				},
+				{
+					"id": "css",
+					"forms": ["CSS"],
+					"reason": "CSS describes how a page looks. It is a style sheet language."
+				},
+				{
+					"id": "json",
+					"forms": ["JSON"],
+					"reason": "JSON is a data format, not a programming language."
+				},
+				{
+					"id": "xml",
+					"forms": ["XML"],
+					"reason": "XML is a markup language for data, not a programming language."
+				},
+				{
+					"id": "markdown",
+					"forms": ["Markdown"],
+					"reason": "Markdown is a way to format text, not a programming language."
+				}
+			],
+			"answers": [
+				{
+					"id": "c",
+					"label": "C",
+					"bits": 2
+				},
+				{
+					"id": "cpp",
+					"label": "C++",
+					"bits": 2,
+					"aliases": ["cpp", "C plus plus"]
+				},
+				{
+					"id": "csharp",
+					"label": "C#",
+					"bits": 3,
+					"aliases": ["C sharp"]
+				},
+				{
+					"id": "java",
+					"label": "Java",
+					"bits": 1
+				},
+				{
+					"id": "javascript",
+					"label": "JavaScript",
+					"bits": 1,
+					"aliases": ["JS", "ECMAScript"]
+				},
+				{
+					"id": "python",
+					"label": "Python",
+					"bits": 1
+				},
+				{
+					"id": "go",
+					"label": "Go",
+					"bits": 3,
+					"aliases": ["Golang"]
+				},
+				{
+					"id": "clojure",
+					"label": "Clojure",
+					"bits": 6
+				},
+				{
+					"id": "scheme",
+					"label": "Scheme",
+					"bits": 6
+				},
+				{
+					"id": "rust",
+					"label": "Rust",
+					"bits": 3
+				},
+				{
+					"id": "ruby",
+					"label": "Ruby",
+					"bits": 3
+				},
+				{
+					"id": "perl",
+					"label": "Perl",
+					"bits": 5
+				},
+				{
+					"id": "php",
+					"label": "PHP",
+					"bits": 3
+				},
+				{
+					"id": "swift",
+					"label": "Swift",
+					"bits": 4
+				},
+				{
+					"id": "kotlin",
+					"label": "Kotlin",
+					"bits": 4
+				},
+				{
+					"id": "haskell",
+					"label": "Haskell",
+					"bits": 5
+				},
+				{
+					"id": "lisp",
+					"label": "Lisp",
+					"bits": 5
+				},
+				{
+					"id": "fortran",
+					"label": "Fortran",
+					"bits": 5
+				},
+				{
+					"id": "cobol",
+					"label": "COBOL",
+					"bits": 5
+				},
+				{
+					"id": "pascal",
+					"label": "Pascal",
+					"bits": 6
+				},
+				{
+					"id": "objective-c",
+					"label": "Objective-C",
+					"bits": 5,
+					"aliases": ["ObjC"]
+				},
+				{
+					"id": "typescript",
+					"label": "TypeScript",
+					"bits": 2,
+					"aliases": ["TS"]
+				},
+				{
+					"id": "lua",
+					"label": "Lua",
+					"bits": 6
+				},
+				{
+					"id": "erlang",
+					"label": "Erlang",
+					"bits": 7
+				},
+				{
+					"id": "apl",
+					"label": "APL",
+					"bits": 8
+				}
+			]
+		}
+	},
+	"unix": {
+		"text": "Name a Unix command",
+		"match": {
+			"id": "unix",
+			"affixes": ["command"],
+			"answers": [
+				{
+					"id": "ls",
+					"label": "ls",
+					"bits": 1
+				},
+				{
+					"id": "ps",
+					"label": "ps",
+					"bits": 3
+				},
+				{
+					"id": "grep",
+					"label": "grep",
+					"bits": 2
+				},
+				{
+					"id": "egrep",
+					"label": "egrep",
+					"bits": 7
+				},
+				{
+					"id": "fgrep",
+					"label": "fgrep",
+					"bits": 7
+				},
+				{
+					"id": "chmod",
+					"label": "chmod",
+					"bits": 3
+				},
+				{
+					"id": "chown",
+					"label": "chown",
+					"bits": 4
+				},
+				{
+					"id": "cat",
+					"label": "cat",
+					"bits": 2
+				},
+				{
+					"id": "cd",
+					"label": "cd",
+					"bits": 1
+				},
+				{
+					"id": "cp",
+					"label": "cp",
+					"bits": 2
+				},
+				{
+					"id": "mv",
+					"label": "mv",
+					"bits": 2
+				},
+				{
+					"id": "rm",
+					"label": "rm",
+					"bits": 2
+				},
+				{
+					"id": "less",
+					"label": "less",
+					"bits": 4
+				},
+				{
+					"id": "more",
+					"label": "more",
+					"bits": 5
+				},
+				{
+					"id": "head",
+					"label": "head",
+					"bits": 4
+				},
+				{
+					"id": "tail",
+					"label": "tail",
+					"bits": 4
+				},
+				{
+					"id": "sed",
+					"label": "sed",
+					"bits": 4
+				},
+				{
+					"id": "awk",
+					"label": "awk",
+					"bits": 5
+				},
+				{
+					"id": "find",
+					"label": "find",
+					"bits": 3
+				},
+				{
+					"id": "sort",
+					"label": "sort",
+					"bits": 5
+				},
+				{
+					"id": "kill",
+					"label": "kill",
+					"bits": 3
+				},
+				{
+					"id": "top",
+					"label": "top",
+					"bits": 3
+				},
+				{
+					"id": "man",
+					"label": "man",
+					"bits": 3
+				},
+				{
+					"id": "pwd",
+					"label": "pwd",
+					"bits": 2
+				},
+				{
+					"id": "echo",
+					"label": "echo",
+					"bits": 2
+				},
+				{
+					"id": "touch",
+					"label": "touch",
+					"bits": 3
+				},
+				{
+					"id": "mkdir",
+					"label": "mkdir",
+					"bits": 2
+				},
+				{
+					"id": "rmdir",
+					"label": "rmdir",
+					"bits": 4
+				},
+				{
+					"id": "diff",
+					"label": "diff",
+					"bits": 4
+				},
+				{
+					"id": "tar",
+					"label": "tar",
+					"bits": 4
+				},
+				{
+					"id": "ssh",
+					"label": "ssh",
+					"bits": 3
+				},
+				{
+					"id": "curl",
+					"label": "curl",
+					"bits": 4
+				},
+				{
+					"id": "tee",
+					"label": "tee",
+					"bits": 8
+				}
+			]
+		}
+	},
+	"lists-files": {
+		"text": "Name a Unix command that lists files",
+		"match": {
+			"id": "lists-files",
+			"affixes": ["command"],
+			"blocked": ["ps"],
+			"answers": [
+				{
+					"id": "ls",
+					"label": "ls",
+					"bits": 1
+				},
+				{
+					"id": "dir",
+					"label": "dir",
+					"bits": 5
+				},
+				{
+					"id": "find",
+					"label": "find",
+					"bits": 3
+				},
+				{
+					"id": "tree",
+					"label": "tree",
+					"bits": 6
+				},
+				{
+					"id": "stat",
+					"label": "stat",
+					"bits": 7
+				}
+			]
+		}
+	},
+	"sorting": {
+		"text": "Name a sorting algorithm",
+		"match": {
+			"id": "sorting",
+			"affixes": ["sort", "algorithm"],
+			"answers": [
+				{
+					"id": "quicksort",
+					"label": "Quicksort",
+					"bits": 1
+				},
+				{
+					"id": "merge-sort",
+					"label": "Merge sort",
+					"bits": 1
+				},
+				{
+					"id": "heapsort",
+					"label": "Heapsort",
+					"bits": 3
+				},
+				{
+					"id": "timsort",
+					"label": "Timsort",
+					"bits": 5
+				},
+				{
+					"id": "bubble-sort",
+					"label": "Bubble sort",
+					"bits": 1
+				},
+				{
+					"id": "insertion-sort",
+					"label": "Insertion sort",
+					"bits": 2
+				},
+				{
+					"id": "selection-sort",
+					"label": "Selection sort",
+					"bits": 3
+				},
+				{
+					"id": "bogosort",
+					"label": "Bogosort",
+					"bits": 2,
+					"aliases": ["Stupid sort"]
+				},
+				{
+					"id": "shellsort",
+					"label": "Shellsort",
+					"bits": 5
+				},
+				{
+					"id": "radix-sort",
+					"label": "Radix sort",
+					"bits": 4
+				},
+				{
+					"id": "counting-sort",
+					"label": "Counting sort",
+					"bits": 5
+				},
+				{
+					"id": "bucket-sort",
+					"label": "Bucket sort",
+					"bits": 5
+				},
+				{
+					"id": "introsort",
+					"label": "Introsort",
+					"bits": 7
+				},
+				{
+					"id": "cocktail-shaker-sort",
+					"label": "Cocktail shaker sort",
+					"bits": 7
+				},
+				{
+					"id": "comb-sort",
+					"label": "Comb sort",
+					"bits": 7
+				},
+				{
+					"id": "gnome-sort",
+					"label": "Gnome sort",
+					"bits": 7
+				},
+				{
+					"id": "pancake-sort",
+					"label": "Pancake sort",
+					"bits": 7
+				},
+				{
+					"id": "sleep-sort",
+					"label": "Sleep sort",
+					"bits": 8
+				}
+			]
+		}
+	},
+	"graph": {
+		"text": "Name a graph algorithm",
+		"match": {
+			"id": "graph",
+			"affixes": ["algorithm", "search"],
+			"answers": [
+				{
+					"id": "dijkstra",
+					"label": "Dijkstra's algorithm",
+					"bits": 1
+				},
+				{
+					"id": "a-star",
+					"label": "A*",
+					"bits": 2,
+					"aliases": ["A* search"]
+				},
+				{
+					"id": "bellman-ford",
+					"label": "Bellman–Ford algorithm",
+					"bits": 4
+				},
+				{
+					"id": "bfs",
+					"label": "Breadth-first search",
+					"bits": 1,
+					"aliases": ["BFS"]
+				},
+				{
+					"id": "dfs",
+					"label": "Depth-first search",
+					"bits": 1,
+					"aliases": ["DFS"]
+				},
+				{
+					"id": "kahn",
+					"label": "Kahn's algorithm",
+					"bits": 7
+				},
+				{
+					"id": "kruskal",
+					"label": "Kruskal's algorithm",
+					"bits": 3
+				},
+				{
+					"id": "prim",
+					"label": "Prim's algorithm",
+					"bits": 3
+				},
+				{
+					"id": "floyd-warshall",
+					"label": "Floyd–Warshall algorithm",
+					"bits": 4
+				},
+				{
+					"id": "tarjan",
+					"label": "Tarjan's algorithm",
+					"bits": 6
+				},
+				{
+					"id": "johnson",
+					"label": "Johnson's algorithm",
+					"bits": 7
+				},
+				{
+					"id": "topological-sort",
+					"label": "Topological sort",
+					"bits": 3,
+					"aliases": ["toposort"]
+				},
+				{
+					"id": "boruvka",
+					"label": "Borůvka's algorithm",
+					"bits": 8
+				},
+				{
+					"id": "ford-fulkerson",
+					"label": "Ford–Fulkerson algorithm",
+					"bits": 5
+				},
+				{
+					"id": "edmonds-karp",
+					"label": "Edmonds–Karp algorithm",
+					"bits": 6
+				}
+			]
+		}
+	},
+	"http": {
+		"text": "Name an HTTP status code",
+		"match": {
+			"id": "http",
+			"typos": false,
+			"affixes": ["error", "status", "code", "http"],
+			"answers": [
+				{
+					"id": "200",
+					"label": "200 OK",
+					"bits": 1,
+					"aliases": ["200", "OK"]
+				},
+				{
+					"id": "201",
+					"label": "201 Created",
+					"bits": 4,
+					"aliases": ["201", "Created"]
+				},
+				{
+					"id": "204",
+					"label": "204 No Content",
+					"bits": 5,
+					"aliases": ["204", "No Content"]
+				},
+				{
+					"id": "301",
+					"label": "301 Moved Permanently",
+					"bits": 3,
+					"aliases": ["301", "Moved Permanently"]
+				},
+				{
+					"id": "302",
+					"label": "302 Found",
+					"bits": 4,
+					"aliases": ["302", "Found"]
+				},
+				{
+					"id": "304",
+					"label": "304 Not Modified",
+					"bits": 5,
+					"aliases": ["304", "Not Modified"]
+				},
+				{
+					"id": "400",
+					"label": "400 Bad Request",
+					"bits": 3,
+					"aliases": ["400", "Bad Request"]
+				},
+				{
+					"id": "401",
+					"label": "401 Unauthorized",
+					"bits": 3,
+					"aliases": ["401", "Unauthorized"]
+				},
+				{
+					"id": "403",
+					"label": "403 Forbidden",
+					"bits": 2,
+					"aliases": ["403", "Forbidden"]
+				},
+				{
+					"id": "404",
+					"label": "404 Not Found",
+					"bits": 1,
+					"aliases": ["404", "Not Found"]
+				},
+				{
+					"id": "405",
+					"label": "405 Method Not Allowed",
+					"bits": 5,
+					"aliases": ["405", "Method Not Allowed"]
+				},
+				{
+					"id": "408",
+					"label": "408 Request Timeout",
+					"bits": 6,
+					"aliases": ["408", "Request Timeout"]
+				},
+				{
+					"id": "409",
+					"label": "409 Conflict",
+					"bits": 6,
+					"aliases": ["409", "Conflict"]
+				},
+				{
+					"id": "410",
+					"label": "410 Gone",
+					"bits": 6,
+					"aliases": ["410", "Gone"]
+				},
+				{
+					"id": "418",
+					"label": "418 I'm a teapot",
+					"bits": 8,
+					"aliases": ["418", "I'm a teapot", "teapot"]
+				},
+				{
+					"id": "429",
+					"label": "429 Too Many Requests",
+					"bits": 5,
+					"aliases": ["429", "Too Many Requests"]
+				},
+				{
+					"id": "500",
+					"label": "500 Internal Server Error",
+					"bits": 1,
+					"aliases": ["500", "Internal Server Error"]
+				},
+				{
+					"id": "502",
+					"label": "502 Bad Gateway",
+					"bits": 3,
+					"aliases": ["502", "Bad Gateway"]
+				},
+				{
+					"id": "503",
+					"label": "503 Service Unavailable",
+					"bits": 3,
+					"aliases": ["503", "Service Unavailable"]
+				},
+				{
+					"id": "504",
+					"label": "504 Gateway Timeout",
+					"bits": 4,
+					"aliases": ["504", "Gateway Timeout"]
+				}
+			]
+		}
+	},
+	"hashes": {
+		"text": "Name a cryptographic hash function",
+		"match": {
+			"id": "hashes",
+			"affixes": ["hash"],
+			"answers": [
+				{
+					"id": "md5",
+					"label": "MD5",
+					"bits": 1
+				},
+				{
+					"id": "md4",
+					"label": "MD4",
+					"bits": 6
+				},
+				{
+					"id": "sha-1",
+					"label": "SHA-1",
+					"bits": 1
+				},
+				{
+					"id": "sha-224",
+					"label": "SHA-224",
+					"bits": 6
+				},
+				{
+					"id": "sha-256",
+					"label": "SHA-256",
+					"bits": 1
+				},
+				{
+					"id": "sha-384",
+					"label": "SHA-384",
+					"bits": 5
+				},
+				{
+					"id": "sha-512",
+					"label": "SHA-512",
+					"bits": 3
+				},
+				{
+					"id": "sha-3",
+					"label": "SHA-3",
+					"bits": 3,
+					"aliases": ["Keccak"]
+				},
+				{
+					"id": "blake2",
+					"label": "BLAKE2",
+					"bits": 5
+				},
+				{
+					"id": "blake3",
+					"label": "BLAKE3",
+					"bits": 5
+				},
+				{
+					"id": "bcrypt",
+					"label": "bcrypt",
+					"bits": 3
+				},
+				{
+					"id": "scrypt",
+					"label": "scrypt",
+					"bits": 5
+				},
+				{
+					"id": "argon2",
+					"label": "Argon2",
+					"bits": 5
+				},
+				{
+					"id": "whirlpool",
+					"label": "Whirlpool",
+					"bits": 7
+				},
+				{
+					"id": "ripemd-160",
+					"label": "RIPEMD-160",
+					"bits": 6,
+					"aliases": ["RIPEMD"]
+				},
+				{
+					"id": "tiger",
+					"label": "Tiger",
+					"bits": 8
+				}
+			]
+		}
+	},
+	"git": {
+		"text": "Name a git subcommand",
+		"match": {
+			"id": "git",
+			"affixes": ["git"],
+			"answers": [
+				{
+					"id": "add",
+					"label": "add",
+					"bits": 1
+				},
+				{
+					"id": "commit",
+					"label": "commit",
+					"bits": 1
+				},
+				{
+					"id": "push",
+					"label": "push",
+					"bits": 1
+				},
+				{
+					"id": "pull",
+					"label": "pull",
+					"bits": 1
+				},
+				{
+					"id": "fetch",
+					"label": "fetch",
+					"bits": 3
+				},
+				{
+					"id": "merge",
+					"label": "merge",
+					"bits": 2
+				},
+				{
+					"id": "rebase",
+					"label": "rebase",
+					"bits": 3
+				},
+				{
+					"id": "stash",
+					"label": "stash",
+					"bits": 4
+				},
+				{
+					"id": "stage",
+					"label": "stage",
+					"bits": 7
+				},
+				{
+					"id": "status",
+					"label": "status",
+					"bits": 2
+				},
+				{
+					"id": "log",
+					"label": "log",
+					"bits": 2
+				},
+				{
+					"id": "diff",
+					"label": "diff",
+					"bits": 3
+				},
+				{
+					"id": "branch",
+					"label": "branch",
+					"bits": 2
+				},
+				{
+					"id": "checkout",
+					"label": "checkout",
+					"bits": 2
+				},
+				{
+					"id": "switch",
+					"label": "switch",
+					"bits": 5
+				},
+				{
+					"id": "restore",
+					"label": "restore",
+					"bits": 5
+				},
+				{
+					"id": "reset",
+					"label": "reset",
+					"bits": 3
+				},
+				{
+					"id": "revert",
+					"label": "revert",
+					"bits": 4
+				},
+				{
+					"id": "tag",
+					"label": "tag",
+					"bits": 4
+				},
+				{
+					"id": "clone",
+					"label": "clone",
+					"bits": 2
+				},
+				{
+					"id": "init",
+					"label": "init",
+					"bits": 2
+				},
+				{
+					"id": "bisect",
+					"label": "bisect",
+					"bits": 6
+				},
+				{
+					"id": "blame",
+					"label": "blame",
+					"bits": 5
+				},
+				{
+					"id": "cherry-pick",
+					"label": "cherry-pick",
+					"bits": 5
+				},
+				{
+					"id": "reflog",
+					"label": "reflog",
+					"bits": 7
+				},
+				{
+					"id": "worktree",
+					"label": "worktree",
+					"bits": 8
+				}
+			]
+		}
+	},
+	"structures": {
+		"text": "Name a data structure",
+		"match": {
+			"id": "structures",
+			"answers": [
+				{
+					"id": "stack",
+					"label": "Stack",
+					"bits": 1,
+					"aliases": ["LIFO"]
+				},
+				{
+					"id": "queue",
+					"label": "Queue",
+					"bits": 1,
+					"aliases": ["FIFO"]
+				},
+				{
+					"id": "trie",
+					"label": "Trie",
+					"bits": 5,
+					"aliases": ["Prefix tree"]
+				},
+				{
+					"id": "tree",
+					"label": "Tree",
+					"bits": 1
+				},
+				{
+					"id": "binary-tree",
+					"label": "Binary tree",
+					"bits": 2
+				},
+				{
+					"id": "bst",
+					"label": "Binary search tree",
+					"bits": 2,
+					"aliases": ["BST"]
+				},
+				{
+					"id": "b-tree",
+					"label": "B-tree",
+					"bits": 5
+				},
+				{
+					"id": "b-plus-tree",
+					"label": "B+ tree",
+					"bits": 7
+				},
+				{
+					"id": "linked-list",
+					"label": "Linked list",
+					"bits": 1
+				},
+				{
+					"id": "skip-list",
+					"label": "Skip list",
+					"bits": 7
+				},
+				{
+					"id": "hash-table",
+					"label": "Hash table",
+					"bits": 1,
+					"aliases": ["Hash map"]
+				},
+				{
+					"id": "heap",
+					"label": "Heap",
+					"bits": 3
+				},
+				{
+					"id": "graph",
+					"label": "Graph",
+					"bits": 2
+				},
+				{
+					"id": "array",
+					"label": "Array",
+					"bits": 1
+				},
+				{
+					"id": "deque",
+					"label": "Deque",
+					"bits": 5
+				},
+				{
+					"id": "bloom-filter",
+					"label": "Bloom filter",
+					"bits": 6
+				},
+				{
+					"id": "red-black-tree",
+					"label": "Red–black tree",
+					"bits": 5
+				},
+				{
+					"id": "avl-tree",
+					"label": "AVL tree",
+					"bits": 5
+				},
+				{
+					"id": "rope",
+					"label": "Rope",
+					"bits": 8
+				}
+			]
+		}
+	}
+}

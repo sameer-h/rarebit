@@ -1,0 +1,1652 @@
+{
+	"prompt": "h-linux-distro",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "ubuntu",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.206406,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "debian",
+			"signals": {
+				"panel": 0.990099,
+				"views": 0.990099,
+				"langs": 0.990099,
+				"so": 0.980198,
+				"crowd": 0.980198
+			},
+			"composite": 0.987167,
+			"rank": 1,
+			"share": 0.111816,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "arch-linux",
+			"signals": {
+				"panel": 0.980198,
+				"views": 0.960396,
+				"langs": 0.960396,
+				"so": 0.930693,
+				"crowd": 0.990099
+			},
+			"composite": 0.973839,
+			"rank": 2,
+			"share": 0.074671,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "fedora",
+			"signals": {
+				"panel": 0.970297,
+				"views": 0.970297,
+				"langs": 0.980198,
+				"so": 0.960396,
+				"crowd": 0.970297
+			},
+			"composite": 0.973267,
+			"rank": 3,
+			"share": 0.05523,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "linux-mint",
+			"signals": {
+				"panel": 0.960396,
+				"views": 0.980198,
+				"langs": 0.970297,
+				"so": 0.920792,
+				"crowd": 0.955446
+			},
+			"composite": 0.963138,
+			"rank": 4,
+			"share": 0.043411,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "centos",
+			"signals": {
+				"panel": 0.940594,
+				"views": 0.80198,
+				"langs": 0.831683,
+				"so": 0.990099,
+				"crowd": 0.940594
+			},
+			"composite": 0.936253,
+			"rank": 5,
+			"share": 0.035525,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "kali-linux",
+			"signals": {
+				"panel": 0.950495,
+				"views": 0.90099,
+				"langs": 0.891089,
+				"so": 0.861386,
+				"crowd": 0.955446
+			},
+			"composite": 0.928789,
+			"rank": 6,
+			"share": 0.02992,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "red-hat-enterprise-linux",
+			"signals": {
+				"panel": 0.930693,
+				"views": 0.920792,
+				"langs": 0.806931,
+				"so": 0.940594,
+				"crowd": 0.925743
+			},
+			"composite": 0.916736,
+			"rank": 7,
+			"share": 0.025747,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "opensuse",
+			"signals": {
+				"panel": 0.891089,
+				"views": 0.910891,
+				"langs": 0.876238,
+				"so": 0.90099,
+				"crowd": 0.925743
+			},
+			"composite": 0.908016,
+			"rank": 8,
+			"share": 0.02253,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "manjaro",
+			"signals": {
+				"panel": 0.920792,
+				"views": 0.752475,
+				"langs": 0.841584,
+				"so": 0.871287,
+				"crowd": 0.910891
+			},
+			"composite": 0.888271,
+			"rank": 9,
+			"share": 0.01998,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "slackware",
+			"signals": {
+				"panel": 0.871287,
+				"views": 0.861386,
+				"langs": 0.920792,
+				"so": 0.851485,
+				"crowd": 0.861386
+			},
+			"composite": 0.887738,
+			"rank": 10,
+			"share": 0.017914,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "raspberry-pi-os",
+			"signals": {
+				"panel": 0.881188,
+				"views": 0.811881,
+				"langs": 0.544554,
+				"so": 0.970297,
+				"crowd": 0.841584
+			},
+			"composite": 0.862605,
+			"rank": 11,
+			"share": 0.016208,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gentoo",
+			"signals": {
+				"panel": 0.90099,
+				"views": 0.871287,
+				"langs": 0.935644,
+				"so": 0.410891,
+				"crowd": 0.90099
+			},
+			"composite": 0.847677,
+			"rank": 12,
+			"share": 0.014779,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "alpine-linux",
+			"signals": {
+				"panel": 0.846535,
+				"views": 0.821782,
+				"langs": 0.450495,
+				"so": 0.950495,
+				"crowd": 0.881188
+			},
+			"composite": 0.842003,
+			"rank": 13,
+			"share": 0.013564,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nixos",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.930693,
+				"langs": 0.346535,
+				"so": 0.891089,
+				"crowd": 0.881188
+			},
+			"composite": 0.814471,
+			"rank": 14,
+			"share": 0.012521,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "elementary-os",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.60396,
+				"langs": 0.821782,
+				"so": 0.841584,
+				"crowd": 0.841584
+			},
+			"composite": 0.812262,
+			"rank": 15,
+			"share": 0.011616,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "chromeos",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.950495,
+				"langs": 0.935644,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.803884,
+			"rank": 16,
+			"share": 0.010824,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "kubuntu",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.663366,
+				"langs": 0.950495,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.782692,
+			"rank": 17,
+			"share": 0.010126,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "steamos",
+			"signals": {
+				"panel": 0.846535,
+				"views": 0.940594,
+				"langs": 0.707921,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.777856,
+			"rank": 18,
+			"share": 0.009506,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "tails",
+			"signals": {
+				"panel": 0.846535,
+				"views": 0.881188,
+				"langs": 0.643564,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.764166,
+			"rank": 19,
+			"share": 0.008952,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "zorin-os",
+			"signals": {
+				"panel": 0.752475,
+				"views": 0.891089,
+				"langs": 0.742574,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.763538,
+			"rank": 20,
+			"share": 0.008455,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pop-os",
+			"signals": {
+				"panel": 0.910891,
+				"views": 0.831683,
+				"langs": 0.39604,
+				"so": 0.410891,
+				"crowd": 0.881188
+			},
+			"composite": 0.763081,
+			"rank": 21,
+			"share": 0.008006,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lubuntu",
+			"signals": {
+				"panel": 0.752475,
+				"views": 0.70297,
+				"langs": 0.876238,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.744288,
+			"rank": 22,
+			"share": 0.007599,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "knoppix",
+			"signals": {
+				"panel": 0.752475,
+				"views": 0.49505,
+				"langs": 0.910891,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.742555,
+			"rank": 23,
+			"share": 0.007228,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "xubuntu",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.544554,
+				"langs": 0.856436,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.732216,
+			"rank": 24,
+			"share": 0.006889,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "openwrt",
+			"signals": {
+				"panel": 0.707921,
+				"views": 0.841584,
+				"langs": 0.594059,
+				"so": 0.910891,
+				"crowd": 0.30198
+			},
+			"composite": 0.726028,
+			"rank": 25,
+			"share": 0.006579,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "red-hat-linux",
+			"signals": {
+				"panel": 0.846535,
+				"views": 0.732673,
+				"langs": 0.856436,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.69503,
+			"rank": 26,
+			"share": 0.006293,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "puppy",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.623762,
+				"langs": 0.787129,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.678637,
+			"rank": 27,
+			"share": 0.006029,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "deepin",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.514851,
+				"langs": 0.806931,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.678446,
+			"rank": 28,
+			"share": 0.005784,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "void-linux",
+			"signals": {
+				"panel": 0.584158,
+				"views": 0.742574,
+				"langs": 0.450495,
+				"so": 0.410891,
+				"crowd": 0.841584
+			},
+			"composite": 0.674448,
+			"rank": 29,
+			"share": 0.005557,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rocky-linux",
+			"signals": {
+				"panel": 0.752475,
+				"views": 0.792079,
+				"langs": 0.292079,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.665194,
+			"rank": 30,
+			"share": 0.005346,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mandriva-linux",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.534653,
+				"langs": 0.90099,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.660149,
+			"rank": 31,
+			"share": 0.00515,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "almalinux",
+			"signals": {
+				"panel": 0.707921,
+				"views": 0.722772,
+				"langs": 0.227723,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.641051,
+			"rank": 32,
+			"share": 0.004966,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "qubes-os",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.762376,
+				"langs": 0.292079,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.640784,
+			"rank": 33,
+			"share": 0.004793,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "suse-linux-enterprise",
+			"signals": {
+				"panel": 0.707921,
+				"views": 0.613861,
+				"langs": 0.168317,
+				"so": 0.881188,
+				"crowd": 0.30198
+			},
+			"composite": 0.637414,
+			"rank": 34,
+			"share": 0.004632,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "endeavouros",
+			"signals": {
+				"panel": 0.584158,
+				"views": 0.683168,
+				"langs": 0.39604,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.637186,
+			"rank": 35,
+			"share": 0.00448,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "chromiumos",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.584158,
+				"langs": 0.579208,
+				"so": 0.831683,
+				"crowd": 0.30198
+			},
+			"composite": 0.63056,
+			"rank": 36,
+			"share": 0.004337,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "parrot-os",
+			"signals": {
+				"panel": 0.752475,
+				"views": 0.019802,
+				"langs": 0.450495,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.622658,
+			"rank": 37,
+			"share": 0.004202,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "oracle-linux",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.693069,
+				"langs": 0.450495,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.610701,
+			"rank": 38,
+			"share": 0.004075,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "red-star-os",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.851485,
+				"langs": 0.727723,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.598115,
+			"rank": 39,
+			"share": 0.003954,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "damn-small-linux",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.455446,
+				"langs": 0.772277,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.59781,
+			"rank": 40,
+			"share": 0.00384,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mx-linux",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.633663,
+				"langs": 0.39604,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.594117,
+			"rank": 41,
+			"share": 0.003732,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tiny-core-linux",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.594059,
+				"langs": 0.5,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.578789,
+			"rank": 42,
+			"share": 0.003629,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "solus",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.435644,
+				"langs": 0.579208,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.576657,
+			"rank": 43,
+			"share": 0.003532,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "antix",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.653465,
+				"langs": 0.39604,
+				"so": 0.410891,
+				"crowd": 0.787129
+			},
+			"composite": 0.576009,
+			"rank": 44,
+			"share": 0.003439,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "linux-lite",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.415842,
+				"langs": 0.544554,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.570392,
+			"rank": 45,
+			"share": 0.00335,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "firefox-os",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.564356,
+				"langs": 0.787129,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.563614,
+			"rank": 46,
+			"share": 0.003266,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ubuntu-mate",
+			"signals": {
+				"panel": 0.707921,
+				"views": 0.29703,
+				"langs": 0.618812,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.557178,
+			"rank": 47,
+			"share": 0.003185,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mageia",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.39604,
+				"langs": 0.618812,
+				"so": 0.410891,
+				"crowd": 0.678218
+			},
+			"composite": 0.555465,
+			"rank": 48,
+			"share": 0.003108,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "edubuntu",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.267327,
+				"langs": 0.762376,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.55219,
+			"rank": 49,
+			"share": 0.003034,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sailfish-os",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.782178,
+				"langs": 0.5,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.54107,
+			"rank": 50,
+			"share": 0.002964,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "ubuntu-touch",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.673267,
+				"langs": 0.618812,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.538919,
+			"rank": 51,
+			"share": 0.002896,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "backtrack",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.287129,
+				"langs": 0.658416,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.53473,
+			"rank": 52,
+			"share": 0.002831,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "meego",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.50495,
+				"langs": 0.707921,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.524391,
+			"rank": 53,
+			"share": 0.002769,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ubuntu-studio",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.316832,
+				"langs": 0.658416,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.511005,
+			"rank": 54,
+			"share": 0.002709,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pclinuxos",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.445545,
+				"langs": 0.727723,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.507673,
+			"rank": 55,
+			"share": 0.002652,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "maemo",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.425743,
+				"langs": 0.683168,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.507235,
+			"rank": 56,
+			"share": 0.002597,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kaios",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.772277,
+				"langs": 0.544554,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.506912,
+			"rank": 57,
+			"share": 0.002544,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "trisquel",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.386139,
+				"langs": 0.683168,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.504037,
+			"rank": 58,
+			"share": 0.002492,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "asahi-linux",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.712871,
+				"langs": 0.168317,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.493355,
+			"rank": 59,
+			"share": 0.002443,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "slitaz",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.188119,
+				"langs": 0.752475,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.481778,
+			"rank": 60,
+			"share": 0.002395,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dd-wrt",
+			"signals": {
+				"panel": 0.643564,
+				"views": 0.405941,
+				"langs": 0.168317,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.473896,
+			"rank": 61,
+			"share": 0.002349,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "slax",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.227723,
+				"langs": 0.683168,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.470716,
+			"rank": 62,
+			"share": 0.002305,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "garuda-linux",
+			"signals": {
+				"panel": 0.584158,
+				"views": 0.475248,
+				"langs": 0.168317,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.450476,
+			"rank": 63,
+			"share": 0.002262,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cachyos",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.643564,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.448972,
+			"rank": 64,
+			"share": 0.002221,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "sabayon-linux",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.00495,
+				"langs": 0.618812,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.445278,
+			"rank": 65,
+			"share": 0.002181,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "scientific-linux",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.247525,
+				"langs": 0.5,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.438043,
+			"rank": 66,
+			"share": 0.002142,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kde-neon",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.485149,
+				"langs": 0.346535,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.436577,
+			"rank": 67,
+			"share": 0.002105,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "devuan",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.554455,
+				"langs": 0.227723,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.417708,
+			"rank": 68,
+			"share": 0.002068,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "ubuntu-kylin",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.346535,
+				"langs": 0.544554,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.404208,
+			"rank": 69,
+			"share": 0.002033,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "blackarch",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.376238,
+				"langs": 0.168317,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.403789,
+			"rank": 70,
+			"share": 0.001999,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ubuntu-budgie",
+			"signals": {
+				"panel": 0.50495,
+				"views": 0.237624,
+				"langs": 0.168317,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.392593,
+			"rank": 71,
+			"share": 0.001966,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "whonix",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.524752,
+				"langs": 0.10396,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.389737,
+			"rank": 72,
+			"share": 0.001934,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "gnewsense",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.089109,
+				"langs": 0.544554,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.383416,
+			"rank": 73,
+			"share": 0.001903,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "astra-linux",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.574257,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.378732,
+			"rank": 74,
+			"share": 0.001873,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "xandros",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.207921,
+				"langs": 0.5,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.373648,
+			"rank": 75,
+			"share": 0.001843,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "yellow-dog-linux",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.326733,
+				"langs": 0.346535,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.372239,
+			"rank": 76,
+			"share": 0.001815,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mepis",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.128713,
+				"langs": 0.450495,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.361596,
+			"rank": 77,
+			"share": 0.001787,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bodhi-linux",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.366337,
+				"langs": 0.39604,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.361577,
+			"rank": 78,
+			"share": 0.00176,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "antergos",
+			"signals": {
+				"panel": 0.381188,
+				"views": 0.158416,
+				"langs": 0.227723,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.34265,
+			"rank": 79,
+			"share": 0.001734,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pardus",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.277228,
+				"langs": 0.346535,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.331855,
+			"rank": 80,
+			"share": 0.001709,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "crunchbang-linux",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.148515,
+				"langs": 0.292079,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.329989,
+			"rank": 81,
+			"share": 0.001684,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "zenwalk",
+			"signals": {
+				"panel": 0.069307,
+				"views": 0.118812,
+				"langs": 0.450495,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.322544,
+			"rank": 82,
+			"share": 0.00166,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "parabola",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.306931,
+				"langs": 0.346535,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.321192,
+			"rank": 83,
+			"share": 0.001636,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "peppermint-os",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.336634,
+				"langs": 0.10396,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.319859,
+			"rank": 84,
+			"share": 0.001613,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "crux",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.465347,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.30834,
+			"rank": 85,
+			"share": 0.001591,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ubuntu-gnome",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.178218,
+				"langs": 0.10396,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.307064,
+			"rank": 86,
+			"share": 0.001569,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "systemrescue",
+			"signals": {
+				"panel": 0.272277,
+				"views": 0.257426,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.304132,
+			"rank": 87,
+			"share": 0.001548,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "moblin",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.108911,
+				"langs": 0.292079,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.297867,
+			"rank": 88,
+			"share": 0.001527,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "red-flag-linux",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.138614,
+				"langs": 0.257426,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.295602,
+			"rank": 89,
+			"share": 0.001507,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gos",
+			"signals": {
+				"panel": 0.069307,
+				"views": 0.09901,
+				"langs": 0.292079,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.287738,
+			"rank": 90,
+			"share": 0.001487,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "elive",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.079208,
+				"langs": 0.227723,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.286805,
+			"rank": 91,
+			"share": 0.001468,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gobuntu",
+			"signals": {
+				"panel": 0.069307,
+				"views": 0.069307,
+				"langs": 0.292079,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.285339,
+			"rank": 92,
+			"share": 0.001449,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sparkylinux",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.19802,
+				"langs": 0.10396,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.279741,
+			"rank": 93,
+			"share": 0.001431,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "softlanding-linux-system",
+			"signals": {
+				"panel": 0.019802,
+				"views": 0.356436,
+				"langs": 0.10396,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.273877,
+			"rank": 94,
+			"share": 0.001413,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "chakra-linux",
+			"signals": {
+				"panel": 0.188119,
+				"views": 0.049505,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.271478,
+			"rank": 95,
+			"share": 0.001395,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dreamlinux",
+			"signals": {
+				"panel": 0.049505,
+				"views": 0.029703,
+				"langs": 0.227723,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.269745,
+			"rank": 96,
+			"share": 0.001378,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "archbang",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.168317,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.268012,
+			"rank": 97,
+			"share": 0.001361,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nura",
+			"signals": {
+				"panel": 0.019802,
+				"views": 0.00495,
+				"langs": 0.168317,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.254151,
+			"rank": 98,
+			"share": 0.001345,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nova",
+			"signals": {
+				"panel": 0.019802,
+				"views": 0.217822,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.253351,
+			"rank": 99,
+			"share": 0.001329,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ututo",
+			"signals": {
+				"panel": 0.019802,
+				"views": 0.059406,
+				"langs": 0.10396,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.249886,
+			"rank": 100,
+			"share": 0.001313,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "blag-linux-and-gnu",
+			"signals": {
+				"panel": 0.019802,
+				"views": 0.039604,
+				"langs": 0.034653,
+				"so": 0.410891,
+				"crowd": 0.30198
+			},
+			"composite": 0.238957,
+			"rank": 101,
+			"share": 0.001298,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

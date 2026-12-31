@@ -1,0 +1,2528 @@
+{
+	"id": "lowercase-i-brands",
+	"title": "Products and brands starting with a lowercase i",
+	"rule": "curated",
+	"scope": "A product, service, brand or company of the tech world whose own English Wikipedia article writes its name beginning with a small i, whatever follows it (iPhone, iflix, i-mode, iPXE); names that begin with a capital I (IBM, Instagram) or with another word (Apple Watch), cars, open standards, protocols and file formats anyone may use, and things outside technology do not count, and a feature with no article of its own counts as its parent product.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "iphone",
+			"label": "iPhone",
+			"wikidata": "Q2766",
+			"aliases": [
+				"iPhones",
+				"Apple iPhone",
+				"iPhone 3G",
+				"iPhone 3GS",
+				"iPhone SE",
+				"iPhone XR",
+				"iPhone XS",
+				"iPhone X",
+				"iPhone 4S",
+				"iPhone 5C",
+				"iPhone 5S",
+				"iPhone 1",
+				"iPhone 2",
+				"iPhone 3",
+				"iPhone 4",
+				"iPhone 5",
+				"iPhone 6",
+				"iPhone 7",
+				"iPhone 8",
+				"iPhone 9",
+				"iPhone 10",
+				"iPhone 11",
+				"iPhone 12",
+				"iPhone 13",
+				"iPhone 14",
+				"iPhone 15",
+				"iPhone 16",
+				"iPhone 17",
+				"iPhone 18",
+				"iPhone 19",
+				"iPhone 20",
+				"iPhone 21",
+				"iPhone 22",
+				"iPhone 23",
+				"iPhone 24",
+				"iPhone 25",
+				"iPhone 26",
+				"iPhone 27",
+				"iPhone 28",
+				"iPhone 29",
+				"iPhone 30",
+				"iPhone 11 Pro",
+				"iPhone 11 Pro Max",
+				"iPhone 11 Plus",
+				"iPhone 11 Mini",
+				"iPhone 12 Pro",
+				"iPhone 12 Pro Max",
+				"iPhone 12 Plus",
+				"iPhone 12 Mini",
+				"iPhone 13 Pro",
+				"iPhone 13 Pro Max",
+				"iPhone 13 Plus",
+				"iPhone 13 Mini",
+				"iPhone 14 Pro",
+				"iPhone 14 Pro Max",
+				"iPhone 14 Plus",
+				"iPhone 14 Mini",
+				"iPhone 15 Pro",
+				"iPhone 15 Pro Max",
+				"iPhone 15 Plus",
+				"iPhone 15 Mini",
+				"iPhone 16 Pro",
+				"iPhone 16 Pro Max",
+				"iPhone 16 Plus",
+				"iPhone 16 Mini",
+				"iPhone 17 Pro",
+				"iPhone 17 Pro Max",
+				"iPhone 17 Plus",
+				"iPhone 17 Mini"
+			],
+			"explain": {
+				"standard": "Unveiled by Steve Jobs in January 2007 and on sale that June; a new generation of Apple's phone has come out every year since"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "IPhone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipad",
+			"label": "iPad",
+			"wikidata": "Q2796",
+			"aliases": [
+				"iPads",
+				"iPad 2",
+				"iPad Mini",
+				"iPad Air",
+				"iPad Pro",
+				"iPda",
+				"iPaad",
+				"iApd",
+				"iPad 1",
+				"iPad 3",
+				"iPad 4",
+				"iPad 5",
+				"iPad 6",
+				"iPad 7",
+				"iPad 8",
+				"iPad 9",
+				"iPad 10",
+				"iPad 11",
+				"iPad 12",
+				"iPad 13",
+				"iPad 14",
+				"iPad 15",
+				"iPad 16",
+				"iPad 17",
+				"iPad 18",
+				"iPad 19",
+				"iPad 20",
+				"iPad 21",
+				"iPad 22",
+				"iPad 23",
+				"iPad 24",
+				"iPad 25",
+				"iPad 26",
+				"iPad 27",
+				"iPad 28",
+				"iPad 29",
+				"iPad 30"
+			],
+			"explain": {
+				"standard": "The tablet Apple introduced in January 2010; its name is sometimes used as a general word for any tablet"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPad",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "IPad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipod",
+			"label": "iPod",
+			"wikidata": "Q9479",
+			"aliases": [
+				"iPods",
+				"iPod Touch",
+				"iPdo",
+				"iOpd",
+				"iPod Nano",
+				"iPod Shuffle",
+				"iPod Classic",
+				"iPod Mini",
+				"iPod Photo",
+				"iPod Video",
+				"iPod 1",
+				"iPod 2",
+				"iPod 3",
+				"iPod 4",
+				"iPod 5",
+				"iPod 6",
+				"iPod 7",
+				"iPod 8",
+				"iPod 9",
+				"iPod 10",
+				"iPod 11",
+				"iPod 12",
+				"iPod 13",
+				"iPod 14",
+				"iPod 15",
+				"iPod 16",
+				"iPod 17",
+				"iPod 18",
+				"iPod 19",
+				"iPod 20",
+				"iPod 21",
+				"iPod 22",
+				"iPod 23",
+				"iPod 24",
+				"iPod 25",
+				"iPod 26",
+				"iPod 27",
+				"iPod 28",
+				"iPod 29",
+				"iPod 30"
+			],
+			"explain": {
+				"standard": "Roughly 450 million of these pocket music players were sold between 2001 and the end of the line in May 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPod",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "IPod"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imac",
+			"label": "iMac",
+			"wikidata": "Q14091",
+			"aliases": [
+				"iMacs",
+				"iMac G3",
+				"iMac G4",
+				"iMac G5",
+				"iMac Pro",
+				"iMc",
+				"iMak",
+				"iAmc",
+				"iMca",
+				"iMac 1",
+				"iMac 2",
+				"iMac 3",
+				"iMac 4",
+				"iMac 5",
+				"iMac 6",
+				"iMac 7",
+				"iMac 8",
+				"iMac 9",
+				"iMac 10",
+				"iMac 11",
+				"iMac 12",
+				"iMac 13",
+				"iMac 14",
+				"iMac 15",
+				"iMac 16",
+				"iMac 17",
+				"iMac 18",
+				"iMac 19",
+				"iMac 20",
+				"iMac 21",
+				"iMac 22",
+				"iMac 23",
+				"iMac 24",
+				"iMac 25",
+				"iMac 26",
+				"iMac 27",
+				"iMac 28",
+				"iMac 29",
+				"iMac 30"
+			],
+			"explain": {
+				"standard": "The all-in-one desktop with the computer built into the screen's case; first sold in 1998 and still in the range"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMac",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "IMac"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibook",
+			"label": "iBook",
+			"wikidata": "Q305889",
+			"aliases": [
+				"iBook G3",
+				"iBook G4"
+			],
+			"explain": {
+				"standard": "A cut-price laptop line sold from 1999 to 2006, and the first mass-market product with Wi-Fi, which Apple then called AirPort"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBook",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "IBook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes",
+			"label": "iTunes",
+			"wikidata": "Q9589",
+			"aliases": [
+				"Apple iTunes",
+				"iTunes for Windows",
+				"iTunes 1",
+				"iTunes 2",
+				"iTunes 3",
+				"iTunes 4",
+				"iTunes 5",
+				"iTunes 6",
+				"iTunes 7",
+				"iTunes 8",
+				"iTunes 9",
+				"iTunes 10",
+				"iTunes 11",
+				"iTunes 12",
+				"iTunes 13",
+				"iTunes 14",
+				"iTunes 15",
+				"iTunes 16",
+				"iTunes 17",
+				"iTunes 18",
+				"iTunes 19",
+				"iTunes 20",
+				"iTunes 21",
+				"iTunes 22",
+				"iTunes 23",
+				"iTunes 24",
+				"iTunes 25",
+				"iTunes 26",
+				"iTunes 27",
+				"iTunes 28",
+				"iTunes 29",
+				"iTunes 30"
+			],
+			"explain": {
+				"standard": "Began as SoundJam MP, a player Apple bought in 2000 and renamed, and grew into a jukebox program for computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "ITunes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icloud",
+			"label": "iCloud",
+			"wikidata": "Q283469",
+			"aliases": [
+				"iCould",
+				"iCloud Drive",
+				"iCloud Photos",
+				"iCloud Keychain",
+				"iCloud Mail",
+				"iCloud+",
+				"iTunes Match"
+			],
+			"explain": {
+				"standard": "Online storage that keeps photos, mail, contacts and backups in step across your devices; launched in October 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/ICloud",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "ICloud"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imessage",
+			"label": "iMessage",
+			"wikidata": "Q290267",
+			"aliases": [
+				"iMessages"
+			],
+			"explain": {
+				"standard": "A chat service that works only between Apple devices; it launched in October 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMessage",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "IMessage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ios",
+			"label": "iOS",
+			"wikidata": "Q48493",
+			"aliases": [
+				"iPhone OS",
+				"iOS 1",
+				"iOS 2",
+				"iOS 3",
+				"iOS 4",
+				"iOS 5",
+				"iOS 6",
+				"iOS 7",
+				"iOS 8",
+				"iOS 9",
+				"iOS 10",
+				"iOS 11",
+				"iOS 12",
+				"iOS 13",
+				"iOS 14",
+				"iOS 15",
+				"iOS 16",
+				"iOS 17",
+				"iOS 18",
+				"iOS 19",
+				"iOS 20",
+				"iOS 21",
+				"iOS 22",
+				"iOS 23",
+				"iOS 24",
+				"iOS 25",
+				"iOS 26",
+				"iOS 27",
+				"iOS 28",
+				"iOS 29",
+				"iOS 30"
+			],
+			"explain": {
+				"standard": "The system software that runs iPhones, unveiled alongside the first iPhone in 2007 under its first name, iPhone OS"
+			},
+			"link": "https://en.wikipedia.org/wiki/IOS",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "IOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipados",
+			"label": "iPadOS",
+			"wikidata": "Q64350339",
+			"aliases": [
+				"iPadOS 1",
+				"iPadOS 2",
+				"iPadOS 3",
+				"iPadOS 4",
+				"iPadOS 5",
+				"iPadOS 6",
+				"iPadOS 7",
+				"iPadOS 8",
+				"iPadOS 9",
+				"iPadOS 10",
+				"iPadOS 11",
+				"iPadOS 12",
+				"iPadOS 13",
+				"iPadOS 14",
+				"iPadOS 15",
+				"iPadOS 16",
+				"iPadOS 17",
+				"iPadOS 18",
+				"iPadOS 19",
+				"iPadOS 20",
+				"iPadOS 21",
+				"iPadOS 22",
+				"iPadOS 23",
+				"iPadOS 24",
+				"iPadOS 25",
+				"iPadOS 26",
+				"iPadOS 27",
+				"iPadOS 28",
+				"iPadOS 29",
+				"iPadOS 30"
+			],
+			"explain": {
+				"standard": "The iPad's own system software, split off from the iPhone's in 2019 and given its own name as the two drifted apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPadOS",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "IPadOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ilife",
+			"label": "iLife",
+			"wikidata": "Q9532",
+			"aliases": [
+				"iLife 05",
+				"iLife 06",
+				"iLife 07",
+				"iLife 08",
+				"iLife 09",
+				"iLife 11"
+			],
+			"explain": {
+				"standard": "A bundle of Mac programs for photos, films, DVDs and websites, whose parts were later dropped or replaced"
+			},
+			"link": "https://en.wikipedia.org/wiki/ILife",
+			"facts": {},
+			"lookup": {
+				"wiki": "ILife"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iwork",
+			"label": "iWork",
+			"wikidata": "Q306020",
+			"aliases": [
+				"iWork 05",
+				"iWork 06",
+				"iWork 08",
+				"iWork 09",
+				"iWork 13"
+			],
+			"explain": {
+				"standard": "An office package of Pages, Numbers and Keynote; Keynote began in 2003 as a program for Steve Jobs's own talks"
+			},
+			"link": "https://en.wikipedia.org/wiki/IWork",
+			"facts": {},
+			"lookup": {
+				"wiki": "IWork"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphoto",
+			"label": "iPhoto",
+			"wikidata": "Q9553",
+			"aliases": [],
+			"explain": {
+				"standard": "Came on every new Mac from 2003 until Apple swapped it for Photos in 2015; it organised and touched up your pictures"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhoto",
+			"facts": {},
+			"lookup": {
+				"wiki": "IPhoto"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imovie",
+			"label": "iMovie",
+			"wikidata": "Q9558",
+			"aliases": [],
+			"explain": {
+				"standard": "A free video editor made easy for beginners; it first came in 1999, bundled with the iMac DV"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMovie",
+			"facts": {},
+			"lookup": {
+				"wiki": "IMovie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "idvd",
+			"label": "iDVD",
+			"wikidata": "Q9572",
+			"aliases": [],
+			"explain": {
+				"standard": "A Mac program for designing DVD menus and burning your own discs; Apple abandoned it in 2011 as internet video overtook DVDs"
+			},
+			"link": "https://en.wikipedia.org/wiki/IDVD",
+			"facts": {},
+			"lookup": {
+				"wiki": "IDVD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iweb",
+			"label": "iWeb",
+			"wikidata": "Q9579",
+			"aliases": [],
+			"explain": {
+				"standard": "Built websites and blogs from templates with no coding; announced in January 2006 and dropped by Apple in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/IWeb",
+			"facts": {},
+			"lookup": {
+				"wiki": "IWeb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ichat",
+			"label": "iChat",
+			"wikidata": "Q58144",
+			"aliases": [],
+			"explain": {
+				"standard": "A Mac messenger with video calls and screen sharing that could also chat on AOL's network, until Messages replaced it"
+			},
+			"link": "https://en.wikipedia.org/wiki/IChat",
+			"facts": {},
+			"lookup": {
+				"wiki": "IChat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "isight",
+			"label": "iSight",
+			"wikidata": "Q306181",
+			"aliases": [],
+			"explain": {
+				"standard": "The name Apple gave its cameras, starting with a US$149 external webcam announced in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/ISight",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "ISight"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "isync",
+			"label": "iSync",
+			"wikidata": "Q285502",
+			"aliases": [],
+			"explain": {
+				"standard": "Kept the calendar and contacts on a Mac in step with a mobile phone over Bluetooth or a USB cable; first released in January 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/ISync",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "ISync"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "idisk",
+			"label": "iDisk",
+			"wikidata": "Q1935610",
+			"aliases": [],
+			"explain": {
+				"standard": "An online hard disk for Mac users that began with a free 20MB for everyone on Mac OS 9; Apple shut it down in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/IDisk",
+			"facts": {},
+			"lookup": {
+				"wiki": "IDisk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iad",
+			"label": "iAd",
+			"wikidata": "Q920313",
+			"aliases": [
+				"iAds"
+			],
+			"explain": {
+				"standard": "An advertising platform that let app makers put ads inside iPhone and iPad apps; it ran from 2010 to 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/IAd",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IAd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iad-producer",
+			"label": "iAd Producer",
+			"wikidata": "Q4781272",
+			"aliases": [],
+			"explain": {
+				"standard": "A tool for building the interactive adverts that iAd showed, from ordinary web-page code; it ended with the ad network in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/IAd Producer",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "IAd Producer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes-store",
+			"label": "iTunes Store",
+			"wikidata": "Q9593",
+			"aliases": [
+				"iTunes Music Store",
+				"iTunes U"
+			],
+			"explain": {
+				"standard": "The online shop for songs, albums and music videos; it opened for Macs in April 2003 and for Windows PCs that October"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes Store",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "ITunes Store"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes-ping",
+			"label": "iTunes Ping",
+			"wikidata": "Q300911",
+			"aliases": [],
+			"explain": {
+				"standard": "Opened inside iTunes in September 2010 as a social network for music fans, with a million members in 23 countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes Ping",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "ITunes Ping"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes-radio",
+			"label": "iTunes Radio",
+			"wikidata": "Q13426582",
+			"aliases": [],
+			"explain": {
+				"standard": "Internet radio from 2013 that made playlists from what you listened to; by 2015 it had reached only the US and Australia"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes Radio",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "ITunes Radio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes-remote",
+			"label": "iTunes Remote",
+			"wikidata": "Q5975341",
+			"aliases": [],
+			"explain": {
+				"standard": "An Apple app that turned an iPhone into a Wi-Fi remote control for an iTunes library or an Apple TV"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes Remote",
+			"facts": {},
+			"lookup": {
+				"wiki": "ITunes Remote"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ireview",
+			"label": "iReview",
+			"wikidata": "Q5973656",
+			"aliases": [],
+			"explain": {
+				"standard": "An Apple service for reviews of web pages, shown at Macworld in 2000 beside a set of free online tools called iTools"
+			},
+			"link": "https://en.wikipedia.org/wiki/IReview",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "IReview"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iboot",
+			"label": "iBoot",
+			"wikidata": "Q39074261",
+			"aliases": [],
+			"explain": {
+				"standard": "The start-up program of iPhones, iPads and Apple-chip Macs; it runs after a tiny program fixed into the chip and loads the system's core"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBoot",
+			"facts": {},
+			"lookup": {
+				"wiki": "IBoot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipod-socks",
+			"label": "iPod Socks",
+			"wikidata": "Q109536624",
+			"aliases": [],
+			"explain": {
+				"standard": "Colourful knitted cotton socks that Apple sold from 2004 to 2012 to keep an iPod from getting knocked about in a bag"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPod Socks",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "IPod Socks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibooks",
+			"label": "iBooks",
+			"wikidata": "Q284115",
+			"aliases": [
+				"iBooks Author"
+			],
+			"explain": {
+				"standard": "The name Apple's e-book reader had when it launched with the iPad in January 2010, before it became Apple Books"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Books",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Apple Books"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ical",
+			"label": "iCal",
+			"wikidata": "Q306184",
+			"aliases": [],
+			"explain": {
+				"standard": "The Mac's calendar program until 2012; Apple licensed the name from Brown Bear Software, which had used it since 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Calendar_(Apple)",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Calendar (Apple)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipod-hi-fi",
+			"label": "iPod Hi-Fi",
+			"wikidata": "Q306548",
+			"aliases": [],
+			"explain": {
+				"standard": "A speaker system for iPods that Apple sold from February 2006 for US$349 and withdrew in September 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_speakers#iPod_Hi-Fi",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipodlinux",
+			"label": "iPodLinux",
+			"wikidata": "Q306085",
+			"aliases": [],
+			"explain": {
+				"standard": "Replaced an iPod's own software with Linux, so the music player could run Doom, game emulators and a command-line shell"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPodLinux",
+			"facts": {},
+			"lookup": {
+				"wiki": "IPodLinux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iriver",
+			"label": "iRiver",
+			"wikidata": "Q283856",
+			"aliases": [],
+			"explain": {
+				"standard": "A South Korean music-player brand whose first product, in 2000, was a portable CD player that could read MP3 files"
+			},
+			"link": "https://en.wikipedia.org/wiki/IRiver",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "IRiver"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iaudio",
+			"label": "iAUDIO",
+			"wikidata": "Q13616218",
+			"aliases": [],
+			"explain": {
+				"standard": "Cowon's range of players; the 2004 M3 held 20GB, but the player itself had no display and nearly all its controls were on a remote"
+			},
+			"link": "https://en.wikipedia.org/wiki/IAUDIO",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "IAUDIO"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipaq",
+			"label": "iPAQ",
+			"wikidata": "Q284505",
+			"aliases": [
+				"Compaq iPAQ",
+				"HP iPAQ"
+			],
+			"explain": {
+				"standard": "Pocket-sized computers unveiled by Compaq in 2000 and carried on by HP until 2010, many of them built by HTC"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPAQ",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "IPAQ"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iplayer",
+			"label": "iPlayer",
+			"wikidata": "Q2557489",
+			"aliases": [
+				"BBC iPlayer"
+			],
+			"explain": {
+				"standard": "The BBC's on-demand video service, which in Britain carries no adverts because the TV licence pays for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/BBC_iPlayer",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "BBC iPlayer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iplanet",
+			"label": "iPlanet",
+			"wikidata": "Q288567",
+			"aliases": [],
+			"explain": {
+				"standard": "A brand that Sun and Netscape shared for the software and services they marketed together under a cross-selling deal"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPlanet",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "IPlanet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imesh",
+			"label": "iMesh",
+			"wikidata": "Q1050551",
+			"aliases": [],
+			"explain": {
+				"standard": "A music-sharing program that became a paid music service, and by 2009 ranked third among such services in the US"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMesh",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IMesh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ilike",
+			"label": "iLike",
+			"wikidata": "Q5971912",
+			"aliases": [],
+			"explain": {
+				"standard": "A music-discovery site with a sidebar that worked alongside iTunes; it said over 60 million people had registered"
+			},
+			"link": "https://en.wikipedia.org/wiki/ILike",
+			"facts": {
+				"year": 2006,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ILike"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iheartradio",
+			"label": "iHeartRadio",
+			"wikidata": "Q793699",
+			"aliases": [
+				"iHeart"
+			],
+			"explain": {
+				"standard": "The streaming brand Clear Channel launched in 2008; by 2014 the company itself had been renamed iHeartMedia after it"
+			},
+			"link": "https://en.wikipedia.org/wiki/IHeartRadio",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IHeartRadio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iqiyi",
+			"label": "iQiyi",
+			"wikidata": "Q15913890",
+			"aliases": [],
+			"explain": {
+				"standard": "A Chinese video-streaming service owned by Baidu, formerly called Qiyi, which shows both bought-in and original shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/IQIYI",
+			"facts": {
+				"year": 2010,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "IQIYI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ifood",
+			"label": "iFood",
+			"wikidata": "Q56346600",
+			"aliases": [],
+			"explain": {
+				"standard": "Brazil's biggest food-delivery platform, holding over 80% of that market"
+			},
+			"link": "https://en.wikipedia.org/wiki/IFood",
+			"facts": {
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "IFood"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ideal",
+			"label": "iDEAL",
+			"wikidata": "Q1832580",
+			"aliases": [],
+			"explain": {
+				"standard": "The online payment method that lets Dutch shoppers pay through their own bank, devised by four Dutch banks"
+			},
+			"link": "https://en.wikipedia.org/wiki/IDEAL",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "IDEAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "istock",
+			"label": "iStock",
+			"wikidata": "Q225613",
+			"aliases": [
+				"iStockphoto"
+			],
+			"explain": {
+				"standard": "A stock-photo marketplace from Calgary, started in 2000 under the name iStockphoto"
+			},
+			"link": "https://en.wikipedia.org/wiki/IStock",
+			"facts": {
+				"year": 2000,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "IStock"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "igoogle",
+			"label": "iGoogle",
+			"wikidata": "Q305910",
+			"aliases": [],
+			"explain": {
+				"standard": "Google's customisable start page of gadgets, launched in 2005 and shut on 1 November 2013 because Google thought it was no longer needed"
+			},
+			"link": "https://en.wikipedia.org/wiki/IGoogle",
+			"facts": {
+				"year": 2005,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IGoogle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ifixit",
+			"label": "iFixit",
+			"wikidata": "Q984913",
+			"aliases": [],
+			"explain": {
+				"standard": "A repair-guide website that began when its founders, as students, could not find a repair manual for an iBook"
+			},
+			"link": "https://en.wikipedia.org/wiki/IFixit",
+			"facts": {
+				"year": 2003,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IFixit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icub",
+			"label": "iCub",
+			"wikidata": "Q1653368",
+			"aliases": [],
+			"explain": {
+				"standard": "An open-source robot about the size of a small child, built to test whether having a child's body helps a mind learn"
+			},
+			"link": "https://en.wikipedia.org/wiki/ICub",
+			"facts": {
+				"year": 2009,
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "ICub"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibot",
+			"label": "iBOT",
+			"wikidata": "Q966781",
+			"aliases": [],
+			"explain": {
+				"standard": "A powered wheelchair that uses gyroscopes to balance on two wheels and lift its rider to eye level"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBOT",
+			"facts": {},
+			"lookup": {
+				"wiki": "IBOT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iapx-432",
+			"label": "iAPX 432",
+			"wikidata": "Q971102",
+			"aliases": [
+				"iAPX",
+				"Intel iAPX 432",
+				"Intel iAPX"
+			],
+			"explain": {
+				"standard": "Intel's 1981 chip meant to replace its ordinary PC chips; crammed with advanced ideas, it ran slower than they did and the plan failed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_iAPX_432",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel iAPX 432"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iwarp",
+			"label": "iWarp",
+			"wikidata": "Q1051810",
+			"aliases": [
+				"Intel iWarp"
+			],
+			"explain": {
+				"standard": "An experimental supercomputer design by Intel and Carnegie Mellon that tried to put a whole small computer, memory included, on one chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/IWarp",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "IWarp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipsc",
+			"label": "iPSC",
+			"wikidata": "Q108649754",
+			"aliases": [
+				"Intel iPSC",
+				"Intel Personal SuperComputer"
+			],
+			"explain": {
+				"standard": "Intel's line of parallel computers from the 1980s and 1990s, which put many processors to work together on one problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_iPSC",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "Intel iPSC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "irmx",
+			"label": "iRMX",
+			"wikidata": "Q285845",
+			"aliases": [
+				"Intel iRMX"
+			],
+			"explain": {
+				"standard": "An operating system for machines that must respond on time, which Intel made to create demand for its chips; old versions are still in use"
+			},
+			"link": "https://en.wikipedia.org/wiki/RMX_(operating_system)",
+			"facts": {
+				"year": 1980
+			},
+			"lookup": {
+				"wiki": "RMX (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iden",
+			"label": "iDEN",
+			"wikidata": "Q1531090",
+			"aliases": [
+				"Motorola iDEN"
+			],
+			"explain": {
+				"standard": "Motorola's mobile network that put a cellphone and a two-way radio for dispatch crews on one handset"
+			},
+			"link": "https://en.wikipedia.org/wiki/IDEN",
+			"facts": {},
+			"lookup": {
+				"wiki": "IDEN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icade",
+			"label": "iCade",
+			"wikidata": "Q16927684",
+			"aliases": [
+				"ION iCade"
+			],
+			"explain": {
+				"standard": "A case that turned an iPad into a tabletop arcade cabinet, with a real joystick and buttons"
+			},
+			"link": "https://en.wikipedia.org/wiki/ICade",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "ICade"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iracing",
+			"label": "iRacing",
+			"wikidata": "Q254255",
+			"aliases": [],
+			"explain": {
+				"standard": "A subscription racing simulator that hosts every online race on its own servers and enforces real motor-racing rules"
+			},
+			"link": "https://en.wikipedia.org/wiki/IRacing",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "IRacing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inaturalist",
+			"label": "iNaturalist",
+			"wikidata": "Q16958215",
+			"aliases": [
+				"iNat"
+			],
+			"explain": {
+				"standard": "A nature app where people photograph wildlife and help each other name it; users logged nearly 300 million sightings"
+			},
+			"link": "https://en.wikipedia.org/wiki/INaturalist",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "INaturalist"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iterm2",
+			"label": "iTerm2",
+			"wikidata": "Q19880909",
+			"aliases": [],
+			"explain": {
+				"standard": "A free terminal program for the Mac that grew out of an older one called iTerm"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITerm2",
+			"facts": {},
+			"lookup": {
+				"wiki": "ITerm2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ia-writer",
+			"label": "iA Writer",
+			"wikidata": "Q5968467",
+			"aliases": [],
+			"explain": {
+				"standard": "A bare-bones text editor first released for iOS in 2010, whose Windows version was paid for on Kickstarter"
+			},
+			"link": "https://en.wikipedia.org/wiki/IA_Writer",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "IA Writer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "idrive",
+			"label": "iDrive",
+			"wikidata": "Q2705814",
+			"aliases": [
+				"BMW iDrive"
+			],
+			"explain": {
+				"standard": "BMW's dashboard screen and control knob for a car's secondary functions, first seen in the 7 Series in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/BMW_iDrive",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "BMW iDrive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iwon",
+			"label": "iWon",
+			"wikidata": "Q5975704",
+			"aliases": [
+				"iWon.com"
+			],
+			"explain": {
+				"standard": "A web portal that entered visitors in cash prize draws for clicking links and playing games; it closed in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/IWon",
+			"facts": {},
+			"lookup": {
+				"wiki": "IWon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iwiw",
+			"label": "iWiW",
+			"wikidata": "Q56173",
+			"aliases": [],
+			"explain": {
+				"standard": "A Hungarian social network that began as WiW in 2002 and had 2.6 million members using their real names by 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/IWiW",
+			"facts": {
+				"year": 2002,
+				"country": "HU"
+			},
+			"lookup": {
+				"wiki": "IWiW"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iprint",
+			"label": "iPrint",
+			"wikidata": "Q1654351",
+			"aliases": [
+				"Novell iPrint"
+			],
+			"explain": {
+				"standard": "Novell's print server, which let people install a printer's driver straight from a web browser and print over a network"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPrint",
+			"facts": {},
+			"lookup": {
+				"wiki": "IPrint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ifolder",
+			"label": "iFolder",
+			"wikidata": "Q307086",
+			"aliases": [
+				"Novell iFolder"
+			],
+			"explain": {
+				"standard": "Novell's open-source program that kept shared folders in step across one person's computers or between several people"
+			},
+			"link": "https://en.wikipedia.org/wiki/IFolder",
+			"facts": {},
+			"lookup": {
+				"wiki": "IFolder"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "istopmotion",
+			"label": "iStopMotion",
+			"wikidata": "Q10532976",
+			"aliases": [],
+			"explain": {
+				"standard": "A stop-motion animation program for the Mac from Boinx Software, first released in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/IStopMotion",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "IStopMotion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "istumbler",
+			"label": "iStumbler",
+			"wikidata": "Q291017",
+			"aliases": [],
+			"explain": {
+				"standard": "A Mac utility for finding nearby Wi-Fi and Bluetooth networks; it began as open source and later asked users to pay"
+			},
+			"link": "https://en.wikipedia.org/wiki/IStumbler",
+			"facts": {},
+			"lookup": {
+				"wiki": "IStumbler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imazing",
+			"label": "iMazing",
+			"wikidata": "Q43401695",
+			"aliases": [],
+			"explain": {
+				"standard": "Moves files and data between iPhones and computers and does what iTunes will not; it began in 2008 as DiskAid and was renamed in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMazing",
+			"facts": {},
+			"lookup": {
+				"wiki": "IMazing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "irip",
+			"label": "iRip",
+			"wikidata": "Q5973664",
+			"aliases": [],
+			"explain": {
+				"standard": "A tool for copying music off an iPod back onto a computer; it was called iPodRip until the iPod trademark forced a rename"
+			},
+			"link": "https://en.wikipedia.org/wiki/IRip",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "IRip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "igorilla",
+			"label": "iGorilla",
+			"wikidata": "Q5971089",
+			"aliases": [],
+			"explain": {
+				"standard": "An iPhone app that raises funds and awareness for mountain gorillas, billed as the first app made for their protection"
+			},
+			"link": "https://en.wikipedia.org/wiki/IGorilla",
+			"facts": {},
+			"lookup": {
+				"wiki": "IGorilla"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "igap",
+			"label": "iGap",
+			"wikidata": "Q30312534",
+			"aliases": [],
+			"explain": {
+				"standard": "An Iranian messaging app that claims over 20 million users and encrypts chats so only the two ends can read them"
+			},
+			"link": "https://en.wikipedia.org/wiki/IGap",
+			"facts": {
+				"country": "IR"
+			},
+			"lookup": {
+				"wiki": "IGap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iliad",
+			"label": "iLiad",
+			"wikidata": "Q287101",
+			"aliases": [],
+			"explain": {
+				"standard": "A reader for e-books with a paper-like screen, whose sales stopped in 2010 when its maker, iRex Technologies, went bankrupt"
+			},
+			"link": "https://en.wikipedia.org/wiki/ILiad",
+			"facts": {},
+			"lookup": {
+				"wiki": "ILiad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ifunny",
+			"label": "iFunny",
+			"wikidata": "Q97573363",
+			"aliases": [],
+			"explain": {
+				"standard": "A meme site and app of user-submitted pictures, videos and GIFs, made by the Cyprus-based company FunCorp"
+			},
+			"link": "https://en.wikipedia.org/wiki/IFunny",
+			"facts": {
+				"country": "CY"
+			},
+			"lookup": {
+				"wiki": "IFunny"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipass-taiwan",
+			"label": "iPASS (Taiwan)",
+			"wikidata": "Q10863852",
+			"aliases": [],
+			"explain": {
+				"standard": "A contactless travel card from Taiwan that has worked on nearly all public transport there since 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPASS_(Taiwan)",
+			"facts": {
+				"year": 2007,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "IPASS (Taiwan)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iqoo",
+			"label": "iQOO",
+			"wikidata": "Q97300763",
+			"aliases": [],
+			"explain": {
+				"standard": "Vivo's gaming-minded phone sub-brand from 2019; the letters spell out a motto, I Quest On and On"
+			},
+			"link": "https://en.wikipedia.org/wiki/IQOO",
+			"facts": {
+				"year": 2019,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "IQOO"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i386",
+			"label": "i386",
+			"wikidata": "Q237794",
+			"aliases": [
+				"Intel i386",
+				"Intel 80386",
+				"386"
+			],
+			"explain": {
+				"standard": "Intel's 1985 processor, first sold as the 80386, which ran many high-end PCs and stayed in machines with built-in computers until 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/I386",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "I386"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i486",
+			"label": "i486",
+			"wikidata": "Q213423",
+			"aliases": [
+				"Intel i486",
+				"Intel 80486",
+				"486"
+			],
+			"explain": {
+				"standard": "Intel's 1989 PC processor, about twice as fast as the 386 at the same clock speed and Intel's first PC chip with over a million transistors"
+			},
+			"link": "https://en.wikipedia.org/wiki/I486",
+			"facts": {
+				"year": 1989,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "I486"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i860",
+			"label": "i860",
+			"wikidata": "Q338518",
+			"aliases": [
+				"Intel i860"
+			],
+			"explain": {
+				"standard": "Intel's 1989 processor, the first chip with a million transistors, which never sold well"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_i860",
+			"facts": {
+				"year": 1989,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel i860"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i960",
+			"label": "i960",
+			"wikidata": "Q277482",
+			"aliases": [
+				"Intel i960"
+			],
+			"explain": {
+				"standard": "Intel's processor that sold well in the early 1990s as the small control chip hidden inside other machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_i960",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel i960"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i3",
+			"label": "i3 (window manager)",
+			"wikidata": "Q1652973",
+			"aliases": [
+				"i3wm",
+				"i3 tiling window manager"
+			],
+			"explain": {
+				"standard": "The program that arranges the windows on a Linux desktop in tiles instead of overlapping them; you set it up in a plain text file"
+			},
+			"link": "https://en.wikipedia.org/wiki/I3_(window_manager)",
+			"facts": {},
+			"lookup": {
+				"wiki": "I3 (window manager)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ihome",
+			"label": "iHome",
+			"wikidata": "Q118178833",
+			"aliases": [],
+			"explain": {
+				"standard": "A speaker and docking-station brand made by SDI Technologies, a New Jersey firm that also sells under the Timex name"
+			},
+			"link": "https://en.wikipedia.org/wiki/SDI_Technologies#iHome",
+			"facts": {
+				"year": 2005,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "irobot",
+			"label": "iRobot",
+			"wikidata": "Q285161",
+			"aliases": [
+				"iRobot Corporation",
+				"iRobot Roomba",
+				"iRobot vacuum"
+			],
+			"explain": {
+				"standard": "Makes the Roomba robot vacuum cleaner, which had sold a million units by 2004; its three founders came out of MIT's AI lab"
+			},
+			"link": "https://en.wikipedia.org/wiki/IRobot",
+			"facts": {
+				"year": 1990,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IRobot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "izotope",
+			"label": "iZotope",
+			"wikidata": "Q5975770",
+			"aliases": [],
+			"explain": {
+				"standard": "Audio software for recording, mixing and mastering music; its technology has shipped inside nearly 68 million products"
+			},
+			"link": "https://en.wikipedia.org/wiki/IZotope",
+			"facts": {
+				"year": 2001,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IZotope"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iflytek",
+			"label": "iFlytek",
+			"wikidata": "Q4764375",
+			"aliases": [],
+			"explain": {
+				"standard": "A Chinese voice-recognition company whose iFlytek Input, released in 2010, was an early Chinese counterpart of Siri"
+			},
+			"link": "https://en.wikipedia.org/wiki/IFlytek",
+			"facts": {
+				"year": 1999,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "IFlytek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ivillage",
+			"label": "iVillage",
+			"wikidata": "Q16997482",
+			"aliases": [],
+			"explain": {
+				"standard": "A 1990s network of websites for women that began with Parent Soup, a parenting community on AOL; NBC bought it in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/IVillage",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IVillage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ique-company",
+			"label": "iQue",
+			"wikidata": "Q287168",
+			"aliases": [],
+			"explain": {
+				"standard": "Nintendo's Chinese joint venture, set up in 2002, which sold the iQue Player and later turned to translating and developing games"
+			},
+			"link": "https://en.wikipedia.org/wiki/IQue",
+			"facts": {
+				"year": 2002,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "IQue"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipage",
+			"label": "iPage",
+			"wikidata": "Q17490910",
+			"aliases": [],
+			"explain": {
+				"standard": "A web-hosting company founded in 1998 that hosts more than a million websites and is now part of Network Solutions"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPage",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IPage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibasis",
+			"label": "iBASIS",
+			"wikidata": "Q5983759",
+			"aliases": [],
+			"explain": {
+				"standard": "Carries other phone companies' international calls over the internet; by 2007 it was among the world's three biggest carriers of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBasis",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBasis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "isoft",
+			"label": "iSOFT",
+			"wikidata": "Q11682783",
+			"aliases": [],
+			"explain": {
+				"standard": "Healthcare software for patient records, in use at roughly 13,000 organisations spread over 40 countries before it was sold in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/ISOFT",
+			"facts": {
+				"year": 1996,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "ISOFT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iyogi",
+			"label": "iYogi",
+			"wikidata": "Q1050649",
+			"aliases": [],
+			"explain": {
+				"standard": "Gave customers remote help with computer and software problems from its base in Gurgaon, India; it was founded in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/IYogi",
+			"facts": {
+				"year": 2007,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "IYogi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibiquity",
+			"label": "iBiquity",
+			"wikidata": "Q5969275",
+			"aliases": [],
+			"explain": {
+				"standard": "The company behind HD Radio, which lets AM and FM stations send digital sound alongside their usual signal; DTS agreed in 2015 to buy it"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBiquity",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBiquity"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ifrogz",
+			"label": "iFrogz",
+			"wikidata": "Q5970932",
+			"aliases": [],
+			"explain": {
+				"standard": "A Utah brand of cases and headphones that began in 2006 with colourful three-piece cases for the iPod"
+			},
+			"link": "https://en.wikipedia.org/wiki/IFrogz",
+			"facts": {
+				"year": 2006,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IFrogz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iclone",
+			"label": "iClone",
+			"wikidata": "Q291782",
+			"aliases": [],
+			"explain": {
+				"standard": "A real-time 3D animation program from Reallusion that lets you direct a scene much as you would play a video game"
+			},
+			"link": "https://en.wikipedia.org/wiki/IClone",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "IClone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipass-inc",
+			"label": "iPass Inc.",
+			"wikidata": "Q3266649",
+			"aliases": [],
+			"explain": {
+				"standard": "Sold a subscription for getting online through Wi-Fi hotspots worldwide; by 2015 it had almost tripled its network to 50 million hotspots"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPass_Inc.",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IPass Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iheartmedia",
+			"label": "iHeartMedia",
+			"wikidata": "Q477993",
+			"aliases": [],
+			"explain": {
+				"standard": "The American media firm that renamed itself from Clear Channel in 2014 and runs the iHeartRadio streaming app and website"
+			},
+			"link": "https://en.wikipedia.org/wiki/IHeartMedia",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IHeartMedia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iuniverse",
+			"label": "iUniverse",
+			"wikidata": "Q1655053",
+			"aliases": [],
+			"explain": {
+				"standard": "A print-on-demand self-publishing service founded in 1999, in which Barnes & Noble once bought a 49% stake"
+			},
+			"link": "https://en.wikipedia.org/wiki/IUniverse",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IUniverse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iflix",
+			"label": "iflix",
+			"wikidata": "Q22909136",
+			"aliases": [],
+			"explain": {
+				"standard": "A Malaysian streaming service built for emerging markets, with over 25 million people using it by April 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iflix",
+			"facts": {
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Iflix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iinet",
+			"label": "iiNet",
+			"wikidata": "Q16252604",
+			"aliases": [],
+			"explain": {
+				"standard": "An Australian internet provider that began in a Perth garage in 1993; TPG bought it in 2015 for $1.56 billion and kept the name"
+			},
+			"link": "https://en.wikipedia.org/wiki/IiNet",
+			"facts": {
+				"year": 1993,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "IiNet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iptables",
+			"label": "iptables",
+			"wikidata": "Q284612",
+			"aliases": [],
+			"explain": {
+				"standard": "The Linux firewall tool that decides what happens to each network packet by running it through chains of rules"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iptables",
+			"facts": {},
+			"lookup": {
+				"wiki": "Iptables"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipxe",
+			"label": "iPXE",
+			"wikidata": "Q1371203",
+			"aliases": [],
+			"explain": {
+				"standard": "An open-source program that lets a computer start up over the network even when its hardware cannot, fetching files from web servers"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPXE",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "IPXE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imode",
+			"label": "i-mode",
+			"wikidata": "Q284305",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese mobile internet service run by NTT Docomo, with a button of its own on the phones and over 12,000 approved sites"
+			},
+			"link": "https://en.wikipedia.org/wiki/I-mode",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "I-mode"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i-opener",
+			"label": "i-Opener",
+			"wikidata": "Q12060651",
+			"aliases": [],
+			"explain": {
+				"standard": "A $99 internet appliance from Netpliance, sold below cost to push a monthly service until hobbyists turned it into a cheap PC"
+			},
+			"link": "https://en.wikipedia.org/wiki/I-Opener",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "I-Opener"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i-ready",
+			"label": "i-Ready",
+			"wikidata": "Q111732263",
+			"aliases": [],
+			"explain": {
+				"standard": "An online reading and maths program from Curriculum Associates, launched in 2011 and used by close to 14 million students"
+			},
+			"link": "https://en.wikipedia.org/wiki/I-Ready",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "I-Ready"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ilo",
+			"label": "iLO",
+			"wikidata": "Q528024",
+			"aliases": [
+				"Integrated Lights-Out"
+			],
+			"explain": {
+				"standard": "The management system built into HP and HPE servers, which lets an administrator reset or power up a machine from far away"
+			},
+			"link": "https://en.wikipedia.org/wiki/HPE_Integrated_Lights-Out",
+			"facts": {},
+			"lookup": {
+				"wiki": "HPE Integrated Lights-Out"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iseries",
+			"label": "iSeries",
+			"wikidata": "Q9137400",
+			"aliases": [],
+			"explain": {
+				"standard": "IBM's mid-sized business servers, sold under this name from 2000; they began as the AS/400 of 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_AS/400",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "IBM AS/400"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "izettle",
+			"label": "iZettle",
+			"wikidata": "Q16325128",
+			"aliases": [],
+			"explain": {
+				"standard": "A Swedish card-payment firm founded in 2010 that PayPal bought in 2018 for $2.2 billion; it now trades as Zettle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zettle",
+			"facts": {
+				"year": 2010,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Zettle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icloud-private-relay",
+			"label": "iCloud Private Relay",
+			"wikidata": "Q141585251",
+			"aliases": [],
+			"explain": {
+				"standard": "A privacy service that sends your web traffic through two separate relays, so neither knows both who you are and where you go"
+			},
+			"link": "https://en.wikipedia.org/wiki/ICloud_Private_Relay",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "ICloud Private Relay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes-lp",
+			"label": "iTunes LP",
+			"wikidata": "Q1946001",
+			"aliases": [],
+			"explain": {
+				"standard": "A format that bundled interactive album artwork and extras with the music, launched in 2009; Apple stopped taking new ones after March 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes_LP",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "ITunes LP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itunes-connect",
+			"label": "iTunes Connect",
+			"wikidata": "Q16973301",
+			"aliases": [],
+			"explain": {
+				"standard": "The Apple service producers used to publish music, podcasts and films to the iTunes Store; app makers used it until 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITunes_Connect",
+			"facts": {},
+			"lookup": {
+				"wiki": "ITunes Connect"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"icab",
+		"ique-player"
+	]
+}

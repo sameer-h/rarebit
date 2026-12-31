@@ -1,0 +1,340 @@
+{
+	"set": "hash-functions",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"md2": {
+			"langs": 14,
+			"views": 3540,
+			"so": null,
+			"links": null
+		},
+		"md4": {
+			"langs": 21,
+			"views": 10236,
+			"so": null,
+			"links": null
+		},
+		"md5": {
+			"langs": 46,
+			"views": 166368,
+			"so": null,
+			"links": null
+		},
+		"md6": {
+			"langs": 7,
+			"views": 7632,
+			"so": null,
+			"links": null
+		},
+		"sha-0": {
+			"langs": 3,
+			"views": 6474,
+			"so": null,
+			"links": null
+		},
+		"sha-1": {
+			"langs": 30,
+			"views": 123684,
+			"so": null,
+			"links": null
+		},
+		"sha-2": {
+			"langs": 28,
+			"views": 229014,
+			"so": null,
+			"links": null
+		},
+		"sha-3": {
+			"langs": 20,
+			"views": 78792,
+			"so": null,
+			"links": null
+		},
+		"kangarootwelve": {
+			"langs": 2,
+			"views": 276,
+			"so": null,
+			"links": null
+		},
+		"blake": {
+			"langs": 12,
+			"views": 41862,
+			"so": null,
+			"links": null
+		},
+		"blake2": {
+			"langs": 3,
+			"views": 1068,
+			"so": null,
+			"links": null
+		},
+		"blake3": {
+			"langs": 4,
+			"views": 2802,
+			"so": null,
+			"links": null
+		},
+		"ripemd": {
+			"langs": 16,
+			"views": 6888,
+			"so": null,
+			"links": null
+		},
+		"whirlpool": {
+			"langs": 12,
+			"views": 13560,
+			"so": null,
+			"links": null
+		},
+		"tiger-hash": {
+			"langs": 7,
+			"views": 3642,
+			"so": null,
+			"links": null
+		},
+		"haval": {
+			"langs": 6,
+			"views": 2352,
+			"so": null,
+			"links": null
+		},
+		"snefru": {
+			"langs": 5,
+			"views": 1464,
+			"so": null,
+			"links": null
+		},
+		"gost": {
+			"langs": 3,
+			"views": 2874,
+			"so": null,
+			"links": null
+		},
+		"streebog": {
+			"langs": 4,
+			"views": 3972,
+			"so": null,
+			"links": null
+		},
+		"sm3": {
+			"langs": 5,
+			"views": 4308,
+			"so": null,
+			"links": null
+		},
+		"lsh": {
+			"langs": 2,
+			"views": 792,
+			"so": null,
+			"links": null
+		},
+		"kupyna": {
+			"langs": 3,
+			"views": 1062,
+			"so": null,
+			"links": null
+		},
+		"grostl": {
+			"langs": 6,
+			"views": 1728,
+			"so": null,
+			"links": null
+		},
+		"jh": {
+			"langs": 3,
+			"views": 3666,
+			"so": null,
+			"links": null
+		},
+		"skein": {
+			"langs": 5,
+			"views": 4290,
+			"so": null,
+			"links": null
+		},
+		"shabal": {
+			"langs": 1,
+			"views": 636,
+			"so": null,
+			"links": null
+		},
+		"cubehash": {
+			"langs": 2,
+			"views": 1212,
+			"so": null,
+			"links": null
+		},
+		"fugue-hash": {
+			"langs": 2,
+			"views": 612,
+			"so": null,
+			"links": null
+		},
+		"lane": {
+			"langs": 1,
+			"views": 420,
+			"so": null,
+			"links": null
+		},
+		"simd": {
+			"langs": 2,
+			"views": 744,
+			"so": null,
+			"links": null
+		},
+		"spectral-hash": {
+			"langs": 1,
+			"views": 474,
+			"so": null,
+			"links": null
+		},
+		"nasha": {
+			"langs": 1,
+			"views": 252,
+			"so": null,
+			"links": null
+		},
+		"sandstorm": {
+			"langs": 1,
+			"views": 258,
+			"so": null,
+			"links": null
+		},
+		"ecoh": {
+			"langs": 2,
+			"views": 852,
+			"so": null,
+			"links": null
+		},
+		"fsb": {
+			"langs": 2,
+			"views": 1002,
+			"so": null,
+			"links": null
+		},
+		"swifft": {
+			"langs": 3,
+			"views": 2208,
+			"so": null,
+			"links": null
+		},
+		"vsh": {
+			"langs": 3,
+			"views": 1110,
+			"so": null,
+			"links": null
+		},
+		"smash": {
+			"langs": 1,
+			"views": 186,
+			"so": null,
+			"links": null
+		},
+		"panama": {
+			"langs": 5,
+			"views": 774,
+			"so": null,
+			"links": null
+		},
+		"radiogatun": {
+			"langs": 5,
+			"views": 1914,
+			"so": null,
+			"links": null
+		},
+		"mdc-2": {
+			"langs": 4,
+			"views": 1308,
+			"so": null,
+			"links": null
+		},
+		"mash-1": {
+			"langs": 2,
+			"views": 528,
+			"so": null,
+			"links": null
+		},
+		"n-hash": {
+			"langs": 6,
+			"views": 372,
+			"so": null,
+			"links": null
+		},
+		"quark": {
+			"langs": 1,
+			"views": 462,
+			"so": null,
+			"links": null
+		},
+		"fork-256": {
+			"langs": 1,
+			"views": 150,
+			"so": null,
+			"links": null
+		},
+		"has-160": {
+			"langs": 5,
+			"views": 582,
+			"so": null,
+			"links": null
+		},
+		"has-v": {
+			"langs": 1,
+			"views": 138,
+			"so": null,
+			"links": null
+		},
+		"ascon": {
+			"langs": 2,
+			"views": 11016,
+			"so": null,
+			"links": null
+		},
+		"bcrypt": {
+			"langs": 15,
+			"views": 88746,
+			"so": null,
+			"links": null
+		},
+		"scrypt": {
+			"langs": 15,
+			"views": 29220,
+			"so": null,
+			"links": null
+		},
+		"argon2": {
+			"langs": 13,
+			"views": 75384,
+			"so": null,
+			"links": null
+		},
+		"yescrypt": {
+			"langs": 4,
+			"views": 10266,
+			"so": null,
+			"links": null
+		},
+		"lyra2": {
+			"langs": 3,
+			"views": 1536,
+			"so": null,
+			"links": null
+		},
+		"balloon": {
+			"langs": 3,
+			"views": 2100,
+			"so": null,
+			"links": null
+		},
+		"pbkdf2": {
+			"langs": 11,
+			"views": 67698,
+			"so": null,
+			"links": null
+		}
+	}
+}

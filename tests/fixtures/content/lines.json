@@ -1,0 +1,144 @@
+{
+	"languages": {
+		"help": "Any language used to write programs. Markup such as HTML or CSS does not count.",
+		"about": {
+			"java": "Source compiles to bytecode that a virtual machine runs, so the same build works on many kinds of computer",
+			"c": "Created at Bell Labs in the early 1970s so that Unix could be rewritten in something more portable than assembly code",
+			"csharp": "Announced by Microsoft in 2000 alongside .NET, it borrows much of its syntax from Java and C++",
+			"kotlin": "Made by JetBrains, it runs on the Java virtual machine and became Google's preferred language for Android apps",
+			"cobol": "Designed around business records in 1959, and a great deal of banking software still runs on it",
+			"clojure": "A Lisp that runs on the Java virtual machine and treats its data as unchangeable by default",
+			"erlang": "Built at Ericsson to keep phone switches running, with lightweight processes that pass messages to each other",
+			"apl": "Its programs use a set of special symbols and work on whole arrays at once, which keeps them extremely short",
+			"python": "Block structure comes from indentation instead of braces, and its name comes from a British comedy troupe"
+		},
+		"links": {
+			"java": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+			"python": "https://en.wikipedia.org/wiki/Python_(programming_language)"
+		},
+		"picks": ["c"]
+	},
+	"unix": {
+		"help": "Any command typed into a Unix terminal. Windows-only ones like ipconfig don't count.",
+		"about": {
+			"cd": "Changes the working directory, and it must be built into the shell itself, because a separate program could not alter its parent's directory",
+			"cat": "Prints files one after another to the output, which is where its name, short for concatenate, comes from",
+			"chmod": "Sets who may read, write or run a file, using either letters or a three-digit number such as 755",
+			"chown": "Hands a file over to a different user or group, and on most systems only an administrator may do it",
+			"awk": "Named after the initials of its three authors, it reads text line by line and runs a small program on each",
+			"egrep": "A version of grep that understands extended patterns, now mostly replaced by grep with the -E option",
+			"tee": "Copies what it reads to both a file and the screen, and gets its name from the T-shaped pipe fitting"
+		},
+		"links": {
+			"cd": "https://en.wikipedia.org/wiki/Cd_(command)",
+			"chmod": "https://en.wikipedia.org/wiki/Chmod",
+			"cat": "https://en.wikipedia.org/wiki/Cat_(Unix)"
+		}
+	},
+	"http": {
+		"help": "Any three-digit code a web server sends back. GET and POST are not status codes.",
+		"about": {
+			"200": "The reply that means the request worked and the body holds what was asked for",
+			"403": "The server understood the request and will not do it, even for someone who has already proved who they are",
+			"301": "Tells browsers and search engines that a page has moved for good, and that the new address should be used from now on",
+			"201": "Sent after a request has made something new, such as a fresh record, and usually says where to find it",
+			"204": "Says the request worked and there is nothing to send back, so the page stays where it is",
+			"408": "Sent by a server that gave up waiting for the client to finish sending its request",
+			"418": "Began as an April Fools' joke in 1998 about a teapot that cannot brew coffee, and some servers answer with it today"
+		},
+		"links": {
+			"200": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes",
+			"418": "https://en.wikipedia.org/wiki/Hyper_Text_Coffee_Pot_Control_Protocol"
+		}
+	},
+	"git": {
+		"help": "Any action word typed after git. Hosting sites such as GitHub do not count.",
+		"about": {
+			"add": "Puts a change into the staging area, so the next commit holds exactly what you chose and nothing else",
+			"branch": "Creates, lists or deletes lines of work, and a new one is just a small file holding a commit's name",
+			"diff": "Shows what changed between two versions, and with no arguments it compares your working files with the staging area",
+			"revert": "Undoes an earlier commit by adding a new one that does the opposite, so shared history is never rewritten",
+			"blame": "Shows who last changed each line of a file, and in which commit",
+			"bisect": "Finds the commit that introduced a bug by halving the range of history to test, over and over",
+			"reflog": "Keeps a local record of where your branches have pointed, which can bring back commits that seem lost",
+			"worktree": "Lets one repository be checked out in several folders at once, each on its own branch"
+		},
+		"links": {
+			"add": "https://en.wikipedia.org/wiki/Git"
+		}
+	},
+	"structures": {
+		"help": "Any way of organising data in a program. A sort such as quicksort does not count.",
+		"about": {
+			"array": "Items sit side by side in memory, so any one can be reached directly from its position number",
+			"bst": "Each node keeps smaller values on its left and larger ones on its right, which makes searching fast when it is balanced",
+			"heap": "A tree arranged so the largest or smallest item is always at the top, which is how priority queues are usually built",
+			"avl-tree": "Rebalances itself after every insert, and was the first self-balancing search tree, published in 1962",
+			"bloom-filter": "Answers whether an item may be in a set using very little space, and can give false alarms but never misses",
+			"b-plus-tree": "Keeps every value in its leaves, which are linked in order, so range scans are fast, as in many database indexes",
+			"rope": "Stores a long string as a tree of short pieces, so joining or splitting huge texts avoids copying them",
+			"trie": "Spells out words one letter per step down a tree, so every word sharing a start shares a path"
+		},
+		"links": {
+			"array": "https://en.wikipedia.org/wiki/Array_(data_structure)",
+			"heap": "https://en.wikipedia.org/wiki/Heap_(data_structure)",
+			"trie": "https://en.wikipedia.org/wiki/Trie",
+			"bloom-filter": "https://en.wikipedia.org/wiki/Bloom_filter",
+			"avl-tree": "https://en.wikipedia.org/wiki/AVL_tree",
+			"rope": "https://en.wikipedia.org/wiki/Rope_(data_structure)"
+		}
+	},
+	"hashes": {
+		"help": "Any formula that shrinks data to a short fixed code. Ciphers like AES do not count.",
+		"about": {
+			"md5": "Once a standard for checksums, it is now broken for security because different inputs can be made to give the same output",
+			"sha-3": "Chosen in 2012 from a public contest, and built on a different design from SHA-1 and SHA-2",
+			"argon2": "Won a public password hashing contest in 2015 and is built to demand a lot of memory from anyone trying to crack it",
+			"bcrypt": "Built in 1999 on the Blowfish cipher, with a cost factor that can be raised as computers get faster",
+			"md4": "Designed by Ron Rivest in 1990 and the forerunner of MD5, it is long broken and now rare outside a few old protocols",
+			"whirlpool": "Designed by Vincent Rijmen and Paulo Barreto, and named after a spiral galaxy",
+			"tiger": "Built for speed on 64-bit machines by Ross Anderson and Eli Biham in the 1990s",
+			"sha-1": "Produces a 160-bit result, and was long used to sign web certificates until practical collisions were shown in 2017"
+		},
+		"links": {
+			"md5": "https://en.wikipedia.org/wiki/MD5",
+			"sha-3": "https://en.wikipedia.org/wiki/SHA-3",
+			"argon2": "https://en.wikipedia.org/wiki/Argon2",
+			"sha-1": "https://en.wikipedia.org/wiki/SHA-1"
+		}
+	},
+	"sorting": {
+		"about": {
+			"bubble-sort": "Swaps neighbouring items that are in the wrong order, over and over, and is mostly taught as what not to use",
+			"bogosort": "Shuffles the list at random until it happens to be in order, so its running time has no upper limit",
+			"heapsort": "Builds a heap and repeatedly takes the largest item from it, guaranteeing n log n time without extra memory",
+			"radix-sort": "Sorts numbers digit by digit without comparing any two of them, much as old punched-card sorters did",
+			"bucket-sort": "Drops items into ranges called buckets, sorts each bucket and joins them, and works best when values are spread evenly",
+			"cocktail-shaker-sort": "A bubble sort that alternates direction on each pass, so small values near the end move forward quickly",
+			"sleep-sort": "Starts one timer per number, with a delay equal to its value, and prints each as its timer ends"
+		},
+		"links": {
+			"heapsort": "https://en.wikipedia.org/wiki/Heapsort",
+			"bubble-sort": "https://en.wikipedia.org/wiki/Bubble_sort",
+			"bogosort": "https://en.wikipedia.org/wiki/Bogosort"
+		}
+	},
+	"graph": {
+		"about": {
+			"bfs": "Visits every node one step away, then every node two steps away, and so on, so it finds fewest-hop paths",
+			"a-star": "Searches for a shortest path guided by an estimate of the distance left, and is widely used for routes in games",
+			"kruskal": "Builds a minimum spanning tree by adding the cheapest edge that does not close a loop, until all nodes are joined",
+			"bellman-ford": "Finds shortest paths even when some edges have negative weights, and can detect a cycle that keeps lowering the total",
+			"ford-fulkerson": "Finds the largest flow through a network by repeatedly pushing more along any path that still has spare capacity",
+			"edmonds-karp": "A version of Ford–Fulkerson that always uses the path with the fewest edges, which puts a limit on the running time",
+			"johnson": "Finds shortest paths between every pair of nodes in a sparse graph by reweighting edges first to remove negative ones",
+			"boruvka": "Published in 1926 to plan an electric grid in Moravia, and one of the oldest algorithms for a minimum spanning tree"
+		},
+		"links": {
+			"bfs": "https://en.wikipedia.org/wiki/Breadth-first_search",
+			"a-star": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+			"kruskal": "https://en.wikipedia.org/wiki/Kruskal%27s_algorithm",
+			"boruvka": "https://en.wikipedia.org/wiki/Bor%C5%AFvka%27s_algorithm"
+		}
+	}
+}

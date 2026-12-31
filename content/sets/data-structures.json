@@ -1,0 +1,1912 @@
+{
+	"id": "data-structures",
+	"title": "Data structures",
+	"rule": "curated",
+	"scope": "A named data structure or abstract data type with an English Wikipedia article of its own, as its list of data structures names them (arrays, lists, trees, heaps, hash-based and graph structures, and the abstract types and composite types such as stack, queue, string and record), but not primitive types, algorithms, database systems or general programming constructs.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "array-data-structure",
+			"label": "Array",
+			"wikidata": "Q186152",
+			"aliases": [
+				"Arrays"
+			],
+			"explain": {
+				"hard": "Lays same-sized elements side by side so any slot's address is computed straight from its index"
+			},
+			"link": "https://en.wikipedia.org/wiki/Array_(data_structure)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Array (data structure)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "associative-array",
+			"label": "Associative array",
+			"wikidata": "Q80585",
+			"aliases": [
+				"Map",
+				"Dictionary",
+				"Dict",
+				"Key value store"
+			],
+			"explain": {
+				"hard": "Maps each key to one value, supporting lookup, insert and remove; many languages build it in or supply it as a library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Associative_array",
+			"facts": {},
+			"lookup": {
+				"wiki": "Associative array",
+				"so": "dictionary"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bit-array",
+			"label": "Bit array",
+			"wikidata": "Q1992074",
+			"aliases": [
+				"Bitset",
+				"Bit vector",
+				"Bit string"
+			],
+			"explain": {
+				"hard": "Packs flags one bit each into machine words, so one instruction works on many at once; a handy way to build a simple set"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bit_array",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bit array"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "circular-buffer",
+			"label": "Circular buffer",
+			"wikidata": "Q1224994",
+			"aliases": [
+				"Ring buffer",
+				"Cyclic buffer",
+				"Circular queue"
+			],
+			"explain": {
+				"hard": "A fixed block of memory treated as if its ends were joined, so once it is full each new write overwrites the oldest data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Circular_buffer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Circular buffer",
+				"so": "circular-buffer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dynamic-array",
+			"label": "Dynamic array",
+			"wikidata": "Q128555",
+			"aliases": [
+				"Growable array",
+				"Resizable array",
+				"ArrayList",
+				"Vector"
+			],
+			"explain": {
+				"hard": "An array that can be resized, lifting the fixed capacity of a plain one; many mainstream standard libraries supply one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dynamic_array",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dynamic array",
+				"so": "dynamic-arrays"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gap-buffer",
+			"label": "Gap buffer",
+			"wikidata": "Q3646602",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps a movable empty gap inside the text, so typing at the cursor needs no shifting; common in text editors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gap_buffer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gap buffer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lookup-table",
+			"label": "Lookup table",
+			"wikidata": "Q690265",
+			"aliases": [
+				"LUT"
+			],
+			"explain": {
+				"hard": "Replaces a calculation with an array read of a precomputed answer, trading memory for time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lookup_table",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lookup table"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bitboard",
+			"label": "Bitboard",
+			"wikidata": "Q746674",
+			"aliases": [],
+			"explain": {
+				"hard": "A bit array with one bit per square of a game board, used by programs that play board games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bitboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bitboard",
+				"so": "bitboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sparse-matrix",
+			"label": "Sparse matrix",
+			"wikidata": "Q1050404",
+			"aliases": [
+				"Sparse array"
+			],
+			"explain": {
+				"hard": "A grid in which most entries are zero, so a program can store and process only the few that are not"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sparse_matrix",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sparse matrix",
+				"so": "sparse-matrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "matrix",
+			"label": "Matrix",
+			"wikidata": "Q44337",
+			"aliases": [],
+			"explain": {
+				"hard": "A rectangular grid of numbers in rows and columns; some programming languages represent one as an array of arrays"
+			},
+			"link": "https://en.wikipedia.org/wiki/Matrix_(mathematics)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Matrix (mathematics)",
+				"so": "matrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "parallel-array",
+			"label": "Parallel array",
+			"wikidata": "Q4344917",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps each field of a record in its own array, so the same index across all of them reads as one record"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parallel_array",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parallel array"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "list",
+			"label": "List",
+			"wikidata": "Q27948",
+			"aliases": [
+				"Sequence",
+				"Lists"
+			],
+			"explain": {
+				"hard": "A finite, ordered collection of items, the computer version of the mathematical sequence or tuple"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_(abstract_data_type)",
+			"facts": {},
+			"lookup": {
+				"wiki": "List (abstract data type)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linked-list",
+			"label": "Linked list",
+			"wikidata": "Q7003418",
+			"aliases": [
+				"Singly linked list",
+				"Circular linked list",
+				"Linked lists"
+			],
+			"explain": {
+				"hard": "Each node holds a value and a reference to the next, so splicing in an item is cheap but reaching item n means walking n nodes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linked_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Linked list",
+				"so": "linked-list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "doubly-linked-list",
+			"label": "Doubly linked list",
+			"wikidata": "Q5300179",
+			"aliases": [],
+			"explain": {
+				"hard": "Every node links both forwards and backwards, like two singly linked lists over the same items in opposite orders"
+			},
+			"link": "https://en.wikipedia.org/wiki/Doubly_linked_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Doubly linked list",
+				"so": "doubly-linked-list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "skip-list",
+			"label": "Skip list",
+			"wikidata": "Q2005893",
+			"aliases": [],
+			"explain": {
+				"hard": "Layers of ever sparser linked lists let a search leap ahead; probabilistic, with fast average search and insertion in sorted data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Skip_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Skip list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "unrolled-linked-list",
+			"label": "Unrolled linked list",
+			"wikidata": "Q4388313",
+			"aliases": [],
+			"explain": {
+				"hard": "A linked list that stores several elements per node, which helps cache behaviour and cuts the per-item pointer overhead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unrolled_linked_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Unrolled linked list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xor-linked-list",
+			"label": "XOR linked list",
+			"wikidata": "Q607967",
+			"aliases": [
+				"XOR list"
+			],
+			"explain": {
+				"hard": "Stores the XOR of the previous and next addresses in a single field, giving a doubly linked list with one link per node"
+			},
+			"link": "https://en.wikipedia.org/wiki/XOR_linked_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "XOR linked list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "association-list",
+			"label": "Association list",
+			"wikidata": "Q4809579",
+			"aliases": [
+				"Alist"
+			],
+			"explain": {
+				"hard": "A linked list of key and value pairs searched one by one; simple, and only efficient for very few keys; a Lisp staple"
+			},
+			"link": "https://en.wikipedia.org/wiki/Association_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Association list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "self-organizing-list",
+			"label": "Self-organizing list",
+			"wikidata": "Q7448156",
+			"aliases": [
+				"Self-organising list"
+			],
+			"explain": {
+				"hard": "Moves frequently accessed items toward the head, so repeated linear searches get faster as it learns what is popular"
+			},
+			"link": "https://en.wikipedia.org/wiki/Self-organizing_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Self-organizing list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zipper",
+			"label": "Zipper",
+			"wikidata": "Q6577686",
+			"aliases": [],
+			"explain": {
+				"hard": "A way of holding a focus inside a structure so it can be walked and edited there, especially in purely functional languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zipper_(data_structure)",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Zipper (data structure)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rope",
+			"label": "Rope",
+			"wikidata": "Q1156047",
+			"aliases": [
+				"Cord"
+			],
+			"explain": {
+				"hard": "A tree of small strings joined together, so an editor can insert, delete and index in very long text without copying it all"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rope_(data_structure)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rope (data structure)",
+				"so": "rope"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "piece-table",
+			"label": "Piece table",
+			"wikidata": "Q7191370",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps the original file untouched and records edits as spans pointing into it and into a buffer of inserted text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Piece_table",
+			"facts": {},
+			"lookup": {
+				"wiki": "Piece table"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "difference-list",
+			"label": "Difference list",
+			"wikidata": "Q1224342",
+			"aliases": [],
+			"explain": {
+				"hard": "A list that joins another in constant time, built either from first-class functions or from unification"
+			},
+			"link": "https://en.wikipedia.org/wiki/Difference_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Difference list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stack",
+			"label": "Stack",
+			"wikidata": "Q177929",
+			"aliases": [
+				"LIFO",
+				"Stacks"
+			],
+			"explain": {
+				"hard": "Last in, first out: push adds an item on top and pop takes back the most recent one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stack_(abstract_data_type)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stack (abstract data type)",
+				"so": "stack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "call-stack",
+			"label": "Call stack",
+			"wikidata": "Q759899",
+			"aliases": [
+				"Execution stack",
+				"Program stack"
+			],
+			"explain": {
+				"hard": "Stores information about the subroutines a program is partway through running; it is just a stack put to that job"
+			},
+			"link": "https://en.wikipedia.org/wiki/Call_stack",
+			"facts": {},
+			"lookup": {
+				"wiki": "Call stack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "queue",
+			"label": "Queue",
+			"wikidata": "Q220543",
+			"aliases": [
+				"FIFO",
+				"Queues"
+			],
+			"explain": {
+				"hard": "First in, first out: items join at the rear and leave from the front, like people waiting in a line"
+			},
+			"link": "https://en.wikipedia.org/wiki/Queue_(abstract_data_type)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Queue (abstract data type)",
+				"so": "queue"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "deque",
+			"label": "Double-ended queue",
+			"wikidata": "Q1192005",
+			"aliases": [
+				"Deque"
+			],
+			"explain": {
+				"hard": "A queue open at both ends, generalising the stack and the queue so items go in or out on either side"
+			},
+			"link": "https://en.wikipedia.org/wiki/Double-ended_queue",
+			"facts": {},
+			"lookup": {
+				"wiki": "Double-ended queue",
+				"so": "deque"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "priority-queue",
+			"label": "Priority queue",
+			"wikidata": "Q629283",
+			"aliases": [],
+			"explain": {
+				"hard": "Serves the item with the highest priority first rather than the oldest; Java's version ranks the lowest value highest"
+			},
+			"link": "https://en.wikipedia.org/wiki/Priority_queue",
+			"facts": {},
+			"lookup": {
+				"wiki": "Priority queue",
+				"so": "priority-queue"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "set",
+			"label": "Set",
+			"wikidata": "Q1514741",
+			"aliases": [
+				"Sets"
+			],
+			"explain": {
+				"hard": "Holds distinct values in no particular order, and is mostly used to ask whether a value is a member"
+			},
+			"link": "https://en.wikipedia.org/wiki/Set_(abstract_data_type)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Set (abstract data type)",
+				"so": "set"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "multiset",
+			"label": "Multiset",
+			"wikidata": "Q864377",
+			"aliases": [
+				"Bag"
+			],
+			"explain": {
+				"hard": "A set that remembers repeats, so each element has a count and {a, a, b} differs from {a, b}"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multiset",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multiset",
+				"so": "multiset"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tuple",
+			"label": "Tuple",
+			"wikidata": "Q600590",
+			"aliases": [
+				"Tuples"
+			],
+			"explain": {
+				"hard": "A finite sequence of elements; with two it is an ordered pair and with three a triple"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tuple",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tuple",
+				"so": "tuples"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "record",
+			"label": "Record",
+			"wikidata": "Q2470517",
+			"aliases": [
+				"Struct"
+			],
+			"explain": {
+				"hard": "A bundle of named fields, possibly of different types, fixed in number and order; also called a struct"
+			},
+			"link": "https://en.wikipedia.org/wiki/Record_(computer_science)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Record (computer science)",
+				"so": "struct"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "string",
+			"label": "String",
+			"wikidata": "Q184754",
+			"aliases": [
+				"Strings"
+			],
+			"explain": {
+				"hard": "A sequence of characters, often held as an array of bytes in some character encoding"
+			},
+			"link": "https://en.wikipedia.org/wiki/String_(computer_science)",
+			"facts": {},
+			"lookup": {
+				"wiki": "String (computer science)",
+				"so": "string"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tagged-union",
+			"label": "Tagged union",
+			"wikidata": "Q7675229",
+			"aliases": [
+				"Variant",
+				"Sum type",
+				"Discriminated union",
+				"Disjoint union",
+				"Variant record"
+			],
+			"explain": {
+				"hard": "Holds a value of one of several fixed types plus a tag saying which, the basis of variants and sum types"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tagged_union",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tagged union"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "union-type",
+			"label": "Union type",
+			"wikidata": "Q893290",
+			"aliases": [
+				"C union"
+			],
+			"explain": {
+				"hard": "Lets one patch of memory hold a float or an int but only one at a time, unlike a record which holds both"
+			},
+			"link": "https://en.wikipedia.org/wiki/Union_type",
+			"facts": {},
+			"lookup": {
+				"wiki": "Union type"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graph",
+			"label": "Graph",
+			"wikidata": "Q2479726",
+			"aliases": [
+				"Directed graph",
+				"Undirected graph",
+				"Graphs"
+			],
+			"explain": {
+				"hard": "Nodes joined by edges, directed or not, bringing the graph theory of mathematics into programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graph_(abstract_data_type)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Graph (abstract data type)",
+				"so": "graph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tree",
+			"label": "Tree",
+			"wikidata": "Q223655",
+			"aliases": [
+				"Trees"
+			],
+			"explain": {
+				"hard": "Nodes in a hierarchy where each has one parent except the root, so every child is the root of its own subtree"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tree_(abstract_data_type)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tree (abstract data type)",
+				"so": "tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "binary-tree",
+			"label": "Binary tree",
+			"wikidata": "Q380172",
+			"aliases": [
+				"Binary trees"
+			],
+			"explain": {
+				"hard": "No node has more than two children, named left and right; the shape under many search trees and heaps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Binary tree",
+				"so": "binary-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "binary-search-tree",
+			"label": "Binary search tree",
+			"wikidata": "Q623818",
+			"aliases": [
+				"BST",
+				"Ordered binary tree",
+				"Sorted binary tree"
+			],
+			"explain": {
+				"hard": "Smaller keys go left and larger keys go right, so a lookup follows one path as long as the tree is tall"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_search_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Binary search tree",
+				"so": "binary-search-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "avl-tree",
+			"label": "AVL tree",
+			"wikidata": "Q300159",
+			"aliases": [
+				"AVL"
+			],
+			"explain": {
+				"hard": "A search tree rebalanced by rotations so sibling subtree heights never differ by more than one; the first self-balancing one invented"
+			},
+			"link": "https://en.wikipedia.org/wiki/AVL_tree",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "AVL tree",
+				"so": "avl-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "red-black-tree",
+			"label": "Red–black tree",
+			"wikidata": "Q506496",
+			"aliases": [
+				"RB tree"
+			],
+			"explain": {
+				"hard": "Colours each node red or black and uses those colours to keep a search tree roughly balanced"
+			},
+			"link": "https://en.wikipedia.org/wiki/Red%E2%80%93black_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Red–black tree",
+				"so": "red-black-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "b-tree",
+			"label": "B-tree",
+			"wikidata": "Q677051",
+			"aliases": [],
+			"explain": {
+				"hard": "A balanced search tree whose nodes can have many children, a generalisation of the binary search tree"
+			},
+			"link": "https://en.wikipedia.org/wiki/B-tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "B-tree",
+				"so": "b-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "b-plus-tree",
+			"label": "B+ tree",
+			"wikidata": "Q285861",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps every record in its leaves, which are chained together in order, so scanning a range is a walk along a list"
+			},
+			"link": "https://en.wikipedia.org/wiki/B+_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "B+ tree",
+				"so": "b-plus-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "two-three-tree",
+			"label": "2–3 tree",
+			"wikidata": "Q169338",
+			"aliases": [
+				"Two-three tree"
+			],
+			"explain": {
+				"hard": "Every parent has two or three children, which makes it the B-tree of order 3; John Hopcroft came up with it in 1970"
+			},
+			"link": "https://en.wikipedia.org/wiki/2%E2%80%933_tree",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "2–3 tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-three-four-tree",
+			"label": "2–3–4 tree",
+			"wikidata": "Q169233",
+			"aliases": [],
+			"explain": {
+				"hard": "Nodes hold one, two or three items and have two, three or four children, a balanced structure for building dictionaries"
+			},
+			"link": "https://en.wikipedia.org/wiki/2%E2%80%933%E2%80%934_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "2–3–4 tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "splay-tree",
+			"label": "Splay tree",
+			"wikidata": "Q80729",
+			"aliases": [],
+			"explain": {
+				"hard": "Moves each accessed node up to the root, so items used recently are quick to reach again"
+			},
+			"link": "https://en.wikipedia.org/wiki/Splay_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Splay tree",
+				"so": "splay-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "treap",
+			"label": "Treap",
+			"wikidata": "Q1757700",
+			"aliases": [
+				"Randomized binary search tree"
+			],
+			"explain": {
+				"hard": "A search tree on the keys and a heap on random priorities at once, which keeps its shape balanced in expectation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Treap",
+			"facts": {},
+			"lookup": {
+				"wiki": "Treap",
+				"so": "treap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scapegoat-tree",
+			"label": "Scapegoat tree",
+			"wikidata": "Q3566140",
+			"aliases": [],
+			"explain": {
+				"hard": "A balanced search tree from Arne Andersson in 1989, then found again independently by Galperin and Rivest in 1993"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scapegoat_tree",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Scapegoat tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aa-tree",
+			"label": "AA tree",
+			"wikidata": "Q3490262",
+			"aliases": [],
+			"explain": {
+				"hard": "A simpler kind of balanced search tree named for its Swedish inventor Arne Andersson"
+			},
+			"link": "https://en.wikipedia.org/wiki/AA_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "AA tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cartesian-tree",
+			"label": "Cartesian tree",
+			"wikidata": "Q5047286",
+			"aliases": [],
+			"explain": {
+				"hard": "Built from a sequence by making its minimum the root and recursing on each side; reading it in order gives the sequence back"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cartesian_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cartesian tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fenwick-tree",
+			"label": "Fenwick tree",
+			"wikidata": "Q1276370",
+			"aliases": [
+				"Binary indexed tree"
+			],
+			"explain": {
+				"hard": "Stores an array so that prefix sums and updates are both efficient; also known as a binary indexed tree"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fenwick_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fenwick tree",
+				"so": "fenwick-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "segment-tree",
+			"label": "Segment tree",
+			"wikidata": "Q2377385",
+			"aliases": [],
+			"explain": {
+				"hard": "Answers a sum, product, maximum or minimum over any stretch of an array in logarithmic time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segment_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Segment tree",
+				"so": "segment-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "interval-tree",
+			"label": "Interval tree",
+			"wikidata": "Q6057306",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds intervals so it can quickly find all that overlap a given point or interval, such as roads inside a map window"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interval_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Interval tree",
+				"so": "interval-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "range-tree",
+			"label": "Range tree",
+			"wikidata": "Q818944",
+			"aliases": [],
+			"explain": {
+				"hard": "An ordered tree of points that reports every point in a range; faster queries than a k-d tree but more storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/Range_tree",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "Range tree",
+				"so": "range-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "k-d-tree",
+			"label": "K-d tree",
+			"wikidata": "Q309949",
+			"aliases": [
+				"K dimensional tree"
+			],
+			"explain": {
+				"hard": "Splits k-dimensional space one axis at a time to organise points for searches on several keys at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/K-d_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "K-d tree",
+				"so": "kdtree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "quadtree",
+			"label": "Quadtree",
+			"wikidata": "Q934791",
+			"aliases": [],
+			"explain": {
+				"hard": "Each internal node splits a two-dimensional region into exactly four quadrants, again and again"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quadtree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Quadtree",
+				"so": "quadtree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "octree",
+			"label": "Octree",
+			"wikidata": "Q1143237",
+			"aliases": [
+				"Oct tree"
+			],
+			"explain": {
+				"hard": "The three-dimensional cousin of the quadtree, with eight children per node; used in 3D graphics and game engines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Octree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Octree",
+				"so": "octree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "r-tree",
+			"label": "R-tree",
+			"wikidata": "Q1198051",
+			"aliases": [],
+			"explain": {
+				"hard": "Indexes rectangles and polygons by grouping nearby ones, so it can answer \"museums within 2 km of me\""
+			},
+			"link": "https://en.wikipedia.org/wiki/R-tree",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "R-tree",
+				"so": "r-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "trie",
+			"label": "Trie",
+			"wikidata": "Q387015",
+			"aliases": [
+				"Prefix tree",
+				"Digital tree"
+			],
+			"explain": {
+				"hard": "Spells each key out along a path of characters, so keys with a shared prefix share their first nodes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trie",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trie",
+				"so": "trie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "radix-tree",
+			"label": "Radix tree",
+			"wikidata": "Q1356176",
+			"aliases": [
+				"Radix trie",
+				"Compact prefix tree",
+				"Patricia tree"
+			],
+			"explain": {
+				"hard": "A trie squeezed by merging every only-child node into its parent, with edges labelled by whole runs of characters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Radix_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Radix tree",
+				"so": "radix-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "suffix-tree",
+			"label": "Suffix tree",
+			"wikidata": "Q1426863",
+			"aliases": [],
+			"explain": {
+				"hard": "A compressed trie of every suffix of a text, which makes many string searches fast"
+			},
+			"link": "https://en.wikipedia.org/wiki/Suffix_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Suffix tree",
+				"so": "suffix-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "suffix-array",
+			"label": "Suffix array",
+			"wikidata": "Q281472",
+			"aliases": [],
+			"explain": {
+				"hard": "A sorted array of all the suffixes of a string, used in full-text indices and data compression"
+			},
+			"link": "https://en.wikipedia.org/wiki/Suffix_array",
+			"facts": {},
+			"lookup": {
+				"wiki": "Suffix array",
+				"so": "suffix-array"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ternary-search-tree",
+			"label": "Ternary search tree",
+			"wikidata": "Q2859802",
+			"aliases": [
+				"TST"
+			],
+			"explain": {
+				"hard": "A trie whose nodes branch like a binary search tree; more compact than a plain trie but slower, used for spell-checking"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ternary_search_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ternary search tree",
+				"so": "ternary-search-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "merkle-tree",
+			"label": "Merkle tree",
+			"wikidata": "Q14746",
+			"aliases": [
+				"Hash tree"
+			],
+			"explain": {
+				"hard": "Each leaf stores a block's cryptographic hash and each parent hashes its children, so huge data can be verified cheaply"
+			},
+			"link": "https://en.wikipedia.org/wiki/Merkle_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Merkle tree",
+				"so": "merkle-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "van-emde-boas-tree",
+			"label": "Van Emde Boas tree",
+			"wikidata": "Q837274",
+			"aliases": [
+				"vEB tree",
+				"Van Emde Boas priority queue"
+			],
+			"explain": {
+				"hard": "Implements an associative array on m-bit integer keys with every operation logarithmic in m; a team under Peter van Emde Boas devised it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Van_Emde_Boas_tree",
+			"facts": {
+				"year": 1975
+			},
+			"lookup": {
+				"wiki": "Van Emde Boas tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heap",
+			"label": "Heap",
+			"wikidata": "Q274089",
+			"aliases": [
+				"Max heap",
+				"Min heap",
+				"Heaps"
+			],
+			"explain": {
+				"hard": "A tree where every parent is at least as large (max heap) or as small (min heap) as its children, so the extreme sits at the root"
+			},
+			"link": "https://en.wikipedia.org/wiki/Heap_(data_structure)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Heap (data structure)",
+				"so": "heap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "binary-heap",
+			"label": "Binary heap",
+			"wikidata": "Q803847",
+			"aliases": [],
+			"explain": {
+				"hard": "A heap shaped as a binary tree, devised by J. W. J. Williams for heapsort and a common base for priority queues"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_heap",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "Binary heap",
+				"so": "binary-heap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "binomial-heap",
+			"label": "Binomial heap",
+			"wikidata": "Q864032",
+			"aliases": [],
+			"explain": {
+				"hard": "A priority queue made of special trees that lets two heaps be merged in logarithmic time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binomial_heap",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "Binomial heap",
+				"so": "binomial-heap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fibonacci-heap",
+			"label": "Fibonacci heap",
+			"wikidata": "Q1410737",
+			"aliases": [],
+			"explain": {
+				"hard": "Beats binary and binomial heaps on amortized priority-queue time; the Fibonacci numbers appear in its analysis, hence the name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fibonacci_heap",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Fibonacci heap",
+				"so": "fibonacci-heap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pairing-heap",
+			"label": "Pairing heap",
+			"wikidata": "Q17152481",
+			"aliases": [],
+			"explain": {
+				"hard": "A simplified Fibonacci heap that is easy to implement and fast in practice, a robust choice for Prim's algorithm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pairing_heap",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Pairing heap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leftist-tree",
+			"label": "Leftist tree",
+			"wikidata": "Q627595",
+			"aliases": [
+				"Leftist heap"
+			],
+			"explain": {
+				"hard": "A priority queue on a binary tree that deliberately leans left: each node keeps the shorter path to a leaf on its right"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leftist_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Leftist tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "skew-heap",
+			"label": "Skew heap",
+			"wikidata": "Q4893208",
+			"aliases": [],
+			"explain": {
+				"hard": "A heap with no balance rule at all; one special merge does all its work and merges faster than a binary heap's"
+			},
+			"link": "https://en.wikipedia.org/wiki/Skew_heap",
+			"facts": {},
+			"lookup": {
+				"wiki": "Skew heap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "disjoint-set",
+			"label": "Disjoint-set data structure",
+			"wikidata": "Q1259393",
+			"aliases": [
+				"Union-find",
+				"Merge-find set"
+			],
+			"explain": {
+				"hard": "Tracks which items share a group among non-overlapping sets, by merging groups and finding each group's representative"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disjoint-set_data_structure",
+			"facts": {},
+			"lookup": {
+				"wiki": "Disjoint-set data structure",
+				"so": "union-find"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "abstract-syntax-tree",
+			"label": "Abstract syntax tree",
+			"wikidata": "Q127380",
+			"aliases": [
+				"AST"
+			],
+			"explain": {
+				"hard": "A tree with one node for each construct in a program's text, stripped of punctuation and other surface detail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Abstract_syntax_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Abstract syntax tree",
+				"so": "abstract-syntax-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "parse-tree",
+			"label": "Parse tree",
+			"wikidata": "Q627921",
+			"aliases": [
+				"Parsing tree"
+			],
+			"explain": {
+				"hard": "Shows how a string fits a context-free grammar as an ordered, rooted tree; the term is common in computational linguistics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parse_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parse tree",
+				"so": "parse-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "decision-tree",
+			"label": "Decision tree",
+			"wikidata": "Q831366",
+			"aliases": [],
+			"explain": {
+				"hard": "Maps decisions and their possible consequences, chance outcomes and costs as a tree; also a way to draw out an algorithm of conditionals"
+			},
+			"link": "https://en.wikipedia.org/wiki/Decision_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Decision tree",
+				"so": "decision-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "finger-tree",
+			"label": "Finger tree",
+			"wikidata": "Q11186393",
+			"aliases": [],
+			"explain": {
+				"hard": "A purely functional tree with fast access to its ends and logarithmic splitting and joining, used to build other structures"
+			},
+			"link": "https://en.wikipedia.org/wiki/Finger_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Finger tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "log-structured-merge-tree",
+			"label": "Log-structured merge-tree",
+			"wikidata": "Q6666764",
+			"aliases": [
+				"LSM tree"
+			],
+			"explain": {
+				"hard": "Keeps key and value pairs in two or more structures tuned to their storage and syncs them in batches, suiting heavy insert loads"
+			},
+			"link": "https://en.wikipedia.org/wiki/Log-structured_merge-tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Log-structured merge-tree",
+				"so": "lsm-tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "hash-table",
+			"label": "Hash table",
+			"wikidata": "Q207440",
+			"aliases": [
+				"Hash map",
+				"Hash tables"
+			],
+			"explain": {
+				"hard": "Hashes a key to an index into an array of buckets; a map built this way is called a hash map"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hash_table",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hash table",
+				"so": "hashtable"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bloom-filter",
+			"label": "Bloom filter",
+			"wikidata": "Q885373",
+			"aliases": [],
+			"explain": {
+				"hard": "Tests membership in tiny space: it may wrongly say \"possibly in set\" but never wrongly says \"definitely not\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Bloom_filter",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "Bloom filter",
+				"so": "bloom-filter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "count-min-sketch",
+			"label": "Count–min sketch",
+			"wikidata": "Q5176629",
+			"aliases": [],
+			"explain": {
+				"hard": "Counts how often events occur in a data stream using sub-linear space, at the price of sometimes overcounting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Count%E2%80%93min_sketch",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Count–min sketch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cuckoo-filter",
+			"label": "Cuckoo filter",
+			"wikidata": "Q65091329",
+			"aliases": [],
+			"explain": {
+				"hard": "Tests set membership like a Bloom filter, but can also delete items, and at low false-positive rates can use less space"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cuckoo_filter",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cuckoo filter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hash-array-mapped-trie",
+			"label": "Hash array mapped trie",
+			"wikidata": "Q17091412",
+			"aliases": [
+				"HAMT"
+			],
+			"explain": {
+				"hard": "Combines a hash table with an array mapped trie, a refined hash tree used to implement associative arrays"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hash_array_mapped_trie",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hash array mapped trie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "distributed-hash-table",
+			"label": "Distributed hash table",
+			"wikidata": "Q863506",
+			"aliases": [
+				"DHT"
+			],
+			"explain": {
+				"hard": "Spreads key and value pairs over many nodes, so nodes can join or leave with little shuffling of keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Distributed_hash_table",
+			"facts": {},
+			"lookup": {
+				"wiki": "Distributed hash table"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adjacency-list",
+			"label": "Adjacency list",
+			"wikidata": "Q264398",
+			"aliases": [],
+			"explain": {
+				"hard": "Stores each vertex's neighbours as a list, one of the commonly used ways to hold a graph in a program"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adjacency_list",
+			"facts": {},
+			"lookup": {
+				"wiki": "Adjacency list",
+				"so": "adjacency-list"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "adjacency-matrix",
+			"label": "Adjacency matrix",
+			"wikidata": "Q727035",
+			"aliases": [],
+			"explain": {
+				"hard": "A square grid whose entries say whether each pair of vertices is joined by an edge"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adjacency_matrix",
+			"facts": {},
+			"lookup": {
+				"wiki": "Adjacency matrix",
+				"so": "adjacency-matrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "directed-acyclic-graph",
+			"label": "Directed acyclic graph",
+			"wikidata": "Q1195339",
+			"aliases": [
+				"DAG"
+			],
+			"explain": {
+				"hard": "A directed graph with no loops back to a start; exactly the graphs whose vertices can be put in topological order"
+			},
+			"link": "https://en.wikipedia.org/wiki/Directed_acyclic_graph",
+			"facts": {},
+			"lookup": {
+				"wiki": "Directed acyclic graph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "binary-decision-diagram",
+			"label": "Binary decision diagram",
+			"wikidata": "Q864155",
+			"aliases": [
+				"BDD"
+			],
+			"explain": {
+				"hard": "Represents a Boolean function as a compressed graph, and can operate on it without decompressing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_decision_diagram",
+			"facts": {},
+			"lookup": {
+				"wiki": "Binary decision diagram",
+				"so": "binary-decision-diagram"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scene-graph",
+			"label": "Scene graph",
+			"wikidata": "Q1406181",
+			"aliases": [],
+			"explain": {
+				"hard": "A hierarchy where what happens to a parent group, such as a move, is passed to everything in it; used in games and graphics editors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scene_graph",
+			"facts": {},
+			"lookup": {
+				"wiki": "Scene graph",
+				"so": "scenegraph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "symbol-table",
+			"label": "Symbol table",
+			"wikidata": "Q1890437",
+			"aliases": [],
+			"explain": {
+				"hard": "Ties each identifier in a program to what is known about it, such as its address or where it was declared"
+			},
+			"link": "https://en.wikipedia.org/wiki/Symbol_table",
+			"facts": {},
+			"lookup": {
+				"wiki": "Symbol table",
+				"so": "symbol-table"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		}
+	],
+	"also": []
+}

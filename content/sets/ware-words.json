@@ -1,0 +1,471 @@
+{
+	"id": "ware-words",
+	"title": "Tech words ending in ware",
+	"rule": "curated",
+	"scope": "A word ending in ware that is the title of an English Wikipedia article about computing or computer-linked technology, or the name of a section such an article's redirect leads to; goods, places and fiction that merely end in ware, and words whose only entry is a disambiguation page, are not members.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "software",
+			"label": "Software",
+			"wikidata": "Q7397",
+			"aliases": [
+				"Computer software",
+				"softwear"
+			],
+			"explain": {
+				"standard": "The programs and instructions a computer runs, as opposed to its parts; the word is credited to mathematician John Tukey in 1958"
+			},
+			"link": "https://en.wikipedia.org/wiki/Software",
+			"facts": {},
+			"lookup": {
+				"wiki": "Software"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hardware",
+			"label": "Hardware",
+			"wikidata": "Q3966",
+			"aliases": [
+				"Computer hardware",
+				"PC hardware",
+				"hardwear"
+			],
+			"explain": {
+				"standard": "Everything you can touch in a computer, chip and screen included; named for being rigid, where software is easy to change"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_hardware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer hardware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firmware",
+			"label": "Firmware",
+			"wikidata": "Q104851",
+			"aliases": [
+				"firmwear"
+			],
+			"explain": {
+				"standard": "Software stored on a chip inside a device such as a printer, kept when the power is off; updating it is called flashing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Firmware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Firmware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "malware",
+			"label": "Malware",
+			"wikidata": "Q14001",
+			"aliases": [
+				"Badware",
+				"Scumware",
+				"Malicious software",
+				"malwear"
+			],
+			"explain": {
+				"standard": "Any software built to harm a computer or its owner; the word is a blend of malicious and software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Malware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Malware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shareware",
+			"label": "Shareware",
+			"wikidata": "Q185534",
+			"aliases": [
+				"Trialware",
+				"Demoware"
+			],
+			"explain": {
+				"standard": "Software handed out to try first, with payment asked for later; the word-processor PC-Write was sold this way in the 1980s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shareware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shareware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freeware",
+			"label": "Freeware",
+			"wikidata": "Q178285",
+			"aliases": [
+				"freewear"
+			],
+			"explain": {
+				"standard": "Software given away at no cost, though each maker sets its own rules; Andrew Fluegelman coined the word in 1982 for PC-Talk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Freeware",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Freeware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "middleware",
+			"label": "Middleware",
+			"wikidata": "Q146768",
+			"aliases": [],
+			"explain": {
+				"standard": "Software that gives other programs services the operating system does not, which is why it is often called software glue"
+			},
+			"link": "https://en.wikipedia.org/wiki/Middleware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Middleware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "groupware",
+			"label": "Groupware",
+			"wikidata": null,
+			"aliases": [
+				"Collaborative software"
+			],
+			"explain": {
+				"standard": "Software for people working together on one task; Lotus Notes was a major early example in the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Collaborative_software#Groupware",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "courseware",
+			"label": "Courseware",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Teaching material packaged with software, at first as kits for teachers and tutorials for students, now often a whole online course"
+			},
+			"link": "https://en.wikipedia.org/wiki/Educational_software#Courseware",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netware",
+			"label": "NetWare",
+			"wikidata": "Q691990",
+			"aliases": [
+				"Novell NetWare"
+			],
+			"explain": {
+				"standard": "Novell's network system from 1983; its team wrote the game Snipes to test it, said to be the first network program for a commercial PC"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetWare",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "NetWare"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wetware",
+			"label": "Wetware",
+			"wikidata": "Q177043",
+			"aliases": [],
+			"explain": {
+				"standard": "A computer-style word for the living side of things, brain and body included; Rudy Rucker gave a 1988 book the title Wetware"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wetware_(brain)",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Wetware (brain)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "abandonware",
+			"label": "Abandonware",
+			"wikidata": "Q281039",
+			"aliases": [],
+			"explain": {
+				"standard": "Software its maker no longer sells or supports, yet usually still under copyright, so sharing it is normally infringement"
+			},
+			"link": "https://en.wikipedia.org/wiki/Abandonware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Abandonware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vaporware",
+			"label": "Vaporware",
+			"wikidata": "Q281066",
+			"aliases": [
+				"Vapourware"
+			],
+			"explain": {
+				"standard": "A product announced long before it exists, if it ever does; the first reported use was in 1982 by a Microsoft engineer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vaporware",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Vaporware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "donationware",
+			"label": "Donationware",
+			"wikidata": "Q10267",
+			"aliases": [],
+			"explain": {
+				"standard": "Fully working software offered free with a request for an optional donation; the 1987 Atari ST game Ballerburg was one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Donationware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Donationware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "careware",
+			"label": "Careware",
+			"wikidata": "Q1035935",
+			"aliases": [
+				"Charityware",
+				"Helpware",
+				"Goodware"
+			],
+			"explain": {
+				"standard": "Software whose author asks users to give to charity; the vim editor asks for gifts to a charity working in Uganda"
+			},
+			"link": "https://en.wikipedia.org/wiki/Careware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Careware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crippleware",
+			"label": "Crippleware",
+			"wikidata": "Q259856",
+			"aliases": [],
+			"explain": {
+				"standard": "A program with key features, such as saving or printing, switched off until you buy a registration key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crippleware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Crippleware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shovelware",
+			"label": "Shovelware",
+			"wikidata": "Q509980",
+			"aliases": [],
+			"explain": {
+				"standard": "A bundle sold on how many programs it holds rather than how good they are; the word arose with shareware crammed onto early-1990s CD-ROMs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shovelware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shovelware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shelfware",
+			"label": "Shelfware",
+			"wikidata": "Q104871685",
+			"aliases": [
+				"Binderware"
+			],
+			"explain": {
+				"standard": "Software that was bought but never used; the word once meant binders of documentation left to gather dust"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shelfware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shelfware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nagware",
+			"label": "Nagware",
+			"wikidata": null,
+			"aliases": [
+				"Begware",
+				"Annoyware"
+			],
+			"explain": {
+				"standard": "Shareware that keeps popping up reminders to buy a licence, sometimes locking the program for a while"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shareware#Nagware",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bloatware",
+			"label": "Bloatware",
+			"wikidata": null,
+			"aliases": [
+				"crapware"
+			],
+			"explain": {
+				"standard": "Programs a maker pre-installs on a new device, often paid for by the program's seller; they can slow it down and be hard to remove"
+			},
+			"link": "https://en.wikipedia.org/wiki/Software_bloat#Bloatware",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beerware",
+			"label": "Beerware",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A tongue-in-cheek licence allowing anything with the code, but hoping you will treat its author to a drink; Poul-Henning Kamp wrote it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Poul-Henning_Kamp#Beerware",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "riskware",
+			"label": "Riskware",
+			"wikidata": "Q1753673",
+			"aliases": [],
+			"explain": {
+				"standard": "Ordinary software that could be turned against its owner, such as remote desktop tools used for support but also by intruders"
+			},
+			"link": "https://en.wikipedia.org/wiki/Riskware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Riskware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spamware",
+			"label": "Spamware",
+			"wikidata": "Q7573049",
+			"aliases": [],
+			"explain": {
+				"standard": "Software built for spammers, which can import long address lists or invent random addresses and send mail through many servers at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spamware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spamware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"slackware",
+		"ransomware",
+		"spyware",
+		"adware",
+		"scareware",
+		"crimeware",
+		"fleeceware",
+		"chargeware",
+		"stalkerware",
+		"stegomalware",
+		"rogue-security-software",
+		"cyberware"
+	]
+}

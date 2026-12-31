@@ -1,0 +1,361 @@
+{
+	"id": "h-microprocessor",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a microprocessor released before 1990",
+	"scope": "A microprocessor, meaning a computer's central processing unit on one chip or a few chips sold as one design, with its own English Wikipedia article or section, that came out in 1989 or earlier.",
+	"set": "early-microprocessors",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"microprocessor",
+		"processor",
+		"chip",
+		"cpu"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"i386": [
+			"80386",
+			"i80386",
+			"80386DX",
+			"80386SX",
+			"386SX",
+			"386DX",
+			"i386SX",
+			"i386DX"
+		],
+		"i486": [
+			"80486",
+			"i80486",
+			"486DX",
+			"486SX",
+			"80486DX",
+			"i486DX"
+		],
+		"iapx-432": [
+			"432",
+			"iAPX432",
+			"Intel 432"
+		],
+		"i860": [
+			"80860",
+			"Intel 80860"
+		],
+		"i960": [
+			"80960",
+			"Intel 80960"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "chip-makers",
+			"forms": [
+				"intel",
+				"amd",
+				"motorola",
+				"zilog",
+				"mos technology",
+				"mos",
+				"texas instruments",
+				"national semiconductor",
+				"rca",
+				"fairchild",
+				"signetics",
+				"hitachi",
+				"nec",
+				"western design center",
+				"wdc",
+				"mostek",
+				"ibm",
+				"dec",
+				"digital equipment corporation",
+				"rockwell",
+				"nvidia",
+				"qualcomm",
+				"apple",
+				"samsung",
+				"toshiba",
+				"fujitsu",
+				"mips technologies",
+				"inmos",
+				"acorn",
+				"ricoh",
+				"hewlett-packard",
+				"hp",
+				"western digital",
+				"intersil",
+				"harris",
+				"ferranti",
+				"ncr",
+				"sun microsystems",
+				"general instrument",
+				"electronic arrays",
+				"four-phase systems",
+				"signetics"
+			],
+			"reason": "A company that designs or makes chips, not a chip itself; the question wants one processor it released, named by its model",
+			"duringPlay": true
+		},
+		{
+			"id": "arm-family",
+			"forms": [
+				"arm",
+				"arm architecture",
+				"arm cortex",
+				"cortex",
+				"acorn arm",
+				"arm cortex-m0",
+				"cortex-m0"
+			],
+			"reason": "A company and a family of designs spanning many chips; the question wants one chip, named by its model",
+			"duringPlay": true
+		},
+		{
+			"id": "later-chips",
+			"forms": [
+				"pentium",
+				"pentium 4",
+				"pentium pro",
+				"core i7",
+				"core i5",
+				"core i3",
+				"core 2",
+				"celeron",
+				"xeon",
+				"athlon",
+				"ryzen",
+				"itanium",
+				"68040",
+				"68060",
+				"powerpc",
+				"alpha 21064",
+				"r4000",
+				"ultrasparc",
+				"apple m1",
+				"powerpc 601",
+				"intel pentium",
+				"transmeta crusoe",
+				"crusoe",
+				"intel core i7",
+				"amd ryzen",
+				"intel core 2 duo",
+				"amd k6",
+				"k6",
+				"cyrix 6x86",
+				"6x86",
+				"amd am386",
+				"motorola 68040",
+				"mips r4000",
+				"ibm power1",
+				"power1",
+				"dec alpha",
+				"alpha",
+				"dec alpha 21064"
+			],
+			"reason": "First sold in 1990 or later, which is past this question's cutoff of 1989",
+			"duringPlay": true
+		},
+		{
+			"id": "unsold-designs",
+			"forms": [
+				"z80000",
+				"z800",
+				"zilog z800",
+				"zilog z80000"
+			],
+			"reason": "Zilog designed it but never put it on sale; the Z800 was meant for 1985 and the Z80000 was finished in 1986 and left unreleased",
+			"duringPlay": true
+		},
+		{
+			"id": "microcontrollers",
+			"forms": [
+				"8051",
+				"intel 8051",
+				"mcs-51",
+				"8048",
+				"mcs-48",
+				"tms1000",
+				"cop400",
+				"z8",
+				"zilog z8",
+				"6805",
+				"68hc11",
+				"tms7000",
+				"s2000",
+				"pic",
+				"atmega",
+				"avr",
+				"intel 8748",
+				"8748",
+				"intel 8749",
+				"8749",
+				"intel 80c51",
+				"80c51",
+				"nec upd7810",
+				"upd7810",
+				"intel 8096",
+				"8096",
+				"ti tms1000",
+				"texas instruments tms1000"
+			],
+			"reason": "A microcontroller, which packs memory and input and output on the chip for embedded jobs; this question is about microprocessors",
+			"duringPlay": true
+		},
+		{
+			"id": "support-chips",
+			"forms": [
+				"8087",
+				"intel 8087",
+				"80287",
+				"80387",
+				"68881",
+				"68882",
+				"8259",
+				"8237",
+				"8255",
+				"8251",
+				"8253",
+				"8089",
+				"intel 8231",
+				"8231",
+				"intel 8259",
+				"intel 8237",
+				"intel 8253",
+				"8253",
+				"intel 8255",
+				"intel 8251",
+				"intel 80287",
+				"motorola 68881"
+			],
+			"reason": "A support chip such as a maths coprocessor or controller, which works beside a processor and does not take its place",
+			"duringPlay": true
+		},
+		{
+			"id": "bit-slice-kit",
+			"forms": [
+				"am2900",
+				"2900",
+				"am2901",
+				"intel 3001",
+				"3001",
+				"intel 3002",
+				"3002",
+				"amd am2900"
+			],
+			"reason": "A kit of bit-slice parts for building the control unit of a computer; no single chip in it is a complete microprocessor",
+			"duringPlay": true
+		},
+		{
+			"id": "instruction-set-families",
+			"forms": [
+				"x86",
+				"x64",
+				"amd64",
+				"risc",
+				"cisc",
+				"risc-v",
+				"riscv",
+				"mips architecture",
+				"6800 family",
+				"68000 series",
+				"68k family",
+				"mips",
+				"sparc",
+				"sun sparc",
+				"pa-risc",
+				"hp pa-risc",
+				"88000",
+				"motorola 88000"
+			],
+			"reason": "A family or style of processor design, not one chip; the question wants a particular chip, named by its model",
+			"duringPlay": true
+		},
+		{
+			"id": "computers",
+			"forms": [
+				"pdp-8",
+				"pdp-11",
+				"dec pdp-11",
+				"vax",
+				"vax 11/780",
+				"datapoint 2200",
+				"burroughs b5000",
+				"cray-1",
+				"ibm system/360",
+				"ibm 360",
+				"apollo guidance computer",
+				"eniac",
+				"babbage engine",
+				"commodore 64",
+				"apple ii",
+				"atari 2600",
+				"zx spectrum",
+				"raspberry pi"
+			],
+			"reason": "A whole computer, or a machine built around processors, not a processor chip; the question wants the chip itself",
+			"duringPlay": true
+		},
+		{
+			"id": "research-designs",
+			"forms": [
+				"ibm 801",
+				"berkeley risc",
+				"berkeley risc-i",
+				"risc i",
+				"risc-i"
+			],
+			"reason": "A research design or project that shaped later chips, not a microprocessor that was put on sale under this name",
+			"duringPlay": true
+		},
+		{
+			"id": "no-article-chips",
+			"forms": [
+				"sharp lr35902",
+				"lr35902",
+				"game boy cpu",
+				"sharp sm83",
+				"sm83",
+				"garrett airesearch mp944",
+				"mp944"
+			],
+			"reason": "A real chip, but the encyclopedia this game checks against has no article of its own on it",
+			"duringPlay": true
+		},
+		{
+			"id": "variants-of-listed",
+			"forms": [
+				"intel 80c86",
+				"80c86",
+				"mos 6501",
+				"6501",
+				"rockwell r6502",
+				"r6502",
+				"transistor"
+			],
+			"reason": "A minor variant or look-alike of a chip covered elsewhere, or a part that chips are built from",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"four-phase-al1",
+		"imp-16",
+		"motorola-mc14500"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [
+		"country"
+	],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,854 @@
+{
+	"id": "pc-parts",
+	"title": "Parts inside a desktop PC",
+	"rule": "curated",
+	"scope": "A kind of part fitted inside a desktop PC's case (a board, chip, drive, card, cooler or small fitting) that English Wikipedia's articles on computer hardware describe as internal to a PC; not a brand or model, a device that sits outside the case, a bare electronic component, or software.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "cpu",
+			"label": "CPU",
+			"wikidata": "Q5300",
+			"aliases": [
+				"Central processing unit",
+				"Processor",
+				"Microprocessor",
+				"Central processor"
+			],
+			"explain": {
+				"standard": "Does the arithmetic and logic that runs every program, while memory and the graphics chip are separate parts it works with"
+			},
+			"link": "https://en.wikipedia.org/wiki/Central_processing_unit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Central processing unit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motherboard",
+			"label": "Motherboard",
+			"wikidata": "Q4321",
+			"aliases": [
+				"Mobo",
+				"Mainboard",
+				"System board",
+				"Logic board"
+			],
+			"explain": {
+				"standard": "The main circuit board that holds the processor and memory and gives every other part a connector to plug into"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motherboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Motherboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graphics-card",
+			"label": "Graphics card",
+			"wikidata": "Q4308",
+			"aliases": [
+				"GPU",
+				"Video card",
+				"Graphics processing unit",
+				"Graphics adapter",
+				"Video adapter",
+				"Display adapter",
+				"Display card",
+				"Dedicated graphics",
+				"Discrete graphics",
+				"Graphics chip",
+				"GPU card",
+				"GFX card"
+			],
+			"explain": {
+				"standard": "Makes the picture that goes to your monitor; people often say GPU for the whole card, though that is only the chip on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graphics_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "Graphics card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "power-supply",
+			"label": "Power supply",
+			"wikidata": "Q3972",
+			"aliases": [
+				"PSU",
+				"Power supply unit",
+				"Computer power supply",
+				"PC power supply",
+				"ATX power supply"
+			],
+			"explain": {
+				"standard": "Turns the alternating current from the wall socket into the low-voltage direct current that the parts inside run on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_supply_unit_(computer)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Power supply unit (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hard-disk-drive",
+			"label": "Hard disk drive",
+			"wikidata": "Q4439",
+			"aliases": [
+				"HDD",
+				"Hard drive",
+				"Hard disk",
+				"Hard disc",
+				"Fixed disk",
+				"Spinning drive"
+			],
+			"explain": {
+				"standard": "Stores data on fast-spinning magnetic platters read by a moving arm, and keeps it when the power is off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hard_disk_drive",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hard disk drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ssd",
+			"label": "SSD",
+			"wikidata": "Q487343",
+			"aliases": [
+				"Solid state drive",
+				"Solid-state disk",
+				"NVMe",
+				"NVMe SSD",
+				"M.2 SSD",
+				"SSD drive",
+				"NVMe drive",
+				"M.2 drive",
+				"Solid state"
+			],
+			"explain": {
+				"standard": "Keeps data in memory chips instead of on spinning platters, so it has no moving parts and is increasingly replacing hard drives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Solid-state_drive",
+			"facts": {},
+			"lookup": {
+				"wiki": "Solid-state drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "optical-drive",
+			"label": "Optical disc drive",
+			"wikidata": "Q4492",
+			"aliases": [
+				"Optical drive",
+				"Disc drive",
+				"CD drive",
+				"DVD drive",
+				"Blu-ray drive",
+				"CD-ROM",
+				"DVD-ROM",
+				"CD",
+				"DVD",
+				"Disk drive CD",
+				"ODD",
+				"CD burner",
+				"DVD burner"
+			],
+			"explain": {
+				"standard": "Reads, and in many models burns, CDs, DVDs and Blu-ray discs with a laser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Optical_disc_drive",
+			"facts": {},
+			"lookup": {
+				"wiki": "Optical disc drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "floppy-drive",
+			"label": "Floppy disk drive",
+			"wikidata": "Q493576",
+			"aliases": [
+				"Floppy drive",
+				"Floppy",
+				"Floppy disk",
+				"Floppy disk reader",
+				"FDD"
+			],
+			"explain": {
+				"standard": "Read and wrote the thin flexible magnetic disks that once carried files between computers, in three main sizes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Floppy_disk#Operation",
+			"facts": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "case-fan",
+			"label": "Computer fan",
+			"wikidata": "Q3182696",
+			"aliases": [
+				"Fan",
+				"Case fan",
+				"CPU fan",
+				"Cooling fan",
+				"Chassis fan",
+				"PC fan",
+				"Computer cooling fan",
+				"Fans",
+				"Fann"
+			],
+			"explain": {
+				"standard": "Pulls cool air into the case or pushes warm air out; typical sizes run from 92 mm to 140 mm across"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_fan",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer fan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heat-sink",
+			"label": "Heat sink",
+			"wikidata": "Q1796959",
+			"aliases": [],
+			"explain": {
+				"standard": "A block of metal that soaks heat from a chip and gives it to the air, cooling with no moving part of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Heat_sink",
+			"facts": {},
+			"lookup": {
+				"wiki": "Heat sink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cpu-cooler",
+			"label": "CPU cooler",
+			"wikidata": "Q27186369",
+			"aliases": [
+				"Cooler",
+				"Processor cooler",
+				"Air cooler",
+				"Heatsink and fan",
+				"CPU heatsink"
+			],
+			"explain": {
+				"standard": "A heat sink topped with a fan, mounted on the processor to carry its heat away into the air"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_cooling#Active_air_cooling",
+			"facts": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "liquid-cooler",
+			"label": "Liquid cooler",
+			"wikidata": null,
+			"aliases": [
+				"Liquid cooling",
+				"Water cooling",
+				"Water cooler",
+				"AIO",
+				"AIO cooler",
+				"Water block",
+				"CPU radiator"
+			],
+			"explain": {
+				"standard": "Pumps water through a block on the processor and out to a radiator, which a fan usually cools in turn"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_cooling#Liquid_cooling",
+			"facts": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "thermal-paste",
+			"label": "Thermal paste",
+			"wikidata": "Q868947",
+			"aliases": [
+				"Thermal grease",
+				"Thermal compound",
+				"Heat paste",
+				"Heatsink paste",
+				"Heat sink compound",
+				"CPU paste",
+				"TIM"
+			],
+			"explain": {
+				"standard": "Smeared between a chip and its heat sink to fill the tiny air gaps that would otherwise block the heat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thermal_paste",
+			"facts": {},
+			"lookup": {
+				"wiki": "Thermal paste"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sound-card",
+			"label": "Sound card",
+			"wikidata": "Q4343",
+			"aliases": [
+				"Audio card"
+			],
+			"explain": {
+				"standard": "Handles sound going out to speakers and headphones and coming in from a microphone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sound_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sound card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "network-card",
+			"label": "Network card",
+			"wikidata": "Q165233",
+			"aliases": [
+				"NIC",
+				"Network interface controller",
+				"Network interface card",
+				"LAN card",
+				"Ethernet card",
+				"Network adapter",
+				"Ethernet adapter",
+				"LAN adapter"
+			],
+			"explain": {
+				"standard": "Connects the computer to a network; once usually a plug-in card, now most often built into the motherboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_interface_controller",
+			"facts": {},
+			"lookup": {
+				"wiki": "Network interface controller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wifi-card",
+			"label": "Wi-Fi card",
+			"wikidata": "Q183177",
+			"aliases": [
+				"Wireless card",
+				"Wireless network card",
+				"Wireless adapter",
+				"Wi-Fi adapter",
+				"WLAN card",
+				"Bluetooth card",
+				"Bluetooth adapter",
+				"WNIC"
+			],
+			"explain": {
+				"standard": "A network card that talks over radio waves, such as Wi-Fi or Bluetooth, instead of through a cable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wireless_network_interface_controller",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wireless network interface controller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tv-tuner",
+			"label": "TV tuner card",
+			"wikidata": "Q4348",
+			"aliases": [
+				"TV tuner",
+				"Television tuner card",
+				"Television tuner"
+			],
+			"explain": {
+				"standard": "Lets a computer receive television signals, and can record programmes onto its hard disk"
+			},
+			"link": "https://en.wikipedia.org/wiki/TV_tuner_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "TV tuner card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raid-controller",
+			"label": "RAID controller",
+			"wikidata": "Q5282302",
+			"aliases": [
+				"Disk array controller",
+				"RAID card",
+				"RAID adapter",
+				"Drive array controller"
+			],
+			"explain": {
+				"standard": "Looks after a group of drives and makes them appear to the computer as one or more disks; it often runs RAID and keeps a cache"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disk_array_controller",
+			"facts": {},
+			"lookup": {
+				"wiki": "Disk array controller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "expansion-card",
+			"label": "Expansion card",
+			"wikidata": "Q216158",
+			"aliases": [
+				"Expansion board",
+				"Add-in card",
+				"Add-on card",
+				"Adapter card",
+				"PCI card",
+				"PCIe card",
+				"PCI Express card",
+				"Peripheral card"
+			],
+			"explain": {
+				"standard": "A circuit board pushed into a slot on the motherboard to add a feature the board lacks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Expansion_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "Expansion card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "riser-card",
+			"label": "Riser card",
+			"wikidata": "Q501425",
+			"aliases": [
+				"Riser"
+			],
+			"explain": {
+				"standard": "A small board with extra card slots, so expansion cards can be mounted in a different place and the space in a case used better"
+			},
+			"link": "https://en.wikipedia.org/wiki/Riser_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "Riser card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chipset",
+			"label": "Chipset",
+			"wikidata": "Q182656",
+			"aliases": [
+				"Motherboard chipset"
+			],
+			"explain": {
+				"standard": "The set of chips that directs the flow of data between the processor, memory and the other parts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chipset",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chipset"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bios-chip",
+			"label": "BIOS chip",
+			"wikidata": "Q226264",
+			"aliases": [
+				"BIOS",
+				"UEFI",
+				"UEFI chip",
+				"BIOS ROM",
+				"ROM BIOS",
+				"CMOS chip",
+				"ROM chip",
+				"Firmware chip"
+			],
+			"explain": {
+				"standard": "Firmware on the motherboard that gets the hardware ready when the computer is switched on, before the operating system runs"
+			},
+			"link": "https://en.wikipedia.org/wiki/BIOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "BIOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmos-battery",
+			"label": "CMOS battery",
+			"wikidata": "Q1023883",
+			"aliases": [
+				"Battery",
+				"BIOS battery",
+				"Motherboard battery",
+				"Coin battery",
+				"Coin cell",
+				"Coin cell battery",
+				"Button cell",
+				"CR2032",
+				"RTC battery"
+			],
+			"explain": {
+				"standard": "A coin-shaped battery on the motherboard that keeps the clock and BIOS settings alive while the power is off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nonvolatile BIOS memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vrm",
+			"label": "Voltage regulator module",
+			"wikidata": "Q949101",
+			"aliases": [
+				"VRM",
+				"Voltage regulator",
+				"Processor power module",
+				"PPM"
+			],
+			"explain": {
+				"standard": "Steps the supply's 3.3, 5 or 12 volts down to the lower voltages that the processor and chipset need"
+			},
+			"link": "https://en.wikipedia.org/wiki/Voltage_regulator_module",
+			"facts": {},
+			"lookup": {
+				"wiki": "Voltage regulator module"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "northbridge",
+			"label": "Northbridge",
+			"wikidata": "Q830445",
+			"aliases": [
+				"Northbridge chip"
+			],
+			"explain": {
+				"standard": "The chip that handled the fast links to memory and graphics; processors later took over its work, so it faded from boards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Northbridge_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Northbridge (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "southbridge",
+			"label": "Southbridge",
+			"wikidata": "Q585208",
+			"aliases": [
+				"Southbridge chip"
+			],
+			"explain": {
+				"standard": "Looked after the slower connections, such as USB, audio and storage, working beside the northbridge"
+			},
+			"link": "https://en.wikipedia.org/wiki/Southbridge_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Southbridge (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cpu-cache",
+			"label": "CPU cache",
+			"wikidata": "Q352090",
+			"aliases": [
+				"Cache",
+				"Cache memory",
+				"Processor cache",
+				"L1 cache",
+				"L2 cache",
+				"L3 cache",
+				"CPU cache memory"
+			],
+			"explain": {
+				"standard": "Tiny, very fast memory beside the processor cores that keeps copies of data the main memory would be much slower to hand over"
+			},
+			"link": "https://en.wikipedia.org/wiki/CPU_cache",
+			"facts": {},
+			"lookup": {
+				"wiki": "CPU cache"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-speaker",
+			"label": "PC speaker",
+			"wikidata": "Q1365607",
+			"aliases": [
+				"Internal speaker",
+				"Motherboard speaker",
+				"Case speaker",
+				"Beeper",
+				"Buzzer",
+				"System speaker"
+			],
+			"explain": {
+				"standard": "A small built-in loudspeaker whose beep patterns could report a fault before the screen had even started"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC_speaker",
+			"facts": {},
+			"lookup": {
+				"wiki": "PC speaker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tpm",
+			"label": "Trusted Platform Module",
+			"wikidata": "Q1140366",
+			"aliases": [
+				"TPM",
+				"TPM chip",
+				"Security chip",
+				"Trusted platform chip"
+			],
+			"explain": {
+				"standard": "A security chip that stores encryption keys and checks that the machine started from a trusted mix of hardware and software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trusted_Platform_Module",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trusted Platform Module"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "super-io",
+			"label": "Super I/O",
+			"wikidata": "Q2701039",
+			"aliases": [
+				"Super I/O chip"
+			],
+			"explain": {
+				"standard": "One chip that gathers the connections for slow devices such as a PS/2 keyboard, first on add-in cards and then on the board"
+			},
+			"link": "https://en.wikipedia.org/wiki/Super_I/O",
+			"facts": {},
+			"lookup": {
+				"wiki": "Super I/O"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cpu-socket",
+			"label": "CPU socket",
+			"wikidata": "Q727009",
+			"aliases": [
+				"Socket",
+				"Processor socket",
+				"CPU slot"
+			],
+			"explain": {
+				"standard": "The holder on the motherboard that lets a processor be fitted and swapped without any soldering"
+			},
+			"link": "https://en.wikipedia.org/wiki/CPU_socket",
+			"facts": {},
+			"lookup": {
+				"wiki": "CPU socket"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "integrated-graphics",
+			"label": "Integrated graphics",
+			"wikidata": "Q2713403",
+			"aliases": [
+				"iGPU",
+				"IGP",
+				"Integrated GPU",
+				"Onboard graphics",
+				"Onboard video",
+				"Integrated graphics processor",
+				"Integrated video",
+				"APU"
+			],
+			"explain": {
+				"standard": "A graphics chip built into the processor or board, which shares the main memory instead of having much memory of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graphics_processing_unit#Integrated_graphics_processing_unit",
+			"facts": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "hybrid-drive",
+			"label": "Hybrid drive",
+			"wikidata": "Q1143962",
+			"aliases": [
+				"SSHD",
+				"Solid state hybrid drive"
+			],
+			"explain": {
+				"standard": "Pairs a small solid-state drive with a large hard disk, using the fast part as a cache for the files you use most"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hybrid_drive",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hybrid drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "drive-bay",
+			"label": "Drive bay",
+			"wikidata": "Q3715386",
+			"aliases": [
+				"Drive bays",
+				"Hard drive bay",
+				"Disk bay"
+			],
+			"explain": {
+				"standard": "A standard-sized space in the case where drives are fitted; the 3.5-inch size has been the most common"
+			},
+			"link": "https://en.wikipedia.org/wiki/Drive_bay",
+			"facts": {},
+			"lookup": {
+				"wiki": "Drive bay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jumper",
+			"label": "Jumper",
+			"wikidata": "Q872157",
+			"aliases": [
+				"Jumper pins",
+				"Jumper block",
+				"Motherboard jumper",
+				"Shunt jumper"
+			],
+			"explain": {
+				"standard": "A little sleeve of metal slipped over a pair of pins to close a circuit and set an option on a board"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jumper_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Jumper (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"ram"
+	]
+}

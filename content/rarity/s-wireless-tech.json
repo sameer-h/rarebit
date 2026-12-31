@@ -1,0 +1,995 @@
+{
+	"prompt": "s-wireless-tech",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "wi-fi",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 0.96875,
+				"crowd": 1
+			},
+			"composite": 0.996196,
+			"rank": 0,
+			"share": 0.285834,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "bluetooth",
+			"signals": {
+				"panel": 0.984375,
+				"views": 0.984375,
+				"langs": 0.953125,
+				"crowd": 0.984375
+			},
+			"composite": 0.980571,
+			"rank": 1,
+			"share": 0.139806,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "gps",
+			"signals": {
+				"panel": 0.96875,
+				"views": 0.96875,
+				"langs": 0.984375,
+				"crowd": 0.953125
+			},
+			"composite": 0.972486,
+			"rank": 2,
+			"share": 0.087286,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "5g",
+			"signals": {
+				"panel": 0.953125,
+				"views": 0.953125,
+				"langs": 0.890625,
+				"crowd": 0.921875
+			},
+			"composite": 0.93981,
+			"rank": 3,
+			"share": 0.061397,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "radio",
+			"signals": {
+				"panel": 0.921875,
+				"views": 0.90625,
+				"langs": 1,
+				"crowd": 0.84375
+			},
+			"composite": 0.938179,
+			"rank": 4,
+			"share": 0.046359,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nfc",
+			"signals": {
+				"panel": 0.90625,
+				"views": 0.828125,
+				"langs": 0.789063,
+				"crowd": 0.96875
+			},
+			"composite": 0.910258,
+			"rank": 5,
+			"share": 0.036691,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "4g",
+			"signals": {
+				"panel": 0.9375,
+				"views": 0.78125,
+				"langs": 0.921875,
+				"crowd": 0.804688
+			},
+			"composite": 0.887568,
+			"rank": 6,
+			"share": 0.03003,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rfid",
+			"signals": {
+				"panel": 0.78125,
+				"views": 0.859375,
+				"langs": 0.875,
+				"crowd": 0.90625
+			},
+			"composite": 0.864878,
+			"rank": 7,
+			"share": 0.025203,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cellular-network",
+			"signals": {
+				"panel": 0.8125,
+				"views": 0.75,
+				"langs": 0.757813,
+				"crowd": 0.9375
+			},
+			"composite": 0.856658,
+			"rank": 8,
+			"share": 0.021569,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "lte",
+			"signals": {
+				"panel": 0.859375,
+				"views": 0.84375,
+				"langs": 0.84375,
+				"crowd": 0.804688
+			},
+			"composite": 0.845109,
+			"rank": 9,
+			"share": 0.018749,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "3g",
+			"signals": {
+				"panel": 0.875,
+				"views": 0.6875,
+				"langs": 0.90625,
+				"crowd": 0.710938
+			},
+			"composite": 0.829688,
+			"rank": 10,
+			"share": 0.016507,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "fm-radio",
+			"signals": {
+				"panel": 0.890625,
+				"views": 0.8125,
+				"langs": 0.648438,
+				"crowd": 0.75
+			},
+			"composite": 0.823573,
+			"rank": 11,
+			"share": 0.014688,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zigbee",
+			"signals": {
+				"panel": 0.671875,
+				"views": 0.796875,
+				"langs": 0.585938,
+				"crowd": 0.867188
+			},
+			"composite": 0.774694,
+			"rank": 12,
+			"share": 0.013188,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gsm",
+			"signals": {
+				"panel": 0.765625,
+				"views": 0.875,
+				"langs": 0.9375,
+				"crowd": 0.304688
+			},
+			"composite": 0.770584,
+			"rank": 13,
+			"share": 0.011932,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "qi",
+			"signals": {
+				"panel": 0.742188,
+				"views": 0.671875,
+				"langs": 0.320313,
+				"crowd": 0.890625
+			},
+			"composite": 0.751766,
+			"rank": 14,
+			"share": 0.010869,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "am-radio",
+			"signals": {
+				"panel": 0.84375,
+				"views": 0.703125,
+				"langs": 0.421875,
+				"crowd": 0.648438
+			},
+			"composite": 0.735326,
+			"rank": 15,
+			"share": 0.009958,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "airplay",
+			"signals": {
+				"panel": 0.742188,
+				"views": 0.609375,
+				"langs": 0.460938,
+				"crowd": 0.804688
+			},
+			"composite": 0.717901,
+			"rank": 16,
+			"share": 0.00917,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lora",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.921875,
+				"langs": 0.53125,
+				"crowd": 0.710938
+			},
+			"composite": 0.698845,
+			"rank": 17,
+			"share": 0.008484,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "wi-fi-6",
+			"signals": {
+				"panel": 0.71875,
+				"views": 0.890625,
+				"langs": 0.492188,
+				"crowd": 0.304688
+			},
+			"composite": 0.693274,
+			"rank": 18,
+			"share": 0.007881,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "2g",
+			"signals": {
+				"panel": 0.796875,
+				"views": 0.65625,
+				"langs": 0.789063,
+				"crowd": 0.304688
+			},
+			"composite": 0.684647,
+			"rank": 19,
+			"share": 0.007348,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wi-fi-7",
+			"signals": {
+				"panel": 0.601563,
+				"views": 0.9375,
+				"langs": 0.421875,
+				"crowd": 0.304688
+			},
+			"composite": 0.677378,
+			"rank": 20,
+			"share": 0.006874,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "uwb",
+			"signals": {
+				"panel": 0.492188,
+				"views": 0.59375,
+				"langs": 0.53125,
+				"crowd": 0.804688
+			},
+			"composite": 0.663213,
+			"rank": 21,
+			"share": 0.00645,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "z-wave",
+			"signals": {
+				"panel": 0.601563,
+				"views": 0.390625,
+				"langs": 0.460938,
+				"crowd": 0.765625
+			},
+			"composite": 0.631522,
+			"rank": 22,
+			"share": 0.006069,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "infrared",
+			"signals": {
+				"panel": 0.828125,
+				"views": 0.0625,
+				"langs": 0,
+				"crowd": 0.867188
+			},
+			"composite": 0.629654,
+			"rank": 23,
+			"share": 0.005725,
+			"auto": 4,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gprs",
+			"signals": {
+				"panel": 0.539063,
+				"views": 0.53125,
+				"langs": 0.84375,
+				"crowd": 0.304688
+			},
+			"composite": 0.623573,
+			"rank": 24,
+			"share": 0.005414,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bluetooth-low-energy",
+			"signals": {
+				"panel": 0.703125,
+				"views": 0.734375,
+				"langs": 0.492188,
+				"crowd": 0.304688
+			},
+			"composite": 0.618818,
+			"rank": 25,
+			"share": 0.00513,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "galileo",
+			"signals": {
+				"panel": 0.601563,
+				"views": 0.484375,
+				"langs": 0.8125,
+				"crowd": 0.304688
+			},
+			"composite": 0.618478,
+			"rank": 26,
+			"share": 0.004871,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "1g",
+			"signals": {
+				"panel": 0.671875,
+				"views": 0.453125,
+				"langs": 0.703125,
+				"crowd": 0.304688
+			},
+			"composite": 0.584715,
+			"rank": 27,
+			"share": 0.004633,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "glonass",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.765625,
+				"langs": 0.757813,
+				"crowd": 0.304688
+			},
+			"composite": 0.58159,
+			"rank": 28,
+			"share": 0.004415,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "wimax",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.40625,
+				"langs": 0.84375,
+				"crowd": 0.304688
+			},
+			"composite": 0.560802,
+			"rank": 29,
+			"share": 0.004213,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "google-cast",
+			"signals": {
+				"panel": 0.601563,
+				"views": 0.28125,
+				"langs": 0.226563,
+				"crowd": 0.710938
+			},
+			"composite": 0.559952,
+			"rank": 30,
+			"share": 0.004027,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "thread",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.625,
+				"langs": 0.25,
+				"crowd": 0.710938
+			},
+			"composite": 0.556148,
+			"rank": 31,
+			"share": 0.003855,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "beidou",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.71875,
+				"langs": 0.6875,
+				"crowd": 0.304688
+			},
+			"composite": 0.551834,
+			"rank": 32,
+			"share": 0.003695,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "dab",
+			"signals": {
+				"panel": 0.492188,
+				"views": 0.640625,
+				"langs": 0.648438,
+				"crowd": 0.304688
+			},
+			"composite": 0.546433,
+			"rank": 33,
+			"share": 0.003546,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cdma",
+			"signals": {
+				"panel": 0.601563,
+				"views": 0.515625,
+				"langs": 0.625,
+				"crowd": 0.304688
+			},
+			"composite": 0.544158,
+			"rank": 34,
+			"share": 0.003407,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wi-fi-direct",
+			"signals": {
+				"panel": 0.539063,
+				"views": 0.421875,
+				"langs": 0.289063,
+				"crowd": 0.648438
+			},
+			"composite": 0.54358,
+			"rank": 35,
+			"share": 0.003277,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "volte",
+			"signals": {
+				"panel": 0.601563,
+				"views": 0.578125,
+				"langs": 0.5625,
+				"crowd": 0.304688
+			},
+			"composite": 0.539029,
+			"rank": 36,
+			"share": 0.003155,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "miracast",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.546875,
+				"langs": 0.289063,
+				"crowd": 0.648438
+			},
+			"composite": 0.518852,
+			"rank": 37,
+			"share": 0.003041,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "li-fi",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.46875,
+				"langs": 0.71875,
+				"crowd": 0.304688
+			},
+			"composite": 0.517595,
+			"rank": 38,
+			"share": 0.002934,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "umts",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.375,
+				"langs": 0.734375,
+				"crowd": 0.304688
+			},
+			"composite": 0.509918,
+			"rank": 39,
+			"share": 0.002833,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "edge-gsm",
+			"signals": {
+				"panel": 0.492188,
+				"views": 0.296875,
+				"langs": 0.671875,
+				"crowd": 0.304688
+			},
+			"composite": 0.504008,
+			"rank": 40,
+			"share": 0.002738,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "wi-fi-5",
+			"signals": {
+				"panel": 0.671875,
+				"views": 0.140625,
+				"langs": 0.320313,
+				"crowd": 0.304688
+			},
+			"composite": 0.481182,
+			"rank": 41,
+			"share": 0.002648,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "irda",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.265625,
+				"langs": 0.609375,
+				"crowd": 0.304688
+			},
+			"composite": 0.440557,
+			"rank": 42,
+			"share": 0.002563,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "qzss",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.5625,
+				"langs": 0.421875,
+				"crowd": 0.304688
+			},
+			"composite": 0.380367,
+			"rank": 43,
+			"share": 0.002483,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "hspa",
+			"signals": {
+				"panel": 0.242188,
+				"views": 0.203125,
+				"langs": 0.53125,
+				"crowd": 0.304688
+			},
+			"composite": 0.369565,
+			"rank": 44,
+			"share": 0.002407,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hd-radio",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.4375,
+				"langs": 0.179688,
+				"crowd": 0.304688
+			},
+			"composite": 0.36284,
+			"rank": 45,
+			"share": 0.002335,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ant-plus",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.15625,
+				"langs": 0.054688,
+				"crowd": 0.648438
+			},
+			"composite": 0.362398,
+			"rank": 46,
+			"share": 0.002266,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "wi-fi-4",
+			"signals": {
+				"panel": 0.492188,
+				"views": 0.015625,
+				"langs": 0.265625,
+				"crowd": 0.304688
+			},
+			"composite": 0.357846,
+			"rank": 47,
+			"share": 0.002201,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "navic",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0,
+				"langs": 0.585938,
+				"crowd": 0.304688
+			},
+			"composite": 0.321773,
+			"rank": 48,
+			"share": 0.002139,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dect",
+			"signals": {
+				"panel": 0.203125,
+				"views": 0.359375,
+				"langs": 0.382813,
+				"crowd": 0.304688
+			},
+			"composite": 0.32123,
+			"rank": 49,
+			"share": 0.00208,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "wi-fi-halow",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.5,
+				"langs": 0.101563,
+				"crowd": 0.304688
+			},
+			"composite": 0.313111,
+			"rank": 50,
+			"share": 0.002024,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "802-11g",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.21875,
+				"langs": 0.179688,
+				"crowd": 0.304688
+			},
+			"composite": 0.306114,
+			"rank": 51,
+			"share": 0.00197,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cdma2000",
+			"signals": {
+				"panel": 0.179688,
+				"views": 0.25,
+				"langs": 0.382813,
+				"crowd": 0.304688
+			},
+			"composite": 0.298879,
+			"rank": 52,
+			"share": 0.001918,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "802-11b",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.1875,
+				"langs": 0.132813,
+				"crowd": 0.304688
+			},
+			"composite": 0.295652,
+			"rank": 53,
+			"share": 0.001869,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "802-11a",
+			"signals": {
+				"panel": 0.359375,
+				"views": 0.125,
+				"langs": 0.078125,
+				"crowd": 0.304688
+			},
+			"composite": 0.279484,
+			"rank": 54,
+			"share": 0.001822,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "wireless-usb",
+			"signals": {
+				"panel": 0.242188,
+				"views": 0.09375,
+				"langs": 0.351563,
+				"crowd": 0.304688
+			},
+			"composite": 0.27714,
+			"rank": 55,
+			"share": 0.001777,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "felica",
+			"signals": {
+				"panel": 0.21875,
+				"views": 0.3125,
+				"langs": 0.132813,
+				"crowd": 0.304688
+			},
+			"composite": 0.266372,
+			"rank": 56,
+			"share": 0.001734,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "nb-iot",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.34375,
+				"langs": 0.226563,
+				"crowd": 0.304688
+			},
+			"composite": 0.257677,
+			"rank": 57,
+			"share": 0.001693,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "auracast",
+			"signals": {
+				"panel": 0.179688,
+				"views": 0.328125,
+				"langs": 0.015625,
+				"crowd": 0.304688
+			},
+			"composite": 0.24966,
+			"rank": 58,
+			"share": 0.001653,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ev-do",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.046875,
+				"langs": 0.351563,
+				"crowd": 0.304688
+			},
+			"composite": 0.230061,
+			"rank": 59,
+			"share": 0.001615,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lte-m",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.234375,
+				"langs": 0.054688,
+				"crowd": 0.304688
+			},
+			"composite": 0.20839,
+			"rank": 60,
+			"share": 0.001578,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wigig",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.171875,
+				"langs": 0.101563,
+				"crowd": 0.304688
+			},
+			"composite": 0.204586,
+			"rank": 61,
+			"share": 0.001543,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sigfox",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.078125,
+				"langs": 0.179688,
+				"crowd": 0.304688
+			},
+			"composite": 0.19983,
+			"rank": 62,
+			"share": 0.001509,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "enocean",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.03125,
+				"langs": 0.179688,
+				"crowd": 0.304688
+			},
+			"composite": 0.192697,
+			"rank": 63,
+			"share": 0.001477,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nearlink",
+			"signals": {
+				"panel": 0.078125,
+				"views": 0.109375,
+				"langs": 0.03125,
+				"crowd": 0.304688
+			},
+			"composite": 0.186515,
+			"rank": 64,
+			"share": 0.001445,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

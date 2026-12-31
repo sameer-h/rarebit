@@ -1,0 +1,4 @@
+{
+	"standard": ["languages", "unix", "http", "git", "structures", "hashes"],
+	"hard": ["sorting", "graph", "hashes", "unix", "git", "structures"]
+}

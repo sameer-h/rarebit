@@ -1,0 +1,1565 @@
+{
+	"prompt": "s-phone-maker",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "apple",
+			"signals": {
+				"panel": 1,
+				"views": 0.980392,
+				"langs": 0.980392,
+				"crowd": 0.995098
+			},
+			"composite": 0.993734,
+			"rank": 0,
+			"share": 0.275043,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "nokia",
+			"signals": {
+				"panel": 0.980392,
+				"views": 0.95098,
+				"langs": 0.95098,
+				"crowd": 0.980392
+			},
+			"composite": 0.972336,
+			"rank": 1,
+			"share": 0.134528,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "google",
+			"signals": {
+				"panel": 0.931373,
+				"views": 1,
+				"langs": 1,
+				"crowd": 0.936275
+			},
+			"composite": 0.971654,
+			"rank": 2,
+			"share": 0.083991,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "samsung",
+			"signals": {
+				"panel": 0.990196,
+				"views": 0.872549,
+				"langs": 0.823529,
+				"crowd": 0.995098
+			},
+			"composite": 0.954369,
+			"rank": 3,
+			"share": 0.059079,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "motorola",
+			"signals": {
+				"panel": 0.970588,
+				"views": 0.921569,
+				"langs": 0.892157,
+				"crowd": 0.970588
+			},
+			"composite": 0.953581,
+			"rank": 4,
+			"share": 0.044609,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sony",
+			"signals": {
+				"panel": 0.960784,
+				"views": 0.960784,
+				"langs": 0.960784,
+				"crowd": 0.916667
+			},
+			"composite": 0.952728,
+			"rank": 5,
+			"share": 0.035306,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "huawei",
+			"signals": {
+				"panel": 0.95098,
+				"views": 0.862745,
+				"langs": 0.941176,
+				"crowd": 0.960784
+			},
+			"composite": 0.941091,
+			"rank": 6,
+			"share": 0.028896,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "microsoft",
+			"signals": {
+				"panel": 0.872549,
+				"views": 0.970588,
+				"langs": 0.990196,
+				"crowd": 0.867647
+			},
+			"composite": 0.936189,
+			"rank": 7,
+			"share": 0.024252,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "amazon",
+			"signals": {
+				"panel": 0.808824,
+				"views": 0.990196,
+				"langs": 0.970588,
+				"crowd": 0.867647
+			},
+			"composite": 0.92127,
+			"rank": 8,
+			"share": 0.020755,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "xiaomi",
+			"signals": {
+				"panel": 0.911765,
+				"views": 0.892157,
+				"langs": 0.931373,
+				"crowd": 0.916667
+			},
+			"composite": 0.917945,
+			"rank": 9,
+			"share": 0.018041,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blackberry-limited",
+			"signals": {
+				"panel": 0.921569,
+				"views": 0.882353,
+				"langs": 0.696078,
+				"crowd": 0.936275
+			},
+			"composite": 0.895247,
+			"rank": 10,
+			"share": 0.015884,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "lg",
+			"signals": {
+				"panel": 0.941176,
+				"views": 0.735294,
+				"langs": 0.754902,
+				"crowd": 0.95098
+			},
+			"composite": 0.891901,
+			"rank": 11,
+			"share": 0.014134,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "oneplus",
+			"signals": {
+				"panel": 0.897059,
+				"views": 0.852941,
+				"langs": 0.715686,
+				"crowd": 0.897059
+			},
+			"composite": 0.868265,
+			"rank": 12,
+			"share": 0.01269,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "htc",
+			"signals": {
+				"panel": 0.897059,
+				"views": 0.715686,
+				"langs": 0.852941,
+				"crowd": 0.897059
+			},
+			"composite": 0.864088,
+			"rank": 13,
+			"share": 0.011482,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "oppo",
+			"signals": {
+				"panel": 0.852941,
+				"views": 0.823529,
+				"langs": 0.833333,
+				"crowd": 0.867647
+			},
+			"composite": 0.853176,
+			"rank": 14,
+			"share": 0.010458,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lenovo",
+			"signals": {
+				"panel": 0.872549,
+				"views": 0.911765,
+				"langs": 0.921569,
+				"crowd": 0.54902
+			},
+			"composite": 0.840111,
+			"rank": 15,
+			"share": 0.009582,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nothing",
+			"signals": {
+				"panel": 0.735294,
+				"views": 0.941176,
+				"langs": 0.598039,
+				"crowd": 0.867647
+			},
+			"composite": 0.835848,
+			"rank": 16,
+			"share": 0.008824,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "siemens",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.901961,
+				"langs": 0.882353,
+				"crowd": 0.54902
+			},
+			"composite": 0.818414,
+			"rank": 17,
+			"share": 0.008164,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "panasonic",
+			"signals": {
+				"panel": 0.735294,
+				"views": 0.931373,
+				"langs": 0.911765,
+				"crowd": 0.54902
+			},
+			"composite": 0.811424,
+			"rank": 18,
+			"share": 0.007584,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ericsson",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.754902,
+				"langs": 0.794118,
+				"crowd": 0.79902
+			},
+			"composite": 0.810358,
+			"rank": 19,
+			"share": 0.007071,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sony-ericsson",
+			"signals": {
+				"panel": 0.872549,
+				"views": 0.558824,
+				"langs": 0.843137,
+				"crowd": 0.79902
+			},
+			"composite": 0.807801,
+			"rank": 20,
+			"share": 0.006615,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "asus",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.803922,
+				"langs": 0.862745,
+				"crowd": 0.54902
+			},
+			"composite": 0.789344,
+			"rank": 21,
+			"share": 0.006207,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "vivo-electronics",
+			"signals": {
+				"panel": 0.779412,
+				"views": 0.77451,
+				"langs": 0.705882,
+				"crowd": 0.79902
+			},
+			"composite": 0.779177,
+			"rank": 22,
+			"share": 0.00584,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "realme",
+			"signals": {
+				"panel": 0.779412,
+				"views": 0.705882,
+				"langs": 0.730392,
+				"crowd": 0.79902
+			},
+			"composite": 0.771718,
+			"rank": 23,
+			"share": 0.005509,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "honor",
+			"signals": {
+				"panel": 0.779412,
+				"views": 0.745098,
+				"langs": 0.656863,
+				"crowd": 0.79902
+			},
+			"composite": 0.768734,
+			"rank": 24,
+			"share": 0.005209,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dell",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.833333,
+				"langs": 0.901961,
+				"crowd": 0.54902
+			},
+			"composite": 0.762617,
+			"rank": 25,
+			"share": 0.004936,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "toshiba",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.764706,
+				"langs": 0.872549,
+				"crowd": 0.54902
+			},
+			"composite": 0.73977,
+			"rank": 26,
+			"share": 0.004687,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tcl",
+			"signals": {
+				"panel": 0.735294,
+				"views": 0.843137,
+				"langs": 0.647059,
+				"crowd": 0.54902
+			},
+			"composite": 0.739301,
+			"rank": 27,
+			"share": 0.004458,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "razer",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.607843,
+				"langs": 0.671569,
+				"crowd": 0.79902
+			},
+			"composite": 0.715026,
+			"rank": 28,
+			"share": 0.004248,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sharp",
+			"signals": {
+				"panel": 0.735294,
+				"views": 0.676471,
+				"langs": 0.784314,
+				"crowd": 0.54902
+			},
+			"composite": 0.713001,
+			"rank": 29,
+			"share": 0.004054,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zte",
+			"signals": {
+				"panel": 0.808824,
+				"views": 0.54902,
+				"langs": 0.730392,
+				"crowd": 0.54902
+			},
+			"composite": 0.712298,
+			"rank": 30,
+			"share": 0.003875,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "alcatel",
+			"signals": {
+				"panel": 0.779412,
+				"views": 0.5,
+				"langs": 0.495098,
+				"crowd": 0.79902
+			},
+			"composite": 0.711743,
+			"rank": 31,
+			"share": 0.003709,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fairphone",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.666667,
+				"langs": 0.558824,
+				"crowd": 0.79902
+			},
+			"composite": 0.710251,
+			"rank": 32,
+			"share": 0.003555,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "casio",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.794118,
+				"langs": 0.77451,
+				"crowd": 0.54902
+			},
+			"composite": 0.708781,
+			"rank": 33,
+			"share": 0.003412,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "acer",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.696078,
+				"langs": 0.808824,
+				"crowd": 0.54902
+			},
+			"composite": 0.702451,
+			"rank": 34,
+			"share": 0.003278,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nec",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.686275,
+				"langs": 0.754902,
+				"crowd": 0.54902
+			},
+			"composite": 0.678218,
+			"rank": 35,
+			"share": 0.003153,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fujitsu",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.647059,
+				"langs": 0.754902,
+				"crowd": 0.54902
+			},
+			"composite": 0.672251,
+			"rank": 36,
+			"share": 0.003036,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "palm",
+			"signals": {
+				"panel": 0.735294,
+				"views": 0.568627,
+				"langs": 0.588235,
+				"crowd": 0.54902
+			},
+			"composite": 0.658014,
+			"rank": 37,
+			"share": 0.002926,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hitachi",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.813725,
+				"langs": 0.808824,
+				"crowd": 0.171569
+			},
+			"composite": 0.652899,
+			"rank": 38,
+			"share": 0.002823,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "infinix",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.656863,
+				"langs": 0.539216,
+				"crowd": 0.54902
+			},
+			"composite": 0.618073,
+			"rank": 39,
+			"share": 0.002726,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tecno",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.637255,
+				"langs": 0.558824,
+				"crowd": 0.54902
+			},
+			"composite": 0.611594,
+			"rank": 40,
+			"share": 0.002634,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "redmi",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.578431,
+				"langs": 0.607843,
+				"crowd": 0.54902
+			},
+			"composite": 0.60861,
+			"rank": 41,
+			"share": 0.002548,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kyocera",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.529412,
+				"langs": 0.627451,
+				"crowd": 0.54902
+			},
+			"composite": 0.603538,
+			"rank": 42,
+			"share": 0.002466,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "poco",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.617647,
+				"langs": 0.509804,
+				"crowd": 0.54902
+			},
+			"composite": 0.602643,
+			"rank": 43,
+			"share": 0.002389,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "blu",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.343137,
+				"langs": 0.377451,
+				"crowd": 0.79902
+			},
+			"composite": 0.584037,
+			"rank": 44,
+			"share": 0.002316,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "haier",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.784314,
+				"langs": 0.627451,
+				"crowd": 0.171569
+			},
+			"composite": 0.581714,
+			"rank": 45,
+			"share": 0.002246,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "meizu",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.431373,
+				"langs": 0.671569,
+				"crowd": 0.54902
+			},
+			"composite": 0.581607,
+			"rank": 46,
+			"share": 0.002181,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hmd",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.72549,
+				"langs": 0.627451,
+				"crowd": 0.171569
+			},
+			"composite": 0.568244,
+			"rank": 47,
+			"share": 0.002118,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "sanyo",
+			"signals": {
+				"panel": 0.637255,
+				"views": 0.588235,
+				"langs": 0.686275,
+				"crowd": 0.171569
+			},
+			"composite": 0.565431,
+			"rank": 48,
+			"share": 0.002058,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "micromax",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.598039,
+				"langs": 0.480392,
+				"crowd": 0.54902
+			},
+			"composite": 0.529412,
+			"rank": 49,
+			"share": 0.002001,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "itel",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.480392,
+				"langs": 0.45098,
+				"crowd": 0.54902
+			},
+			"composite": 0.525448,
+			"rank": 50,
+			"share": 0.001947,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "purism",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.401961,
+				"langs": 0.161765,
+				"crowd": 0.79902
+			},
+			"composite": 0.52257,
+			"rank": 51,
+			"share": 0.001895,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sagem",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.382353,
+				"langs": 0.52451,
+				"crowd": 0.54902
+			},
+			"composite": 0.506351,
+			"rank": 52,
+			"share": 0.001846,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "coolpad",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.27451,
+				"langs": 0.411765,
+				"crowd": 0.54902
+			},
+			"composite": 0.489344,
+			"rank": 53,
+			"share": 0.001799,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "essential",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.392157,
+				"langs": 0.352941,
+				"crowd": 0.54902
+			},
+			"composite": 0.486957,
+			"rank": 54,
+			"share": 0.001754,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lava",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.490196,
+				"langs": 0.308824,
+				"crowd": 0.54902
+			},
+			"composite": 0.477408,
+			"rank": 55,
+			"share": 0.00171,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "vertu",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.539216,
+				"langs": 0.578431,
+				"crowd": 0.171569
+			},
+			"composite": 0.476684,
+			"rank": 56,
+			"share": 0.001669,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "wiko",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.215686,
+				"langs": 0.426471,
+				"crowd": 0.54902
+			},
+			"composite": 0.469054,
+			"rank": 57,
+			"share": 0.001629,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gionee",
+			"signals": {
+				"panel": 0.348039,
+				"views": 0.421569,
+				"langs": 0.426471,
+				"crowd": 0.54902
+			},
+			"composite": 0.465772,
+			"rank": 58,
+			"share": 0.001591,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jolla",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.460784,
+				"langs": 0.558824,
+				"crowd": 0.54902
+			},
+			"composite": 0.462148,
+			"rank": 59,
+			"share": 0.001554,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "archos",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.254902,
+				"langs": 0.470588,
+				"crowd": 0.54902
+			},
+			"composite": 0.461296,
+			"rank": 60,
+			"share": 0.001519,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "iqoo",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.627451,
+				"langs": 0.352941,
+				"crowd": 0.171569
+			},
+			"composite": 0.458269,
+			"rank": 61,
+			"share": 0.001485,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "transsion",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.509804,
+				"langs": 0.52451,
+				"crowd": 0.171569
+			},
+			"composite": 0.449467,
+			"rank": 62,
+			"share": 0.001452,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "intex",
+			"signals": {
+				"panel": 0.348039,
+				"views": 0.470588,
+				"langs": 0.102941,
+				"crowd": 0.54902
+			},
+			"composite": 0.433845,
+			"rank": 63,
+			"share": 0.001421,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "karbonn",
+			"signals": {
+				"panel": 0.348039,
+				"views": 0.411765,
+				"langs": 0.161765,
+				"crowd": 0.54902
+			},
+			"composite": 0.432055,
+			"rank": 64,
+			"share": 0.001391,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "handspring",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.156863,
+				"langs": 0.308824,
+				"crowd": 0.54902
+			},
+			"composite": 0.426684,
+			"rank": 65,
+			"share": 0.001361,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pine64",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.323529,
+				"langs": 0.397059,
+				"crowd": 0.54902
+			},
+			"composite": 0.418627,
+			"rank": 66,
+			"share": 0.001333,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nubia",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.519608,
+				"langs": 0.352941,
+				"crowd": 0.171569
+			},
+			"composite": 0.409506,
+			"rank": 67,
+			"share": 0.001306,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "oukitel",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.313725,
+				"langs": 0.27451,
+				"crowd": 0.54902
+			},
+			"composite": 0.402217,
+			"rank": 68,
+			"share": 0.00128,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lyf",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.372549,
+				"langs": 0.161765,
+				"crowd": 0.54902
+			},
+			"composite": 0.397442,
+			"rank": 69,
+			"share": 0.001254,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "umidigi",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.245098,
+				"langs": 0.27451,
+				"crowd": 0.54902
+			},
+			"composite": 0.391773,
+			"rank": 70,
+			"share": 0.00123,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pantech",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.22549,
+				"langs": 0.495098,
+				"crowd": 0.171569
+			},
+			"composite": 0.374702,
+			"rank": 71,
+			"share": 0.001206,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ulefone",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.078431,
+				"langs": 0.27451,
+				"crowd": 0.54902
+			},
+			"composite": 0.366411,
+			"rank": 72,
+			"share": 0.001183,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sendo",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.068627,
+				"langs": 0.27451,
+				"crowd": 0.54902
+			},
+			"composite": 0.364919,
+			"rank": 73,
+			"share": 0.001161,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "benq-mobile",
+			"signals": {
+				"panel": 0.490196,
+				"views": 0.137255,
+				"langs": 0.377451,
+				"crowd": 0.171569
+			},
+			"composite": 0.364578,
+			"rank": 74,
+			"share": 0.00114,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "nextbit",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.205882,
+				"langs": 0.029412,
+				"crowd": 0.54902
+			},
+			"composite": 0.355968,
+			"rank": 75,
+			"share": 0.001119,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "light-phone",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.352941,
+				"langs": 0.161765,
+				"crowd": 0.54902
+			},
+			"composite": 0.353879,
+			"rank": 76,
+			"share": 0.001099,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "leeco",
+			"signals": {
+				"panel": 0.348039,
+				"views": 0.303922,
+				"langs": 0.45098,
+				"crowd": 0.171569
+			},
+			"composite": 0.352515,
+			"rank": 77,
+			"share": 0.001079,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "medion",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.333333,
+				"langs": 0.45098,
+				"crowd": 0.171569
+			},
+			"composite": 0.328346,
+			"rank": 78,
+			"share": 0.00106,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "doro",
+			"signals": {
+				"panel": 0.411765,
+				"views": 0.166667,
+				"langs": 0.328431,
+				"crowd": 0.171569
+			},
+			"composite": 0.32046,
+			"rank": 79,
+			"share": 0.001042,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "walton",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.441176,
+				"langs": 0.161765,
+				"crowd": 0.171569
+			},
+			"composite": 0.306607,
+			"rank": 80,
+			"share": 0.001024,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "konka",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.235294,
+				"langs": 0.397059,
+				"crowd": 0.171569
+			},
+			"composite": 0.290686,
+			"rank": 81,
+			"share": 0.001007,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "unihertz",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.45098,
+				"langs": 0.27451,
+				"crowd": 0.171569
+			},
+			"composite": 0.284186,
+			"rank": 82,
+			"share": 0.00099,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "meitu",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.186275,
+				"langs": 0.328431,
+				"crowd": 0.171569
+			},
+			"composite": 0.254284,
+			"rank": 83,
+			"share": 0.000973,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "xolo",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.362745,
+				"langs": 0.102941,
+				"crowd": 0.171569
+			},
+			"composite": 0.223402,
+			"rank": 84,
+			"share": 0.000958,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "cubot",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.147059,
+				"langs": 0.240196,
+				"crowd": 0.171569
+			},
+			"composite": 0.211104,
+			"rank": 85,
+			"share": 0.000942,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "symphony",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.264706,
+				"langs": 0.029412,
+				"crowd": 0.171569
+			},
+			"composite": 0.210699,
+			"rank": 86,
+			"share": 0.000927,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "qmobile",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.176471,
+				"langs": 0.210784,
+				"crowd": 0.171569
+			},
+			"composite": 0.209058,
+			"rank": 87,
+			"share": 0.000912,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cherry-mobile",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.284314,
+				"langs": 0.210784,
+				"crowd": 0.171569
+			},
+			"composite": 0.201066,
+			"rank": 88,
+			"share": 0.000898,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "condor-electronics",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.196078,
+				"langs": 0.102941,
+				"crowd": 0.171569
+			},
+			"composite": 0.198913,
+			"rank": 89,
+			"share": 0.000884,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "smartisan",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.107843,
+				"langs": 0.210784,
+				"crowd": 0.171569
+			},
+			"composite": 0.198615,
+			"rank": 90,
+			"share": 0.000871,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ningbo-bird",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.039216,
+				"langs": 0.240196,
+				"crowd": 0.171569
+			},
+			"composite": 0.194693,
+			"rank": 91,
+			"share": 0.000858,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "yu",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.294118,
+				"langs": 0,
+				"crowd": 0.171569
+			},
+			"composite": 0.179838,
+			"rank": 92,
+			"share": 0.000845,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "bullitt",
+			"signals": {
+				"panel": 0.230392,
+				"views": 0.098039,
+				"langs": 0.029412,
+				"crowd": 0.171569
+			},
+			"composite": 0.175043,
+			"rank": 93,
+			"share": 0.000832,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wileyfox",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.117647,
+				"langs": 0.210784,
+				"crowd": 0.171569
+			},
+			"composite": 0.153645,
+			"rank": 94,
+			"share": 0.00082,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vinsmart",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.127451,
+				"langs": 0.102941,
+				"crowd": 0.171569
+			},
+			"composite": 0.130243,
+			"rank": 95,
+			"share": 0.000808,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kazam",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.029412,
+				"langs": 0.161765,
+				"crowd": 0.171569
+			},
+			"composite": 0.122485,
+			"rank": 96,
+			"share": 0.000797,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "allview",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.058824,
+				"langs": 0.102941,
+				"crowd": 0.171569
+			},
+			"composite": 0.1198,
+			"rank": 97,
+			"share": 0.000785,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "celkon",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.088235,
+				"langs": 0.063725,
+				"crowd": 0.171569
+			},
+			"composite": 0.119501,
+			"rank": 98,
+			"share": 0.000774,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lanix",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.04902,
+				"langs": 0.102941,
+				"crowd": 0.171569
+			},
+			"composite": 0.118308,
+			"rank": 99,
+			"share": 0.000764,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "shift-gmbh",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.019608,
+				"langs": 0.063725,
+				"crowd": 0.171569
+			},
+			"composite": 0.109058,
+			"rank": 100,
+			"share": 0.000753,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "evolveo",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0.009804,
+				"langs": 0.029412,
+				"crowd": 0.171569
+			},
+			"composite": 0.103389,
+			"rank": 101,
+			"share": 0.000743,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "texet",
+			"signals": {
+				"panel": 0.063725,
+				"views": 0,
+				"langs": 0.029412,
+				"crowd": 0.171569
+			},
+			"composite": 0.101897,
+			"rank": 102,
+			"share": 0.000733,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,670 @@
+{
+	"set": "lowercase-i-brands",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"iphone": {
+			"langs": 124,
+			"views": 1247562,
+			"so": null,
+			"links": null
+		},
+		"ipad": {
+			"langs": 90,
+			"views": 484146,
+			"so": null,
+			"links": null
+		},
+		"ipod": {
+			"langs": 83,
+			"views": 575034,
+			"so": null,
+			"links": null
+		},
+		"imac": {
+			"langs": 52,
+			"views": 172362,
+			"so": null,
+			"links": null
+		},
+		"ibook": {
+			"langs": 30,
+			"views": 101466,
+			"so": null,
+			"links": null
+		},
+		"itunes": {
+			"langs": 73,
+			"views": 350346,
+			"so": null,
+			"links": null
+		},
+		"icloud": {
+			"langs": 49,
+			"views": 362586,
+			"so": null,
+			"links": null
+		},
+		"imessage": {
+			"langs": 23,
+			"views": 180762,
+			"so": null,
+			"links": null
+		},
+		"ios": {
+			"langs": 108,
+			"views": 664830,
+			"so": null,
+			"links": null
+		},
+		"ipados": {
+			"langs": 37,
+			"views": 123738,
+			"so": null,
+			"links": null
+		},
+		"ilife": {
+			"langs": 36,
+			"views": 14028,
+			"so": null,
+			"links": null
+		},
+		"iwork": {
+			"langs": 34,
+			"views": 34830,
+			"so": null,
+			"links": null
+		},
+		"iphoto": {
+			"langs": 27,
+			"views": 21150,
+			"so": null,
+			"links": null
+		},
+		"imovie": {
+			"langs": 24,
+			"views": 115518,
+			"so": null,
+			"links": null
+		},
+		"idvd": {
+			"langs": 19,
+			"views": 5172,
+			"so": null,
+			"links": null
+		},
+		"iweb": {
+			"langs": 22,
+			"views": 8550,
+			"so": null,
+			"links": null
+		},
+		"ichat": {
+			"langs": 21,
+			"views": 18204,
+			"so": null,
+			"links": null
+		},
+		"isight": {
+			"langs": 21,
+			"views": 12378,
+			"so": null,
+			"links": null
+		},
+		"isync": {
+			"langs": 12,
+			"views": 2784,
+			"so": null,
+			"links": null
+		},
+		"idisk": {
+			"langs": 5,
+			"views": 2298,
+			"so": null,
+			"links": null
+		},
+		"iad": {
+			"langs": 14,
+			"views": 4050,
+			"so": null,
+			"links": null
+		},
+		"iad-producer": {
+			"langs": 1,
+			"views": 576,
+			"so": null,
+			"links": null
+		},
+		"itunes-store": {
+			"langs": 48,
+			"views": 77544,
+			"so": null,
+			"links": null
+		},
+		"itunes-ping": {
+			"langs": 11,
+			"views": 7770,
+			"so": null,
+			"links": null
+		},
+		"itunes-radio": {
+			"langs": 11,
+			"views": 4650,
+			"so": null,
+			"links": null
+		},
+		"itunes-remote": {
+			"langs": 6,
+			"views": 3612,
+			"so": null,
+			"links": null
+		},
+		"ireview": {
+			"langs": 2,
+			"views": 510,
+			"so": null,
+			"links": null
+		},
+		"iboot": {
+			"langs": 3,
+			"views": 10326,
+			"so": null,
+			"links": null
+		},
+		"ipod-socks": {
+			"langs": 2,
+			"views": 7008,
+			"so": null,
+			"links": null
+		},
+		"ibooks": {
+			"langs": 31,
+			"views": 46314,
+			"so": null,
+			"links": null
+		},
+		"ical": {
+			"langs": 24,
+			"views": 11154,
+			"so": null,
+			"links": null
+		},
+		"ipod-hi-fi": {
+			"langs": 14,
+			"views": 11712,
+			"so": null,
+			"links": null
+		},
+		"ipodlinux": {
+			"langs": 15,
+			"views": 9468,
+			"so": null,
+			"links": null
+		},
+		"iriver": {
+			"langs": 20,
+			"views": 15690,
+			"so": null,
+			"links": null
+		},
+		"iaudio": {
+			"langs": 5,
+			"views": 2730,
+			"so": null,
+			"links": null
+		},
+		"ipaq": {
+			"langs": 17,
+			"views": 25566,
+			"so": null,
+			"links": null
+		},
+		"iplayer": {
+			"langs": 22,
+			"views": 149274,
+			"so": null,
+			"links": null
+		},
+		"iplanet": {
+			"langs": 5,
+			"views": 5844,
+			"so": null,
+			"links": null
+		},
+		"imesh": {
+			"langs": 10,
+			"views": 10710,
+			"so": null,
+			"links": null
+		},
+		"ilike": {
+			"langs": 4,
+			"views": 2532,
+			"so": null,
+			"links": null
+		},
+		"iheartradio": {
+			"langs": 17,
+			"views": 100128,
+			"so": null,
+			"links": null
+		},
+		"iqiyi": {
+			"langs": 24,
+			"views": 99450,
+			"so": null,
+			"links": null
+		},
+		"ifood": {
+			"langs": 4,
+			"views": 21708,
+			"so": null,
+			"links": null
+		},
+		"ideal": {
+			"langs": 6,
+			"views": 17094,
+			"so": null,
+			"links": null
+		},
+		"istock": {
+			"langs": 12,
+			"views": 22248,
+			"so": null,
+			"links": null
+		},
+		"igoogle": {
+			"langs": 31,
+			"views": 11940,
+			"so": null,
+			"links": null
+		},
+		"ifixit": {
+			"langs": 14,
+			"views": 26412,
+			"so": null,
+			"links": null
+		},
+		"icub": {
+			"langs": 14,
+			"views": 5586,
+			"so": null,
+			"links": null
+		},
+		"ibot": {
+			"langs": 7,
+			"views": 18546,
+			"so": null,
+			"links": null
+		},
+		"iapx-432": {
+			"langs": 15,
+			"views": 16746,
+			"so": null,
+			"links": null
+		},
+		"iwarp": {
+			"langs": 3,
+			"views": 1284,
+			"so": null,
+			"links": null
+		},
+		"ipsc": {
+			"langs": 2,
+			"views": 1776,
+			"so": null,
+			"links": null
+		},
+		"irmx": {
+			"langs": 7,
+			"views": 2670,
+			"so": null,
+			"links": null
+		},
+		"iden": {
+			"langs": 13,
+			"views": 9876,
+			"so": null,
+			"links": null
+		},
+		"icade": {
+			"langs": 1,
+			"views": 3420,
+			"so": null,
+			"links": null
+		},
+		"iracing": {
+			"langs": 12,
+			"views": 47598,
+			"so": null,
+			"links": null
+		},
+		"inaturalist": {
+			"langs": 42,
+			"views": 42132,
+			"so": null,
+			"links": null
+		},
+		"iterm2": {
+			"langs": 6,
+			"views": 23088,
+			"so": null,
+			"links": null
+		},
+		"ia-writer": {
+			"langs": 3,
+			"views": 5808,
+			"so": null,
+			"links": null
+		},
+		"idrive": {
+			"langs": 13,
+			"views": 33282,
+			"so": null,
+			"links": null
+		},
+		"iwon": {
+			"langs": 1,
+			"views": 3240,
+			"so": null,
+			"links": null
+		},
+		"iwiw": {
+			"langs": 4,
+			"views": 7620,
+			"so": null,
+			"links": null
+		},
+		"iprint": {
+			"langs": 2,
+			"views": 684,
+			"so": null,
+			"links": null
+		},
+		"ifolder": {
+			"langs": 8,
+			"views": 1296,
+			"so": null,
+			"links": null
+		},
+		"istopmotion": {
+			"langs": 2,
+			"views": 276,
+			"so": null,
+			"links": null
+		},
+		"istumbler": {
+			"langs": 4,
+			"views": 1242,
+			"so": null,
+			"links": null
+		},
+		"imazing": {
+			"langs": 3,
+			"views": 17604,
+			"so": null,
+			"links": null
+		},
+		"irip": {
+			"langs": 1,
+			"views": 552,
+			"so": null,
+			"links": null
+		},
+		"igorilla": {
+			"langs": 1,
+			"views": 306,
+			"so": null,
+			"links": null
+		},
+		"igap": {
+			"langs": 3,
+			"views": 3600,
+			"so": null,
+			"links": null
+		},
+		"iliad": {
+			"langs": 7,
+			"views": 2490,
+			"so": null,
+			"links": null
+		},
+		"ifunny": {
+			"langs": 4,
+			"views": 25074,
+			"so": null,
+			"links": null
+		},
+		"ipass-taiwan": {
+			"langs": 4,
+			"views": 2898,
+			"so": null,
+			"links": null
+		},
+		"iqoo": {
+			"langs": 11,
+			"views": 115926,
+			"so": null,
+			"links": null
+		},
+		"i386": {
+			"langs": 40,
+			"views": 85344,
+			"so": null,
+			"links": null
+		},
+		"i486": {
+			"langs": 31,
+			"views": 96582,
+			"so": null,
+			"links": null
+		},
+		"i860": {
+			"langs": 17,
+			"views": 17232,
+			"so": null,
+			"links": null
+		},
+		"i960": {
+			"langs": 17,
+			"views": 15690,
+			"so": null,
+			"links": null
+		},
+		"i3": {
+			"langs": 21,
+			"views": 27726,
+			"so": null,
+			"links": null
+		},
+		"ihome": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"irobot": {
+			"langs": 25,
+			"views": 87540,
+			"so": null,
+			"links": null
+		},
+		"izotope": {
+			"langs": 5,
+			"views": 10350,
+			"so": null,
+			"links": null
+		},
+		"iflytek": {
+			"langs": 10,
+			"views": 16566,
+			"so": null,
+			"links": null
+		},
+		"ivillage": {
+			"langs": 2,
+			"views": 4362,
+			"so": null,
+			"links": null
+		},
+		"ique-company": {
+			"langs": 19,
+			"views": 34914,
+			"so": null,
+			"links": null
+		},
+		"ipage": {
+			"langs": 1,
+			"views": 3066,
+			"so": null,
+			"links": null
+		},
+		"ibasis": {
+			"langs": 1,
+			"views": 2526,
+			"so": null,
+			"links": null
+		},
+		"isoft": {
+			"langs": 2,
+			"views": 2742,
+			"so": null,
+			"links": null
+		},
+		"iyogi": {
+			"langs": 6,
+			"views": 2106,
+			"so": null,
+			"links": null
+		},
+		"ibiquity": {
+			"langs": 3,
+			"views": 3072,
+			"so": null,
+			"links": null
+		},
+		"ifrogz": {
+			"langs": 1,
+			"views": 1122,
+			"so": null,
+			"links": null
+		},
+		"iclone": {
+			"langs": 4,
+			"views": 4932,
+			"so": null,
+			"links": null
+		},
+		"ipass-inc": {
+			"langs": 4,
+			"views": 1800,
+			"so": null,
+			"links": null
+		},
+		"iheartmedia": {
+			"langs": 17,
+			"views": 93354,
+			"so": null,
+			"links": null
+		},
+		"iuniverse": {
+			"langs": 5,
+			"views": 2538,
+			"so": null,
+			"links": null
+		},
+		"iflix": {
+			"langs": 9,
+			"views": 23130,
+			"so": null,
+			"links": null
+		},
+		"iinet": {
+			"langs": 1,
+			"views": 11364,
+			"so": null,
+			"links": null
+		},
+		"iptables": {
+			"langs": 24,
+			"views": 31788,
+			"so": null,
+			"links": null
+		},
+		"ipxe": {
+			"langs": 6,
+			"views": 6396,
+			"so": null,
+			"links": null
+		},
+		"imode": {
+			"langs": 19,
+			"views": 24204,
+			"so": null,
+			"links": null
+		},
+		"i-opener": {
+			"langs": 1,
+			"views": 5796,
+			"so": null,
+			"links": null
+		},
+		"i-ready": {
+			"langs": 1,
+			"views": 11640,
+			"so": null,
+			"links": null
+		},
+		"ilo": {
+			"langs": 9,
+			"views": 27318,
+			"so": null,
+			"links": null
+		},
+		"iseries": {
+			"langs": 9,
+			"views": 83352,
+			"so": null,
+			"links": null
+		},
+		"izettle": {
+			"langs": 7,
+			"views": 11880,
+			"so": null,
+			"links": null
+		},
+		"icloud-private-relay": {
+			"langs": 3,
+			"views": 1182,
+			"so": null,
+			"links": null
+		},
+		"itunes-lp": {
+			"langs": 8,
+			"views": 2496,
+			"so": null,
+			"links": null
+		},
+		"itunes-connect": {
+			"langs": 8,
+			"views": 1974,
+			"so": null,
+			"links": null
+		},
+		"icab": {
+			"langs": 13,
+			"views": 6594,
+			"so": null,
+			"links": null
+		},
+		"ique-player": {
+			"langs": 22,
+			"views": 65664,
+			"so": null,
+			"links": null
+		}
+	}
+}

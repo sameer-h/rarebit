@@ -1,0 +1,312 @@
+{
+	"id": "h-python-keyword",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name a Python keyword",
+	"scope": "A reserved word of Python 3 as the English Wikipedia articles list them as of Python 3.15: the 35 hard keywords and the soft keywords _, case, match, type and lazy; not a built-in function or name, and not a keyword of another language.",
+	"set": "python-keywords",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"keyword",
+		"keywords",
+		"python",
+		"statement",
+		"operator",
+		"reserved",
+		"word",
+		"soft",
+		"expression",
+		"function",
+		"loop",
+		"block"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"python-is": [
+			"is not"
+		],
+		"python-in": [
+			"not in"
+		],
+		"python-yield": [
+			"yield from"
+		],
+		"python-async": [
+			"async def",
+			"async for",
+			"async with"
+		]
+	},
+	"blocked": [],
+	"flags": [
+		"plain-names"
+	],
+	"invalid": [
+		{
+			"id": "builtin-functions",
+			"forms": [
+				"print",
+				"len",
+				"range",
+				"input",
+				"open",
+				"sum",
+				"min",
+				"max",
+				"abs",
+				"sorted",
+				"zip",
+				"map",
+				"filter",
+				"enumerate",
+				"isinstance",
+				"id",
+				"exit",
+				"quit",
+				"eval",
+				"exec",
+				"super",
+				"property",
+				"staticmethod",
+				"classmethod"
+			],
+			"reason": "Built-in functions are ordinary names in the standard namespace and can be reassigned; a keyword cannot be used as a name",
+			"duringPlay": true
+		},
+		{
+			"id": "builtin-types",
+			"forms": [
+				"int",
+				"str",
+				"list",
+				"dict",
+				"set",
+				"tuple",
+				"float",
+				"bool",
+				"object",
+				"bytes",
+				"complex",
+				"nonetype",
+				"frozenset",
+				"bytearray"
+			],
+			"reason": "Classes such as these are ordinary names, never reserved words; a program can shadow one by assigning to it, which a keyword never allows",
+			"duringPlay": true
+		},
+		{
+			"id": "other-types",
+			"forms": [
+				"string",
+				"boolean",
+				"integer",
+				"array",
+				"char",
+				"double",
+				"long",
+				"short",
+				"byte"
+			],
+			"reason": "Names for kinds of data in other languages; Python's own are ordinary names too, so no such name is a reserved word",
+			"duringPlay": true
+		},
+		{
+			"id": "self",
+			"forms": [
+				"self",
+				"cls"
+			],
+			"reason": "Conventional names for a method's first parameter, the instance or the class; Python reserves neither, and any valid name would work",
+			"duringPlay": true
+		},
+		{
+			"id": "elseif",
+			"forms": [
+				"elseif",
+				"else if",
+				"elsif",
+				"else-if"
+			],
+			"reason": "PHP spells a chained condition elseif, Perl and Ruby elsif; Python's spelling differs, since else then if would indent deeper each time",
+			"duringPlay": true
+		},
+		{
+			"id": "switch",
+			"forms": [
+				"switch",
+				"select"
+			],
+			"reason": "Multiway-branch words of other languages, such as switch in C and Java; Python reserves neither switch nor select",
+			"duringPlay": true
+		},
+		{
+			"id": "null",
+			"forms": [
+				"null",
+				"nil",
+				"undefined",
+				"void",
+				"NULL"
+			],
+			"reason": "Other languages' words for an absent value; Python spells its own differently, and these are unreserved names there",
+			"duringPlay": true
+		},
+		{
+			"id": "variable-declaration",
+			"forms": [
+				"var",
+				"let",
+				"const",
+				"dim",
+				"auto"
+			],
+			"reason": "Declare variables in JavaScript and other languages; Python needs no declaration, because assigning to a name creates it",
+			"duringPlay": true
+		},
+		{
+			"id": "function-keyword",
+			"forms": [
+				"function",
+				"func",
+				"fn",
+				"fun",
+				"sub",
+				"proc",
+				"procedure",
+				"method"
+			],
+			"reason": "Other languages use these to define functions; Python reserves a different word for that, and these are ordinary names",
+			"duringPlay": true
+		},
+		{
+			"id": "object-keywords",
+			"forms": [
+				"this",
+				"new",
+				"public",
+				"private",
+				"protected",
+				"static",
+				"final",
+				"abstract",
+				"interface",
+				"extends",
+				"implements",
+				"struct",
+				"enum",
+				"typeof",
+				"instanceof",
+				"virtual",
+				"override",
+				"namespace"
+			],
+			"reason": "Words of Java, C++ and similar languages for objects, types and access; Python reserves none, and makes an instance by calling a class",
+			"duringPlay": true
+		},
+		{
+			"id": "block-words",
+			"forms": [
+				"begin",
+				"end",
+				"then",
+				"endif",
+				"fi",
+				"done",
+				"endfor",
+				"endwhile",
+				"do",
+				"foreach",
+				"loop",
+				"repeat",
+				"until",
+				"unless"
+			],
+			"reason": "Other languages mark blocks and loops by these words; Python marks a block by its indentation instead",
+			"duringPlay": true
+		},
+		{
+			"id": "throw-catch",
+			"forms": [
+				"throw",
+				"throws",
+				"catch",
+				"goto",
+				"try catch",
+				"try-catch",
+				"try catch finally"
+			],
+			"reason": "C++ and Java signal and handle errors by throw and catch, and many languages have goto; Python reserves none of these words",
+			"duringPlay": true
+		},
+		{
+			"id": "include-words",
+			"forms": [
+				"include",
+				"using",
+				"require",
+				"use",
+				"package",
+				"extern",
+				"export",
+				"module"
+			],
+			"reason": "Other languages pull in or share code by words like these, as C does through include; Python reserves none, so they are ordinary names",
+			"duringPlay": true
+		},
+		{
+			"id": "dunder-names",
+			"forms": [
+				"__init__",
+				"__name__",
+				"__main__",
+				"__future__",
+				"__debug__",
+				"__doc__",
+				"dunder"
+			],
+			"reason": "Double-underscore names are conventions or runtime-set variables, never reserved words; __name__ equals __main__ in a script run directly",
+			"duringPlay": true
+		},
+		{
+			"id": "argument-names",
+			"forms": [
+				"args",
+				"kwargs",
+				"*args",
+				"**kwargs"
+			],
+			"reason": "Conventional names for a function's extra positional and keyword arguments; the stars are what do the work, and Python reserves neither name",
+			"duringPlay": true
+		},
+		{
+			"id": "name-jokes",
+			"forms": [
+				"snake",
+				"monty",
+				"spam",
+				"eggs",
+				"pythonic"
+			],
+			"reason": "Names from Python's culture, such as the Monty Python troupe it is named after and the spam and eggs of its examples; none is reserved",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"python-underscore",
+		"python-del",
+		"python-match"
+	],
+	"picks": [
+		"python-lambda",
+		"python-yield"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"crowd"
+	],
+	"status": "ready",
+	"revision": 2
+}

@@ -1,0 +1,1427 @@
+{
+	"id": "security-companies",
+	"title": "Antivirus and computer security companies",
+	"rule": "curated",
+	"scope": "A company is an answer if its own English Wikipedia article calls it a cybersecurity, computer security, internet security or antivirus company (or a maker of security or anti-malware software or network security products), whether or not it still exists, including subsidiaries with an article of their own and companies named in the article on computer security companies or the antivirus software category; products and brands without a company article, test labs, training bodies, bug-bounty sites and firms the article calls something else (a networking, cloud or identity company) do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "gen-digital",
+			"label": "Gen Digital",
+			"wikidata": "Q677085",
+			"aliases": [
+				"Norton",
+				"NortonLifeLock",
+				"Symantec",
+				"Norton 360",
+				"LifeLock"
+			],
+			"explain": {
+				"standard": "Formerly Symantec, it bought the utility maker Peter Norton Computing in 1990, and its antivirus is still sold under the Norton name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gen_Digital",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gen Digital"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avast",
+			"label": "Avast",
+			"wikidata": "Q2247432",
+			"aliases": [
+				"Alwil"
+			],
+			"explain": {
+				"standard": "Began in 1988 as a Czech cooperative called Alwil Software, and later took over its rival AVG"
+			},
+			"link": "https://en.wikipedia.org/wiki/Avast",
+			"facts": {
+				"year": 1988,
+				"country": "CZ"
+			},
+			"lookup": {
+				"wiki": "Avast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avg",
+			"label": "AVG",
+			"wikidata": "Q2266483",
+			"aliases": [
+				"AVG Free"
+			],
+			"explain": {
+				"standard": "A free-antivirus brand that began in Czechoslovakia in 1991 and floated its shares in New York in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/AVG_Technologies",
+			"facts": {
+				"year": 1991,
+				"country": "CZ"
+			},
+			"lookup": {
+				"wiki": "AVG Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avira",
+			"label": "Avira",
+			"wikidata": "Q468381",
+			"aliases": [],
+			"explain": {
+				"standard": "Its free antivirus descends from work started in 1986 by a German firm called H+BEDV Datentechnik"
+			},
+			"link": "https://en.wikipedia.org/wiki/Avira",
+			"facts": {
+				"year": 1986,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Avira"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mcafee",
+			"label": "McAfee",
+			"wikidata": "Q267313",
+			"aliases": [
+				"McAfee Associates",
+				"Network Associates",
+				"Intel Security",
+				"VirusScan",
+				"McAfee Total Protection"
+			],
+			"explain": {
+				"standard": "Traded as Network Associates from 1997 to 2004, and carried Intel Security as its name from 2014 to 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/McAfee",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "McAfee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trellix",
+			"label": "Trellix",
+			"wikidata": "Q127605751",
+			"aliases": [
+				"FireEye",
+				"McAfee Enterprise"
+			],
+			"explain": {
+				"standard": "Formed in 2022 from FireEye and McAfee Enterprise, selling tools to investigate cyberattacks and block malware"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trellix",
+			"facts": {
+				"year": 2022,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Trellix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kaspersky",
+			"label": "Kaspersky",
+			"wikidata": "Q489943",
+			"aliases": [
+				"Kaspersky Lab"
+			],
+			"explain": {
+				"standard": "Its research team, set up in 2008, helped expose government-backed spying tools such as Duqu, Flame and Regin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kaspersky_Lab",
+			"facts": {
+				"year": 1997,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Kaspersky Lab"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bitdefender",
+			"label": "Bitdefender",
+			"wikidata": "Q854605",
+			"aliases": [],
+			"explain": {
+				"standard": "A Bucharest firm whose antivirus began as AVX, sold under that name from 1996 until the Bitdefender name arrived in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bitdefender",
+			"facts": {
+				"year": 2001,
+				"country": "RO"
+			},
+			"lookup": {
+				"wiki": "Bitdefender"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eset",
+			"label": "ESET",
+			"wikidata": "Q817209",
+			"aliases": [
+				"NOD32"
+			],
+			"explain": {
+				"standard": "Grew out of NOD, an antivirus program for MS-DOS written by two of its founders in 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/ESET",
+			"facts": {
+				"year": 1992,
+				"country": "SK"
+			},
+			"lookup": {
+				"wiki": "ESET"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sophos",
+			"label": "Sophos",
+			"wikidata": "Q1934568",
+			"aliases": [],
+			"explain": {
+				"standard": "A British firm that watches for attacks on its customers' behalf through managed services, beside security software and hardware"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sophos",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Sophos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trend-micro",
+			"label": "Trend Micro",
+			"wikidata": "Q700974",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in Los Angeles in 1988; its software guards company servers, containers and cloud setups"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trend_Micro",
+			"facts": {
+				"year": 1988,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Trend Micro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "f-secure",
+			"label": "F-Secure",
+			"wikidata": "Q522016",
+			"aliases": [
+				"Data Fellows"
+			],
+			"explain": {
+				"standard": "Began as Data Fellows in 1988 and took the F-Secure name in 1999; it sells antivirus, VPN and password tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/F-Secure",
+			"facts": {
+				"year": 1988,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "F-Secure"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panda-security",
+			"label": "Panda Security",
+			"wikidata": "Q666869",
+			"aliases": [],
+			"explain": {
+				"standard": "A Spanish antivirus maker that in 2015 was the tenth largest vendor worldwide, with about 2% of the market"
+			},
+			"link": "https://en.wikipedia.org/wiki/Panda_Security",
+			"facts": {
+				"year": 1990,
+				"country": "ES"
+			},
+			"lookup": {
+				"wiki": "Panda Security"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "malwarebytes",
+			"label": "Malwarebytes",
+			"wikidata": "Q19831929",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in Illinois in 2008, added an anti-ransomware package in 2016 and also sells tools that help spot online scams"
+			},
+			"link": "https://en.wikipedia.org/wiki/Malwarebytes",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Malwarebytes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webroot",
+			"label": "Webroot",
+			"wikidata": "Q4845397",
+			"aliases": [],
+			"explain": {
+				"standard": "Its SecureAnywhere antivirus, launched in 2011, runs on cloud technology that came from Prevx"
+			},
+			"link": "https://en.wikipedia.org/wiki/Webroot",
+			"facts": {
+				"year": 1997,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Webroot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "check-point",
+			"label": "Check Point",
+			"wikidata": "Q176587",
+			"aliases": [],
+			"explain": {
+				"standard": "Its first product, FireWall-1, used stateful inspection, and it soon followed with VPN-1, among the earliest VPN products anywhere"
+			},
+			"link": "https://en.wikipedia.org/wiki/Check_Point",
+			"facts": {
+				"year": 1993,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Check Point"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fortinet",
+			"label": "Fortinet",
+			"wikidata": "Q2749364",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 2000 with FortiGate, a physical firewall box, and later added switches, access points and cloud tools to its Security Fabric"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fortinet",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fortinet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "palo-alto-networks",
+			"label": "Palo Alto Networks",
+			"wikidata": "Q7128508",
+			"aliases": [
+				"Palo Alto"
+			],
+			"explain": {
+				"standard": "Built its platform on advanced firewalls, then stretched them into cloud services; its Unit 42 team studies threats"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palo_Alto_Networks",
+			"facts": {
+				"year": 2005,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Palo Alto Networks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crowdstrike",
+			"label": "CrowdStrike",
+			"wikidata": "Q24890758",
+			"aliases": [],
+			"explain": {
+				"standard": "Protects company devices, tracks how attackers work and helps clients respond to cyberattacks"
+			},
+			"link": "https://en.wikipedia.org/wiki/CrowdStrike",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "CrowdStrike"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zscaler",
+			"label": "Zscaler",
+			"wikidata": "Q8074786",
+			"aliases": [
+				"SafeChannel"
+			],
+			"explain": {
+				"standard": "Started as SafeChannel and sells cloud-delivered services that protect company networks and data; listed on Nasdaq in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zscaler",
+			"facts": {
+				"year": 2007,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zscaler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sentinelone",
+			"label": "SentinelOne",
+			"wikidata": "Q104844406",
+			"aliases": [
+				"Sentinel Labs"
+			],
+			"explain": {
+				"standard": "Founded in 2013 as Sentinel Labs, it watches PCs, smart devices and cloud systems with machine learning"
+			},
+			"link": "https://en.wikipedia.org/wiki/SentinelOne",
+			"facts": {
+				"year": 2013,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SentinelOne"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "proofpoint",
+			"label": "Proofpoint",
+			"wikidata": "Q7250022",
+			"aliases": [],
+			"explain": {
+				"standard": "Filters dangerous email and stops sensitive data leaving a company, and also archives email for its clients"
+			},
+			"link": "https://en.wikipedia.org/wiki/Proofpoint",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Proofpoint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qualys",
+			"label": "Qualys",
+			"wikidata": "Q7268802",
+			"aliases": [],
+			"explain": {
+				"standard": "Specialises in cloud security and compliance services, from Foster City, California"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qualys",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Qualys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tenable",
+			"label": "Tenable",
+			"wikidata": "Q55948312",
+			"aliases": [
+				"Nessus",
+				"Tenable Network Security"
+			],
+			"explain": {
+				"standard": "Its Nessus scanner, written in 1998, hunts for weak spots in systems and became a very common tool for that job"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tenable,_Inc.",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tenable, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mandiant",
+			"label": "Mandiant",
+			"wikidata": "Q5220519",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 2004 as Red Cliff Consulting, and later sat inside FireEye (2013) and then Google Cloud (2022)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mandiant",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mandiant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rsa-security",
+			"label": "RSA Security",
+			"wikidata": "Q2061730",
+			"aliases": [
+				"RSA"
+			],
+			"explain": {
+				"standard": "Named for the initials of its three founders, who also gave their names to the RSA encryption algorithm; makes SecurID tokens"
+			},
+			"link": "https://en.wikipedia.org/wiki/RSA_Security",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "RSA Security"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "darktrace",
+			"label": "Darktrace",
+			"wikidata": "Q27907429",
+			"aliases": [],
+			"explain": {
+				"standard": "A Cambridge cyber security company founded in 2013 whose shares traded in London until 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Darktrace",
+			"facts": {
+				"year": 2013,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Darktrace"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cylance",
+			"label": "Cylance",
+			"wikidata": "Q26308599",
+			"aliases": [],
+			"explain": {
+				"standard": "A California antivirus maker founded in 2012; BlackBerry bought it in 2019, and Arctic Wolf took it over in 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cylance",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cylance"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "carbon-black",
+			"label": "Carbon Black",
+			"wikidata": "Q18208141",
+			"aliases": [
+				"Bit9"
+			],
+			"explain": {
+				"standard": "Began as Bit9, then Bit9 + Carbon Black, before keeping only the latter; its endpoint software flags malicious behaviour"
+			},
+			"link": "https://en.wikipedia.org/wiki/VMware_Carbon_Black",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "VMware Carbon Black"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "barracuda-networks",
+			"label": "Barracuda Networks",
+			"wikidata": "Q4863194",
+			"aliases": [
+				"Barracuda"
+			],
+			"explain": {
+				"standard": "Sells security, networking and storage gear delivered as appliances or as cloud services"
+			},
+			"link": "https://en.wikipedia.org/wiki/Barracuda_Networks",
+			"facts": {
+				"year": 2003,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Barracuda Networks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sonicwall",
+			"label": "SonicWall",
+			"wikidata": "Q616855",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 1991 as Sonic Systems and sells firewalls, VPNs and email anti-spam appliances"
+			},
+			"link": "https://en.wikipedia.org/wiki/SonicWall",
+			"facts": {
+				"year": 1991,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SonicWall"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "watchguard",
+			"label": "WatchGuard",
+			"wikidata": "Q1476967",
+			"aliases": [],
+			"explain": {
+				"standard": "A Seattle firm whose network security is aimed at keeping malware and ransomware out of company networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/WatchGuard",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "WatchGuard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "forcepoint",
+			"label": "Forcepoint",
+			"wikidata": "Q1934027",
+			"aliases": [
+				"Websense"
+			],
+			"explain": {
+				"standard": "Grew out of Websense, and sells tools that stop data leaking, secure cloud apps and block network attacks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Forcepoint",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Forcepoint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xcitium",
+			"label": "Xcitium",
+			"wikidata": "Q1985340",
+			"aliases": [
+				"Comodo",
+				"Comodo Security Solutions"
+			],
+			"explain": {
+				"standard": "Called Comodo Group until it rebranded as Xcitium in 2022, with a focus on Zero Trust cybersecurity"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xcitium",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Xcitium"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "doctor-web",
+			"label": "Doctor Web",
+			"wikidata": "Q1233894",
+			"aliases": [
+				"Dr.Web"
+			],
+			"explain": {
+				"standard": "Its Dr.Web antivirus came out in 1992 and was the earliest antivirus service in Russia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dr.Web",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Dr.Web"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "g-data",
+			"label": "G Data",
+			"wikidata": "Q681157",
+			"aliases": [
+				"G Data CyberDefense"
+			],
+			"explain": {
+				"standard": "A firm from Bochum that scans with two engines at once, one its own and the other from Bitdefender"
+			},
+			"link": "https://en.wikipedia.org/wiki/G_Data_CyberDefense",
+			"facts": {
+				"year": 1985,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "G Data CyberDefense"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quick-heal",
+			"label": "Quick Heal",
+			"wikidata": "Q17092616",
+			"aliases": [
+				"Seqrite"
+			],
+			"explain": {
+				"standard": "An antivirus maker from Pune whose products for businesses are sold under the Seqrite brand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quick_Heal",
+			"facts": {
+				"year": 1993,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Quick Heal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qihoo-360",
+			"label": "Qihoo 360",
+			"wikidata": "Q7267707",
+			"aliases": [
+				"360 Security"
+			],
+			"explain": {
+				"standard": "Behind the 360 Safeguard antivirus, it also made a web browser and a mobile app store"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qihoo_360",
+			"facts": {
+				"year": 2005,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Qihoo 360"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "emsisoft",
+			"label": "Emsisoft",
+			"wikidata": "Q105821169",
+			"aliases": [],
+			"explain": {
+				"standard": "A New Zealand antivirus company known for tools that decrypt files locked by ransomware, so victims get their data back"
+			},
+			"link": "https://en.wikipedia.org/wiki/Emsisoft",
+			"facts": {
+				"year": 2003,
+				"country": "NZ"
+			},
+			"lookup": {
+				"wiki": "Emsisoft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intego",
+			"label": "Intego",
+			"wikidata": "Q3152978",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in France in 1997 to protect Macs, and later sold security software for Windows too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intego",
+			"facts": {
+				"year": 1997,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Intego"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adaware",
+			"label": "Adaware",
+			"wikidata": "Q2743805",
+			"aliases": [
+				"Lavasoft"
+			],
+			"explain": {
+				"standard": "Made the Adaware spyware and malware detector, started in Germany in 1999 and later based in Gothenburg and then Montreal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lavasoft",
+			"facts": {
+				"year": 1999,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Lavasoft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-tools",
+			"label": "PC Tools",
+			"wikidata": "Q653798",
+			"aliases": [],
+			"explain": {
+				"standard": "An Australian firm whose Spyware Doctor and firewall tools were bundled into one suite before its name was dropped"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC_Tools_(company)",
+			"facts": {
+				"year": 2003,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "PC Tools (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "frisk",
+			"label": "FRISK Software",
+			"wikidata": "Q774820",
+			"aliases": [
+				"F-Prot"
+			],
+			"explain": {
+				"standard": "An Icelandic firm behind the F-Prot antivirus, founded in Reykjavik in 1993"
+			},
+			"link": "https://en.wikipedia.org/wiki/FRISK_Software_International",
+			"facts": {
+				"year": 1993,
+				"country": "IS"
+			},
+			"lookup": {
+				"wiki": "FRISK Software International"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "virusbuster",
+			"label": "VirusBuster",
+			"wikidata": "Q251632",
+			"aliases": [],
+			"explain": {
+				"standard": "A Hungarian security vendor that announced in 2012 it would stop selling its antivirus products"
+			},
+			"link": "https://en.wikipedia.org/wiki/VirusBuster",
+			"facts": {
+				"year": 1997,
+				"country": "HU"
+			},
+			"lookup": {
+				"wiki": "VirusBuster"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vipre",
+			"label": "VIPRE",
+			"wikidata": "Q24521047",
+			"aliases": [
+				"Sunbelt Software",
+				"ThreatTrack"
+			],
+			"explain": {
+				"standard": "Started in 1994 as Sunbelt Software, became ThreatTrack Security in 2013, then took the name of its VIPRE suite"
+			},
+			"link": "https://en.wikipedia.org/wiki/VIPRE",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "VIPRE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bkav",
+			"label": "Bkav",
+			"wikidata": "Q49055881",
+			"aliases": [],
+			"explain": {
+				"standard": "Its name is short for Bách Khoa AntiVirus, after the Hanoi university security centre it was spun off from in 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bkav",
+			"facts": {
+				"year": 1995,
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "Bkav"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acronis",
+			"label": "Acronis",
+			"wikidata": "Q342813",
+			"aliases": [],
+			"explain": {
+				"standard": "A Swiss firm that pairs backup and disaster recovery with cybersecurity software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acronis",
+			"facts": {
+				"year": 2003,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Acronis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mimecast",
+			"label": "Mimecast",
+			"wikidata": "Q16997846",
+			"aliases": [],
+			"explain": {
+				"standard": "A London company focused on keeping email safe and on managing the risks around it, founded in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mimecast",
+			"facts": {
+				"year": 2003,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Mimecast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imperva",
+			"label": "Imperva",
+			"wikidata": "Q6007092",
+			"aliases": [],
+			"explain": {
+				"standard": "Sold software and services that protected a company's data and applications, from San Mateo, California"
+			},
+			"link": "https://en.wikipedia.org/wiki/Imperva",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Imperva"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trustwave",
+			"label": "Trustwave",
+			"wikidata": "Q7848231",
+			"aliases": [],
+			"explain": {
+				"standard": "A Chicago firm that runs security services for clients, watching for attacks and protecting databases and email"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trustwave_Holdings",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Trustwave Holdings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "venafi",
+			"label": "Venafi",
+			"wikidata": "Q7919535",
+			"aliases": [],
+			"explain": {
+				"standard": "Software that manages the digital certificates and keys behind encrypted web connections, so a company's encryption stays protected"
+			},
+			"link": "https://en.wikipedia.org/wiki/Venafi",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Venafi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netskope",
+			"label": "Netskope",
+			"wikidata": "Q140247288",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2012, it sells protection and network services for cloud and AI tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netskope",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Netskope"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tanium",
+			"label": "Tanium",
+			"wikidata": "Q28222607",
+			"aliases": [],
+			"explain": {
+				"standard": "Pairs cybersecurity with systems management, from Kirkland, Washington"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tanium",
+			"facts": {
+				"year": 2007,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tanium"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snyk",
+			"label": "Snyk",
+			"wikidata": "Q108282404",
+			"aliases": [],
+			"explain": {
+				"standard": "Aimed at developers, it secures their own code, the open-source libraries they pull in and cloud infrastructure"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snyk",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Snyk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vectra-ai",
+			"label": "Vectra AI",
+			"wikidata": "Q22078081",
+			"aliases": [
+				"Vectra"
+			],
+			"explain": {
+				"standard": "Uses AI to detect and investigate attacks inside hybrid networks; earlier called TraceVector, then Vectra Networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vectra_AI",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Vectra AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "secureworks",
+			"label": "Secureworks",
+			"wikidata": "Q7444830",
+			"aliases": [],
+			"explain": {
+				"standard": "An Atlanta cybersecurity company that had around 4,000 clients across more than 50 countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Secureworks",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Secureworks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fortra",
+			"label": "Fortra",
+			"wikidata": "Q126177969",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 1982 as Help/38, was called HelpSystems from 1988 until 2022, and now goes by Fortra"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fortra",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fortra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "absolute-security",
+			"label": "Absolute Security",
+			"wikidata": "Q22906139",
+			"aliases": [
+				"Computrace"
+			],
+			"explain": {
+				"standard": "From 2005 its tracking software was built into PC firmware at the factory, in deals with makers such as Dell, Lenovo and HP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Absolute_Security",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Absolute Security"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kerio",
+			"label": "Kerio",
+			"wikidata": "Q2083648",
+			"aliases": [],
+			"explain": {
+				"standard": "Early on it made a personal firewall and a mail server; it dropped the firewall in 2005 and Sunbelt Software took it on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kerio_Technologies",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kerio Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zimperium",
+			"label": "Zimperium",
+			"wikidata": "Q8072203",
+			"aliases": [],
+			"explain": {
+				"standard": "Specialises in mobile security, with a platform built for the phones and tablets of enterprises"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zimperium",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zimperium"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cynet",
+			"label": "Cynet",
+			"wikidata": "Q85754915",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in Tel Aviv in 2015, it bundles protection for devices and threat intelligence into one platform"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cynet_(company)",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cynet (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deep-instinct",
+			"label": "Deep Instinct",
+			"wikidata": "Q46996034",
+			"aliases": [],
+			"explain": {
+				"standard": "Applies deep learning to preventing and detecting malware; a World Economic Forum Technology Pioneer in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deep_Instinct",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Deep Instinct"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arctic-wolf",
+			"label": "Arctic Wolf",
+			"wikidata": "Q104833980",
+			"aliases": [],
+			"explain": {
+				"standard": "Runs a cloud service that gathers data from devices, networks and sign-in systems to spot and respond to threats"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arctic_Wolf_Networks",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Arctic Wolf Networks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wiz",
+			"label": "Wiz",
+			"wikidata": "Q108871753",
+			"aliases": [
+				"Wiz Inc"
+			],
+			"explain": {
+				"standard": "Checks cloud accounts for risky setting combinations that could let an attacker take control or steal data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wiz,_Inc.",
+			"facts": {
+				"year": 2020,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Wiz, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"cyberark",
+		"cybereason"
+	],
+	"apart": {
+		"qihoo-360": "The company that makes 360 Safeguard antivirus; the search engine listed in another set is one of its products, which shares its Wikidata item"
+	}
+}

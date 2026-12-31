@@ -1,0 +1,927 @@
+{
+	"prompt": "h-sorting-algorithm",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "quicksort",
+			"signals": {
+				"panel": 0.983333,
+				"views": 1,
+				"langs": 0.983333,
+				"so": 1
+			},
+			"composite": 0.993,
+			"rank": 0,
+			"share": 0.222178,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "bubble-sort",
+			"signals": {
+				"panel": 1,
+				"views": 0.966667,
+				"langs": 1,
+				"so": 0.966667
+			},
+			"composite": 0.990667,
+			"rank": 1,
+			"share": 0.12036,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "merge-sort",
+			"signals": {
+				"panel": 0.966667,
+				"views": 0.983333,
+				"langs": 0.966667,
+				"so": 0.983333
+			},
+			"composite": 0.976333,
+			"rank": 2,
+			"share": 0.080377,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "insertion-sort",
+			"signals": {
+				"panel": 0.95,
+				"views": 0.95,
+				"langs": 0.933333,
+				"so": 0.95
+			},
+			"composite": 0.947083,
+			"rank": 3,
+			"share": 0.059451,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "selection-sort",
+			"signals": {
+				"panel": 0.925,
+				"views": 0.866667,
+				"langs": 0.95,
+				"so": 0.933333
+			},
+			"composite": 0.932208,
+			"rank": 4,
+			"share": 0.046728,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "heapsort",
+			"signals": {
+				"panel": 0.925,
+				"views": 0.883333,
+				"langs": 0.916667,
+				"so": 0.916667
+			},
+			"composite": 0.917708,
+			"rank": 5,
+			"share": 0.03824,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "radix-sort",
+			"signals": {
+				"panel": 0.883333,
+				"views": 0.933333,
+				"langs": 0.866667,
+				"so": 0.9
+			},
+			"composite": 0.903583,
+			"rank": 6,
+			"share": 0.032206,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "shellsort",
+			"signals": {
+				"panel": 0.816667,
+				"views": 0.833333,
+				"langs": 0.9,
+				"so": 0.866667
+			},
+			"composite": 0.86675,
+			"rank": 7,
+			"share": 0.027715,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "counting-sort",
+			"signals": {
+				"panel": 0.841667,
+				"views": 0.816667,
+				"langs": 0.85,
+				"so": 0.883333
+			},
+			"composite": 0.860292,
+			"rank": 8,
+			"share": 0.024252,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "timsort",
+			"signals": {
+				"panel": 0.866667,
+				"views": 0.9,
+				"langs": 0.691667,
+				"so": 0.833333
+			},
+			"composite": 0.843708,
+			"rank": 9,
+			"share": 0.021507,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bucket-sort",
+			"signals": {
+				"panel": 0.841667,
+				"views": 0.85,
+				"langs": 0.808333,
+				"so": 0.85
+			},
+			"composite": 0.840667,
+			"rank": 10,
+			"share": 0.019283,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bogosort",
+			"signals": {
+				"panel": 0.9,
+				"views": 0.916667,
+				"langs": 0.883333,
+				"so": 0.383333
+			},
+			"composite": 0.813417,
+			"rank": 11,
+			"share": 0.017447,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "introsort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.766667,
+				"langs": 0.725,
+				"so": 0.816667
+			},
+			"composite": 0.772917,
+			"rank": 12,
+			"share": 0.015908,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cocktail-shaker-sort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.683333,
+				"langs": 0.833333,
+				"so": 0.383333
+			},
+			"composite": 0.712292,
+			"rank": 13,
+			"share": 0.014601,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "comb-sort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.633333,
+				"langs": 0.808333,
+				"so": 0.383333
+			},
+			"composite": 0.695167,
+			"rank": 14,
+			"share": 0.013478,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gnome-sort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.716667,
+				"langs": 0.783333,
+				"so": 0.383333
+			},
+			"composite": 0.692042,
+			"rank": 15,
+			"share": 0.012503,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pancake-sorting",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.75,
+				"langs": 0.75,
+				"so": 0.383333
+			},
+			"composite": 0.679708,
+			"rank": 16,
+			"share": 0.011651,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bitonic-sort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.783333,
+				"langs": 0.65,
+				"so": 0.383333
+			},
+			"composite": 0.675708,
+			"rank": 17,
+			"share": 0.010899,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "smoothsort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.583333,
+				"langs": 0.65,
+				"so": 0.783333
+			},
+			"composite": 0.655292,
+			"rank": 18,
+			"share": 0.010232,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cycle-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.616667,
+				"langs": 0.525,
+				"so": 0.8
+			},
+			"composite": 0.644833,
+			"rank": 19,
+			"share": 0.009636,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "stooge-sort",
+			"signals": {
+				"panel": 0.641667,
+				"views": 0.65,
+				"langs": 0.725,
+				"so": 0.383333
+			},
+			"composite": 0.636917,
+			"rank": 20,
+			"share": 0.009101,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tree-sort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.55,
+				"langs": 0.6,
+				"so": 0.383333
+			},
+			"composite": 0.624958,
+			"rank": 21,
+			"share": 0.008618,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pigeonhole-sort",
+			"signals": {
+				"panel": 0.641667,
+				"views": 0.516667,
+				"langs": 0.691667,
+				"so": 0.383333
+			},
+			"composite": 0.607083,
+			"rank": 22,
+			"share": 0.00818,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "odd-even-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.566667,
+				"langs": 0.766667,
+				"so": 0.383333
+			},
+			"composite": 0.598958,
+			"rank": 23,
+			"share": 0.007781,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sleep-sort",
+			"signals": {
+				"panel": 0.8,
+				"views": 0.058333,
+				"langs": 0.325,
+				"so": 0.383333
+			},
+			"composite": 0.566083,
+			"rank": 24,
+			"share": 0.007416,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "slowsort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.666667,
+				"langs": 0.525,
+				"so": 0.383333
+			},
+			"composite": 0.537167,
+			"rank": 25,
+			"share": 0.007081,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "library-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.416667,
+				"langs": 0.65,
+				"so": 0.383333
+			},
+			"composite": 0.527792,
+			"rank": 26,
+			"share": 0.006773,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "patience-sorting",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.6,
+				"langs": 0.6,
+				"so": 0.383333
+			},
+			"composite": 0.523292,
+			"rank": 27,
+			"share": 0.006489,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "block-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.733333,
+				"langs": 0.233333,
+				"so": 0.383333
+			},
+			"composite": 0.513125,
+			"rank": 28,
+			"share": 0.006226,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "bead-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.5,
+				"langs": 0.6,
+				"so": 0.383333
+			},
+			"composite": 0.512792,
+			"rank": 29,
+			"share": 0.005982,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "merge-insertion-sort",
+			"signals": {
+				"panel": 0.258333,
+				"views": 0.7,
+				"langs": 0.425,
+				"so": 0.383333
+			},
+			"composite": 0.48825,
+			"rank": 30,
+			"share": 0.005755,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "spaghetti-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.483333,
+				"langs": 0.55,
+				"so": 0.383333
+			},
+			"composite": 0.487292,
+			"rank": 31,
+			"share": 0.005543,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "strand-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.35,
+				"langs": 0.566667,
+				"so": 0.383333
+			},
+			"composite": 0.481208,
+			"rank": 32,
+			"share": 0.005345,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "stalin-sort",
+			"signals": {
+				"panel": 0.725,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.477083,
+			"rank": 33,
+			"share": 0.00516,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "powersort",
+			"signals": {
+				"panel": 0.233333,
+				"views": 0.8,
+				"langs": 0.15,
+				"so": 0.383333
+			},
+			"composite": 0.4745,
+			"rank": 34,
+			"share": 0.004986,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "tournament-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.466667,
+				"langs": 0.425,
+				"so": 0.383333
+			},
+			"composite": 0.438667,
+			"rank": 35,
+			"share": 0.004822,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "batcher-odd-even-mergesort",
+			"signals": {
+				"panel": 0.258333,
+				"views": 0.533333,
+				"langs": 0.491667,
+				"so": 0.383333
+			},
+			"composite": 0.432417,
+			"rank": 36,
+			"share": 0.004668,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "flashsort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.4,
+				"langs": 0.425,
+				"so": 0.383333
+			},
+			"composite": 0.424167,
+			"rank": 37,
+			"share": 0.004523,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dual-pivot-quicksort",
+			"signals": {
+				"panel": 0.616667,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.418042,
+			"rank": 38,
+			"share": 0.004386,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "american-flag-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.45,
+				"langs": 0.325,
+				"so": 0.383333
+			},
+			"composite": 0.414417,
+			"rank": 39,
+			"share": 0.004257,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "samplesort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.433333,
+				"langs": 0.325,
+				"so": 0.383333
+			},
+			"composite": 0.410167,
+			"rank": 40,
+			"share": 0.004134,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bozosort",
+			"signals": {
+				"panel": 0.6,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.408958,
+			"rank": 41,
+			"share": 0.004017,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "interpolation-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.25,
+				"langs": 0.233333,
+				"so": 0.383333
+			},
+			"composite": 0.374875,
+			"rank": 42,
+			"share": 0.003907,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "polyphase-merge-sort",
+			"signals": {
+				"panel": 0.283333,
+				"views": 0.333333,
+				"langs": 0.425,
+				"so": 0.383333
+			},
+			"composite": 0.373375,
+			"rank": 43,
+			"share": 0.003802,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "burstsort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.366667,
+				"langs": 0.491667,
+				"so": 0.383333
+			},
+			"composite": 0.363625,
+			"rank": 44,
+			"share": 0.003702,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bogobogosort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.322667,
+			"rank": 45,
+			"share": 0.003606,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "natural-merge-sort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.322667,
+			"rank": 46,
+			"share": 0.003515,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "pdqsort",
+			"signals": {
+				"panel": 0.441667,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.322667,
+			"rank": 47,
+			"share": 0.003429,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "adaptive-heap-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.166667,
+				"langs": 0.425,
+				"so": 0.383333
+			},
+			"composite": 0.310958,
+			"rank": 48,
+			"share": 0.003346,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cascade-merge-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.15,
+				"langs": 0.425,
+				"so": 0.383333
+			},
+			"composite": 0.309208,
+			"rank": 49,
+			"share": 0.003266,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "multi-key-quicksort",
+			"signals": {
+				"panel": 0.216667,
+				"views": 0.216667,
+				"langs": 0.233333,
+				"so": 0.383333
+			},
+			"composite": 0.29875,
+			"rank": 50,
+			"share": 0.00319,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "spreadsort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.316667,
+				"langs": 0.325,
+				"so": 0.383333
+			},
+			"composite": 0.296708,
+			"rank": 51,
+			"share": 0.003118,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "proxmap-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.283333,
+				"langs": 0.325,
+				"so": 0.383333
+			},
+			"composite": 0.293208,
+			"rank": 52,
+			"share": 0.003048,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cubesort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.383333,
+				"langs": 0.233333,
+				"so": 0.383333
+			},
+			"composite": 0.287667,
+			"rank": 53,
+			"share": 0.002981,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "oscillating-merge-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.133333,
+				"langs": 0.325,
+				"so": 0.383333
+			},
+			"composite": 0.277458,
+			"rank": 54,
+			"share": 0.002916,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "splaysort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.233333,
+				"langs": 0.233333,
+				"so": 0.383333
+			},
+			"composite": 0.271917,
+			"rank": 55,
+			"share": 0.002855,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "funnelsort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.3,
+				"langs": 0.15,
+				"so": 0.383333
+			},
+			"composite": 0.264333,
+			"rank": 56,
+			"share": 0.002795,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kirkpatrick-reisch-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.266667,
+				"langs": 0.15,
+				"so": 0.383333
+			},
+			"composite": 0.260833,
+			"rank": 57,
+			"share": 0.002738,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "proportion-extend-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.2,
+				"langs": 0.15,
+				"so": 0.383333
+			},
+			"composite": 0.253833,
+			"rank": 58,
+			"share": 0.002683,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cache-oblivious-distribution-sort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.183333,
+				"langs": 0.15,
+				"so": 0.383333
+			},
+			"composite": 0.252083,
+			"rank": 59,
+			"share": 0.00263,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "bottom-up-heapsort",
+			"signals": {
+				"panel": 0.1,
+				"views": 0.058333,
+				"langs": 0.05,
+				"so": 0.383333
+			},
+			"composite": 0.221458,
+			"rank": 60,
+			"share": 0.002578,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,174 @@
+{
+	"id": "s-computer-type",
+	"round": "standard",
+	"track": "gadgets",
+	"text": "Name a type of computer",
+	"scope": "A kind of computer by size, form or use, counted when English Wikipedia's article on classes of computers, or the list of types by size, form factor and purpose in its Computer article, names it, or when its own article calls it a computer of some kind (consoles, phones and tablets included); a brand, a model, a single named machine, a part, an operating system and a way of computing do not count.",
+	"set": "computer-types",
+	"only": null,
+	"help": "Any kind of computer, big or small. A brand or a model does not count.",
+	"affixes": [
+		"computer",
+		"computers",
+		"type",
+		"types",
+		"kind",
+		"kinds",
+		"machine"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "brands-and-models",
+			"forms": [
+				"mac",
+				"macbook",
+				"imac",
+				"ipad",
+				"iphone",
+				"thinkpad",
+				"surface",
+				"raspberry pi",
+				"arduino",
+				"xbox",
+				"xbox console",
+				"playstation",
+				"playstation console",
+				"ps5",
+				"ps5 console",
+				"nintendo switch",
+				"wii",
+				"wii console",
+				"eniac",
+				"colossus",
+				"altair",
+				"apple",
+				"dell",
+				"hp",
+				"ibm",
+				"lenovo",
+				"asus",
+				"acer",
+				"samsung",
+				"microsoft",
+				"google"
+			],
+			"reason": "A maker, a brand, or one particular model or machine; the question wants a general kind of computer",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-systems",
+			"forms": [
+				"windows",
+				"linux",
+				"macos",
+				"android",
+				"ios",
+				"ubuntu",
+				"chromeos",
+				"unix"
+			],
+			"reason": "Software that runs a computer; it is not a kind of machine",
+			"duringPlay": true
+		},
+		{
+			"id": "parts",
+			"forms": [
+				"cpu",
+				"gpu",
+				"ram",
+				"motherboard",
+				"processor",
+				"hard drive",
+				"ssd",
+				"graphics card",
+				"keyboard",
+				"mouse",
+				"monitor",
+				"screen",
+				"chip"
+			],
+			"reason": "A part or an accessory that a computer is built from or used with, not a kind of computer",
+			"duringPlay": true
+		},
+		{
+			"id": "gadgets-with-computers",
+			"forms": [
+				"smart tv",
+				"tv",
+				"router",
+				"smart speaker",
+				"e-reader",
+				"set-top box",
+				"fitness tracker",
+				"drone",
+				"robot",
+				"alexa"
+			],
+			"reason": "Everyday gadgets with a small computer inside; they go by their job, not as a kind of computer",
+			"duringPlay": true
+		},
+		{
+			"id": "calculator",
+			"forms": [
+				"calculator",
+				"pocket calculator",
+				"abacus",
+				"slide rule"
+			],
+			"reason": "A basic calculator or counting aid follows no stored program, so it is not counted as a computer",
+			"duringPlay": true
+		},
+		{
+			"id": "ways-of-computing",
+			"forms": [
+				"cloud",
+				"cloud computing",
+				"edge computing",
+				"grid computing",
+				"distributed computing",
+				"parallel computing",
+				"virtual machine",
+				"vm",
+				"ai"
+			],
+			"reason": "A way of using or sharing out computing work, not a kind of machine",
+			"duringPlay": true
+		},
+		{
+			"id": "generic",
+			"forms": [
+				"digital computer",
+				"electronic computer",
+				"modern computer",
+				"old computer",
+				"regular computer",
+				"normal computer",
+				"computer",
+				"machine",
+				"binary computer"
+			],
+			"reason": "Nearly every computer fits such a broad label, so it does not name a kind; a more specific label is wanted",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"carputer",
+		"stick-pc",
+		"thin-client"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

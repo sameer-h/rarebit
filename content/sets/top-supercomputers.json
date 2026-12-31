@@ -1,0 +1,547 @@
+{
+	"id": "top-supercomputers",
+	"title": "Supercomputers that topped the TOP500",
+	"rule": "list",
+	"scope": "Every machine that ranked first on a TOP500 list from June 1993 on, as the Systems ranked No. 1 list in English Wikipedia's TOP500 article names them, each machine once however many lists it led and however it was upgraded.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "cm-5",
+			"label": "CM-5",
+			"wikidata": "Q1126252",
+			"aliases": [
+				"Connection Machine 5",
+				"Connection Machine",
+				"Thinking Machines CM-5",
+				"TMC CM-5"
+			],
+			"explain": {
+				"hard": "Thinking Machines' fat-tree network of SPARC chips that mimicked a SIMD design; a CM-5 was the island's computer in Jurassic Park"
+			},
+			"link": "https://en.wikipedia.org/wiki/Connection_Machine",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Connection Machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "numerical-wind-tunnel",
+			"label": "Numerical Wind Tunnel",
+			"wikidata": "Q1985354",
+			"aliases": [
+				"NWT",
+				"Fujitsu Numerical Wind Tunnel"
+			],
+			"explain": {
+				"hard": "Fujitsu and a Japanese aerospace lab built it from 166 gallium arsenide vector processors to run fluid dynamics programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Numerical_Wind_Tunnel",
+			"facts": {
+				"year": 1993,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Numerical Wind Tunnel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paragon-xp-s-140",
+			"label": "Intel Paragon XP/S 140",
+			"wikidata": "Q652367",
+			"aliases": [
+				"Paragon",
+				"Intel Paragon",
+				"Paragon XP/S",
+				"XP/S 140",
+				"Paragon XP/S140"
+			],
+			"explain": {
+				"hard": "A grid of i860 chips whose OSF/1 AD system proved inefficient, so Sandia wrote a lightweight kernel, SUNMOS, to replace it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_Paragon",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel Paragon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hitachi-sr2201",
+			"label": "Hitachi SR2201",
+			"wikidata": "Q5871675",
+			"aliases": [
+				"SR2201"
+			],
+			"explain": {
+				"hard": "Its PA-RISC chips prefetched data into a special register bank to sidestep cache misses, a trick Hitachi called pseudo vector processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hitachi_SR2201",
+			"facts": {
+				"year": 1996,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hitachi SR2201"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cp-pacs",
+			"label": "CP-PACS",
+			"wikidata": null,
+			"aliases": [
+				"Hitachi CP-PACS",
+				"CP-PACS/2048"
+			],
+			"explain": {
+				"hard": "A Tsukuba physics machine grown from an SR2201 to 2048 processors and 614 GFLOPS peak, run by a centre founded to use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hitachi_SR2201",
+			"facts": {
+				"year": 1996,
+				"country": "JP"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asci-red",
+			"label": "ASCI Red",
+			"wikidata": "Q297317",
+			"aliases": [
+				"Intel ASCI Red",
+				"ASCI Option Red",
+				"Option Red"
+			],
+			"explain": {
+				"hard": "Built from ordinary Pentium Pro chips, it was the first supercomputer past one teraflop on LINPACK, then moved to Pentium II Xeons"
+			},
+			"link": "https://en.wikipedia.org/wiki/ASCI_Red",
+			"facts": {
+				"year": 1997,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ASCI Red"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asci-white",
+			"label": "ASCI White",
+			"wikidata": "Q635527",
+			"aliases": [
+				"IBM ASCI White"
+			],
+			"explain": {
+				"hard": "A cluster of 512 IBM RS/6000 SP nodes with sixteen POWER3-II chips each, weighing 106 tons and drawing 3 MW to run"
+			},
+			"link": "https://en.wikipedia.org/wiki/ASCI_White",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ASCI White"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "earth-simulator",
+			"label": "Earth Simulator",
+			"wikidata": "Q1277662",
+			"aliases": [
+				"NEC Earth Simulator",
+				"Earth Simulator 1"
+			],
+			"explain": {
+				"hard": "NEC vector machine of 5120 processors made to run global climate models; it ran almost five times faster than its predecessor at the top"
+			},
+			"link": "https://en.wikipedia.org/wiki/Earth_Simulator",
+			"facts": {
+				"year": 2002,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Earth Simulator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blue-gene-l",
+			"label": "Blue Gene/L",
+			"wikidata": "Q815846",
+			"aliases": [
+				"BG/L",
+				"IBM Blue Gene/L",
+				"Blue Gene",
+				"IBM Blue Gene"
+			],
+			"explain": {
+				"hard": "Named for IBM's plan to study protein folding; the L means Light, and it stayed first for 3.5 years as Livermore grew it to 104 racks"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Blue_Gene",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM Blue Gene"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jaguar-supercomputer",
+			"label": "Jaguar",
+			"wikidata": "Q40078",
+			"aliases": [
+				"Cray Jaguar",
+				"Cray XT5",
+				"OLCF-2",
+				"Jaguar XT5",
+				"Cray XT5 Jaguar",
+				"Jaguar supercomputer"
+			],
+			"explain": {
+				"hard": "Oak Ridge's Cray that grew from a 25-teraflop XT3 in 2005 to a 1.75-petaflop Opteron XT5, then became Titan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jaguar_(supercomputer)",
+			"facts": {
+				"year": 2009,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jaguar (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tianhe-1a",
+			"label": "Tianhe-1A",
+			"wikidata": "Q473930",
+			"aliases": [
+				"Tianhe-1",
+				"Tianhe-I",
+				"Tianhe-IA",
+				"TH-1A",
+				"NUDT Tianhe-1A"
+			],
+			"explain": {
+				"hard": "Its name means Sky River; 7,168 Nvidia GPUs and a Chinese-built Arch network let it overtake Jaguar in October 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tianhe-1",
+			"facts": {
+				"year": 2010,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Tianhe-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "k-computer",
+			"label": "K computer",
+			"wikidata": "Q183012",
+			"aliases": [
+				"Fujitsu K computer",
+				"K supercomputer",
+				"Riken K computer"
+			],
+			"explain": {
+				"hard": "Named for kei, ten quadrillion; 88,128 SPARC64 chips joined by the Tofu network made it the first machine past 10 petaflops"
+			},
+			"link": "https://en.wikipedia.org/wiki/K_computer",
+			"facts": {
+				"year": 2011,
+				"country": "JP",
+				"namedAfter": "kei, the Japanese numeral for ten quadrillion"
+			},
+			"lookup": {
+				"wiki": "K computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sequoia",
+			"label": "Sequoia",
+			"wikidata": "Q1537784",
+			"aliases": [
+				"IBM Sequoia",
+				"Sequoia Blue Gene/Q",
+				"Sequoia supercomputer"
+			],
+			"explain": {
+				"hard": "A Blue Gene/Q with 1,572,864 cores in a five-dimensional torus, used mainly to simulate nuclear weapons at Livermore"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sequoia_(supercomputer)",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sequoia (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "titan",
+			"label": "Titan",
+			"wikidata": "Q44070",
+			"aliases": [
+				"Cray Titan",
+				"OLCF-3",
+				"Titan supercomputer",
+				"Cray XK7 Titan"
+			],
+			"explain": {
+				"hard": "Jaguar's 2012 rebuild pairing 18,688 AMD Opterons with as many Nvidia GPUs, the first such hybrid to pass 10 petaflops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Titan_(supercomputer)",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Titan (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tianhe-2",
+			"label": "Tianhe-2",
+			"wikidata": "Q7800177",
+			"aliases": [
+				"Tianhe-II",
+				"TH-2",
+				"Milky Way 2",
+				"Tianhe-2A",
+				"Tianhe-IIA",
+				"NUDT Tianhe-2A"
+			],
+			"explain": {
+				"hard": "Built by NUDT with Inspur, it led six lists running from June 2013, beating runner-up Titan by nearly two to one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tianhe-2",
+			"facts": {
+				"year": 2013,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Tianhe-2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sunway-taihulight",
+			"label": "Sunway TaihuLight",
+			"wikidata": "Q24702533",
+			"aliases": [
+				"TaihuLight",
+				"NRCPC Sunway TaihuLight",
+				"Sunway",
+				"Shenwei TaihuLight"
+			],
+			"explain": {
+				"hard": "Ran on 40,960 Chinese-designed SW26010 chips of 260 cores each, with a Linux-based operating system of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sunway_TaihuLight",
+			"facts": {
+				"year": 2016,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Sunway TaihuLight"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "summit",
+			"label": "Summit",
+			"wikidata": "Q22073261",
+			"aliases": [
+				"IBM Summit",
+				"OLCF-4",
+				"Summit supercomputer"
+			],
+			"explain": {
+				"hard": "4,608 nodes of two POWER9 chips and six Nvidia GPUs; a genomics run reached 1.88 exaflops on a non-standard metric"
+			},
+			"link": "https://en.wikipedia.org/wiki/Summit_(supercomputer)",
+			"facts": {
+				"year": 2018,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Summit (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fugaku",
+			"label": "Fugaku",
+			"wikidata": "Q64008087",
+			"aliases": [
+				"Supercomputer Fugaku",
+				"Riken Fugaku",
+				"Fukagu"
+			],
+			"explain": {
+				"hard": "Named for a name of Mount Fuji, it was the first Arm-based machine to lead the list, using Fujitsu A64FX chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fugaku_(supercomputer)",
+			"facts": {
+				"year": 2020,
+				"country": "JP",
+				"namedAfter": "Mount Fuji"
+			},
+			"lookup": {
+				"wiki": "Fugaku (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "frontier",
+			"label": "Frontier",
+			"wikidata": "Q55231581",
+			"aliases": [
+				"HPE Cray Frontier",
+				"OLCF-5",
+				"HPE Frontier"
+			],
+			"explain": {
+				"hard": "The first exascale supercomputer, with 9,472 AMD Epyc CPUs, 37,888 Instinct GPUs and 145 km of cabling"
+			},
+			"link": "https://en.wikipedia.org/wiki/Frontier_(supercomputer)",
+			"facts": {
+				"year": 2022,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Frontier (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "el-capitan",
+			"label": "El Capitan",
+			"wikidata": "Q112189045",
+			"aliases": [
+				"HPE Cray El Capitan",
+				"El Cap",
+				"HPE El Capitan"
+			],
+			"explain": {
+				"hard": "Uses AMD MI300A chips that put CPU and GPU cores in one package sharing memory, over 11 million cores in all, at Livermore"
+			},
+			"link": "https://en.wikipedia.org/wiki/El_Capitan_(supercomputer)",
+			"facts": {
+				"year": 2024,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "El Capitan (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lineshine",
+			"label": "LineShine",
+			"wikidata": "Q140345599",
+			"aliases": [
+				"Shenzhen Cloud Computing Center LineShine",
+				"Lingsheng"
+			],
+			"explain": {
+				"hard": "13,789,440 cores of Huawei LX2 CPUs, 304 cores each, linked by the LingQi fat-tree network"
+			},
+			"link": "https://en.wikipedia.org/wiki/LineShine",
+			"facts": {
+				"year": 2026,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "LineShine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"roadrunner"
+	]
+}

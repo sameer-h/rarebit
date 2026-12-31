@@ -1,0 +1,944 @@
+{
+	"prompt": "h-db-name",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "mongodb",
+			"signals": {
+				"panel": 1,
+				"views": 0.982456,
+				"langs": 0.964912,
+				"so": 1,
+				"crowd": 1
+			},
+			"composite": 0.99386,
+			"rank": 0,
+			"share": 0.223946,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "dynamodb",
+			"signals": {
+				"panel": 0.964912,
+				"views": 0.842105,
+				"langs": 0.859649,
+				"so": 0.964912,
+				"crowd": 0.973684
+			},
+			"composite": 0.944872,
+			"rank": 1,
+			"share": 0.121318,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "mariadb",
+			"signals": {
+				"panel": 0.982456,
+				"views": 0.964912,
+				"langs": 0.947368,
+				"so": 0.982456,
+				"crowd": 0.719298
+			},
+			"composite": 0.933806,
+			"rank": 2,
+			"share": 0.081016,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "influxdb",
+			"signals": {
+				"panel": 0.859649,
+				"views": 0.912281,
+				"langs": 0.736842,
+				"so": 0.912281,
+				"crowd": 0.947368
+			},
+			"composite": 0.894939,
+			"rank": 3,
+			"share": 0.059923,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "duckdb",
+			"signals": {
+				"panel": 0.894737,
+				"views": 0.947368,
+				"langs": 0.596491,
+				"so": 0.77193,
+				"crowd": 0.921053
+			},
+			"composite": 0.862348,
+			"rank": 4,
+			"share": 0.0471,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "couchdb",
+			"signals": {
+				"panel": 0.929825,
+				"views": 0.666667,
+				"langs": 0.894737,
+				"so": 0.929825,
+				"crowd": 0.578947
+			},
+			"composite": 0.847166,
+			"rank": 5,
+			"share": 0.038544,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cockroachdb",
+			"signals": {
+				"panel": 0.912281,
+				"views": 0.894737,
+				"langs": 0.385965,
+				"so": 0.719298,
+				"crowd": 0.973684
+			},
+			"composite": 0.842375,
+			"rank": 6,
+			"share": 0.032462,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "imdb",
+			"signals": {
+				"panel": 0.947368,
+				"views": 1,
+				"langs": 1,
+				"so": 0.666667,
+				"crowd": 0.27193
+			},
+			"composite": 0.827598,
+			"rank": 7,
+			"share": 0.027935,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "rocksdb",
+			"signals": {
+				"panel": 0.877193,
+				"views": 0.789474,
+				"langs": 0.596491,
+				"so": 0.754386,
+				"crowd": 0.885965
+			},
+			"composite": 0.819838,
+			"rank": 8,
+			"share": 0.024445,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cosmos-db",
+			"signals": {
+				"panel": 0.842105,
+				"views": 0.77193,
+				"langs": 0.508772,
+				"so": 0.947368,
+				"crowd": 0.657895
+			},
+			"composite": 0.807557,
+			"rank": 9,
+			"share": 0.021678,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "leveldb",
+			"signals": {
+				"panel": 0.824561,
+				"views": 0.701754,
+				"langs": 0.701754,
+				"so": 0.684211,
+				"crowd": 0.859649
+			},
+			"composite": 0.795412,
+			"rank": 10,
+			"share": 0.019436,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rethinkdb",
+			"signals": {
+				"panel": 0.789474,
+				"views": 0.385965,
+				"langs": 0.535088,
+				"so": 0.807018,
+				"crowd": 0.921053
+			},
+			"composite": 0.785729,
+			"rank": 11,
+			"share": 0.017586,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hsqldb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.526316,
+				"langs": 0.894737,
+				"so": 0.877193,
+				"crowd": 0.614035
+			},
+			"composite": 0.775945,
+			"rank": 12,
+			"share": 0.016034,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "indexeddb",
+			"signals": {
+				"panel": 0.807018,
+				"views": 0.719298,
+				"langs": 0.657895,
+				"so": 0.842105,
+				"crowd": 0.657895
+			},
+			"composite": 0.771019,
+			"rank": 13,
+			"share": 0.014717,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "arangodb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.614035,
+				"langs": 0.535088,
+				"so": 0.824561,
+				"crowd": 0.885965
+			},
+			"composite": 0.768826,
+			"rank": 14,
+			"share": 0.013585,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "orientdb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.473684,
+				"langs": 0.596491,
+				"so": 0.894737,
+				"crowd": 0.789474
+			},
+			"composite": 0.762247,
+			"rank": 15,
+			"share": 0.012603,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "scylladb",
+			"signals": {
+				"panel": 0.754386,
+				"views": 0.754386,
+				"langs": 0.77193,
+				"so": 0.631579,
+				"crowd": 0.789474
+			},
+			"composite": 0.75641,
+			"rank": 16,
+			"share": 0.011744,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "timescaledb",
+			"signals": {
+				"panel": 0.77193,
+				"views": 0.824561,
+				"langs": 0.27193,
+				"so": 0.789474,
+				"crowd": 0.789474
+			},
+			"composite": 0.729858,
+			"rank": 17,
+			"share": 0.010986,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ravendb",
+			"signals": {
+				"panel": 0.54386,
+				"views": 0.421053,
+				"langs": 0.657895,
+				"so": 0.859649,
+				"crowd": 0.789474
+			},
+			"composite": 0.726215,
+			"rank": 18,
+			"share": 0.010314,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "berkeley-db",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.807018,
+				"langs": 0.894737,
+				"so": 0.736842,
+				"crowd": 0.27193
+			},
+			"composite": 0.72446,
+			"rank": 19,
+			"share": 0.009713,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tidb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.684211,
+				"langs": 0.385965,
+				"so": 0.473684,
+				"crowd": 0.842105
+			},
+			"composite": 0.686943,
+			"rank": 20,
+			"share": 0.009173,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "voltdb",
+			"signals": {
+				"panel": 0.578947,
+				"views": 0.508772,
+				"langs": 0.464912,
+				"so": 0.526316,
+				"crowd": 0.789474
+			},
+			"composite": 0.648009,
+			"rank": 21,
+			"share": 0.008686,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "foundationdb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.649123,
+				"langs": 0.596491,
+				"so": 0.412281,
+				"crowd": 0.719298
+			},
+			"composite": 0.647503,
+			"rank": 22,
+			"share": 0.008245,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lmdb",
+			"signals": {
+				"panel": 0.578947,
+				"views": 0.929825,
+				"langs": 0.464912,
+				"so": 0.561404,
+				"crowd": 0.27193
+			},
+			"composite": 0.645243,
+			"rank": 23,
+			"share": 0.007842,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "chromadb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.596491,
+				"langs": 0.385965,
+				"so": 0.578947,
+				"crowd": 0.657895
+			},
+			"composite": 0.614271,
+			"rank": 24,
+			"share": 0.007475,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "yugabytedb",
+			"signals": {
+				"panel": 0.526316,
+				"views": 0.736842,
+				"langs": 0.096491,
+				"so": 0.614035,
+				"crowd": 0.719298
+			},
+			"composite": 0.591599,
+			"rank": 25,
+			"share": 0.007138,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "simpledb",
+			"signals": {
+				"panel": 0.578947,
+				"views": 0.333333,
+				"langs": 0.701754,
+				"so": 0.649123,
+				"crowd": 0.27193
+			},
+			"composite": 0.572335,
+			"rank": 26,
+			"share": 0.006827,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ibdb",
+			"signals": {
+				"panel": 0.035088,
+				"views": 0.859649,
+				"langs": 0.982456,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.568219,
+			"rank": 27,
+			"share": 0.006541,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "isfdb",
+			"signals": {
+				"panel": 0.122807,
+				"views": 0.877193,
+				"langs": 0.929825,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.563293,
+			"rank": 28,
+			"share": 0.006276,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cddb",
+			"signals": {
+				"panel": 0.482456,
+				"views": 0.631579,
+				"langs": 0.807018,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.557861,
+			"rank": 29,
+			"share": 0.00603,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "moddb",
+			"signals": {
+				"panel": 0.482456,
+				"views": 0.263158,
+				"langs": 0.833333,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.539541,
+			"rank": 30,
+			"share": 0.005801,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "freedb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.561404,
+				"langs": 0.833333,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.533873,
+			"rank": 31,
+			"share": 0.005587,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zodb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.210526,
+				"langs": 0.77193,
+				"so": 0.54386,
+				"crowd": 0.27193
+			},
+			"composite": 0.530803,
+			"rank": 32,
+			"share": 0.005388,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "monetdb",
+			"signals": {
+				"panel": 0.482456,
+				"views": 0.45614,
+				"langs": 0.385965,
+				"so": 0.701754,
+				"crowd": 0.27193
+			},
+			"composite": 0.528644,
+			"rank": 33,
+			"share": 0.005201,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "igdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.578947,
+				"langs": 0.77193,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.508603,
+			"rank": 34,
+			"share": 0.005025,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "documentdb",
+			"signals": {
+				"panel": 0.675439,
+				"views": 0.403509,
+				"langs": 0.596491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.507996,
+			"rank": 35,
+			"share": 0.004861,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "maxdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.54386,
+				"langs": 0.701754,
+				"so": 0.385965,
+				"crowd": 0.27193
+			},
+			"composite": 0.505972,
+			"rank": 36,
+			"share": 0.004706,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "questdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0,
+				"langs": 0.096491,
+				"so": 0.596491,
+				"crowd": 0.657895
+			},
+			"composite": 0.458097,
+			"rank": 37,
+			"share": 0.004559,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "objectdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.22807,
+				"langs": 0.27193,
+				"so": 0.491228,
+				"crowd": 0.578947
+			},
+			"composite": 0.449528,
+			"rank": 38,
+			"share": 0.004421,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cratedb",
+			"signals": {
+				"panel": 0.482456,
+				"views": 0.438596,
+				"langs": 0.27193,
+				"so": 0.508772,
+				"crowd": 0.27193
+			},
+			"composite": 0.428003,
+			"rank": 39,
+			"share": 0.00429,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gundb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.298246,
+				"langs": 0.27193,
+				"so": 0.157895,
+				"crowd": 0.578947
+			},
+			"composite": 0.410324,
+			"rank": 40,
+			"share": 0.004167,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "oracle-rdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.368421,
+				"langs": 0.464912,
+				"so": 0.368421,
+				"crowd": 0.27193
+			},
+			"composite": 0.386505,
+			"rank": 41,
+			"share": 0.004049,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "memcachedb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.070175,
+				"langs": 0.464912,
+				"so": 0.412281,
+				"crowd": 0.27193
+			},
+			"composite": 0.36832,
+			"rank": 42,
+			"share": 0.003938,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nuodb",
+			"signals": {
+				"panel": 0.192982,
+				"views": 0.280702,
+				"langs": 0.096491,
+				"so": 0.45614,
+				"crowd": 0.27193
+			},
+			"composite": 0.314204,
+			"rank": 43,
+			"share": 0.003832,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "terminusdb",
+			"signals": {
+				"panel": 0.122807,
+				"views": 0.491228,
+				"langs": 0.096491,
+				"so": 0.333333,
+				"crowd": 0.27193
+			},
+			"composite": 0.311977,
+			"rank": 44,
+			"share": 0.003731,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "indiedb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.017544,
+				"langs": 0.385965,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.295513,
+			"rank": 45,
+			"share": 0.003635,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nexusdb",
+			"signals": {
+				"panel": 0.035088,
+				"views": 0.140351,
+				"langs": 0.27193,
+				"so": 0.438596,
+				"crowd": 0.27193
+			},
+			"composite": 0.289103,
+			"rank": 46,
+			"share": 0.003543,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "flockdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.184211,
+				"langs": 0.096491,
+				"so": 0.350877,
+				"crowd": 0.27193
+			},
+			"composite": 0.285459,
+			"rank": 47,
+			"share": 0.003456,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "gaussdb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.350877,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.272942,
+			"rank": 48,
+			"share": 0.003372,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "typedb",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.315789,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.262213,
+			"rank": 49,
+			"share": 0.003292,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "objectivity-db",
+			"signals": {
+				"panel": 0.324561,
+				"views": 0.184211,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.251586,
+			"rank": 50,
+			"share": 0.003216,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "soliddb",
+			"signals": {
+				"panel": 0.175439,
+				"views": 0.157895,
+				"langs": 0.27193,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.229184,
+			"rank": 51,
+			"share": 0.003142,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "infinidb",
+			"signals": {
+				"panel": 0.122807,
+				"views": 0.105263,
+				"langs": 0.27193,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.215013,
+			"rank": 52,
+			"share": 0.003072,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "extremedb",
+			"signals": {
+				"panel": 0.122807,
+				"views": 0.245614,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.202733,
+			"rank": 53,
+			"share": 0.003005,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "infinitydb",
+			"signals": {
+				"panel": 0.035088,
+				"views": 0.087719,
+				"langs": 0.27193,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.197065,
+			"rank": 54,
+			"share": 0.00294,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "luciddb",
+			"signals": {
+				"panel": 0.122807,
+				"views": 0.052632,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.187146,
+			"rank": 55,
+			"share": 0.002877,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sqream-db",
+			"signals": {
+				"panel": 0.035088,
+				"views": 0.122807,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.176282,
+			"rank": 56,
+			"share": 0.002817,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sones-graphdb",
+			"signals": {
+				"panel": 0.035088,
+				"views": 0.035088,
+				"langs": 0.096491,
+				"so": 0.157895,
+				"crowd": 0.27193
+			},
+			"composite": 0.169197,
+			"rank": 57,
+			"share": 0.00276,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

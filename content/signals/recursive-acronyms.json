@@ -1,0 +1,395 @@
+{
+	"set": "recursive-acronyms",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"gnu-project": {
+			"langs": 77,
+			"views": 224076,
+			"so": null
+		},
+		"php-language": {
+			"langs": 123,
+			"views": 266892,
+			"so": 1460612
+		},
+		"yaml-language": {
+			"langs": 26,
+			"views": 351522,
+			"so": 15796
+		},
+		"wine-compatibility-layer": {
+			"langs": 47,
+			"views": 149832,
+			"so": 611
+		},
+		"lame-encoder": {
+			"langs": 18,
+			"views": 15114,
+			"so": 280
+		},
+		"gnu-hurd": {
+			"langs": 40,
+			"views": 79692,
+			"so": null
+		},
+		"hird": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"emacs": {
+			"langs": 43,
+			"views": 147456,
+			"so": 17800
+		},
+		"mung": {
+			"langs": 2,
+			"views": 9168,
+			"so": null
+		},
+		"eine": {
+			"langs": 1,
+			"views": 1080,
+			"so": null
+		},
+		"zwei": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"tint": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"sine": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"xinu": {
+			"langs": 9,
+			"views": 9114,
+			"so": 14
+		},
+		"nagios": {
+			"langs": 21,
+			"views": 15120,
+			"so": 1206
+		},
+		"pip-package-manager": {
+			"langs": 23,
+			"views": 42162,
+			"so": 24270
+		},
+		"rpm-package-manager": {
+			"langs": 35,
+			"views": 61134,
+			"so": 2353
+		},
+		"sparql-language": {
+			"langs": 32,
+			"views": 39906,
+			"so": 6227
+		},
+		"aros": {
+			"langs": 23,
+			"views": 21378,
+			"so": null
+		},
+		"bird-routing-daemon": {
+			"langs": 2,
+			"views": 3678,
+			"so": null
+		},
+		"cave-vr": {
+			"langs": 8,
+			"views": 11076,
+			"so": null
+		},
+		"jack-audio": {
+			"langs": 21,
+			"views": 13062,
+			"so": 148
+		},
+		"grpc": {
+			"langs": 16,
+			"views": 80838,
+			"so": 6785
+		},
+		"ginac": {
+			"langs": 7,
+			"views": 1848,
+			"so": null
+		},
+		"gne-encyclopedia": {
+			"langs": 11,
+			"views": 4428,
+			"so": null
+		},
+		"tip-editor": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"gpe-palmtop": {
+			"langs": 8,
+			"views": 2382,
+			"so": null
+		},
+		"mate-desktop": {
+			"langs": 41,
+			"views": 38622,
+			"so": null
+		},
+		"minc": {
+			"langs": 1,
+			"views": 426,
+			"so": null
+		},
+		"mint-kernel": {
+			"langs": 7,
+			"views": 6600,
+			"so": null
+		},
+		"xna": {
+			"langs": 19,
+			"views": 36942,
+			"so": null
+		},
+		"nil-liero-clone": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"pips": {
+			"langs": 4,
+			"views": 1110,
+			"so": null
+		},
+		"tikz": {
+			"langs": 12,
+			"views": 21888,
+			"so": 505
+		},
+		"tresor": {
+			"langs": 1,
+			"views": 2292,
+			"so": null
+		},
+		"zinc-database": {
+			"langs": 4,
+			"views": 6618,
+			"so": null
+		},
+		"xampp": {
+			"langs": 35,
+			"views": 63750,
+			"so": 12316
+		},
+		"kos-mos": {
+			"langs": 7,
+			"views": 17682,
+			"so": null
+		},
+		"yopy": {
+			"langs": 2,
+			"views": 606,
+			"so": null
+		},
+		"yara": {
+			"langs": 7,
+			"views": 13206,
+			"so": 61
+		},
+		"ping-working-name": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"cygnus-solutions": {
+			"langs": 17,
+			"views": 9000,
+			"so": null
+		},
+		"god-over-djinn": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"ept-zanzibar": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"allegro-library": {
+			"langs": 17,
+			"views": 6984,
+			"so": 383
+		},
+		"ati": {
+			"langs": 45,
+			"views": 84294,
+			"so": null
+		},
+		"fiji-imagej": {
+			"langs": 3,
+			"views": 9174,
+			"so": 115
+		},
+		"joe-editor": {
+			"langs": 12,
+			"views": 6474,
+			"so": null
+		},
+		"kgs-go-server": {
+			"langs": 5,
+			"views": 1788,
+			"so": null
+		},
+		"lives-editor": {
+			"langs": 4,
+			"views": 3810,
+			"so": null
+		},
+		"mint-trac": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"uira": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"tilp": {
+			"langs": 0,
+			"views": null,
+			"so": null
+		},
+		"xbmc": {
+			"langs": 30,
+			"views": 74664,
+			"so": 221
+		},
+		"bwia": {
+			"langs": 6,
+			"views": 18036,
+			"so": null
+		},
+		"him-international-music": {
+			"langs": 7,
+			"views": 3948,
+			"so": null
+		},
+		"mega-service": {
+			"langs": 32,
+			"views": 96984,
+			"so": null
+		},
+		"moms-organic-market": {
+			"langs": 0,
+			"views": null,
+			"so": null
+		},
+		"tap-air-portugal": {
+			"langs": 49,
+			"views": 189342,
+			"so": null
+		},
+		"visa-inc": {
+			"langs": 64,
+			"views": 322344,
+			"so": null
+		},
+		"oil-india": {
+			"langs": 9,
+			"views": 27510,
+			"so": null
+		},
+		"die-partei": {
+			"langs": 27,
+			"views": 57240,
+			"so": null
+		},
+		"hqs-quantum-simulations": {
+			"langs": 0,
+			"views": null,
+			"so": null
+		},
+		"ttp-dilbert": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"grunge-homer": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bob-twin-peaks": {
+			"langs": 6,
+			"views": 107652,
+			"so": null
+		},
+		"air-yoshimura": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bfb-bfdi": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"miata-mx5": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"mandelbrot-joke": {
+			"langs": 69,
+			"views": 93948,
+			"so": null
+		},
+		"adam-acronym": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"pine-email-client": {
+			"langs": 15,
+			"views": 14466,
+			"so": null
+		},
+		"png-format": {
+			"langs": 60,
+			"views": 216774,
+			"so": null
+		},
+		"xnu-kernel": {
+			"langs": 24,
+			"views": 75102,
+			"so": null
+		},
+		"jini-network": {
+			"langs": 11,
+			"views": 3480,
+			"so": null
+		},
+		"sparks-pseudo-language": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"darcs": {
+			"langs": 10,
+			"views": 6720,
+			"so": 49
+		}
+	}
+}

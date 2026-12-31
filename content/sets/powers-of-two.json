@@ -1,0 +1,661 @@
+{
+	"id": "powers-of-two",
+	"title": "Powers of two",
+	"rule": "curated",
+	"scope": "A whole-number power of two, 2 to the power n for n from 0 to 20, which is every number from 1 up to 1,048,576 that repeated doubling from 1 reaches; negative powers, larger powers and numbers one away from a power do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "two-1",
+			"label": "1",
+			"wikidata": "Q199",
+			"aliases": [
+				"2**0",
+				"2 to the 0",
+				"2 to the 0th",
+				"2 to the power of 0",
+				"two to the zeroth",
+				"two to the power of 0",
+				"two to the 0",
+				"2 to the zeroth",
+				"two to the 0th",
+				"2 to the power 0",
+				"two to the power 0",
+				"one"
+			],
+			"explain": {
+				"standard": "Raise a number to the zeroth power and you get this; in binary code it stands for a switch being on"
+			},
+			"link": "https://en.wikipedia.org/wiki/1",
+			"facts": {},
+			"lookup": {
+				"wiki": "1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-2",
+			"label": "2",
+			"wikidata": "Q200",
+			"aliases": [
+				"2**1",
+				"2 to the 1",
+				"2 to the 1st",
+				"2 to the power of 1",
+				"two to the first",
+				"two to the power of 1",
+				"two to the 1",
+				"2 to the first",
+				"two to the 1st",
+				"2 to the power 1",
+				"two to the power 1",
+				"two"
+			],
+			"explain": {
+				"standard": "The base of binary, the number system most computers use, in which every digit is either 0 or 1"
+			},
+			"link": "https://en.wikipedia.org/wiki/2",
+			"facts": {},
+			"lookup": {
+				"wiki": "2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-4",
+			"label": "4",
+			"wikidata": "Q202",
+			"aliases": [
+				"2**2",
+				"2 to the 2",
+				"2 to the 2nd",
+				"2 to the power of 2",
+				"two to the second",
+				"two to the power of 2",
+				"two to the 2",
+				"2 to the second",
+				"two to the 2nd",
+				"2 to the power 2",
+				"two to the power 2",
+				"four"
+			],
+			"explain": {
+				"standard": "Two squared, and the smallest number made by multiplying two primes together, since it is 2 times 2"
+			},
+			"link": "https://en.wikipedia.org/wiki/4",
+			"facts": {},
+			"lookup": {
+				"wiki": "4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-8",
+			"label": "8",
+			"wikidata": "Q23355",
+			"aliases": [
+				"2**3",
+				"2 to the 3",
+				"2 to the 3rd",
+				"2 to the power of 3",
+				"two to the third",
+				"two to the power of 3",
+				"two to the 3",
+				"2 to the third",
+				"two to the 3rd",
+				"2 to the power 3",
+				"two to the power 3",
+				"eight"
+			],
+			"explain": {
+				"standard": "How many bits a byte holds today, though the word once meant a group of anywhere from 5 to 32 bits"
+			},
+			"link": "https://en.wikipedia.org/wiki/8",
+			"facts": {},
+			"lookup": {
+				"wiki": "8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-16",
+			"label": "16",
+			"wikidata": "Q40254",
+			"aliases": [
+				"2**4",
+				"2 to the 4",
+				"2 to the 4th",
+				"2 to the power of 4",
+				"two to the fourth",
+				"two to the power of 4",
+				"two to the 4",
+				"2 to the fourth",
+				"two to the 4th",
+				"2 to the power 4",
+				"two to the power 4",
+				"sixteen"
+			],
+			"explain": {
+				"standard": "The base of hexadecimal, which counts 0 to 9 and then A to F and is used widely in computer science"
+			},
+			"link": "https://en.wikipedia.org/wiki/16_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "16 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-32",
+			"label": "32",
+			"wikidata": "Q712701",
+			"aliases": [
+				"2**5",
+				"2 to the 5",
+				"2 to the 5th",
+				"2 to the power of 5",
+				"two to the fifth",
+				"two to the power of 5",
+				"two to the 5",
+				"2 to the fifth",
+				"two to the 5th",
+				"2 to the power 5",
+				"two to the power 5",
+				"thirty two"
+			],
+			"explain": {
+				"standard": "One of the sizes in bits (with 8, 16 and 64) that nearly all processor registers have, where one word holds about 4.3 billion values"
+			},
+			"link": "https://en.wikipedia.org/wiki/32_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "32 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-64",
+			"label": "64",
+			"wikidata": "Q435660",
+			"aliases": [
+				"2**6",
+				"2 to the 6",
+				"2 to the 6th",
+				"2 to the power of 6",
+				"two to the sixth",
+				"two to the power of 6",
+				"two to the 6",
+				"2 to the sixth",
+				"two to the 6th",
+				"2 to the power 6",
+				"two to the power 6",
+				"sixty four"
+			],
+			"explain": {
+				"standard": "The word size of a 64-bit processor, whose single word can take more than 18 quintillion different values"
+			},
+			"link": "https://en.wikipedia.org/wiki/64_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "64 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-128",
+			"label": "128",
+			"wikidata": "Q430908",
+			"aliases": [
+				"2**7",
+				"2 to the 7",
+				"2 to the 7th",
+				"2 to the power of 7",
+				"two to the seventh",
+				"two to the power of 7",
+				"two to the 7",
+				"2 to the seventh",
+				"two to the 7th",
+				"2 to the power 7",
+				"two to the power 7",
+				"one twenty eight",
+				"one hundred twenty eight",
+				"one hundred and twenty eight"
+			],
+			"explain": {
+				"standard": "The length in bits of an IPv6 address, which is 16 bytes wide, and a common size for encryption keys online"
+			},
+			"link": "https://en.wikipedia.org/wiki/128_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "128 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-256",
+			"label": "256",
+			"wikidata": "Q756138",
+			"aliases": [
+				"2**8",
+				"2 to the 8",
+				"2 to the 8th",
+				"2 to the power of 8",
+				"two to the eighth",
+				"two to the power of 8",
+				"two to the 8",
+				"2 to the eighth",
+				"two to the 8th",
+				"2 to the power 8",
+				"two to the power 8",
+				"two fifty six",
+				"two hundred fifty six",
+				"two hundred and fifty six"
+			],
+			"explain": {
+				"standard": "How many values one byte can hold, 0 to 255; a byte-sized level counter is why Pac-Man breaks at level 256"
+			},
+			"link": "https://en.wikipedia.org/wiki/256_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "256 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-512",
+			"label": "512",
+			"wikidata": "Q1064443",
+			"aliases": [
+				"2**9",
+				"2 to the 9",
+				"2 to the 9th",
+				"2 to the power of 9",
+				"two to the ninth",
+				"two to the power of 9",
+				"two to the 9",
+				"2 to the ninth",
+				"two to the 9th",
+				"2 to the power 9",
+				"two to the power 9",
+				"five twelve",
+				"five hundred twelve",
+				"five hundred and twelve"
+			],
+			"explain": {
+				"standard": "A common size for a disk sector, in bytes, which makes it exactly half a kibibyte"
+			},
+			"link": "https://en.wikipedia.org/wiki/512_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "512 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-1024",
+			"label": "1,024",
+			"wikidata": "Q849003",
+			"aliases": [
+				"2^10",
+				"2**10",
+				"2 to the 10",
+				"2 to the 10th",
+				"2 to the power of 10",
+				"two to the tenth",
+				"two to the power of 10",
+				"two to the 10",
+				"2 to the tenth",
+				"two to the 10th",
+				"2 to the power 10",
+				"two to the power 10",
+				"ten twenty four",
+				"one thousand twenty four",
+				"one thousand and twenty four"
+			],
+			"explain": {
+				"standard": "The number of memory addresses ten binary switches can reach, so memory is counted in chunks this big, called kibibytes since 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/1024_(number)",
+			"facts": {},
+			"lookup": {
+				"wiki": "1024 (number)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-2048",
+			"label": "2,048",
+			"wikidata": "Q856078",
+			"aliases": [
+				"2^11",
+				"2**11",
+				"2 to the 11",
+				"2 to the 11th",
+				"2 to the power of 11",
+				"two to the eleventh",
+				"two to the power of 11",
+				"two to the 11",
+				"2 to the eleventh",
+				"two to the 11th",
+				"2 to the power 11",
+				"two to the power 11"
+			],
+			"explain": {
+				"standard": "The tile you aim for in the sliding puzzle game 2048, where two matching tiles merge into one worth double"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#First_64_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-4096",
+			"label": "4,096",
+			"wikidata": "Q1490804",
+			"aliases": [
+				"2^12",
+				"2**12",
+				"2 to the 12",
+				"2 to the 12th",
+				"2 to the power of 12",
+				"two to the twelfth",
+				"two to the power of 12",
+				"two to the 12",
+				"2 to the twelfth",
+				"two to the 12th",
+				"2 to the power 12",
+				"two to the power 12"
+			],
+			"explain": {
+				"standard": "The memory page size in bytes on x86-compatible processors, and the default block size of most Linux file systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#Selected_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-8192",
+			"label": "8,192",
+			"wikidata": "Q1492318",
+			"aliases": [
+				"2^13",
+				"2**13",
+				"2 to the 13",
+				"2 to the 13th",
+				"2 to the power of 13",
+				"two to the thirteenth",
+				"two to the power of 13",
+				"two to the 13",
+				"2 to the thirteenth",
+				"two to the 13th",
+				"2 to the power 13",
+				"two to the power 13"
+			],
+			"explain": {
+				"standard": "The most pieces an IPv4 datagram, a packet of internet data, can be broken into"
+			},
+			"link": "https://en.wikipedia.org/wiki/8192",
+			"facts": {},
+			"lookup": {
+				"wiki": "8192"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-16384",
+			"label": "16,384",
+			"wikidata": "Q11185394",
+			"aliases": [
+				"2^14",
+				"2**14",
+				"2 to the 14",
+				"2 to the 14th",
+				"2 to the power of 14",
+				"two to the fourteenth",
+				"two to the power of 14",
+				"two to the 14",
+				"2 to the fourteenth",
+				"two to the 14th",
+				"2 to the power 14",
+				"two to the power 14"
+			],
+			"explain": {
+				"standard": "How many networks the old class B scheme of internet addresses allowed, each holding 65,536 addresses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#First_64_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-32768",
+			"label": "32,768",
+			"wikidata": "Q11187587",
+			"aliases": [
+				"2^15",
+				"2**15",
+				"2 to the 15",
+				"2 to the 15th",
+				"2 to the power of 15",
+				"two to the fifteenth",
+				"two to the power of 15",
+				"two to the 15",
+				"2 to the fifteenth",
+				"two to the 15th",
+				"2 to the power 15",
+				"two to the power 15"
+			],
+			"explain": {
+				"standard": "How many values from zero upward a signed 16-bit whole number can hold, so the largest it can store is one less"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#Selected_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-65536",
+			"label": "65,536",
+			"wikidata": "Q1042717",
+			"aliases": [
+				"2^16",
+				"2**16",
+				"2 to the 16",
+				"2 to the 16th",
+				"2 to the power of 16",
+				"two to the sixteenth",
+				"two to the power of 16",
+				"two to the 16",
+				"2 to the sixteenth",
+				"two to the 16th",
+				"2 to the power 16",
+				"two to the power 16"
+			],
+			"explain": {
+				"standard": "How many different values fit in 16 bits, and how many memory addresses a 16-bit microprocessor can reach directly"
+			},
+			"link": "https://en.wikipedia.org/wiki/65,536",
+			"facts": {},
+			"lookup": {
+				"wiki": "65,536"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-131072",
+			"label": "131,072",
+			"wikidata": "Q140530239",
+			"aliases": [
+				"2^17",
+				"2**17",
+				"2 to the 17",
+				"2 to the 17th",
+				"2 to the power of 17",
+				"two to the seventeenth",
+				"two to the power of 17",
+				"two to the 17",
+				"2 to the seventeenth",
+				"two to the 17th",
+				"2 to the power 17",
+				"two to the power 17"
+			],
+			"explain": {
+				"standard": "What the Manchester Baby computer printed after 52 minutes on its first program in 1948: the biggest proper divisor of 262,144"
+			},
+			"link": "https://en.wikipedia.org/wiki/131,072",
+			"facts": {},
+			"lookup": {
+				"wiki": "131,072"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-262144",
+			"label": "262,144",
+			"wikidata": "Q24870784",
+			"aliases": [
+				"2^18",
+				"2**18",
+				"2 to the 18",
+				"2 to the 18th",
+				"2 to the power of 18",
+				"two to the eighteenth",
+				"two to the power of 18",
+				"two to the 18",
+				"2 to the eighteenth",
+				"two to the 18th",
+				"2 to the power 18",
+				"two to the power 18"
+			],
+			"explain": {
+				"standard": "The size in bytes of the pieces a torrent file commonly splits a download into, which is 256 KiB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#First_64_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-524288",
+			"label": "524,288",
+			"wikidata": "Q56351781",
+			"aliases": [
+				"2^19",
+				"2**19",
+				"2 to the 19",
+				"2 to the 19th",
+				"2 to the power of 19",
+				"two to the nineteenth",
+				"two to the power of 19",
+				"two to the 19",
+				"2 to the nineteenth",
+				"two to the 19th",
+				"2 to the power 19",
+				"two to the power 19"
+			],
+			"explain": {
+				"standard": "How many times the 7z archive format repeats a hash of your password before encrypting, to make guessing it harder"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#First_64_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-1048576",
+			"label": "1,048,576",
+			"wikidata": "Q2813496",
+			"aliases": [
+				"2^20",
+				"2**20",
+				"2 to the 20",
+				"2 to the 20th",
+				"2 to the power of 20",
+				"two to the twentieth",
+				"two to the power of 20",
+				"two to the 20",
+				"2 to the twentieth",
+				"two to the 20th",
+				"2 to the power 20",
+				"two to the power 20"
+			],
+			"explain": {
+				"standard": "The binary stand-in for a million, used to size memory: this many bytes make a mebibyte, or a megabyte in older usage"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_of_two#Selected_powers_of_two",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

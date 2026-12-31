@@ -1,0 +1,2056 @@
+{
+	"id": "turing-laureates",
+	"title": "Turing Award laureates",
+	"rule": "list",
+	"scope": "The people the English Wikipedia article Turing Award lists as recipients of the ACM A. M. Turing Award, every year from 1966 to the 2025 award, a shared award counting for each of its recipients.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "alan-perlis",
+			"label": "Alan Perlis",
+			"wikidata": "Q62861",
+			"aliases": [
+				"Perlis",
+				"Alan J. Perlis",
+				"Perlis's"
+			],
+			"explain": {
+				"hard": "Worked on the Internal Translator compiler and the ALGOL language team, and wrote the widely quoted Epigrams on Programming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alan_Perlis",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alan Perlis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maurice-wilkes",
+			"label": "Maurice Wilkes",
+			"wikidata": "Q62857",
+			"aliases": [
+				"Wilkes",
+				"Sir Maurice Wilkes",
+				"Maurice V. Wilkes",
+				"Wilkes's"
+			],
+			"explain": {
+				"hard": "Built Cambridge's EDSAC, an early stored-program computer, and invented microprogramming: a CPU steered by a tiny program in fast ROM"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maurice_Wilkes",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Maurice Wilkes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "richard-hamming",
+			"label": "Richard Hamming",
+			"wikidata": "Q92619",
+			"aliases": [
+				"Hamming",
+				"Richard W. Hamming",
+				"Dick Hamming",
+				"Hamming's"
+			],
+			"explain": {
+				"hard": "Invented codes that let a computer find and fix its own errors, after a weekend run failed unattended; Hamming distance is also his"
+			},
+			"link": "https://en.wikipedia.org/wiki/Richard_Hamming",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Richard Hamming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marvin-minsky",
+			"label": "Marvin Minsky",
+			"wikidata": "Q204815",
+			"aliases": [
+				"Minsky",
+				"Marvin Lee Minsky",
+				"Minsky's"
+			],
+			"explain": {
+				"hard": "Helped found MIT's AI lab, built SNARC, an early neural network, and co-wrote Perceptrons, a critique of Rosenblatt's model"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marvin_Minsky",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Marvin Minsky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "james-wilkinson",
+			"label": "James H. Wilkinson",
+			"wikidata": "Q62877",
+			"aliases": [
+				"Wilkinson",
+				"James Wilkinson",
+				"J. H. Wilkinson",
+				"Jim Wilkinson",
+				"Wilkinson's"
+			],
+			"explain": {
+				"hard": "Collaborated with Turing on the ACE machine at the National Physical Laboratory, then won recognition for backward error analysis"
+			},
+			"link": "https://en.wikipedia.org/wiki/James_H._Wilkinson",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "James H. Wilkinson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-mccarthy",
+			"label": "John McCarthy",
+			"wikidata": "Q92739",
+			"aliases": [
+				"McCarthy",
+				"John McCarthy computer scientist",
+				"McCarthy's"
+			],
+			"explain": {
+				"hard": "Co-wrote the Dartmouth proposal that coined the term artificial intelligence, created Lisp, and pushed time-sharing into use"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_McCarthy_(computer_scientist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John McCarthy (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edsger-dijkstra",
+			"label": "Edsger W. Dijkstra",
+			"wikidata": "Q8556",
+			"aliases": [
+				"Dijkstra",
+				"Edsger Dijkstra",
+				"E. W. Dijkstra",
+				"EWD",
+				"Edsger",
+				"Dijkstra's"
+			],
+			"explain": {
+				"hard": "Formulated the shortest-path algorithm that bears his name in 1956, and wrote the 1968 letter 'Go To statement considered harmful'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edsger_W._Dijkstra",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Edsger W. Dijkstra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charles-bachman",
+			"label": "Charles Bachman",
+			"wikidata": "Q62894",
+			"aliases": [
+				"Bachman",
+				"Charles W. Bachman",
+				"Charlie Bachman",
+				"Bachman's"
+			],
+			"explain": {
+				"hard": "Developed the Integrated Data Store at General Electric, an early navigational database, and has a data-structure diagram named for him"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_Bachman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles Bachman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "donald-knuth",
+			"label": "Donald Knuth",
+			"wikidata": "Q17457",
+			"aliases": [
+				"Knuth",
+				"Don Knuth",
+				"Donald E. Knuth",
+				"Donald Ervin Knuth",
+				"Knuth's"
+			],
+			"explain": {
+				"hard": "Wrote the multi-volume The Art of Computer Programming and created the TeX typesetting system and the METAFONT font language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Donald_Knuth",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Donald Knuth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "allen-newell",
+			"label": "Allen Newell",
+			"wikidata": "Q439245",
+			"aliases": [
+				"Newell",
+				"Allen Newell RAND",
+				"Newell's"
+			],
+			"explain": {
+				"hard": "Built the early AI programs Logic Theorist and General Problem Solver with Herbert Simon, and worked on list processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Allen_Newell",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Allen Newell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "herbert-simon",
+			"label": "Herbert A. Simon",
+			"wikidata": "Q181529",
+			"aliases": [
+				"Simon",
+				"Herbert Simon",
+				"Herb Simon",
+				"Herbert Alexander Simon",
+				"Simon's"
+			],
+			"explain": {
+				"hard": "Studied how organisations decide, known for bounded rationality and satisficing, settling for good enough; won an economics Nobel in 1978"
+			},
+			"link": "https://en.wikipedia.org/wiki/Herbert_A._Simon",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Herbert A. Simon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "michael-rabin",
+			"label": "Michael O. Rabin",
+			"wikidata": "Q357965",
+			"aliases": [
+				"Rabin",
+				"Michael Rabin",
+				"Michael Oser Rabin",
+				"Mike Rabin",
+				"Rabin's"
+			],
+			"explain": {
+				"hard": "Introduced nondeterministic automata with Dana Scott, and devised the Miller-Rabin test, a fast randomised primality check"
+			},
+			"link": "https://en.wikipedia.org/wiki/Michael_O._Rabin",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Michael O. Rabin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dana-scott",
+			"label": "Dana Scott",
+			"wikidata": "Q49823",
+			"aliases": [
+				"Scott",
+				"Dana S. Scott",
+				"Dana Stewart Scott",
+				"Scott's"
+			],
+			"explain": {
+				"hard": "Created domain theory, which gives recursive and looping programs a mathematical meaning, and co-introduced nondeterministic automata"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dana_Scott",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dana Scott"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-backus",
+			"label": "John Backus",
+			"wikidata": "Q92746",
+			"aliases": [
+				"Backus",
+				"John W. Backus",
+				"Backus's"
+			],
+			"explain": {
+				"hard": "Led the FORTRAN team at IBM and devised BNF, a notation for describing the syntax of programming languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Backus",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Backus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-floyd",
+			"label": "Robert W. Floyd",
+			"wikidata": "Q92641",
+			"aliases": [
+				"Floyd",
+				"Robert Floyd",
+				"Bob Floyd",
+				"Floyd's"
+			],
+			"explain": {
+				"hard": "Lent his name to the Floyd-Warshall all-pairs shortest paths method, and pioneered verifying programs with logical assertions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_W._Floyd",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Robert W. Floyd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kenneth-iverson",
+			"label": "Kenneth E. Iverson",
+			"wikidata": "Q92629",
+			"aliases": [
+				"Iverson",
+				"Kenneth Iverson",
+				"Ken Iverson",
+				"Iverson's"
+			],
+			"explain": {
+				"hard": "Designed APL, a language that grew out of the notation he developed for describing and teaching data processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kenneth_E._Iverson",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Kenneth E. Iverson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tony-hoare",
+			"label": "Tony Hoare",
+			"wikidata": "Q92602",
+			"aliases": [
+				"Hoare",
+				"C. A. R. Hoare",
+				"Charles Antony Richard Hoare",
+				"Sir Tony Hoare",
+				"Anthony Hoare",
+				"Antony Hoare",
+				"Sir Tony",
+				"Hoare's"
+			],
+			"explain": {
+				"hard": "Invented quicksort, Hoare logic for reasoning about programs, the CSP language for concurrency and the null reference"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tony_Hoare",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Tony Hoare"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edgar-codd",
+			"label": "Edgar F. Codd",
+			"wikidata": "Q92596",
+			"aliases": [
+				"Codd",
+				"Ted Codd",
+				"Edgar Codd",
+				"Edgar Frank Codd",
+				"E. F. Codd",
+				"Codd's"
+			],
+			"explain": {
+				"hard": "Invented the relational model of data while at IBM, the theory behind relational databases; Boyce-Codd normal form carries his name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edgar_F._Codd",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Edgar F. Codd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stephen-cook",
+			"label": "Stephen Cook",
+			"wikidata": "Q62870",
+			"aliases": [
+				"Cook",
+				"Stephen A. Cook",
+				"Steve Cook",
+				"Cook's"
+			],
+			"explain": {
+				"hard": "Proved in 1971 that Boolean satisfiability is NP-complete, laying the foundations of the theory of NP-completeness"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stephen_Cook",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Stephen Cook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dennis-ritchie",
+			"label": "Dennis Ritchie",
+			"wikidata": "Q45575",
+			"aliases": [
+				"Ritchie",
+				"Dennis M. Ritchie",
+				"dmr",
+				"Ritchie's"
+			],
+			"explain": {
+				"hard": "Created the C language and, with a Bell Labs colleague, Unix; co-authored the classic K&R book on C"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dennis_Ritchie",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dennis Ritchie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ken-thompson",
+			"label": "Ken Thompson",
+			"wikidata": "Q1107006",
+			"aliases": [
+				"Thompson",
+				"Kenneth Thompson",
+				"Kenneth Lane Thompson",
+				"Thompson's"
+			],
+			"explain": {
+				"hard": "Wrote the original Unix at Bell Labs, invented the B language that came before C, helped define UTF-8 and co-developed Go"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ken_Thompson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ken Thompson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "niklaus-wirth",
+			"label": "Niklaus Wirth",
+			"wikidata": "Q92604",
+			"aliases": [
+				"Wirth",
+				"Niklaus Emil Wirth",
+				"Niklaus",
+				"Wirth's"
+			],
+			"explain": {
+				"hard": "Designed Oberon, Modula-2 and Pascal, built the Lilith workstation, and spread the adage that software slows faster than hardware speeds"
+			},
+			"link": "https://en.wikipedia.org/wiki/Niklaus_Wirth",
+			"facts": {
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Niklaus Wirth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "richard-karp",
+			"label": "Richard M. Karp",
+			"wikidata": "Q92612",
+			"aliases": [
+				"Karp",
+				"Richard Karp",
+				"Dick Karp",
+				"Karp's"
+			],
+			"explain": {
+				"hard": "Proved 21 problems NP-complete in 1972 and co-developed the Edmonds-Karp algorithm for maximum flow in networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Richard_M._Karp",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Richard M. Karp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-hopcroft",
+			"label": "John Hopcroft",
+			"wikidata": "Q62874",
+			"aliases": [
+				"Hopcroft",
+				"John E. Hopcroft",
+				"Hopcroft's"
+			],
+			"explain": {
+				"hard": "Worked with Tarjan on planar graphs, gave his name to Hopcroft-Karp matching, and wrote standard textbooks on automata and data structures"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Hopcroft",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Hopcroft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-tarjan",
+			"label": "Robert Tarjan",
+			"wikidata": "Q92638",
+			"aliases": [
+				"Tarjan",
+				"Robert Endre Tarjan",
+				"Bob Tarjan",
+				"Tarjan's"
+			],
+			"explain": {
+				"hard": "Co-invented splay trees and Fibonacci heaps, and found a way to split a graph into its strongly connected parts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Tarjan",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Robert Tarjan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-cocke",
+			"label": "John Cocke",
+			"wikidata": "Q92632",
+			"aliases": [
+				"Cocke",
+				"Cocke's"
+			],
+			"explain": {
+				"hard": "IBM researcher called the father of RISC, whose 801 machine matched its instruction set to what compilers actually emit"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Cocke_(computer_scientist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Cocke (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ivan-sutherland",
+			"label": "Ivan Sutherland",
+			"wikidata": "Q62866",
+			"aliases": [
+				"Sutherland",
+				"Ivan E. Sutherland",
+				"Sutherland's"
+			],
+			"explain": {
+				"hard": "Built Sketchpad at MIT, a program for drawing straight onto a screen, and the head-mounted Sword of Damocles display"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ivan_Sutherland",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ivan Sutherland"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "william-kahan",
+			"label": "William Kahan",
+			"wikidata": "Q92782",
+			"aliases": [
+				"Kahan",
+				"Velvel Kahan",
+				"William Morton Kahan",
+				"W. Kahan",
+				"Willam Kahan",
+				"Wiliam Kahan",
+				"Kahan William",
+				"Kahan's"
+			],
+			"explain": {
+				"hard": "Primary architect of the IEEE 754 floating-point standard, which earned him the nickname father of floating point"
+			},
+			"link": "https://en.wikipedia.org/wiki/William_Kahan",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "William Kahan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fernando-corbato",
+			"label": "Fernando J. Corbató",
+			"wikidata": "Q92625",
+			"aliases": [
+				"Corbato",
+				"Fernando Corbato",
+				"Corby",
+				"Corbató's"
+			],
+			"explain": {
+				"hard": "Led the time-sharing systems CTSS and Multics, the latter an inspiration for Unix; credited with first using passwords to guard files"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fernando_J._Corbató",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fernando J. Corbató"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robin-milner",
+			"label": "Robin Milner",
+			"wikidata": "Q92643",
+			"aliases": [
+				"Milner",
+				"Arthur John Robin Gorell Milner",
+				"Milner's"
+			],
+			"explain": {
+				"hard": "Created the ML language with type inference, the LCF theorem prover, and the CCS and pi-calculus models of concurrent systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robin_Milner",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Robin Milner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "butler-lampson",
+			"label": "Butler Lampson",
+			"wikidata": "Q92644",
+			"aliases": [
+				"Lampson",
+				"Butler W. Lampson",
+				"Lampson's"
+			],
+			"explain": {
+				"hard": "Contributed to the Xerox Alto personal computer, the Bravo WYSIWYG editor, Ethernet and laser printers at Xerox PARC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Butler_Lampson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Butler Lampson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "juris-hartmanis",
+			"label": "Juris Hartmanis",
+			"wikidata": "Q92628",
+			"aliases": [
+				"Hartmanis",
+				"Hartmanis's"
+			],
+			"explain": {
+				"hard": "Co-authored the 1965 time-complexity paper that launched computational complexity theory; first chair of Cornell's computing department"
+			},
+			"link": "https://en.wikipedia.org/wiki/Juris_Hartmanis",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Juris Hartmanis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "richard-stearns",
+			"label": "Richard E. Stearns",
+			"wikidata": "Q92822",
+			"aliases": [
+				"Stearns",
+				"Richard Stearns",
+				"Dick Stearns",
+				"Richard Edwin Stearns",
+				"Stearns's"
+			],
+			"explain": {
+				"hard": "Co-authored the 1965 paper containing the time hierarchy theorem, and in 1968 co-authored the paper that introduced LL parsers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Richard_E._Stearns",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Richard E. Stearns"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edward-feigenbaum",
+			"label": "Edward Feigenbaum",
+			"wikidata": "Q92823",
+			"aliases": [
+				"Feigenbaum",
+				"Ed Feigenbaum",
+				"Edward A. Feigenbaum",
+				"Feigenbaum's"
+			],
+			"explain": {
+				"hard": "Pioneer of expert systems; worked on DENDRAL and MYCIN and set up Stanford's Knowledge Systems Laboratory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edward_Feigenbaum",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Edward Feigenbaum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raj-reddy",
+			"label": "Raj Reddy",
+			"wikidata": "Q92820",
+			"aliases": [
+				"Reddy",
+				"Dabbala Rajagopal Reddy",
+				"Dabbala Rajagopal Raj Reddy",
+				"Raj",
+				"Reddy's"
+			],
+			"explain": {
+				"hard": "Pioneered continuous speech recognition with systems like Hearsay and Harpy, and was first director of Carnegie Mellon's Robotics Institute"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raj_Reddy",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Raj Reddy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "manuel-blum",
+			"label": "Manuel Blum",
+			"wikidata": "Q92626",
+			"aliases": [
+				"Blum",
+				"Blum's"
+			],
+			"explain": {
+				"hard": "Formulated the Blum axioms for complexity measures, and worked in cryptography on the Blum Blum Shub generator and on CAPTCHAs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Manuel_Blum",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Manuel Blum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amir-pnueli",
+			"label": "Amir Pnueli",
+			"wikidata": "Q92649",
+			"aliases": [
+				"Pnueli",
+				"Pnueli's"
+			],
+			"explain": {
+				"hard": "Introduced temporal logic as a way to reason about programs, a basis for verifying systems that run concurrently"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amir_Pnueli",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Amir Pnueli"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "douglas-engelbart",
+			"label": "Douglas Engelbart",
+			"wikidata": "Q92614",
+			"aliases": [
+				"Engelbart",
+				"Doug Engelbart",
+				"Douglas C. Engelbart",
+				"Douglas Carl Engelbart",
+				"Engelbart's"
+			],
+			"explain": {
+				"hard": "Led the SRI team behind the mouse, hypertext and the oN-Line System, all shown off in a landmark 1968 demonstration"
+			},
+			"link": "https://en.wikipedia.org/wiki/Douglas_Engelbart",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Douglas Engelbart"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jim-gray",
+			"label": "Jim Gray",
+			"wikidata": "Q92606",
+			"aliases": [
+				"Gray",
+				"James Gray",
+				"James Nicholas Gray",
+				"Jim Gray computer scientist",
+				"Grey",
+				"Jim Grey",
+				"Gray's"
+			],
+			"explain": {
+				"hard": "Worked on IBM's System R, a prototype that introduced SQL, and on transaction processing at Tandem and DEC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jim_Gray_(computer_scientist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jim Gray (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fred-brooks",
+			"label": "Fred Brooks",
+			"wikidata": "Q92609",
+			"aliases": [
+				"Brooks",
+				"Frederick Brooks",
+				"Frederick P. Brooks",
+				"Fred P. Brooks",
+				"Frederick Phillips Brooks",
+				"Brooks's"
+			],
+			"explain": {
+				"hard": "Managed IBM's System/360 and OS/360, then wrote The Mythical Man-Month, with its law that adding people to a late project makes it later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fred_Brooks",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fred Brooks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrew-yao",
+			"label": "Andrew Yao",
+			"wikidata": "Q62888",
+			"aliases": [
+				"Yao",
+				"Andrew Chi-Chih Yao",
+				"Andrew C. Yao",
+				"Chi-Chih Yao",
+				"Andy Yao",
+				"Yao's"
+			],
+			"explain": {
+				"hard": "Built a complexity-based theory of pseudorandom numbers, and worked on cryptography and communication complexity; Yao's principle is his"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrew_Yao",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Andrew Yao"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ole-johan-dahl",
+			"label": "Ole-Johan Dahl",
+			"wikidata": "Q92745",
+			"aliases": [
+				"Dahl",
+				"Dahl's"
+			],
+			"explain": {
+				"hard": "Co-designed Simula with Kristen Nygaard, then turned to formal methods for reasoning rigorously about object-oriented programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ole-Johan_Dahl",
+			"facts": {
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Ole-Johan Dahl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kristen-nygaard",
+			"label": "Kristen Nygaard",
+			"wikidata": "Q92744",
+			"aliases": [
+				"Nygaard",
+				"Nygaard's"
+			],
+			"explain": {
+				"hard": "Became research director of the Norwegian Computing Center in 1962, where he co-invented Simula and, with it, object-oriented programming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kristen_Nygaard",
+			"facts": {
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Kristen Nygaard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leonard-adleman",
+			"label": "Leonard Adleman",
+			"wikidata": "Q918650",
+			"aliases": [
+				"Adleman",
+				"Len Adleman",
+				"Leonard M. Adleman",
+				"Adleman's"
+			],
+			"explain": {
+				"hard": "The A of RSA, and founder of DNA computing: in 1994 he used DNA molecules to solve a small combinatorial problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leonard_Adleman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Leonard Adleman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ron-rivest",
+			"label": "Ron Rivest",
+			"wikidata": "Q578036",
+			"aliases": [
+				"Rivest",
+				"Ronald Rivest",
+				"Ronald L. Rivest",
+				"Ronald Linn Rivest",
+				"Rivest's"
+			],
+			"explain": {
+				"hard": "The R of RSA; designed the MD5 hash and the RC4 cipher, and co-wrote the algorithms textbook known as CLRS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ron_Rivest",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ron Rivest"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adi-shamir",
+			"label": "Adi Shamir",
+			"wikidata": "Q320624",
+			"aliases": [
+				"Shamir",
+				"Shamir's"
+			],
+			"explain": {
+				"hard": "The S of RSA, who devised a secret-sharing scheme and with Eli Biham found differential cryptanalysis, a way of attacking block ciphers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adi_Shamir",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Adi Shamir"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alan-kay",
+			"label": "Alan Kay",
+			"wikidata": "Q92742",
+			"aliases": [
+				"Kay",
+				"Alan C. Kay",
+				"Alan Curtis Kay",
+				"Kay's"
+			],
+			"explain": {
+				"hard": "Led Smalltalk at Xerox PARC, coined the term object-oriented, and conceived the Dynabook, a forerunner of laptops and tablets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alan_Kay",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alan Kay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vint-cerf",
+			"label": "Vint Cerf",
+			"wikidata": "Q92743",
+			"aliases": [
+				"Cerf",
+				"Vinton Cerf",
+				"Vincent Cerf",
+				"Vinton G. Cerf",
+				"Vinton Gray Cerf",
+				"Vince Cerf",
+				"Cerf's"
+			],
+			"explain": {
+				"hard": "Co-designed the TCP/IP protocol suite with Bob Kahn, co-wrote the first TCP specification, and helped found the Internet Society"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vint_Cerf",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Vint Cerf"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-kahn",
+			"label": "Robert Kahn",
+			"wikidata": "Q62843",
+			"aliases": [
+				"Kahn",
+				"Bob Kahn",
+				"Robert E. Kahn",
+				"Robert Elliot Kahn",
+				"Rob Kahn",
+				"Kahn's"
+			],
+			"explain": {
+				"hard": "Co-proposed TCP and IP, directed DARPA's Information Processing Techniques Office, then founded the research body CNRI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Kahn_(computer_scientist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Robert Kahn (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peter-naur",
+			"label": "Peter Naur",
+			"wikidata": "Q92618",
+			"aliases": [
+				"Naur",
+				"Naur's"
+			],
+			"explain": {
+				"hard": "Edited the ALGOL 60 report, an early showcase for BNF, and proposed calling the field datalogy instead of computer science"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peter_Naur",
+			"facts": {
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "Peter Naur"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "frances-allen",
+			"label": "Frances Allen",
+			"wikidata": "Q9602",
+			"aliases": [
+				"Allen",
+				"Fran Allen",
+				"Frances E. Allen",
+				"Frances Elizabeth Allen",
+				"Allen's"
+			],
+			"explain": {
+				"hard": "Did seminal work on optimising compilers and parallelisation at IBM, and was the first woman to win a Turing Award, in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Frances_Allen",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Frances Allen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edmund-clarke",
+			"label": "Edmund M. Clarke",
+			"wikidata": "Q92819",
+			"aliases": [
+				"Clarke",
+				"Edmund Clarke",
+				"Ed Clarke",
+				"Edmund Melson Clarke",
+				"Clarke's"
+			],
+			"explain": {
+				"hard": "Developed model checking and, with his research group, pioneered applying it to the verification of computer hardware"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edmund_M._Clarke",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Edmund M. Clarke"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "allen-emerson",
+			"label": "E. Allen Emerson",
+			"wikidata": "Q92821",
+			"aliases": [
+				"Emerson",
+				"Allen Emerson",
+				"Ernest Allen Emerson",
+				"Ernest Allen Emerson II",
+				"Emerson's"
+			],
+			"explain": {
+				"hard": "Introduced computation tree logic, CTL, and with Clarke first proposed model checking for finite-state concurrent systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/E._Allen_Emerson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "E. Allen Emerson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joseph-sifakis",
+			"label": "Joseph Sifakis",
+			"wikidata": "Q92781",
+			"aliases": [
+				"Sifakis",
+				"Joe Sifakis",
+				"Sifakis's"
+			],
+			"explain": {
+				"hard": "Founded the VERIMAG laboratory near Grenoble, was a leading figure in model checking, and led work on the BIP component framework"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joseph_Sifakis",
+			"facts": {
+				"country": "GR"
+			},
+			"lookup": {
+				"wiki": "Joseph Sifakis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "barbara-liskov",
+			"label": "Barbara Liskov",
+			"wikidata": "Q16080922",
+			"aliases": [
+				"Liskov",
+				"Barbara Jane Liskov",
+				"Liskov's"
+			],
+			"explain": {
+				"hard": "Introduced abstract data types, led the design of the CLU language, and has a substitution principle for subtyping named after her"
+			},
+			"link": "https://en.wikipedia.org/wiki/Barbara_Liskov",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Barbara Liskov"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charles-thacker",
+			"label": "Charles P. Thacker",
+			"wikidata": "Q92828",
+			"aliases": [
+				"Thacker",
+				"Charles Thacker",
+				"Chuck Thacker",
+				"Charles Patrick Thacker",
+				"Thacker's"
+			],
+			"explain": {
+				"hard": "Designed the Xerox Alto, co-invented Ethernet, and later built the hardware of Microsoft's Tablet PC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_P._Thacker",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles P. Thacker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leslie-valiant",
+			"label": "Leslie Valiant",
+			"wikidata": "Q93154",
+			"aliases": [
+				"Valiant",
+				"Leslie G. Valiant",
+				"Leslie Gabriel Valiant",
+				"Valiant's"
+			],
+			"explain": {
+				"hard": "Created PAC learning, a mathematical model of what can be learned from examples, and defined #P-completeness for counting problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leslie_Valiant",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Leslie Valiant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "judea-pearl",
+			"label": "Judea Pearl",
+			"wikidata": "Q92824",
+			"aliases": [
+				"Pearl",
+				"Judea",
+				"Pearl's"
+			],
+			"explain": {
+				"hard": "Championed Bayesian networks for probabilistic AI and built a mathematical theory of reasoning about causes and what-ifs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Judea_Pearl",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Judea Pearl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shafi-goldwasser",
+			"label": "Shafi Goldwasser",
+			"wikidata": "Q11609",
+			"aliases": [
+				"Goldwasser",
+				"Shafrira Goldwasser",
+				"Shafi",
+				"Goldwasser's"
+			],
+			"explain": {
+				"hard": "Co-introduced probabilistic encryption and zero-knowledge proofs, which let you prove a claim without revealing anything else"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shafi_Goldwasser",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Shafi Goldwasser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silvio-micali",
+			"label": "Silvio Micali",
+			"wikidata": "Q93080",
+			"aliases": [
+				"Micali",
+				"Silvio",
+				"Micali's"
+			],
+			"explain": {
+				"hard": "Co-invented zero-knowledge proofs and worked on pseudorandom functions and digital signatures; later founded the Algorand blockchain"
+			},
+			"link": "https://en.wikipedia.org/wiki/Silvio_Micali",
+			"facts": {
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Silvio Micali"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leslie-lamport",
+			"label": "Leslie Lamport",
+			"wikidata": "Q92613",
+			"aliases": [
+				"Lamport",
+				"Leslie B. Lamport",
+				"Leslie Barry Lamport",
+				"Lamport's"
+			],
+			"explain": {
+				"hard": "Introduced logical clocks and the Paxos and bakery algorithms for distributed systems, and was the first developer of LaTeX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leslie_Lamport",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Leslie Lamport"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "michael-stonebraker",
+			"label": "Michael Stonebraker",
+			"wikidata": "Q92758",
+			"aliases": [
+				"Stonebraker",
+				"Mike Stonebraker",
+				"Michael Ralph Stonebraker",
+				"Stonebraker's"
+			],
+			"explain": {
+				"hard": "Worked on the Ingres and Postgres relational database systems at Berkeley, and later developed the column-oriented C-Store"
+			},
+			"link": "https://en.wikipedia.org/wiki/Michael_Stonebraker",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Michael Stonebraker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whitfield-diffie",
+			"label": "Whitfield Diffie",
+			"wikidata": "Q462089",
+			"aliases": [
+				"Diffie",
+				"Whit Diffie",
+				"Bailey Whitfield Diffie",
+				"Diffie's"
+			],
+			"explain": {
+				"hard": "Co-wrote the 1976 paper that introduced asymmetric encryption and the idea of a digital signature"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whitfield_Diffie",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Whitfield Diffie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "martin-hellman",
+			"label": "Martin Hellman",
+			"wikidata": "Q476466",
+			"aliases": [
+				"Hellman",
+				"Martin E. Hellman",
+				"Martin Edward Hellman",
+				"Hellman's"
+			],
+			"explain": {
+				"hard": "Co-invented public-key cryptography, and with his co-author examined how few key bits the DES cipher used"
+			},
+			"link": "https://en.wikipedia.org/wiki/Martin_Hellman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Martin Hellman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tim-berners-lee",
+			"label": "Tim Berners-Lee",
+			"wikidata": "Q80",
+			"aliases": [
+				"Berners-Lee",
+				"Timothy Berners-Lee",
+				"Sir Tim Berners-Lee",
+				"TimBL",
+				"TBL",
+				"Timothy John Berners-Lee",
+				"Sir Tim",
+				"Berners-Lee's"
+			],
+			"explain": {
+				"hard": "Invented the Web, along with HTML, URLs and HTTP, then founded the W3C to guide its growth"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tim_Berners-Lee",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Tim Berners-Lee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-hennessy",
+			"label": "John L. Hennessy",
+			"wikidata": "Q92854",
+			"aliases": [
+				"Hennessy",
+				"John Hennessy",
+				"John Leroy Hennessy",
+				"Hennessy's"
+			],
+			"explain": {
+				"hard": "Began Stanford's MIPS project on RISC processors, co-founded MIPS Technologies, and co-wrote Computer Architecture: A Quantitative Approach"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_L._Hennessy",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John L. Hennessy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "david-patterson",
+			"label": "David Patterson",
+			"wikidata": "Q92851",
+			"aliases": [
+				"Patterson",
+				"Dave Patterson",
+				"David A. Patterson",
+				"David Andrew Patterson",
+				"Patterson's"
+			],
+			"explain": {
+				"hard": "Coined the term RISC, led Berkeley's RISC project, and helped develop RAID disk arrays"
+			},
+			"link": "https://en.wikipedia.org/wiki/David_Patterson_(computer_scientist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "David Patterson (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yoshua-bengio",
+			"label": "Yoshua Bengio",
+			"wikidata": "Q3572699",
+			"aliases": [
+				"Bengio",
+				"Bengio's"
+			],
+			"explain": {
+				"hard": "Deep-learning pioneer who introduced a neural probabilistic language model with word embeddings, and founded the Mila institute in Montreal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yoshua_Bengio",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Yoshua Bengio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "geoffrey-hinton",
+			"label": "Geoffrey Hinton",
+			"wikidata": "Q92894",
+			"aliases": [
+				"Hinton",
+				"Geoff Hinton",
+				"Geoffrey E. Hinton",
+				"Geoffrey Everest Hinton",
+				"Jeffrey Hinton",
+				"Jeffery Hinton",
+				"Hinton's"
+			],
+			"explain": {
+				"hard": "Co-invented Boltzmann machines, popularised backpropagation in 1986, and with students built AlexNet, the 2012 ImageNet winner"
+			},
+			"link": "https://en.wikipedia.org/wiki/Geoffrey_Hinton",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Geoffrey Hinton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yann-lecun",
+			"label": "Yann LeCun",
+			"wikidata": "Q3571662",
+			"aliases": [
+				"LeCun",
+				"Yann André Le Cun",
+				"LeCun's"
+			],
+			"explain": {
+				"hard": "Led development of the LeNet convolutional networks for reading characters at Bell Labs, and co-created DjVu image compression"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yann_LeCun",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Yann LeCun"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ed-catmull",
+			"label": "Ed Catmull",
+			"wikidata": "Q93161",
+			"aliases": [
+				"Catmull",
+				"Edwin Catmull",
+				"Edwin Earl Catmull",
+				"Ed Catmull Pixar",
+				"Catmull's"
+			],
+			"explain": {
+				"hard": "Pixar co-founder who discovered texture mapping and subdivision-surface methods, and independently found Z-buffering"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edwin_Catmull",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Edwin Catmull"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pat-hanrahan",
+			"label": "Pat Hanrahan",
+			"wikidata": "Q7143512",
+			"aliases": [
+				"Hanrahan",
+				"Patrick Hanrahan",
+				"Patrick M. Hanrahan",
+				"Hanrahan's"
+			],
+			"explain": {
+				"hard": "Helped design the RenderMan interface and shading language at Pixar, and later co-founded Tableau Software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pat_Hanrahan",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Pat Hanrahan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alfred-aho",
+			"label": "Alfred Aho",
+			"wikidata": "Q62898",
+			"aliases": [
+				"Aho",
+				"Al Aho",
+				"Alfred V. Aho",
+				"Alfred Vaino Aho",
+				"Aho's"
+			],
+			"explain": {
+				"hard": "Co-created the AWK language, wrote the pattern-matching behind egrep and fgrep, and co-wrote the compilers book called the dragon book"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alfred_Aho",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Alfred Aho"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jeffrey-ullman",
+			"label": "Jeffrey Ullman",
+			"wikidata": "Q92794",
+			"aliases": [
+				"Ullman",
+				"Jeff Ullman",
+				"Jeffrey D. Ullman",
+				"Jeffrey David Ullman",
+				"Ullman's"
+			],
+			"explain": {
+				"hard": "Co-wrote the dragon book on compilers and standard texts on automata and databases, and helped found database theory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jeffrey_Ullman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jeffrey Ullman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jack-dongarra",
+			"label": "Jack Dongarra",
+			"wikidata": "Q92670",
+			"aliases": [
+				"Dongarra",
+				"Jack J. Dongarra",
+				"Jack Joseph Dongarra",
+				"Dongarra's"
+			],
+			"explain": {
+				"hard": "Helped build the numerical libraries LINPACK, BLAS and LAPACK, which now sit inside MATLAB, SciPy and the R language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jack_Dongarra",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jack Dongarra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-metcalfe",
+			"label": "Robert Metcalfe",
+			"wikidata": "Q92766",
+			"aliases": [
+				"Metcalfe",
+				"Bob Metcalfe",
+				"Robert M. Metcalfe",
+				"Robert Melancton Metcalfe",
+				"Metcalfe's"
+			],
+			"explain": {
+				"hard": "Co-invented Ethernet at Xerox PARC in 1973, co-founded 3Com, and gave his name to Metcalfe's law about networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Metcalfe",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Robert Metcalfe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avi-wigderson",
+			"label": "Avi Wigderson",
+			"wikidata": "Q92957",
+			"aliases": [
+				"Wigderson",
+				"Avi",
+				"Wigderson's"
+			],
+			"explain": {
+				"hard": "Studied the role of randomness: under assumptions, coin-flipping algorithms can be made deterministic at little cost in speed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Avi_Wigderson",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Avi Wigderson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrew-barto",
+			"label": "Andrew Barto",
+			"wikidata": "Q4756294",
+			"aliases": [
+				"Barto",
+				"Andrew G. Barto",
+				"Andrew Gehret Barto",
+				"Andy Barto",
+				"Barto's"
+			],
+			"explain": {
+				"hard": "Made foundational contributions to reinforcement learning at UMass Amherst, and co-wrote Reinforcement Learning: An Introduction with Sutton"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrew_Barto",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Andrew Barto"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "richard-sutton",
+			"label": "Richard S. Sutton",
+			"wikidata": "Q7328833",
+			"aliases": [
+				"Sutton",
+				"Richard Sutton",
+				"Rich Sutton",
+				"Richard Stuart Sutton",
+				"Sutton's"
+			],
+			"explain": {
+				"hard": "Known for temporal-difference learning and policy gradients, and for The Bitter Lesson, an essay on general methods winning in AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Richard_S._Sutton",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Richard S. Sutton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charles-bennett",
+			"label": "Charles H. Bennett",
+			"wikidata": "Q92931",
+			"aliases": [
+				"Bennett",
+				"Charles Bennett",
+				"Charlie Bennett",
+				"Charles Henry Bennett",
+				"Bennett's"
+			],
+			"explain": {
+				"hard": "Co-developed the BB84 quantum cryptography protocol with Brassard, and showed that computation can be run reversibly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_H._Bennett_(physicist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles H. Bennett (physicist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gilles-brassard",
+			"label": "Gilles Brassard",
+			"wikidata": "Q92938",
+			"aliases": [
+				"Brassard",
+				"Brassard's"
+			],
+			"explain": {
+				"hard": "Co-invented quantum teleportation and BB84 with Bennett, and found privacy amplification and amplitude amplification"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gilles_Brassard",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Gilles Brassard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

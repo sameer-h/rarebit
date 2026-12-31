@@ -1,0 +1,15 @@
+# ramp <letter> <first index> <colours…>
+ramp k 0  #09100d #141e1b #5d6b65 #8b998d #cbccbd #f4f0e3
+ramp b 1  #9675cb #8d82ff #61a6e3 #62c4ef #0be6dd #a9e895 #ffe347 #fef3e7
+ramp r 1  #a82e57 #f26a90 #febdc6
+ramp a 1  #935a11 #f5a420 #fdd990
+# stage <n> <round|all> <slots allowed at that stage>
+stage 0 standard  k0 k5
+stage 0 hard      k0 a2
+stage 1 standard  k0 k2 k3 k5
+stage 1 hard      k0 a1 a2 a3
+stage 2 all       k0 k1 k2 k3 k4 k5 b1 b2 b3 b4 b5 b6 b7 b8 r2 a2
+# map <stage> <round> <slot> -> <slot>   (hand overrides)
+map 0 standard k2 -> k5
+map 1 hard     k3 -> a2
+map 1 hard     k4 -> a2

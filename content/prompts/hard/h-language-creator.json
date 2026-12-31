@@ -1,0 +1,237 @@
+{
+	"id": "h-language-creator",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a person who created a well-known programming language",
+	"scope": "A person whom the infobox of the English Wikipedia article on a well-known programming language names as its designer, or whom that article or the person's own article says created or invented it.",
+	"set": "language-creators",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"creator",
+		"designer",
+		"inventor",
+		"developer",
+		"author",
+		"programmer",
+		"father",
+		"mr",
+		"dr",
+		"prof",
+		"professor"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"james-gosling": [
+			"James Arthur Gosling"
+		],
+		"dennis-ritchie": [
+			"Dennis"
+		]
+	},
+	"blocked": [],
+	"eggs": [
+		"cynthia-solomon",
+		"martin-richards",
+		"alain-colmerauer"
+	],
+	"picks": [],
+	"overrides": [],
+	"invalid": [
+		{
+			"id": "bill-gates",
+			"forms": [
+				"bill gates",
+				"gates",
+				"william gates",
+				"william h gates",
+				"bill gates iii"
+			],
+			"reason": "Co-founded Microsoft and co-wrote an early BASIC interpreter for the Altair; the BASIC language itself was designed by others",
+			"duringPlay": true
+		},
+		{
+			"id": "linus-torvalds",
+			"forms": [
+				"linus torvalds",
+				"torvalds",
+				"linus"
+			],
+			"reason": "Created the Linux kernel and the Git version control system; neither is a programming language",
+			"duringPlay": true
+		},
+		{
+			"id": "tim-berners-lee",
+			"forms": [
+				"tim berners-lee",
+				"tim berners lee",
+				"berners-lee",
+				"timbl",
+				"tim bl"
+			],
+			"reason": "Invented the Web, HTML and HTTP; HTML marks up a page's content and is a markup language, not a programming language",
+			"duringPlay": true
+		},
+		{
+			"id": "alan-turing",
+			"forms": [
+				"alan turing",
+				"turing",
+				"alan mathison turing",
+				"alan touring"
+			],
+			"reason": "Described the Turing machine as a model of computation; it is a mathematical model, not a language that programmers write in",
+			"duringPlay": true
+		},
+		{
+			"id": "ryan-dahl",
+			"forms": [
+				"ryan dahl",
+				"ryan dal"
+			],
+			"reason": "Created Node.js, a runtime that runs JavaScript outside the browser; the language itself came from someone else",
+			"duringPlay": true
+		},
+		{
+			"id": "dhh",
+			"forms": [
+				"dhh",
+				"david heinemeier hansson",
+				"david hansson"
+			],
+			"reason": "Created Ruby on Rails, a web framework written in the Ruby language; it is a framework, not a language",
+			"duringPlay": true
+		},
+		{
+			"id": "ada-lovelace",
+			"forms": [
+				"ada lovelace",
+				"lovelace",
+				"augusta ada king",
+				"ada byron",
+				"countess of lovelace"
+			],
+			"reason": "Published an early algorithm for Babbage's Analytical Engine; a language is named after her, but she did not create a language",
+			"duringPlay": true
+		},
+		{
+			"id": "evan-you",
+			"forms": [
+				"evan you"
+			],
+			"reason": "Created Vue.js, a framework for building web interfaces in JavaScript; it is a framework, not a language",
+			"duringPlay": true
+		},
+		{
+			"id": "douglas-crockford",
+			"forms": [
+				"douglas crockford",
+				"crockford"
+			],
+			"reason": "Specified JSON, a data format whose syntax comes from JavaScript; it describes data and is not a programming language",
+			"duringPlay": true
+		},
+		{
+			"id": "edsger-dijkstra",
+			"forms": [
+				"edsger dijkstra",
+				"dijkstra",
+				"edsger w dijkstra",
+				"edsger wybe dijkstra"
+			],
+			"reason": "Co-wrote the first compiler for ALGOL 60 and solved the shortest-path problem; he is known for those, not for a language of his own",
+			"duringPlay": true
+		},
+		{
+			"id": "donald-knuth",
+			"forms": [
+				"donald knuth",
+				"knuth",
+				"donald ervin knuth"
+			],
+			"reason": "Wrote The Art of Computer Programming and created TeX, a typesetting system, and WEB for literate programming; no general-purpose language",
+			"duringPlay": true
+		},
+		{
+			"id": "tony-hoare",
+			"forms": [
+				"tony hoare",
+				"c a r hoare",
+				"charles antony richard hoare"
+			],
+			"reason": "Known for quicksort, program-verification logic and the theory of concurrent processes, not for a well-known language of his own",
+			"duringPlay": true
+		},
+		{
+			"id": "alonzo-church",
+			"forms": [
+				"alonzo church",
+				"church"
+			],
+			"reason": "Logician best known for the lambda calculus, a mathematical model of computation rather than a language people write programs in",
+			"duringPlay": true
+		},
+		{
+			"id": "haskell-curry",
+			"forms": [
+				"haskell curry",
+				"haskell brooks curry",
+				"curry"
+			],
+			"reason": "Mathematician whose name the languages Haskell, Brook and Curry carry; he created none of them",
+			"duringPlay": true
+		},
+		{
+			"id": "john-von-neumann",
+			"forms": [
+				"john von neumann",
+				"von neumann",
+				"neumann"
+			],
+			"reason": "Mathematician and physicist whose name is on the stored-program computer design; he is not known for a programming language",
+			"duringPlay": true
+		},
+		{
+			"id": "charles-babbage",
+			"forms": [
+				"charles babbage",
+				"babbage"
+			],
+			"reason": "Originated the idea of a programmable digital computer in the 1800s, long before any programming language existed",
+			"duringPlay": true
+		},
+		{
+			"id": "jordan-walke",
+			"forms": [
+				"jordan walke",
+				"walke"
+			],
+			"reason": "Created React, a JavaScript library for building interfaces; it is a library, not a language",
+			"duringPlay": true
+		},
+		{
+			"id": "tech-founders",
+			"forms": [
+				"steve jobs",
+				"jobs",
+				"mark zuckerberg",
+				"zuckerberg",
+				"elon musk",
+				"musk"
+			],
+			"reason": "Known as a technology company founder and chief executive, not as the designer of a programming language",
+			"duringPlay": true
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

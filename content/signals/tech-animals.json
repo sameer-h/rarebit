@@ -1,0 +1,1216 @@
+{
+	"set": "tech-animals",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"mouse": {
+			"langs": 138,
+			"views": 200280,
+			"so": null,
+			"links": null
+		},
+		"bug": {
+			"langs": 59,
+			"views": 68508,
+			"so": null,
+			"links": null
+		},
+		"spider": {
+			"langs": 50,
+			"views": 123768,
+			"so": null,
+			"links": null
+		},
+		"python": {
+			"langs": 122,
+			"views": 1407432,
+			"so": null,
+			"links": null
+		},
+		"cat": {
+			"langs": 36,
+			"views": 31254,
+			"so": null,
+			"links": null
+		},
+		"fish-shell": {
+			"langs": 16,
+			"views": 21846,
+			"so": null,
+			"links": null
+		},
+		"slug": {
+			"langs": 1,
+			"views": 330,
+			"so": null,
+			"links": null
+		},
+		"fox": {
+			"langs": 6,
+			"views": 4260,
+			"so": null,
+			"links": null
+		},
+		"turtle": {
+			"langs": 15,
+			"views": 26262,
+			"so": null,
+			"links": null
+		},
+		"canary": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"swift": {
+			"langs": 54,
+			"views": 173850,
+			"so": null,
+			"links": null
+		},
+		"pike": {
+			"langs": 14,
+			"views": 4254,
+			"so": null,
+			"links": null
+		},
+		"squirrel": {
+			"langs": 9,
+			"views": 12546,
+			"so": null,
+			"links": null
+		},
+		"cobra": {
+			"langs": 11,
+			"views": 7080,
+			"so": null,
+			"links": null
+		},
+		"chicken-scheme": {
+			"langs": 7,
+			"views": 7464,
+			"so": null,
+			"links": null
+		},
+		"ox": {
+			"langs": 1,
+			"views": 1014,
+			"so": null,
+			"links": null
+		},
+		"gopher": {
+			"langs": 37,
+			"views": 120774,
+			"so": null,
+			"links": null
+		},
+		"anaconda": {
+			"langs": 17,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"mamba": {
+			"langs": 8,
+			"views": 42534,
+			"so": null,
+			"links": null
+		},
+		"llama": {
+			"langs": 27,
+			"views": 209742,
+			"so": null,
+			"links": null
+		},
+		"alpaca": {
+			"langs": 1,
+			"views": 72,
+			"so": null,
+			"links": null
+		},
+		"vicuna": {
+			"langs": 4,
+			"views": 4506,
+			"so": null,
+			"links": null
+		},
+		"chinchilla": {
+			"langs": 8,
+			"views": 14022,
+			"so": null,
+			"links": null
+		},
+		"owl": {
+			"langs": 24,
+			"views": 50256,
+			"so": null,
+			"links": null
+		},
+		"penguin": {
+			"langs": 15,
+			"views": 17856,
+			"so": null,
+			"links": null
+		},
+		"panda": {
+			"langs": 25,
+			"views": 67986,
+			"so": null,
+			"links": null
+		},
+		"hummingbird": {
+			"langs": 9,
+			"views": 10464,
+			"so": null,
+			"links": null
+		},
+		"pigeon": {
+			"langs": 3,
+			"views": 1992,
+			"so": null,
+			"links": null
+		},
+		"possum": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"cheetah": {
+			"langs": 30,
+			"views": 65088,
+			"so": null,
+			"links": null
+		},
+		"puma": {
+			"langs": 29,
+			"views": 34878,
+			"so": null,
+			"links": null
+		},
+		"panther": {
+			"langs": 27,
+			"views": 41106,
+			"so": null,
+			"links": null
+		},
+		"tiger": {
+			"langs": 28,
+			"views": 70224,
+			"so": null,
+			"links": null
+		},
+		"leopard": {
+			"langs": 31,
+			"views": 81336,
+			"so": null,
+			"links": null
+		},
+		"lion": {
+			"langs": 31,
+			"views": 56742,
+			"so": null,
+			"links": null
+		},
+		"bobcat": {
+			"langs": 13,
+			"views": 5820,
+			"so": null,
+			"links": null
+		},
+		"dolphin": {
+			"langs": 19,
+			"views": 66444,
+			"so": null,
+			"links": null
+		},
+		"orca": {
+			"langs": 12,
+			"views": 4434,
+			"so": null,
+			"links": null
+		},
+		"squid": {
+			"langs": 33,
+			"views": 22974,
+			"so": null,
+			"links": null
+		},
+		"gecko": {
+			"langs": 41,
+			"views": 81384,
+			"so": null,
+			"links": null
+		},
+		"rhino": {
+			"langs": 14,
+			"views": 7704,
+			"so": null,
+			"links": null
+		},
+		"camel": {
+			"langs": 10,
+			"views": 9516,
+			"so": null,
+			"links": null
+		},
+		"pig": {
+			"langs": 9,
+			"views": 7458,
+			"so": null,
+			"links": null
+		},
+		"ant": {
+			"langs": 28,
+			"views": 8580,
+			"so": null,
+			"links": null
+		},
+		"impala": {
+			"langs": 8,
+			"views": 3534,
+			"so": null,
+			"links": null
+		},
+		"capybara": {
+			"langs": 1,
+			"views": 3372,
+			"so": null,
+			"links": null
+		},
+		"moose": {
+			"langs": 3,
+			"views": 1164,
+			"so": null,
+			"links": null
+		},
+		"armadillo": {
+			"langs": 4,
+			"views": 3072,
+			"so": null,
+			"links": null
+		},
+		"bison": {
+			"langs": 19,
+			"views": 13248,
+			"so": null,
+			"links": null
+		},
+		"gentoo": {
+			"langs": 58,
+			"views": 139488,
+			"so": null,
+			"links": null
+		},
+		"parrot": {
+			"langs": 14,
+			"views": 5064,
+			"so": null,
+			"links": null
+		},
+		"eagle": {
+			"langs": 13,
+			"views": 17688,
+			"so": null,
+			"links": null
+		},
+		"osprey": {
+			"langs": 2,
+			"views": 2592,
+			"so": null,
+			"links": null
+		},
+		"heron": {
+			"langs": 4,
+			"views": 8358,
+			"so": null,
+			"links": null
+		},
+		"condor": {
+			"langs": 4,
+			"views": 8136,
+			"so": null,
+			"links": null
+		},
+		"sparrow": {
+			"langs": 1,
+			"views": 3672,
+			"so": null,
+			"links": null
+		},
+		"toad": {
+			"langs": 9,
+			"views": 10782,
+			"so": null,
+			"links": null
+		},
+		"meerkat": {
+			"langs": 6,
+			"views": 4944,
+			"so": null,
+			"links": null
+		},
+		"marlin": {
+			"langs": 5,
+			"views": 5688,
+			"so": null,
+			"links": null
+		},
+		"stingray": {
+			"langs": 7,
+			"views": 91956,
+			"so": null,
+			"links": null
+		},
+		"mantis": {
+			"langs": 16,
+			"views": 24258,
+			"so": null,
+			"links": null
+		},
+		"barracuda": {
+			"langs": 4,
+			"views": 10074,
+			"so": null,
+			"links": null
+		},
+		"gnu-zebra": {
+			"langs": 7,
+			"views": 2772,
+			"so": null,
+			"links": null
+		},
+		"weka": {
+			"langs": 25,
+			"views": 15432,
+			"so": null,
+			"links": null
+		},
+		"cassowary": {
+			"langs": 1,
+			"views": 5016,
+			"so": null,
+			"links": null
+		},
+		"kea": {
+			"langs": 4,
+			"views": 5760,
+			"so": null,
+			"links": null
+		},
+		"boa": {
+			"langs": 3,
+			"views": 1938,
+			"so": null,
+			"links": null
+		},
+		"bear": {
+			"langs": 1,
+			"views": 4548,
+			"so": null,
+			"links": null
+		},
+		"wombat": {
+			"langs": 1,
+			"views": 1614,
+			"so": null,
+			"links": null
+		},
+		"seahorse": {
+			"langs": 11,
+			"views": 4722,
+			"so": null,
+			"links": null
+		},
+		"newt": {
+			"langs": 3,
+			"views": 4818,
+			"so": null,
+			"links": null
+		},
+		"mule": {
+			"langs": 5,
+			"views": 3798,
+			"so": null,
+			"links": null
+		},
+		"hare": {
+			"langs": 1,
+			"views": 930,
+			"so": null,
+			"links": null
+		},
+		"rabbit": {
+			"langs": 20,
+			"views": 92550,
+			"so": null,
+			"links": null
+		},
+		"bonobo": {
+			"langs": 10,
+			"views": 1392,
+			"so": null,
+			"links": null
+		},
+		"lark": {
+			"langs": 6,
+			"views": 35160,
+			"so": null,
+			"links": null
+		},
+		"finch": {
+			"langs": 2,
+			"views": 1800,
+			"so": null,
+			"links": null
+		},
+		"nightingale": {
+			"langs": 10,
+			"views": 2520,
+			"so": null,
+			"links": null
+		},
+		"lemur": {
+			"langs": 2,
+			"views": 1632,
+			"so": null,
+			"links": null
+		},
+		"salmon": {
+			"langs": 3,
+			"views": 684,
+			"so": null,
+			"links": null
+		},
+		"chipmunk": {
+			"langs": 2,
+			"views": 1938,
+			"so": null,
+			"links": null
+		},
+		"gnat": {
+			"langs": 10,
+			"views": 8406,
+			"so": null,
+			"links": null
+		},
+		"firefly": {
+			"langs": 17,
+			"views": 46038,
+			"so": null,
+			"links": null
+		},
+		"wildcat": {
+			"langs": 1,
+			"views": 2730,
+			"so": null,
+			"links": null
+		},
+		"mongoose": {
+			"langs": 2,
+			"views": 1974,
+			"so": null,
+			"links": null
+		},
+		"falcon": {
+			"langs": 18,
+			"views": 22236,
+			"so": null,
+			"links": null
+		},
+		"hydra": {
+			"langs": 6,
+			"views": 8748,
+			"so": null,
+			"links": null
+		},
+		"snake": {
+			"langs": 5,
+			"views": 39102,
+			"so": null,
+			"links": null
+		},
+		"ostrich": {
+			"langs": 15,
+			"views": 14058,
+			"so": null,
+			"links": null
+		},
+		"pony": {
+			"langs": 1,
+			"views": 7044,
+			"so": null,
+			"links": null
+		},
+		"poodle": {
+			"langs": 13,
+			"views": 18498,
+			"so": null,
+			"links": null
+		},
+		"ram": {
+			"langs": 110,
+			"views": 272124,
+			"so": null,
+			"links": null
+		},
+		"aardvark": {
+			"langs": 7,
+			"views": 5028,
+			"so": null,
+			"links": null
+		},
+		"crab": {
+			"langs": 3,
+			"views": 564,
+			"so": null,
+			"links": null
+		},
+		"octopus": {
+			"langs": 1,
+			"views": 2004,
+			"so": null,
+			"links": null
+		},
+		"shark": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kiwi": {
+			"langs": 1,
+			"views": 1284,
+			"so": null,
+			"links": null
+		},
+		"kudu": {
+			"langs": 5,
+			"views": 2022,
+			"so": null,
+			"links": null
+		},
+		"snow-leopard": {
+			"langs": 30,
+			"views": 105510,
+			"so": null,
+			"links": null
+		},
+		"mountain-lion": {
+			"langs": 28,
+			"views": 63300,
+			"so": null,
+			"links": null
+		},
+		"copy-on-write": {
+			"langs": 22,
+			"views": 51456,
+			"so": null,
+			"links": null
+		},
+		"asp": {
+			"langs": 47,
+			"views": 20004,
+			"so": null,
+			"links": null
+		},
+		"blowfish": {
+			"langs": 27,
+			"views": 32208,
+			"so": null,
+			"links": null
+		},
+		"axolotl": {
+			"langs": 9,
+			"views": 22752,
+			"so": null,
+			"links": null
+		},
+		"carp": {
+			"langs": 12,
+			"views": 8256,
+			"so": null,
+			"links": null
+		},
+		"mutt": {
+			"langs": 20,
+			"views": 12732,
+			"so": null,
+			"links": null
+		},
+		"buck": {
+			"langs": 2,
+			"views": 3552,
+			"so": null,
+			"links": null
+		},
+		"husky": {
+			"langs": 1,
+			"views": 1392,
+			"so": null,
+			"links": null
+		},
+		"warthog": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hedgehog": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"badger": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"drake": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"eft": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fawn": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gibbon": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ibex": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"koala": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"narwhal": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ocelot": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pangolin": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"quetzal": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ringtail": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"salamander": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tahr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"vervet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"xerus": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"yak": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"beaver": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"cuttlefish": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dingo": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ermine": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fossa": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hippo": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"indri": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"jellyfish": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"lobster": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"numbat": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"oriole": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"quokka": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"raccoon": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kestrel": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"merlin": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"mustang": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tomcat": {
+			"langs": 32,
+			"views": 49488,
+			"so": null,
+			"links": null
+		},
+		"puppy": {
+			"langs": 41,
+			"views": 52134,
+			"so": null,
+			"links": null
+		},
+		"adder": {
+			"langs": 43,
+			"views": 71664,
+			"so": null,
+			"links": null
+		},
+		"nautilus": {
+			"langs": 31,
+			"views": 13050,
+			"so": null,
+			"links": null
+		},
+		"roadrunner": {
+			"langs": 26,
+			"views": 7656,
+			"so": null,
+			"links": null
+		},
+		"krait": {
+			"langs": 13,
+			"views": 1908,
+			"so": null,
+			"links": null
+		},
+		"sidewinder": {
+			"langs": 6,
+			"views": 27102,
+			"so": null,
+			"links": null
+		},
+		"grasshopper": {
+			"langs": 7,
+			"views": 18114,
+			"so": null,
+			"links": null
+		},
+		"dragonfly": {
+			"langs": 34,
+			"views": 48474,
+			"so": null,
+			"links": null
+		},
+		"cuckoo": {
+			"langs": 10,
+			"views": 16596,
+			"so": null,
+			"links": null
+		},
+		"pointer": {
+			"langs": 48,
+			"views": 48840,
+			"so": null,
+			"links": null
+		},
+		"bat": {
+			"langs": 12,
+			"views": 20760,
+			"so": null,
+			"links": null
+		},
+		"monkey": {
+			"langs": 9,
+			"views": 31854,
+			"so": null,
+			"links": null
+		},
+		"duck": {
+			"langs": 26,
+			"views": 85218,
+			"so": null,
+			"links": null
+		},
+		"trojan-horse": {
+			"langs": 68,
+			"views": 127500,
+			"so": null,
+			"links": null
+		},
+		"gorilla": {
+			"langs": 30,
+			"views": 96666,
+			"so": null,
+			"links": null
+		},
+		"walrus": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ape": {
+			"langs": 7,
+			"views": 103500,
+			"so": null,
+			"links": null
+		},
+		"jaguar": {
+			"langs": 29,
+			"views": 27930,
+			"so": null,
+			"links": null
+		},
+		"firefox": {
+			"langs": 137,
+			"views": 951162,
+			"so": null,
+			"links": null
+		},
+		"remote-access-trojan": {
+			"langs": 11,
+			"views": 5244,
+			"so": null,
+			"links": null
+		},
+		"frog": {
+			"langs": 5,
+			"views": 1560,
+			"so": null,
+			"links": null
+		},
+		"mosquito": {
+			"langs": 2,
+			"views": 426,
+			"so": null,
+			"links": null
+		},
+		"butterfly": {
+			"langs": 4,
+			"views": 1242,
+			"so": null,
+			"links": null
+		},
+		"seal": {
+			"langs": 5,
+			"views": 1188,
+			"so": null,
+			"links": null
+		},
+		"hamster": {
+			"langs": 5,
+			"views": 10194,
+			"so": null,
+			"links": null
+		},
+		"weasel": {
+			"langs": 7,
+			"views": 4968,
+			"so": null,
+			"links": null
+		},
+		"dove": {
+			"langs": 2,
+			"views": 828,
+			"so": null,
+			"links": null
+		},
+		"scorpion": {
+			"langs": 9,
+			"views": 888,
+			"so": null,
+			"links": null
+		},
+		"chameleon": {
+			"langs": 2,
+			"views": 252,
+			"so": null,
+			"links": null
+		},
+		"pug": {
+			"langs": 5,
+			"views": 1596,
+			"so": null,
+			"links": null
+		},
+		"zapus": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"jackrabbit": {
+			"langs": 5,
+			"views": 1920,
+			"so": null,
+			"links": null
+		},
+		"mongrel": {
+			"langs": 6,
+			"views": 1764,
+			"so": null,
+			"links": null
+		},
+		"shiba-inu": {
+			"langs": 23,
+			"views": 32502,
+			"so": null,
+			"links": null
+		},
+		"tamarin": {
+			"langs": 9,
+			"views": 2112,
+			"so": null,
+			"links": null
+		},
+		"tetra": {
+			"langs": 25,
+			"views": 35502,
+			"so": null,
+			"links": null
+		},
+		"urchin": {
+			"langs": 7,
+			"views": 9654,
+			"so": null,
+			"links": null
+		},
+		"oyster": {
+			"langs": 28,
+			"views": 64932,
+			"so": null,
+			"links": null
+		},
+		"drone": {
+			"langs": 111,
+			"views": 409992,
+			"so": null,
+			"links": null
+		},
+		"beagle": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sunbird": {
+			"langs": 26,
+			"views": 7998,
+			"so": null,
+			"links": null
+		},
+		"fennec": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"terrapin": {
+			"langs": 2,
+			"views": 9456,
+			"so": null,
+			"links": null
+		},
+		"suricata": {
+			"langs": 7,
+			"views": 15564,
+			"so": null,
+			"links": null
+		},
+		"peacock": {
+			"langs": 32,
+			"views": 432054,
+			"so": null,
+			"links": null
+		},
+		"starling": {
+			"langs": 2,
+			"views": 2028,
+			"so": null,
+			"links": null
+		},
+		"colt": {
+			"langs": 1,
+			"views": 516,
+			"so": null,
+			"links": null
+		},
+		"monitor": {
+			"langs": 103,
+			"views": 119760,
+			"so": null,
+			"links": null
+		},
+		"lynx": {
+			"langs": 41,
+			"views": 68502,
+			"so": null,
+			"links": null
+		},
+		"puffin": {
+			"langs": 15,
+			"views": 13830,
+			"so": null,
+			"links": null
+		},
+		"otter": {
+			"langs": 9,
+			"views": 12972,
+			"so": null,
+			"links": null
+		},
+		"naver-whale": {
+			"langs": 11,
+			"views": 7146,
+			"so": null,
+			"links": null
+		},
+		"worm": {
+			"langs": 63,
+			"views": 107370,
+			"so": null,
+			"links": null
+		},
+		"gazelle": {
+			"langs": 6,
+			"views": 1014,
+			"so": null,
+			"links": null
+		},
+		"gnu-project": {
+			"langs": 77,
+			"views": 224076,
+			"so": null,
+			"links": null
+		},
+		"ladybird": {
+			"langs": 12,
+			"views": 63078,
+			"so": null,
+			"links": null
+		},
+		"basilisk": {
+			"langs": 5,
+			"views": 24696,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,1014 @@
+{
+	"prompt": "s-security-company",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "mcafee",
+			"signals": {
+				"panel": 1,
+				"views": 0.969231,
+				"langs": 0.969231,
+				"crowd": 0.984615
+			},
+			"composite": 0.988763,
+			"rank": 0,
+			"share": 0.28543,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "kaspersky",
+			"signals": {
+				"panel": 0.984615,
+				"views": 0.938462,
+				"langs": 1,
+				"crowd": 0.953846
+			},
+			"composite": 0.978462,
+			"rank": 1,
+			"share": 0.139609,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "crowdstrike",
+			"signals": {
+				"panel": 0.953846,
+				"views": 0.984615,
+				"langs": 0.915385,
+				"crowd": 0.892308
+			},
+			"composite": 0.951839,
+			"rank": 2,
+			"share": 0.087163,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "gen-digital",
+			"signals": {
+				"panel": 0.876923,
+				"views": 0.892308,
+				"langs": 0.984615,
+				"crowd": 1
+			},
+			"composite": 0.951773,
+			"rank": 3,
+			"share": 0.06131,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "avast",
+			"signals": {
+				"panel": 0.969231,
+				"views": 0.784615,
+				"langs": 0.915385,
+				"crowd": 0.969231
+			},
+			"composite": 0.934582,
+			"rank": 4,
+			"share": 0.046294,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bitdefender",
+			"signals": {
+				"panel": 0.923077,
+				"views": 0.876923,
+				"langs": 0.953846,
+				"crowd": 0.938462
+			},
+			"composite": 0.931839,
+			"rank": 5,
+			"share": 0.036639,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "palo-alto-networks",
+			"signals": {
+				"panel": 0.830769,
+				"views": 1,
+				"langs": 0.776923,
+				"crowd": 0.792308
+			},
+			"composite": 0.893712,
+			"rank": 6,
+			"share": 0.029988,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "eset",
+			"signals": {
+				"panel": 0.846154,
+				"views": 0.707692,
+				"langs": 0.938462,
+				"crowd": 0.876923
+			},
+			"composite": 0.869632,
+			"rank": 7,
+			"share": 0.025168,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "malwarebytes",
+			"signals": {
+				"panel": 0.938462,
+				"views": 0.769231,
+				"langs": 0.615385,
+				"crowd": 0.915385
+			},
+			"composite": 0.869164,
+			"rank": 8,
+			"share": 0.021538,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "trend-micro",
+			"signals": {
+				"panel": 0.892308,
+				"views": 0.738462,
+				"langs": 0.823077,
+				"crowd": 0.846154
+			},
+			"composite": 0.85204,
+			"rank": 9,
+			"share": 0.018722,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "fortinet",
+			"signals": {
+				"panel": 0.761538,
+				"views": 0.907692,
+				"langs": 0.823077,
+				"crowd": 0.792308
+			},
+			"composite": 0.840736,
+			"rank": 10,
+			"share": 0.016484,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "avg",
+			"signals": {
+				"panel": 0.907692,
+				"views": 0.461538,
+				"langs": 0.8,
+				"crowd": 0.915385
+			},
+			"composite": 0.830401,
+			"rank": 11,
+			"share": 0.014667,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sophos",
+			"signals": {
+				"panel": 0.815385,
+				"views": 0.815385,
+				"langs": 0.730769,
+				"crowd": 0.861538
+			},
+			"composite": 0.827358,
+			"rank": 12,
+			"share": 0.013169,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "check-point",
+			"signals": {
+				"panel": 0.761538,
+				"views": 0.846154,
+				"langs": 0.884615,
+				"crowd": 0.692308
+			},
+			"composite": 0.813679,
+			"rank": 13,
+			"share": 0.011916,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zscaler",
+			"signals": {
+				"panel": 0.623077,
+				"views": 0.953846,
+				"langs": 0.646154,
+				"crowd": 0.692308
+			},
+			"composite": 0.788094,
+			"rank": 14,
+			"share": 0.010853,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "wiz",
+			"signals": {
+				"panel": 0.669231,
+				"views": 0.923077,
+				"langs": 0.646154,
+				"crowd": 0.692308
+			},
+			"composite": 0.785418,
+			"rank": 15,
+			"share": 0.009944,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "avira",
+			"signals": {
+				"panel": 0.861538,
+				"views": 0.446154,
+				"langs": 0.853846,
+				"crowd": 0.692308
+			},
+			"composite": 0.766488,
+			"rank": 16,
+			"share": 0.009157,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sentinelone",
+			"signals": {
+				"panel": 0.7,
+				"views": 0.830769,
+				"langs": 0.584615,
+				"crowd": 0.792308
+			},
+			"composite": 0.76194,
+			"rank": 17,
+			"share": 0.008472,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "f-secure",
+			"signals": {
+				"panel": 0.761538,
+				"views": 0.523077,
+				"langs": 0.853846,
+				"crowd": 0.692308
+			},
+			"composite": 0.751538,
+			"rank": 18,
+			"share": 0.00787,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "panda-security",
+			"signals": {
+				"panel": 0.761538,
+				"views": 0.230769,
+				"langs": 0.884615,
+				"crowd": 0.792308
+			},
+			"composite": 0.738294,
+			"rank": 19,
+			"share": 0.007338,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "webroot",
+			"signals": {
+				"panel": 0.8,
+				"views": 0.430769,
+				"langs": 0.515385,
+				"crowd": 0.830769
+			},
+			"composite": 0.724013,
+			"rank": 20,
+			"share": 0.006865,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mandiant",
+			"signals": {
+				"panel": 0.723077,
+				"views": 0.8,
+				"langs": 0.453846,
+				"crowd": 0.515385
+			},
+			"composite": 0.687157,
+			"rank": 21,
+			"share": 0.006441,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "darktrace",
+			"signals": {
+				"panel": 0.623077,
+				"views": 0.753846,
+				"langs": 0.315385,
+				"crowd": 0.515385
+			},
+			"composite": 0.625084,
+			"rank": 22,
+			"share": 0.006061,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "acronis",
+			"signals": {
+				"panel": 0.7,
+				"views": 0.630769,
+				"langs": 0.753846,
+				"crowd": 0.2
+			},
+			"composite": 0.62087,
+			"rank": 23,
+			"share": 0.005717,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "qihoo-360",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.569231,
+				"langs": 0.7,
+				"crowd": 0.692308
+			},
+			"composite": 0.613144,
+			"rank": 24,
+			"share": 0.005406,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rsa-security",
+			"signals": {
+				"panel": 0.623077,
+				"views": 0.676923,
+				"langs": 0.730769,
+				"crowd": 0.2
+			},
+			"composite": 0.599431,
+			"rank": 25,
+			"share": 0.005123,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyberark",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.861538,
+				"langs": 0.384615,
+				"crowd": 0.2
+			},
+			"composite": 0.577793,
+			"rank": 26,
+			"share": 0.004864,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "trellix",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.723077,
+				"langs": 0.138462,
+				"crowd": 0.692308
+			},
+			"composite": 0.575117,
+			"rank": 27,
+			"share": 0.004626,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "xcitium",
+			"signals": {
+				"panel": 0.115385,
+				"views": 0.307692,
+				"langs": 0.776923,
+				"crowd": 0.692308
+			},
+			"composite": 0.528997,
+			"rank": 28,
+			"share": 0.004408,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tenable",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.615385,
+				"langs": 0.384615,
+				"crowd": 0.515385
+			},
+			"composite": 0.52408,
+			"rank": 29,
+			"share": 0.004207,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "snyk",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.646154,
+				"langs": 0.246154,
+				"crowd": 0.515385
+			},
+			"composite": 0.521137,
+			"rank": 30,
+			"share": 0.004022,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "proofpoint",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.661538,
+				"langs": 0.138462,
+				"crowd": 0.515385
+			},
+			"composite": 0.514983,
+			"rank": 31,
+			"share": 0.003849,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cylance",
+			"signals": {
+				"panel": 0.669231,
+				"views": 0.261538,
+				"langs": 0.138462,
+				"crowd": 0.515385
+			},
+			"composite": 0.514482,
+			"rank": 32,
+			"share": 0.003689,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "adaware",
+			"signals": {
+				"panel": 0.623077,
+				"views": 0.184615,
+				"langs": 0.7,
+				"crowd": 0.2
+			},
+			"composite": 0.511538,
+			"rank": 33,
+			"share": 0.003541,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "qualys",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.553846,
+				"langs": 0.384615,
+				"crowd": 0.515385
+			},
+			"composite": 0.496254,
+			"rank": 34,
+			"share": 0.003402,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "g-data",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.153846,
+				"langs": 0.646154,
+				"crowd": 0.515385
+			},
+			"composite": 0.494916,
+			"rank": 35,
+			"share": 0.003272,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "doctor-web",
+			"signals": {
+				"panel": 0.230769,
+				"views": 0.384615,
+				"langs": 0.676923,
+				"crowd": 0.515385
+			},
+			"composite": 0.494314,
+			"rank": 36,
+			"share": 0.003151,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mimecast",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.692308,
+				"langs": 0.246154,
+				"crowd": 0.2
+			},
+			"composite": 0.484415,
+			"rank": 37,
+			"share": 0.003037,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "imperva",
+			"signals": {
+				"panel": 0.230769,
+				"views": 0.6,
+				"langs": 0.515385,
+				"crowd": 0.515385
+			},
+			"composite": 0.484348,
+			"rank": 38,
+			"share": 0.002929,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "quick-heal",
+			"signals": {
+				"panel": 0.230769,
+				"views": 0.338462,
+				"langs": 0.246154,
+				"crowd": 0.692308
+			},
+			"composite": 0.471773,
+			"rank": 39,
+			"share": 0.002829,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sonicwall",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.476923,
+				"langs": 0.584615,
+				"crowd": 0.2
+			},
+			"composite": 0.460535,
+			"rank": 40,
+			"share": 0.002734,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cybereason",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.323077,
+				"langs": 0.453846,
+				"crowd": 0.515385
+			},
+			"composite": 0.458027,
+			"rank": 41,
+			"share": 0.002644,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "watchguard",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.4,
+				"langs": 0.584615,
+				"crowd": 0.2
+			},
+			"composite": 0.448829,
+			"rank": 42,
+			"share": 0.002559,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "barracuda-networks",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.538462,
+				"langs": 0.453846,
+				"crowd": 0.2
+			},
+			"composite": 0.440134,
+			"rank": 43,
+			"share": 0.002479,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "forcepoint",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.507692,
+				"langs": 0.515385,
+				"crowd": 0.2
+			},
+			"composite": 0.43602,
+			"rank": 44,
+			"share": 0.002403,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "carbon-black",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.276923,
+				"langs": 0.315385,
+				"crowd": 0.515385
+			},
+			"composite": 0.434147,
+			"rank": 45,
+			"share": 0.002331,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tanium",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.584615,
+				"langs": 0.138462,
+				"crowd": 0.2
+			},
+			"composite": 0.422609,
+			"rank": 46,
+			"share": 0.002263,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "vipre",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.076923,
+				"langs": 0.138462,
+				"crowd": 0.515385
+			},
+			"composite": 0.382174,
+			"rank": 47,
+			"share": 0.002198,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "arctic-wolf",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.492308,
+				"langs": 0.138462,
+				"crowd": 0.2
+			},
+			"composite": 0.38087,
+			"rank": 48,
+			"share": 0.002136,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "emsisoft",
+			"signals": {
+				"panel": 0.230769,
+				"views": 0.061538,
+				"langs": 0.384615,
+				"crowd": 0.515385
+			},
+			"composite": 0.361104,
+			"rank": 49,
+			"share": 0.002077,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "intego",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.138462,
+				"langs": 0.384615,
+				"crowd": 0.2
+			},
+			"composite": 0.338528,
+			"rank": 50,
+			"share": 0.002021,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "secureworks",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.369231,
+				"langs": 0.030769,
+				"crowd": 0.2
+			},
+			"composite": 0.330569,
+			"rank": 51,
+			"share": 0.001967,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pc-tools",
+			"signals": {
+				"panel": 0.176923,
+				"views": 0.015385,
+				"langs": 0.553846,
+				"crowd": 0.2
+			},
+			"composite": 0.315518,
+			"rank": 52,
+			"share": 0.001916,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "trustwave",
+			"signals": {
+				"panel": 0.430769,
+				"views": 0.169231,
+				"langs": 0.138462,
+				"crowd": 0.2
+			},
+			"composite": 0.313244,
+			"rank": 53,
+			"share": 0.001867,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "frisk",
+			"signals": {
+				"panel": 0.115385,
+				"views": 0.107692,
+				"langs": 0.515385,
+				"crowd": 0.2
+			},
+			"composite": 0.298361,
+			"rank": 54,
+			"share": 0.00182,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "kerio",
+			"signals": {
+				"panel": 0.115385,
+				"views": 0.092308,
+				"langs": 0.453846,
+				"crowd": 0.2
+			},
+			"composite": 0.270067,
+			"rank": 55,
+			"share": 0.001775,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fortra",
+			"signals": {
+				"panel": 0.153846,
+				"views": 0.415385,
+				"langs": 0.030769,
+				"crowd": 0.2
+			},
+			"composite": 0.265552,
+			"rank": 56,
+			"share": 0.001732,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "vectra-ai",
+			"signals": {
+				"panel": 0.038462,
+				"views": 0.353846,
+				"langs": 0.246154,
+				"crowd": 0.2
+			},
+			"composite": 0.235853,
+			"rank": 57,
+			"share": 0.00169,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "zimperium",
+			"signals": {
+				"panel": 0.038462,
+				"views": 0.2,
+				"langs": 0.315385,
+				"crowd": 0.2
+			},
+			"composite": 0.209331,
+			"rank": 58,
+			"share": 0.001651,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "virusbuster",
+			"signals": {
+				"panel": 0.115385,
+				"views": 0,
+				"langs": 0.315385,
+				"crowd": 0.2
+			},
+			"composite": 0.197625,
+			"rank": 59,
+			"share": 0.001613,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "absolute-security",
+			"signals": {
+				"panel": 0.176923,
+				"views": 0.246154,
+				"langs": 0.030769,
+				"crowd": 0.2
+			},
+			"composite": 0.194649,
+			"rank": 60,
+			"share": 0.001576,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "netskope",
+			"signals": {
+				"panel": 0.230769,
+				"views": 0.030769,
+				"langs": 0.138462,
+				"crowd": 0.2
+			},
+			"composite": 0.183478,
+			"rank": 61,
+			"share": 0.001541,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "venafi",
+			"signals": {
+				"panel": 0.038462,
+				"views": 0.292308,
+				"langs": 0.030769,
+				"crowd": 0.2
+			},
+			"composite": 0.181806,
+			"rank": 62,
+			"share": 0.001507,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cynet",
+			"signals": {
+				"panel": 0.038462,
+				"views": 0.215385,
+				"langs": 0.138462,
+				"crowd": 0.2
+			},
+			"composite": 0.160134,
+			"rank": 63,
+			"share": 0.001474,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "bkav",
+			"signals": {
+				"panel": 0.038462,
+				"views": 0.046154,
+				"langs": 0.246154,
+				"crowd": 0.2
+			},
+			"composite": 0.156722,
+			"rank": 64,
+			"share": 0.001443,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "deep-instinct",
+			"signals": {
+				"panel": 0.038462,
+				"views": 0.123077,
+				"langs": 0.030769,
+				"crowd": 0.2
+			},
+			"composite": 0.128361,
+			"rank": 65,
+			"share": 0.001413,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

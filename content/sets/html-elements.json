@@ -1,0 +1,2631 @@
+{
+	"id": "html-elements",
+	"title": "HTML elements",
+	"rule": "list",
+	"scope": "The elements of HTML, current and obsolete, that English Wikipedia describes as of 2026-12-18: every element in the lists of the article \"HTML element\" (the six headings h1 to h6 counted separately), and details, summary, hgroup, slot, svg and math, which the articles on HTML5, Shadow DOM, SVG and MathML name as elements; not attributes, character entities or comments.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "html-html",
+			"label": "html",
+			"wikidata": "Q94094377",
+			"aliases": [
+				"html lang"
+			],
+			"explain": {
+				"hard": "The root element that every other element sits inside; in HTML5 you can omit both its tags and it still exists"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_structure_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-head",
+			"label": "head",
+			"wikidata": "Q9286885",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds the document's metadata and processing information, not content; HTML5 lets the browser infer it from its children"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_structure_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-body",
+			"label": "body",
+			"wikidata": "Q3641532",
+			"aliases": [
+				"bodey",
+				"bodies"
+			],
+			"explain": {
+				"hard": "Holds the displayable content; HTML 4.01 lets a document have a head with a body or a head with a frameset, never both"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_structure_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-base",
+			"label": "base",
+			"wikidata": "Q93977584",
+			"aliases": [],
+			"explain": {
+				"hard": "Sets the base address for every relative link in the page; only one is allowed and it must come before anything that fetches a resource"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-basefont",
+			"label": "basefont",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: set a default font size, face and colour for the whole page, to be used with font; HTML 4.0 Strict dropped it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-isindex",
+			"label": "isindex",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: a primitive search form that sent one keyword string to a CGI script, made redundant by the fuller forms of the mid-1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-link",
+			"label": "link",
+			"wikidata": "Q93977676",
+			"aliases": [
+				"link rel",
+				"link href"
+			],
+			"explain": {
+				"hard": "Points the page at a related document, most often an external style sheet, through its rel and href attributes"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-meta",
+			"label": "meta",
+			"wikidata": "Q251684",
+			"aliases": [
+				"meta charset",
+				"meta name"
+			],
+			"explain": {
+				"hard": "Holds name and content pairs describing the page, such as author or description, or stands in for an HTTP header through http-equiv"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meta_element",
+			"facts": {},
+			"lookup": {
+				"wiki": "Meta element"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-object",
+			"label": "object",
+			"wikidata": "Q2011832",
+			"aliases": [],
+			"explain": {
+				"hard": "Embeds whatever its type attribute names, from a Flash file to another page; HTML 4.0 made it the replacement for applet"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-script",
+			"label": "script",
+			"wikidata": "Q94100439",
+			"aliases": [
+				"script src",
+				"script type"
+			],
+			"explain": {
+				"hard": "Holds script code inline or loads it from a src URL; it is neither block nor inline and shows nothing by itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-style",
+			"label": "style",
+			"wikidata": "Q93977768",
+			"aliases": [],
+			"explain": {
+				"hard": "Carries a page's style sheet, written inside it or pulled in with an @import directive"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-title",
+			"label": "title",
+			"wikidata": "Q65032661",
+			"aliases": [],
+			"explain": {
+				"hard": "The document's one title, plain text only; browsers show it in the title bar and may use it as the default filename when saving"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Document_head_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-p",
+			"label": "p",
+			"wikidata": "Q94100265",
+			"aliases": [
+				"paragraph",
+				"paragraphs",
+				"p tag",
+				"p tags",
+				"p element",
+				"p elements",
+				"html p"
+			],
+			"explain": {
+				"hard": "Marks a paragraph; one of the tags in Berners-Lee's first 1992 description of HTML"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-h1",
+			"label": "h1",
+			"wikidata": "Q94098812",
+			"aliases": [
+				"heading 1",
+				"h1 tag",
+				"h1 tags",
+				"h1 element",
+				"h1 elements",
+				"html h1"
+			],
+			"explain": {
+				"hard": "Highest of the six heading levels; headings describe a document's structure and are not a way to get large bold text"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-h2",
+			"label": "h2",
+			"wikidata": "Q94098813",
+			"aliases": [
+				"heading 2",
+				"h2 tag",
+				"h2 tags",
+				"h2 element",
+				"h2 elements",
+				"html h2"
+			],
+			"explain": {
+				"hard": "Heading one level below h1, for a sub-section; some programs build outlines and tables of contents from the headings"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-h3",
+			"label": "h3",
+			"wikidata": "Q94098814",
+			"aliases": [
+				"heading 3",
+				"h3 tag",
+				"h3 tags",
+				"h3 element",
+				"h3 elements",
+				"html h3"
+			],
+			"explain": {
+				"hard": "The third heading level, one step below h2; the six levels are collectively called hn, with n for any level"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-h4",
+			"label": "h4",
+			"wikidata": "Q94098817",
+			"aliases": [
+				"heading 4",
+				"h4 tag",
+				"h4 tags",
+				"h4 element",
+				"h4 elements",
+				"html h4"
+			],
+			"explain": {
+				"hard": "The fourth heading level, a sub-section under h3; browsers show it large and bold unless CSS says otherwise"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-h5",
+			"label": "h5",
+			"wikidata": "Q94100244",
+			"aliases": [
+				"heading 5",
+				"h5 tag",
+				"h5 tags",
+				"h5 element",
+				"h5 elements",
+				"html h5"
+			],
+			"explain": {
+				"hard": "Fifth of six heading levels; headings describe a document's structure, and some programs build outlines from them"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-h6",
+			"label": "h6",
+			"wikidata": "Q94100248",
+			"aliases": [
+				"heading 6",
+				"h6 tag",
+				"h6 tags",
+				"h6 element",
+				"h6 elements",
+				"html h6"
+			],
+			"explain": {
+				"hard": "The lowest heading level; headings are for structure, not for making text large or bold, which CSS does"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Basic_text",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-dl",
+			"label": "dl",
+			"wikidata": "Q94100285",
+			"aliases": [
+				"description list",
+				"definition list",
+				"dl tag",
+				"dl tags",
+				"dl element",
+				"dl elements",
+				"html dl"
+			],
+			"explain": {
+				"hard": "Groups names with values; before HTML5 renamed it a description list, it was the definition list"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-dt",
+			"label": "dt",
+			"wikidata": "Q94100286",
+			"aliases": [
+				"definition term",
+				"dt tag",
+				"dt tags",
+				"dt element",
+				"dt elements",
+				"html dt"
+			],
+			"explain": {
+				"hard": "A name inside a description list; before HTML5 it was called the definition term"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-dd",
+			"label": "dd",
+			"wikidata": "Q94100288",
+			"aliases": [
+				"definition data",
+				"dd tag",
+				"dd tags",
+				"dd element",
+				"dd elements",
+				"html dd"
+			],
+			"explain": {
+				"hard": "The value paired with a dt name in a description list; before HTML5 it was the definition data"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-ol",
+			"label": "ol",
+			"wikidata": "Q94100275",
+			"aliases": [
+				"ordered list",
+				"ol tag",
+				"ol tags",
+				"ol element",
+				"ol elements",
+				"html ol",
+				"numbered list"
+			],
+			"explain": {
+				"hard": "A numbered list; its type attribute can switch the marker to letters or roman numerals, though CSS gives more control"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-ul",
+			"label": "ul",
+			"wikidata": "Q94100277",
+			"aliases": [
+				"unordered list",
+				"ul tag",
+				"ul tags",
+				"ul element",
+				"ul elements",
+				"html ul",
+				"bullet list",
+				"bulleted list"
+			],
+			"explain": {
+				"hard": "A bulleted list; older HTML let a type attribute pick disc, square or circle, while HTML5 leaves markers to CSS"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-li",
+			"label": "li",
+			"wikidata": "Q94100283",
+			"aliases": [
+				"list item",
+				"li tag",
+				"li tags",
+				"li element",
+				"li elements",
+				"html li"
+			],
+			"explain": {
+				"hard": "A single entry inside an ordered or unordered list; it was among the tags in the 1992 first description of HTML"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-dir",
+			"label": "dir",
+			"wikidata": null,
+			"aliases": [
+				"directory list"
+			],
+			"explain": {
+				"hard": "Obsolete: a directory listing whose purpose was never widely supported; ul was the recommended replacement"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Lists",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-address",
+			"label": "address",
+			"wikidata": "Q94100263",
+			"aliases": [],
+			"explain": {
+				"hard": "Contact information for the author of the document, an element already in Berners-Lee's 1992 tag list"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-article",
+			"label": "article",
+			"wikidata": "Q17013284",
+			"aliases": [],
+			"explain": {
+				"hard": "HTML5 element for self-standing content that could be distributed on its own, apart from the rest of a site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Article_element",
+			"facts": {},
+			"lookup": {
+				"wiki": "Article element"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-aside",
+			"label": "aside",
+			"wikidata": "Q94098811",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds content set apart from the main flow of the page, such as sidebars or advertising; new in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-blockquote",
+			"label": "blockquote",
+			"wikidata": "Q4927297",
+			"aliases": [
+				"block quotation"
+			],
+			"explain": {
+				"hard": "A block-level quotation whose cite attribute names the source; using it only to indent paragraphs has been discouraged since HTML 4"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {
+				"so": "blockquote"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-center",
+			"label": "center",
+			"wikidata": null,
+			"aliases": [
+				"centre"
+			],
+			"explain": {
+				"hard": "Obsolete: centred a block of content; HTML 4.0 deprecated it in favour of div or another element centred with style sheets"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-del",
+			"label": "del",
+			"wikidata": "Q94100360",
+			"aliases": [
+				"delete",
+				"deleted text"
+			],
+			"explain": {
+				"hard": "Marks deleted content, typically drawn struck through; it can work as a block or inline element"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-div",
+			"label": "div",
+			"wikidata": "Q94092652",
+			"aliases": [
+				"division",
+				"divs",
+				"dvi",
+				"dov",
+				"divv",
+				"div class"
+			],
+			"explain": {
+				"hard": "A generic block-level container with no meaning of its own, used as a hook for style sheets or scripts"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-figure",
+			"label": "figure",
+			"wikidata": "Q94100290",
+			"aliases": [],
+			"explain": {
+				"hard": "Groups an image or similar item with its caption so the two travel together"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {
+				"so": "figure"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-figcaption",
+			"label": "figcaption",
+			"wikidata": "Q94100292",
+			"aliases": [
+				"figure caption"
+			],
+			"explain": {
+				"hard": "A caption for what a figure holds; it always sits inside the figure element it belongs to"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {
+				"so": "figcaption"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-footer",
+			"label": "footer",
+			"wikidata": "Q94100259",
+			"aliases": [],
+			"explain": {
+				"hard": "Marks a document's footer, where authorship or copyright notes or links to other pages might go; standardized in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-header",
+			"label": "header",
+			"wikidata": "Q94100255",
+			"aliases": [
+				"page header"
+			],
+			"explain": {
+				"hard": "Introductory content for a page, one of HTML5's structural additions"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-hr",
+			"label": "hr",
+			"wikidata": "Q94100267",
+			"aliases": [
+				"horizontal rule",
+				"thematic break",
+				"hr tag",
+				"hr tags",
+				"hr element",
+				"hr elements",
+				"html hr",
+				"rule",
+				"horizontal line"
+			],
+			"explain": {
+				"hard": "A thematic break, originally a horizontal rule; drawing rules is now a job for style sheets"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-ins",
+			"label": "ins",
+			"wikidata": "Q94100363",
+			"aliases": [
+				"insert",
+				"inserted text"
+			],
+			"explain": {
+				"hard": "Marks inserted content, often used as replacement text beside del or s; typically drawn underlined"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-main",
+			"label": "main",
+			"wikidata": "Q94100294",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds what a page is mostly about; standardized in HTML 5.1, a release after HTML5 itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-menu",
+			"label": "menu",
+			"wikidata": "Q94100280",
+			"aliases": [],
+			"explain": {
+				"hard": "A list of choices, more compact than ul in HTML 2.0; HTML5 redefined it, 5.2 removed it and the Living Standard includes it from 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-nav",
+			"label": "nav",
+			"wikidata": "Q94098810",
+			"aliases": [
+				"navigation",
+				"navv",
+				"navs"
+			],
+			"explain": {
+				"hard": "Wraps a navigational section, an area of the page that holds links to other pages"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-noscript",
+			"label": "noscript",
+			"wikidata": "Q94100441",
+			"aliases": [],
+			"explain": {
+				"hard": "Content for browsers that do not run scripts; in the body it can only be a block-level element"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {
+				"so": "noscript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-pre",
+			"label": "pre",
+			"wikidata": "Q94100271",
+			"aliases": [
+				"preformatted",
+				"preformatted text"
+			],
+			"explain": {
+				"hard": "Shows its text exactly as laid out in the file, whitespace included, usually in a fixed-width font"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-section",
+			"label": "section",
+			"wikidata": "Q94098809",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds a thematic group of content, which separates it from div: it is for sections of a page, not general styling"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_block_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-a",
+			"label": "a",
+			"wikidata": "Q8183147",
+			"aliases": [
+				"a tag",
+				"a element",
+				"a tags",
+				"a elements",
+				"html a",
+				"anchor",
+				"a href"
+			],
+			"explain": {
+				"hard": "Makes a hyperlink through href, or a target through name or id; it is called an anchor because it anchors a URL to some text"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Anchor",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-abbr",
+			"label": "abbr",
+			"wikidata": "Q94100312",
+			"aliases": [
+				"abbreviation"
+			],
+			"explain": {
+				"hard": "Marks an abbreviation and, through its title attribute, can supply the full form"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {
+				"so": "abbr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-acronym",
+			"label": "acronym",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: marked acronyms such as HTML; HTML5 does not support it and recommends abbr instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {
+				"so": "acronym"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-dfn",
+			"label": "dfn",
+			"wikidata": "Q94100310",
+			"aliases": [
+				"definition"
+			],
+			"explain": {
+				"hard": "Marks the defining occurrence of a single term; HTML 3.2 made it fully standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-em",
+			"label": "em",
+			"wikidata": "Q94100297",
+			"aliases": [
+				"em tag",
+				"em element",
+				"em tags",
+				"em elements",
+				"html em",
+				"emphasis"
+			],
+			"explain": {
+				"hard": "Stresses its text, usually shown in italics; unlike i, it carries a meaning of emphasis"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-strong",
+			"label": "strong",
+			"wikidata": "Q94100299",
+			"aliases": [],
+			"explain": {
+				"hard": "Marks importance and shows bold by default; speech browsers may switch voice, and HTML5 redefined it from strong emphasis"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-code",
+			"label": "code",
+			"wikidata": "Q94100325",
+			"aliases": [],
+			"explain": {
+				"hard": "Marks a snippet of computer code, conventionally rendered in a fixed-width font"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-kbd",
+			"label": "kbd",
+			"wikidata": "Q94100334",
+			"aliases": [
+				"keyboard"
+			],
+			"explain": {
+				"hard": "Marks text the user is to type, and is the suggested stand-in for tt when marking user input"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-samp",
+			"label": "samp",
+			"wikidata": "Q94100329",
+			"aliases": [
+				"sample"
+			],
+			"explain": {
+				"hard": "Marks the output a program or script produces, as opposed to the input that kbd marks"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-var",
+			"label": "var",
+			"wikidata": "Q94100328",
+			"aliases": [
+				"variable"
+			],
+			"explain": {
+				"hard": "Marks a variable; unlike tt, browsers usually show it in italics rather than a fixed-width font"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Phrase_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-b",
+			"label": "b",
+			"wikidata": "Q94100344",
+			"aliases": [
+				"b tag",
+				"b element",
+				"b tags",
+				"b elements",
+				"html b",
+				"bold"
+			],
+			"explain": {
+				"hard": "Bold text in HTML 4; HTML5 redefined it for text drawn attention to with no extra importance"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-i",
+			"label": "i",
+			"wikidata": "Q94100343",
+			"aliases": [
+				"i tag",
+				"i element",
+				"i tags",
+				"i elements",
+				"html i",
+				"italic",
+				"italics"
+			],
+			"explain": {
+				"hard": "Italics in HTML 4; HTML5 gave it a meaning of its own, an alternate voice or mood such as a ship name or foreign phrase"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-u",
+			"label": "u",
+			"wikidata": "Q94100347",
+			"aliases": [
+				"u tag",
+				"u element",
+				"u tags",
+				"u elements",
+				"html u",
+				"underline"
+			],
+			"explain": {
+				"hard": "Underlined text; HTML 4.01 deprecated it and HTML5 restored it for annotations such as marking a misspelling"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-small",
+			"label": "small",
+			"wikidata": "Q94100301",
+			"aliases": [],
+			"explain": {
+				"hard": "Smaller text in HTML 4; HTML5 reserves it for fine-print style asides"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-s",
+			"label": "s",
+			"wikidata": "Q94100302",
+			"aliases": [
+				"s tag",
+				"s element",
+				"s tags",
+				"s elements",
+				"html s"
+			],
+			"explain": {
+				"hard": "Strike-through in HTML 4; HTML5 uses it for content no longer accurate or relevant, which is not the same as deleted text"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-big",
+			"label": "big",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: enlarged text, the counterpart of small; HTML5 does not support it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-strike",
+			"label": "strike",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: drew a line through text in HTML 4; HTML5 deprecated it and brought back s for that look"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-tt",
+			"label": "tt",
+			"wikidata": null,
+			"aliases": [
+				"tt tag",
+				"tt element",
+				"tt tags",
+				"tt elements",
+				"html tt",
+				"teletype",
+				"typewriter"
+			],
+			"explain": {
+				"hard": "Obsolete: fixed-width typewriter-style text, its name short for teletype; HTML5 suggests kbd, var, code or samp instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-font",
+			"label": "font",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: set the text's colour, typeface and size from 1 to 7 through its color, face and size attributes; CSS replaces it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Presentation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-span",
+			"label": "span",
+			"wikidata": "Q94092650",
+			"aliases": [
+				"sapn",
+				"spna",
+				"span class",
+				"spans"
+			],
+			"explain": {
+				"hard": "A generic inline container with no meaning, the inline counterpart of div"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Span",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-br",
+			"label": "br",
+			"wikidata": "Q94100357",
+			"aliases": [
+				"br tag",
+				"br element",
+				"br tags",
+				"br elements",
+				"html br",
+				"line break"
+			],
+			"explain": {
+				"hard": "A line break; as a void element it has no end tag and never contains anything"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-bdi",
+			"label": "bdi",
+			"wikidata": "Q94100351",
+			"aliases": [
+				"bidirectional isolate"
+			],
+			"explain": {
+				"hard": "Isolates a run of text that may run in another direction, such as user-generated content of unknown direction"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-bdo",
+			"label": "bdo",
+			"wikidata": "Q94100354",
+			"aliases": [
+				"bidirectional override"
+			],
+			"explain": {
+				"hard": "Marks text whose reading direction is the opposite of its parent's, overriding the usual direction"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-cite",
+			"label": "cite",
+			"wikidata": "Q94100306",
+			"aliases": [
+				"citation"
+			],
+			"explain": {
+				"hard": "A citation for a quote; the W3C and WHATWG differ on whether it may hold more than the title of a work"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-data",
+			"label": "data",
+			"wikidata": "Q94100320",
+			"aliases": [],
+			"explain": {
+				"hard": "Pairs human-readable text with a machine-readable version of it; new in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-mark",
+			"label": "mark",
+			"wikidata": "Q94100348",
+			"aliases": [
+				"highlight"
+			],
+			"explain": {
+				"hard": "Highlights or marks relevant text, as in a quotation; standardized in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-q",
+			"label": "q",
+			"wikidata": "Q94100307",
+			"aliases": [
+				"q tag",
+				"q element",
+				"q tags",
+				"q elements",
+				"html q"
+			],
+			"explain": {
+				"hard": "An inline quotation: browsers should add the quotation marks, while blockquote handles block-level quotes"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-rb",
+			"label": "rb",
+			"wikidata": null,
+			"aliases": [
+				"rb tag",
+				"rb element",
+				"rb tags",
+				"rb elements",
+				"html rb"
+			],
+			"explain": {
+				"hard": "The base text of a ruby annotation, the characters being annotated; only the W3C's HTML5 has it, not the WHATWG's"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-rp",
+			"label": "rp",
+			"wikidata": "Q94100319",
+			"aliases": [
+				"rp tag",
+				"rp element",
+				"rp tags",
+				"rp elements",
+				"html rp"
+			],
+			"explain": {
+				"hard": "Supplies fallback parentheses for browsers that cannot display ruby annotations, so the pronunciation still reads sensibly"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-rt",
+			"label": "rt",
+			"wikidata": "Q94100316",
+			"aliases": [
+				"rt tag",
+				"rt element",
+				"rt tags",
+				"rt elements",
+				"html rt"
+			],
+			"explain": {
+				"hard": "Carries the pronunciation of a character inside a ruby annotation"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-rtc",
+			"label": "rtc",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A container for the semantic annotations of a ruby annotation; only the W3C's HTML5 has it, not the WHATWG's"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-ruby",
+			"label": "ruby",
+			"wikidata": "Q94100315",
+			"aliases": [
+				"ruby annotation"
+			],
+			"explain": {
+				"hard": "Shows how East Asian characters are pronounced; XHTML 1.1 includes it as a markup module"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-sub",
+			"label": "sub",
+			"wikidata": "Q94100338",
+			"aliases": [
+				"subscript"
+			],
+			"explain": {
+				"hard": "Subscripted text, floated in the abandoned HTML 3.0 drafts and later standardized; CSS does the same with vertical-align: sub"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-sup",
+			"label": "sup",
+			"wikidata": "Q94100339",
+			"aliases": [
+				"superscript"
+			],
+			"explain": {
+				"hard": "Superscripted text, standardized in HTML 3.2; the CSS equivalent is vertical-align: super"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-template",
+			"label": "template",
+			"wikidata": "Q94100587",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds code fragments that scripts can copy into the page when needed; new in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-time",
+			"label": "time",
+			"wikidata": "Q94100324",
+			"aliases": [
+				"time datetime"
+			],
+			"explain": {
+				"hard": "Marks a clock time or a calendar date, and can also give it in a machine-readable form"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-wbr",
+			"label": "wbr",
+			"wikidata": "Q94100358",
+			"aliases": [
+				"word break"
+			],
+			"explain": {
+				"hard": "An optional word break; browsers supported it widely from the 1990s, years before HTML5 standardized it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Other_inline_elements",
+			"facts": {},
+			"lookup": {
+				"so": "wbr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-applet",
+			"label": "applet",
+			"wikidata": null,
+			"aliases": [
+				"java applet"
+			],
+			"explain": {
+				"hard": "Obsolete: ran a Java program inside the page, replaced by object because it served only Java and had accessibility limits"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-area",
+			"label": "area",
+			"wikidata": "Q94100380",
+			"aliases": [],
+			"explain": {
+				"hard": "A focusable region within a map element, in the standard since HTML 3.2 and still current"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-audio",
+			"label": "audio",
+			"wikidata": "Q3500685",
+			"aliases": [],
+			"explain": {
+				"hard": "Plays sound from its src URL; which audio formats work varies from browser to browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_audio",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTML audio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-canvas",
+			"label": "canvas",
+			"wikidata": "Q657954",
+			"aliases": [],
+			"explain": {
+				"hard": "A surface that JavaScript draws on, often used for online games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Canvas_element",
+			"facts": {},
+			"lookup": {
+				"wiki": "Canvas element",
+				"so": "canvas"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-embed",
+			"label": "embed",
+			"wikidata": "Q10272309",
+			"aliases": [],
+			"explain": {
+				"hard": "Inserts external content, usually not HTML; HTML 4 deprecated it in favour of object, and HTML5 added it back"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-img",
+			"label": "img",
+			"wikidata": "Q94100370",
+			"aliases": [
+				"image",
+				"img src",
+				"img alt",
+				"imgg",
+				"imgs"
+			],
+			"explain": {
+				"hard": "Inserts an image from its src URL, with alt text as fallback; Marc Andreessen proposed it and NCSA Mosaic implemented it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-map",
+			"label": "map",
+			"wikidata": "Q94100377",
+			"aliases": [
+				"image map",
+				"maps"
+			],
+			"explain": {
+				"hard": "A client-side image map, which area elements divide into focusable regions; standardized in HTML 3.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-param",
+			"label": "param",
+			"wikidata": "Q94100372",
+			"aliases": [],
+			"explain": {
+				"hard": "Sets one named parameter for an object, and began life with applet; it should only appear inside object"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-picture",
+			"label": "picture",
+			"wikidata": "Q94100366",
+			"aliases": [],
+			"explain": {
+				"hard": "Offers several image sources so the browser can pick one to suit the screen, its pixel density or the file format"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-source",
+			"label": "source",
+			"wikidata": "Q94100367",
+			"aliases": [],
+			"explain": {
+				"hard": "Gives one of several alternative files for an audio or video element, addressed with src as those elements do"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-track",
+			"label": "track",
+			"wikidata": "Q94100374",
+			"aliases": [],
+			"explain": {
+				"hard": "Supplies subtitles or captions as text tracks for audio and video"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Images_and_objects",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-video",
+			"label": "video",
+			"wikidata": "Q625525",
+			"aliases": [],
+			"explain": {
+				"hard": "Plays video from a src URL, and was designed to partly replace object for this; supported formats vary by browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_video",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTML video"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-form",
+			"label": "form",
+			"wikidata": "Q5863890",
+			"aliases": [
+				"form action"
+			],
+			"explain": {
+				"hard": "Wraps a set of form controls; its action attribute says where the data goes"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-button",
+			"label": "button",
+			"wikidata": "Q94100408",
+			"aliases": [],
+			"explain": {
+				"hard": "A generic form button that can hold other elements, so it makes richer buttons than input does"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-datalist",
+			"label": "datalist",
+			"wikidata": "Q94100411",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds a list of choices that form elements can draw on; added in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {
+				"so": "datalist"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-fieldset",
+			"label": "fieldset",
+			"wikidata": "Q94100427",
+			"aliases": [],
+			"explain": {
+				"hard": "Groups related form controls, and can be given a name with a legend"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {
+				"so": "fieldset"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-input",
+			"label": "input",
+			"wikidata": "Q94100405",
+			"aliases": [
+				"input type text",
+				"input type"
+			],
+			"explain": {
+				"hard": "One element, many controls: its type attribute makes it a checkbox, radio button, password field, date picker, colour picker and more"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-keygen",
+			"label": "keygen",
+			"wikidata": null,
+			"aliases": [
+				"key generator"
+			],
+			"explain": {
+				"hard": "Obsolete: generated a key pair for a form; HTML5 standardized it and HTML 5.2 removed it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-label",
+			"label": "label",
+			"wikidata": "Q94100404",
+			"aliases": [
+				"label for"
+			],
+			"explain": {
+				"hard": "Captions a form input; clicking it counts as clicking the input it belongs to"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-legend",
+			"label": "legend",
+			"wikidata": "Q94100436",
+			"aliases": [],
+			"explain": {
+				"hard": "The caption of a fieldset, naming what its group of controls does"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-meter",
+			"label": "meter",
+			"wikidata": "Q94100425",
+			"aliases": [],
+			"explain": {
+				"hard": "A gauge that needs a value attribute and can take min, low, high and max"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-option",
+			"label": "option",
+			"wikidata": "Q94100416",
+			"aliases": [],
+			"explain": {
+				"hard": "One item in a select list, which an optgroup can gather into a group"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-optgroup",
+			"label": "optgroup",
+			"wikidata": "Q94100413",
+			"aliases": [
+				"option group"
+			],
+			"explain": {
+				"hard": "Collects a set of option elements within one select list and marks them off as a group; standardized in HTML 4.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {
+				"so": "optgroup"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-output",
+			"label": "output",
+			"wikidata": "Q94100422",
+			"aliases": [],
+			"explain": {
+				"hard": "Displays what a form's controls hold, standardized in HTML5 alongside meter and progress"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-progress",
+			"label": "progress",
+			"wikidata": "Q94100423",
+			"aliases": [],
+			"explain": {
+				"hard": "A bar showing how far an action has got, added in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-select",
+			"label": "select",
+			"wikidata": "Q94100409",
+			"aliases": [
+				"dropdown",
+				"drop-down list"
+			],
+			"explain": {
+				"hard": "A list the user picks one option from, often drawn as a drop-down"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-textarea",
+			"label": "textarea",
+			"wikidata": "Q94100419",
+			"aliases": [],
+			"explain": {
+				"hard": "A multi-line plain-text box sized by its cols and rows attributes; its content becomes the default text"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Forms",
+			"facts": {},
+			"lookup": {
+				"so": "textarea"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-table",
+			"label": "table",
+			"wikidata": "Q94100381",
+			"aliases": [],
+			"explain": {
+				"hard": "Marks up a table; HTML Strict drops most of its presentational attributes in favour of style sheets"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-tr",
+			"label": "tr",
+			"wikidata": "Q94100397",
+			"aliases": [
+				"tr tag",
+				"tr element",
+				"tr tags",
+				"tr elements",
+				"html tr",
+				"table row",
+				"row"
+			],
+			"explain": {
+				"hard": "Holds one row of a table, within which th and td supply the cells; proposed for HTML 3.0, standardized in 3.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-th",
+			"label": "th",
+			"wikidata": "Q94100401",
+			"aliases": [
+				"th tag",
+				"th element",
+				"th tags",
+				"th elements",
+				"html th",
+				"header cell"
+			],
+			"explain": {
+				"hard": "A header cell of a table, conventionally bold and centred; aural browsers may read it in a louder voice"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-td",
+			"label": "td",
+			"wikidata": "Q94100400",
+			"aliases": [
+				"td tag",
+				"td element",
+				"td tags",
+				"td elements",
+				"html td",
+				"table data"
+			],
+			"explain": {
+				"hard": "The cell that holds ordinary data within a table row, as opposed to the header cells that th makes"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-colgroup",
+			"label": "colgroup",
+			"wikidata": "Q94100386",
+			"aliases": [
+				"column group"
+			],
+			"explain": {
+				"hard": "Specifies a group of columns in a table; RFC 1942 proposed it and HTML 4.0 standardized it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {
+				"so": "colgroup"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-col",
+			"label": "col",
+			"wikidata": "Q94100388",
+			"aliases": [
+				"column"
+			],
+			"explain": {
+				"hard": "Specifies one column of a table, as proposed in RFC 1942"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-caption",
+			"label": "caption",
+			"wikidata": "Q94100385",
+			"aliases": [
+				"table caption"
+			],
+			"explain": {
+				"hard": "Titles a table; an HTML 3.0 draft idea that became standard in HTML 3.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-thead",
+			"label": "thead",
+			"wikidata": "Q94100394",
+			"aliases": [
+				"table head"
+			],
+			"explain": {
+				"hard": "Groups a table's header rows; a browser may repeat it on every page when printing"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-tbody",
+			"label": "tbody",
+			"wikidata": "Q94100390",
+			"aliases": [
+				"table body"
+			],
+			"explain": {
+				"hard": "A body of data rows in a table, proposed in RFC 1942 and standardized in HTML 4.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-tfoot",
+			"label": "tfoot",
+			"wikidata": "Q94100396",
+			"aliases": [
+				"table foot",
+				"table footer"
+			],
+			"explain": {
+				"hard": "Groups a table's footer rows; like thead, it may repeat across printed pages"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Tables",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-frameset",
+			"label": "frameset",
+			"wikidata": "Q94089886",
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: split a window into frames laid out by comma-separated lists in its rows and cols attributes"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Frames",
+			"facts": {},
+			"lookup": {
+				"so": "frameset"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-frame",
+			"label": "frame",
+			"wikidata": "Q94089732",
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: one region within a frameset, loading a separate document through its src attribute"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Frames",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-noframes",
+			"label": "noframes",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: fallback content for browsers that cannot show frames"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Frames",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-iframe",
+			"label": "iframe",
+			"wikidata": "Q179526",
+			"aliases": [
+				"inline frame"
+			],
+			"explain": {
+				"hard": "An inline frame that places another document in the page; Microsoft Internet Explorer introduced it in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Frames",
+			"facts": {},
+			"lookup": {
+				"so": "iframe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-listing",
+			"label": "listing",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: showed its text in monospace without interpreting the HTML, at up to 132 characters a line per HTML 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Historic_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-plaintext",
+			"label": "plaintext",
+			"wikidata": "Q130532900",
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: it ended the markup, so everything after it was parsed as plain text and it needed no end tag; deprecated in HTML 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Historic_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-xmp",
+			"label": "xmp",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: displayed its contents as literal monospace text with HTML left uninterpreted, at 80 characters a line in HTML 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Historic_elements",
+			"facts": {},
+			"lookup": {
+				"so": "xmp"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-nextid",
+			"label": "nextid",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: the NeXT web design tool wrote it into pages so its anchors got automatic NAME labels; deprecated in HTML 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Historic_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-blink",
+			"label": "blink",
+			"wikidata": "Q4926751",
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: began in Netscape Navigator to make text blink, in imitation of ANSI escape codes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blink_element",
+			"facts": {},
+			"lookup": {
+				"wiki": "Blink element",
+				"so": "blink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-layer",
+			"label": "layer",
+			"wikidata": "Q6505517",
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: Netscape 4 only; each layer was its own document object to JavaScript and could load a separate file through src"
+			},
+			"link": "https://en.wikipedia.org/wiki/Layer_element",
+			"facts": {},
+			"lookup": {
+				"wiki": "Layer element"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-marquee",
+			"label": "marquee",
+			"wikidata": "Q283297",
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: began in Internet Explorer to scroll text across the page, with alternate, scroll and slide behaviours"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marquee_element",
+			"facts": {},
+			"lookup": {
+				"wiki": "Marquee element",
+				"so": "marquee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-nobr",
+			"label": "nobr",
+			"wikidata": null,
+			"aliases": [
+				"no break"
+			],
+			"explain": {
+				"hard": "Obsolete: stopped text wrapping at the end of a line; CSS white-space: nowrap does the same today"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Non-standard_elements",
+			"facts": {},
+			"lookup": {
+				"so": "nobr"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "html-noembed",
+			"label": "noembed",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Obsolete: held alternative content for when an embed could not be rendered"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Non-standard_elements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-details",
+			"label": "details",
+			"wikidata": "Q94100431",
+			"aliases": [],
+			"explain": {
+				"hard": "Gives a page an expandable section natively, so showing and hiding extra content no longer needs CSS or JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML5#Differences_from_HTML_4.01_and_XHTML_1.x",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-summary",
+			"label": "summary",
+			"wikidata": "Q94100433",
+			"aliases": [],
+			"explain": {
+				"hard": "Pairs with details to build an expandable section natively, with no CSS or JavaScript needed; new in HTML5"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML5#Differences_from_HTML_4.01_and_XHTML_1.x",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-hgroup",
+			"label": "hgroup",
+			"wikidata": "Q94100250",
+			"aliases": [],
+			"explain": {
+				"hard": "In practice its meaning is only theoretical, because no browser implements the HTML outline algorithm that it depends on"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML5#Differences_between_the_two_standards",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-slot",
+			"label": "slot",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Marks the spot in a shadow tree where children of the host element get slotted in; it replaced the earlier content element"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shadow_DOM#Content_projection",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-svg",
+			"label": "svg",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Embeds SVG graphics straight into a page, so they share its context, event handling and CSS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scalable_Vector_Graphics#Authoring",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-math",
+			"label": "math",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Wraps MathML formulas written inside a page, one of the two embedded languages HTML5 added support for"
+			},
+			"link": "https://en.wikipedia.org/wiki/MathML#Presentation_and_semantics",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "html-dialog",
+			"label": "dialog",
+			"wikidata": "Q33071701",
+			"aliases": [],
+			"explain": {
+				"hard": "The HTML element written <dialog> in a page's markup, also called the dialog element"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Types_of_element",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata"
+			]
+		},
+		{
+			"id": "html-search",
+			"label": "search",
+			"wikidata": "Q141497081",
+			"aliases": [],
+			"explain": {
+				"hard": "The HTML element written <search> in a page's markup"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML_element#Types_of_element",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata"
+			]
+		}
+	],
+	"also": []
+}

@@ -1,0 +1,406 @@
+{
+	"set": "security-companies",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"gen-digital": {
+			"langs": 43,
+			"views": 80364,
+			"so": null,
+			"links": null
+		},
+		"avast": {
+			"langs": 30,
+			"views": 47688,
+			"so": null,
+			"links": null
+		},
+		"avg": {
+			"langs": 20,
+			"views": 15198,
+			"so": null,
+			"links": null
+		},
+		"avira": {
+			"langs": 25,
+			"views": 14388,
+			"so": null,
+			"links": null
+		},
+		"mcafee": {
+			"langs": 39,
+			"views": 174420,
+			"so": null,
+			"links": null
+		},
+		"trellix": {
+			"langs": 2,
+			"views": 38406,
+			"so": null,
+			"links": null
+		},
+		"kaspersky": {
+			"langs": 48,
+			"views": 96822,
+			"so": null,
+			"links": null
+		},
+		"bitdefender": {
+			"langs": 35,
+			"views": 78864,
+			"so": null,
+			"links": null
+		},
+		"eset": {
+			"langs": 32,
+			"views": 37578,
+			"so": null,
+			"links": null
+		},
+		"sophos": {
+			"langs": 15,
+			"views": 52722,
+			"so": null,
+			"links": null
+		},
+		"trend-micro": {
+			"langs": 24,
+			"views": 39168,
+			"so": null,
+			"links": null
+		},
+		"f-secure": {
+			"langs": 25,
+			"views": 18612,
+			"so": null,
+			"links": null
+		},
+		"panda-security": {
+			"langs": 26,
+			"views": 6762,
+			"so": null,
+			"links": null
+		},
+		"malwarebytes": {
+			"langs": 10,
+			"views": 44826,
+			"so": null,
+			"links": null
+		},
+		"webroot": {
+			"langs": 7,
+			"views": 13074,
+			"so": null,
+			"links": null
+		},
+		"check-point": {
+			"langs": 26,
+			"views": 62190,
+			"so": null,
+			"links": null
+		},
+		"fortinet": {
+			"langs": 24,
+			"views": 92886,
+			"so": null,
+			"links": null
+		},
+		"palo-alto-networks": {
+			"langs": 19,
+			"views": 205740,
+			"so": null,
+			"links": null
+		},
+		"crowdstrike": {
+			"langs": 30,
+			"views": 189336,
+			"so": null,
+			"links": null
+		},
+		"zscaler": {
+			"langs": 11,
+			"views": 100566,
+			"so": null,
+			"links": null
+		},
+		"sentinelone": {
+			"langs": 9,
+			"views": 54120,
+			"so": null,
+			"links": null
+		},
+		"proofpoint": {
+			"langs": 2,
+			"views": 31536,
+			"so": null,
+			"links": null
+		},
+		"qualys": {
+			"langs": 5,
+			"views": 21564,
+			"so": null,
+			"links": null
+		},
+		"tenable": {
+			"langs": 5,
+			"views": 22980,
+			"so": null,
+			"links": null
+		},
+		"mandiant": {
+			"langs": 6,
+			"views": 50514,
+			"so": null,
+			"links": null
+		},
+		"rsa-security": {
+			"langs": 15,
+			"views": 34032,
+			"so": null,
+			"links": null
+		},
+		"darktrace": {
+			"langs": 4,
+			"views": 39444,
+			"so": null,
+			"links": null
+		},
+		"cylance": {
+			"langs": 2,
+			"views": 7818,
+			"so": null,
+			"links": null
+		},
+		"carbon-black": {
+			"langs": 4,
+			"views": 8034,
+			"so": null,
+			"links": null
+		},
+		"barracuda-networks": {
+			"langs": 6,
+			"views": 18918,
+			"so": null,
+			"links": null
+		},
+		"sonicwall": {
+			"langs": 9,
+			"views": 15348,
+			"so": null,
+			"links": null
+		},
+		"watchguard": {
+			"langs": 9,
+			"views": 11904,
+			"so": null,
+			"links": null
+		},
+		"forcepoint": {
+			"langs": 7,
+			"views": 17922,
+			"so": null,
+			"links": null
+		},
+		"xcitium": {
+			"langs": 19,
+			"views": 9150,
+			"so": null,
+			"links": null
+		},
+		"doctor-web": {
+			"langs": 12,
+			"views": 11820,
+			"so": null,
+			"links": null
+		},
+		"g-data": {
+			"langs": 11,
+			"views": 5148,
+			"so": null,
+			"links": null
+		},
+		"quick-heal": {
+			"langs": 3,
+			"views": 9864,
+			"so": null,
+			"links": null
+		},
+		"qihoo-360": {
+			"langs": 14,
+			"views": 21762,
+			"so": null,
+			"links": null
+		},
+		"emsisoft": {
+			"langs": 5,
+			"views": 2430,
+			"so": null,
+			"links": null
+		},
+		"intego": {
+			"langs": 5,
+			"views": 4602,
+			"so": null,
+			"links": null
+		},
+		"adaware": {
+			"langs": 14,
+			"views": 5478,
+			"so": null,
+			"links": null
+		},
+		"pc-tools": {
+			"langs": 8,
+			"views": 1524,
+			"so": null,
+			"links": null
+		},
+		"frisk": {
+			"langs": 7,
+			"views": 3696,
+			"so": null,
+			"links": null
+		},
+		"virusbuster": {
+			"langs": 4,
+			"views": 786,
+			"so": null,
+			"links": null
+		},
+		"vipre": {
+			"langs": 2,
+			"views": 2898,
+			"so": null,
+			"links": null
+		},
+		"bkav": {
+			"langs": 3,
+			"views": 2322,
+			"so": null,
+			"links": null
+		},
+		"acronis": {
+			"langs": 17,
+			"views": 29238,
+			"so": null,
+			"links": null
+		},
+		"mimecast": {
+			"langs": 3,
+			"views": 36582,
+			"so": null,
+			"links": null
+		},
+		"imperva": {
+			"langs": 7,
+			"views": 22842,
+			"so": null,
+			"links": null
+		},
+		"trustwave": {
+			"langs": 2,
+			"views": 5448,
+			"so": null,
+			"links": null
+		},
+		"venafi": {
+			"langs": 1,
+			"views": 8322,
+			"so": null,
+			"links": null
+		},
+		"netskope": {
+			"langs": 2,
+			"views": 2142,
+			"so": null,
+			"links": null
+		},
+		"tanium": {
+			"langs": 2,
+			"views": 22254,
+			"so": null,
+			"links": null
+		},
+		"snyk": {
+			"langs": 3,
+			"views": 30828,
+			"so": null,
+			"links": null
+		},
+		"vectra-ai": {
+			"langs": 3,
+			"views": 10182,
+			"so": null,
+			"links": null
+		},
+		"secureworks": {
+			"langs": 1,
+			"views": 10236,
+			"so": null,
+			"links": null
+		},
+		"fortra": {
+			"langs": 1,
+			"views": 12030,
+			"so": null,
+			"links": null
+		},
+		"absolute-security": {
+			"langs": 1,
+			"views": 7266,
+			"so": null,
+			"links": null
+		},
+		"kerio": {
+			"langs": 6,
+			"views": 3318,
+			"so": null,
+			"links": null
+		},
+		"zimperium": {
+			"langs": 4,
+			"views": 5712,
+			"so": null,
+			"links": null
+		},
+		"cynet": {
+			"langs": 2,
+			"views": 6720,
+			"so": null,
+			"links": null
+		},
+		"deep-instinct": {
+			"langs": 1,
+			"views": 4440,
+			"so": null,
+			"links": null
+		},
+		"arctic-wolf": {
+			"langs": 2,
+			"views": 17196,
+			"so": null,
+			"links": null
+		},
+		"wiz": {
+			"langs": 11,
+			"views": 94866,
+			"so": null,
+			"links": null
+		},
+		"cyberark": {
+			"langs": 5,
+			"views": 66906,
+			"so": null,
+			"links": null
+		},
+		"cybereason": {
+			"langs": 6,
+			"views": 9354,
+			"so": null,
+			"links": null
+		}
+	}
+}

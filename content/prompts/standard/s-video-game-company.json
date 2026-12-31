@@ -1,0 +1,182 @@
+{
+	"id": "s-video-game-company",
+	"round": "standard",
+	"track": "companies",
+	"text": "Name a video game company",
+	"scope": "A company is an answer if it is named in English Wikipedia's list of the largest video game companies by revenue, or if it is named in that encyclopedia's list of video game publishers or list of video game developers, its own article calls it a video game developer or publisher, and that article exists in at least 26 language editions; names of games, characters, consoles, stores and engines, makers of phones, computers or consoles that are not named in those lists as game companies, and toy, film and technology firms do not count.",
+	"set": "video-game-companies",
+	"only": null,
+	"help": "A firm that makes or publishes video games. A game or a console does not count.",
+	"affixes": [
+		"company",
+		"companies",
+		"games",
+		"game",
+		"gaming",
+		"studio",
+		"studios",
+		"entertainment",
+		"interactive",
+		"inc",
+		"corp",
+		"corporation",
+		"ltd",
+		"limited",
+		"co",
+		"group",
+		"holdings",
+		"software",
+		"softworks",
+		"publishing",
+		"publisher",
+		"developer",
+		"developers",
+		"maker",
+		"video"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"shown": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "consoles",
+			"forms": [
+				"playstation",
+				"ps5",
+				"ps4",
+				"ps2",
+				"nintendo switch",
+				"switch",
+				"wii",
+				"game boy",
+				"gameboy",
+				"genesis",
+				"dreamcast",
+				"xbox one",
+				"xbox series x",
+				"steam deck"
+			],
+			"reason": "A games machine, not a company; the firms that build such machines are what this question wants",
+			"duringPlay": true
+		},
+		{
+			"id": "stores",
+			"forms": [
+				"steam",
+				"app store",
+				"google play",
+				"itch",
+				"itch.io",
+				"gog",
+				"origin",
+				"battle net",
+				"battle.net",
+				"uplay"
+			],
+			"reason": "A shop or launcher where games are bought and played; it is a service, not the company behind games",
+			"duringPlay": true
+		},
+		{
+			"id": "games",
+			"forms": [
+				"mario",
+				"sonic",
+				"zelda",
+				"minecraft",
+				"fortnite",
+				"call of duty",
+				"grand theft auto",
+				"gta",
+				"fifa",
+				"the sims",
+				"tetris",
+				"pac man",
+				"league of legends",
+				"pokemon",
+				"pokémon",
+				"halo",
+				"unreal",
+				"death stranding",
+				"candy crush",
+				"candy crush saga"
+			],
+			"reason": "A game or a character, not the company that made it",
+			"duringPlay": true
+		},
+		{
+			"id": "tech",
+			"forms": [
+				"apple",
+				"google",
+				"amazon",
+				"meta",
+				"facebook",
+				"samsung",
+				"netflix",
+				"nvidia",
+				"intel",
+				"amd",
+				"ibm",
+				"nokia",
+				"oracle",
+				"unity",
+				"unreal engine",
+				"twitch",
+				"discord"
+			],
+			"reason": "A technology firm or a tool that games run on or are built with; it is not mainly a video game company",
+			"duringPlay": true
+		},
+		{
+			"id": "toys",
+			"forms": [
+				"hasbro",
+				"mattel",
+				"lego",
+				"disney",
+				"pixar",
+				"marvel",
+				"warner bros",
+				"universal",
+				"paramount"
+			],
+			"reason": "A toy, film or comics firm; games are a side line for it, not what it is mainly known for",
+			"duringPlay": true
+		},
+		{
+			"id": "makers-of-hardware",
+			"forms": [
+				"asus",
+				"logitech",
+				"razer",
+				"corsair",
+				"microsoft windows",
+				"alienware",
+				"turtle beach"
+			],
+			"reason": "Makes the gear or the system that games are played on, not the games themselves",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"hudson-soft",
+		"westwood-studios",
+		"hal-laboratory"
+	],
+	"picks": [],
+	"overrides": [],
+	"panelOnly": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [
+		"country"
+	],
+	"revision": 1,
+	"status": "ready"
+}

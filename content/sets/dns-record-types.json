@@ -1,0 +1,1414 @@
+{
+	"id": "dns-record-types",
+	"title": "DNS record types",
+	"rule": "curated",
+	"scope": "A resource record type, current or obsolete, that a row of English Wikipedia's List of DNS record types names and describes, including its pseudo-records OPT and ALIAS; not query-only codes (ANY, AXFR, IXFR, MAILA, MAILB), nor the NB and NBSTAT numbers that its table calls mistakes, nor rows it gives no description of their own (NIMLOC, L32, L64, LP, UID, GID, UNSPEC).",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "dns-a",
+			"label": "A",
+			"wikidata": "Q300539",
+			"aliases": [
+				"Address record",
+				"Host address",
+				"IPv4 address",
+				"IPv4"
+			],
+			"explain": {
+				"hard": "Maps a hostname to a 32-bit IPv4 address, and is also used for DNS blocklists and for storing subnet masks"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-aaaa",
+			"label": "AAAA",
+			"wikidata": "Q280711",
+			"aliases": [
+				"Quad A",
+				"IPv6 address",
+				"IPv6"
+			],
+			"explain": {
+				"hard": "Returns a 128-bit IPv6 address for a hostname, four times the width of the 32 bits an IPv4 address takes"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-afsdb",
+			"label": "AFSDB",
+			"wikidata": "Q95454745",
+			"aliases": [
+				"AFS database",
+				"Andrew File System database"
+			],
+			"explain": {
+				"hard": "Locates the database servers of an AFS cell, so clients can reach cells outside their local domain"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-apl",
+			"label": "APL",
+			"wikidata": "Q95455699",
+			"aliases": [
+				"Address Prefix List"
+			],
+			"explain": {
+				"hard": "Lists address ranges for various address families, for instance in CIDR format; it is still marked experimental"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-caa",
+			"label": "CAA",
+			"wikidata": "Q56099044",
+			"aliases": [
+				"Certification Authority Authorization",
+				"Certificate Authority Authorization"
+			],
+			"explain": {
+				"hard": "Constrains which certificate authorities are acceptable for a host or domain, as defined in RFC 8659"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-cdnskey",
+			"label": "CDNSKEY",
+			"wikidata": "Q95951082",
+			"aliases": [
+				"Child DNSKEY"
+			],
+			"explain": {
+				"hard": "A child zone's copy of its DNSKEY record, published so that it can be transferred up to the parent zone"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-cds",
+			"label": "CDS",
+			"wikidata": "Q95951081",
+			"aliases": [
+				"Child DS"
+			],
+			"explain": {
+				"hard": "A child zone's copy of its DS record, published for transfer to the parent zone, the DS-side partner of CDNSKEY"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-cert",
+			"label": "CERT",
+			"wikidata": "Q96211185",
+			"aliases": [
+				"Certificate record"
+			],
+			"explain": {
+				"hard": "Stores digital certificates in DNS in several forms, among them PKIX, SPKI and PGP"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-cname",
+			"label": "CNAME",
+			"wikidata": "Q201911",
+			"aliases": [
+				"Canonical name"
+			],
+			"explain": {
+				"hard": "Makes one name an alias of another so the lookup carries on under the new name, but only for that exact name, unlike DNAME"
+			},
+			"link": "https://en.wikipedia.org/wiki/CNAME_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "CNAME record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-csync",
+			"label": "CSYNC",
+			"wikidata": "Q95951084",
+			"aliases": [
+				"Child-to-Parent Synchronization"
+			],
+			"explain": {
+				"hard": "Sets up synchronisation between a child and a parent zone, typically to declare the same NS records in both"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-dhcid",
+			"label": "DHCID",
+			"wikidata": "Q95951073",
+			"aliases": [
+				"DHCP identifier"
+			],
+			"explain": {
+				"hard": "Used in conjunction with the FQDN option of DHCP, the protocol that hands out network addresses"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-dlv",
+			"label": "DLV",
+			"wikidata": "Q95951105",
+			"aliases": [
+				"DNSSEC Lookaside Validation",
+				"Lookaside validation"
+			],
+			"explain": {
+				"hard": "Published DNSSEC trust anchors outside the delegation chain, in the same format as the DS record"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-dname",
+			"label": "DNAME",
+			"wikidata": "Q17538887",
+			"aliases": [
+				"Delegation name"
+			],
+			"explain": {
+				"hard": "Aliases a name together with all the names beneath it, where a CNAME covers only the exact name"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-dnskey",
+			"label": "DNSKEY",
+			"wikidata": "Q1154677",
+			"aliases": [],
+			"explain": {
+				"hard": "Holds the public key used by DNSSEC, in the same format as the older KEY record"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-ds",
+			"label": "DS",
+			"wikidata": "Q1155779",
+			"aliases": [
+				"Delegation signer"
+			],
+			"explain": {
+				"hard": "Identifies the DNSSEC signing key of a delegated zone; the CDS record is the child's published copy of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-eui48",
+			"label": "EUI48",
+			"wikidata": "Q95951095",
+			"aliases": [
+				"MAC address (EUI-48)"
+			],
+			"explain": {
+				"hard": "Carries a 48-bit IEEE Extended Unique Identifier, the kind used as a MAC address, defined in RFC 7043"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-eui64",
+			"label": "EUI64",
+			"wikidata": "Q95951097",
+			"aliases": [
+				"MAC address (EUI-64)"
+			],
+			"explain": {
+				"hard": "Carries a 64-bit IEEE Extended Unique Identifier, the longer of the two MAC address forms"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-hinfo",
+			"label": "HINFO",
+			"wikidata": "Q95462064",
+			"aliases": [
+				"Host information"
+			],
+			"explain": {
+				"hard": "Meant to say which hardware and operating system a host runs; RFC 8482 repurposed it as a placeholder reply to ANY queries"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-hip",
+			"label": "HIP",
+			"wikidata": "Q95951077",
+			"aliases": [
+				"Host Identity Protocol"
+			],
+			"explain": {
+				"hard": "Separates the end-point identifier role of an IP address from its locator role, as the Host Identity Protocol does"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-https",
+			"label": "HTTPS",
+			"wikidata": "Q125542210",
+			"aliases": [
+				"HTTPS Binding",
+				"HTTPS Service Binding"
+			],
+			"explain": {
+				"hard": "A specialised SVCB record holding what a browser would otherwise negotiate when first connecting, which lowers latency"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-ipseckey",
+			"label": "IPSECKEY",
+			"wikidata": "Q95951072",
+			"aliases": [],
+			"explain": {
+				"hard": "A key record for use with IPsec, named as the replacement for the KEY record for that purpose"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-key",
+			"label": "KEY",
+			"wikidata": "Q1712491",
+			"aliases": [],
+			"explain": {
+				"hard": "Once held keys for applications, later limited to SIG(0) and TKEY, with DNSKEY taking over inside DNSSEC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-kx",
+			"label": "KX",
+			"wikidata": "Q96211145",
+			"aliases": [
+				"Key Exchanger",
+				"Key Exchange"
+			],
+			"explain": {
+				"hard": "Names a key management agent for a domain, for cryptography other than DNSSEC; informational in status but still in use"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-loc",
+			"label": "LOC",
+			"wikidata": "Q1798245",
+			"aliases": [
+				"Location record"
+			],
+			"explain": {
+				"hard": "Expresses a geographic location for a domain name; GPOS was its more limited early predecessor"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOC_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "LOC record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-mx",
+			"label": "MX",
+			"wikidata": "Q1088528",
+			"aliases": [
+				"Mail exchange",
+				"Mail exchanger",
+				"Mail server"
+			],
+			"explain": {
+				"hard": "Names the mail servers that accept email for a domain; several can be listed for load balancing and redundancy"
+			},
+			"link": "https://en.wikipedia.org/wiki/MX_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "MX record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-naptr",
+			"label": "NAPTR",
+			"wikidata": "Q1362540",
+			"aliases": [
+				"Naming Authority Pointer",
+				"Name Authority Pointer"
+			],
+			"explain": {
+				"hard": "Rewrites domain names with regular expressions, producing URIs or further names to look up"
+			},
+			"link": "https://en.wikipedia.org/wiki/NAPTR_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "NAPTR record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-ns",
+			"label": "NS",
+			"wikidata": "Q1961525",
+			"aliases": [
+				"Name server"
+			],
+			"explain": {
+				"hard": "Delegates a DNS zone to the authoritative name servers that answer for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nsec",
+			"label": "NSEC",
+			"wikidata": "Q1961480",
+			"aliases": [
+				"Next Secure"
+			],
+			"explain": {
+				"hard": "Proves in DNSSEC that a name does not exist; it keeps the format of the obsolete NXT record"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nsec3",
+			"label": "NSEC3",
+			"wikidata": "Q1670795",
+			"aliases": [
+				"Next Secure version 3"
+			],
+			"explain": {
+				"hard": "Proves that a name does not exist without permitting zonewalking, the listing of every name in a zone"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nsec3param",
+			"label": "NSEC3PARAM",
+			"wikidata": "Q95951074",
+			"aliases": [
+				"NSEC3 parameters"
+			],
+			"explain": {
+				"hard": "Holds the parameters that a zone uses with NSEC3"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-openpgpkey",
+			"label": "OPENPGPKEY",
+			"wikidata": "Q95951083",
+			"aliases": [
+				"OpenPGP public key"
+			],
+			"explain": {
+				"hard": "Publishes the OpenPGP public key for a specific email address in DNS, one of the DANE methods"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-ptr",
+			"label": "PTR",
+			"wikidata": "Q2044775",
+			"aliases": [
+				"Pointer",
+				"Domain name pointer",
+				"Reverse DNS",
+				"Reverse lookup"
+			],
+			"explain": {
+				"hard": "Points to a canonical name and DNS processing stops there; its main use is reverse DNS lookups"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-rp",
+			"label": "RP",
+			"wikidata": "Q1801863",
+			"aliases": [
+				"Responsible Person"
+			],
+			"explain": {
+				"hard": "Names the person responsible for a domain, usually as an email address with the at sign replaced by a dot"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-rrsig",
+			"label": "RRSIG",
+			"wikidata": "Q1365822",
+			"aliases": [
+				"DNSSEC signature",
+				"Resource record signature"
+			],
+			"explain": {
+				"hard": "Carries the DNSSEC signature for a set of records, in the same format as the older SIG record"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-sig",
+			"label": "SIG",
+			"wikidata": "Q2206226",
+			"aliases": [],
+			"explain": {
+				"hard": "A signature record for SIG(0) and TKEY, with RRSIG designated as its replacement inside DNSSEC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-smimea",
+			"label": "SMIMEA",
+			"wikidata": "Q95951076",
+			"aliases": [
+				"S/MIME certificate association"
+			],
+			"explain": {
+				"hard": "Associates an S/MIME certificate with a domain name so that senders can be authenticated"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-soa",
+			"label": "SOA",
+			"wikidata": "Q1477730",
+			"aliases": [
+				"Start of authority",
+				"Start of zone authority"
+			],
+			"explain": {
+				"hard": "Holds a zone's administrative data: primary name server, administrator's email, serial number and refresh timers"
+			},
+			"link": "https://en.wikipedia.org/wiki/SOA_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "SOA record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-srv",
+			"label": "SRV",
+			"wikidata": "Q1411974",
+			"aliases": [
+				"Service locator",
+				"Service record"
+			],
+			"explain": {
+				"hard": "Gives the host and port of the servers for a named service, which protocols such as SIP and XMPP rely on"
+			},
+			"link": "https://en.wikipedia.org/wiki/SRV_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "SRV record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-sshfp",
+			"label": "SSHFP",
+			"wikidata": "Q2207849",
+			"aliases": [
+				"SSH Public Key Fingerprint",
+				"SSH fingerprint"
+			],
+			"explain": {
+				"hard": "Publishes SSH host key fingerprints in DNS to help verify a host, which only holds up if DNSSEC secures the lookup"
+			},
+			"link": "https://en.wikipedia.org/wiki/SSHFP_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "SSHFP record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-svcb",
+			"label": "SVCB",
+			"wikidata": "Q139159304",
+			"aliases": [
+				"Service Binding"
+			],
+			"explain": {
+				"hard": "Tells clients how to connect to a service, such as its protocols and alternative endpoints, with some aliasing CNAME cannot do"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-ta",
+			"label": "TA",
+			"wikidata": "Q95951104",
+			"aliases": [
+				"DNSSEC Trust Authorities"
+			],
+			"explain": {
+				"hard": "Part of a proposal to deploy DNSSEC without a signed DNS root, using the same format as the DS record"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-tkey",
+			"label": "TKEY",
+			"wikidata": "Q16977323",
+			"aliases": [
+				"Transaction Key"
+			],
+			"explain": {
+				"hard": "Sets up the keying material that TSIG then uses, encrypted under the public key in an accompanying KEY record"
+			},
+			"link": "https://en.wikipedia.org/wiki/TKEY_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "TKEY record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-tlsa",
+			"label": "TLSA",
+			"wikidata": "Q95951075",
+			"aliases": [
+				"TLSA certificate association",
+				"DANE record"
+			],
+			"explain": {
+				"hard": "Associates a TLS server certificate or public key with the domain name where it sits, the record behind DANE"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-tsig",
+			"label": "TSIG",
+			"wikidata": "Q350772",
+			"aliases": [
+				"Transaction Signature"
+			],
+			"explain": {
+				"hard": "Authenticates dynamic updates, or responses from a recursive server, with shared secret keys instead of public-key signatures"
+			},
+			"link": "https://en.wikipedia.org/wiki/TSIG",
+			"facts": {},
+			"lookup": {
+				"wiki": "TSIG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-txt",
+			"label": "TXT",
+			"wikidata": "Q2386111",
+			"aliases": [
+				"Text record",
+				"Text string",
+				"TXTT"
+			],
+			"explain": {
+				"hard": "Began as free text for humans but now mostly carries machine-readable data for SPF, DKIM and DMARC"
+			},
+			"link": "https://en.wikipedia.org/wiki/TXT_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "TXT record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-uri",
+			"label": "URI",
+			"wikidata": "Q56063091",
+			"aliases": [
+				"Uniform Resource Identifier"
+			],
+			"explain": {
+				"hard": "Maps hostnames to URIs, as record type 256 defined in RFC 7553"
+			},
+			"link": "https://en.wikipedia.org/wiki/URI_record",
+			"facts": {},
+			"lookup": {
+				"wiki": "URI record"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-zonemd",
+			"label": "ZONEMD",
+			"wikidata": "Q95951085",
+			"aliases": [
+				"Message Digests for DNS Zones"
+			],
+			"explain": {
+				"hard": "Carries a cryptographic message digest computed over a zone's data at rest"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Resource_records",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-opt",
+			"label": "OPT",
+			"wikidata": "Q95951071",
+			"aliases": [
+				"Option",
+				"EDNS",
+				"EDNS0"
+			],
+			"explain": {
+				"hard": "A pseudo-record that exists to support EDNS, the extension mechanism of the DNS protocol"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Other_types_and_pseudo-RRs",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-alias",
+			"label": "ALIAS",
+			"wikidata": null,
+			"aliases": [
+				"ANAME",
+				"Apex CNAME",
+				"CNAME flattening",
+				"Top-level redirection"
+			],
+			"explain": {
+				"hard": "Not an RFC type: vendors fake a CNAME on the bare domain by generating A and AAAA records that follow the target"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Other_types_and_pseudo-RRs",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-md",
+			"label": "MD",
+			"wikidata": "Q95458122",
+			"aliases": [
+				"Mail destination"
+			],
+			"explain": {
+				"hard": "Defined in RFC 883 as a mail destination record, until RFC 973 replaced it and MF with the MX record"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-mf",
+			"label": "MF",
+			"wikidata": "Q95458222",
+			"aliases": [
+				"Mail forwarder"
+			],
+			"explain": {
+				"hard": "Defined in RFC 883 as a mail forwarder record, which a MAILA query returned along with MD, until RFC 973 retired it for MX"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-mb",
+			"label": "MB",
+			"wikidata": "Q95459881",
+			"aliases": [
+				"Mailbox domain name"
+			],
+			"explain": {
+				"hard": "Meant, with MG, to replace the SMTP VRFY and EXPN commands, though RFC 2505 judged it unlikely ever to be adopted"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-mg",
+			"label": "MG",
+			"wikidata": "Q95460145",
+			"aliases": [
+				"Mail group member"
+			],
+			"explain": {
+				"hard": "A mailing-list member record whose purpose faded when RFC 2505 recommended disabling VRFY and EXPN"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-mr",
+			"label": "MR",
+			"wikidata": "Q95461533",
+			"aliases": [
+				"Mail rename"
+			],
+			"explain": {
+				"hard": "Was to replace the SMTP error 551 User Not Local, and was one of the mailing-list records RFC 1035 classed as experimental"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-minfo",
+			"label": "MINFO",
+			"wikidata": "Q95462392",
+			"aliases": [
+				"Mailbox information",
+				"Mail list information"
+			],
+			"explain": {
+				"hard": "One of the four mailing-list records, with MB, MG and MR, that RFC 1035 classified as experimental"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-wks",
+			"label": "WKS",
+			"wikidata": "Q95461549",
+			"aliases": [
+				"Well known services"
+			],
+			"explain": {
+				"hard": "Described the well-known services a host supports; today one simply tries to connect, and SMTP may not use it in MX processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-null",
+			"label": "NULL",
+			"wikidata": "Q95461543",
+			"aliases": [],
+			"explain": {
+				"hard": "Used by the completion queries that RFC 883 defined; RFC 1035 obsoleted it and reassigned that query opcode to status"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-a6",
+			"label": "A6",
+			"wikidata": "Q96211212",
+			"aliases": [],
+			"explain": {
+				"hard": "An early IPv6 address record, downgraded to experimental by RFC 3363 and later to historic by RFC 6563"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nxt",
+			"label": "NXT",
+			"wikidata": "Q96210985",
+			"aliases": [
+				"Next domain"
+			],
+			"explain": {
+				"hard": "Part of the first DNSSEC, proving a name absent, until RFC 3755 replaced it; NSEC kept its format"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-x25",
+			"label": "X25",
+			"wikidata": "Q95454769",
+			"aliases": [],
+			"explain": {
+				"hard": "Takes record type number 19, first of a run with ISDN and RT that no notable application uses"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-isdn",
+			"label": "ISDN",
+			"wikidata": "Q1311859",
+			"aliases": [
+				"ISDN address"
+			],
+			"explain": {
+				"hard": "Takes record type number 20, between X25 and RT, and sees no use in any notable application"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-rt",
+			"label": "RT",
+			"wikidata": "Q95455029",
+			"aliases": [
+				"Route through"
+			],
+			"explain": {
+				"hard": "Takes record type number 21, after ISDN, and no notable application is known to use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nsap",
+			"label": "NSAP",
+			"wikidata": "Q96210957",
+			"aliases": [
+				"Network service access point"
+			],
+			"explain": {
+				"hard": "Defined in RFC 1706 as record type 22; no notable application is known to use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nsap-ptr",
+			"label": "NSAP-PTR",
+			"wikidata": "Q96210962",
+			"aliases": [
+				"NSAP pointer",
+				"Network service access point pointer"
+			],
+			"explain": {
+				"hard": "Takes record type number 23, directly after NSAP, and has no notable application in use"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-px",
+			"label": "PX",
+			"wikidata": "Q96210967",
+			"aliases": [],
+			"explain": {
+				"hard": "Defined in RFC 2163 as record type 26, and not in use by any notable application"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-eid",
+			"label": "EID",
+			"wikidata": "Q96211003",
+			"aliases": [
+				"Endpoint identifier"
+			],
+			"explain": {
+				"hard": "Defined by the Nimrod internet draft, which never became an RFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-atma",
+			"label": "ATMA",
+			"wikidata": null,
+			"aliases": [
+				"ATM address"
+			],
+			"explain": {
+				"hard": "Defined by the ATM Forum Committee rather than through an RFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-sink",
+			"label": "SINK",
+			"wikidata": "Q95951069",
+			"aliases": [
+				"Kitchen sink"
+			],
+			"explain": {
+				"hard": "Came from the Kitchen Sink internet draft, which never became an RFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-gpos",
+			"label": "GPOS",
+			"wikidata": "Q96210976",
+			"aliases": [
+				"Geographical position"
+			],
+			"explain": {
+				"hard": "A more limited early version of the LOC record for a geographic position"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-uinfo",
+			"label": "UINFO",
+			"wikidata": "Q95951087",
+			"aliases": [
+				"User information"
+			],
+			"explain": {
+				"hard": "Reserved by IANA with no RFC documenting it, and BIND dropped support in the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-spf",
+			"label": "SPF",
+			"wikidata": "Q95951086",
+			"aliases": [
+				"Sender Policy Framework"
+			],
+			"explain": {
+				"hard": "Held Sender Policy Framework data in TXT's format; RFC 7208 discontinued it for lack of support"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-ninfo",
+			"label": "NINFO",
+			"wikidata": "Q95951079",
+			"aliases": [
+				"Zone status"
+			],
+			"explain": {
+				"hard": "Meant to give status information about a zone; its 2008 draft expired without adoption"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-rkey",
+			"label": "RKEY",
+			"wikidata": "Q95951078",
+			"aliases": [],
+			"explain": {
+				"hard": "Meant for the encryption of NAPTR records; its 2008 draft expired without adoption"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-talink",
+			"label": "TALINK",
+			"wikidata": "Q95951080",
+			"aliases": [
+				"Trust anchor link"
+			],
+			"explain": {
+				"hard": "From the DNSSEC Trust Anchor History Service draft, which never became an RFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-nid",
+			"label": "NID",
+			"wikidata": "Q95951091",
+			"aliases": [
+				"Node identifier"
+			],
+			"explain": {
+				"hard": "Defined in RFC 6742, marked experimental and not in use by any notable application"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dns-doa",
+			"label": "DOA",
+			"wikidata": null,
+			"aliases": [
+				"Digital Object Architecture"
+			],
+			"explain": {
+				"hard": "Defined by the DOA over DNS internet draft, which never became an RFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_DNS_record_types#Obsolete_record_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

@@ -1,0 +1,376 @@
+{
+	"prompt": "h-design-pattern",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "singleton",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.266225,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "observer",
+			"signals": {
+				"panel": 0.954545,
+				"views": 0.863636,
+				"langs": 0.772727,
+				"so": 0.954545,
+				"crowd": 0.954545
+			},
+			"composite": 0.922727,
+			"rank": 1,
+			"share": 0.144222,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "factory-method",
+			"signals": {
+				"panel": 0.909091,
+				"views": 0.818182,
+				"langs": 0.954545,
+				"so": 0.727273,
+				"crowd": 0.909091
+			},
+			"composite": 0.897028,
+			"rank": 2,
+			"share": 0.096311,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "strategy",
+			"signals": {
+				"panel": 0.863636,
+				"views": 0.909091,
+				"langs": 0.522727,
+				"so": 0.863636,
+				"crowd": 0.863636
+			},
+			"composite": 0.835052,
+			"rank": 3,
+			"share": 0.071237,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "facade",
+			"signals": {
+				"panel": 0.636364,
+				"views": 0.727273,
+				"langs": 0.863636,
+				"so": 0.818182,
+				"crowd": 0.704545
+			},
+			"composite": 0.777972,
+			"rank": 4,
+			"share": 0.055992,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "decorator",
+			"signals": {
+				"panel": 0.818182,
+				"views": 0.772727,
+				"langs": 0.863636,
+				"so": 0.136364,
+				"crowd": 0.818182
+			},
+			"composite": 0.742483,
+			"rank": 5,
+			"share": 0.045821,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "adapter",
+			"signals": {
+				"panel": 0.772727,
+				"views": 0.681818,
+				"langs": 0.863636,
+				"so": 0.136364,
+				"crowd": 0.772727
+			},
+			"composite": 0.719231,
+			"rank": 6,
+			"share": 0.038591,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "command-pattern",
+			"signals": {
+				"panel": 0.568182,
+				"views": 0.636364,
+				"langs": 0.659091,
+				"so": 0.772727,
+				"crowd": 0.636364
+			},
+			"composite": 0.685839,
+			"rank": 7,
+			"share": 0.033209,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "builder",
+			"signals": {
+				"panel": 0.727273,
+				"views": 0.590909,
+				"langs": 0.431818,
+				"so": 0.636364,
+				"crowd": 0.704545
+			},
+			"composite": 0.660577,
+			"rank": 8,
+			"share": 0.02906,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "visitor",
+			"signals": {
+				"panel": 0.272727,
+				"views": 0.954545,
+				"langs": 0.25,
+				"so": 0.909091,
+				"crowd": 0.409091
+			},
+			"composite": 0.636976,
+			"rank": 9,
+			"share": 0.025771,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "abstract-factory",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.227273,
+				"langs": 0.659091,
+				"so": 0.681818,
+				"crowd": 0.409091
+			},
+			"composite": 0.59799,
+			"rank": 10,
+			"share": 0.023106,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "proxy",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.318182,
+				"langs": 0.363636,
+				"so": 0.5,
+				"crowd": 0.590909
+			},
+			"composite": 0.508916,
+			"rank": 11,
+			"share": 0.020906,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "state",
+			"signals": {
+				"panel": 0.454545,
+				"views": 0.545455,
+				"langs": 0.25,
+				"so": 0.590909,
+				"crowd": 0.409091
+			},
+			"composite": 0.486276,
+			"rank": 12,
+			"share": 0.019062,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "composite",
+			"signals": {
+				"panel": 0.363636,
+				"views": 0.5,
+				"langs": 0.659091,
+				"so": 0.136364,
+				"crowd": 0.409091
+			},
+			"composite": 0.479808,
+			"rank": 13,
+			"share": 0.017495,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "prototype",
+			"signals": {
+				"panel": 0.363636,
+				"views": 0,
+				"langs": 0.659091,
+				"so": 0.318182,
+				"crowd": 0.113636
+			},
+			"composite": 0.416171,
+			"rank": 14,
+			"share": 0.01615,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iterator",
+			"signals": {
+				"panel": 0.568182,
+				"views": 0.045455,
+				"langs": 0.022727,
+				"so": 0.136364,
+				"crowd": 0.545455
+			},
+			"composite": 0.390734,
+			"rank": 15,
+			"share": 0.014982,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "template-method",
+			"signals": {
+				"panel": 0.363636,
+				"views": 0.409091,
+				"langs": 0.113636,
+				"so": 0.454545,
+				"crowd": 0.409091
+			},
+			"composite": 0.380507,
+			"rank": 16,
+			"share": 0.013961,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "chain-of-responsibility",
+			"signals": {
+				"panel": 0.181818,
+				"views": 0.272727,
+				"langs": 0.25,
+				"so": 0.545455,
+				"crowd": 0.25
+			},
+			"composite": 0.367395,
+			"rank": 17,
+			"share": 0.01306,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bridge",
+			"signals": {
+				"panel": 0.181818,
+				"views": 0.181818,
+				"langs": 0.522727,
+				"so": 0.136364,
+				"crowd": 0.113636
+			},
+			"composite": 0.31285,
+			"rank": 18,
+			"share": 0.012261,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "flyweight",
+			"signals": {
+				"panel": 0.022727,
+				"views": 0.454545,
+				"langs": 0.431818,
+				"so": 0.409091,
+				"crowd": 0.113636
+			},
+			"composite": 0.308916,
+			"rank": 19,
+			"share": 0.011547,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mediator",
+			"signals": {
+				"panel": 0.181818,
+				"views": 0.363636,
+				"langs": 0.113636,
+				"so": 0.136364,
+				"crowd": 0.25
+			},
+			"composite": 0.246766,
+			"rank": 20,
+			"share": 0.010905,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "memento",
+			"signals": {
+				"panel": 0.090909,
+				"views": 0.136364,
+				"langs": 0.25,
+				"so": 0.363636,
+				"crowd": 0.113636
+			},
+			"composite": 0.238199,
+			"rank": 21,
+			"share": 0.010326,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "interpreter",
+			"signals": {
+				"panel": 0.022727,
+				"views": 0.090909,
+				"langs": 0.022727,
+				"so": 0.136364,
+				"crowd": 0
+			},
+			"composite": 0.073951,
+			"rank": 22,
+			"share": 0.009801,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

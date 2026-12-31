@@ -1,0 +1,659 @@
+{
+	"id": "android-desserts",
+	"title": "Android dessert codenames",
+	"rule": "curated",
+	"scope": "A dessert name that a release of Android has carried, as the table in the article on Android's version history gives it: the names used in public from Cupcake to Pie, and the names each release was known by inside Google, before Pie and after the public names stopped; version numbers, letters used while a release was built, names never given to a release, code names that are not desserts and other systems' release names are out.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "cupcake",
+			"label": "Cupcake",
+			"wikidata": "Q15621498",
+			"aliases": [
+				"Cupcakes"
+			],
+			"explain": {
+				"standard": "The first release officially named after a dessert; it added home-screen widgets and let phones record video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Cupcake",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Android Cupcake"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "donut",
+			"label": "Donut",
+			"wikidata": "Q20741039",
+			"aliases": [
+				"Doughnut",
+				"Donuts",
+				"Doughnuts"
+			],
+			"explain": {
+				"standard": "Made one search box look through the web, contacts and bookmarks, and let apps read text aloud"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Donut",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Android Donut"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eclair",
+			"label": "Eclair",
+			"wikidata": "Q15621504",
+			"aliases": [
+				"Eclairs",
+				"Eclare"
+			],
+			"explain": {
+				"standard": "Let one phone gather email from several accounts, company Exchange mail included; it first shipped on the Motorola Droid"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Eclair",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Android Eclair"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "froyo",
+			"label": "Froyo",
+			"wikidata": "Q22021703",
+			"aliases": [
+				"Frozen yogurt",
+				"Frozen yoghurt",
+				"Froyos"
+			],
+			"explain": {
+				"standard": "Short for frozen yogurt; it let a phone share its connection as a Wi-Fi hotspot and made apps run faster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Froyo",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Android Froyo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gingerbread",
+			"label": "Gingerbread",
+			"wikidata": "Q2846916",
+			"aliases": [
+				"Gingerbreads"
+			],
+			"explain": {
+				"standard": "Hid the first Android Easter egg, a secret joke picture with a zombie gingerbread man, and added support for reading NFC tags on posters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Gingerbread",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Android Gingerbread"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "honeycomb",
+			"label": "Honeycomb",
+			"wikidata": "Q2846918",
+			"aliases": [
+				"Honeycombs"
+			],
+			"explain": {
+				"standard": "Built for big screens, mainly tablets, and debuted on the Motorola Xoom with a new \"holographic\" look"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Honeycomb",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Android Honeycomb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ice-cream-sandwich",
+			"label": "Ice Cream Sandwich",
+			"wikidata": "Q2846919",
+			"aliases": [
+				"ICS",
+				"Ice Cream Sandwiches"
+			],
+			"explain": {
+				"standard": "Brought phones and tablets onto one design, and added Face Unlock and screenshots by holding power and volume-down"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Ice_Cream_Sandwich",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Android Ice Cream Sandwich"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jelly-bean",
+			"label": "Jelly Bean",
+			"wikidata": "Q2846924",
+			"aliases": [
+				"Jelly Beans"
+			],
+			"explain": {
+				"standard": "Made scrolling feel smoother by drawing in step with the screen's refresh, and let notifications expand with a swipe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Jelly_Bean",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Android Jelly Bean"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kitkat",
+			"label": "KitKat",
+			"wikidata": "Q2846920",
+			"aliases": [
+				"Kit Kats",
+				"Kit Kat bar"
+			],
+			"explain": {
+				"standard": "Named after the KitKat bar through a promotional deal with Nestlé, kept from other Google staff and developers until the 2013 announcement"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_KitKat",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Android KitKat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lollipop",
+			"label": "Lollipop",
+			"wikidata": "Q17305518",
+			"aliases": [
+				"Lollipops"
+			],
+			"explain": {
+				"standard": "Brought the paper-like \"material design\" look and a new app engine that made apps run faster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Lollipop",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Android Lollipop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marshmallow",
+			"label": "Marshmallow",
+			"wikidata": "Q19862344",
+			"aliases": [
+				"Marshmallows"
+			],
+			"explain": {
+				"standard": "Started asking for each permission, such as camera or microphone, only when an app first needs it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Marshmallow",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Android Marshmallow"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nougat",
+			"label": "Nougat",
+			"wikidata": "Q22274379",
+			"aliases": [
+				"Nuget",
+				"Nougats"
+			],
+			"explain": {
+				"standard": "Showed two apps side by side in split-screen view and installed system updates quietly in the background"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Nougat",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Android Nougat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oreo",
+			"label": "Oreo",
+			"wikidata": "Q29000531",
+			"aliases": [
+				"Oreos",
+				"Oreo cookie",
+				"Oreo cookies",
+				"Orio",
+				"Orea",
+				"Ore0",
+				"Oreu",
+				"Oero"
+			],
+			"explain": {
+				"standard": "Named after the Oreo cookie; its statue was unveiled across from Chelsea Market, the New York building where Oreos were first made"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Oreo",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Android Oreo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pie",
+			"label": "Pie",
+			"wikidata": "Q50364330",
+			"aliases": [
+				"Pies"
+			],
+			"explain": {
+				"standard": "The last release with a public dessert name; it added optional swipe navigation and a dashboard of time spent in apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Pie",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Android Pie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quince-tart",
+			"label": "Quince Tart",
+			"wikidata": "Q62059755",
+			"aliases": [
+				"QT",
+				"Quince Tarts"
+			],
+			"explain": {
+				"standard": "Inside name of the release that went public with no dessert name, after Google said such names meant little to users abroad"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_10",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Android 10"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "red-velvet-cake",
+			"label": "Red Velvet Cake",
+			"wikidata": "Q85684089",
+			"aliases": [
+				"Red Velvet",
+				"Red Velvet Cakes"
+			],
+			"explain": {
+				"standard": "Google's private name for the update that added chat bubbles, a built-in screen recorder and one-time permissions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_11",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Android 11"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snow-cone",
+			"label": "Snow Cone",
+			"wikidata": "Q105607376",
+			"aliases": [
+				"Snow Cones"
+			],
+			"explain": {
+				"standard": "Google's team knew the \"Material You\" release, whose look can borrow colors from your wallpaper, by this name before launch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_12",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Android 12"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiramisu",
+			"label": "Tiramisu",
+			"wikidata": "Q110890424",
+			"aliases": [
+				"Tiramisus"
+			],
+			"explain": {
+				"standard": "Google's inside name for the release that made apps ask before sending notifications; phones shipped it as plain Android 13"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_13",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Android 13"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "upside-down-cake",
+			"label": "Upside Down Cake",
+			"wikidata": "Q113588976",
+			"aliases": [
+				"Upside Down",
+				"Upside Down Cakes"
+			],
+			"explain": {
+				"standard": "Google privately used this name for the release with Ultra HDR photos and a mode that turns a plugged-in phone into a webcam"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_14",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Android 14"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vanilla-ice-cream",
+			"label": "Vanilla Ice Cream",
+			"wikidata": "Q121363144",
+			"aliases": [
+				"Vanilla Ice Creams"
+			],
+			"explain": {
+				"standard": "Private name of the release that brought lock-screen widgets back to tablets, after Android 5.0 had removed them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_15",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Android 15"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "baklava",
+			"label": "Baklava",
+			"wikidata": "Q131290335",
+			"aliases": [
+				"Baklavas"
+			],
+			"explain": {
+				"standard": "Inside name for Android 16; earlier inside names went in alphabetical order, then Google changed the starting letter to B in 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_16",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "Android 16"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cinnamon-bun",
+			"label": "Cinnamon Bun",
+			"wikidata": "Q137793878",
+			"aliases": [
+				"Cinnamon Buns"
+			],
+			"explain": {
+				"standard": "The name after Baklava, for the 2026 release that adds App Lock, which protects single apps behind a password"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_17",
+			"facts": {
+				"year": 2026
+			},
+			"lookup": {
+				"wiki": "Android 17"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "petit-four",
+			"label": "Petit Four",
+			"wikidata": "Q23310067",
+			"aliases": [
+				"Petits fours",
+				"Petit fours"
+			],
+			"explain": {
+				"standard": "Google's name for the first update to the original Android, which put reviews of local businesses in Maps; never used officially"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_version_history#Android_1.1",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "key-lime-pie",
+			"label": "Key Lime Pie",
+			"wikidata": null,
+			"aliases": [
+				"Key Lime",
+				"KLP",
+				"Key Lime Pies"
+			],
+			"explain": {
+				"standard": "KitKat's inside name until a Google partnerships team dropped it, arguing that few people know what key lime pie tastes like"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_KitKat#History",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lemon-meringue-pie",
+			"label": "Lemon Meringue Pie",
+			"wikidata": null,
+			"aliases": [
+				"Lemon Meringue",
+				"Lemon Meringue Pies"
+			],
+			"explain": {
+				"standard": "Lollipop's inside name; the world first met that release in 2014 as just \"L\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Lollipop#Development",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macadamia-nut-cookie",
+			"label": "Macadamia Nut Cookie",
+			"wikidata": null,
+			"aliases": [
+				"Macadamia",
+				"Macadamia Nut Cookies"
+			],
+			"explain": {
+				"standard": "Marshmallow's inside name; the release was first shown in 2015 as just \"M\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Marshmallow#History",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "new-york-cheesecake",
+			"label": "New York Cheesecake",
+			"wikidata": null,
+			"aliases": [
+				"Cheesecake",
+				"New York Cheesecakes"
+			],
+			"explain": {
+				"standard": "Nougat's inside name; its beta program sent test versions straight to testers' phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Nougat#History",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oatmeal-cookie",
+			"label": "Oatmeal Cookie",
+			"wikidata": null,
+			"aliases": [
+				"Oatmeal",
+				"Oatmeal Cookies"
+			],
+			"explain": {
+				"standard": "Oreo's inside name; its first test version reached developers in March 2017 as just \"O\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Oreo#History",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pistachio-ice-cream",
+			"label": "Pistachio Ice Cream",
+			"wikidata": null,
+			"aliases": [
+				"Pistachio",
+				"Pistachio Ice Creams"
+			],
+			"explain": {
+				"standard": "Pie's inside name; developers tested the release from March 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Android_Pie#History",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

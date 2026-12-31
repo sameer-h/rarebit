@@ -1,0 +1,1078 @@
+{
+	"prompt": "s-tech-food",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "apple",
+			"signals": {
+				"panel": 0.971014,
+				"views": 0.985507,
+				"langs": 1,
+				"crowd": 0.992754
+			},
+			"composite": 0.989414,
+			"rank": 0,
+			"share": 0.283906,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "java",
+			"signals": {
+				"panel": 1,
+				"views": 0.956522,
+				"langs": 0.985507,
+				"crowd": 0.942029
+			},
+			"composite": 0.981033,
+			"rank": 1,
+			"share": 0.138863,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "raspberry-pi-computer",
+			"signals": {
+				"panel": 0.985507,
+				"views": 0.942029,
+				"langs": 0.956522,
+				"crowd": 0.992754
+			},
+			"composite": 0.978859,
+			"rank": 2,
+			"share": 0.086698,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cookie",
+			"signals": {
+				"panel": 0.956522,
+				"views": 1,
+				"langs": 0.942029,
+				"crowd": 0.956522
+			},
+			"composite": 0.974417,
+			"rank": 3,
+			"share": 0.060982,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blackberry",
+			"signals": {
+				"panel": 0.942029,
+				"views": 0.971014,
+				"langs": 0.927536,
+				"crowd": 0.971014
+			},
+			"composite": 0.958664,
+			"rank": 4,
+			"share": 0.046046,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "oreo",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.695652,
+				"langs": 0.833333,
+				"crowd": 0.927536
+			},
+			"composite": 0.877253,
+			"rank": 5,
+			"share": 0.036444,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "linux-mint",
+			"signals": {
+				"panel": 0.746377,
+				"views": 0.898551,
+				"langs": 0.971014,
+				"crowd": 0.637681
+			},
+			"composite": 0.844423,
+			"rank": 6,
+			"share": 0.029827,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "marshmallow",
+			"signals": {
+				"panel": 0.869565,
+				"views": 0.710145,
+				"langs": 0.833333,
+				"crowd": 0.84058
+			},
+			"composite": 0.835602,
+			"rank": 7,
+			"share": 0.025033,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "kitkat",
+			"signals": {
+				"panel": 0.898551,
+				"views": 0.637681,
+				"langs": 0.702899,
+				"crowd": 0.884058
+			},
+			"composite": 0.832388,
+			"rank": 8,
+			"share": 0.021423,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "lollipop",
+			"signals": {
+				"panel": 0.855072,
+				"views": 0.73913,
+				"langs": 0.804348,
+				"crowd": 0.76087
+			},
+			"composite": 0.814052,
+			"rank": 9,
+			"share": 0.018622,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "spam",
+			"signals": {
+				"panel": 0.927536,
+				"views": 0.623188,
+				"langs": 0.355072,
+				"crowd": 0.84058
+			},
+			"composite": 0.795652,
+			"rank": 10,
+			"share": 0.016396,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nougat",
+			"signals": {
+				"panel": 0.746377,
+				"views": 0.681159,
+				"langs": 0.855072,
+				"crowd": 0.76087
+			},
+			"composite": 0.78494,
+			"rank": 11,
+			"share": 0.014589,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wine-compatibility-layer",
+			"signals": {
+				"panel": 0.615942,
+				"views": 0.855072,
+				"langs": 0.898551,
+				"crowd": 0.637681
+			},
+			"composite": 0.775488,
+			"rank": 12,
+			"share": 0.013099,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pie",
+			"signals": {
+				"panel": 0.637681,
+				"views": 0.594203,
+				"langs": 0.731884,
+				"crowd": 0.913043
+			},
+			"composite": 0.775425,
+			"rank": 13,
+			"share": 0.011852,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "easter-egg",
+			"signals": {
+				"panel": 0.884058,
+				"views": 0.869565,
+				"langs": 0.876812,
+				"crowd": 0.23913
+			},
+			"composite": 0.763201,
+			"rank": 14,
+			"share": 0.010795,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cupcake",
+			"signals": {
+				"panel": 0.789855,
+				"views": 0.405797,
+				"langs": 0.586957,
+				"crowd": 0.884058
+			},
+			"composite": 0.752174,
+			"rank": 15,
+			"share": 0.009891,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ice-cream-sandwich",
+			"signals": {
+				"panel": 0.811594,
+				"views": 0.550725,
+				"langs": 0.652174,
+				"crowd": 0.76087
+			},
+			"composite": 0.743226,
+			"rank": 16,
+			"share": 0.009109,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hash-function",
+			"signals": {
+				"panel": 0.673913,
+				"views": 0.884058,
+				"langs": 0.913043,
+				"crowd": 0.23913
+			},
+			"composite": 0.727347,
+			"rank": 17,
+			"share": 0.008427,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "pie-chart",
+			"signals": {
+				"panel": 0.826087,
+				"views": 0.57971,
+				"langs": 0.876812,
+				"crowd": 0.23913
+			},
+			"composite": 0.702804,
+			"rank": 18,
+			"share": 0.007828,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gingerbread",
+			"signals": {
+				"panel": 0.746377,
+				"views": 0.521739,
+				"langs": 0.565217,
+				"crowd": 0.76087
+			},
+			"composite": 0.697133,
+			"rank": 19,
+			"share": 0.007299,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "donut",
+			"signals": {
+				"panel": 0.710145,
+				"views": 0.391304,
+				"langs": 0.434783,
+				"crowd": 0.84058
+			},
+			"composite": 0.691052,
+			"rank": 20,
+			"share": 0.006828,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "homebrew",
+			"signals": {
+				"panel": 0.789855,
+				"views": 0.536232,
+				"langs": 0.311594,
+				"crowd": 0.76087
+			},
+			"composite": 0.687744,
+			"rank": 21,
+			"share": 0.006407,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jelly-bean",
+			"signals": {
+				"panel": 0.746377,
+				"views": 0.565217,
+				"langs": 0.652174,
+				"crowd": 0.637681
+			},
+			"composite": 0.687492,
+			"rank": 22,
+			"share": 0.006028,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "spaghetti-code",
+			"signals": {
+				"panel": 0.84058,
+				"views": 0.507246,
+				"langs": 0.652174,
+				"crowd": 0.23913
+			},
+			"composite": 0.657089,
+			"rank": 23,
+			"share": 0.005687,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "froyo",
+			"signals": {
+				"panel": 0.673913,
+				"views": 0.463768,
+				"langs": 0.434783,
+				"crowd": 0.76087
+			},
+			"composite": 0.654789,
+			"rank": 24,
+			"share": 0.005377,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cinnamon",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.797101,
+				"langs": 0.804348,
+				"crowd": 0.637681
+			},
+			"composite": 0.628135,
+			"rank": 25,
+			"share": 0.005095,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "orange-pi",
+			"signals": {
+				"panel": 0.434783,
+				"views": 0.347826,
+				"langs": 0.231884,
+				"crowd": 0.884058
+			},
+			"composite": 0.613674,
+			"rank": 26,
+			"share": 0.004838,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port",
+			"signals": {
+				"panel": 0.572464,
+				"views": 0.652174,
+				"langs": 0.768116,
+				"crowd": 0.23913
+			},
+			"composite": 0.606238,
+			"rank": 27,
+			"share": 0.004602,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cinnamon-bun",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.927536,
+				"langs": 0.434783,
+				"crowd": 0.23913
+			},
+			"composite": 0.597164,
+			"rank": 28,
+			"share": 0.004385,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "honeypot",
+			"signals": {
+				"panel": 0.673913,
+				"views": 0.666667,
+				"langs": 0.652174,
+				"crowd": 0.23913
+			},
+			"composite": 0.590769,
+			"rank": 29,
+			"share": 0.004185,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "honeycomb",
+			"signals": {
+				"panel": 0.572464,
+				"views": 0.478261,
+				"langs": 0.536232,
+				"crowd": 0.637681
+			},
+			"composite": 0.585192,
+			"rank": 30,
+			"share": 0.004,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eclair",
+			"signals": {
+				"panel": 0.615942,
+				"views": 0.434783,
+				"langs": 0.5,
+				"crowd": 0.637681
+			},
+			"composite": 0.584751,
+			"rank": 31,
+			"share": 0.003829,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vanilla-ice-cream",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.84058,
+				"langs": 0.586957,
+				"crowd": 0.23913
+			},
+			"composite": 0.576371,
+			"rank": 32,
+			"share": 0.00367,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "snow-cone",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.768116,
+				"langs": 0.782609,
+				"crowd": 0.23913
+			},
+			"composite": 0.571771,
+			"rank": 33,
+			"share": 0.003522,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "banana-pi",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.289855,
+				"langs": 0.311594,
+				"crowd": 0.76087
+			},
+			"composite": 0.570983,
+			"rank": 34,
+			"share": 0.003384,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "baklava",
+			"signals": {
+				"panel": 0.115942,
+				"views": 0.913043,
+				"langs": 0.608696,
+				"crowd": 0.23913
+			},
+			"composite": 0.558853,
+			"rank": 35,
+			"share": 0.003255,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "upside-down-cake",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.826087,
+				"langs": 0.731884,
+				"crowd": 0.23913
+			},
+			"composite": 0.557467,
+			"rank": 36,
+			"share": 0.003134,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "tiramisu",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.811594,
+				"langs": 0.753623,
+				"crowd": 0.23913
+			},
+			"composite": 0.55356,
+			"rank": 37,
+			"share": 0.00302,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "breadcrumb",
+			"signals": {
+				"panel": 0.673913,
+				"views": 0.449275,
+				"langs": 0.536232,
+				"crowd": 0.23913
+			},
+			"composite": 0.543573,
+			"rank": 38,
+			"share": 0.002914,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "red-velvet-cake",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.724638,
+				"langs": 0.702899,
+				"crowd": 0.23913
+			},
+			"composite": 0.538059,
+			"rank": 39,
+			"share": 0.002814,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "salt",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.753623,
+				"langs": 0.471014,
+				"crowd": 0.23913
+			},
+			"composite": 0.522936,
+			"rank": 40,
+			"share": 0.002719,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "onion-routing",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.608696,
+				"langs": 0.536232,
+				"crowd": 0.23913
+			},
+			"composite": 0.505923,
+			"rank": 41,
+			"share": 0.00263,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mocha-framework",
+			"signals": {
+				"panel": 0.434783,
+				"views": 0.072464,
+				"langs": 0.152174,
+				"crowd": 0.76087
+			},
+			"composite": 0.502615,
+			"rank": 42,
+			"share": 0.002546,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "quince-tart",
+			"signals": {
+				"panel": 0,
+				"views": 0.782609,
+				"langs": 0.652174,
+				"crowd": 0.23913
+			},
+			"composite": 0.476938,
+			"rank": 43,
+			"share": 0.002466,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "pizza-box",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.15942,
+				"langs": 0.210145,
+				"crowd": 0.637681
+			},
+			"composite": 0.438752,
+			"rank": 44,
+			"share": 0.00239,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "toast",
+			"signals": {
+				"panel": 0.572464,
+				"views": 0.086957,
+				"langs": 0.094203,
+				"crowd": 0.528986
+			},
+			"composite": 0.43242,
+			"rank": 45,
+			"share": 0.002319,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "coffeescript",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.333333,
+				"langs": 0.5,
+				"crowd": 0.23913
+			},
+			"composite": 0.427001,
+			"rank": 46,
+			"share": 0.002251,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mango",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.043478,
+				"langs": 0.057971,
+				"crowd": 0.637681
+			},
+			"composite": 0.402583,
+			"rank": 47,
+			"share": 0.002186,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tea",
+			"signals": {
+				"panel": 0.115942,
+				"views": 0.202899,
+				"langs": 0.275362,
+				"crowd": 0.637681
+			},
+			"composite": 0.400378,
+			"rank": 48,
+			"share": 0.002124,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pepper-robot",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.304348,
+				"langs": 0.275362,
+				"crowd": 0.23913
+			},
+			"composite": 0.395243,
+			"rank": 49,
+			"share": 0.002066,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cocoa",
+			"signals": {
+				"panel": 0.434783,
+				"views": 0.42029,
+				"langs": 0.398551,
+				"crowd": 0.23913
+			},
+			"composite": 0.392439,
+			"rank": 50,
+			"share": 0.00201,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pickle",
+			"signals": {
+				"panel": 0.536232,
+				"views": 0.014493,
+				"langs": 0.007246,
+				"crowd": 0.528986
+			},
+			"composite": 0.391115,
+			"rank": 51,
+			"share": 0.001956,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "sagemath",
+			"signals": {
+				"panel": 0.050725,
+				"views": 0.376812,
+				"langs": 0.471014,
+				"crowd": 0.528986
+			},
+			"composite": 0.382325,
+			"rank": 52,
+			"share": 0.001905,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pear",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.101449,
+				"langs": 0.398551,
+				"crowd": 0.528986
+			},
+			"composite": 0.370416,
+			"rank": 53,
+			"share": 0.001857,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cucumber",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.492754,
+				"langs": 0.152174,
+				"crowd": 0.23913
+			},
+			"composite": 0.366163,
+			"rank": 54,
+			"share": 0.00181,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "peppermint-os",
+			"signals": {
+				"panel": 0.434783,
+				"views": 0.275362,
+				"langs": 0.333333,
+				"crowd": 0.23913
+			},
+			"composite": 0.362445,
+			"rank": 55,
+			"share": 0.001765,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "beautiful-soup",
+			"signals": {
+				"panel": 0.434783,
+				"views": 0.318841,
+				"langs": 0.246377,
+				"crowd": 0.23913
+			},
+			"composite": 0.358475,
+			"rank": 56,
+			"share": 0.001723,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "kebab-case",
+			"signals": {
+				"panel": 0.572464,
+				"views": 0.014493,
+				"langs": 0.007246,
+				"crowd": 0.23913
+			},
+			"composite": 0.357876,
+			"rank": 57,
+			"share": 0.001681,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cheese",
+			"signals": {
+				"panel": 0.115942,
+				"views": 0.173913,
+				"langs": 0.376812,
+				"crowd": 0.528986
+			},
+			"composite": 0.35586,
+			"rank": 58,
+			"share": 0.001642,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pepper-cryptography",
+			"signals": {
+				"panel": 0.050725,
+				"views": 0.362319,
+				"langs": 0.094203,
+				"crowd": 0.528986
+			},
+			"composite": 0.334247,
+			"rank": 59,
+			"share": 0.001604,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "clementine",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.231884,
+				"langs": 0.355072,
+				"crowd": 0.23913
+			},
+			"composite": 0.279868,
+			"rank": 60,
+			"share": 0.001568,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sugar",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.188406,
+				"langs": 0.275362,
+				"crowd": 0.23913
+			},
+			"composite": 0.239635,
+			"rank": 61,
+			"share": 0.001533,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "potato",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.014493,
+				"langs": 0.036232,
+				"crowd": 0.23913
+			},
+			"composite": 0.231443,
+			"rank": 62,
+			"share": 0.001499,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "celery",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.246377,
+				"langs": 0.152174,
+				"crowd": 0.23913
+			},
+			"composite": 0.224764,
+			"rank": 63,
+			"share": 0.001467,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tomato",
+			"signals": {
+				"panel": 0.115942,
+				"views": 0.26087,
+				"langs": 0.210145,
+				"crowd": 0.23913
+			},
+			"composite": 0.215438,
+			"rank": 64,
+			"share": 0.001435,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "bento",
+			"signals": {
+				"panel": 0.210145,
+				"views": 0.115942,
+				"langs": 0.094203,
+				"crowd": 0.23913
+			},
+			"composite": 0.195684,
+			"rank": 65,
+			"share": 0.001405,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "apricot",
+			"signals": {
+				"panel": 0.115942,
+				"views": 0.217391,
+				"langs": 0.152174,
+				"crowd": 0.23913
+			},
+			"composite": 0.195243,
+			"rank": 66,
+			"share": 0.001376,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "marmalade",
+			"signals": {
+				"panel": 0.014493,
+				"views": 0.130435,
+				"langs": 0.188406,
+				"crowd": 0.23913
+			},
+			"composite": 0.16172,
+			"rank": 67,
+			"share": 0.001348,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "strawberry-perl",
+			"signals": {
+				"panel": 0.050725,
+				"views": 0.144928,
+				"langs": 0.036232,
+				"crowd": 0.23913
+			},
+			"composite": 0.154222,
+			"rank": 68,
+			"share": 0.001321,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cobbler",
+			"signals": {
+				"panel": 0.050725,
+				"views": 0.057971,
+				"langs": 0.094203,
+				"crowd": 0.23913
+			},
+			"composite": 0.148047,
+			"rank": 69,
+			"share": 0.001295,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

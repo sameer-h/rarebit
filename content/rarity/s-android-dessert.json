@@ -1,0 +1,354 @@
+{
+	"prompt": "s-android-dessert",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "kitkat",
+			"signals": {
+				"panel": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.313232,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "oreo",
+			"signals": {
+				"panel": 0.964286
+			},
+			"composite": 0.964286,
+			"rank": 1,
+			"share": 0.153207,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "lollipop",
+			"signals": {
+				"panel": 0.928571
+			},
+			"composite": 0.928571,
+			"rank": 2,
+			"share": 0.095653,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "marshmallow",
+			"signals": {
+				"panel": 0.892857
+			},
+			"composite": 0.892857,
+			"rank": 3,
+			"share": 0.067282,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jelly-bean",
+			"signals": {
+				"panel": 0.857143
+			},
+			"composite": 0.857143,
+			"rank": 4,
+			"share": 0.050803,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ice-cream-sandwich",
+			"signals": {
+				"panel": 0.821429
+			},
+			"composite": 0.821429,
+			"rank": 5,
+			"share": 0.040208,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gingerbread",
+			"signals": {
+				"panel": 0.785714
+			},
+			"composite": 0.785714,
+			"rank": 6,
+			"share": 0.032909,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cupcake",
+			"signals": {
+				"panel": 0.75
+			},
+			"composite": 0.75,
+			"rank": 7,
+			"share": 0.027619,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "donut",
+			"signals": {
+				"panel": 0.714286
+			},
+			"composite": 0.714286,
+			"rank": 8,
+			"share": 0.023636,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pie",
+			"signals": {
+				"panel": 0.678571
+			},
+			"composite": 0.678571,
+			"rank": 9,
+			"share": 0.020546,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nougat",
+			"signals": {
+				"panel": 0.642857
+			},
+			"composite": 0.642857,
+			"rank": 10,
+			"share": 0.018089,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "froyo",
+			"signals": {
+				"panel": 0.607143
+			},
+			"composite": 0.607143,
+			"rank": 11,
+			"share": 0.016096,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eclair",
+			"signals": {
+				"panel": 0.571429
+			},
+			"composite": 0.571429,
+			"rank": 12,
+			"share": 0.014452,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "honeycomb",
+			"signals": {
+				"panel": 0.535714
+			},
+			"composite": 0.535714,
+			"rank": 13,
+			"share": 0.013076,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "key-lime-pie",
+			"signals": {
+				"panel": 0.5
+			},
+			"composite": 0.5,
+			"rank": 14,
+			"share": 0.01191,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tiramisu",
+			"signals": {
+				"panel": 0.446429
+			},
+			"composite": 0.446429,
+			"rank": 15,
+			"share": 0.010912,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "upside-down-cake",
+			"signals": {
+				"panel": 0.446429
+			},
+			"composite": 0.446429,
+			"rank": 16,
+			"share": 0.010049,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "petit-four",
+			"signals": {
+				"panel": 0.339286
+			},
+			"composite": 0.339286,
+			"rank": 17,
+			"share": 0.009297,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "red-velvet-cake",
+			"signals": {
+				"panel": 0.339286
+			},
+			"composite": 0.339286,
+			"rank": 18,
+			"share": 0.008637,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "snow-cone",
+			"signals": {
+				"panel": 0.339286
+			},
+			"composite": 0.339286,
+			"rank": 19,
+			"share": 0.008053,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vanilla-ice-cream",
+			"signals": {
+				"panel": 0.339286
+			},
+			"composite": 0.339286,
+			"rank": 20,
+			"share": 0.007533,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "baklava",
+			"signals": {
+				"panel": 0.232143
+			},
+			"composite": 0.232143,
+			"rank": 21,
+			"share": 0.007069,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "quince-tart",
+			"signals": {
+				"panel": 0.232143
+			},
+			"composite": 0.232143,
+			"rank": 22,
+			"share": 0.006651,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cinnamon-bun",
+			"signals": {
+				"panel": 0.178571
+			},
+			"composite": 0.178571,
+			"rank": 23,
+			"share": 0.006274,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lemon-meringue-pie",
+			"signals": {
+				"panel": 0.125
+			},
+			"composite": 0.125,
+			"rank": 24,
+			"share": 0.005933,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "new-york-cheesecake",
+			"signals": {
+				"panel": 0.125
+			},
+			"composite": 0.125,
+			"rank": 25,
+			"share": 0.005621,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "macadamia-nut-cookie",
+			"signals": {
+				"panel": 0.035714
+			},
+			"composite": 0.035714,
+			"rank": 26,
+			"share": 0.005337,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "oatmeal-cookie",
+			"signals": {
+				"panel": 0.035714
+			},
+			"composite": 0.035714,
+			"rank": 27,
+			"share": 0.005077,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pistachio-ice-cream",
+			"signals": {
+				"panel": 0.035714
+			},
+			"composite": 0.035714,
+			"rank": 28,
+			"share": 0.004838,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

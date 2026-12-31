@@ -1,0 +1,142 @@
+{
+	"set": "top-supercomputers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"cm-5": {
+			"langs": 9,
+			"views": 26940,
+			"so": null,
+			"links": null
+		},
+		"numerical-wind-tunnel": {
+			"langs": 5,
+			"views": 2016,
+			"so": null,
+			"links": null
+		},
+		"paragon-xp-s-140": {
+			"langs": 7,
+			"views": 3774,
+			"so": null,
+			"links": null
+		},
+		"hitachi-sr2201": {
+			"langs": 3,
+			"views": 1698,
+			"so": null,
+			"links": null
+		},
+		"cp-pacs": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"asci-red": {
+			"langs": 12,
+			"views": 8472,
+			"so": null,
+			"links": null
+		},
+		"asci-white": {
+			"langs": 7,
+			"views": 4326,
+			"so": null,
+			"links": null
+		},
+		"earth-simulator": {
+			"langs": 17,
+			"views": 10446,
+			"so": null,
+			"links": null
+		},
+		"blue-gene-l": {
+			"langs": 29,
+			"views": 13650,
+			"so": null,
+			"links": null
+		},
+		"jaguar-supercomputer": {
+			"langs": 16,
+			"views": 3282,
+			"so": null,
+			"links": null
+		},
+		"tianhe-1a": {
+			"langs": 28,
+			"views": 4134,
+			"so": null,
+			"links": null
+		},
+		"k-computer": {
+			"langs": 20,
+			"views": 8172,
+			"so": null,
+			"links": null
+		},
+		"sequoia": {
+			"langs": 17,
+			"views": 2688,
+			"so": null,
+			"links": null
+		},
+		"titan": {
+			"langs": 24,
+			"views": 6702,
+			"so": null,
+			"links": null
+		},
+		"tianhe-2": {
+			"langs": 26,
+			"views": 10950,
+			"so": null,
+			"links": null
+		},
+		"sunway-taihulight": {
+			"langs": 26,
+			"views": 10320,
+			"so": null,
+			"links": null
+		},
+		"summit": {
+			"langs": 24,
+			"views": 20388,
+			"so": null,
+			"links": null
+		},
+		"fugaku": {
+			"langs": 21,
+			"views": 37470,
+			"so": null,
+			"links": null
+		},
+		"frontier": {
+			"langs": 18,
+			"views": 63024,
+			"so": null,
+			"links": null
+		},
+		"el-capitan": {
+			"langs": 11,
+			"views": 149586,
+			"so": null,
+			"links": null
+		},
+		"lineshine": {
+			"langs": 5,
+			"views": 34908,
+			"so": null,
+			"links": null
+		},
+		"roadrunner": {
+			"langs": 26,
+			"views": 7656,
+			"so": null,
+			"links": null
+		}
+	}
+}

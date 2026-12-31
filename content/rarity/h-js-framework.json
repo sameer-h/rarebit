@@ -1,0 +1,876 @@
+{
+	"prompt": "h-js-framework",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "react",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 0.981132,
+				"so": 0.981132,
+				"crowd": 1
+			},
+			"composite": 0.99492,
+			"rank": 0,
+			"share": 0.226527,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "jquery",
+			"signals": {
+				"panel": 0.981132,
+				"views": 0.90566,
+				"langs": 1,
+				"so": 1,
+				"crowd": 0.924528
+			},
+			"composite": 0.976633,
+			"rank": 1,
+			"share": 0.122716,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "vue",
+			"signals": {
+				"panel": 0.962264,
+				"views": 0.924528,
+				"langs": 0.943396,
+				"so": 0.924528,
+				"crowd": 0.981132
+			},
+			"composite": 0.960305,
+			"rank": 2,
+			"share": 0.08195,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "angular",
+			"signals": {
+				"panel": 0.943396,
+				"views": 0.962264,
+				"langs": 0.858491,
+				"so": 0.962264,
+				"crowd": 0.962264
+			},
+			"composite": 0.944739,
+			"rank": 3,
+			"share": 0.060614,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "nextjs",
+			"signals": {
+				"panel": 0.90566,
+				"views": 0.981132,
+				"langs": 0.858491,
+				"so": 0.867925,
+				"crowd": 0.90566
+			},
+			"composite": 0.922968,
+			"rank": 4,
+			"share": 0.047642,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "angularjs",
+			"signals": {
+				"panel": 0.867925,
+				"views": 0.867925,
+				"langs": 0.924528,
+				"so": 0.943396,
+				"crowd": 0.801887
+			},
+			"composite": 0.897678,
+			"rank": 5,
+			"share": 0.038988,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bootstrap",
+			"signals": {
+				"panel": 0.924528,
+				"views": 0.943396,
+				"langs": 0.962264,
+				"so": 0.90566,
+				"crowd": 0.622642
+			},
+			"composite": 0.891147,
+			"rank": 6,
+			"share": 0.032836,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "express",
+			"signals": {
+				"panel": 0.849057,
+				"views": 0.830189,
+				"langs": 0.886792,
+				"so": 0.886792,
+				"crowd": 0.877358
+			},
+			"composite": 0.873585,
+			"rank": 7,
+			"share": 0.028257,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "svelte",
+			"signals": {
+				"panel": 0.886792,
+				"views": 0.886792,
+				"langs": 0.811321,
+				"so": 0.622642,
+				"crowd": 0.943396
+			},
+			"composite": 0.867199,
+			"rank": 8,
+			"share": 0.024726,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ember",
+			"signals": {
+				"panel": 0.811321,
+				"views": 0.773585,
+				"langs": 0.716981,
+				"so": 0.792453,
+				"crowd": 0.877358
+			},
+			"composite": 0.823512,
+			"rank": 9,
+			"share": 0.021928,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "backbone",
+			"signals": {
+				"panel": 0.830189,
+				"views": 0.735849,
+				"langs": 0.830189,
+				"so": 0.735849,
+				"crowd": 0.839623
+			},
+			"composite": 0.814224,
+			"rank": 10,
+			"share": 0.01966,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "meteor",
+			"signals": {
+				"panel": 0.745283,
+				"views": 0.660377,
+				"langs": 0.669811,
+				"so": 0.830189,
+				"crowd": 0.622642
+			},
+			"composite": 0.745356,
+			"rank": 11,
+			"share": 0.017788,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nuxt",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.792453,
+				"langs": 0.716981,
+				"so": 0.679245,
+				"crowd": 0.745283
+			},
+			"composite": 0.730987,
+			"rank": 12,
+			"share": 0.016219,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jquery-ui",
+			"signals": {
+				"panel": 0.783019,
+				"views": 0.622642,
+				"langs": 0.716981,
+				"so": 0.849057,
+				"crowd": 0.216981
+			},
+			"composite": 0.69844,
+			"rank": 13,
+			"share": 0.014886,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gwt",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.811321,
+				"langs": 0.90566,
+				"so": 0.754717,
+				"crowd": 0.216981
+			},
+			"composite": 0.690022,
+			"rank": 14,
+			"share": 0.013741,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "htmx",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.849057,
+				"langs": 0.415094,
+				"so": 0.415094,
+				"crowd": 0.745283
+			},
+			"composite": 0.676343,
+			"rank": 15,
+			"share": 0.012748,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "extjs",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.754717,
+				"langs": 0.764151,
+				"so": 0.811321,
+				"crowd": 0.216981
+			},
+			"composite": 0.672388,
+			"rank": 16,
+			"share": 0.011879,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dojo",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.509434,
+				"langs": 0.764151,
+				"so": 0.660377,
+				"crowd": 0.490566
+			},
+			"composite": 0.6623,
+			"rank": 17,
+			"share": 0.011113,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "react-router",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.716981,
+				"langs": 0.273585,
+				"so": 0.716981,
+				"crowd": 0.745283
+			},
+			"composite": 0.656132,
+			"rank": 18,
+			"share": 0.010432,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "knockout",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.584906,
+				"langs": 0.537736,
+				"so": 0.698113,
+				"crowd": 0.622642
+			},
+			"composite": 0.644521,
+			"rank": 19,
+			"share": 0.009825,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "prototype-js",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.490566,
+				"langs": 0.792453,
+				"so": 0.528302,
+				"crowd": 0.490566
+			},
+			"composite": 0.628628,
+			"rank": 20,
+			"share": 0.009279,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "polymer",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.528302,
+				"langs": 0.537736,
+				"so": 0.641509,
+				"crowd": 0.622642
+			},
+			"composite": 0.615348,
+			"rank": 21,
+			"share": 0.008786,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jquery-mobile",
+			"signals": {
+				"panel": 0.54717,
+				"views": 0.415094,
+				"langs": 0.669811,
+				"so": 0.773585,
+				"crowd": 0.216981
+			},
+			"composite": 0.598077,
+			"rank": 22,
+			"share": 0.00834,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gatsby",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.603774,
+				"langs": 0.386792,
+				"so": 0.603774,
+				"crowd": 0.622642
+			},
+			"composite": 0.596045,
+			"rank": 23,
+			"share": 0.007933,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "solid",
+			"signals": {
+				"panel": 0.641509,
+				"views": 0.084906,
+				"langs": 0.273585,
+				"so": 0.301887,
+				"crowd": 0.839623
+			},
+			"composite": 0.592743,
+			"rank": 24,
+			"share": 0.007561,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "preact",
+			"signals": {
+				"panel": 0.745283,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.396226,
+				"crowd": 0.801887
+			},
+			"composite": 0.582184,
+			"rank": 25,
+			"share": 0.00722,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mootools",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.641509,
+				"langs": 0.641509,
+				"so": 0.509434,
+				"crowd": 0.490566
+			},
+			"composite": 0.572678,
+			"rank": 26,
+			"share": 0.006906,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "astro",
+			"signals": {
+				"panel": 0.783019,
+				"views": 0.084906,
+				"langs": 0.339623,
+				"so": 0.04717,
+				"crowd": 0.745283
+			},
+			"composite": 0.561792,
+			"rank": 27,
+			"share": 0.006616,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "yui",
+			"signals": {
+				"panel": 0.443396,
+				"views": 0.698113,
+				"langs": 0.622642,
+				"so": 0.490566,
+				"crowd": 0.216981
+			},
+			"composite": 0.534289,
+			"rank": 28,
+			"share": 0.006348,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "aurelia",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.54717,
+				"crowd": 0.622642
+			},
+			"composite": 0.441546,
+			"rank": 29,
+			"share": 0.006099,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "foundation",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.54717,
+				"langs": 0.084906,
+				"so": 0.584906,
+				"crowd": 0.216981
+			},
+			"composite": 0.439115,
+			"rank": 30,
+			"share": 0.005868,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lit",
+			"signals": {
+				"panel": 0.443396,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.339623,
+				"crowd": 0.622642
+			},
+			"composite": 0.434942,
+			"rank": 31,
+			"share": 0.005652,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "scriptaculous",
+			"signals": {
+				"panel": 0.415094,
+				"views": 0.245283,
+				"langs": 0.584906,
+				"so": 0.320755,
+				"crowd": 0.216981
+			},
+			"composite": 0.430479,
+			"rank": 32,
+			"share": 0.00545,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sencha-touch",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.396226,
+				"langs": 0.386792,
+				"so": 0.566038,
+				"crowd": 0.216981
+			},
+			"composite": 0.427358,
+			"rank": 33,
+			"share": 0.005261,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "stencil",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.433962,
+				"crowd": 0.622642
+			},
+			"composite": 0.426306,
+			"rank": 34,
+			"share": 0.005083,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zk",
+			"signals": {
+				"panel": 0.150943,
+				"views": 0.566038,
+				"langs": 0.584906,
+				"so": 0.45283,
+				"crowd": 0.216981
+			},
+			"composite": 0.424383,
+			"rank": 35,
+			"share": 0.004917,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "qooxdoo",
+			"signals": {
+				"panel": 0.226415,
+				"views": 0.320755,
+				"langs": 0.584906,
+				"so": 0.377358,
+				"crowd": 0.216981
+			},
+			"composite": 0.408636,
+			"rank": 36,
+			"share": 0.00476,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mithril",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.264151,
+				"crowd": 0.622642
+			},
+			"composite": 0.403447,
+			"rank": 37,
+			"share": 0.004612,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "winjs",
+			"signals": {
+				"panel": 0.226415,
+				"views": 0.471698,
+				"langs": 0.462264,
+				"so": 0.471698,
+				"crowd": 0.216981
+			},
+			"composite": 0.383055,
+			"rank": 38,
+			"share": 0.004472,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "openui5",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.45283,
+				"langs": 0.509434,
+				"so": 0.04717,
+				"crowd": 0.216981
+			},
+			"composite": 0.361611,
+			"rank": 39,
+			"share": 0.00434,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "apache-royale",
+			"signals": {
+				"panel": 0.04717,
+				"views": 0.679245,
+				"langs": 0.207547,
+				"so": 0.150943,
+				"crowd": 0.216981
+			},
+			"composite": 0.350835,
+			"rank": 40,
+			"share": 0.004215,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "riot",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.226415,
+				"crowd": 0.490566
+			},
+			"composite": 0.337409,
+			"rank": 41,
+			"share": 0.004096,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sproutcore",
+			"signals": {
+				"panel": 0.150943,
+				"views": 0.377358,
+				"langs": 0.462264,
+				"so": 0.245283,
+				"crowd": 0.216981
+			},
+			"composite": 0.327903,
+			"rank": 42,
+			"share": 0.003983,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "inferno",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.04717,
+				"crowd": 0.490566
+			},
+			"composite": 0.31328,
+			"rank": 43,
+			"share": 0.003876,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mochikit",
+			"signals": {
+				"panel": 0.150943,
+				"views": 0.264151,
+				"langs": 0.462264,
+				"so": 0.113208,
+				"crowd": 0.216981
+			},
+			"composite": 0.30098,
+			"rank": 44,
+			"share": 0.003774,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "spry",
+			"signals": {
+				"panel": 0.04717,
+				"views": 0.226415,
+				"langs": 0.462264,
+				"so": 0.169811,
+				"crowd": 0.216981
+			},
+			"composite": 0.285994,
+			"rank": 45,
+			"share": 0.003677,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "enyo",
+			"signals": {
+				"panel": 0.04717,
+				"views": 0.433962,
+				"langs": 0.339623,
+				"so": 0.207547,
+				"crowd": 0.216981
+			},
+			"composite": 0.282837,
+			"rank": 46,
+			"share": 0.003584,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "webix",
+			"signals": {
+				"panel": 0.150943,
+				"views": 0.339623,
+				"langs": 0.273585,
+				"so": 0.283019,
+				"crowd": 0.216981
+			},
+			"composite": 0.267743,
+			"rank": 47,
+			"share": 0.003496,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "jsrender",
+			"signals": {
+				"panel": 0.04717,
+				"views": 0.188679,
+				"langs": 0.207547,
+				"so": 0.358491,
+				"crowd": 0.216981
+			},
+			"composite": 0.242925,
+			"rank": 48,
+			"share": 0.003411,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "glow",
+			"signals": {
+				"panel": 0.04717,
+				"views": 0.207547,
+				"langs": 0.339623,
+				"so": 0.188679,
+				"crowd": 0.216981
+			},
+			"composite": 0.233708,
+			"rank": 49,
+			"share": 0.00333,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lively-kernel",
+			"signals": {
+				"panel": 0.04717,
+				"views": 0.358491,
+				"langs": 0.273585,
+				"so": 0.04717,
+				"crowd": 0.216981
+			},
+			"composite": 0.223621,
+			"rank": 50,
+			"share": 0.003253,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fresh",
+			"signals": {
+				"panel": 0.330189,
+				"views": 0.084906,
+				"langs": 0.084906,
+				"so": 0.04717,
+				"crowd": 0.216981
+			},
+			"composite": 0.220972,
+			"rank": 51,
+			"share": 0.003179,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "jqwidgets",
+			"signals": {
+				"panel": 0.226415,
+				"views": 0.283019,
+				"langs": 0.207547,
+				"so": 0.04717,
+				"crowd": 0.216981
+			},
+			"composite": 0.219775,
+			"rank": 52,
+			"share": 0.003107,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "echo",
+			"signals": {
+				"panel": 0.150943,
+				"views": 0.301887,
+				"langs": 0.084906,
+				"so": 0.132075,
+				"crowd": 0.216981
+			},
+			"composite": 0.207656,
+			"rank": 53,
+			"share": 0.003039,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

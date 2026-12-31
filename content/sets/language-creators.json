@@ -1,0 +1,1525 @@
+{
+	"id": "language-creators",
+	"title": "Creators of programming languages",
+	"rule": "curated",
+	"scope": "A person whom the infobox of the English Wikipedia article on a well-known programming language names as its designer, or whom that article or the person's own article says created or invented it; the language must be one a working developer has heard of, its infobox must name no more than eight designers, and a person with no company or committee behind the credit counts, but companies, committees and standards bodies do not.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "guido-van-rossum",
+			"label": "Guido van Rossum",
+			"wikidata": "Q30942",
+			"aliases": [
+				"Guido",
+				"van Rossum",
+				"Guido Rossum"
+			],
+			"explain": {
+				"hard": "Started Python and steered it as its benevolent dictator for life until he stepped down from that role in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Guido_van_Rossum",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Guido van Rossum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bjarne-stroustrup",
+			"label": "Bjarne Stroustrup",
+			"wikidata": "Q92620",
+			"aliases": [
+				"Stroustrup",
+				"Bjarne"
+			],
+			"explain": {
+				"hard": "Grew C++ out of C by adding object-oriented features, first released in 1985, and later led a research department at Bell Labs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bjarne_Stroustrup",
+			"facts": {
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "Bjarne Stroustrup"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "james-gosling",
+			"label": "James Gosling",
+			"wikidata": "Q92622",
+			"aliases": [
+				"Gosling"
+			],
+			"explain": {
+				"hard": "Lead designer of Java, which compiles to bytecode that runs on any platform with a Java virtual machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/James_Gosling",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "James Gosling"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brendan-eich",
+			"label": "Brendan Eich",
+			"wikidata": "Q92648",
+			"aliases": [
+				"Eich"
+			],
+			"explain": {
+				"hard": "Created JavaScript in 1995, a language that became a core technology of the Web, and helped start the Mozilla project"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brendan_Eich",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brendan Eich"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rasmus-lerdorf",
+			"label": "Rasmus Lerdorf",
+			"wikidata": "Q92768",
+			"aliases": [
+				"Lerdorf"
+			],
+			"explain": {
+				"hard": "Wrote PHP in 1993 and released it in 1995, when its name still stood for Personal Home Page"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rasmus_Lerdorf",
+			"facts": {
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "Rasmus Lerdorf"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yukihiro-matsumoto",
+			"label": "Yukihiro Matsumoto",
+			"wikidata": "Q92748",
+			"aliases": [
+				"Matz",
+				"Matsumoto",
+				"Yukihiro Matz Matsumoto"
+			],
+			"explain": {
+				"hard": "Chief designer of Ruby, where even primitive values are objects, and of its original reference implementation, MRI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yukihiro_Matsumoto",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Yukihiro Matsumoto"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "larry-wall",
+			"label": "Larry Wall",
+			"wikidata": "Q92597",
+			"aliases": [
+				"Wall",
+				"Larry Arnold Wall"
+			],
+			"explain": {
+				"hard": "Created Perl and the patch tool, then designed Raku, the Perl-family language begun in 2000 and once called Perl 6"
+			},
+			"link": "https://en.wikipedia.org/wiki/Larry_Wall",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Larry Wall"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-kemeny",
+			"label": "John G. Kemeny",
+			"wikidata": "Q28900",
+			"aliases": [
+				"Kemeny",
+				"John Kemeny",
+				"John George Kemeny"
+			],
+			"explain": {
+				"hard": "Co-developed BASIC at Dartmouth in 1964 so that students outside the sciences could use computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_G._Kemeny",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John G. Kemeny"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thomas-kurtz",
+			"label": "Thomas E. Kurtz",
+			"wikidata": "Q1387801",
+			"aliases": [
+				"Kurtz",
+				"Tom Kurtz",
+				"Thomas Kurtz",
+				"Thomas Eugene Kurtz"
+			],
+			"explain": {
+				"hard": "Built the Dartmouth Time-Sharing System with Kemeny, which let many users share one computer, and co-developed BASIC to run on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thomas_E._Kurtz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Thomas E. Kurtz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dan-ingalls",
+			"label": "Dan Ingalls",
+			"wikidata": "Q92772",
+			"aliases": [
+				"Ingalls",
+				"Daniel Ingalls",
+				"Daniel Henry Holmes Ingalls"
+			],
+			"explain": {
+				"hard": "Designed Smalltalk's bytecode virtual machine in 1976, and invented bit blit, a basic bitmap graphics operation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dan_Ingalls",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dan Ingalls"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adele-goldberg",
+			"label": "Adele Goldberg",
+			"wikidata": "Q11605",
+			"aliases": [
+				"Goldberg",
+				"Adele J. Goldberg"
+			],
+			"explain": {
+				"hard": "Co-developed Smalltalk-80 at Xerox PARC, an early object-oriented language that later influenced Python, Objective-C and Java"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adele_Goldberg_(computer_scientist)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Adele Goldberg (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-griesemer",
+			"label": "Robert Griesemer",
+			"wikidata": "Q16729446",
+			"aliases": [
+				"Griesemer"
+			],
+			"explain": {
+				"hard": "Co-designed Go; his earlier projects include Google's V8 JavaScript engine and Java's HotSpot virtual machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Griesemer",
+			"facts": {
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Robert Griesemer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rob-pike",
+			"label": "Rob Pike",
+			"wikidata": "Q517764",
+			"aliases": [
+				"Pike",
+				"Robert Pike"
+			],
+			"explain": {
+				"hard": "Co-designed Go at Google, after helping build the Plan 9 operating system as one of the Unix group at Bell Labs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rob_Pike",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Rob Pike"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-lattner",
+			"label": "Chris Lattner",
+			"wikidata": "Q2964778",
+			"aliases": [
+				"Lattner",
+				"Christopher Lattner"
+			],
+			"explain": {
+				"hard": "Made the LLVM compiler toolchain and Clang, then Swift for Apple in 2010 and later Mojo, a systems language with Python-style syntax"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_Lattner",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chris Lattner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anders-hejlsberg",
+			"label": "Anders Hejlsberg",
+			"wikidata": "Q316544",
+			"aliases": [
+				"Hejlsberg",
+				"Anders Hejlsburg"
+			],
+			"explain": {
+				"hard": "Wrote the original Turbo Pascal, a commercial hit, was chief architect of Delphi, and went on to lead the design of C#"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anders_Hejlsberg",
+			"facts": {
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "Anders Hejlsberg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrey-breslav",
+			"label": "Andrey Breslav",
+			"wikidata": "Q118164280",
+			"aliases": [
+				"Breslav",
+				"Andrei Breslav"
+			],
+			"explain": {
+				"hard": "Led the design of Kotlin at JetBrains, a language built to work with Java and to cut one common kind of runtime error"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kotlin#History",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joe-armstrong",
+			"label": "Joe Armstrong",
+			"wikidata": "Q1691321",
+			"aliases": [
+				"Armstrong",
+				"Joseph Leslie Armstrong",
+				"Joe Armstrong Erlang"
+			],
+			"explain": {
+				"hard": "Co-designed Erlang at Ericsson in 1986; it was made free to use in 1998 and ships with OTP, a set of ready-made components"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joe_Armstrong_(programmer)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Joe Armstrong (programmer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jose-valim",
+			"label": "José Valim",
+			"wikidata": "Q20741655",
+			"aliases": [
+				"Valim"
+			],
+			"explain": {
+				"hard": "Created Elixir, which runs on the Erlang virtual machine, BEAM, and adds compile-time macros and protocols"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elixir_(programming_language)#History",
+			"facts": {
+				"country": "BR"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rich-hickey",
+			"label": "Rich Hickey",
+			"wikidata": "Q2094209",
+			"aliases": [
+				"Hickey"
+			],
+			"explain": {
+				"hard": "Created Clojure, a dialect of Lisp that runs on the Java platform"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rich_Hickey",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rich Hickey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "martin-odersky",
+			"label": "Martin Odersky",
+			"wikidata": "Q847990",
+			"aliases": [
+				"Odersky"
+			],
+			"explain": {
+				"hard": "Spearheaded Scala, a language blending object-oriented and functional styles that set out to answer criticisms of Java"
+			},
+			"link": "https://en.wikipedia.org/wiki/Martin_Odersky",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Martin Odersky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "roberto-ierusalimschy",
+			"label": "Roberto Ierusalimschy",
+			"wikidata": "Q1840472",
+			"aliases": [
+				"Ierusalimschy"
+			],
+			"explain": {
+				"hard": "Lead architect of Lua, a lightweight language designed mainly to be embedded in other programs, and author of Programming in Lua"
+			},
+			"link": "https://en.wikipedia.org/wiki/Roberto_Ierusalimschy",
+			"facts": {
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "Roberto Ierusalimschy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ross-ihaka",
+			"label": "Ross Ihaka",
+			"wikidata": "Q7369420",
+			"aliases": [
+				"Ihaka",
+				"George Ross Ihaka"
+			],
+			"explain": {
+				"hard": "Co-created R, the language for statistical computing, and received New Zealand's Pickering Medal for it in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ross_Ihaka",
+			"facts": {
+				"country": "NZ"
+			},
+			"lookup": {
+				"wiki": "Ross Ihaka"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-gentleman",
+			"label": "Robert Gentleman",
+			"wikidata": "Q7344712",
+			"aliases": [
+				"Gentleman",
+				"Robert Clifford Gentleman"
+			],
+			"explain": {
+				"hard": "Co-originated R with Ross Ihaka, and is also an originator of Bioconductor, a software project for bioinformatics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Gentleman_(statistician)",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Robert Gentleman (statistician)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jeff-bezanson",
+			"label": "Jeff Bezanson",
+			"wikidata": "Q20630572",
+			"aliases": [
+				"Bezanson",
+				"Jeffrey Bezanson"
+			],
+			"explain": {
+				"hard": "Co-creator of Julia, whose design rests on multiple dispatch: the method run depends on the types of every argument"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jeff_Bezanson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jeff Bezanson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alan-edelman",
+			"label": "Alan Edelman",
+			"wikidata": "Q14491910",
+			"aliases": [
+				"Edelman",
+				"Alan Stuart Edelman"
+			],
+			"explain": {
+				"hard": "Co-created Julia, and in 2004 founded Interactive Supercomputing, a firm Microsoft later acquired"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alan_Edelman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alan Edelman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stefan-karpinski",
+			"label": "Stefan Karpinski",
+			"wikidata": "Q24851955",
+			"aliases": [
+				"Karpinski"
+			],
+			"explain": {
+				"hard": "Co-created Julia and, with the other creators, co-founded Julia Computing around it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stefan_Karpinski",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Stefan Karpinski"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viral-shah",
+			"label": "Viral B. Shah",
+			"wikidata": "Q29589104",
+			"aliases": [
+				"Viral Shah",
+				"Shah"
+			],
+			"explain": {
+				"hard": "Co-created Julia and took part in the early design of India's Aadhaar national identity system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viral_B._Shah",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Viral B. Shah"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brad-cox",
+			"label": "Brad Cox",
+			"wikidata": "Q2738864",
+			"aliases": [
+				"Cox",
+				"Brad J. Cox"
+			],
+			"explain": {
+				"hard": "Created Objective-C with Tom Love by adding Smalltalk-style messages to C; Apple's standard app language from 1997 to 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brad_Cox",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brad Cox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peter-weinberger",
+			"label": "Peter J. Weinberger",
+			"wikidata": "Q92959",
+			"aliases": [
+				"Weinberger",
+				"Peter Weinberger",
+				"Peter Jay Weinberger"
+			],
+			"explain": {
+				"hard": "Co-designed AWK in 1977, the Unix language for pulling data out of text and reporting on it, while at Bell Labs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peter_J._Weinberger",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Peter J. Weinberger"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brian-kernighan",
+			"label": "Brian Kernighan",
+			"wikidata": "Q92608",
+			"aliases": [
+				"Kernighan",
+				"Brian W. Kernighan",
+				"Brian Wilson Kernighan"
+			],
+			"explain": {
+				"hard": "Co-designed AWK and co-wrote the first book on C, though he has said he had no part in designing C itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brian_Kernighan",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Brian Kernighan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alain-colmerauer",
+			"label": "Alain Colmerauer",
+			"wikidata": "Q93072",
+			"aliases": [
+				"Colmerauer"
+			],
+			"explain": {
+				"hard": "Created Prolog, the logic programming language that grew out of artificial intelligence and computational linguistics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alain_Colmerauer",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Alain Colmerauer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chuck-moore",
+			"label": "Charles H. Moore",
+			"wikidata": "Q92999",
+			"aliases": [
+				"Chuck Moore",
+				"Moore",
+				"Charles Moore",
+				"Charles Havice Moore"
+			],
+			"explain": {
+				"hard": "Invented Forth in 1968, a stack-oriented language, and in 1971 started FORTH, Inc. together with Elizabeth Rather"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_H._Moore",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles H. Moore"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seymour-papert",
+			"label": "Seymour Papert",
+			"wikidata": "Q335027",
+			"aliases": [
+				"Papert",
+				"Seymour Aubrey Papert"
+			],
+			"explain": {
+				"hard": "Co-invented Logo as a language for learners, and wrote Perceptrons with Marvin Minsky, a study of early neural networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seymour_Papert",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Seymour Papert"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wally-feurzeig",
+			"label": "Wally Feurzeig",
+			"wikidata": "Q5814314",
+			"aliases": [
+				"Feurzeig",
+				"Wallace Feurzeig"
+			],
+			"explain": {
+				"hard": "Coined the name Logo from the Greek logos, meaning word or thought, while working at Bolt, Beranek and Newman"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wally_Feurzeig",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Wally Feurzeig"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cynthia-solomon",
+			"label": "Cynthia Solomon",
+			"wikidata": "Q4815998",
+			"aliases": [
+				"Solomon"
+			],
+			"explain": {
+				"hard": "Co-invented Logo after teaching herself Lisp and seeing that children needed a language they could grasp"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cynthia_Solomon",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cynthia Solomon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "guy-steele",
+			"label": "Guy L. Steele Jr.",
+			"wikidata": "Q92991",
+			"aliases": [
+				"Guy Steele",
+				"Steele",
+				"Guy L. Steele",
+				"Guy Lewis Steele Jr."
+			],
+			"explain": {
+				"hard": "Co-created Scheme with Sussman, the first Lisp dialect to choose lexical scope and to require tail-call optimisation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Guy_L._Steele_Jr.",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Guy L. Steele Jr."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gerald-sussman",
+			"label": "Gerald Jay Sussman",
+			"wikidata": "Q92981",
+			"aliases": [
+				"Sussman",
+				"Gerry Sussman",
+				"Gerald Sussman"
+			],
+			"explain": {
+				"hard": "Co-created Scheme at MIT, released through a series of memos now called the Lambda Papers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gerald_Jay_Sussman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gerald Jay Sussman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jean-ichbiah",
+			"label": "Jean Ichbiah",
+			"wikidata": "Q92853",
+			"aliases": [
+				"Ichbiah",
+				"Jean David Ichbiah"
+			],
+			"explain": {
+				"hard": "Chief designer of Ada from 1977 to 1983, a strongly typed language that came with certified compilers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jean_Ichbiah",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Jean Ichbiah"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tucker-taft",
+			"label": "Tucker Taft",
+			"wikidata": "Q20898521",
+			"aliases": [
+				"S. Tucker Taft",
+				"Taft"
+			],
+			"explain": {
+				"hard": "Led the design of the Ada 95, 2005 and 2012 revisions of the strongly typed Ada language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ada_(programming_language)#History",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bertrand-meyer",
+			"label": "Bertrand Meyer",
+			"wikidata": "Q92946",
+			"aliases": [
+				"Meyer"
+			],
+			"explain": {
+				"hard": "Conceived Eiffel in 1985 to make commercial software more reliable, and originated the idea of design by contract"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bertrand_Meyer",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Bertrand Meyer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lars-bak",
+			"label": "Lars Bak",
+			"wikidata": "Q6491418",
+			"aliases": [
+				"Bak"
+			],
+			"explain": {
+				"hard": "Co-designed Dart at Google, after leading development of the V8 JavaScript engine inside Chrome"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lars_Bak_(computer_programmer)",
+			"facts": {
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "Lars Bak (computer programmer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "walter-bright",
+			"label": "Walter Bright",
+			"wikidata": "Q2993645",
+			"aliases": [
+				"Bright",
+				"Walter G. Bright"
+			],
+			"explain": {
+				"hard": "Created D, first released in 2001 and begun as a re-engineering of C++; earlier he wrote the Zortech compiler for C++ and the game Empire"
+			},
+			"link": "https://en.wikipedia.org/wiki/Walter_Bright",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Walter Bright"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrei-alexandrescu",
+			"label": "Andrei Alexandrescu",
+			"wikidata": "Q92878",
+			"aliases": [
+				"Alexandrescu",
+				"Andrei Alexandrescu D"
+			],
+			"explain": {
+				"hard": "A main designer of D with Walter Bright, and author of Modern C++ Design on policy-based design with template metaprogramming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrei_Alexandrescu",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Andrei Alexandrescu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andreas-rumpf",
+			"label": "Andreas Rumpf",
+			"wikidata": "Q60678874",
+			"aliases": [
+				"Rumpf",
+				"Araq"
+			],
+			"explain": {
+				"hard": "Led the team behind Nim, a compiled systems language with compile-time code generation and metaprogramming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nim_(programming_language)#History",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrew-kelley",
+			"label": "Andrew Kelley",
+			"wikidata": "Q62470811",
+			"aliases": [
+				"Kelley"
+			],
+			"explain": {
+				"hard": "Designed Zig, a systems language that stresses performance, simplicity and metaprogramming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zig_(programming_language)#History",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xavier-leroy",
+			"label": "Xavier Leroy",
+			"wikidata": "Q3570727",
+			"aliases": [
+				"Leroy"
+			],
+			"explain": {
+				"hard": "Primary developer of OCaml, which added object-oriented features to the Caml dialect of ML in 1996"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xavier_Leroy",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Xavier Leroy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "don-syme",
+			"label": "Don Syme",
+			"wikidata": "Q3655362",
+			"aliases": [
+				"Syme",
+				"Donald Syme"
+			],
+			"explain": {
+				"hard": "Designed F#, a functional-first language for .NET that began as an adaptation of OCaml to Microsoft's platform"
+			},
+			"link": "https://en.wikipedia.org/wiki/Don_Syme",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Don Syme"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "donald-chamberlin",
+			"label": "Donald D. Chamberlin",
+			"wikidata": "Q93071",
+			"aliases": [
+				"Chamberlin",
+				"Don Chamberlin",
+				"Donald Chamberlin"
+			],
+			"explain": {
+				"hard": "Co-designed the original SQL specification with Raymond Boyce, and later contributed to the XQuery language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Donald_Chamberlin",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Donald Chamberlin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raymond-boyce",
+			"label": "Raymond F. Boyce",
+			"wikidata": "Q93007",
+			"aliases": [
+				"Boyce",
+				"Ray Boyce",
+				"Raymond Boyce",
+				"Raymond Francis Boyce"
+			],
+			"explain": {
+				"hard": "Co-developed SQL and Boyce-Codd normal form, a rule for organising tables in a relational database"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raymond_F._Boyce",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Raymond F. Boyce"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stephen-wolfram",
+			"label": "Stephen Wolfram",
+			"wikidata": "Q310798",
+			"aliases": [
+				"Wolfram"
+			],
+			"explain": {
+				"hard": "Designed the Wolfram Language, which centres on symbolic computation and is the language of Mathematica"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stephen_Wolfram",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Stephen Wolfram"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lee-mcmahon",
+			"label": "Lee E. McMahon",
+			"wikidata": "Q6513516",
+			"aliases": [
+				"McMahon",
+				"Lee McMahon",
+				"Lee Edward McMahon"
+			],
+			"explain": {
+				"hard": "Wrote sed at Bell Labs in 1973 and 1974, one of the earliest tools to support regular expressions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lee_E._McMahon",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Lee E. McMahon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "martin-richards",
+			"label": "Martin Richards",
+			"wikidata": "Q2261833",
+			"aliases": [
+				"Richards"
+			],
+			"explain": {
+				"hard": "Implemented BCPL at Cambridge in 1967; a stripped-down version, B, was the base that C grew from"
+			},
+			"link": "https://en.wikipedia.org/wiki/Martin_Richards_(computer_scientist)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Martin Richards (computer scientist)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evan-czaplicki",
+			"label": "Evan Czaplicki",
+			"wikidata": "Q28937568",
+			"aliases": [
+				"Czaplicki"
+			],
+			"explain": {
+				"hard": "Designed Elm, a purely functional language for browser interfaces whose compiler's static checks aim to prevent runtime errors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elm_(programming_language)#History",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jeremy-ashkenas",
+			"label": "Jeremy Ashkenas",
+			"wikidata": "Q6181075",
+			"aliases": [
+				"Ashkenas"
+			],
+			"explain": {
+				"hard": "Created CoffeeScript, which compiles to JavaScript with syntax borrowed from Ruby, Python and Haskell"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jeremy_Ashkenas",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jeremy Ashkenas"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "urban-muller",
+			"label": "Urban Müller",
+			"wikidata": null,
+			"aliases": [
+				"Müller"
+			],
+			"explain": {
+				"hard": "A Swiss student who wrote Brainfuck in 1993, an esoteric language with only eight commands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brainfuck",
+			"facts": {
+				"country": "CH"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gavin-wood",
+			"label": "Gavin Wood",
+			"wikidata": "Q43379767",
+			"aliases": [
+				"Gavin James Wood"
+			],
+			"explain": {
+				"hard": "Designed Solidity, the language for smart contracts on Ethereum, which he also co-founded"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gavin_Wood",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Gavin Wood"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jeffrey-snover",
+			"label": "Jeffrey Snover",
+			"wikidata": "Q1686491",
+			"aliases": [
+				"Snover"
+			],
+			"explain": {
+				"hard": "Invented PowerShell, Microsoft's object-based shell and scripting language, and was the lead architect for Microsoft's Management Console"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jeffrey_Snover",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jeffrey Snover"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "casey-reas",
+			"label": "Casey Reas",
+			"wikidata": "Q5006090",
+			"aliases": [
+				"Reas",
+				"Casey E. B. Reas"
+			],
+			"explain": {
+				"hard": "Co-created Processing, a language and editor made to teach programming through visual work to artists and designers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Casey_Reas",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Casey Reas"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ben-fry",
+			"label": "Ben Fry",
+			"wikidata": "Q4888685",
+			"aliases": [
+				"Fry",
+				"Benjamin Fry"
+			],
+			"explain": {
+				"hard": "Co-created Processing with Casey Reas, and works in data and information visualisation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ben_Fry",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ben Fry"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "konrad-zuse",
+			"label": "Konrad Zuse",
+			"wikidata": "Q60093",
+			"aliases": [
+				"Zuse",
+				"Konrad Ernst Otto Zuse"
+			],
+			"explain": {
+				"hard": "Designed Plankalkül in 1942 to 1945, the first high-level language designed for a computer, though he never implemented it on his machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Konrad_Zuse",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Konrad Zuse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grace-hopper",
+			"label": "Grace Hopper",
+			"wikidata": "Q11641",
+			"aliases": [
+				"Hopper",
+				"Grace Murray Hopper",
+				"Amazing Grace"
+			],
+			"explain": {
+				"hard": "Led the team that built FLOW-MATIC, the first English-like data processing language, which helped shape COBOL"
+			},
+			"link": "https://en.wikipedia.org/wiki/Grace_Hopper",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Grace Hopper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graydon-hoare",
+			"label": "Graydon Hoare",
+			"wikidata": "Q28937563",
+			"aliases": [
+				"Hoare Graydon"
+			],
+			"explain": {
+				"hard": "Began Rust in 2006 as a personal project while at Mozilla, and stepped down from it in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rust_(programming_language)#2006–2009:_Early_years",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-ousterhout",
+			"label": "John Ousterhout",
+			"wikidata": "Q92636",
+			"aliases": [
+				"Ousterhout",
+				"John Kenneth Ousterhout"
+			],
+			"explain": {
+				"hard": "Created Tcl at Berkeley, a language where everything is a command, and won the 1997 ACM Software System Award for Tcl/Tk"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Ousterhout",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Ousterhout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alan-cooper",
+			"label": "Alan Cooper",
+			"wikidata": "Q1194856",
+			"aliases": [
+				"Cooper",
+				"Alan Cooper VB"
+			],
+			"explain": {
+				"hard": "Invented the visual tool that became Visual Basic, used for building graphical Windows programs quickly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alan_Cooper_(software_designer)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alan Cooper (software designer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cleve-moler",
+			"label": "Cleve Moler",
+			"wikidata": "Q92871",
+			"aliases": [
+				"Moler",
+				"Cleve Barry Moler"
+			],
+			"explain": {
+				"hard": "Created MATLAB so his New Mexico students could use Fortran linear-algebra libraries without writing Fortran, then co-founded MathWorks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cleve_Moler",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cleve Moler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jean-sammet",
+			"label": "Jean E. Sammet",
+			"wikidata": "Q14232",
+			"aliases": [
+				"Sammet",
+				"Jean Sammet"
+			],
+			"explain": {
+				"hard": "Was one of the developers of COBOL, and created the FORMAC language in 1962"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jean_E._Sammet",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jean E. Sammet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"dennis-ritchie",
+		"john-mccarthy",
+		"john-backus",
+		"niklaus-wirth",
+		"alan-kay",
+		"ken-thompson",
+		"robin-milner",
+		"ole-johan-dahl",
+		"kristen-nygaard",
+		"kenneth-iverson",
+		"alfred-aho"
+	]
+}

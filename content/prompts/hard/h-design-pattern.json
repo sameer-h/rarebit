@@ -1,0 +1,190 @@
+{
+	"id": "h-design-pattern",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name a Gang of Four design pattern",
+	"scope": "The 23 patterns catalogued in the 1994 book Design Patterns: Elements of Reusable Object-Oriented Software, as English Wikipedia's article on the book lists them, and no pattern from another catalogue.",
+	"set": "design-patterns",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"pattern",
+		"patterns",
+		"design",
+		"gof",
+		"gang of four",
+		"gang-of-four"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "mvc",
+			"forms": [
+				"mvc",
+				"model view controller",
+				"model-view-controller",
+				"mvp",
+				"mvvm",
+				"model view presenter",
+				"model view viewmodel"
+			],
+			"reason": "An architecture that splits an application into data, display and input handling; it shapes a whole app and is not one of the book's 23",
+			"duringPlay": true
+		},
+		{
+			"id": "dependency-injection",
+			"forms": [
+				"dependency injection",
+				"di",
+				"inversion of control",
+				"ioc",
+				"ioc container"
+			],
+			"reason": "A way of handing an object the things it depends on rather than letting it build them; a later technique, not one of the book's 23",
+			"duringPlay": true
+		},
+		{
+			"id": "pub-sub",
+			"forms": [
+				"publish subscribe",
+				"publisher subscriber",
+				"pub sub",
+				"pubsub",
+				"publish-subscribe",
+				"message broker",
+				"event bus"
+			],
+			"reason": "Senders post messages to a broker that routes them to subscribers, so the two sides never know each other; it is not one of the book's 23",
+			"duringPlay": true
+		},
+		{
+			"id": "enterprise-patterns",
+			"forms": [
+				"repository",
+				"unit of work",
+				"dao",
+				"data access object",
+				"dto",
+				"data transfer object",
+				"active record",
+				"front controller",
+				"service locator"
+			],
+			"reason": "A real and widely used pattern for data or web code, written up in other catalogues and not among the book's 23",
+			"duringPlay": true
+		},
+		{
+			"id": "concurrency-patterns",
+			"forms": [
+				"thread pool",
+				"object pool",
+				"double checked locking",
+				"reactor",
+				"proactor",
+				"read write lock",
+				"monitor",
+				"semaphore",
+				"producer consumer",
+				"active object"
+			],
+			"reason": "A pattern for sharing work or resources across threads, catalogued elsewhere; it is not one of the book's 23",
+			"duringPlay": true
+		},
+		{
+			"id": "other-idioms",
+			"forms": [
+				"null object",
+				"lazy loading",
+				"lazy initialization",
+				"delegation",
+				"fluent interface",
+				"method chaining",
+				"mock object",
+				"specification",
+				"dependency inversion",
+				"raii"
+			],
+			"reason": "A common technique or idiom that other books describe; it is not among the 23 in the 1994 book",
+			"duringPlay": true
+		},
+		{
+			"id": "simple-factory",
+			"forms": [
+				"simple factory",
+				"static factory",
+				"static factory method",
+				"factory class",
+				"service layer"
+			],
+			"reason": "A plain function or class that picks and builds an object; it is a handy idiom but not one of the book's 23",
+			"duringPlay": true
+		},
+		{
+			"id": "principles",
+			"forms": [
+				"solid",
+				"dry",
+				"kiss",
+				"yagni",
+				"single responsibility",
+				"open closed",
+				"liskov substitution",
+				"separation of concerns",
+				"composition over inheritance"
+			],
+			"reason": "A guideline for how to structure code well; it advises on design but is not a pattern from the book",
+			"duringPlay": true
+		},
+		{
+			"id": "oop-concepts",
+			"forms": [
+				"inheritance",
+				"polymorphism",
+				"encapsulation",
+				"abstraction",
+				"interface",
+				"oop",
+				"object oriented programming",
+				"class",
+				"generics"
+			],
+			"reason": "A basic idea of object-oriented programming that the patterns are built from; it is not itself a pattern",
+			"duringPlay": true
+		},
+		{
+			"id": "anti-patterns",
+			"forms": [
+				"spaghetti code",
+				"god object",
+				"god class",
+				"anti pattern",
+				"anti-pattern",
+				"big ball of mud",
+				"golden hammer",
+				"cargo cult"
+			],
+			"reason": "A common bad habit in design that a team ought to avoid; it is the opposite of a pattern, and the book lists none",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"memento",
+		"flyweight",
+		"mediator"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

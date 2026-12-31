@@ -1,0 +1,1603 @@
+{
+	"prompt": "s-streaming-service",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "netflix",
+			"signals": {
+				"panel": 1,
+				"views": 0.990385,
+				"langs": 0.990385,
+				"crowd": 1
+			},
+			"composite": 0.997366,
+			"rank": 0,
+			"share": 0.274648,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "youtube",
+			"signals": {
+				"panel": 0.980769,
+				"views": 1,
+				"langs": 1,
+				"crowd": 0.990385
+			},
+			"composite": 0.993562,
+			"rank": 1,
+			"share": 0.134335,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "spotify",
+			"signals": {
+				"panel": 0.990385,
+				"views": 0.980769,
+				"langs": 0.980769,
+				"crowd": 0.980769
+			},
+			"composite": 0.985995,
+			"rank": 2,
+			"share": 0.083871,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "disney-plus",
+			"signals": {
+				"panel": 0.971154,
+				"views": 0.951923,
+				"langs": 0.956731,
+				"crowd": 0.966346
+			},
+			"composite": 0.965594,
+			"rank": 3,
+			"share": 0.058994,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "amazon-prime-video",
+			"signals": {
+				"panel": 0.961538,
+				"views": 0.961538,
+				"langs": 0.923077,
+				"crowd": 0.966346
+			},
+			"composite": 0.959176,
+			"rank": 4,
+			"share": 0.044545,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "twitch",
+			"signals": {
+				"panel": 0.918269,
+				"views": 0.971154,
+				"langs": 0.971154,
+				"crowd": 0.894231
+			},
+			"composite": 0.944231,
+			"rank": 5,
+			"share": 0.035255,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hbo-max",
+			"signals": {
+				"panel": 0.932692,
+				"views": 0.942308,
+				"langs": 0.903846,
+				"crowd": 0.947115
+			},
+			"composite": 0.937605,
+			"rank": 6,
+			"share": 0.028855,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hulu",
+			"signals": {
+				"panel": 0.942308,
+				"views": 0.903846,
+				"langs": 0.913462,
+				"crowd": 0.947115
+			},
+			"composite": 0.935263,
+			"rank": 7,
+			"share": 0.024217,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "youtube-music",
+			"signals": {
+				"panel": 0.918269,
+				"views": 0.932692,
+				"langs": 0.865385,
+				"crowd": 0.913462
+			},
+			"composite": 0.917475,
+			"rank": 8,
+			"share": 0.020725,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "apple-music",
+			"signals": {
+				"panel": 0.951923,
+				"views": 0.740385,
+				"langs": 0.932692,
+				"crowd": 0.932692
+			},
+			"composite": 0.91388,
+			"rank": 9,
+			"share": 0.018015,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "soundcloud",
+			"signals": {
+				"panel": 0.865385,
+				"views": 0.826923,
+				"langs": 0.956731,
+				"crowd": 0.894231
+			},
+			"composite": 0.903324,
+			"rank": 10,
+			"share": 0.015861,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "apple-tv-plus",
+			"signals": {
+				"panel": 0.865385,
+				"views": 0.836538,
+				"langs": 0.884615,
+				"crowd": 0.923077
+			},
+			"composite": 0.891179,
+			"rank": 11,
+			"share": 0.014113,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "paramount-plus",
+			"signals": {
+				"panel": 0.889423,
+				"views": 0.894231,
+				"langs": 0.841346,
+				"crowd": 0.894231
+			},
+			"composite": 0.886622,
+			"rank": 12,
+			"share": 0.012672,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "peacock",
+			"signals": {
+				"panel": 0.889423,
+				"views": 0.855769,
+				"langs": 0.793269,
+				"crowd": 0.846154
+			},
+			"composite": 0.864695,
+			"rank": 13,
+			"share": 0.011465,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "crunchyroll",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.846154,
+				"langs": 0.841346,
+				"crowd": 0.846154
+			},
+			"composite": 0.832692,
+			"rank": 14,
+			"share": 0.010443,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tidal",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.778846,
+				"langs": 0.774038,
+				"crowd": 0.870192
+			},
+			"composite": 0.825857,
+			"rank": 15,
+			"share": 0.009568,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pandora-music",
+			"signals": {
+				"panel": 0.903846,
+				"views": 0.451923,
+				"langs": 0.706731,
+				"crowd": 0.870192
+			},
+			"composite": 0.804933,
+			"rank": 16,
+			"share": 0.008812,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "deezer",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.528846,
+				"langs": 0.826923,
+				"crowd": 0.846154
+			},
+			"composite": 0.782651,
+			"rank": 17,
+			"share": 0.008152,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dailymotion",
+			"signals": {
+				"panel": 0.697115,
+				"views": 0.923077,
+				"langs": 0.865385,
+				"crowd": 0.408654
+			},
+			"composite": 0.767099,
+			"rank": 18,
+			"share": 0.007573,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "vevo",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.75,
+				"langs": 0.894231,
+				"crowd": 0.408654
+			},
+			"composite": 0.75903,
+			"rank": 19,
+			"share": 0.007061,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "amazon-music",
+			"signals": {
+				"panel": 0.865385,
+				"views": 0.365385,
+				"langs": 0.653846,
+				"crowd": 0.826923
+			},
+			"composite": 0.756522,
+			"rank": 20,
+			"share": 0.006605,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "youtube-premium",
+			"signals": {
+				"panel": 0.721154,
+				"views": 0.759615,
+				"langs": 0.865385,
+				"crowd": 0.408654
+			},
+			"composite": 0.730769,
+			"rank": 21,
+			"share": 0.006198,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tubi",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.865385,
+				"langs": 0.456731,
+				"crowd": 0.408654
+			},
+			"composite": 0.714674,
+			"rank": 22,
+			"share": 0.005832,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "kick",
+			"signals": {
+				"panel": 0.600962,
+				"views": 0.875,
+				"langs": 0.759615,
+				"crowd": 0.408654
+			},
+			"composite": 0.709072,
+			"rank": 23,
+			"share": 0.005501,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "youtube-tv",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.769231,
+				"langs": 0.634615,
+				"crowd": 0.408654
+			},
+			"composite": 0.700063,
+			"rank": 24,
+			"share": 0.005202,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jiohotstar",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.913462,
+				"langs": 0.730769,
+				"crowd": 0.408654
+			},
+			"composite": 0.69837,
+			"rank": 25,
+			"share": 0.004929,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "bilibili",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.884615,
+				"langs": 0.8125,
+				"crowd": 0.408654
+			},
+			"composite": 0.695276,
+			"rank": 26,
+			"share": 0.00468,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "siriusxm",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.721154,
+				"langs": 0.591346,
+				"crowd": 0.408654
+			},
+			"composite": 0.687479,
+			"rank": 27,
+			"share": 0.004452,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pluto-tv",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.788462,
+				"langs": 0.485577,
+				"crowd": 0.408654
+			},
+			"composite": 0.684845,
+			"rank": 28,
+			"share": 0.004242,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dazn",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.807692,
+				"langs": 0.673077,
+				"crowd": 0.408654
+			},
+			"composite": 0.680978,
+			"rank": 29,
+			"share": 0.004048,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "last-fm",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.548077,
+				"langs": 0.942308,
+				"crowd": 0.408654
+			},
+			"composite": 0.677174,
+			"rank": 30,
+			"share": 0.00387,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iheartradio",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.615385,
+				"langs": 0.591346,
+				"crowd": 0.408654
+			},
+			"composite": 0.671384,
+			"rank": 31,
+			"share": 0.003704,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bandcamp",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.644231,
+				"langs": 0.774038,
+				"crowd": 0.408654
+			},
+			"composite": 0.658298,
+			"rank": 32,
+			"share": 0.00355,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "discovery-plus",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.5,
+				"langs": 0.610577,
+				"crowd": 0.408654
+			},
+			"composite": 0.656166,
+			"rank": 33,
+			"share": 0.003407,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "google-play-music",
+			"signals": {
+				"panel": 0.721154,
+				"views": 0.394231,
+				"langs": 0.8125,
+				"crowd": 0.408654
+			},
+			"composite": 0.652864,
+			"rank": 34,
+			"share": 0.003273,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "espn-plus",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.471154,
+				"langs": 0.5,
+				"crowd": 0.408654
+			},
+			"composite": 0.638315,
+			"rank": 35,
+			"share": 0.003148,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iplayer",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.701923,
+				"langs": 0.673077,
+				"crowd": 0.408654
+			},
+			"composite": 0.633152,
+			"rank": 36,
+			"share": 0.003032,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "justin-tv",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.798077,
+				"langs": 0.552885,
+				"crowd": 0.408654
+			},
+			"composite": 0.62454,
+			"rank": 37,
+			"share": 0.002922,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "quibi",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.730769,
+				"langs": 0.456731,
+				"crowd": 0.408654
+			},
+			"composite": 0.619858,
+			"rank": 38,
+			"share": 0.002819,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "funimation",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.692308,
+				"langs": 0.721154,
+				"crowd": 0.408654
+			},
+			"composite": 0.605853,
+			"rank": 39,
+			"share": 0.002722,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mubi",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.711538,
+				"langs": 0.673077,
+				"crowd": 0.408654
+			},
+			"composite": 0.600042,
+			"rank": 40,
+			"share": 0.00263,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wwe-network",
+			"signals": {
+				"panel": 0.600962,
+				"views": 0.538462,
+				"langs": 0.692308,
+				"crowd": 0.408654
+			},
+			"composite": 0.594858,
+			"rank": 41,
+			"share": 0.002544,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mgm-plus",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.817308,
+				"langs": 0.552885,
+				"crowd": 0.408654
+			},
+			"composite": 0.589925,
+			"rank": 42,
+			"share": 0.002463,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "plex",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.625,
+				"langs": 0.418269,
+				"crowd": 0.408654
+			},
+			"composite": 0.576003,
+			"rank": 43,
+			"share": 0.002386,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fubotv",
+			"signals": {
+				"panel": 0.600962,
+				"views": 0.682692,
+				"langs": 0.379808,
+				"crowd": 0.408654
+			},
+			"composite": 0.575878,
+			"rank": 44,
+			"share": 0.002313,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "periscope",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.413462,
+				"langs": 0.745192,
+				"crowd": 0.408654
+			},
+			"composite": 0.573558,
+			"rank": 45,
+			"share": 0.002243,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sling-tv",
+			"signals": {
+				"panel": 0.721154,
+				"views": 0.519231,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.563127,
+			"rank": 46,
+			"share": 0.002177,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "roku-channel",
+			"signals": {
+				"panel": 0.697115,
+				"views": 0.567308,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.557379,
+			"rank": 47,
+			"share": 0.002115,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "niconico",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.586538,
+				"langs": 0.745192,
+				"crowd": 0.408654
+			},
+			"composite": 0.556584,
+			"rank": 48,
+			"share": 0.002055,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "youku",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.403846,
+				"langs": 0.793269,
+				"crowd": 0.408654
+			},
+			"composite": 0.549059,
+			"rank": 49,
+			"share": 0.001998,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "facebook-watch",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.355769,
+				"langs": 0.514423,
+				"crowd": 0.408654
+			},
+			"composite": 0.546739,
+			"rank": 50,
+			"share": 0.001944,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iqiyi",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.605769,
+				"langs": 0.706731,
+				"crowd": 0.408654
+			},
+			"composite": 0.54329,
+			"rank": 51,
+			"share": 0.001893,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "napster",
+			"signals": {
+				"panel": 0.793269,
+				"views": 0.182692,
+				"langs": 0.072115,
+				"crowd": 0.408654
+			},
+			"composite": 0.542329,
+			"rank": 52,
+			"share": 0.001843,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "grooveshark",
+			"signals": {
+				"panel": 0.653846,
+				"views": 0.211538,
+				"langs": 0.634615,
+				"crowd": 0.408654
+			},
+			"composite": 0.539423,
+			"rank": 53,
+			"share": 0.001796,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "shudder",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.634615,
+				"langs": 0.379808,
+				"crowd": 0.408654
+			},
+			"composite": 0.529557,
+			"rank": 54,
+			"share": 0.001751,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "britbox",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.673077,
+				"langs": 0.206731,
+				"crowd": 0.408654
+			},
+			"composite": 0.525878,
+			"rank": 55,
+			"share": 0.001708,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "crackle",
+			"signals": {
+				"panel": 0.600962,
+				"views": 0.557692,
+				"langs": 0.274038,
+				"crowd": 0.408654
+			},
+			"composite": 0.519461,
+			"rank": 56,
+			"share": 0.001666,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sonyliv",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.663462,
+				"langs": 0.418269,
+				"crowd": 0.408654
+			},
+			"composite": 0.503972,
+			"rank": 57,
+			"share": 0.001627,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "mixer",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.317308,
+				"langs": 0.610577,
+				"crowd": 0.408654
+			},
+			"composite": 0.502153,
+			"rank": 58,
+			"share": 0.001588,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "tencent-video",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.432692,
+				"langs": 0.634615,
+				"crowd": 0.408654
+			},
+			"composite": 0.486538,
+			"rank": 59,
+			"share": 0.001552,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "qobuz",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.576923,
+				"langs": 0.552885,
+				"crowd": 0.408654
+			},
+			"composite": 0.481229,
+			"rank": 60,
+			"share": 0.001517,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "crave",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.653846,
+				"langs": 0.245192,
+				"crowd": 0.408654
+			},
+			"composite": 0.478554,
+			"rank": 61,
+			"share": 0.001483,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "skyshowtime",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.480769,
+				"langs": 0.552885,
+				"crowd": 0.408654
+			},
+			"composite": 0.459385,
+			"rank": 62,
+			"share": 0.00145,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tunein",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.192308,
+				"langs": 0.552885,
+				"crowd": 0.408654
+			},
+			"composite": 0.4588,
+			"rank": 63,
+			"share": 0.001419,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "amazon-freevee",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.596154,
+				"langs": 0.206731,
+				"crowd": 0.408654
+			},
+			"composite": 0.447784,
+			"rank": 64,
+			"share": 0.001389,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "acorn-tv",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.461538,
+				"langs": 0.072115,
+				"crowd": 0.408654
+			},
+			"composite": 0.425376,
+			"rank": 65,
+			"share": 0.001359,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "samsung-tv-plus",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.298077,
+				"langs": 0.274038,
+				"crowd": 0.408654
+			},
+			"composite": 0.425084,
+			"rank": 66,
+			"share": 0.001331,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "stan",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.490385,
+				"langs": 0.346154,
+				"crowd": 0.408654
+			},
+			"composite": 0.416931,
+			"rank": 67,
+			"share": 0.001304,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rdio",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.048077,
+				"langs": 0.456731,
+				"crowd": 0.408654
+			},
+			"composite": 0.409281,
+			"rank": 68,
+			"share": 0.001278,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "hoopla",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.259615,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.403428,
+			"rank": 69,
+			"share": 0.001253,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "itvx",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.509615,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.401045,
+			"rank": 70,
+			"share": 0.001228,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kanopy",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.307692,
+				"langs": 0.009615,
+				"crowd": 0.408654
+			},
+			"composite": 0.394356,
+			"rank": 71,
+			"share": 0.001205,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zee5",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0,
+				"langs": 0.552885,
+				"crowd": 0.408654
+			},
+			"composite": 0.386225,
+			"rank": 72,
+			"share": 0.001182,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "beats-music",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.134615,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.384406,
+			"rank": 73,
+			"share": 0.00116,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "viaplay",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.163462,
+				"langs": 0.485577,
+				"crowd": 0.408654
+			},
+			"composite": 0.382713,
+			"rank": 74,
+			"share": 0.001138,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "qq-music",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.278846,
+				"langs": 0.514423,
+				"crowd": 0.408654
+			},
+			"composite": 0.374979,
+			"rank": 75,
+			"share": 0.001117,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "rakuten-tv",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.375,
+				"langs": 0.307692,
+				"crowd": 0.408654
+			},
+			"composite": 0.370171,
+			"rank": 76,
+			"share": 0.001097,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "philo",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.442308,
+				"langs": 0.072115,
+				"crowd": 0.408654
+			},
+			"composite": 0.361831,
+			"rank": 77,
+			"share": 0.001078,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "star-plus",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.086538,
+				"langs": 0.456731,
+				"crowd": 0.408654
+			},
+			"composite": 0.358842,
+			"rank": 78,
+			"share": 0.001059,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "viu",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.423077,
+				"langs": 0.379808,
+				"crowd": 0.408654
+			},
+			"composite": 0.353135,
+			"rank": 79,
+			"share": 0.00104,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "jiosaavn",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.25,
+				"langs": 0.245192,
+				"crowd": 0.408654
+			},
+			"composite": 0.343541,
+			"rank": 80,
+			"share": 0.001023,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "audiomack",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.288462,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.337103,
+			"rank": 81,
+			"share": 0.001005,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "curiositystream",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.326923,
+				"langs": 0.379808,
+				"crowd": 0.408654
+			},
+			"composite": 0.334176,
+			"rank": 82,
+			"share": 0.000988,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "binge",
+			"signals": {
+				"panel": 0.322115,
+				"views": 0.240385,
+				"langs": 0.072115,
+				"crowd": 0.408654
+			},
+			"composite": 0.321008,
+			"rank": 83,
+			"share": 0.000972,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iflix",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.201923,
+				"langs": 0.346154,
+				"crowd": 0.408654
+			},
+			"composite": 0.311058,
+			"rank": 84,
+			"share": 0.000956,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "vidio",
+			"signals": {
+				"panel": 0.033654,
+				"views": 0.384615,
+				"langs": 0.307692,
+				"crowd": 0.408654
+			},
+			"composite": 0.301401,
+			"rank": 85,
+			"share": 0.000941,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "showmax",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.346154,
+				"langs": 0.072115,
+				"crowd": 0.408654
+			},
+			"composite": 0.299645,
+			"rank": 86,
+			"share": 0.000926,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "netease-cloud-music",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.153846,
+				"langs": 0.307692,
+				"crowd": 0.408654
+			},
+			"composite": 0.299059,
+			"rank": 87,
+			"share": 0.000911,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "anghami",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.096154,
+				"langs": 0.307692,
+				"crowd": 0.408654
+			},
+			"composite": 0.29028,
+			"rank": 88,
+			"share": 0.000897,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kkbox",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.028846,
+				"langs": 0.346154,
+				"crowd": 0.408654
+			},
+			"composite": 0.28472,
+			"rank": 89,
+			"share": 0.000883,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mango-tv",
+			"signals": {
+				"panel": 0.004808,
+				"views": 0.173077,
+				"langs": 0.418269,
+				"crowd": 0.408654
+			},
+			"composite": 0.278533,
+			"rank": 90,
+			"share": 0.00087,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dramafever",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.067308,
+				"langs": 0.245192,
+				"crowd": 0.408654
+			},
+			"composite": 0.278282,
+			"rank": 91,
+			"share": 0.000856,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "shahid",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.144231,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.277696,
+			"rank": 92,
+			"share": 0.000844,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kayo-sports",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.230769,
+				"langs": 0.033654,
+				"crowd": 0.408654
+			},
+			"composite": 0.277404,
+			"rank": 93,
+			"share": 0.000831,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "joox",
+			"signals": {
+				"panel": 0.081731,
+				"views": 0.038462,
+				"langs": 0.418269,
+				"crowd": 0.408654
+			},
+			"composite": 0.276777,
+			"rank": 94,
+			"share": 0.000819,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xumo",
+			"signals": {
+				"panel": 0.081731,
+				"views": 0.336538,
+				"langs": 0.033654,
+				"crowd": 0.408654
+			},
+			"composite": 0.272429,
+			"rank": 95,
+			"share": 0.000807,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "songza",
+			"signals": {
+				"panel": 0.168269,
+				"views": 0.019231,
+				"langs": 0.206731,
+				"crowd": 0.408654
+			},
+			"composite": 0.266283,
+			"rank": 96,
+			"share": 0.000796,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hayu",
+			"signals": {
+				"panel": 0.033654,
+				"views": 0.269231,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.263942,
+			"rank": 97,
+			"share": 0.000784,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "globoplay",
+			"signals": {
+				"panel": 0.081731,
+				"views": 0.105769,
+				"langs": 0.206731,
+				"crowd": 0.408654
+			},
+			"composite": 0.258382,
+			"rank": 98,
+			"share": 0.000773,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lionsgate-plus",
+			"signals": {
+				"panel": 0.081731,
+				"views": 0.009615,
+				"langs": 0.307692,
+				"crowd": 0.408654
+			},
+			"composite": 0.256041,
+			"rank": 99,
+			"share": 0.000763,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "boomplay",
+			"signals": {
+				"panel": 0.033654,
+				"views": 0.115385,
+				"langs": 0.245192,
+				"crowd": 0.408654
+			},
+			"composite": 0.252822,
+			"rank": 100,
+			"share": 0.000752,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "u-next",
+			"signals": {
+				"panel": 0.004808,
+				"views": 0.221154,
+				"langs": 0.144231,
+				"crowd": 0.408654
+			},
+			"composite": 0.249603,
+			"rank": 101,
+			"share": 0.000742,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eros-now",
+			"signals": {
+				"panel": 0.081731,
+				"views": 0.076923,
+				"langs": 0.072115,
+				"crowd": 0.408654
+			},
+			"composite": 0.237605,
+			"rank": 102,
+			"share": 0.000732,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "liveone",
+			"signals": {
+				"panel": 0.081731,
+				"views": 0.057692,
+				"langs": 0.009615,
+				"crowd": 0.408654
+			},
+			"composite": 0.227069,
+			"rank": 103,
+			"share": 0.000722,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "seeso",
+			"signals": {
+				"panel": 0.033654,
+				"views": 0.125,
+				"langs": 0.009615,
+				"crowd": 0.408654
+			},
+			"composite": 0.225606,
+			"rank": 104,
+			"share": 0.000712,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,2065 @@
+{
+	"id": "streaming-services",
+	"title": "Streaming services",
+	"rule": "curated",
+	"scope": "A service that streams video or music over the internet to the public, past or present, in any country, which has its own English Wikipedia article and is named in Wikipedia's list of streaming media services, its video on demand navigation box or its comparison of on-demand music streaming services, or whose own article calls it a streaming service; apps that only give a pay-TV customer a channel's live feed, video calls, game streaming, podcast and audiobook apps, music players, stores that only sell downloads, social networks and the devices that play streams do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "netflix",
+			"label": "Netflix",
+			"wikidata": "Q907311",
+			"aliases": [
+				"Netflicks"
+			],
+			"explain": {
+				"standard": "Began in 1998 as an online DVD shop, added streaming in 2007 and later made its own shows and films"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netflix",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Netflix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jiohotstar",
+			"label": "JioHotstar",
+			"wikidata": "Q19758675",
+			"aliases": [
+				"Hotstar",
+				"Disney Plus Hotstar"
+			],
+			"explain": {
+				"standard": "Started as Hotstar, carrying the channels and cricket of Disney's Indian TV arm; it is branded JioHotstar in India"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disney+_Hotstar",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Disney+ Hotstar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paramount-plus",
+			"label": "Paramount+",
+			"wikidata": "Q27903045",
+			"aliases": [],
+			"explain": {
+				"standard": "Pulls together the CBS, Nickelodeon, MTV and Paramount Pictures libraries, plus live sport"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paramount+",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Paramount+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hbo-max",
+			"label": "HBO Max",
+			"wikidata": "Q65359104",
+			"aliases": [
+				"Max",
+				"HBO"
+			],
+			"explain": {
+				"standard": "Put HBO, Warner Bros. and Discovery channel libraries in one place, and was renamed Max in 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/HBO_Max",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "HBO Max"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "discovery-plus",
+			"label": "Discovery+",
+			"wikidata": "Q103813557",
+			"aliases": [],
+			"explain": {
+				"standard": "A factual-programming service built on Discovery's channel brands, with originals and some CNN content"
+			},
+			"link": "https://en.wikipedia.org/wiki/Discovery+",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Discovery+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "skyshowtime",
+			"label": "SkyShowtime",
+			"wikidata": "Q111385238",
+			"aliases": [],
+			"explain": {
+				"standard": "A joint venture that mixes Peacock and Paramount+ programmes for European countries where Sky has no pay-TV service"
+			},
+			"link": "https://en.wikipedia.org/wiki/SkyShowtime",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "SkyShowtime"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-prime-video",
+			"label": "Amazon Prime Video",
+			"wikidata": "Q4740856",
+			"aliases": [
+				"Prime Video",
+				"Amazon Prime",
+				"Amazon Video",
+				"Prime"
+			],
+			"explain": {
+				"standard": "Streams Amazon's own shows and also rents and sells films, and hosts add-on channels from other providers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Prime_Video",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Amazon Prime Video"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mgm-plus",
+			"label": "MGM+",
+			"wikidata": "Q5383759",
+			"aliases": [
+				"Epix",
+				"MGM"
+			],
+			"explain": {
+				"standard": "Began as a pay-TV movie channel and now carries recent and older films, original series and comedy specials"
+			},
+			"link": "https://en.wikipedia.org/wiki/MGM+",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "MGM+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "disney-plus",
+			"label": "Disney+",
+			"wikidata": "Q54958752",
+			"aliases": [
+				"Disney"
+			],
+			"explain": {
+				"standard": "Gives Disney, Pixar and Marvel their own hubs of films and series in one app"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disney+",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Disney+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hulu",
+			"label": "Hulu",
+			"wikidata": "Q1630304",
+			"aliases": [
+				"Hullu",
+				"Hulu Plus"
+			],
+			"explain": {
+				"standard": "A US service launched in 2007 by News Corporation and NBCUniversal, which also sells a live-TV version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hulu",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Hulu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "youtube-premium",
+			"label": "YouTube Premium",
+			"wikidata": "Q18643737",
+			"aliases": [
+				"YouTube Red",
+				"YouTube Music Key",
+				"Music Key"
+			],
+			"explain": {
+				"standard": "Sells ad-free YouTube, downloads and background play on phones; it began in 2014 as Music Key"
+			},
+			"link": "https://en.wikipedia.org/wiki/YouTube_Premium",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "YouTube Premium"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "youtube-tv",
+			"label": "YouTube TV",
+			"wikidata": "Q53720737",
+			"aliases": [],
+			"explain": {
+				"standard": "Streams live channels from over 100 networks and includes a cloud video recorder"
+			},
+			"link": "https://en.wikipedia.org/wiki/YouTube_TV",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "YouTube TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tencent-video",
+			"label": "Tencent Video",
+			"wikidata": "Q28136991",
+			"aliases": [
+				"WeTV",
+				"Tengxun Shipin"
+			],
+			"explain": {
+				"standard": "A Chinese site that also runs an international version called WeTV, which began in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tencent_Video",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Tencent Video"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "youku",
+			"label": "Youku",
+			"wikidata": "Q151135",
+			"aliases": [
+				"Youku Tudou"
+			],
+			"explain": {
+				"standard": "Started as a Chinese video-sharing site and turned into a subscription on-demand service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Youku",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Youku"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mango-tv",
+			"label": "Mango TV",
+			"wikidata": "Q24833016",
+			"aliases": [],
+			"explain": {
+				"standard": "A Chinese platform tied to the Hunan broadcaster, which settled on the Mango TV name for its video site in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mango_TV",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Mango TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zee5",
+			"label": "ZEE5",
+			"wikidata": "Q51328854",
+			"aliases": [],
+			"explain": {
+				"standard": "Opened in India in 2018 with shows in 12 languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zee_5",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Zee 5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vidio",
+			"label": "Vidio",
+			"wikidata": "Q19744919",
+			"aliases": [
+				"Vidio.com"
+			],
+			"explain": {
+				"standard": "An Indonesian service that mixes live channels with films and its own series"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vidio",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Vidio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-tv-plus",
+			"label": "Apple TV+",
+			"wikidata": "Q62446736",
+			"aliases": [
+				"Apple TV"
+			],
+			"explain": {
+				"standard": "Apple's own-productions service, announced at a March 2019 event and opened that November"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_TV_(streaming_service)",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Apple TV (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sonyliv",
+			"label": "SonyLIV",
+			"wikidata": "Q17021043",
+			"aliases": [],
+			"explain": {
+				"standard": "Arrived in 2013 and is credited as India's earliest on-demand streaming service, with live sport and Sony's TV shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/SonyLIV",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "SonyLIV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bilibili",
+			"label": "Bilibili",
+			"wikidata": "Q3077586",
+			"aliases": [
+				"BSite",
+				"B Zhan"
+			],
+			"explain": {
+				"standard": "A Chinese site known for danmu, comments that fly across the video, and for its roots in anime and games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bilibili",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Bilibili"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "curiositystream",
+			"label": "CuriosityStream",
+			"wikidata": "Q21041454",
+			"aliases": [],
+			"explain": {
+				"standard": "A service that carries only documentaries, on science, history, nature and technology"
+			},
+			"link": "https://en.wikipedia.org/wiki/Curiosity_Stream",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Curiosity Stream"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shahid",
+			"label": "Shahid",
+			"wikidata": "Q20397934",
+			"aliases": [
+				"MBC Shahid",
+				"Shahid VIP"
+			],
+			"explain": {
+				"standard": "Arabic-language streaming from the MBC Group, with films, series and sports"
+			},
+			"link": "https://en.wikipedia.org/wiki/MBC_Shahid",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "MBC Shahid"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crunchyroll",
+			"label": "Crunchyroll",
+			"wikidata": "Q1142035",
+			"aliases": [],
+			"explain": {
+				"standard": "Streams Japanese anime and other East Asian shows, and also hosts live events, music and games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crunchyroll",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Crunchyroll"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dazn",
+			"label": "DAZN",
+			"wikidata": "Q30133334",
+			"aliases": [
+				"Dazone"
+			],
+			"explain": {
+				"standard": "A sports streamer whose British parent company began as Perform Group in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/DAZN",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "DAZN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lionsgate-plus",
+			"label": "Lionsgate+",
+			"wikidata": "Q65969715",
+			"aliases": [
+				"Starzplay",
+				"Starz On"
+			],
+			"explain": {
+				"standard": "Goes by Starz names in some countries, but outside North America it carries the Lionsgate library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lionsgate+",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Lionsgate+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eros-now",
+			"label": "Eros Now",
+			"wikidata": "Q25021952",
+			"aliases": [],
+			"explain": {
+				"standard": "An Indian service started in 2012 by the digital arm of Eros Media World, rich in Bollywood films"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eros_Now",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Eros Now"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viu",
+			"label": "Viu",
+			"wikidata": "Q23697711",
+			"aliases": [
+				"Viu TV"
+			],
+			"explain": {
+				"standard": "Hong Kong-based, earning money from both subscriptions and ads, with local subtitles on Asian shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viu_(streaming_service)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Viu (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rakuten-tv",
+			"label": "Rakuten TV",
+			"wikidata": "Q17058977",
+			"aliases": [
+				"Wuaki.tv",
+				"Wuaki"
+			],
+			"explain": {
+				"standard": "Run from Barcelona in Europe, but as a separate operation by Rakuten itself in Japan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rakuten_TV",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Rakuten TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "globoplay",
+			"label": "Globoplay",
+			"wikidata": "Q10290155",
+			"aliases": [],
+			"explain": {
+				"standard": "Brazil's service built around productions from Globo's own studios"
+			},
+			"link": "https://en.wikipedia.org/wiki/Globoplay",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Globoplay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fubotv",
+			"label": "fuboTV",
+			"wikidata": "Q28408034",
+			"aliases": [
+				"Fubo"
+			],
+			"explain": {
+				"standard": "A sports-first service of live channels, which also runs a live-TV streamer called Molotov in France"
+			},
+			"link": "https://en.wikipedia.org/wiki/FuboTV",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "FuboTV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viaplay",
+			"label": "Viaplay",
+			"wikidata": "Q18246842",
+			"aliases": [],
+			"explain": {
+				"standard": "Opened in Sweden in 2007 and later reached other European countries such as Germany and the Netherlands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viaplay",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Viaplay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "u-next",
+			"label": "U-Next",
+			"wikidata": "Q11251714",
+			"aliases": [
+				"Gyao Next"
+			],
+			"explain": {
+				"standard": "A Japanese service that began as Gyao Next in 2007 and also sells e-books"
+			},
+			"link": "https://en.wikipedia.org/wiki/U-Next",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "U-Next"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crave",
+			"label": "Crave",
+			"wikidata": "Q18643693",
+			"aliases": [
+				"Crave TV"
+			],
+			"explain": {
+				"standard": "A Canadian service tied to a pay-TV channel of the same name, though regulators treat the two as separate"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crave_(streaming_service)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Crave (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "showmax",
+			"label": "Showmax",
+			"wikidata": "Q21485165",
+			"aliases": [],
+			"explain": {
+				"standard": "A South African subscription service that launched in 2015 and has since closed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Showmax",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Showmax"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stan",
+			"label": "Stan",
+			"wikidata": "Q18643770",
+			"aliases": [
+				"Stan Australia"
+			],
+			"explain": {
+				"standard": "Began as StreamCo Media, a partnership of Nine Entertainment and Fairfax, before opening in January 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stan_(streaming_service)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Stan (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "britbox",
+			"label": "BritBox",
+			"wikidata": "Q30681965",
+			"aliases": [],
+			"explain": {
+				"standard": "Collects British series and films from the BBC and ITV"
+			},
+			"link": "https://en.wikipedia.org/wiki/BritBox",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "BritBox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sling-tv",
+			"label": "Sling TV",
+			"wikidata": "Q19881755",
+			"aliases": [
+				"Sling"
+			],
+			"explain": {
+				"standard": "Unveiled at the 2015 Consumer Electronics Show as a streamed pack of cable channels for people who cut the cord"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sling_TV",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Sling TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mubi",
+			"label": "Mubi",
+			"wikidata": "Q693730",
+			"aliases": [],
+			"explain": {
+				"standard": "Streams arthouse, documentary and independent films, produces films of its own and publishes a film-criticism site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mubi_(streaming_service)",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Mubi (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kayo-sports",
+			"label": "Kayo Sports",
+			"wikidata": "Q65091549",
+			"aliases": [
+				"Kayo"
+			],
+			"explain": {
+				"standard": "Foxtel's sports service for Australia, carrying Fox Sports channels alongside partners such as ESPN Australia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kayo_Sports",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Kayo Sports"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "binge",
+			"label": "Binge",
+			"wikidata": "Q97357888",
+			"aliases": [
+				"Binge Australia"
+			],
+			"explain": {
+				"standard": "An Australian service devoted to entertainment, with television series and films"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binge_(streaming_service)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Binge (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "philo",
+			"label": "Philo",
+			"wikidata": "Q28136416",
+			"aliases": [],
+			"explain": {
+				"standard": "A bundle of live channels that began at Harvard in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Philo_(company)",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Philo (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hayu",
+			"label": "Hayu",
+			"wikidata": "Q48815367",
+			"aliases": [
+				"Hayu TV"
+			],
+			"explain": {
+				"standard": "Sells only reality TV, with shows that mostly premiere on channels such as Bravo and E!"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hayu_(streaming_service)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Hayu (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acorn-tv",
+			"label": "Acorn TV",
+			"wikidata": "Q25113334",
+			"aliases": [],
+			"explain": {
+				"standard": "Carries drama and mysteries from Britain, Australia, Canada, Ireland and other Commonwealth countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acorn_TV",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Acorn TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shudder",
+			"label": "Shudder",
+			"wikidata": "Q28137015",
+			"aliases": [],
+			"explain": {
+				"standard": "A streaming home for horror, thriller and supernatural titles, with originals such as Creepshow"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shudder_(streaming_service)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Shudder (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tubi",
+			"label": "Tubi",
+			"wikidata": "Q21189826",
+			"aliases": [
+				"Tubi TV"
+			],
+			"explain": {
+				"standard": "A free, ad-supported service founded in 2014 and based in San Francisco"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tubi",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Tubi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pluto-tv",
+			"label": "Pluto TV",
+			"wikidata": "Q25022235",
+			"aliases": [
+				"Pluto"
+			],
+			"explain": {
+				"standard": "Arranges its shows into live-style channels that imitate broadcast television"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pluto_TV",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Pluto TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "roku-channel",
+			"label": "The Roku Channel",
+			"wikidata": "Q100254268",
+			"aliases": [
+				"Roku Channel"
+			],
+			"explain": {
+				"standard": "A free, ad-supported service from the makers of the Roku player, launched in September 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Roku_Channel",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "The Roku Channel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samsung-tv-plus",
+			"label": "Samsung TV Plus",
+			"wikidata": "Q111008220",
+			"aliases": [
+				"Samsung TV",
+				"Samsung Plus"
+			],
+			"explain": {
+				"standard": "Free live channels built into Samsung's devices, introduced in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samsung_TV_Plus",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Samsung TV Plus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crackle",
+			"label": "Crackle",
+			"wikidata": "Q5180408",
+			"aliases": [
+				"Sony Crackle",
+				"Grouper"
+			],
+			"explain": {
+				"standard": "Began in 2004 as the video-sharing site Grouper, then was bought by Sony Pictures and renamed Crackle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crackle_(service)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Crackle (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quibi",
+			"label": "Quibi",
+			"wikidata": "Q65073105",
+			"aliases": [],
+			"explain": {
+				"standard": "Short-form shows made for phones, which opened in April 2020 and shut down by December that year"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quibi",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Quibi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "funimation",
+			"label": "Funimation",
+			"wikidata": "Q169325",
+			"aliases": [],
+			"explain": {
+				"standard": "An anime streamer, launched in April 2009, that carried Dragon Ball, One Piece and Demon Slayer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Funimation",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Funimation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itvx",
+			"label": "ITVX",
+			"wikidata": "Q5975124",
+			"aliases": [
+				"ITV Hub",
+				"ITV"
+			],
+			"explain": {
+				"standard": "ITV's ad-supported service, which streams its channels live and adds exclusive shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITVX",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "ITVX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "twitch",
+			"label": "Twitch",
+			"wikidata": "Q4555537",
+			"aliases": [
+				"Twitch.tv"
+			],
+			"explain": {
+				"standard": "A live-streaming service known for video games and esports, spun off in June 2011 from Justin.tv"
+			},
+			"link": "https://en.wikipedia.org/wiki/Twitch_(service)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Twitch (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kick",
+			"label": "Kick",
+			"wikidata": "Q117084855",
+			"aliases": [
+				"Kick.com",
+				"Kick Streaming"
+			],
+			"explain": {
+				"standard": "A livestreaming site founded in 2022 as a rival to Twitch, with a bigger revenue share for streamers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kick_(service)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Kick (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dailymotion",
+			"label": "Dailymotion",
+			"wikidata": "Q769222",
+			"aliases": [],
+			"explain": {
+				"standard": "A French video platform that was among the first to support 720p HD"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dailymotion",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dailymotion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "niconico",
+			"label": "Niconico",
+			"wikidata": "Q697233",
+			"aliases": [
+				"Nico Nico Douga",
+				"Nicovideo"
+			],
+			"explain": {
+				"standard": "A Japanese video site whose name, before 2012, was Nico Nico Douga, from the sound for smiling"
+			},
+			"link": "https://en.wikipedia.org/wiki/Niconico",
+			"facts": {},
+			"lookup": {
+				"wiki": "Niconico"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mixer",
+			"label": "Mixer",
+			"wikidata": "Q27631547",
+			"aliases": [
+				"Beam"
+			],
+			"explain": {
+				"standard": "Began in January 2016 as Beam, a game-streaming site stressing low delay and viewers who could affect a stream"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mixer_(service)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Mixer (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wwe-network",
+			"label": "WWE Network",
+			"wikidata": "Q36070",
+			"aliases": [
+				"WWE"
+			],
+			"explain": {
+				"standard": "A wrestling service for the promotion's old shows and its pay-per-view events"
+			},
+			"link": "https://en.wikipedia.org/wiki/WWE_Network",
+			"facts": {},
+			"lookup": {
+				"wiki": "WWE Network"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "star-plus",
+			"label": "Star+",
+			"wikidata": "Q104146224",
+			"aliases": [],
+			"explain": {
+				"standard": "A Disney service for Latin America that began in August 2021 and was folded into Disney+ in June 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Star+",
+			"facts": {},
+			"lookup": {
+				"wiki": "Star+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "facebook-watch",
+			"label": "Facebook Watch",
+			"wikidata": "Q45782118",
+			"aliases": [
+				"FB Watch"
+			],
+			"explain": {
+				"standard": "A video-on-demand service Meta announced in August 2017 and opened to all US users that month"
+			},
+			"link": "https://en.wikipedia.org/wiki/Facebook_Watch",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Facebook Watch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seeso",
+			"label": "Seeso",
+			"wikidata": "Q21996407",
+			"aliases": [],
+			"explain": {
+				"standard": "A comedy-only service from NBCUniversal, which ran from January 2016 until November 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seeso",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Seeso"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kanopy",
+			"label": "Kanopy",
+			"wikidata": "Q22058467",
+			"aliases": [],
+			"explain": {
+				"standard": "Streams films, TV and documentaries free to library members, with libraries paying per viewing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kanopy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kanopy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hoopla",
+			"label": "Hoopla",
+			"wikidata": "Q16253003",
+			"aliases": [
+				"Hoopla Digital"
+			],
+			"explain": {
+				"standard": "Lets library cardholders borrow and stream audiobooks, comics, music, films and TV shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hoopla_(digital_media_service)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Hoopla (digital media service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plex",
+			"label": "Plex",
+			"wikidata": "Q7204887",
+			"aliases": [
+				"Plex TV"
+			],
+			"explain": {
+				"standard": "Software for streaming your own media collection to your devices, which also runs an ad-supported TV service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plex",
+			"facts": {},
+			"lookup": {
+				"wiki": "Plex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "espn-plus",
+			"label": "ESPN+",
+			"wikidata": "Q46996011",
+			"aliases": [
+				"ESPN"
+			],
+			"explain": {
+				"standard": "A sports subscription that ran on its own from 2018 to 2025, then moved into ESPN's main streaming service"
+			},
+			"link": "https://en.wikipedia.org/wiki/ESPN+",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "ESPN+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spotify",
+			"label": "Spotify",
+			"wikidata": "Q689141",
+			"aliases": [],
+			"explain": {
+				"standard": "Offers a free tier paid for by ads next to paid plans, and was founded in Sweden in April 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spotify",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spotify"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-music",
+			"label": "Apple Music",
+			"wikidata": "Q20056642",
+			"aliases": [],
+			"explain": {
+				"standard": "Opened on 30 June 2015, and also broadcasts live radio stations such as Apple Music 1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Music",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Apple Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-music",
+			"label": "Amazon Music",
+			"wikidata": "Q4740860",
+			"aliases": [],
+			"explain": {
+				"standard": "Streaming plans sit beside a shop where you can buy digital music"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Music",
+			"facts": {},
+			"lookup": {
+				"wiki": "Amazon Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "youtube-music",
+			"label": "YouTube Music",
+			"wikidata": "Q28404534",
+			"aliases": [],
+			"explain": {
+				"standard": "Became Google's main music service in December 2020, when Google Play Music closed, with songs beside music videos"
+			},
+			"link": "https://en.wikipedia.org/wiki/YouTube_Music",
+			"facts": {},
+			"lookup": {
+				"wiki": "YouTube Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tidal",
+			"label": "Tidal",
+			"wikidata": "Q19711013",
+			"aliases": [],
+			"explain": {
+				"standard": "A Norwegian-American service from Aspiro that arrived in 2014, with music videos in its catalogue beside the tracks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tidal_(service)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Tidal (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deezer",
+			"label": "Deezer",
+			"wikidata": "Q602243",
+			"aliases": [],
+			"explain": {
+				"standard": "A French service founded in 2007 that also streams podcasts and internet radio"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deezer",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Deezer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pandora-music",
+			"label": "Pandora",
+			"wikidata": "Q1196431",
+			"aliases": [
+				"Pandora Radio"
+			],
+			"explain": {
+				"standard": "Picks songs using the Music Genome Project, which classifies them by traits such as genre and instruments"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pandora_(service)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pandora (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "soundcloud",
+			"label": "SoundCloud",
+			"wikidata": "Q568769",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets anyone put audio online, promote it and share it; founded in Stockholm in 2007, headquartered in Berlin"
+			},
+			"link": "https://en.wikipedia.org/wiki/SoundCloud",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "SoundCloud"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qobuz",
+			"label": "Qobuz",
+			"wikidata": "Q3412507",
+			"aliases": [],
+			"explain": {
+				"standard": "A French store and streaming service that began in 2007 and sells downloads as well as streams"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qobuz",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Qobuz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "napster",
+			"label": "Napster",
+			"wikidata": "Q64577763",
+			"aliases": [
+				"Rhapsody"
+			],
+			"explain": {
+				"standard": "Called Rhapsody until 2016, when the Seattle service took the name of the earlier file-sharing Napster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Napster_(streaming_service)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Napster (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anghami",
+			"label": "Anghami",
+			"wikidata": "Q16526979",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in Lebanon in 2012, and presents itself as the earliest lawful music streamer serving Arabic listeners"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anghami",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Anghami"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bandcamp",
+			"label": "Bandcamp",
+			"wikidata": "Q545966",
+			"aliases": [],
+			"explain": {
+				"standard": "An Oakland music platform founded in 2008, where artists can sell their music as well as stream it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bandcamp",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Bandcamp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jiosaavn",
+			"label": "JioSaavn",
+			"wikidata": "Q7395748",
+			"aliases": [
+				"Saavn"
+			],
+			"explain": {
+				"standard": "Began in 2007 as Saavn and carries music in about sixteen Indian languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/JioSaavn",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "JioSaavn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kkbox",
+			"label": "KKBox",
+			"wikidata": "Q10851252",
+			"aliases": [],
+			"explain": {
+				"standard": "Built in Taipei in 2005 for listeners across East and Southeast Asia, with free and paid members"
+			},
+			"link": "https://en.wikipedia.org/wiki/KKBox",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "KKBox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netease-cloud-music",
+			"label": "NetEase Cloud Music",
+			"wikidata": "Q20063955",
+			"aliases": [
+				"NetEase Music",
+				"Wangyiyun"
+			],
+			"explain": {
+				"standard": "A Chinese service opened in April 2013 whose features include playlists, live streaming and online karaoke"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetEase_Cloud_Music",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "NetEase Cloud Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qq-music",
+			"label": "QQ Music",
+			"wikidata": "Q10852229",
+			"aliases": [],
+			"explain": {
+				"standard": "One of three Chinese freemium services run by Tencent Music"
+			},
+			"link": "https://en.wikipedia.org/wiki/QQ_Music",
+			"facts": {},
+			"lookup": {
+				"wiki": "QQ Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "siriusxm",
+			"label": "SiriusXM",
+			"wikidata": "Q3277465",
+			"aliases": [
+				"Sirius"
+			],
+			"explain": {
+				"standard": "Satellite radio created when Sirius and XM merged in 2008, which also streams online and bought Pandora in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/SiriusXM",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "SiriusXM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tunein",
+			"label": "TuneIn",
+			"wikidata": "Q4305253",
+			"aliases": [],
+			"explain": {
+				"standard": "An internet-radio and podcast service offering stations, podcasts and audiobooks"
+			},
+			"link": "https://en.wikipedia.org/wiki/TuneIn",
+			"facts": {},
+			"lookup": {
+				"wiki": "TuneIn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "last-fm",
+			"label": "Last.fm",
+			"wikidata": "Q183718",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in the UK in 2002 and famous for scrobbling, logging every track you play to build a taste profile"
+			},
+			"link": "https://en.wikipedia.org/wiki/Last.fm",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Last.fm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-play-music",
+			"label": "Google Play Music",
+			"wikidata": "Q3238917",
+			"aliases": [
+				"Google Music",
+				"Play Music"
+			],
+			"explain": {
+				"standard": "Doubled as a streaming service and an online locker for your own songs; it launched in November 2011 and shut in December 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Play_Music",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Google Play Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grooveshark",
+			"label": "Grooveshark",
+			"wikidata": "Q905767",
+			"aliases": [],
+			"explain": {
+				"standard": "A web service where users uploaded audio files that others could stream, until it shut down in April 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Grooveshark",
+			"facts": {},
+			"lookup": {
+				"wiki": "Grooveshark"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rdio",
+			"label": "Rdio",
+			"wikidata": "Q2134497",
+			"aliases": [],
+			"explain": {
+				"standard": "Offered a free ad-supported tier and an ad-free subscription in 85 countries; it closed in December 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rdio",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rdio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beats-music",
+			"label": "Beats Music",
+			"wikidata": "Q16155126",
+			"aliases": [],
+			"explain": {
+				"standard": "A subscription service that blended algorithms with human-curated suggestions, then gave way to Apple Music in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Beats_Music",
+			"facts": {},
+			"lookup": {
+				"wiki": "Beats Music"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vevo",
+			"label": "Vevo",
+			"wikidata": "Q473873",
+			"aliases": [
+				"Vevo TV"
+			],
+			"explain": {
+				"standard": "Best known for supplying music videos to YouTube; it also has apps for smart TVs and other players"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vevo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vevo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-freevee",
+			"label": "Freevee",
+			"wikidata": "Q97575822",
+			"aliases": [
+				"Amazon Freevee",
+				"IMDb TV",
+				"IMDb Freedive"
+			],
+			"explain": {
+				"standard": "Amazon's free, ad-supported video service that carried original and licensed shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Freevee",
+			"facts": {},
+			"lookup": {
+				"wiki": "Amazon Freevee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "justin-tv",
+			"label": "Justin.tv",
+			"wikidata": "Q2369313",
+			"aliases": [],
+			"explain": {
+				"standard": "A 2007 site where anyone could broadcast live video from a channel, and the parent from which Twitch was spun off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Justin.tv",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Justin.tv"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xumo",
+			"label": "Xumo",
+			"wikidata": "Q24263786",
+			"aliases": [
+				"Xumo Play"
+			],
+			"explain": {
+				"standard": "A free, ad-supported streaming TV service from a venture of Charter and Comcast, which also builds smart TVs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xumo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xumo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dramafever",
+			"label": "DramaFever",
+			"wikidata": "Q1255612",
+			"aliases": [],
+			"explain": {
+				"standard": "A subtitled streaming site for TV dramas, free with ads or in high definition for subscribers"
+			},
+			"link": "https://en.wikipedia.org/wiki/DramaFever",
+			"facts": {},
+			"lookup": {
+				"wiki": "DramaFever"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "songza",
+			"label": "Songza",
+			"wikidata": "Q7561658",
+			"aliases": [],
+			"explain": {
+				"standard": "Free music streaming and playlist suggestions for people in the US and Canada, built around curated playlists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Songza",
+			"facts": {},
+			"lookup": {
+				"wiki": "Songza"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joox",
+			"label": "Joox",
+			"wikidata": "Q28187024",
+			"aliases": [],
+			"explain": {
+				"standard": "A freemium music app launched in January 2015 that served Hong Kong, Indonesia, Malaysia and Thailand, among others"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joox",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Joox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "boomplay",
+			"label": "Boomplay",
+			"wikidata": "Q60744060",
+			"aliases": [
+				"Boomplay Music"
+			],
+			"explain": {
+				"standard": "Africa-focused streaming and download app, started in Nigeria in 2015 and preloaded on Transsion phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Boomplay",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Boomplay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "audiomack",
+			"label": "Audiomack",
+			"wikidata": "Q65120756",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets artists upload music and fans stream or download it; popular for hip-hop, Afrobeats and Latin music"
+			},
+			"link": "https://en.wikipedia.org/wiki/Audiomack",
+			"facts": {},
+			"lookup": {
+				"wiki": "Audiomack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "liveone",
+			"label": "LiveOne",
+			"wikidata": "Q7538404",
+			"aliases": [
+				"Slacker Radio",
+				"Slacker",
+				"LiveXLive"
+			],
+			"explain": {
+				"standard": "Streams concerts and festivals live, plus curated radio stations and podcasts"
+			},
+			"link": "https://en.wikipedia.org/wiki/LiveOne",
+			"facts": {},
+			"lookup": {
+				"wiki": "LiveOne"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"youtube",
+		"periscope",
+		"iqiyi",
+		"iflix",
+		"iheartradio",
+		"iplayer",
+		"peacock"
+	],
+	"apart": {}
+}

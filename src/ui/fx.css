@@ -1,0 +1,33 @@
+/* The effects layer: the only place gradients are allowed. Nothing animates. */
+
+/* Above the content: scanlines only, the lower half of each pixel row. */
+.crt {
+	position: fixed;
+	inset: 0;
+	z-index: 100;
+	pointer-events: none;
+	background: linear-gradient(
+		to bottom,
+		transparent 50%,
+		color-mix(in srgb, var(--bg) 14%, transparent) 50%
+	);
+	background-size: 100% calc(var(--px) * 1);
+}
+
+/* Behind the content: a slightly lighter centre, exactly --bg at the edges.
+   Needs body to have no background of its own (kit.css), or it hides this. */
+.crt-glow {
+	position: fixed;
+	inset: 0;
+	z-index: -1;
+	pointer-events: none;
+	background: radial-gradient(
+		ellipse closest-side at center,
+		color-mix(in srgb, var(--panel) 10%, var(--bg)) 0%,
+		var(--bg) 100%
+	);
+}
+
+.game-dialog::backdrop {
+	background: color-mix(in srgb, var(--bg) 70%, transparent);
+}

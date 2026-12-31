@@ -1,0 +1,293 @@
+{
+	"id": "h-protocol-p",
+	"round": "hard",
+	"track": "networks",
+	"text": "Name an Internet protocol whose abbreviation ends in P",
+	"scope": "A network protocol with an article of its own on English Wikipedia, named in its List of network protocols (OSI model), its List of IP protocol numbers or its category of Internet protocols, whose usual abbreviation ends in the letter P.",
+	"set": "p-protocols",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"protocol",
+		"protocols"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "dns",
+			"forms": [
+				"dns",
+				"domain name system"
+			],
+			"reason": "Turns names into numeric addresses using a distributed database of records; it is a naming system and its abbreviation ends in S",
+			"duringPlay": true
+		},
+		{
+			"id": "ssh",
+			"forms": [
+				"ssh",
+				"secure shell"
+			],
+			"reason": "Opens an encrypted remote shell and can tunnel other traffic; its abbreviation ends in H",
+			"duringPlay": true
+		},
+		{
+			"id": "tls",
+			"forms": [
+				"tls",
+				"ssl",
+				"transport layer security",
+				"secure sockets layer"
+			],
+			"reason": "Encrypts a connection between two ends; its abbreviation ends in S, or L for its older name SSL",
+			"duringPlay": true
+		},
+		{
+			"id": "https",
+			"forms": [
+				"https",
+				"http secure",
+				"hypertext transfer protocol secure"
+			],
+			"reason": "The web protocol carried inside a TLS-encrypted connection; the S for secure puts the abbreviation outside the question",
+			"duringPlay": true
+		},
+		{
+			"id": "ftps",
+			"forms": [
+				"ftps",
+				"ftp over ssl",
+				"ftp over tls"
+			],
+			"reason": "FTP wrapped in TLS encryption; its abbreviation ends in S",
+			"duringPlay": true
+		},
+		{
+			"id": "ospf",
+			"forms": [
+				"ospf",
+				"open shortest path first"
+			],
+			"reason": "A link-state routing protocol in which routers flood a map of the network to each other; its abbreviation ends in F",
+			"duringPlay": true
+		},
+		{
+			"id": "tcp-ip-suite",
+			"forms": [
+				"tcp/ip",
+				"tcp ip",
+				"tcpip",
+				"internet protocol suite"
+			],
+			"reason": "The whole family of protocols that grew around two of its members; the question asks for one protocol, not the suite",
+			"duringPlay": true
+		},
+		{
+			"id": "telnet",
+			"forms": [
+				"telnet"
+			],
+			"reason": "A plain-text remote login protocol with no encryption; its name is not an abbreviation ending in P",
+			"duringPlay": true
+		},
+		{
+			"id": "mqtt",
+			"forms": [
+				"mqtt"
+			],
+			"reason": "A lightweight publish and subscribe messaging protocol for small devices; its abbreviation ends in T",
+			"duringPlay": true
+		},
+		{
+			"id": "quic",
+			"forms": [
+				"quic"
+			],
+			"reason": "A transport built on UDP that carries HTTP/3; its name ends in C",
+			"duringPlay": true
+		},
+		{
+			"id": "websocket",
+			"forms": [
+				"websocket",
+				"websockets",
+				"ws"
+			],
+			"reason": "Upgrades an HTTP connection into a two-way channel; its name does not end in P",
+			"duringPlay": true
+		},
+		{
+			"id": "link-layer",
+			"forms": [
+				"ethernet",
+				"wifi",
+				"wi-fi",
+				"bluetooth",
+				"802.11"
+			],
+			"reason": "Standards for how bits cross a cable or radio link; they sit below the network layer and are not named by an abbreviation ending in P",
+			"duringPlay": true
+		},
+		{
+			"id": "ipsec",
+			"forms": [
+				"ipsec"
+			],
+			"reason": "A suite that authenticates and encrypts network packets; its name ends in C",
+			"duringPlay": true
+		},
+		{
+			"id": "irc",
+			"forms": [
+				"irc",
+				"internet relay chat"
+			],
+			"reason": "An older text chat protocol organised in channels; its abbreviation ends in C",
+			"duringPlay": true
+		},
+		{
+			"id": "rpc",
+			"forms": [
+				"rpc",
+				"grpc",
+				"remote procedure call"
+			],
+			"reason": "A way for one program to call a function that runs on another machine; a style of call, and its abbreviation ends in C",
+			"duringPlay": true
+		},
+		{
+			"id": "file-sharing",
+			"forms": [
+				"smb",
+				"cifs",
+				"nfs",
+				"network file system"
+			],
+			"reason": "Network file-sharing protocols; their abbreviations end in B or S",
+			"duringPlay": true
+		},
+		{
+			"id": "other-stacks",
+			"forms": [
+				"ipx",
+				"spx",
+				"decnet",
+				"x.25",
+				"netbios"
+			],
+			"reason": "Protocols from other networking families",
+			"duringPlay": true
+		},
+		{
+			"id": "sign-in",
+			"forms": [
+				"kerberos",
+				"radius",
+				"tacacs"
+			],
+			"reason": "Network sign-in protocols; none has an abbreviation ending in P",
+			"duringPlay": true
+		},
+		{
+			"id": "old-lookup",
+			"forms": [
+				"gopher",
+				"finger",
+				"whois"
+			],
+			"reason": "Early information services on the net known by a plain name, not an abbreviation ending in P",
+			"duringPlay": true
+		},
+		{
+			"id": "igp",
+			"forms": [
+				"igp",
+				"interior gateway protocol"
+			],
+			"reason": "A class of routing protocols run inside one network; it names a category, not one protocol",
+			"duringPlay": true
+		},
+		{
+			"id": "routing-other",
+			"forms": [
+				"olsr",
+				"aodv",
+				"dsr",
+				"pim",
+				"bfd",
+				"mld",
+				"mpls",
+				"gre",
+				"atm"
+			],
+			"reason": "Routing, multicast, tunnelling, switching or link-checking technologies whose abbreviations do not end in P",
+			"duringPlay": true
+		},
+		{
+			"id": "web-tech",
+			"forms": [
+				"webdav",
+				"spdy",
+				"rest",
+				"webrtc"
+			],
+			"reason": "Web technologies built beside or on top of HTTP; their names do not end in P",
+			"duringPlay": true
+		},
+		{
+			"id": "p2p",
+			"forms": [
+				"p2p",
+				"peer to peer"
+			],
+			"reason": "A way of arranging a network so peers share the work, not one protocol",
+			"duringPlay": true
+		},
+		{
+			"id": "bittorrent",
+			"forms": [
+				"bittorrent"
+			],
+			"reason": "A file-sharing protocol, but its name is not an abbreviation ending in P",
+			"duringPlay": true
+		},
+		{
+			"id": "ping",
+			"forms": [
+				"ping"
+			],
+			"reason": "A tool that sends test messages and times the replies; it is a program, not a protocol",
+			"duringPlay": true
+		},
+		{
+			"id": "spf",
+			"forms": [
+				"spf"
+			],
+			"reason": "A check that a mail server may send for a domain; its abbreviation ends in F",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"epp",
+		"fxp",
+		"gtp"
+	],
+	"picks": [
+		"rip"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,1036 @@
+{
+	"prompt": "s-storage-medium",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "hard-disk-drive",
+			"signals": {
+				"panel": 1,
+				"views": 0.895522,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 0.984101,
+			"rank": 0,
+			"share": 0.284651,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "floppy-disk",
+			"signals": {
+				"panel": 0.985075,
+				"views": 0.970149,
+				"langs": 0.925373,
+				"crowd": 0.970149
+			},
+			"composite": 0.97281,
+			"rank": 1,
+			"share": 0.139227,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "usb-flash-drive",
+			"signals": {
+				"panel": 0.970149,
+				"views": 0.865672,
+				"langs": 0.955224,
+				"crowd": 0.985075
+			},
+			"composite": 0.959637,
+			"rank": 2,
+			"share": 0.086925,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "dvd",
+			"signals": {
+				"panel": 0.925373,
+				"views": 0.985075,
+				"langs": 0.970149,
+				"crowd": 0.895522
+			},
+			"composite": 0.952369,
+			"rank": 3,
+			"share": 0.061142,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ram",
+			"signals": {
+				"panel": 0.895522,
+				"views": 0.955224,
+				"langs": 0.985075,
+				"crowd": 0.850746
+			},
+			"composite": 0.934199,
+			"rank": 4,
+			"share": 0.046167,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ssd",
+			"signals": {
+				"panel": 0.955224,
+				"views": 0.910448,
+				"langs": 0.873134,
+				"crowd": 0.91791
+			},
+			"composite": 0.931603,
+			"rank": 5,
+			"share": 0.036539,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sd-card",
+			"signals": {
+				"panel": 0.940299,
+				"views": 0.940299,
+				"langs": 0.746269,
+				"crowd": 0.880597
+			},
+			"composite": 0.905775,
+			"rank": 6,
+			"share": 0.029906,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "punched-card",
+			"signals": {
+				"panel": 0.880597,
+				"views": 0.850746,
+				"langs": 0.828358,
+				"crowd": 0.955224
+			},
+			"composite": 0.905711,
+			"rank": 7,
+			"share": 0.025099,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blu-ray",
+			"signals": {
+				"panel": 0.791045,
+				"views": 1,
+				"langs": 0.940299,
+				"crowd": 0.761194
+			},
+			"composite": 0.898248,
+			"rank": 8,
+			"share": 0.02148,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cd-rom",
+			"signals": {
+				"panel": 0.910448,
+				"views": 0.820896,
+				"langs": 0.783582,
+				"crowd": 0.91791
+			},
+			"composite": 0.884977,
+			"rank": 9,
+			"share": 0.018671,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cassette-tape",
+			"signals": {
+				"panel": 0.850746,
+				"views": 0.925373,
+				"langs": 0.828358,
+				"crowd": 0.850746
+			},
+			"composite": 0.881765,
+			"rank": 10,
+			"share": 0.016439,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "magnetic-tape",
+			"signals": {
+				"panel": 0.865672,
+				"views": 0.641791,
+				"langs": 0.850746,
+				"crowd": 0.940299
+			},
+			"composite": 0.865801,
+			"rank": 11,
+			"share": 0.014627,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rom",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.791045,
+				"langs": 0.910448,
+				"crowd": 0.708955
+			},
+			"composite": 0.808241,
+			"rank": 12,
+			"share": 0.013133,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "memory-card",
+			"signals": {
+				"panel": 0.820896,
+				"views": 0.537313,
+				"langs": 0.873134,
+				"crowd": 0.850746
+			},
+			"composite": 0.805224,
+			"rank": 13,
+			"share": 0.011883,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "optical-disc",
+			"signals": {
+				"panel": 0.791045,
+				"views": 0.716418,
+				"langs": 0.80597,
+				"crowd": 0.708955
+			},
+			"composite": 0.770993,
+			"rank": 14,
+			"share": 0.010824,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "flash-memory",
+			"signals": {
+				"panel": 0.835821,
+				"views": 0.880597,
+				"langs": 0.895522,
+				"crowd": 0.283582
+			},
+			"composite": 0.76697,
+			"rank": 15,
+			"share": 0.009917,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "minidisc",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.80597,
+				"langs": 0.656716,
+				"crowd": 0.80597
+			},
+			"composite": 0.765996,
+			"rank": 16,
+			"share": 0.009132,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zip-drive",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.671642,
+				"langs": 0.589552,
+				"crowd": 0.80597
+			},
+			"composite": 0.737378,
+			"rank": 17,
+			"share": 0.008449,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "punched-tape",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.477612,
+				"langs": 0.686567,
+				"crowd": 0.80597
+			},
+			"composite": 0.719663,
+			"rank": 18,
+			"share": 0.007849,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "core-memory",
+			"signals": {
+				"panel": 0.656716,
+				"views": 0.731343,
+				"langs": 0.552239,
+				"crowd": 0.761194
+			},
+			"composite": 0.705775,
+			"rank": 19,
+			"share": 0.007318,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rom-cartridge",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.597015,
+				"langs": 0.671642,
+				"crowd": 0.708955
+			},
+			"composite": 0.691434,
+			"rank": 20,
+			"share": 0.006846,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hd-dvd",
+			"signals": {
+				"panel": 0.634328,
+				"views": 0.761194,
+				"langs": 0.783582,
+				"crowd": 0.283582
+			},
+			"composite": 0.652531,
+			"rank": 21,
+			"share": 0.006424,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cd-r",
+			"signals": {
+				"panel": 0.791045,
+				"views": 0.567164,
+				"langs": 0.589552,
+				"crowd": 0.283582
+			},
+			"composite": 0.639779,
+			"rank": 22,
+			"share": 0.006044,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eeprom",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.626866,
+				"langs": 0.731343,
+				"crowd": 0.626866
+			},
+			"composite": 0.636405,
+			"rank": 23,
+			"share": 0.005702,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cpu-cache",
+			"signals": {
+				"panel": 0.634328,
+				"views": 0.776119,
+				"langs": 0.619403,
+				"crowd": 0.283582
+			},
+			"composite": 0.632576,
+			"rank": 24,
+			"share": 0.005391,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "compactflash",
+			"signals": {
+				"panel": 0.604478,
+				"views": 0.61194,
+				"langs": 0.641791,
+				"crowd": 0.626866
+			},
+			"composite": 0.625438,
+			"rank": 25,
+			"share": 0.005109,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "drum-memory",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.313433,
+				"langs": 0.537313,
+				"crowd": 0.761194
+			},
+			"composite": 0.598572,
+			"rank": 26,
+			"share": 0.00485,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "memory-stick",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.552239,
+				"langs": 0.522388,
+				"crowd": 0.283582
+			},
+			"composite": 0.588774,
+			"rank": 27,
+			"share": 0.004614,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dna-data-storage",
+			"signals": {
+				"panel": 0.604478,
+				"views": 0.507463,
+				"langs": 0.179104,
+				"crowd": 0.708955
+			},
+			"composite": 0.588352,
+			"rank": 28,
+			"share": 0.004396,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cd-rw",
+			"signals": {
+				"panel": 0.716418,
+				"views": 0.492537,
+				"langs": 0.567164,
+				"crowd": 0.283582
+			},
+			"composite": 0.58514,
+			"rank": 29,
+			"share": 0.004196,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "universal-media-disc",
+			"signals": {
+				"panel": 0.58209,
+				"views": 0.686567,
+				"langs": 0.619403,
+				"crowd": 0.283582
+			},
+			"composite": 0.579364,
+			"rank": 30,
+			"share": 0.004011,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lto",
+			"signals": {
+				"panel": 0.358209,
+				"views": 0.835821,
+				"langs": 0.335821,
+				"crowd": 0.283582
+			},
+			"composite": 0.55782,
+			"rank": 31,
+			"share": 0.003839,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "processor-register",
+			"signals": {
+				"panel": 0.358209,
+				"views": 0.58209,
+				"langs": 0.761194,
+				"crowd": 0.283582
+			},
+			"composite": 0.548605,
+			"rank": 32,
+			"share": 0.003679,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eprom",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.522388,
+				"langs": 0.701493,
+				"crowd": 0.283582
+			},
+			"composite": 0.54523,
+			"rank": 33,
+			"share": 0.003531,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bubble-memory",
+			"signals": {
+				"panel": 0.358209,
+				"views": 0.328358,
+				"langs": 0.477612,
+				"crowd": 0.626866
+			},
+			"composite": 0.497859,
+			"rank": 34,
+			"share": 0.003393,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "jaz-drive",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.253731,
+				"langs": 0.246269,
+				"crowd": 0.626866
+			},
+			"composite": 0.489228,
+			"rank": 35,
+			"share": 0.003263,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "holographic-data-storage",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.164179,
+				"langs": 0.335821,
+				"crowd": 0.626866
+			},
+			"composite": 0.486502,
+			"rank": 36,
+			"share": 0.003142,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "m-disc",
+			"signals": {
+				"panel": 0.276119,
+				"views": 0.746269,
+				"langs": 0.208955,
+				"crowd": 0.283582
+			},
+			"composite": 0.481895,
+			"rank": 37,
+			"share": 0.003028,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "williams-tube",
+			"signals": {
+				"panel": 0.19403,
+				"views": 0.38806,
+				"langs": 0.440299,
+				"crowd": 0.626866
+			},
+			"composite": 0.462427,
+			"rank": 38,
+			"share": 0.002921,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "5d-optical-data-storage",
+			"signals": {
+				"panel": 0.276119,
+				"views": 0.701493,
+				"langs": 0.208955,
+				"crowd": 0.283582
+			},
+			"composite": 0.461648,
+			"rank": 39,
+			"share": 0.002821,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "prom",
+			"signals": {
+				"panel": 0.276119,
+				"views": 0.134328,
+				"langs": 0.716418,
+				"crowd": 0.283582
+			},
+			"composite": 0.441596,
+			"rank": 40,
+			"share": 0.002726,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "delay-line-memory",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.447761,
+				"langs": 0.380597,
+				"crowd": 0.626866
+			},
+			"composite": 0.438806,
+			"rank": 41,
+			"share": 0.002637,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "dvd-ram",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.402985,
+				"langs": 0.477612,
+				"crowd": 0.283582
+			},
+			"composite": 0.43488,
+			"rank": 42,
+			"share": 0.002552,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "core-rope-memory",
+			"signals": {
+				"panel": 0.276119,
+				"views": 0.656716,
+				"langs": 0.104478,
+				"crowd": 0.283582
+			},
+			"composite": 0.428683,
+			"rank": 43,
+			"share": 0.002472,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 8
+		},
+		{
+			"id": "xd-picture-card",
+			"signals": {
+				"panel": 0.358209,
+				"views": 0.358209,
+				"langs": 0.507463,
+				"crowd": 0.283582
+			},
+			"composite": 0.407528,
+			"rank": 44,
+			"share": 0.002397,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ram-drive",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.208955,
+				"langs": 0.477612,
+				"crowd": 0.283582
+			},
+			"composite": 0.405354,
+			"rank": 45,
+			"share": 0.002325,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hybrid-drive",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.238806,
+				"langs": 0.410448,
+				"crowd": 0.283582
+			},
+			"composite": 0.40172,
+			"rank": 46,
+			"share": 0.002257,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "microdrive",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.276119,
+				"langs": 0.298507,
+				"crowd": 0.283582
+			},
+			"composite": 0.39377,
+			"rank": 47,
+			"share": 0.002192,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "magneto-optical-drive",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.373134,
+				"langs": 0.044776,
+				"crowd": 0.283582
+			},
+			"composite": 0.377644,
+			"rank": 48,
+			"share": 0.00213,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "commodore-datasette",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.223881,
+				"langs": 0.156716,
+				"crowd": 0.283582
+			},
+			"composite": 0.368559,
+			"rank": 49,
+			"share": 0.002071,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "smartmedia",
+			"signals": {
+				"panel": 0.358209,
+				"views": 0.298507,
+				"langs": 0.410448,
+				"crowd": 0.283582
+			},
+			"composite": 0.357528,
+			"rank": 50,
+			"share": 0.002015,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "3d-xpoint",
+			"signals": {
+				"panel": 0.276119,
+				"views": 0.432836,
+				"langs": 0.246269,
+				"crowd": 0.283582
+			},
+			"composite": 0.344711,
+			"rank": 51,
+			"share": 0.001962,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "feram",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.462687,
+				"langs": 0.358209,
+				"crowd": 0.283582
+			},
+			"composite": 0.326411,
+			"rank": 52,
+			"share": 0.00191,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "disk-pack",
+			"signals": {
+				"panel": 0.485075,
+				"views": 0.059701,
+				"langs": 0.014925,
+				"crowd": 0.283582
+			},
+			"composite": 0.326314,
+			"rank": 53,
+			"share": 0.001862,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mram",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.41791,
+				"langs": 0.440299,
+				"crowd": 0.283582
+			},
+			"composite": 0.322875,
+			"rank": 54,
+			"share": 0.001815,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "superdisk",
+			"signals": {
+				"panel": 0.276119,
+				"views": 0.343284,
+				"langs": 0.156716,
+				"crowd": 0.283582
+			},
+			"composite": 0.293316,
+			"rank": 55,
+			"share": 0.00177,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "phase-change-memory",
+			"signals": {
+				"panel": 0.216418,
+				"views": 0.179104,
+				"langs": 0.380597,
+				"crowd": 0.283582
+			},
+			"composite": 0.292245,
+			"rank": 56,
+			"share": 0.001727,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "reram",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.276119,
+				"langs": 0.298507,
+				"crowd": 0.283582
+			},
+			"composite": 0.241499,
+			"rank": 57,
+			"share": 0.001686,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "quarter-inch-cartridge",
+			"signals": {
+				"panel": 0.216418,
+				"views": 0.104478,
+				"langs": 0.134328,
+				"crowd": 0.283582
+			},
+			"composite": 0.221804,
+			"rank": 58,
+			"share": 0.001646,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dds",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.19403,
+				"langs": 0.208955,
+				"crowd": 0.283582
+			},
+			"composite": 0.213628,
+			"rank": 59,
+			"share": 0.001608,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "racetrack-memory",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.089552,
+				"langs": 0.298507,
+				"crowd": 0.283582
+			},
+			"composite": 0.213108,
+			"rank": 60,
+			"share": 0.001572,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "selectron-tube",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.044776,
+				"langs": 0.268657,
+				"crowd": 0.283582
+			},
+			"composite": 0.198183,
+			"rank": 61,
+			"share": 0.001537,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "bernoulli-box",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.149254,
+				"langs": 0.104478,
+				"crowd": 0.283582
+			},
+			"composite": 0.194095,
+			"rank": 62,
+			"share": 0.001503,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "floptical",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.119403,
+				"langs": 0.074627,
+				"crowd": 0.283582
+			},
+			"composite": 0.185918,
+			"rank": 63,
+			"share": 0.00147,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dectape",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.074627,
+				"langs": 0.104478,
+				"crowd": 0.283582
+			},
+			"composite": 0.182738,
+			"rank": 64,
+			"share": 0.001439,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "twistor-memory",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.029851,
+				"langs": 0.044776,
+				"crowd": 0.283582
+			},
+			"composite": 0.168657,
+			"rank": 65,
+			"share": 0.001409,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "plated-wire-memory",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0.014925,
+				"langs": 0.044776,
+				"crowd": 0.283582
+			},
+			"composite": 0.166385,
+			"rank": 66,
+			"share": 0.00138,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mellon-optical-memory",
+			"signals": {
+				"panel": 0.089552,
+				"views": 0,
+				"langs": 0,
+				"crowd": 0.283582
+			},
+			"composite": 0.158663,
+			"rank": 67,
+			"share": 0.001352,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,802 @@
+{
+	"set": "computer-films",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"2001-a-space-odyssey": {
+			"langs": 79,
+			"views": 1668120,
+			"so": null,
+			"links": null
+		},
+		"colossus-the-forbin-project": {
+			"langs": 15,
+			"views": 170640,
+			"so": null,
+			"links": null
+		},
+		"the-computer-wore-tennis-shoes": {
+			"langs": 15,
+			"views": 62394,
+			"so": null,
+			"links": null
+		},
+		"demon-seed": {
+			"langs": 22,
+			"views": 72612,
+			"so": null,
+			"links": null
+		},
+		"blade-runner": {
+			"langs": 68,
+			"views": 1542582,
+			"so": null,
+			"links": null
+		},
+		"tron": {
+			"langs": 48,
+			"views": 414810,
+			"so": null,
+			"links": null
+		},
+		"wargames": {
+			"langs": 37,
+			"views": 468108,
+			"so": null,
+			"links": null
+		},
+		"brainstorm-1983": {
+			"langs": 19,
+			"views": 113394,
+			"so": null,
+			"links": null
+		},
+		"2010-the-year-we-make-contact": {
+			"langs": 32,
+			"views": 316380,
+			"so": null,
+			"links": null
+		},
+		"the-terminator": {
+			"langs": 88,
+			"views": 1315764,
+			"so": null,
+			"links": null
+		},
+		"terminator-2-judgment-day": {
+			"langs": 74,
+			"views": 1109562,
+			"so": null,
+			"links": null
+		},
+		"terminator-3-rise-of-the-machines": {
+			"langs": 59,
+			"views": 569946,
+			"so": null,
+			"links": null
+		},
+		"terminator-salvation": {
+			"langs": 54,
+			"views": 555018,
+			"so": null,
+			"links": null
+		},
+		"terminator-genisys": {
+			"langs": 52,
+			"views": 556980,
+			"so": null,
+			"links": null
+		},
+		"terminator-dark-fate": {
+			"langs": 46,
+			"views": 743850,
+			"so": null,
+			"links": null
+		},
+		"flight-of-the-navigator": {
+			"langs": 32,
+			"views": 199014,
+			"so": null,
+			"links": null
+		},
+		"short-circuit": {
+			"langs": 28,
+			"views": 260562,
+			"so": null,
+			"links": null
+		},
+		"short-circuit-2": {
+			"langs": 17,
+			"views": 70596,
+			"so": null,
+			"links": null
+		},
+		"star-trek-generations": {
+			"langs": 37,
+			"views": 222324,
+			"so": null,
+			"links": null
+		},
+		"star-trek-first-contact": {
+			"langs": 45,
+			"views": 245064,
+			"so": null,
+			"links": null
+		},
+		"star-trek-insurrection": {
+			"langs": 39,
+			"views": 155142,
+			"so": null,
+			"links": null
+		},
+		"star-trek-nemesis": {
+			"langs": 41,
+			"views": 226056,
+			"so": null,
+			"links": null
+		},
+		"hackers": {
+			"langs": 37,
+			"views": 323730,
+			"so": null,
+			"links": null
+		},
+		"johnny-mnemonic": {
+			"langs": 34,
+			"views": 221592,
+			"so": null,
+			"links": null
+		},
+		"the-net-1995": {
+			"langs": 37,
+			"views": 102552,
+			"so": null,
+			"links": null
+		},
+		"enemy-of-the-state": {
+			"langs": 39,
+			"views": 401190,
+			"so": null,
+			"links": null
+		},
+		"lost-in-space-film": {
+			"langs": 29,
+			"views": 174228,
+			"so": null,
+			"links": null
+		},
+		"bicentennial-man": {
+			"langs": 34,
+			"views": 326880,
+			"so": null,
+			"links": null
+		},
+		"the-matrix": {
+			"langs": 86,
+			"views": 1661088,
+			"so": null,
+			"links": null
+		},
+		"the-matrix-reloaded": {
+			"langs": 53,
+			"views": 520002,
+			"so": null,
+			"links": null
+		},
+		"the-matrix-revolutions": {
+			"langs": 53,
+			"views": 431136,
+			"so": null,
+			"links": null
+		},
+		"the-matrix-resurrections": {
+			"langs": 48,
+			"views": 869388,
+			"so": null,
+			"links": null
+		},
+		"the-thirteenth-floor": {
+			"langs": 28,
+			"views": 155838,
+			"so": null,
+			"links": null
+		},
+		"universal-soldier-the-return": {
+			"langs": 25,
+			"views": 74670,
+			"so": null,
+			"links": null
+		},
+		"virus-1999": {
+			"langs": 28,
+			"views": 91716,
+			"so": null,
+			"links": null
+		},
+		"ai-artificial-intelligence": {
+			"langs": 54,
+			"views": 797544,
+			"so": null,
+			"links": null
+		},
+		"swordfish": {
+			"langs": 35,
+			"views": 191268,
+			"so": null,
+			"links": null
+		},
+		"simone": {
+			"langs": 27,
+			"views": 104676,
+			"so": null,
+			"links": null
+		},
+		"i-robot": {
+			"langs": 51,
+			"views": 2285874,
+			"so": null,
+			"links": null
+		},
+		"the-hitchhikers-guide-to-the-galaxy": {
+			"langs": 30,
+			"views": 267186,
+			"so": null,
+			"links": null
+		},
+		"live-free-or-die-hard": {
+			"langs": 54,
+			"views": 269064,
+			"so": null,
+			"links": null
+		},
+		"eagle-eye": {
+			"langs": 39,
+			"views": 239628,
+			"so": null,
+			"links": null
+		},
+		"iron-man": {
+			"langs": 72,
+			"views": 945054,
+			"so": null,
+			"links": null
+		},
+		"iron-man-2": {
+			"langs": 68,
+			"views": 530922,
+			"so": null,
+			"links": null
+		},
+		"iron-man-3": {
+			"langs": 64,
+			"views": 536802,
+			"so": null,
+			"links": null
+		},
+		"moon-2009": {
+			"langs": 37,
+			"views": 385578,
+			"so": null,
+			"links": null
+		},
+		"wreck-it-ralph": {
+			"langs": 68,
+			"views": 434100,
+			"so": null,
+			"links": null
+		},
+		"her": {
+			"langs": 55,
+			"views": 748842,
+			"so": null,
+			"links": null
+		},
+		"automata": {
+			"langs": 22,
+			"views": 76518,
+			"so": null,
+			"links": null
+		},
+		"transcendence": {
+			"langs": 40,
+			"views": 241044,
+			"so": null,
+			"links": null
+		},
+		"interstellar": {
+			"langs": 85,
+			"views": 3605832,
+			"so": null,
+			"links": null
+		},
+		"vice-2015": {
+			"langs": 18,
+			"views": 19704,
+			"so": null,
+			"links": null
+		},
+		"ex-machina": {
+			"langs": 45,
+			"views": 771726,
+			"so": null,
+			"links": null
+		},
+		"avengers-age-of-ultron": {
+			"langs": 75,
+			"views": 719766,
+			"so": null,
+			"links": null
+		},
+		"morgan-2016": {
+			"langs": 16,
+			"views": 82314,
+			"so": null,
+			"links": null
+		},
+		"upgrade": {
+			"langs": 25,
+			"views": 304632,
+			"so": null,
+			"links": null
+		},
+		"tau": {
+			"langs": 20,
+			"views": 33558,
+			"so": null,
+			"links": null
+		},
+		"tron-legacy": {
+			"langs": 46,
+			"views": 415116,
+			"so": null,
+			"links": null
+		},
+		"tron-ares": {
+			"langs": 32,
+			"views": 678342,
+			"so": null,
+			"links": null
+		},
+		"free-guy": {
+			"langs": 41,
+			"views": 486186,
+			"so": null,
+			"links": null
+		},
+		"the-creator": {
+			"langs": 37,
+			"views": 587406,
+			"so": null,
+			"links": null
+		},
+		"m3gan": {
+			"langs": 34,
+			"views": 475410,
+			"so": null,
+			"links": null
+		},
+		"m3gan-2-0": {
+			"langs": 30,
+			"views": 402720,
+			"so": null,
+			"links": null
+		},
+		"person-of-interest": {
+			"langs": 40,
+			"views": 1673454,
+			"so": null,
+			"links": null
+		},
+		"desk-set": {
+			"langs": 18,
+			"views": 35052,
+			"so": null,
+			"links": null
+		},
+		"alphaville": {
+			"langs": 33,
+			"views": 82452,
+			"so": null,
+			"links": null
+		},
+		"billion-dollar-brain": {
+			"langs": 20,
+			"views": 57846,
+			"so": null,
+			"links": null
+		},
+		"the-andromeda-strain": {
+			"langs": 28,
+			"views": 157782,
+			"so": null,
+			"links": null
+		},
+		"revenge-of-the-nerds": {
+			"langs": 23,
+			"views": 257670,
+			"so": null,
+			"links": null
+		},
+		"pi": {
+			"langs": 32,
+			"views": 265980,
+			"so": null,
+			"links": null
+		},
+		"pirates-of-silicon-valley": {
+			"langs": 20,
+			"views": 102252,
+			"so": null,
+			"links": null
+		},
+		"the-social-network": {
+			"langs": 64,
+			"views": 987936,
+			"so": null,
+			"links": null
+		},
+		"jobs": {
+			"langs": 37,
+			"views": 160272,
+			"so": null,
+			"links": null
+		},
+		"the-imitation-game": {
+			"langs": 60,
+			"views": 833976,
+			"so": null,
+			"links": null
+		},
+		"steve-jobs-film": {
+			"langs": 42,
+			"views": 301854,
+			"so": null,
+			"links": null
+		},
+		"everything-everywhere-all-at-once": {
+			"langs": 58,
+			"views": 1472274,
+			"so": null,
+			"links": null
+		},
+		"the-it-crowd": {
+			"langs": 32,
+			"views": 423330,
+			"so": null,
+			"links": null
+		},
+		"halt-and-catch-fire": {
+			"langs": 25,
+			"views": 306192,
+			"so": null,
+			"links": null
+		},
+		"silicon-valley-tv": {
+			"langs": 31,
+			"views": 632268,
+			"so": null,
+			"links": null
+		},
+		"the-italian-job-1969": {
+			"langs": 31,
+			"views": 220290,
+			"so": null,
+			"links": null
+		},
+		"the-italian-job-2003": {
+			"langs": 45,
+			"views": 381720,
+			"so": null,
+			"links": null
+		},
+		"ferris-buellers-day-off": {
+			"langs": 37,
+			"views": 793044,
+			"so": null,
+			"links": null
+		},
+		"sneakers": {
+			"langs": 28,
+			"views": 220986,
+			"so": null,
+			"links": null
+		},
+		"blank-check": {
+			"langs": 15,
+			"views": 146442,
+			"so": null,
+			"links": null
+		},
+		"under-siege-2-dark-territory": {
+			"langs": 30,
+			"views": 161586,
+			"so": null,
+			"links": null
+		},
+		"entrapment": {
+			"langs": 36,
+			"views": 166890,
+			"so": null,
+			"links": null
+		},
+		"the-score": {
+			"langs": 34,
+			"views": 239544,
+			"so": null,
+			"links": null
+		},
+		"whats-the-worst-that-could-happen": {
+			"langs": 17,
+			"views": 43704,
+			"so": null,
+			"links": null
+		},
+		"sky-captain-and-the-world-of-tomorrow": {
+			"langs": 34,
+			"views": 115248,
+			"so": null,
+			"links": null
+		},
+		"the-incredibles": {
+			"langs": 77,
+			"views": 729978,
+			"so": null,
+			"links": null
+		},
+		"firewall": {
+			"langs": 29,
+			"views": 50028,
+			"so": null,
+			"links": null
+		},
+		"the-net-2-0": {
+			"langs": 16,
+			"views": 8604,
+			"so": null,
+			"links": null
+		},
+		"wall-e": {
+			"langs": 90,
+			"views": 778368,
+			"so": null,
+			"links": null
+		},
+		"untraceable": {
+			"langs": 30,
+			"views": 63432,
+			"so": null,
+			"links": null
+		},
+		"robot-and-frank": {
+			"langs": 18,
+			"views": 56412,
+			"so": null,
+			"links": null
+		},
+		"the-fifth-estate": {
+			"langs": 37,
+			"views": 69294,
+			"so": null,
+			"links": null
+		},
+		"disconnect": {
+			"langs": 19,
+			"views": 106344,
+			"so": null,
+			"links": null
+		},
+		"open-windows": {
+			"langs": 17,
+			"views": 27834,
+			"so": null,
+			"links": null
+		},
+		"who-am-i": {
+			"langs": 24,
+			"views": 41568,
+			"so": null,
+			"links": null
+		},
+		"blackhat": {
+			"langs": 31,
+			"views": 199728,
+			"so": null,
+			"links": null
+		},
+		"chappie": {
+			"langs": 43,
+			"views": 266580,
+			"so": null,
+			"links": null
+		},
+		"snowden": {
+			"langs": 34,
+			"views": 223860,
+			"so": null,
+			"links": null
+		},
+		"it-film": {
+			"langs": 16,
+			"views": 65724,
+			"so": null,
+			"links": null
+		},
+		"anon": {
+			"langs": 23,
+			"views": 75684,
+			"so": null,
+			"links": null
+		},
+		"csi-cyber": {
+			"langs": 28,
+			"views": 71238,
+			"so": null,
+			"links": null
+		},
+		"scorpion-tv-series": {
+			"langs": 25,
+			"views": 291192,
+			"so": null,
+			"links": null
+		},
+		"mr-robot": {
+			"langs": 47,
+			"views": 617166,
+			"so": null,
+			"links": null
+		},
+		"the-lawnmower-man": {
+			"langs": 24,
+			"views": 217230,
+			"so": null,
+			"links": null
+		},
+		"virtuosity": {
+			"langs": 27,
+			"views": 90,
+			"so": null,
+			"links": null
+		},
+		"ready-player-one": {
+			"langs": 46,
+			"views": 811176,
+			"so": null,
+			"links": null
+		},
+		"antitrust": {
+			"langs": 20,
+			"views": 47994,
+			"so": null,
+			"links": null
+		},
+		"devs": {
+			"langs": 17,
+			"views": 283566,
+			"so": null,
+			"links": null
+		},
+		"upload": {
+			"langs": 17,
+			"views": 338724,
+			"so": null,
+			"links": null
+		},
+		"humans-tv": {
+			"langs": 17,
+			"views": 235350,
+			"so": null,
+			"links": null
+		},
+		"westworld-1973": {
+			"langs": 34,
+			"views": 263184,
+			"so": null,
+			"links": null
+		},
+		"westworld-tv": {
+			"langs": 49,
+			"views": 948636,
+			"so": null,
+			"links": null
+		},
+		"atlas-2024": {
+			"langs": 22,
+			"views": 143634,
+			"so": null,
+			"links": null
+		},
+		"subservience": {
+			"langs": 15,
+			"views": 456666,
+			"so": null,
+			"links": null
+		},
+		"i-am-mother": {
+			"langs": 25,
+			"views": 165684,
+			"so": null,
+			"links": null
+		},
+		"the-mitchells-vs-the-machines": {
+			"langs": 55,
+			"views": 274542,
+			"so": null,
+			"links": null
+		},
+		"companion-2025": {
+			"langs": 32,
+			"views": 1070802,
+			"so": null,
+			"links": null
+		},
+		"existenz": {
+			"langs": 25,
+			"views": 202878,
+			"so": null,
+			"links": null
+		},
+		"pantheon": {
+			"langs": 9,
+			"views": 469116,
+			"so": null,
+			"links": null
+		},
+		"the-machine-2013": {
+			"langs": 12,
+			"views": 32148,
+			"so": null,
+			"links": null
+		},
+		"searching": {
+			"langs": 28,
+			"views": 262320,
+			"so": null,
+			"links": null
+		},
+		"computer-chess": {
+			"langs": 6,
+			"views": 11244,
+			"so": null,
+			"links": null
+		},
+		"almost-human": {
+			"langs": 19,
+			"views": 72324,
+			"so": null,
+			"links": null
+		},
+		"knight-rider": {
+			"langs": 39,
+			"views": 307578,
+			"so": null,
+			"links": null
+		},
+		"dark-web-cicada-3301": {
+			"langs": 9,
+			"views": 77208,
+			"so": null,
+			"links": null
+		},
+		"archive-2020": {
+			"langs": 14,
+			"views": 93330,
+			"so": null,
+			"links": null
+		},
+		"unfriended": {
+			"langs": 27,
+			"views": 169116,
+			"so": null,
+			"links": null
+		},
+		"weird-science": {
+			"langs": 28,
+			"views": 316134,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,6234 @@
+{
+	"id": "tech-founders",
+	"title": "Founders of well-known tech companies",
+	"rule": "curated",
+	"scope": "A person who started a company that most people have heard of and that makes technology, where English Wikipedia's article on the company lists them under Founder or Founders (even if they have no article of their own), or their own article's opening or fact box says they founded or co-founded it; a company counts as tech if the opening or fact box of its article calls it technology, software, internet, online, e-commerce, streaming, social media, social network, computer, computing, electronics, semiconductor, hardware, artificial intelligence, networking or telecommunications, or a maker of video games, a website or an app, or if one of Wikipedia's lists of the largest technology, internet or software companies names it, or its article is in a Wikipedia category of technology, software, internet, online, video game or electronics companies; it is well known if its article, or the article on the product, site or app it is known for, exists in at least 25 language editions; the founder of a group counts through the company that carries the group's name and that the group is known for, when that company passes these tests (Samsung and LG through their electronics makers, SoftBank through the mobile phone company that began as Vodafone Japan), while a group whose best-known business is not technology stays out; a person known only as a company's later chief executive, an early employee, an investor or an inventor does not count, and nor do creators of languages, systems or currencies that are not companies, products and fictional characters; but anyone the fact box or their own article names as a founder counts, whatever else they are known for.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "chad-hurley",
+			"label": "Chad Hurley",
+			"wikidata": "Q370299",
+			"aliases": [
+				"Hurley"
+			],
+			"explain": {
+				"standard": "A co-founder of the video site YouTube, which he ran as chief executive until 2010; earlier he designed PayPal's original logo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chad_Hurley",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chad Hurley"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jawed-karim",
+			"label": "Jawed Karim",
+			"wikidata": "Q76694",
+			"aliases": [
+				"Karim"
+			],
+			"explain": {
+				"standard": "Uploaded YouTube's first clip, \"Me at the zoo\", in April 2005, as one of its three founders; he had designed PayPal's anti-fraud system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jawed_Karim",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Jawed Karim"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steve-chen",
+			"label": "Steve Chen",
+			"wikidata": "Q379396",
+			"aliases": [],
+			"explain": {
+				"standard": "One of YouTube's three founders and its chief technology officer; he later started AVOS Systems and the video app MixBit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steve_Chen",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Steve Chen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "larry-page",
+			"label": "Larry Page",
+			"wikidata": "Q4934",
+			"aliases": [
+				"Lawrence Page",
+				"Page",
+				"Larry and"
+			],
+			"explain": {
+				"standard": "Began Google as BackRub, his Stanford research into how web pages link to one another, and built it into a company with Sergey Brin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Larry_Page",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Larry Page"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sergey-brin",
+			"label": "Sergey Brin",
+			"wikidata": "Q92764",
+			"aliases": [
+				"Sergei Brin",
+				"Sergey",
+				"Brin"
+			],
+			"explain": {
+				"standard": "With Larry Page, devised PageRank, the method that ranks search results by incoming links, and started Google around it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sergey_Brin",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sergey Brin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jack-dorsey",
+			"label": "Jack Dorsey",
+			"wikidata": "Q335552",
+			"aliases": [
+				"Dorsey"
+			],
+			"explain": {
+				"standard": "Twitter co-founder who then started the payments company Block, whose products include Square and Cash App"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jack_Dorsey",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jack Dorsey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "noah-glass",
+			"label": "Noah Glass",
+			"wikidata": "Q6596009",
+			"aliases": [
+				"Noah",
+				"Glass"
+			],
+			"explain": {
+				"standard": "Came up with the name Twitter, first spelled Twttr, as a co-founder of the site and of the podcasting company Odeo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Noah_Glass",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Noah Glass"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "biz-stone",
+			"label": "Biz Stone",
+			"wikidata": "Q879247",
+			"aliases": [
+				"Biz",
+				"Christopher Stone",
+				"Stone"
+			],
+			"explain": {
+				"standard": "Teamed up with Jack Dorsey and Evan Williams to start Twitter, then built Jelly, a picture-based search engine that Pinterest bought in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Biz_Stone",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Biz Stone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evan-williams",
+			"label": "Evan Williams",
+			"wikidata": "Q561960",
+			"aliases": [
+				"Ev Williams",
+				"Williams"
+			],
+			"explain": {
+				"standard": "Created the blogging service Blogger, then helped start Twitter and later the publishing site Medium"
+			},
+			"link": "https://en.wikipedia.org/wiki/Evan_Williams_(internet_entrepreneur)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Evan Williams (internet entrepreneur)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bill-gates",
+			"label": "Bill Gates",
+			"wikidata": "Q5284",
+			"aliases": [
+				"William Gates",
+				"William Henry Gates",
+				"Gates",
+				"Bill G"
+			],
+			"explain": {
+				"standard": "With Paul Allen, formed Microsoft in 1975, a software firm that began by selling a version of BASIC for the Altair 8800 microcomputer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bill_Gates",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bill Gates"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paul-allen",
+			"label": "Paul Allen",
+			"wikidata": "Q162005",
+			"aliases": [
+				"Allen"
+			],
+			"explain": {
+				"standard": "Came up with the name Micro-Soft, from microcomputer and software, when he and Bill Gates formed the company in 1975"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paul_Allen",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Paul Allen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steve-jobs",
+			"label": "Steve Jobs",
+			"wikidata": "Q19837",
+			"aliases": [
+				"Steven Jobs",
+				"Steven Paul Jobs",
+				"Jobs"
+			],
+			"explain": {
+				"standard": "With Steve Wozniak, started the computer maker Apple in 1976, then NeXT, and in 1986 bought Lucasfilm's graphics unit, which became Pixar"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steve_Jobs",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Steve Jobs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steve-wozniak",
+			"label": "Steve Wozniak",
+			"wikidata": "Q483382",
+			"aliases": [
+				"Woz",
+				"Stephen Wozniak",
+				"Wozniak"
+			],
+			"explain": {
+				"standard": "Designed the Apple II, which launched in 1977, and with Steve Jobs started Apple, the personal-computer company that sold it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steve_Wozniak",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Steve Wozniak"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ronald-wayne",
+			"label": "Ronald Wayne",
+			"wikidata": "Q332591",
+			"aliases": [
+				"Ron Wayne",
+				"Wayne"
+			],
+			"explain": {
+				"standard": "One of the three founders of the computer maker Apple; he drafted the 1976 partnership agreement and held a 10 per cent stake as tie-breaker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ronald_Wayne",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ronald Wayne"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kevin-systrom",
+			"label": "Kevin Systrom",
+			"wikidata": "Q10314243",
+			"aliases": [
+				"Systrom"
+			],
+			"explain": {
+				"standard": "Created the photo-sharing app Instagram with Mike Krieger, then in 2023 launched the AI news app Artifact with him"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kevin_Systrom",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kevin Systrom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mike-krieger",
+			"label": "Mike Krieger",
+			"wikidata": "Q10329947",
+			"aliases": [
+				"Michel Krieger",
+				"Krieger"
+			],
+			"explain": {
+				"standard": "Chief technology officer of the photo-sharing app Instagram while it grew to a billion monthly users, after starting it with Kevin Systrom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mike_Krieger",
+			"facts": {
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "Mike Krieger"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reed-hastings",
+			"label": "Reed Hastings",
+			"wikidata": "Q7306657",
+			"aliases": [
+				"Reed",
+				"Wilmot Reed Hastings",
+				"Hastings"
+			],
+			"explain": {
+				"standard": "Launched Netflix in 1997 with Marc Randolph, when it was a DVD rental service that sent discs by mail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reed_Hastings",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Reed Hastings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marc-randolph",
+			"label": "Marc Randolph",
+			"wikidata": "Q18341330",
+			"aliases": [
+				"Randolph"
+			],
+			"explain": {
+				"standard": "Netflix's first chief executive, who started the company with Reed Hastings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marc_Randolph",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Marc Randolph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jan-koum",
+			"label": "Jan Koum",
+			"wikidata": "Q15737800",
+			"aliases": [
+				"Jan",
+				"Koum"
+			],
+			"explain": {
+				"standard": "Built the mobile messaging app WhatsApp with Brian Acton, and sold it to Facebook in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jan_Koum",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jan Koum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brian-acton",
+			"label": "Brian Acton",
+			"wikidata": "Q15778935",
+			"aliases": [
+				"Acton"
+			],
+			"explain": {
+				"standard": "After working at Yahoo!, started WhatsApp in 2009 with Jan Koum; later he co-founded the Signal Foundation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brian_Acton",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brian Acton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fusajiro-yamauchi",
+			"label": "Fusajiro Yamauchi",
+			"wikidata": "Q456052",
+			"aliases": [
+				"Yamauchi"
+			],
+			"explain": {
+				"standard": "Opened a shop in 1889 making hanafuda playing cards by hand, the start of Nintendo, the video game company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fusajiro_Yamauchi",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Fusajiro Yamauchi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jeff-bezos",
+			"label": "Jeff Bezos",
+			"wikidata": "Q312556",
+			"aliases": [
+				"Jeff",
+				"Jeffrey Bezos",
+				"Jeffrey Preston Bezos",
+				"Bezos",
+				"Jeff B"
+			],
+			"explain": {
+				"standard": "Set up Amazon in 1994 as an online bookstore under the name Cadabra"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jeff_Bezos",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jeff Bezos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jerry-yang",
+			"label": "Jerry Yang",
+			"wikidata": "Q215284",
+			"aliases": [
+				"Yang"
+			],
+			"explain": {
+				"standard": "Began Yahoo! at Stanford with David Filo in 1994 as a directory of other websites"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jerry_Yang",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jerry Yang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "david-filo",
+			"label": "David Filo",
+			"wikidata": "Q347886",
+			"aliases": [
+				"Filo"
+			],
+			"explain": {
+				"standard": "Wrote the program that built Yahoo!'s web pages as visitors opened them, as a co-founder with Jerry Yang"
+			},
+			"link": "https://en.wikipedia.org/wiki/David_Filo",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "David Filo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pavel-durov",
+			"label": "Pavel Durov",
+			"wikidata": "Q149067",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founded the social network VK in 2006, then developed the messaging app Telegram with Nikolai Durov in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pavel_Durov",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Pavel Durov"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nikolai-durov",
+			"label": "Nikolai Durov",
+			"wikidata": "Q7035781",
+			"aliases": [
+				"Nikolay Durov"
+			],
+			"explain": {
+				"standard": "Programmer and mathematician who helped found the social network VK and later the messaging app Telegram"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nikolai_Durov",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Nikolai Durov"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fredrik-idestam",
+			"label": "Fredrik Idestam",
+			"wikidata": "Q2271104",
+			"aliases": [
+				"Knut Fredrik Idestam",
+				"Idestam"
+			],
+			"explain": {
+				"standard": "Set up a wood-pulp mill by the rapids at Tampere in 1865, the start of Nokia, now a telecommunications company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fredrik_Idestam",
+			"facts": {
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Fredrik Idestam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leo-mechelin",
+			"label": "Leo Mechelin",
+			"wikidata": "Q2668824",
+			"aliases": [
+				"Leopold Mechelin",
+				"Mechelin"
+			],
+			"explain": {
+				"standard": "Joined Fredrik Idestam in 1871 to form Nokia Ab, named after the town beside the pair's second pulp mill"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leo_Mechelin",
+			"facts": {
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Leo Mechelin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eduard-polon",
+			"label": "Eduard Polón",
+			"wikidata": "Q11856578",
+			"aliases": [
+				"Polón"
+			],
+			"explain": {
+				"standard": "Founded the Finnish Rubber Works, which opened a factory beside the town of Nokia in 1904; the group later became Nokia, the telecoms firm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eduard_Polón",
+			"facts": {
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Eduard Polón"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "george-w-fairchild",
+			"label": "George Winthrop Fairchild",
+			"wikidata": "Q3102015",
+			"aliases": [
+				"George Fairchild",
+				"Fairchild"
+			],
+			"explain": {
+				"standard": "One of the three founders of IBM, which began in 1911 as the Computing-Tabulating-Recording Company; he chaired it from 1915 to 1924"
+			},
+			"link": "https://en.wikipedia.org/wiki/George_Winthrop_Fairchild",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "George Winthrop Fairchild"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charles-r-flint",
+			"label": "Charles Ranlett Flint",
+			"wikidata": "Q2960084",
+			"aliases": [
+				"Charles Flint",
+				"Flint"
+			],
+			"explain": {
+				"standard": "Merged four firms in 1911 to create the business that grew into IBM, called Computing-Tabulating-Recording at first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_Ranlett_Flint",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles Ranlett Flint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "herman-hollerith",
+			"label": "Herman Hollerith",
+			"wikidata": "Q192145",
+			"aliases": [
+				"Herman",
+				"Hollerith"
+			],
+			"explain": {
+				"standard": "Built punched-card machines that counted the 1890 US census, and founded the Tabulating Machine Company, later part of IBM"
+			},
+			"link": "https://en.wikipedia.org/wiki/Herman_Hollerith",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Herman Hollerith"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "niklas-zennstrom",
+			"label": "Niklas Zennström",
+			"wikidata": "Q92634",
+			"aliases": [
+				"Niklas",
+				"Zennström"
+			],
+			"explain": {
+				"standard": "With Janus Friis, built the file-sharing service Kazaa, then the internet-calling service Skype, which he led as chief executive to 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Niklas_Zennström",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Niklas Zennström"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "janus-friis",
+			"label": "Janus Friis",
+			"wikidata": "Q92771",
+			"aliases": [
+				"Friis"
+			],
+			"explain": {
+				"standard": "Teamed with Niklas Zennström on the file-sharing app Kazaa and then the calling app Skype, which they sold to eBay in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Janus_Friis",
+			"facts": {
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "Janus Friis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "daniel-ek",
+			"label": "Daniel Ek",
+			"wikidata": "Q901670",
+			"aliases": [
+				"Ek"
+			],
+			"explain": {
+				"standard": "Set up Spotify in Stockholm in 2006 with Martin Lorentzon, and launched the music-streaming service in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daniel_Ek",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Daniel Ek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "martin-lorentzon",
+			"label": "Martin Lorentzon",
+			"wikidata": "Q62098183",
+			"aliases": [
+				"Lorentzon"
+			],
+			"explain": {
+				"standard": "Had started the online-marketing company Tradedoubler before founding the music-streaming service Spotify with Daniel Ek in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Martin_Lorentzon",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Martin Lorentzon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elon-musk",
+			"label": "Elon Musk",
+			"wikidata": "Q317521",
+			"aliases": [
+				"Elon",
+				"Musk"
+			],
+			"explain": {
+				"standard": "Founded the rocket company SpaceX in 2002, and co-founded the web software firm Zip2, X.com (which merged into PayPal) and OpenAI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elon_Musk",
+			"facts": {
+				"country": "ZA"
+			},
+			"lookup": {
+				"wiki": "Elon Musk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sam-altman",
+			"label": "Sam Altman",
+			"wikidata": "Q7407093",
+			"aliases": [
+				"Samuel Altman",
+				"Altman"
+			],
+			"explain": {
+				"standard": "Co-founded OpenAI in 2015, the AI company that released the ChatGPT chatbot in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sam_Altman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sam Altman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ilya-sutskever",
+			"label": "Ilya Sutskever",
+			"wikidata": "Q21712134",
+			"aliases": [
+				"Sutskever"
+			],
+			"explain": {
+				"standard": "Left Google in 2015 to help start OpenAI as its chief scientist, and in 2024 co-founded the start-up Safe Superintelligence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ilya_Sutskever",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Ilya Sutskever"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "greg-brockman",
+			"label": "Greg Brockman",
+			"wikidata": "Q100604534",
+			"aliases": [
+				"Greg",
+				"Gregory Brockman",
+				"Brockman"
+			],
+			"explain": {
+				"standard": "Became chief technology officer of the payments company Stripe in 2013, then helped start the AI company OpenAI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Greg_Brockman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Greg Brockman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trevor-blackwell",
+			"label": "Trevor Blackwell",
+			"wikidata": "Q4088422",
+			"aliases": [
+				"Trevor",
+				"Blackwell"
+			],
+			"explain": {
+				"standard": "Founder of Anybots, a maker of humanoid robots, and co-founder in 2005 of Y Combinator, a company that funds and coaches new start-ups"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trevor_Blackwell",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Trevor Blackwell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-noyce",
+			"label": "Robert Noyce",
+			"wikidata": "Q241735",
+			"aliases": [
+				"Bob Noyce",
+				"Noyce"
+			],
+			"explain": {
+				"standard": "Credited with the first integrated circuit on a silicon chip, he started the chip makers Fairchild Semiconductor and Intel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Noyce",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Robert Noyce"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gordon-moore",
+			"label": "Gordon Moore",
+			"wikidata": "Q243969",
+			"aliases": [
+				"Gordon E. Moore",
+				"Moore"
+			],
+			"explain": {
+				"standard": "Observed that the transistors on a chip double about every two years, known as Moore's law, and co-founded Intel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gordon_Moore",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gordon Moore"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ren-zhengfei",
+			"label": "Ren Zhengfei",
+			"wikidata": "Q712802",
+			"aliases": [
+				"Ren"
+			],
+			"explain": {
+				"standard": "Founded Huawei in Shenzhen in 1987, a company whose main lines are telephone-network equipment and smartphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ren_Zhengfei",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Ren Zhengfei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peter-thiel",
+			"label": "Peter Thiel",
+			"wikidata": "Q705525",
+			"aliases": [
+				"Pete Thiel",
+				"Thiel"
+			],
+			"explain": {
+				"standard": "Started PayPal alongside Max Levchin and others, then the software company Palantir Technologies and the investment firm Founders Fund"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peter_Thiel",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Peter Thiel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "max-levchin",
+			"label": "Max Levchin",
+			"wikidata": "Q93014",
+			"aliases": [
+				"Levchin"
+			],
+			"explain": {
+				"standard": "Technology chief of PayPal, which he started in 1998 under its first name, Confinity; he later started the payments firm Affirm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Max_Levchin",
+			"facts": {
+				"country": "UA"
+			},
+			"lookup": {
+				"wiki": "Max Levchin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yu-pan",
+			"label": "Yu Pan",
+			"wikidata": "Q19866080",
+			"aliases": [],
+			"explain": {
+				"standard": "One of PayPal's six original founders, and later the first employee hired at YouTube"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yu_Pan",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Yu Pan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "luke-nosek",
+			"label": "Luke Nosek",
+			"wikidata": "Q6702205",
+			"aliases": [
+				"Nosek"
+			],
+			"explain": {
+				"standard": "One of PayPal's founders, from its start as Confinity in 1998, and later of the investment firm Founders Fund"
+			},
+			"link": "https://en.wikipedia.org/wiki/Luke_Nosek",
+			"facts": {
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "Luke Nosek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ken-howery",
+			"label": "Ken Howery",
+			"wikidata": "Q6387836",
+			"aliases": [
+				"Kenneth Howery",
+				"Howery"
+			],
+			"explain": {
+				"standard": "One of PayPal's founders, and later of the investment firm Founders Fund"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ken_Howery",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ken Howery"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pierre-omidyar",
+			"label": "Pierre Omidyar",
+			"wikidata": "Q348483",
+			"aliases": [
+				"Pierre",
+				"Omidyar"
+			],
+			"explain": {
+				"standard": "Founded eBay in 1995 as AuctionWeb; its first sale was a broken laser pointer for $14.83"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pierre_Omidyar",
+			"facts": {
+				"country": "IR"
+			},
+			"lookup": {
+				"wiki": "Pierre Omidyar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lei-jun",
+			"label": "Lei Jun",
+			"wikidata": "Q9000717",
+			"aliases": [],
+			"explain": {
+				"standard": "Computer engineer who founded Xiaomi in 2010, the Chinese maker of smartphones and other electronics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lei_Jun",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Lei Jun"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lin-bin",
+			"label": "Lin Bin",
+			"wikidata": "Q18745545",
+			"aliases": [],
+			"explain": {
+				"standard": "Engineering director at Google before starting Xiaomi with Lei Jun in 2010, where he served as president"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lin_Bin",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Lin Bin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steve-huffman",
+			"label": "Steve Huffman",
+			"wikidata": "Q7612894",
+			"aliases": [
+				"spez",
+				"Huffman"
+			],
+			"explain": {
+				"standard": "Launched Reddit with Alexis Ohanian in 2005, then the flight-search site Hipmunk, which shut down in 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steve_Huffman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Steve Huffman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alexis-ohanian",
+			"label": "Alexis Ohanian",
+			"wikidata": "Q4721504",
+			"aliases": [
+				"Alexis",
+				"Ohanian"
+			],
+			"explain": {
+				"standard": "Co-founded the social media site Reddit with Steve Huffman, and later the early-stage investment firm Initialized Capital"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alexis_Ohanian",
+			"facts": {
+				"country": "AM"
+			},
+			"lookup": {
+				"wiki": "Alexis Ohanian"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aaron-swartz",
+			"label": "Aaron Swartz",
+			"wikidata": "Q302817",
+			"aliases": [
+				"Aaron",
+				"Swartz"
+			],
+			"explain": {
+				"standard": "His start-up Infogami merged with Reddit in November 2005, which brought him the co-founder title at the social media site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aaron_Swartz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Aaron Swartz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reid-hoffman",
+			"label": "Reid Hoffman",
+			"wikidata": "Q211098",
+			"aliases": [
+				"Reid",
+				"Hoffman"
+			],
+			"explain": {
+				"standard": "Co-founded LinkedIn, the social network for professional contacts, and later the AI company Inflection AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reid_Hoffman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Reid Hoffman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eric-ly",
+			"label": "Eric Ly",
+			"wikidata": "Q44479739",
+			"aliases": [],
+			"explain": {
+				"standard": "LinkedIn's first chief technology officer, after starting the site with Reid Hoffman"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eric_Ly",
+			"facts": {
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "Eric Ly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mark-zuckerberg",
+			"label": "Mark Zuckerberg",
+			"wikidata": "Q36215",
+			"aliases": [
+				"Zuck",
+				"Zuckerberg",
+				"Mark Z"
+			],
+			"explain": {
+				"standard": "Launched Facebook at Harvard in February 2004 with fellow students; the company later took the name Meta Platforms"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mark_Zuckerberg",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mark Zuckerberg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eduardo-saverin",
+			"label": "Eduardo Saverin",
+			"wikidata": "Q312663",
+			"aliases": [
+				"Saverin"
+			],
+			"explain": {
+				"standard": "Started Facebook with Mark Zuckerberg, and later the investment firm B Capital"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eduardo_Saverin",
+			"facts": {
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "Eduardo Saverin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dustin-moskovitz",
+			"label": "Dustin Moskovitz",
+			"wikidata": "Q370217",
+			"aliases": [
+				"Dustin",
+				"Moskovitz"
+			],
+			"explain": {
+				"standard": "Left Facebook, which he co-founded, in 2008 to start the work-planning app Asana with Justin Rosenstein"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dustin_Moskovitz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dustin Moskovitz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrew-mccollum",
+			"label": "Andrew McCollum",
+			"wikidata": "Q4757939",
+			"aliases": [
+				"McCollum"
+			],
+			"explain": {
+				"standard": "Co-founded Facebook and the online resume tool JobSpice, then became chief executive of the streaming TV company Philo in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrew_McCollum",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Andrew McCollum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-hughes",
+			"label": "Chris Hughes",
+			"wikidata": "Q370321",
+			"aliases": [
+				"Christopher Hughes",
+				"Hughes"
+			],
+			"explain": {
+				"standard": "Was Facebook's spokesman until 2007, having co-founded the site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_Hughes",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chris Hughes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jensen-huang",
+			"label": "Jensen Huang",
+			"wikidata": "Q305177",
+			"aliases": [
+				"Jen-Hsun Huang",
+				"Jensen"
+			],
+			"explain": {
+				"standard": "Set up the chip company Nvidia in 1993 with Chris Malachowsky and Curtis Priem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jensen_Huang",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Jensen Huang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-malachowsky",
+			"label": "Chris Malachowsky",
+			"wikidata": "Q5107317",
+			"aliases": [
+				"Malachowsky"
+			],
+			"explain": {
+				"standard": "Electrical engineer who was one of the three people to start Nvidia in 1993, with Jensen Huang"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_Malachowsky",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chris Malachowsky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "curtis-priem",
+			"label": "Curtis Priem",
+			"wikidata": "Q5195858",
+			"aliases": [
+				"Priem"
+			],
+			"explain": {
+				"standard": "Designed a graphics chip at Sun Microsystems, then helped start the chip company Nvidia in 1993; chief technical officer there until 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Curtis_Priem",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Curtis Priem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-warnock",
+			"label": "John Warnock",
+			"wikidata": "Q1344392",
+			"aliases": [
+				"Warnock"
+			],
+			"explain": {
+				"standard": "With Charles Geschke, started Adobe in 1982, the software company known for graphics and publishing tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Warnock",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Warnock"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charles-geschke",
+			"label": "Charles Geschke",
+			"wikidata": "Q2959209",
+			"aliases": [
+				"Chuck Geschke",
+				"Geschke"
+			],
+			"explain": {
+				"standard": "Helped create the PDF file format with John Warnock, and co-founded the software company Adobe in 1982"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_Geschke",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles Geschke"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "liang-wenfeng",
+			"label": "Liang Wenfeng",
+			"wikidata": "Q131847088",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded the AI company DeepSeek, which grew out of High-Flyer, an investment fund he also co-founded"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liang_Wenfeng",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Liang Wenfeng"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bill-hewlett",
+			"label": "Bill Hewlett",
+			"wikidata": "Q380467",
+			"aliases": [
+				"William Hewlett",
+				"William Redington Hewlett",
+				"Hewlett"
+			],
+			"explain": {
+				"standard": "Tossed a coin with David Packard in 1939 to decide whose name came first on Hewlett-Packard, the computer-hardware company they started"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bill_Hewlett",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bill Hewlett"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "david-packard",
+			"label": "David Packard",
+			"wikidata": "Q380484",
+			"aliases": [
+				"Dave Packard",
+				"Packard"
+			],
+			"explain": {
+				"standard": "Built the computer maker Hewlett-Packard with Bill Hewlett in a Palo Alto garage, later serving as its president and chairman"
+			},
+			"link": "https://en.wikipedia.org/wiki/David_Packard",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "David Packard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "liu-chuanzhi",
+			"label": "Liu Chuanzhi",
+			"wikidata": "Q1045031",
+			"aliases": [],
+			"explain": {
+				"standard": "Computer scientist who started Legend in 1984, the personal-computer company later renamed Lenovo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liu_Chuanzhi",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Liu Chuanzhi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "danny-lui",
+			"label": "Danny Lui",
+			"wikidata": "Q5220572",
+			"aliases": [
+				"Lui"
+			],
+			"explain": {
+				"standard": "Helped start the computer maker Lenovo, and later ran a network of venture-capital firms backing technology start-ups"
+			},
+			"link": "https://en.wikipedia.org/wiki/Danny_Lui",
+			"facts": {
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Danny Lui"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "konosuke-matsushita",
+			"label": "Kōnosuke Matsushita",
+			"wikidata": "Q252785",
+			"aliases": [
+				"Kōnosuke",
+				"Matsushita"
+			],
+			"explain": {
+				"standard": "Nicknamed the \"God of Management\", he founded the electrical company that became Panasonic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kōnosuke_Matsushita",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Kōnosuke Matsushita"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "michael-dell",
+			"label": "Michael Dell",
+			"wikidata": "Q218630",
+			"aliases": [
+				"Michael S. Dell",
+				"Dell"
+			],
+			"explain": {
+				"standard": "Sold computer upgrade kits from his University of Texas dorm room, the start of the company that became Dell Technologies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Michael_Dell",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Michael Dell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jerry-sanders",
+			"label": "Jerry Sanders",
+			"wikidata": "Q1687865",
+			"aliases": [
+				"Walter Jeremiah Sanders",
+				"W. J. Sanders",
+				"Sanders"
+			],
+			"explain": {
+				"standard": "Joined eight engineers who left Fairchild to found the chipmaker AMD in 1969, becoming its president and later chief executive until 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jerry_Sanders_(businessman)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jerry Sanders (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paul-galvin",
+			"label": "Paul Galvin",
+			"wikidata": "Q3371277",
+			"aliases": [
+				"Paul V. Galvin",
+				"Galvin"
+			],
+			"explain": {
+				"standard": "Began Galvin Manufacturing in 1928, which became the communications maker Motorola; its mass-produced car radio was an early mainstay"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paul_Galvin_(businessman)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Paul Galvin (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gerard-philips",
+			"label": "Gerard Philips",
+			"wikidata": "Q1351930",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founded the electronics maker Philips with Frederik Philips in 1891 to make light bulbs; in 1912 he and Anton Philips incorporated it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gerard_Philips",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Gerard Philips"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anton-philips",
+			"label": "Anton Philips",
+			"wikidata": "Q592767",
+			"aliases": [],
+			"explain": {
+				"standard": "Joined Gerard Philips in 1912 in founding Royal Philips, the electrical company, and led it as chief executive from 1922 to 1939"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anton_Philips",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Anton Philips"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "werner-von-siemens",
+			"label": "Werner von Siemens",
+			"wikidata": "Q58577",
+			"aliases": [
+				"Werner",
+				"Werner Siemens",
+				"Ernst Werner Siemens",
+				"Siemens"
+			],
+			"explain": {
+				"standard": "Built the world's first passenger train powered by electricity in 1879, and founded Siemens, the electrical and telecommunications company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Werner_von_Siemens",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Werner von Siemens"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gabe-newell",
+			"label": "Gabe Newell",
+			"wikidata": "Q347418",
+			"aliases": [
+				"Gaben",
+				"Gabe Logan Newell",
+				"Newell"
+			],
+			"explain": {
+				"standard": "Left Microsoft to start the games company Valve in 1996; its first game, Half-Life, came out in 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gabe_Newell",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gabe Newell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mike-harrington",
+			"label": "Mike Harrington",
+			"wikidata": "Q658774",
+			"aliases": [
+				"Michael Harrington",
+				"Harrington"
+			],
+			"explain": {
+				"standard": "Teamed with Gabe Newell to found the games company Valve, then in 2005 the online photo-editing service Picnik"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mike_Harrington",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mike Harrington"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "larry-ellison",
+			"label": "Larry Ellison",
+			"wikidata": "Q92759",
+			"aliases": [
+				"Lawrence Ellison",
+				"Lawrence Joseph Ellison",
+				"Ellison"
+			],
+			"explain": {
+				"standard": "Led Oracle, the database-software company he started with Bob Miner and Ed Oates, as chief executive from 1977 to 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Larry_Ellison",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Larry Ellison"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bob-miner",
+			"label": "Bob Miner",
+			"wikidata": "Q2744012",
+			"aliases": [
+				"Robert Miner",
+				"Miner"
+			],
+			"explain": {
+				"standard": "Led product design for Oracle's first database software from 1977 to 1992, as one of its three founders"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bob_Miner",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bob Miner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ed-oates",
+			"label": "Ed Oates",
+			"wikidata": "Q5335240",
+			"aliases": [
+				"Edward Oates",
+				"Oates"
+			],
+			"explain": {
+				"standard": "Set up Software Development Labs in 1977 together with Ellison and Miner; it later became the database-software company Oracle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ed_Oates",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ed Oates"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ben-silbermann",
+			"label": "Ben Silbermann",
+			"wikidata": "Q4273954",
+			"aliases": [
+				"Silbermann"
+			],
+			"explain": {
+				"standard": "Launched Pinterest, a site where people save images, links and recipes on digital pinboards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ben_Silbermann",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ben Silbermann"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paul-sciarra",
+			"label": "Paul Sciarra",
+			"wikidata": "Q21066752",
+			"aliases": [
+				"Sciarra"
+			],
+			"explain": {
+				"standard": "Created the catalogue app Tote with Ben Silbermann, which led to the image-saving site Pinterest"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paul_Sciarra",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Paul Sciarra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evan-sharp",
+			"label": "Evan Sharp",
+			"wikidata": "Q21005758",
+			"aliases": [
+				"Sharp"
+			],
+			"explain": {
+				"standard": "Led design at Pinterest as its chief design and creative officer, after helping start the visual discovery site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Evan_Sharp",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Evan Sharp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tanaka-hisashige",
+			"label": "Tanaka Hisashige",
+			"wikidata": "Q717411",
+			"aliases": [
+				"Hisashige Tanaka",
+				"Tanaka"
+			],
+			"explain": {
+				"standard": "Set up a Tokyo workshop in 1875 that grew into Japan's first maker of telegraph equipment; its company later merged into what became Toshiba"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tanaka_Hisashige",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Tanaka Hisashige"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arkady-volozh",
+			"label": "Arkady Volozh",
+			"wikidata": "Q4123823",
+			"aliases": [
+				"Volozh"
+			],
+			"explain": {
+				"standard": "Principal founder of the search company Yandex, and later of Nebius Group"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arkady_Volozh",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Arkady Volozh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ilya-segalovich",
+			"label": "Ilya Segalovich",
+			"wikidata": "Q4412749",
+			"aliases": [
+				"Segalovich"
+			],
+			"explain": {
+				"standard": "Suggested the name Yandex, from Yet Another iNDEX, while chief technology officer of the search company he co-founded"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ilya_Segalovich",
+			"facts": {
+				"country": "SU"
+			},
+			"lookup": {
+				"wiki": "Ilya Segalovich"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robin-li",
+			"label": "Robin Li",
+			"wikidata": "Q92985",
+			"aliases": [
+				"Li Yanhong"
+			],
+			"explain": {
+				"standard": "Started the Chinese search engine Baidu with Eric Xu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robin_Li",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Robin Li"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eric-xu",
+			"label": "Eric Xu",
+			"wikidata": "Q19841061",
+			"aliases": [
+				"Xu Yong"
+			],
+			"explain": {
+				"standard": "Joined Robin Li in 1999 to start the Chinese search engine Baidu, and was its chief strategy officer until 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eric_Xu",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Eric Xu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scott-mcnealy",
+			"label": "Scott McNealy",
+			"wikidata": "Q1668164",
+			"aliases": [
+				"Scott G. McNealy",
+				"McNealy"
+			],
+			"explain": {
+				"standard": "Co-founded the computer company Sun Microsystems in 1982 with three partners, and in 2004 the free online education service Curriki"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scott_McNealy",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Scott McNealy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vinod-khosla",
+			"label": "Vinod Khosla",
+			"wikidata": "Q738005",
+			"aliases": [
+				"Vinod",
+				"Khosla"
+			],
+			"explain": {
+				"standard": "Co-founded the computer company Sun Microsystems and later founded the investment firm Khosla Ventures"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vinod_Khosla",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Vinod Khosla"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andy-bechtolsheim",
+			"label": "Andy Bechtolsheim",
+			"wikidata": "Q65344",
+			"aliases": [
+				"Andreas Bechtolsheim",
+				"Bechtolsheim"
+			],
+			"explain": {
+				"standard": "Designed the hardware of the computer maker Sun Microsystems after helping start it in 1982"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andy_Bechtolsheim",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Andy Bechtolsheim"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bill-joy",
+			"label": "Bill Joy",
+			"wikidata": "Q335047",
+			"aliases": [
+				"William Joy",
+				"William Nelson Joy",
+				"Joy"
+			],
+			"explain": {
+				"standard": "Helped start the computer maker Sun Microsystems in 1982 and was its chief scientist and chief technology officer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bill_Joy",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bill Joy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stewart-butterfield",
+			"label": "Stewart Butterfield",
+			"wikidata": "Q1561837",
+			"aliases": [
+				"Stewart",
+				"Butterfield"
+			],
+			"explain": {
+				"standard": "Created the photo-sharing site Flickr and later the team-messaging app Slack"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stewart_Butterfield",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Stewart Butterfield"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "caterina-fake",
+			"label": "Caterina Fake",
+			"wikidata": "Q37195",
+			"aliases": [
+				"Fake"
+			],
+			"explain": {
+				"standard": "Co-founder of the photo-sharing site Flickr in 2004, then of Hunch in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Caterina_Fake",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Caterina Fake"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jack-ma",
+			"label": "Jack Ma",
+			"wikidata": "Q1137062",
+			"aliases": [
+				"Ma Yun"
+			],
+			"explain": {
+				"standard": "Began the online-commerce company Alibaba in 1999 working from his Hangzhou apartment alongside a group of 18 people"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jack_Ma",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Jack Ma"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "justin-kan",
+			"label": "Justin Kan",
+			"wikidata": "Q6317750",
+			"aliases": [
+				"Kan"
+			],
+			"explain": {
+				"standard": "Launched Justin.tv, the live video site that turned into Twitch, and then the mobile video app Socialcam"
+			},
+			"link": "https://en.wikipedia.org/wiki/Justin_Kan",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Justin Kan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "emmett-shear",
+			"label": "Emmett Shear",
+			"wikidata": "Q5373565",
+			"aliases": [
+				"Shear"
+			],
+			"explain": {
+				"standard": "Ran Twitch as chief executive until 2023, having co-founded Justin.tv, the site it was spun out of"
+			},
+			"link": "https://en.wikipedia.org/wiki/Emmett_Shear",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Emmett Shear"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "michael-seibel",
+			"label": "Michael Seibel",
+			"wikidata": "Q28226109",
+			"aliases": [
+				"Seibel"
+			],
+			"explain": {
+				"standard": "Co-founded Justin.tv with Justin Kan and Emmett Shear, and later the video app Socialcam"
+			},
+			"link": "https://en.wikipedia.org/wiki/Michael_Seibel",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Michael Seibel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kyle-vogt",
+			"label": "Kyle Vogt",
+			"wikidata": "Q28112845",
+			"aliases": [
+				"Vogt"
+			],
+			"explain": {
+				"standard": "Helped create Justin.tv, which became Twitch, and later co-founded Cruise Automation, a self-driving car developer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kyle_Vogt",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kyle Vogt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leonard-bosack",
+			"label": "Leonard Bosack",
+			"wikidata": "Q3229666",
+			"aliases": [
+				"Len Bosack",
+				"Bosack"
+			],
+			"explain": {
+				"standard": "Helped link Stanford's computers into one campus network, then co-founded the networking company Cisco with Sandy Lerner"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leonard_Bosack",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Leonard Bosack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sandy-lerner",
+			"label": "Sandy Lerner",
+			"wikidata": "Q7549",
+			"aliases": [
+				"Lerner"
+			],
+			"explain": {
+				"standard": "While running the computer facilities of Stanford's business school, co-founded the networking company Cisco in 1984"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sandy_Lerner",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sandy Lerner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "david-karp",
+			"label": "David Karp",
+			"wikidata": "Q432639",
+			"aliases": [],
+			"explain": {
+				"standard": "Creator of the blogging service Tumblr, which he founded and led as chief executive"
+			},
+			"link": "https://en.wikipedia.org/wiki/David_Karp",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "David Karp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dario-amodei",
+			"label": "Dario Amodei",
+			"wikidata": "Q103335665",
+			"aliases": [
+				"Dario"
+			],
+			"explain": {
+				"standard": "AI researcher who co-founded Anthropic, the company that makes the Claude AI models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dario_Amodei",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dario Amodei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "daniela-amodei",
+			"label": "Daniela Amodei",
+			"wikidata": "Q119721378",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founded Anthropic, the AI company behind Claude, in 2021 with Dario Amodei, after leading safety and policy work at OpenAI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daniela_Amodei",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Daniela Amodei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jared-kaplan",
+			"label": "Jared Kaplan",
+			"wikidata": "Q102649624",
+			"aliases": [],
+			"explain": {
+				"standard": "Theoretical physicist and AI researcher who helped start the AI company Anthropic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jared_Kaplan",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jared Kaplan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-olah",
+			"label": "Chris Olah",
+			"wikidata": "Q50358648",
+			"aliases": [
+				"Christopher Olah",
+				"Olah"
+			],
+			"explain": {
+				"standard": "Helped start the AI company Anthropic; known for research into understanding what happens inside AI systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_Olah",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Chris Olah"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cher-wang",
+			"label": "Cher Wang",
+			"wikidata": "Q700913",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founder of the smartphone maker HTC and the computer-chip company VIA Technologies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cher_Wang",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Cher Wang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peter-chou",
+			"label": "Peter Chou",
+			"wikidata": "Q7173267",
+			"aliases": [
+				"Win Than",
+				"Chou"
+			],
+			"explain": {
+				"standard": "Helped start the smartphone maker HTC in the late 1990s and became its chief executive in 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peter_Chou",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Peter Chou"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-bosch",
+			"label": "Robert Bosch",
+			"wikidata": "Q71032",
+			"aliases": [
+				"Bosch"
+			],
+			"explain": {
+				"standard": "Opened a Stuttgart workshop in 1886 for fine mechanical and electrical jobs, which grew into the engineering company Bosch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Bosch",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Robert Bosch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duan-yongping",
+			"label": "Duan Yongping",
+			"wikidata": "Q4169040",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded the electronics maker BBK Electronics in 1995, whose main product at first was DVD players"
+			},
+			"link": "https://en.wikipedia.org/wiki/Duan_Yongping",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Duan Yongping"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dietmar-hopp",
+			"label": "Dietmar Hopp",
+			"wikidata": "Q62543",
+			"aliases": [
+				"Hopp"
+			],
+			"explain": {
+				"standard": "Left IBM with colleagues in 1972 to start SAP, the business-software company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dietmar_Hopp",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Dietmar Hopp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hasso-plattner",
+			"label": "Hasso Plattner",
+			"wikidata": "Q71074",
+			"aliases": [
+				"Hasso",
+				"Plattner"
+			],
+			"explain": {
+				"standard": "Helped start the business-software company SAP, and chaired its supervisory board from 2003 to 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hasso_Plattner",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Hasso Plattner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "klaus-tschira",
+			"label": "Klaus Tschira",
+			"wikidata": "Q95452",
+			"aliases": [
+				"Klaus",
+				"Tschira"
+			],
+			"explain": {
+				"standard": "Helped start the software company SAP in 1972 after leaving IBM, and sat on its board from 1998 to 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Klaus_Tschira",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Klaus Tschira"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "claus-wellenreuther",
+			"label": "Claus Wellenreuther",
+			"wikidata": "Q108783",
+			"aliases": [
+				"Claus",
+				"Wellenreuther"
+			],
+			"explain": {
+				"standard": "Helped start SAP and designed the accounting part of its early business software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Claus_Wellenreuther",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Claus Wellenreuther"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "george-eastman",
+			"label": "George Eastman",
+			"wikidata": "Q189147",
+			"aliases": [
+				"Eastman"
+			],
+			"explain": {
+				"standard": "Brought roll film and simple cameras within reach of amateur photographers through Eastman Kodak, the company he founded"
+			},
+			"link": "https://en.wikipedia.org/wiki/George_Eastman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "George Eastman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "henry-a-strong",
+			"label": "Henry A. Strong",
+			"wikidata": "Q5717043",
+			"aliases": [
+				"Henry Strong",
+				"Strong"
+			],
+			"explain": {
+				"standard": "Went into partnership with George Eastman in 1880 and was first president of the photography company that became Kodak"
+			},
+			"link": "https://en.wikipedia.org/wiki/Henry_A._Strong",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Henry A. Strong"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stan-shih",
+			"label": "Stan Shih",
+			"wikidata": "Q716952",
+			"aliases": [
+				"Shih"
+			],
+			"explain": {
+				"standard": "Co-founded the computer maker Acer in 1976 under the name Multitech, which at first distributed electronic parts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stan_Shih",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Stan Shih"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lars-magnus-ericsson",
+			"label": "Lars Magnus Ericsson",
+			"wikidata": "Q711309",
+			"aliases": [
+				"Lars",
+				"L. M. Ericsson",
+				"Ericsson"
+			],
+			"explain": {
+				"standard": "Opened a small mechanical workshop in a former Stockholm kitchen in 1876, where he began making telephones; it grew into Ericsson"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lars_Magnus_Ericsson",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Lars Magnus Ericsson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pony-ma",
+			"label": "Pony Ma",
+			"wikidata": "Q1739008",
+			"aliases": [
+				"Ma Huateng"
+			],
+			"explain": {
+				"standard": "Co-founded Tencent, the Shenzhen group active in technology, games, entertainment and finance"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pony_Ma",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Pony Ma"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chen-yidan",
+			"label": "Chen Yidan",
+			"wikidata": "Q20689208",
+			"aliases": [
+				"Charles Chen"
+			],
+			"explain": {
+				"standard": "Co-founded the internet company Tencent with Pony Ma and others, then founded the Yidan Prize Foundation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chen_Yidan",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Chen Yidan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tokuji-hayakawa",
+			"label": "Tokuji Hayakawa",
+			"wikidata": "Q722643",
+			"aliases": [
+				"Tokuji",
+				"Hayakawa"
+			],
+			"explain": {
+				"standard": "Made a mechanical pencil called the Ever-Ready Sharp in 1915; it later gave his company, the electronics maker Sharp, its name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tokuji_Hayakawa",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Tokuji Hayakawa"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tadao-kashio",
+			"label": "Tadao Kashio",
+			"wikidata": "Q19583075",
+			"aliases": [
+				"Tadao",
+				"Kashio"
+			],
+			"explain": {
+				"standard": "Opened the workshop Kashio Seisakujo in Tokyo in 1946, the business that grew into the electronics maker Casio"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tadao_Kashio",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Tadao Kashio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "demis-hassabis",
+			"label": "Demis Hassabis",
+			"wikidata": "Q3022141",
+			"aliases": [
+				"Sir Demis Hassabis",
+				"Demis",
+				"Hassabis"
+			],
+			"explain": {
+				"standard": "Co-founded DeepMind, the AI company later bought by Google, and then Isomorphic Labs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Demis Hassabis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shane-legg",
+			"label": "Shane Legg",
+			"wikidata": "Q22278829",
+			"aliases": [
+				"Legg"
+			],
+			"explain": {
+				"standard": "Researcher in artificial general intelligence who was one of the three people who started DeepMind"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shane_Legg",
+			"facts": {
+				"country": "NZ"
+			},
+			"lookup": {
+				"wiki": "Shane Legg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mustafa-suleyman",
+			"label": "Mustafa Suleyman",
+			"wikidata": "Q16847797",
+			"aliases": [
+				"Mustafa",
+				"Suleyman"
+			],
+			"explain": {
+				"standard": "Helped start DeepMind and, after leaving it, the AI company Inflection AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mustafa_Suleyman",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Mustafa Suleyman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bob-young",
+			"label": "Bob Young",
+			"wikidata": "Q2717411",
+			"aliases": [
+				"Robert Young",
+				"Young"
+			],
+			"explain": {
+				"standard": "Founder of the software company Red Hat, known for its version of Linux, and of the print-on-demand publisher Lulu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bob_Young_(businessman)",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Bob Young (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marc-ewing",
+			"label": "Marc Ewing",
+			"wikidata": "Q3288011",
+			"aliases": [
+				"Ewing"
+			],
+			"explain": {
+				"standard": "Created Red Hat Linux and the Red Hat name, and helped start the company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marc_Ewing",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Marc Ewing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "irwin-jacobs",
+			"label": "Irwin Jacobs",
+			"wikidata": "Q6075105",
+			"aliases": [
+				"Irwin",
+				"Irwin M. Jacobs",
+				"Jacobs"
+			],
+			"explain": {
+				"standard": "Co-founded Qualcomm, a designer of mobile-network technology and chips, in 1985 and served as its chairman"
+			},
+			"link": "https://en.wikipedia.org/wiki/Irwin_M._Jacobs",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Irwin M. Jacobs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrew-viterbi",
+			"label": "Andrew Viterbi",
+			"wikidata": "Q505358",
+			"aliases": [
+				"Viterbi"
+			],
+			"explain": {
+				"standard": "Invented the Viterbi algorithm, used to decode signals in mobile phones, and co-founded the mobile-technology company Qualcomm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrew_Viterbi",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Andrew Viterbi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adam-dangelo",
+			"label": "Adam D'Angelo",
+			"wikidata": "Q4208213",
+			"aliases": [
+				"D'Angelo"
+			],
+			"explain": {
+				"standard": "Co-founder of the question-and-answer site Quora who was earlier Facebook's first chief technology officer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adam_D'Angelo",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Adam D'Angelo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charlie-cheever",
+			"label": "Charlie Cheever",
+			"wikidata": "Q4208435",
+			"aliases": [
+				"Cheever"
+			],
+			"explain": {
+				"standard": "Built the question-and-answer site Quora with Adam D'Angelo, then Expo, a toolkit for building mobile apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charlie_Cheever",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charlie Cheever"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "morris-chang",
+			"label": "Morris Chang",
+			"wikidata": "Q4745214",
+			"aliases": [
+				"Zhang Zhongmou",
+				"Chang"
+			],
+			"explain": {
+				"standard": "Founded TSMC in 1987, the world's first chip factory that builds chips only for other companies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Morris_Chang",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Morris Chang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "garrett-camp",
+			"label": "Garrett Camp",
+			"wikidata": "Q5523871",
+			"aliases": [
+				"Camp"
+			],
+			"explain": {
+				"standard": "Worked on the search site StumbleUpon before co-founding the ride-hailing company Uber in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Garrett_Camp",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Garrett Camp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "travis-kalanick",
+			"label": "Travis Kalanick",
+			"wikidata": "Q7836291",
+			"aliases": [
+				"Travis",
+				"Kalanick"
+			],
+			"explain": {
+				"standard": "Co-founded Uber in 2009 after co-founding Red Swoosh, an online content-delivery service that Akamai bought in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Travis_Kalanick",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Travis Kalanick"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brian-chesky",
+			"label": "Brian Chesky",
+			"wikidata": "Q4963341",
+			"aliases": [
+				"Chesky"
+			],
+			"explain": {
+				"standard": "Began the home-rental site Airbnb in 2008 with Joe Gebbia and Nathan Blecharczyk, after renting out air mattresses to conference visitors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brian_Chesky",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brian Chesky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joe-gebbia",
+			"label": "Joe Gebbia",
+			"wikidata": "Q19560551",
+			"aliases": [
+				"Joseph Gebbia",
+				"Gebbia"
+			],
+			"explain": {
+				"standard": "Designer who helped start the Airbnb home-rental site in 2008, and later co-founded the housing start-up Samara"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joe_Gebbia",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Joe Gebbia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nathan-blecharczyk",
+			"label": "Nathan Blecharczyk",
+			"wikidata": "Q19538950",
+			"aliases": [
+				"Blecharczyk"
+			],
+			"explain": {
+				"standard": "Helped start the home-rental site Airbnb in 2008 and was its first chief technology officer, the person in charge of its technology"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nathan_Blecharczyk",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Nathan Blecharczyk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evan-spiegel",
+			"label": "Evan Spiegel",
+			"wikidata": "Q15439301",
+			"aliases": [
+				"Spiegel"
+			],
+			"explain": {
+				"standard": "Launched Snap Inc. in 2011, maker of the photo-sharing app Snapchat, whose pictures and messages can be viewed only briefly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Evan_Spiegel",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Evan Spiegel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bobby-murphy",
+			"label": "Bobby Murphy",
+			"wikidata": "Q19663471",
+			"aliases": [
+				"Bobby",
+				"Robert Murphy",
+				"Robert Cornelius Murphy"
+			],
+			"explain": {
+				"standard": "Software engineer who started Snap Inc., maker of Snapchat, alongside Evan Spiegel and Reggie Brown"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bobby_Murphy",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bobby Murphy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reggie-brown",
+			"label": "Reggie Brown",
+			"wikidata": "Q142173276",
+			"aliases": [
+				"Frank Reginald Brown"
+			],
+			"explain": {
+				"standard": "Among the three people who started Snap Inc. in 2011, when the photo app Picaboo was relaunched as Snapchat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reggie_Brown_(Snapchat)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Reggie Brown (Snapchat)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sean-parker",
+			"label": "Sean Parker",
+			"wikidata": "Q328929",
+			"aliases": [],
+			"explain": {
+				"standard": "Napster co-founder in 1999 who then started Plaxo and became Facebook's first president"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sean_Parker",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sean Parker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marc-andreessen",
+			"label": "Marc Andreessen",
+			"wikidata": "Q62882",
+			"aliases": [
+				"Andreessen",
+				"Marc Lowell Andreessen"
+			],
+			"explain": {
+				"standard": "Co-wrote Mosaic, an early web browser, then started Netscape in 1994 with Jim Clark"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marc_Andreessen",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Marc Andreessen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "james-h-clark",
+			"label": "James H. Clark",
+			"wikidata": "Q1373397",
+			"aliases": [
+				"Jim Clark",
+				"James Clark",
+				"James Henry Clark"
+			],
+			"explain": {
+				"standard": "Founder of the graphics-computer maker Silicon Graphics, then co-founder of the browser company Netscape in 1994"
+			},
+			"link": "https://en.wikipedia.org/wiki/James_H._Clark",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "James H. Clark"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zhang-yiming",
+			"label": "Zhang Yiming",
+			"wikidata": "Q63306804",
+			"aliases": [],
+			"explain": {
+				"standard": "Developed the news app Toutiao and the video platform Douyin, and founded ByteDance, the company behind TikTok, in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zhang_Yiming",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Zhang Yiming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "liang-rubo",
+			"label": "Liang Rubo",
+			"wikidata": "Q131436511",
+			"aliases": [],
+			"explain": {
+				"standard": "Teamed up with Zhang Yiming, after their property-search site 99fang.com, to start ByteDance, the company behind TikTok, in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/ByteDance#History",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "masaru-ibuka",
+			"label": "Masaru Ibuka",
+			"wikidata": "Q352496",
+			"aliases": [
+				"Ibuka"
+			],
+			"explain": {
+				"standard": "Electronics industrialist who started the company that became Sony in 1946 and secured its transistor licence from Bell Labs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Masaru_Ibuka",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Masaru Ibuka"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "akio-morita",
+			"label": "Akio Morita",
+			"wikidata": "Q310845",
+			"aliases": [
+				"Akio",
+				"Morita"
+			],
+			"explain": {
+				"standard": "Renamed the company he started with Masaru Ibuka in 1946 to Sony in 1958, taking the name from the Latin word for sound"
+			},
+			"link": "https://en.wikipedia.org/wiki/Akio_Morita",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Akio Morita"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "drew-houston",
+			"label": "Drew Houston",
+			"wikidata": "Q5307199",
+			"aliases": [
+				"Andrew Houston",
+				"Andrew W. Houston"
+			],
+			"explain": {
+				"standard": "Launched the online storage service Dropbox in 2007 with Arash Ferdowsi, with early funding from Y Combinator"
+			},
+			"link": "https://en.wikipedia.org/wiki/Drew_Houston",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Drew Houston"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arash-ferdowsi",
+			"label": "Arash Ferdowsi",
+			"wikidata": "Q4784346",
+			"aliases": [
+				"Arash",
+				"Ferdowsi"
+			],
+			"explain": {
+				"standard": "Co-founded the file-storage service Dropbox in 2007 with Drew Houston; it was launched publicly at a 2008 technology conference"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arash_Ferdowsi",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Arash Ferdowsi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tobias-lutke",
+			"label": "Tobias Lütke",
+			"wikidata": "Q20684647",
+			"aliases": [
+				"Tobi Lütke",
+				"Lütke"
+			],
+			"explain": {
+				"standard": "Programmer who built his own online-store software and started Shopify around it in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tobias_L%C3%BCtke",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Tobias Lütke"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sean-rad",
+			"label": "Sean Rad",
+			"wikidata": "Q29017152",
+			"aliases": [
+				"Rad"
+			],
+			"explain": {
+				"standard": "Launched the dating app Tinder in 2012, after pitching it as Matchbox at a 48-hour hackathon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sean_Rad",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sean Rad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whitney-wolfe-herd",
+			"label": "Whitney Wolfe Herd",
+			"wikidata": "Q19967707",
+			"aliases": [
+				"Whitney Wolfe",
+				"Wolfe Herd"
+			],
+			"explain": {
+				"standard": "Co-founder of the dating app Tinder who then founded Bumble, which launched in December 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whitney_Wolfe_Herd",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Whitney Wolfe Herd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-dewolfe",
+			"label": "Chris DeWolfe",
+			"wikidata": "Q5106382",
+			"aliases": [
+				"DeWolfe"
+			],
+			"explain": {
+				"standard": "Set up the social network Myspace in 2003, then the video game developer Jam City in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_DeWolfe",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chris DeWolfe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tom-anderson",
+			"label": "Tom Anderson",
+			"wikidata": "Q1189725",
+			"aliases": [
+				"Tom from Myspace",
+				"Myspace Tom"
+			],
+			"explain": {
+				"standard": "Co-founded Myspace in 2003; as \"Tom from Myspace\" he was automatically the first friend of every new user"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tom_Anderson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tom Anderson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "palmer-luckey",
+			"label": "Palmer Luckey",
+			"wikidata": "Q16269109",
+			"aliases": [
+				"Luckey"
+			],
+			"explain": {
+				"standard": "Designer of the Rift virtual-reality headset, built at Oculus VR, the company he founded in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palmer_Luckey",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Palmer Luckey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "craig-newmark",
+			"label": "Craig Newmark",
+			"wikidata": "Q974541",
+			"aliases": [
+				"Craig",
+				"Newmark",
+				"Craig Alexander Newmark"
+			],
+			"explain": {
+				"standard": "After programming jobs at firms such as IBM and Charles Schwab, founded the classified-ads website Craigslist in 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Craig_Newmark",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Craig Newmark"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kevin-rose",
+			"label": "Kevin Rose",
+			"wikidata": "Q2427588",
+			"aliases": [
+				"Robert Kevin Rose"
+			],
+			"explain": {
+				"standard": "Founded the news-sharing site Digg in 2004 and also helped start Revision3, Pownce and Milk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kevin_Rose",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kevin Rose"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nolan-bushnell",
+			"label": "Nolan Bushnell",
+			"wikidata": "Q335039",
+			"aliases": [
+				"Nolan",
+				"Bushnell",
+				"Nolan Kay Bushnell"
+			],
+			"explain": {
+				"standard": "Launched the video game maker Atari in 1972 with Ted Dabney, and later the Chuck E. Cheese restaurant chain"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nolan_Bushnell",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Nolan Bushnell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ted-dabney",
+			"label": "Ted Dabney",
+			"wikidata": "Q3982507",
+			"aliases": [
+				"Ted",
+				"Dabney",
+				"Samuel Frederick Dabney"
+			],
+			"explain": {
+				"standard": "Engineer who helped start Atari in 1972 and developed the video circuitry behind Computer Space and Pong"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ted_Dabney",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ted Dabney"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trip-hawkins",
+			"label": "Trip Hawkins",
+			"wikidata": "Q460459",
+			"aliases": [
+				"William Hawkins",
+				"William Murray Hawkins"
+			],
+			"explain": {
+				"standard": "After working at Apple, founded the video game company Electronic Arts in 1982, and later The 3DO Company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trip_Hawkins",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Trip Hawkins"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "markus-persson",
+			"label": "Markus Persson",
+			"wikidata": "Q266224",
+			"aliases": [
+				"Markus",
+				"Notch",
+				"Markus Notch Persson",
+				"Persson"
+			],
+			"explain": {
+				"standard": "Created Minecraft and founded its maker, the studio Mojang, in 2009; he is better known online as Notch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Markus_Persson",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Markus Persson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brian-armstrong",
+			"label": "Brian Armstrong",
+			"wikidata": "Q64705310",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founded the cryptocurrency exchange Coinbase in 2012 with Fred Ehrsam, and later the anti-aging start-up NewLimit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brian_Armstrong_(businessman)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brian Armstrong (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fred-ehrsam",
+			"label": "Fred Ehrsam",
+			"wikidata": "Q106510423",
+			"aliases": [
+				"Fred",
+				"Frederick Ehrsam",
+				"Ehrsam"
+			],
+			"explain": {
+				"standard": "Built Coinbase with Brian Armstrong, then the crypto-focused investment firm Paradigm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fred_Ehrsam",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fred Ehrsam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jimmy-wales",
+			"label": "Jimmy Wales",
+			"wikidata": "Q181",
+			"aliases": [
+				"Jimbo Wales",
+				"Jimmy Donal Wales"
+			],
+			"explain": {
+				"standard": "Better known for co-founding a free online encyclopedia, he co-founded the wiki-hosting company Wikia in 2004, now called Fandom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jimmy_Wales",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jimmy Wales"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "changpeng-zhao",
+			"label": "Changpeng Zhao",
+			"wikidata": "Q52714313",
+			"aliases": [
+				"CZ",
+				"Zhao Changpeng"
+			],
+			"explain": {
+				"standard": "After a stint as OKCoin's technology chief, co-founded the cryptocurrency exchange Binance in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Changpeng_Zhao",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Changpeng Zhao"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yi-he",
+			"label": "Yi He",
+			"wikidata": "Q120054921",
+			"aliases": [],
+			"explain": {
+				"standard": "Helped start the cryptocurrency exchange Binance in 2017 alongside Changpeng Zhao"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yi_He",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Yi He"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colin-huang",
+			"label": "Colin Huang",
+			"wikidata": "Q55846513",
+			"aliases": [
+				"Huang Zheng",
+				"Colin Huang Zheng"
+			],
+			"explain": {
+				"standard": "Founded the Chinese e-commerce company Pinduoduo in 2015, whose parent company also runs the online marketplace Temu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colin_Huang",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Colin Huang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "patrick-collison",
+			"label": "Patrick Collison",
+			"wikidata": "Q7146257",
+			"aliases": [],
+			"explain": {
+				"standard": "Irish entrepreneur who started the online-payments company Stripe with John Collison"
+			},
+			"link": "https://en.wikipedia.org/wiki/Patrick_Collison",
+			"facts": {
+				"country": "IE"
+			},
+			"lookup": {
+				"wiki": "Patrick Collison"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-collison",
+			"label": "John Collison",
+			"wikidata": "Q16233063",
+			"aliases": [],
+			"explain": {
+				"standard": "Built Stripe with Patrick Collison, whose software lets websites and mobile apps take card payments"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Collison",
+			"facts": {
+				"country": "IE"
+			},
+			"lookup": {
+				"wiki": "John Collison"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paul-graham",
+			"label": "Paul Graham",
+			"wikidata": "Q92650",
+			"aliases": [
+				"Paul Graham programmer"
+			],
+			"explain": {
+				"standard": "Created the programming language Arc and the start-up Viaweb, then in 2005 helped found Y Combinator, which funds new start-ups"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paul_Graham_(programmer)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Paul Graham (programmer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jessica-livingston",
+			"label": "Jessica Livingston",
+			"wikidata": "Q4261025",
+			"aliases": [
+				"Jessica",
+				"Livingston"
+			],
+			"explain": {
+				"standard": "Helped start Y Combinator, which funds new start-ups, in 2005 as one of its four co-founders, with Paul Graham among them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jessica_Livingston",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jessica Livingston"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robert-tappan-morris",
+			"label": "Robert Tappan Morris",
+			"wikidata": "Q92647",
+			"aliases": [
+				"Robert Morris"
+			],
+			"explain": {
+				"standard": "Computer scientist who helped start Y Combinator in 2005 with Paul Graham and others"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robert_Tappan_Morris",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Robert Tappan Morris"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sam-bankman-fried",
+			"label": "Sam Bankman-Fried",
+			"wikidata": "Q106543540",
+			"aliases": [
+				"SBF",
+				"Bankman-Fried"
+			],
+			"explain": {
+				"standard": "Founded the cryptocurrency exchange FTX in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sam_Bankman-Fried",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sam Bankman-Fried"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elizabeth-holmes",
+			"label": "Elizabeth Holmes",
+			"wikidata": "Q17503525",
+			"aliases": [
+				"Holmes"
+			],
+			"explain": {
+				"standard": "Founded the health-technology start-up Theranos in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elizabeth_Holmes",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Elizabeth Holmes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shawn-fanning",
+			"label": "Shawn Fanning",
+			"wikidata": "Q92633",
+			"aliases": [
+				"Shawn",
+				"Fanning"
+			],
+			"explain": {
+				"standard": "Developed the music-sharing service Napster in 1999 and co-founded it with Sean Parker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shawn_Fanning",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Shawn Fanning"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tim-sweeney",
+			"label": "Tim Sweeney",
+			"wikidata": "Q323671",
+			"aliases": [
+				"Timothy Sweeney",
+				"Timothy Dean Sweeney",
+				"Sweeney"
+			],
+			"explain": {
+				"standard": "Set up Epic Games in 1991 under the name Potomac Computer Systems, and created the game-building software Unreal Engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tim_Sweeney",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tim Sweeney"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cecil-howard-green",
+			"label": "Cecil Howard Green",
+			"wikidata": "Q4357288",
+			"aliases": [
+				"Cecil H. Green",
+				"Cecil Green"
+			],
+			"explain": {
+				"standard": "British-born geophysicist and engineer who was one of the four founders of the chip maker Texas Instruments"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cecil_Howard_Green",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cecil Howard Green"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "j-erik-jonsson",
+			"label": "J. Erik Jonsson",
+			"wikidata": "Q5891705",
+			"aliases": [
+				"Erik Jonsson",
+				"John Erik Jonsson",
+				"Jonsson"
+			],
+			"explain": {
+				"standard": "One of the founders of the chip maker Texas Instruments, and its president in the early years"
+			},
+			"link": "https://en.wikipedia.org/wiki/J._Erik_Jonsson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "J. Erik Jonsson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eugene-mcdermott",
+			"label": "Eugene McDermott",
+			"wikidata": "Q5407510",
+			"aliases": [
+				"Eugene B. McDermott",
+				"McDermott"
+			],
+			"explain": {
+				"standard": "His invention helped oil exploration with seismographs; he co-founded Geophysical Service in 1930 and Texas Instruments in 1951"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eugene_McDermott",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Eugene McDermott"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "patrick-e-haggerty",
+			"label": "Patrick E. Haggerty",
+			"wikidata": "Q1768040",
+			"aliases": [
+				"Patrick Haggerty",
+				"Patrick Eugene Haggerty",
+				"Haggerty"
+			],
+			"explain": {
+				"standard": "Steered Texas Instruments, which he co-founded, into semiconductors, backing transistors before their value was proven"
+			},
+			"link": "https://en.wikipedia.org/wiki/Patrick_E._Haggerty",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Patrick E. Haggerty"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joseph-c-wilson",
+			"label": "Joseph C. Wilson",
+			"wikidata": "Q15502537",
+			"aliases": [
+				"Joseph Wilson",
+				"Joseph Chamberlain Wilson"
+			],
+			"explain": {
+				"standard": "Founder of Xerox, the photocopier maker; as head of the Haloid company he backed Chester Carlson's copying process from 1946"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joseph_C._Wilson_(entrepreneur)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Joseph C. Wilson (entrepreneur)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chester-carlson",
+			"label": "Chester Carlson",
+			"wikidata": "Q468452",
+			"aliases": [
+				"Chester Floyd Carlson",
+				"Carlson"
+			],
+			"explain": {
+				"standard": "Invented xerography, dry photocopying, in 1938; the photocopier company Xerox, whose founders include him, grew from his process"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chester_Carlson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chester Carlson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terry-gou",
+			"label": "Terry Gou",
+			"wikidata": "Q716830",
+			"aliases": [
+				"Gou"
+			],
+			"explain": {
+				"standard": "Founded Hon Hai Plastics in 1974, which became Foxconn, a maker of electronics for other brands, including Apple's iPhone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terry_Gou",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Terry Gou"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "daniel-borel",
+			"label": "Daniel Borel",
+			"wikidata": "Q118056",
+			"aliases": [
+				"Borel"
+			],
+			"explain": {
+				"standard": "Swiss businessman who started the computer-accessories maker Logitech in 1981 with two Italian partners"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daniel_Borel",
+			"facts": {
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Daniel Borel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pierluigi-zappacosta",
+			"label": "Pierluigi Zappacosta",
+			"wikidata": "Q3903138",
+			"aliases": [
+				"Pierluigi",
+				"Zappacosta"
+			],
+			"explain": {
+				"standard": "Italian electrical engineer who helped start the computer-accessories maker Logitech, and later Sierra Sciences"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pierluigi_Zappacosta",
+			"facts": {
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Pierluigi Zappacosta"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "giacomo-marini",
+			"label": "Giacomo Marini",
+			"wikidata": "Q3762176",
+			"aliases": [
+				"Marini"
+			],
+			"explain": {
+				"standard": "Italian engineer and Logitech co-founder who later started the Silicon Valley investment firm Noventi"
+			},
+			"link": "https://en.wikipedia.org/wiki/Giacomo_Marini",
+			"facts": {
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Giacomo Marini"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jason-citron",
+			"label": "Jason Citron",
+			"wikidata": "Q97303560",
+			"aliases": [
+				"Jason",
+				"Citron"
+			],
+			"explain": {
+				"standard": "Created the mobile social-gaming network OpenFeint, then founded the chat platform Discord"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jason_Citron",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jason Citron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tom-preston-werner",
+			"label": "Tom Preston-Werner",
+			"wikidata": "Q16602077",
+			"aliases": [
+				"Thomas Preston-Werner"
+			],
+			"explain": {
+				"standard": "Software developer who co-created GitHub in 2008, the website where programmers store and share code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tom_Preston-Werner",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tom Preston-Werner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-wanstrath",
+			"label": "Chris Wanstrath",
+			"wikidata": "Q27940879",
+			"aliases": [
+				"Wanstrath"
+			],
+			"explain": {
+				"standard": "Helped start GitHub in 2008 and created the Atom text editor; earlier he worked on GameSpot and Chowhound at CNET"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_Wanstrath",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chris Wanstrath"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pj-hyett",
+			"label": "P. J. Hyett",
+			"wikidata": "Q55760767",
+			"aliases": [
+				"Phillip Jeffrey Hyett",
+				"Hyett"
+			],
+			"explain": {
+				"standard": "Software developer who co-founded GitHub, the code-sharing site, with two partners in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/P._J._Hyett",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "P. J. Hyett"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tony-zhang",
+			"label": "Tony Zhang",
+			"wikidata": "Q15934341",
+			"aliases": [
+				"Zhang Zhidong",
+				"Tony Zhang Zhidong"
+			],
+			"explain": {
+				"standard": "Helped start Tencent, where he was chief technology officer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tony_Zhang",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Tony Zhang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jack-clark",
+			"label": "Jack Clark",
+			"wikidata": "Q135111322",
+			"aliases": [],
+			"explain": {
+				"standard": "English AI policy expert who spent 2016 to 2020 at OpenAI before helping start Anthropic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jack_Clark_(AI)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Jack Clark (AI)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kevin-lin",
+			"label": "Kevin Lin",
+			"wikidata": "Q137655585",
+			"aliases": [],
+			"explain": {
+				"standard": "Helped start Twitch, the live-video site that grew out of Justin.tv, and later founded the games company Metatheory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kevin_Lin_(entrepreneur)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kevin Lin (entrepreneur)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gary-wang",
+			"label": "Gary Wang",
+			"wikidata": "Q115683969",
+			"aliases": [],
+			"explain": {
+				"standard": "Helped start the cryptocurrency exchange FTX in 2019 and was its chief technology officer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gary_Wang_(American_businessman)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gary Wang (American businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marc-benioff",
+			"label": "Marc Benioff",
+			"wikidata": "Q1521908",
+			"aliases": [
+				"Benioff"
+			],
+			"explain": {
+				"standard": "Left Oracle to start Salesforce in 1999, which sells business software by subscription for keeping track of customers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marc_Benioff",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Marc Benioff"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eric-yuan",
+			"label": "Eric Yuan",
+			"wikidata": "Q44870909",
+			"aliases": [
+				"Eric S. Yuan"
+			],
+			"explain": {
+				"standard": "Left Cisco, where he was vice president of engineering, and founded the video-meeting service Zoom in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eric_Yuan",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Eric Yuan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "melanie-perkins",
+			"label": "Melanie Perkins",
+			"wikidata": "Q65584849",
+			"aliases": [
+				"Perkins"
+			],
+			"explain": {
+				"standard": "Started Canva, an online design tool for presentations and websites, after founding the web-based yearbook firm Fusion Books"
+			},
+			"link": "https://en.wikipedia.org/wiki/Melanie_Perkins",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Melanie Perkins"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cliff-obrecht",
+			"label": "Cliff Obrecht",
+			"wikidata": "Q113686424",
+			"aliases": [
+				"Cliff",
+				"Clifford Obrecht",
+				"Obrecht"
+			],
+			"explain": {
+				"standard": "One of the three people who started the online design platform Canva, which launched in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cliff_Obrecht",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Cliff Obrecht"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mike-cannon-brookes",
+			"label": "Mike Cannon-Brookes",
+			"wikidata": "Q23939846",
+			"aliases": [
+				"Michael Cannon-Brookes",
+				"Cannon-Brookes"
+			],
+			"explain": {
+				"standard": "Launched Atlassian in Sydney in 2002, the company whose software helps teams plan projects and build software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mike_Cannon-Brookes",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Mike Cannon-Brookes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scott-farquhar",
+			"label": "Scott Farquhar",
+			"wikidata": "Q23939847",
+			"aliases": [
+				"Farquhar"
+			],
+			"explain": {
+				"standard": "Set up the Sydney software company Atlassian in 2002, in partnership with Mike Cannon-Brookes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scott_Farquhar",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Scott Farquhar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "logan-green",
+			"label": "Logan Green",
+			"wikidata": "Q16731590",
+			"aliases": [
+				"Logan",
+				"Logan D. Green"
+			],
+			"explain": {
+				"standard": "Started Zimride, a ride-sharing company, in 2007, then in 2012 the ride-hailing app Lyft that grew out of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Logan_Green",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Logan Green"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-zimmer",
+			"label": "John Zimmer",
+			"wikidata": "Q6265329",
+			"aliases": [
+				"Zimmer"
+			],
+			"explain": {
+				"standard": "Joined Logan Green in building Lyft, an app for ordering rides, in 2012, after their earlier ride-sharing firm Zimride"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Zimmer",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Zimmer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alex-karp",
+			"label": "Alex Karp",
+			"wikidata": "Q19560940",
+			"aliases": [
+				"Alexander Karp",
+				"Alexander Caedmon Karp"
+			],
+			"explain": {
+				"standard": "Co-founded Palantir in 2003, a software company that combines large collections of data so organisations can analyse them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alex_Karp",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alex Karp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joe-lonsdale",
+			"label": "Joe Lonsdale",
+			"wikidata": "Q6210988",
+			"aliases": [
+				"Joseph Lonsdale",
+				"Lonsdale"
+			],
+			"explain": {
+				"standard": "Palantir co-founder who later started the software firms Addepar and OpenGov"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joe_Lonsdale",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Joe Lonsdale"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nathan-gettings",
+			"label": "Nathan Gettings",
+			"wikidata": "Q137910729",
+			"aliases": [
+				"Nathan Dale Gettings",
+				"Gettings"
+			],
+			"explain": {
+				"standard": "Software engineer who co-founded the data-software company Palantir and was its chief technology officer, and also co-founded RoboteX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nathan_Gettings",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Nathan Gettings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stephen-cohen",
+			"label": "Stephen Cohen",
+			"wikidata": "Q16204157",
+			"aliases": [
+				"Stephen Andrew Cohen"
+			],
+			"explain": {
+				"standard": "Served as president of the data-analysis software company Palantir, which he helped found as a computer scientist"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stephen_Cohen_(entrepreneur)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Stephen Cohen (entrepreneur)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jack-tramiel",
+			"label": "Jack Tramiel",
+			"wikidata": "Q380363",
+			"aliases": [
+				"Tramiel"
+			],
+			"explain": {
+				"standard": "Founded Commodore, whose home computers included the PET and the Commodore 64, and later formed Atari Corporation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jack_Tramiel",
+			"facts": {
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "Jack Tramiel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "irving-gould",
+			"label": "Irving Gould",
+			"wikidata": "Q3802158",
+			"aliases": [
+				"Gould"
+			],
+			"explain": {
+				"standard": "Canadian businessman named as a co-founder of Commodore, the company behind the Commodore 64 home computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Irving_Gould",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Irving Gould"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ken-olsen",
+			"label": "Ken Olsen",
+			"wikidata": "Q454315",
+			"aliases": [
+				"Kenneth Olsen",
+				"Kenneth Harry Olsen",
+				"Olsen"
+			],
+			"explain": {
+				"standard": "Started the computer company Digital Equipment Corporation, known as DEC, in 1957 with Harlan Anderson"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ken_Olsen",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ken Olsen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harlan-anderson",
+			"label": "Harlan Anderson",
+			"wikidata": "Q5658275",
+			"aliases": [
+				"Harlan",
+				"Harlan E. Anderson"
+			],
+			"explain": {
+				"standard": "Engineer who co-founded the computer maker Digital Equipment Corporation in 1957 with Ken Olsen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harlan_Anderson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Harlan Anderson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clive-sinclair",
+			"label": "Clive Sinclair",
+			"wikidata": "Q23889",
+			"aliases": [
+				"Clive",
+				"Clive Marles Sinclair",
+				"Sinclair"
+			],
+			"explain": {
+				"standard": "Sinclair Research, the Cambridge electronics firm he founded, sold its ZX80 home computer of 1980 for £99.95"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clive_Sinclair",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Clive Sinclair"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hermann-hauser",
+			"label": "Hermann Hauser",
+			"wikidata": "Q4803761",
+			"aliases": [
+				"Hermann Maria Hauser",
+				"Hauser"
+			],
+			"explain": {
+				"standard": "Acorn, the British computer company he co-founded in 1978, is best known for products including the BBC Micro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hermann_Hauser",
+			"facts": {
+				"country": "AT"
+			},
+			"lookup": {
+				"wiki": "Hermann Hauser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-curry",
+			"label": "Chris Curry",
+			"wikidata": "Q5112176",
+			"aliases": [
+				"Christopher Curry",
+				"Christopher John Curry"
+			],
+			"explain": {
+				"standard": "Helped start Acorn Computers, the British firm that built the BBC Micro for the BBC's Computer Literacy Project"
+			},
+			"link": "https://en.wikipedia.org/wiki/Christopher_Curry_(businessman)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Christopher Curry (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robin-saxby",
+			"label": "Robin Saxby",
+			"wikidata": "Q7352762",
+			"aliases": [
+				"Sir Robin Saxby",
+				"Robin Keith Saxby",
+				"Saxby"
+			],
+			"explain": {
+				"standard": "Helped start the British chip-design company Arm in 1990 and was its chief executive before becoming chairman"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robin_Saxby",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Robin Saxby"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mike-lazaridis",
+			"label": "Mike Lazaridis",
+			"wikidata": "Q1379779",
+			"aliases": [
+				"Lazaridis"
+			],
+			"explain": {
+				"standard": "Helped found Research In Motion, the Canadian company that made the BlackBerry wireless handheld device"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mike_Lazaridis",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Mike Lazaridis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "douglas-fregin",
+			"label": "Douglas Fregin",
+			"wikidata": "Q28450375",
+			"aliases": [
+				"Doug Fregin",
+				"Fregin"
+			],
+			"explain": {
+				"standard": "Engineer who co-founded Research In Motion and helped design the BlackBerry device"
+			},
+			"link": "https://en.wikipedia.org/wiki/Douglas_Fregin",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Douglas Fregin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eugene-kaspersky",
+			"label": "Eugene Kaspersky",
+			"wikidata": "Q4864",
+			"aliases": [
+				"Yevgeny Kaspersky",
+				"Evgeny Kaspersky"
+			],
+			"explain": {
+				"standard": "Helped start Kaspersky Lab, a maker of antivirus and other computer-security software, in Moscow in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eugene_Kaspersky",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Eugene Kaspersky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "natalya-kaspersky",
+			"label": "Natalya Kaspersky",
+			"wikidata": "Q2506112",
+			"aliases": [
+				"Natalya",
+				"Natalia Kasperskaya",
+				"Natalya Kasperskaya"
+			],
+			"explain": {
+				"standard": "Co-founded the antivirus software company Kaspersky Lab in 1997 and served as its chief executive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Natalya_Kaspersky",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Natalya Kaspersky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "narayana-murthy",
+			"label": "Narayana Murthy",
+			"wikidata": "Q1398708",
+			"aliases": [
+				"N. R. Narayana Murthy",
+				"Murthy"
+			],
+			"explain": {
+				"standard": "One of the seven engineers who started the Indian technology-services company Infosys in 1981, and later its chairman"
+			},
+			"link": "https://en.wikipedia.org/wiki/N._R._Narayana_Murthy",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "N. R. Narayana Murthy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nandan-nilekani",
+			"label": "Nandan Nilekani",
+			"wikidata": "Q1391255",
+			"aliases": [
+				"Nandan",
+				"Nilekani"
+			],
+			"explain": {
+				"standard": "Helped start the Indian technology company Infosys, which began life as Infosys Consultants"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nandan_Nilekani",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Nandan Nilekani"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kris-gopalakrishnan",
+			"label": "Kris Gopalakrishnan",
+			"wikidata": "Q6437174",
+			"aliases": [
+				"Kris",
+				"Senapathy Gopalakrishnan",
+				"Gopalakrishnan"
+			],
+			"explain": {
+				"standard": "Helped start Infosys; he was its chief executive from 2007 to 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kris_Gopalakrishnan",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Kris Gopalakrishnan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "s-d-shibulal",
+			"label": "S. D. Shibulal",
+			"wikidata": "Q7387428",
+			"aliases": [],
+			"explain": {
+				"standard": "Led Infosys as chief executive until July 2014, having been among the seven people who founded it"
+			},
+			"link": "https://en.wikipedia.org/wiki/S._D._Shibulal",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "S. D. Shibulal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "n-s-raghavan",
+			"label": "N. S. Raghavan",
+			"wikidata": "Q6951777",
+			"aliases": [],
+			"explain": {
+				"standard": "Industrialist among Infosys's seven founders; the company's first registered office was his house in Pune"
+			},
+			"link": "https://en.wikipedia.org/wiki/N._S._Raghavan",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "N. S. Raghavan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sachin-bansal",
+			"label": "Sachin Bansal",
+			"wikidata": "Q16215695",
+			"aliases": [],
+			"explain": {
+				"standard": "Led the Indian online store Flipkart as chief executive and chairman after founding it in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sachin_Bansal",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Sachin Bansal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "binny-bansal",
+			"label": "Binny Bansal",
+			"wikidata": "Q17486463",
+			"aliases": [
+				"Binny"
+			],
+			"explain": {
+				"standard": "Helped start the online store Flipkart in 2007 and became its chief executive in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binny_Bansal",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Binny Bansal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hiroshi-mikitani",
+			"label": "Hiroshi Mikitani",
+			"wikidata": "Q5366748",
+			"aliases": [
+				"Mikitani"
+			],
+			"explain": {
+				"standard": "Set up Rakuten, the Japanese internet company built around its Rakuten Ichiba online shopping marketplace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hiroshi_Mikitani",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hiroshi Mikitani"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "liu-qiangdong",
+			"label": "Liu Qiangdong",
+			"wikidata": "Q8991047",
+			"aliases": [
+				"Richard Liu",
+				"Qiangdong Liu"
+			],
+			"explain": {
+				"standard": "Started JD.com in 1998 as a one-shop business, then moved it onto the internet as an online store"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liu_Qiangdong",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Liu Qiangdong"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "frank-wang",
+			"label": "Frank Wang",
+			"wikidata": "Q27126937",
+			"aliases": [
+				"Wang Tao"
+			],
+			"explain": {
+				"standard": "Built the Shenzhen company DJI, maker of camera drones for aerial photography and video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Frank_Wang",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Frank Wang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cheng-wei",
+			"label": "Cheng Wei",
+			"wikidata": "Q27244453",
+			"aliases": [],
+			"explain": {
+				"standard": "Eight years at Alibaba before he founded the Chinese ride-hailing company DiDi in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cheng_Wei",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Cheng Wei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ding-lei",
+			"label": "Ding Lei",
+			"wikidata": "Q5278137",
+			"aliases": [
+				"William Ding"
+			],
+			"explain": {
+				"standard": "Set up NetEase in 1997, the Chinese internet company known for video games, news, music streaming and email"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ding_Lei",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Ding Lei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lee-hae-jin",
+			"label": "Lee Hae-jin",
+			"wikidata": "Q12613095",
+			"aliases": [
+				"Hae-jin Lee"
+			],
+			"explain": {
+				"standard": "Launched Naver in 1999, the South Korean internet company that runs the search engine of the same name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lee_Hae-jin",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Lee Hae-jin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kim-beom-soo",
+			"label": "Kim Beom-soo",
+			"wikidata": "Q12587446",
+			"aliases": [
+				"Brian Kim",
+				"Kim Bum-soo"
+			],
+			"explain": {
+				"standard": "Earlier behind the Hangame site, he founded Kakao, the South Korean internet company behind the KakaoTalk messaging app"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kim_Beom-soo_(businessman)",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Kim Beom-soo (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "koo-in-hwoi",
+			"label": "Koo In-hwoi",
+			"wikidata": "Q16163642",
+			"aliases": [],
+			"explain": {
+				"standard": "Started Lucky in 1947, the business that became the LG group, whose LG Electronics makes home appliances and electronics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Koo_In-hwoi",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Koo In-hwoi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lee-byung-chul",
+			"label": "Lee Byung-chul",
+			"wikidata": "Q445643",
+			"aliases": [
+				"Byung-chul Lee"
+			],
+			"explain": {
+				"standard": "Samsung's founder, who set it up in 1938; the group's Samsung Electronics, started in 1969, makes consumer electronics and chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lee_Byung-chul",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Lee Byung-chul"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "masayoshi-son",
+			"label": "Masayoshi Son",
+			"wikidata": "Q717038",
+			"aliases": [
+				"Son Masayoshi"
+			],
+			"explain": {
+				"standard": "Founded SoftBank in 1981 to distribute software; its 2006 purchase of Vodafone Japan became the mobile phone company SoftBank Mobile"
+			},
+			"link": "https://en.wikipedia.org/wiki/Masayoshi_Son",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Masayoshi Son"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nik-storonsky",
+			"label": "Nik Storonsky",
+			"wikidata": "Q50505362",
+			"aliases": [
+				"Nik",
+				"Nikolay Storonsky",
+				"Storonsky"
+			],
+			"explain": {
+				"standard": "Co-founded Revolut, the British money app and digital bank, from a plan for a card that holds many currencies at fair rates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nik_Storonsky",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Nik Storonsky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vlad-yatsenko",
+			"label": "Vlad Yatsenko",
+			"wikidata": "Q107541874",
+			"aliases": [
+				"Vlad",
+				"Vladyslav Yatsenko",
+				"Yatsenko"
+			],
+			"explain": {
+				"standard": "Software engineer who co-founded the money app and digital bank Revolut with Nik Storonsky"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vlad_Yatsenko",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Vlad Yatsenko"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yves-guillemot",
+			"label": "Yves Guillemot",
+			"wikidata": "Q3573697",
+			"aliases": [
+				"Yves",
+				"Guillemot"
+			],
+			"explain": {
+				"standard": "Behind Ubisoft, the French video game publisher he co-founded in 1986, maker of Assassin's Creed and Far Cry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yves_Guillemot",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Yves Guillemot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "namihei-odaira",
+			"label": "Namihei Odaira",
+			"wikidata": "Q6138039",
+			"aliases": [
+				"Odaira"
+			],
+			"explain": {
+				"standard": "Set up Hitachi in 1910, the Japanese group whose businesses include digital systems, power equipment and railways"
+			},
+			"link": "https://en.wikipedia.org/wiki/Namihei_Odaira",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Namihei Odaira"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "michael-bloomberg",
+			"label": "Michael Bloomberg",
+			"wikidata": "Q607",
+			"aliases": [
+				"Mike Bloomberg",
+				"Michael Rubens Bloomberg"
+			],
+			"explain": {
+				"standard": "Co-founded Bloomberg L.P. in 1981, the financial data, software and media company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Michael_Bloomberg",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Michael Bloomberg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thomas-secunda",
+			"label": "Thomas Secunda",
+			"wikidata": "Q7793856",
+			"aliases": [
+				"Tom Secunda",
+				"Secunda"
+			],
+			"explain": {
+				"standard": "Helped start Bloomberg L.P., the financial data, software and media company, as one of its four co-founders"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thomas_Secunda",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Thomas Secunda"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charles-zegar",
+			"label": "Charles Zegar",
+			"wikidata": "Q16123170",
+			"aliases": [
+				"Charlie Zegar",
+				"Zegar"
+			],
+			"explain": {
+				"standard": "Computer programmer who co-founded Bloomberg L.P., the company that sells financial data and software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charles_Zegar",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Charles Zegar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duncan-macmillan",
+			"label": "Duncan MacMillan",
+			"wikidata": "Q5314471",
+			"aliases": [
+				"Duncan"
+			],
+			"explain": {
+				"standard": "Mathematician and businessman counted among the four people who founded Bloomberg L.P., the financial data firm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Duncan_MacMillan_(businessman)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Duncan MacMillan (businessman)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gary-hendrix",
+			"label": "Gary Hendrix",
+			"wikidata": "Q5525233",
+			"aliases": [
+				"Gary Grant Hendrix",
+				"Hendrix"
+			],
+			"explain": {
+				"standard": "Founded Symantec in 1982, the software company known for antivirus programs, later renamed Gen Digital"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gary_Hendrix",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gary Hendrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "john-walker",
+			"label": "John Walker",
+			"wikidata": "Q93033",
+			"aliases": [
+				"John Wallace Walker"
+			],
+			"explain": {
+				"standard": "Co-founded Autodesk in 1982, whose AutoCAD software lets people draw designs on a computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Walker_(programmer)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "John Walker (programmer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chris-xu",
+			"label": "Chris Xu",
+			"wikidata": "Q131764022",
+			"aliases": [
+				"Xu Yangtian",
+				"Sky Xu"
+			],
+			"explain": {
+				"standard": "Launched the wedding-clothing site SheInside in Nanjing in 2011, which later became the online clothing retailer Shein"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chris_Xu_(entrepreneur)",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Chris Xu (entrepreneur)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chung-ju-yung",
+			"label": "Chung Ju-yung",
+			"wikidata": "Q468467",
+			"aliases": [
+				"Jeong Ju-yung"
+			],
+			"explain": {
+				"standard": "Founded the Hyundai group; one of its companies began in 1983 as Hyundai Electronics and became the chip maker SK Hynix"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chung_Ju-yung",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Chung Ju-yung"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bob-parsons",
+			"label": "Bob Parsons",
+			"wikidata": "Q4933600",
+			"aliases": [
+				"Robert Parsons",
+				"Robert Ralph Parsons",
+				"Parsons"
+			],
+			"explain": {
+				"standard": "Founded GoDaddy in 1997, which sells website addresses and web hosting, then under the name Jomax Technologies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bob_Parsons",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bob Parsons"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tatyana-kim",
+			"label": "Tatyana Kim",
+			"wikidata": "Q61788477",
+			"aliases": [
+				"Tatyana Bakalchuk",
+				"Tatiana Bakalchuk",
+				"Tatiana Kim"
+			],
+			"explain": {
+				"standard": "Launched the online retailer Wildberries in 2004, which sells goods in Russia and several neighbouring countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tatyana_Kim",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Tatyana Kim"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "george-kurtz",
+			"label": "George Kurtz",
+			"wikidata": "Q50082669",
+			"aliases": [
+				"Kurtz"
+			],
+			"explain": {
+				"standard": "Co-founded CrowdStrike, a computer-security company in Irvine, California, whose flagship product is called Falcon"
+			},
+			"link": "https://en.wikipedia.org/wiki/George_Kurtz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "George Kurtz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dmitri-alperovitch",
+			"label": "Dmitri Alperovitch",
+			"wikidata": "Q5285463",
+			"aliases": [
+				"Dmitri",
+				"Dmitry Alperovitch",
+				"Alperovitch"
+			],
+			"explain": {
+				"standard": "Computer-security expert who co-founded CrowdStrike, a company that investigates and responds to cyberattacks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dmitri_Alperovitch",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dmitri Alperovitch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ed-iacobucci",
+			"label": "Ed Iacobucci",
+			"wikidata": "Q5334978",
+			"aliases": [
+				"Edward Iacobucci",
+				"Iacobucci"
+			],
+			"explain": {
+				"standard": "Started Citrix in 1989, whose software lets people use programs running on a faraway computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ed_Iacobucci",
+			"facts": {
+				"country": "AR"
+			},
+			"lookup": {
+				"wiki": "Ed Iacobucci"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "daniel-lewin",
+			"label": "Daniel Lewin",
+			"wikidata": "Q92858",
+			"aliases": [
+				"Danny Lewin",
+				"Lewin"
+			],
+			"explain": {
+				"standard": "Mathematician who began Akamai in 1998 with Tom Leighton, a company that specialises in delivering web content quickly and securely"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daniel_Lewin",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Daniel Lewin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tom-leighton",
+			"label": "Tom Leighton",
+			"wikidata": "Q5424058",
+			"aliases": [
+				"F. Thomson Leighton",
+				"Frank Thomson Leighton",
+				"Leighton"
+			],
+			"explain": {
+				"standard": "Mathematician who started the content-delivery company Akamai with Daniel Lewin in 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/F._Thomson_Leighton",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "F. Thomson Leighton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "randall-kaplan",
+			"label": "Randall Kaplan",
+			"wikidata": "Q7291568",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founded Akamai, the internet company that speeds up websites, and founded the investment firm JUMP Investors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Randall_Kaplan",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Randall Kaplan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "preetish-nijhawan",
+			"label": "Preetish Nijhawan",
+			"wikidata": "Q7239784",
+			"aliases": [
+				"Nijhawan"
+			],
+			"explain": {
+				"standard": "Entrepreneur who helped start Akamai in 1998, the internet company that speeds up websites by delivering their content"
+			},
+			"link": "https://en.wikipedia.org/wiki/Preetish_Nijhawan",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Preetish Nijhawan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "he-xiangjian",
+			"label": "He Xiangjian",
+			"wikidata": "Q1515641",
+			"aliases": [
+				"Xiangjian He"
+			],
+			"explain": {
+				"standard": "Co-founded Midea, the Chinese maker of electrical home appliances that started in 1968"
+			},
+			"link": "https://en.wikipedia.org/wiki/He_Xiangjian",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "He Xiangjian"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andrew-mason",
+			"label": "Andrew Mason",
+			"wikidata": "Q2846672",
+			"aliases": [
+				"Andrew D. Mason"
+			],
+			"explain": {
+				"standard": "Created Groupon, the Chicago-based website that offers discounts on local businesses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrew_Mason",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Andrew Mason"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eric-lefkofsky",
+			"label": "Eric Lefkofsky",
+			"wikidata": "Q4310209",
+			"aliases": [
+				"Lefkofsky"
+			],
+			"explain": {
+				"standard": "Groupon co-founder who later founded the artificial-intelligence company Tempus AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eric_Lefkofsky",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Eric Lefkofsky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brad-keywell",
+			"label": "Brad Keywell",
+			"wikidata": "Q4954051",
+			"aliases": [
+				"Brad",
+				"Bradley Keywell",
+				"Keywell"
+			],
+			"explain": {
+				"standard": "Entrepreneur who is one of the founders of Groupon, the online discount marketplace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brad_Keywell",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brad Keywell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "barry-lam",
+			"label": "Barry Lam",
+			"wikidata": "Q8998330",
+			"aliases": [
+				"Lin Pai-li"
+			],
+			"explain": {
+				"standard": "Started Quanta Computer in 1988, the Taiwanese company that makes electronic hardware for other brands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Barry_Lam",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Barry Lam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mark-pincus",
+			"label": "Mark Pincus",
+			"wikidata": "Q729842",
+			"aliases": [
+				"Pincus"
+			],
+			"explain": {
+				"standard": "After starting the companies Freeloader, Tribe Networks and Support.com, founded Zynga, the maker of social games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mark_Pincus",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mark Pincus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "justin-waldron",
+			"label": "Justin Waldron",
+			"wikidata": "Q19667534",
+			"aliases": [
+				"Waldron"
+			],
+			"explain": {
+				"standard": "Zynga co-founder who also started its non-profit arm Zynga.org"
+			},
+			"link": "https://en.wikipedia.org/wiki/Justin_Waldron",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Justin Waldron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "david-baszucki",
+			"label": "David Baszucki",
+			"wikidata": "Q20117554",
+			"aliases": [
+				"Baszucki"
+			],
+			"explain": {
+				"standard": "Co-founded Roblox Corporation in 2004; its game platform, Roblox, was released in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/David_Baszucki",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "David Baszucki"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "erik-cassel",
+			"label": "Erik Cassel",
+			"wikidata": "Q23945383",
+			"aliases": [
+				"Erik Stefan Cassel",
+				"Cassel"
+			],
+			"explain": {
+				"standard": "Software engineer who started Roblox Corporation alongside David Baszucki and worked on the game from its earliest prototypes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Erik_Cassel",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Erik Cassel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "david-hitz",
+			"label": "David Hitz",
+			"wikidata": "Q5235034",
+			"aliases": [
+				"Dave Hitz",
+				"Hitz"
+			],
+			"explain": {
+				"standard": "Engineer who co-founded NetApp in 1992, a company that makes data-storage systems for businesses"
+			},
+			"link": "https://en.wikipedia.org/wiki/David_Hitz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "David Hitz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anthony-tan",
+			"label": "Anthony Tan",
+			"wikidata": "Q97360180",
+			"aliases": [
+				"Anthony Tan Ping Yeow"
+			],
+			"explain": {
+				"standard": "Co-founded Grab, the Singapore-based app for rides, food delivery and digital payments"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anthony_Tan",
+			"facts": {
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Anthony Tan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tan-hooi-ling",
+			"label": "Tan Hooi Ling",
+			"wikidata": "Q75732936",
+			"aliases": [],
+			"explain": {
+				"standard": "Began as a business analyst at McKinsey before co-founding Grab, whose app offers rides, food delivery and payments"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tan_Hooi_Ling",
+			"facts": {
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Tan Hooi Ling"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dwight-merriman",
+			"label": "Dwight Merriman",
+			"wikidata": "Q5318215",
+			"aliases": [
+				"Dwight",
+				"Merriman"
+			],
+			"explain": {
+				"standard": "After the internet company DoubleClick, co-founded MongoDB, the database software company, where he was chairman"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dwight_Merriman",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dwight Merriman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eliot-horowitz",
+			"label": "Eliot Horowitz",
+			"wikidata": "Q5361236",
+			"aliases": [
+				"Eliot",
+				"Horowitz"
+			],
+			"explain": {
+				"standard": "Founded the database software company MongoDB and was its chief technology officer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eliot_Horowitz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Eliot Horowitz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kevin-p-ryan",
+			"label": "Kevin P. Ryan",
+			"wikidata": "Q6397188",
+			"aliases": [
+				"Kevin Ryan"
+			],
+			"explain": {
+				"standard": "Former DoubleClick executive who is named among the founders of MongoDB, the database software company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kevin_P._Ryan",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kevin P. Ryan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jay-s-walker",
+			"label": "Jay S. Walker",
+			"wikidata": "Q6167147",
+			"aliases": [
+				"Jay Walker"
+			],
+			"explain": {
+				"standard": "Co-founded Priceline.com, the online travel company now part of Booking Holdings, and Synapse Group"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jay_S._Walker",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Jay S. Walker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mukesh-ambani",
+			"label": "Mukesh Ambani",
+			"wikidata": "Q298547",
+			"aliases": [
+				"Mukesh",
+				"Ambani"
+			],
+			"explain": {
+				"standard": "Founded Reliance Jio in 2007, the Indian telecommunications company that runs a nationwide 4G and 5G mobile network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mukesh_Ambani",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Mukesh Ambani"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

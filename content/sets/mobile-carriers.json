@@ -1,0 +1,2708 @@
+{
+	"id": "mobile-carriers",
+	"title": "Mobile phone network operators",
+	"rule": "curated",
+	"scope": "A company or brand is an answer if English Wikipedia's List of mobile network operators or one of its regional lists (Europe, Asia and Oceania, the Middle East and Africa, the Americas, the Caribbean) names it, its own English Wikipedia article describes it running a mobile or satellite phone service, and either the main list names it or its Wikidata item has articles in at least ten language editions; a national branch with its group's name counts as the group, and firms that only resell another's network, make phones or network equipment, or sell home broadband do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "china-mobile",
+			"label": "China Mobile",
+			"wikidata": "Q741618",
+			"aliases": [
+				"CMCC",
+				"China Mobile Communications"
+			],
+			"explain": {
+				"standard": "Carries calls and data for customers throughout mainland China and Hong Kong, more of them than any other Chinese carrier"
+			},
+			"link": "https://en.wikipedia.org/wiki/China_Mobile",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "China Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bharti-airtel",
+			"label": "Airtel",
+			"wikidata": "Q854867",
+			"aliases": [
+				"Bharti Airtel"
+			],
+			"explain": {
+				"standard": "Sells mobile service in 18 countries, from India across Africa to the Channel Islands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bharti_Airtel",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Bharti Airtel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jio",
+			"label": "Jio",
+			"wikidata": "Q18643672",
+			"aliases": [
+				"Reliance Jio",
+				"Reliance Jio Infocomm",
+				"Jio Infocomm"
+			],
+			"explain": {
+				"standard": "Runs a national 4G and 5G network covering all 22 of India's telecom circles, from a base in Navi Mumbai"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jio",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Jio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "china-telecom",
+			"label": "China Telecom",
+			"wikidata": "Q24834296",
+			"aliases": [],
+			"explain": {
+				"standard": "Runs China's second-largest mobile network and is also the main provider of landline phone service there"
+			},
+			"link": "https://en.wikipedia.org/wiki/China_Telecom",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "China Telecom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "china-unicom",
+			"label": "China Unicom",
+			"wikidata": "Q1068485",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in 1994 as a paging and GSM mobile operator, and now sells mobile, landline, internet and TV service in China"
+			},
+			"link": "https://en.wikipedia.org/wiki/China_Unicom",
+			"facts": {
+				"year": 1994,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "China Unicom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vodafone",
+			"label": "Vodafone",
+			"wikidata": "Q122141",
+			"aliases": [
+				"Vodafone Group",
+				"Vodafone UK",
+				"Vodafone Australia",
+				"Vodaphone"
+			],
+			"explain": {
+				"standard": "Started as a Racal subsidiary in 1984, opened a British network in January 1985 and later merged with AirTouch and Mannesmann"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vodafone",
+			"facts": {
+				"year": 1984,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Vodafone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "america-movil",
+			"label": "América Móvil",
+			"wikidata": "Q482267",
+			"aliases": [
+				"Claro"
+			],
+			"explain": {
+				"standard": "Runs mobile networks across Latin America, mostly under the Claro name, from its base in Mexico City"
+			},
+			"link": "https://en.wikipedia.org/wiki/América_Móvil",
+			"facts": {
+				"country": "MX"
+			},
+			"lookup": {
+				"wiki": "América Móvil"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orange",
+			"label": "Orange",
+			"wikidata": "Q1431486",
+			"aliases": [
+				"Orange S.A.",
+				"France Télécom",
+				"Orange France"
+			],
+			"explain": {
+				"standard": "French group whose Orange name has covered mobile, landline and internet TV since 2006, tracing back to a British network of 1994"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orange_Group",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Orange Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mtn",
+			"label": "MTN",
+			"wikidata": "Q1813361",
+			"aliases": [
+				"MTN Group"
+			],
+			"explain": {
+				"standard": "Johannesburg-based operator that runs mobile networks across Africa and is the largest mobile operator on the continent"
+			},
+			"link": "https://en.wikipedia.org/wiki/MTN_Group",
+			"facts": {
+				"country": "ZA"
+			},
+			"lookup": {
+				"wiki": "MTN Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deutsche-telekom",
+			"label": "Deutsche Telekom",
+			"wikidata": "Q9396",
+			"aliases": [],
+			"explain": {
+				"standard": "German telecom firm whose T-Mobile arm merged with France Télécom's British business in 2010 to form EE, and with MetroPCS in the US in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deutsche_Telekom",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Deutsche Telekom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e-and",
+			"label": "Etisalat",
+			"wikidata": "Q543449",
+			"aliases": [
+				"e&",
+				"Emirates Telecommunications"
+			],
+			"explain": {
+				"standard": "Emirati operator that became e& in February 2022, went back to the Etisalat name in October 2026 and runs mobile service in the UAE"
+			},
+			"link": "https://en.wikipedia.org/wiki/Etisalat",
+			"facts": {
+				"country": "AE"
+			},
+			"lookup": {
+				"wiki": "Etisalat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telefonica",
+			"label": "Telefónica",
+			"wikidata": "Q160229",
+			"aliases": [],
+			"explain": {
+				"standard": "Spanish operator running mobile networks across Europe and the Americas under names such as Movistar and O2"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telefónica",
+			"facts": {
+				"country": "ES"
+			},
+			"lookup": {
+				"wiki": "Telefónica"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vodafone-idea",
+			"label": "Vodafone Idea",
+			"wikidata": "Q1656673",
+			"aliases": [],
+			"explain": {
+				"standard": "All-India GSM operator selling mobile phone service from a head office in Gandhinagar, with its name joining two older brands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vodafone_Idea",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Vodafone Idea"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "axiata",
+			"label": "Axiata",
+			"wikidata": "Q792500",
+			"aliases": [
+				"Axiata Group"
+			],
+			"explain": {
+				"standard": "Malaysian group that runs mobile operators across Asia, among them Robi in Bangladesh and Dialog in Sri Lanka"
+			},
+			"link": "https://en.wikipedia.org/wiki/Axiata",
+			"facts": {
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Axiata"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "veon",
+			"label": "VEON",
+			"wikidata": "Q1562826",
+			"aliases": [],
+			"explain": {
+				"standard": "Runs mobile networks in Ukraine, Pakistan, Bangladesh and Central Asia, under names such as Kyivstar, Jazz and Beeline"
+			},
+			"link": "https://en.wikipedia.org/wiki/Veon_(company)",
+			"facts": {
+				"country": "AE"
+			},
+			"lookup": {
+				"wiki": "Veon (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telkomsel",
+			"label": "Telkomsel",
+			"wikidata": "Q1786124",
+			"aliases": [],
+			"explain": {
+				"standard": "Runs Indonesia's biggest cellular network, founded in 1995, whose share of the country's mobile market was two thirds in early 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telkomsel",
+			"facts": {
+				"year": 1995,
+				"country": "ID"
+			},
+			"lookup": {
+				"wiki": "Telkomsel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "verizon",
+			"label": "Verizon",
+			"wikidata": "Q919641",
+			"aliases": [
+				"Verizon Wireless",
+				"Verizon Communications",
+				"Cellco"
+			],
+			"explain": {
+				"standard": "Biggest US carrier by customers, once called Verizon Wireless, with LTE coverage over about 2.68 million square miles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Verizon_(wireless_service)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Verizon (wireless service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ooredoo",
+			"label": "Ooredoo",
+			"wikidata": "Q919935",
+			"aliases": [],
+			"explain": {
+				"standard": "Qatari operator running mobile networks in the Gulf, North Africa and beyond, from Kuwait and Oman to Tunisia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ooredoo",
+			"facts": {
+				"country": "QA"
+			},
+			"lookup": {
+				"wiki": "Ooredoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "att",
+			"label": "AT&T",
+			"wikidata": "Q298594",
+			"aliases": [
+				"AT&T Mobility",
+				"AT&T Wireless",
+				"Cingular",
+				"Cingular Wireless",
+				"ATT"
+			],
+			"explain": {
+				"standard": "Began as Cingular Wireless in October 2000 and now sells wireless service across the United States as AT&T"
+			},
+			"link": "https://en.wikipedia.org/wiki/AT&T_Mobility",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AT&T Mobility"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telenor",
+			"label": "Telenor",
+			"wikidata": "Q845632",
+			"aliases": [],
+			"explain": {
+				"standard": "Norwegian operator that began mobile operations abroad in Russia in 1994 and added Denmark, Thailand, Pakistan and Sweden by 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telenor",
+			"facts": {
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Telenor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viettel",
+			"label": "Viettel",
+			"wikidata": "Q1109534",
+			"aliases": [],
+			"explain": {
+				"standard": "Vietnamese operator that runs mobile networks at home and in countries such as Peru, Cambodia and Tanzania"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viettel",
+			"facts": {
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "Viettel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bsnl",
+			"label": "BSNL",
+			"wikidata": "Q278834",
+			"aliases": [
+				"Bharat Sanchar Nigam",
+				"Bharat Sanchar Nigam Limited"
+			],
+			"explain": {
+				"standard": "Indian operator set up in 2000 to provide mobile and landline service everywhere except Delhi and Mumbai"
+			},
+			"link": "https://en.wikipedia.org/wiki/BSNL",
+			"facts": {
+				"year": 2000,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "BSNL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ntt-docomo",
+			"label": "NTT Docomo",
+			"wikidata": "Q853958",
+			"aliases": [
+				"Docomo"
+			],
+			"explain": {
+				"standard": "Japanese carrier that created the W-CDMA technology and the i-mode mobile internet service"
+			},
+			"link": "https://en.wikipedia.org/wiki/NTT_Docomo",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "NTT Docomo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tim",
+			"label": "TIM",
+			"wikidata": "Q144617",
+			"aliases": [
+				"Telecom Italia",
+				"TIM Brasil",
+				"TIM Brazil"
+			],
+			"explain": {
+				"standard": "Italian operator that spun off its mobile arm, Telecom Italia Mobile, in 1995 and also runs a Brazilian network through TIM Brasil"
+			},
+			"link": "https://en.wikipedia.org/wiki/TIM_Group",
+			"facts": {
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "TIM Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "millicom",
+			"label": "Millicom",
+			"wikidata": "Q276345",
+			"aliases": [
+				"Tigo",
+				"Millicom International Cellular"
+			],
+			"explain": {
+				"standard": "Luxembourg-based operator running mobile networks across Latin America, mostly under the Tigo name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Millicom",
+			"facts": {
+				"country": "LU"
+			},
+			"lookup": {
+				"wiki": "Millicom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iridium-communications",
+			"label": "Iridium",
+			"wikidata": "Q154387",
+			"aliases": [
+				"Iridium Communications",
+				"Iridium Satellite"
+			],
+			"explain": {
+				"standard": "Runs a ring of 66 working satellites that carry voice and data worldwide, including calls from handheld satellite phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iridium_Communications",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Iridium Communications"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "globalstar",
+			"label": "Globalstar",
+			"wikidata": "Q1202533",
+			"aliases": [],
+			"explain": {
+				"standard": "Operates a constellation of 25 satellites in low Earth orbit that carry satellite phone calls and low-speed data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Globalstar",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Globalstar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thuraya",
+			"label": "Thuraya",
+			"wikidata": "Q1349140",
+			"aliases": [],
+			"explain": {
+				"standard": "Runs two geostationary satellites that carry phone calls and data to customers in about 150 countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thuraya",
+			"facts": {
+				"country": "AE"
+			},
+			"lookup": {
+				"wiki": "Thuraya"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inmarsat",
+			"label": "Inmarsat",
+			"wikidata": "Q827927",
+			"aliases": [],
+			"explain": {
+				"standard": "British satellite operator offering phone and data service to portable terminals through fifteen geostationary satellites"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inmarsat",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Inmarsat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aces",
+			"label": "ACeS",
+			"wikidata": "Q289795",
+			"aliases": [
+				"Asia Cellular Satellite"
+			],
+			"explain": {
+				"standard": "Jakarta firm that sold satellite phone service across Asia using one satellite, Garuda 1, launched in February 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/ACeS",
+			"facts": {
+				"country": "ID"
+			},
+			"lookup": {
+				"wiki": "ACeS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "t-mobile",
+			"label": "T-Mobile",
+			"wikidata": "Q3511885",
+			"aliases": [
+				"T-Mobile US",
+				"T-Mobile USA"
+			],
+			"explain": {
+				"standard": "American wireless carrier based in Bellevue, Washington, and the second largest in the United States"
+			},
+			"link": "https://en.wikipedia.org/wiki/T-Mobile_US",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "T-Mobile US"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sprint",
+			"label": "Sprint",
+			"wikidata": "Q301965",
+			"aliases": [
+				"Sprint Corporation"
+			],
+			"explain": {
+				"standard": "Was the fourth-largest mobile operator in the United States, with 54.3 million customers in mid-2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sprint_Corporation",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sprint Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "us-cellular",
+			"label": "UScellular",
+			"wikidata": "Q2466256",
+			"aliases": [
+				"United States Cellular"
+			],
+			"explain": {
+				"standard": "Chicago-based carrier formed in 1983 that ranked fifth among US wireless carriers"
+			},
+			"link": "https://en.wikipedia.org/wiki/U.S._Cellular",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "U.S. Cellular"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cricket",
+			"label": "Cricket Wireless",
+			"wikidata": "Q5184987",
+			"aliases": [
+				"Cricket"
+			],
+			"explain": {
+				"standard": "Prepaid wireless service founded in March 1999 that had 13 million customers in the United States by 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cricket_Wireless",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cricket Wireless"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rogers",
+			"label": "Rogers",
+			"wikidata": "Q165684",
+			"aliases": [
+				"Rogers Communications",
+				"Rogers Wireless",
+				"Fido"
+			],
+			"explain": {
+				"standard": "Toronto company whose wireless arm sits beside its cable television, home phone and internet businesses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rogers_Communications",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Rogers Communications"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bell",
+			"label": "Bell",
+			"wikidata": "Q815694",
+			"aliases": [
+				"Bell Canada",
+				"Bell Mobility"
+			],
+			"explain": {
+				"standard": "Montreal-based company that sells mobile service through Bell Mobility, along with home phone and satellite TV"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bell_Canada",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Bell Canada"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telus",
+			"label": "Telus",
+			"wikidata": "Q165858",
+			"aliases": [
+				"Telus Mobility",
+				"Telus Communications",
+				"Koodo"
+			],
+			"explain": {
+				"standard": "Vancouver-area company whose wireless arm, Telus Mobility, runs UMTS and LTE phone networks in Canada"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telus_Communications",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Telus Communications"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "o2",
+			"label": "O2",
+			"wikidata": "Q1759255",
+			"aliases": [
+				"O2 UK"
+			],
+			"explain": {
+				"standard": "Brand created by BT in 2001 and now used for mobile networks in Britain and Germany"
+			},
+			"link": "https://en.wikipedia.org/wiki/O2_(brand)",
+			"facts": {
+				"year": 2001,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "O2 (brand)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ee",
+			"label": "EE",
+			"wikidata": "Q5322942",
+			"aliases": [
+				"Everything Everywhere",
+				"EE Limited"
+			],
+			"explain": {
+				"standard": "Set up in 2010 and ranked third among British mobile networks, with 21.2 million customers in September 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/EE_(telecommunications)",
+			"facts": {
+				"year": 2010,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "EE (telecommunications)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telia",
+			"label": "Telia",
+			"wikidata": "Q862303",
+			"aliases": [
+				"Telia Company"
+			],
+			"explain": {
+				"standard": "Swedish operator with mobile networks in Sweden, Finland, Norway and the three Baltic states"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telia_Company",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Telia Company"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tele2",
+			"label": "Tele2",
+			"wikidata": "Q309865",
+			"aliases": [],
+			"explain": {
+				"standard": "Operator headquartered in Kista, near Stockholm, with mobile networks in Sweden and the Baltic states of Estonia, Latvia and Lithuania"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tele2",
+			"facts": {
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Tele2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swisscom",
+			"label": "Swisscom",
+			"wikidata": "Q644324",
+			"aliases": [],
+			"explain": {
+				"standard": "Swiss operator based near Bern that, by its own figures, served 56% of mobile customers in Switzerland"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swisscom",
+			"facts": {
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Swisscom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kpn",
+			"label": "KPN",
+			"wikidata": "Q338633",
+			"aliases": [
+				"Royal KPN",
+				"Koninklijke KPN"
+			],
+			"explain": {
+				"standard": "Dutch operator whose mobile arms brought the i-mode mobile internet service to the Netherlands and Germany in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/KPN",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "KPN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "proximus",
+			"label": "Proximus",
+			"wikidata": "Q2005282",
+			"aliases": [],
+			"explain": {
+				"standard": "Belgium's biggest mobile company, up against Orange Belgium and Base"
+			},
+			"link": "https://en.wikipedia.org/wiki/Proximus",
+			"facts": {
+				"country": "BE"
+			},
+			"lookup": {
+				"wiki": "Proximus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "a1-telekom",
+			"label": "A1",
+			"wikidata": "Q688755",
+			"aliases": [
+				"A1 Telekom Austria",
+				"A1 Telekom Austria Group",
+				"Telekom Austria"
+			],
+			"explain": {
+				"standard": "Vienna-based group running mobile networks in seven countries, from Austria and Bulgaria to Croatia and Serbia"
+			},
+			"link": "https://en.wikipedia.org/wiki/A1_Telekom_Austria_Group",
+			"facts": {
+				"country": "AT"
+			},
+			"lookup": {
+				"wiki": "A1 Telekom Austria Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bouygues",
+			"label": "Bouygues Telecom",
+			"wikidata": "Q581438",
+			"aliases": [
+				"Bouygues"
+			],
+			"explain": {
+				"standard": "France's third oldest mobile operator, after Orange and SFR but before Free Mobile, offering 2G through 5G"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bouygues_Telecom",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Bouygues Telecom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sfr",
+			"label": "SFR",
+			"wikidata": "Q218765",
+			"aliases": [],
+			"explain": {
+				"standard": "Second-oldest mobile network in France, after Orange, and its second-largest telecom company"
+			},
+			"link": "https://en.wikipedia.org/wiki/SFR",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "SFR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iliad-telecom",
+			"label": "Iliad",
+			"wikidata": "Q1239347",
+			"aliases": [
+				"Iliad SA"
+			],
+			"explain": {
+				"standard": "Paris-based company selling fixed and mobile phone service, prepaid cards and internet access"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iliad_SA",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Iliad SA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wind-tre",
+			"label": "Wind Tre",
+			"wikidata": "Q28119223",
+			"aliases": [],
+			"explain": {
+				"standard": "Italian operator born on 31 December 2016 when 3 Italy and Wind merged, selling mobile and fixed-line phone service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wind_Tre",
+			"facts": {
+				"year": 2016,
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Wind Tre"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mts",
+			"label": "MTS",
+			"wikidata": "Q1368919",
+			"aliases": [
+				"Mobile TeleSystems"
+			],
+			"explain": {
+				"standard": "Moscow-based operator offering mobile service in Russia and Belarus on several generations of network, plus broadband and TV"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mobile_TeleSystems",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Mobile TeleSystems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "megafon",
+			"label": "MegaFon",
+			"wikidata": "Q1720713",
+			"aliases": [],
+			"explain": {
+				"standard": "Russia's second-largest mobile operator, also serving Tajikistan, with 77.26 million subscribers in 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/MegaFon",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "MegaFon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beeline",
+			"label": "Beeline",
+			"wikidata": "Q402880",
+			"aliases": [
+				"Beeline Russia"
+			],
+			"explain": {
+				"standard": "Mobile brand used by operators in Russia, Kazakhstan, Uzbekistan and Kyrgyzstan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Beeline_(brand)",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Beeline (brand)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kyivstar",
+			"label": "Kyivstar",
+			"wikidata": "Q2288463",
+			"aliases": [],
+			"explain": {
+				"standard": "Its mobile network covers every Ukrainian city and over 28,000 villages, serving about 24 million customers in 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kyivstar",
+			"facts": {
+				"country": "UA"
+			},
+			"lookup": {
+				"wiki": "Kyivstar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lifecell",
+			"label": "lifecell",
+			"wikidata": "Q1936895",
+			"aliases": [
+				"life:)"
+			],
+			"explain": {
+				"standard": "Kyiv-based mobile operator launched in 2005 and Ukraine's third largest by revenue"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lifecell",
+			"facts": {
+				"year": 2005,
+				"country": "UA"
+			},
+			"lookup": {
+				"wiki": "Lifecell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turkcell",
+			"label": "Turkcell",
+			"wikidata": "Q283852",
+			"aliases": [],
+			"explain": {
+				"standard": "Istanbul-based operator that ran mobile networks in nine countries by 2015, with 68.9 million customers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Turkcell",
+			"facts": {
+				"country": "TR"
+			},
+			"lookup": {
+				"wiki": "Turkcell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turk-telekom",
+			"label": "Türk Telekom",
+			"wikidata": "Q263700",
+			"aliases": [],
+			"explain": {
+				"standard": "Turkish operator split off from the post office on 24 April 1995, selling landline, broadband and mobile service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Türk_Telekom",
+			"facts": {
+				"year": 1995,
+				"country": "TR"
+			},
+			"lookup": {
+				"wiki": "Türk Telekom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "play",
+			"label": "Play",
+			"wikidata": "Q7202998",
+			"aliases": [
+				"P4"
+			],
+			"explain": {
+				"standard": "Polish operator that began as a mobile network in 2007 and reached 27% of Poland's mobile market by 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Play_(telecommunications)",
+			"facts": {
+				"year": 2007,
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "Play (telecommunications)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elisa",
+			"label": "Elisa",
+			"wikidata": "Q965268",
+			"aliases": [
+				"Elisa Oyj",
+				"Elisa Corporation",
+				"Radiolinja"
+			],
+			"explain": {
+				"standard": "Finnish company founded in 1882 whose mobile operations were once known as Radiolinja"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elisa_(company)",
+			"facts": {
+				"year": 1882,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Elisa (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eir",
+			"label": "Eir",
+			"wikidata": "Q3049473",
+			"aliases": [
+				"Eircom"
+			],
+			"explain": {
+				"standard": "Irish operator selling fixed, mobile and broadband service, with roots in the telecom side of the old GPO"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eir_(telecommunications)",
+			"facts": {
+				"country": "IE"
+			},
+			"lookup": {
+				"wiki": "Eir (telecommunications)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telekom-srbija",
+			"label": "Telekom Srbija",
+			"wikidata": "Q1278722",
+			"aliases": [],
+			"explain": {
+				"standard": "Serbian operator spun off from the national post office in May 1997, whose services have carried the mts brand since April 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telekom_Srbija",
+			"facts": {
+				"year": 1997,
+				"country": "RS"
+			},
+			"lookup": {
+				"wiki": "Telekom Srbija"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hrvatski-telekom",
+			"label": "Hrvatski Telekom",
+			"wikidata": "Q470696",
+			"aliases": [
+				"T-HT",
+				"HT"
+			],
+			"explain": {
+				"standard": "Croatian operator that bought Cronet, the country's first GSM operator, in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hrvatski_Telekom",
+			"facts": {
+				"year": 1998,
+				"country": "HR"
+			},
+			"lookup": {
+				"wiki": "Hrvatski Telekom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "magyar-telekom",
+			"label": "Magyar Telekom",
+			"wikidata": "Q458944",
+			"aliases": [],
+			"explain": {
+				"standard": "Hungarian operator selling fixed and mobile phone service under the Telekom name, and running a North Macedonian arm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magyar_Telekom",
+			"facts": {
+				"country": "HU"
+			},
+			"lookup": {
+				"wiki": "Magyar Telekom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telekom-slovenije",
+			"label": "Telekom Slovenije",
+			"wikidata": "Q1335433",
+			"aliases": [
+				"Telekom Slovenia"
+			],
+			"explain": {
+				"standard": "Slovenian group offering fixed and mobile phones, broadband and TV, and also caring for a salt-pan nature park"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telekom_Slovenije",
+			"facts": {
+				"country": "SI"
+			},
+			"lookup": {
+				"wiki": "Telekom Slovenije"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cosmote",
+			"label": "Cosmote",
+			"wikidata": "Q1136203",
+			"aliases": [],
+			"explain": {
+				"standard": "Was Greece's largest mobile operator until its parent absorbed it on 2 January 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cosmote",
+			"facts": {
+				"country": "GR"
+			},
+			"lookup": {
+				"wiki": "Cosmote"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vivacom",
+			"label": "Vivacom",
+			"wikidata": "Q7937522",
+			"aliases": [],
+			"explain": {
+				"standard": "Bulgaria's largest telecom company by revenue and market share, with about 230 branded shops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vivacom",
+			"facts": {
+				"country": "BG"
+			},
+			"lookup": {
+				"wiki": "Vivacom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyta",
+			"label": "Cyta",
+			"wikidata": "Q3565273",
+			"aliases": [],
+			"explain": {
+				"standard": "Cyprus's main provider of landline, mobile and internet service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyta",
+			"facts": {
+				"country": "CY"
+			},
+			"lookup": {
+				"wiki": "Cyta"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yoigo",
+			"label": "Yoigo",
+			"wikidata": "Q2630989",
+			"aliases": [
+				"Xfera Móviles"
+			],
+			"explain": {
+				"standard": "Spanish mobile operator that trades under the Yoigo name through its company Xfera Móviles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yoigo",
+			"facts": {
+				"country": "ES"
+			},
+			"lookup": {
+				"wiki": "Yoigo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "movistar",
+			"label": "Movistar",
+			"wikidata": "Q967735",
+			"aliases": [],
+			"explain": {
+				"standard": "Brand for phone, broadband, mobile and pay TV in Spain and Hispanic America, and second-largest carrier in Mexico in 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Movistar",
+			"facts": {
+				"country": "ES"
+			},
+			"lookup": {
+				"wiki": "Movistar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e-plus",
+			"label": "E-Plus",
+			"wikidata": "Q675046",
+			"aliases": [],
+			"explain": {
+				"standard": "German mobile operator that passed 25 million customers before being bought in October 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/E-Plus",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "E-Plus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digi-romania",
+			"label": "Digi",
+			"wikidata": "Q224710",
+			"aliases": [
+				"Digi Communications",
+				"Digi Romania"
+			],
+			"explain": {
+				"standard": "Romanian operator selling cable and satellite TV, phone and internet across Romania, Hungary, Spain and Italy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digi_Communications",
+			"facts": {
+				"country": "RO"
+			},
+			"lookup": {
+				"wiki": "Digi Communications"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "azercell",
+			"label": "Azercell",
+			"wikidata": "Q2639931",
+			"aliases": [],
+			"explain": {
+				"standard": "Baku-based operator and the largest mobile network in Azerbaijan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Azercell",
+			"facts": {
+				"country": "AZ"
+			},
+			"lookup": {
+				"wiki": "Azercell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moldcell",
+			"label": "Moldcell",
+			"wikidata": "Q1971178",
+			"aliases": [],
+			"explain": {
+				"standard": "Moldovan mobile operator running GSM, UMTS and LTE networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moldcell",
+			"facts": {
+				"country": "MD"
+			},
+			"lookup": {
+				"wiki": "Moldcell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "softbank",
+			"label": "SoftBank",
+			"wikidata": "Q201653",
+			"aliases": [
+				"SoftBank Mobile"
+			],
+			"explain": {
+				"standard": "Bought Vodafone Japan in 2006 and renamed it SoftBank Mobile that October, giving the group a mobile network"
+			},
+			"link": "https://en.wikipedia.org/wiki/SoftBank_Group",
+			"facts": {
+				"year": 1981,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "SoftBank Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kddi",
+			"label": "KDDI",
+			"wikidata": "Q971946",
+			"aliases": [
+				"KDDI Corporation",
+				"au",
+				"au by KDDI"
+			],
+			"explain": {
+				"standard": "Created in 2000 by merging DDI, KDD and the mobile operator IDO"
+			},
+			"link": "https://en.wikipedia.org/wiki/KDDI",
+			"facts": {
+				"year": 2000,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "KDDI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sk-telecom",
+			"label": "SK Telecom",
+			"wikidata": "Q493145",
+			"aliases": [
+				"SKT"
+			],
+			"explain": {
+				"standard": "South Korea's largest wireless carrier, with 23 million subscribers at the end of 2023, and once a film distributor"
+			},
+			"link": "https://en.wikipedia.org/wiki/SK_Telecom",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "SK Telecom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kt",
+			"label": "KT",
+			"wikidata": "Q485908",
+			"aliases": [
+				"Korea Telecom",
+				"KT Corporation"
+			],
+			"explain": {
+				"standard": "Formerly Korea Telecom, it both runs its own mobile network and resells service as a virtual operator"
+			},
+			"link": "https://en.wikipedia.org/wiki/KT_Corporation",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "KT Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lg-uplus",
+			"label": "LG Uplus",
+			"wikidata": "Q626409",
+			"aliases": [
+				"LG Telecom"
+			],
+			"explain": {
+				"standard": "Number two among South Korean wireless carriers, called LG Telecom until it renamed itself in July 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/LG_Uplus",
+			"facts": {
+				"year": 1996,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "LG Uplus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telstra",
+			"label": "Telstra",
+			"wikidata": "Q721162",
+			"aliases": [],
+			"explain": {
+				"standard": "Australian company that builds and runs telecom networks and holds the biggest share of the national market"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telstra",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Telstra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "optus",
+			"label": "Optus",
+			"wikidata": "Q865038",
+			"aliases": [
+				"Singtel Optus"
+			],
+			"explain": {
+				"standard": "Sydney-based operator whose mobile network reached 99.11% of Australians in 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/Optus",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Optus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "singtel",
+			"label": "Singtel",
+			"wikidata": "Q864923",
+			"aliases": [
+				"Singapore Telecommunications"
+			],
+			"explain": {
+				"standard": "Singapore's main landline operator and one of four major mobile operators there"
+			},
+			"link": "https://en.wikipedia.org/wiki/Singtel",
+			"facts": {
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Singtel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "starhub",
+			"label": "StarHub",
+			"wikidata": "Q7440544",
+			"aliases": [],
+			"explain": {
+				"standard": "Singapore operator launched on 1 April 2000 that provides mobile service through StarHub Mobile"
+			},
+			"link": "https://en.wikipedia.org/wiki/StarHub",
+			"facts": {
+				"year": 1998,
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "StarHub"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maxis-telecom",
+			"label": "Maxis",
+			"wikidata": "Q2627330",
+			"aliases": [
+				"Maxis Berhad"
+			],
+			"explain": {
+				"standard": "Kuala Lumpur-based operator, one of Malaysia's oldest and largest telecom companies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maxis_Communications",
+			"facts": {
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Maxis Communications"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "celcom",
+			"label": "Celcom",
+			"wikidata": "Q836827",
+			"aliases": [
+				"Celcom Berhad"
+			],
+			"explain": {
+				"standard": "Malaysia's oldest mobile operator, which joined with Digi on 1 December 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Celcom",
+			"facts": {
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Celcom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "celcomdigi",
+			"label": "CelcomDigi",
+			"wikidata": "Q3268530",
+			"aliases": [],
+			"explain": {
+				"standard": "Malaysian operator created in 2022 from Celcom and Digi, with 20.3 million subscribers by the end of that year"
+			},
+			"link": "https://en.wikipedia.org/wiki/CelcomDigi",
+			"facts": {
+				"year": 2022,
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "CelcomDigi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ais",
+			"label": "AIS",
+			"wikidata": "Q379592",
+			"aliases": [
+				"Advanced Info Service"
+			],
+			"explain": {
+				"standard": "Thai operator that started in 1986 renting out computers and launched mobile phone service in 1990"
+			},
+			"link": "https://en.wikipedia.org/wiki/Advanced_Info_Service",
+			"facts": {
+				"year": 1986,
+				"country": "TH"
+			},
+			"lookup": {
+				"wiki": "Advanced Info Service"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "true",
+			"label": "True",
+			"wikidata": "Q3268422",
+			"aliases": [
+				"True Corporation",
+				"True Mobile",
+				"dtac"
+			],
+			"explain": {
+				"standard": "Thai operator formed by merging True and dtac, which also controls the country's largest cable TV provider"
+			},
+			"link": "https://en.wikipedia.org/wiki/True_Corporation",
+			"facts": {
+				"country": "TH"
+			},
+			"lookup": {
+				"wiki": "True Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "globe-telecom",
+			"label": "Globe",
+			"wikidata": "Q3543983",
+			"aliases": [
+				"Globe Telecom"
+			],
+			"explain": {
+				"standard": "Philippine operator in Taguig whose network had 63.1 million subscribers in November 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Globe_Telecom",
+			"facts": {
+				"country": "PH"
+			},
+			"lookup": {
+				"wiki": "Globe Telecom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pldt",
+			"label": "PLDT",
+			"wikidata": "Q644167",
+			"aliases": [
+				"Philippine Long Distance Telephone Company",
+				"Smart",
+				"Smart Communications"
+			],
+			"explain": {
+				"standard": "Philippine telephone company founded in 1928 that counts mobile, fixed-line and broadband among its core businesses"
+			},
+			"link": "https://en.wikipedia.org/wiki/PLDT",
+			"facts": {
+				"country": "PH",
+				"year": 1928
+			},
+			"lookup": {
+				"wiki": "PLDT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "indosat",
+			"label": "Indosat",
+			"wikidata": "Q2393592",
+			"aliases": [
+				"Indosat Ooredoo Hutchison",
+				"Indosat Ooredoo",
+				"IM3"
+			],
+			"explain": {
+				"standard": "Indonesian operator selling mobile service under brands including IM3, and some home internet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Indosat",
+			"facts": {
+				"country": "ID"
+			},
+			"lookup": {
+				"wiki": "Indosat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xlsmart",
+			"label": "XLSmart",
+			"wikidata": "Q3482752",
+			"aliases": [
+				"XL Axiata"
+			],
+			"explain": {
+				"standard": "Indonesian operator, formerly called XL Axiata, with coverage on Java, Bali and Lombok"
+			},
+			"link": "https://en.wikipedia.org/wiki/XLSmart",
+			"facts": {
+				"country": "ID"
+			},
+			"lookup": {
+				"wiki": "XLSmart"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chunghwa",
+			"label": "Chunghwa Telecom",
+			"wikidata": "Q717531",
+			"aliases": [
+				"CHT"
+			],
+			"explain": {
+				"standard": "Taiwan's largest integrated operator, providing landline, mobile and broadband service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chunghwa_Telecom",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Chunghwa Telecom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "taiwan-mobile",
+			"label": "Taiwan Mobile",
+			"wikidata": "Q5943259",
+			"aliases": [],
+			"explain": {
+				"standard": "Taiwanese mobile operator, second among the island's telecom companies behind Chunghwa Telecom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Taiwan_Mobile",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Taiwan Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "far-eastone",
+			"label": "Far EasTone",
+			"wikidata": "Q5434486",
+			"aliases": [
+				"FET"
+			],
+			"explain": {
+				"standard": "Taiwanese operator, marketed as FET, ranking third after Chunghwa Telecom and Taiwan Mobile"
+			},
+			"link": "https://en.wikipedia.org/wiki/Far_EasTone",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Far EasTone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dialog",
+			"label": "Dialog Axiata",
+			"wikidata": "Q5270580",
+			"aliases": [
+				"Dialog"
+			],
+			"explain": {
+				"standard": "Sri Lanka's largest telecom provider, serving about 19.6 million mobile customers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dialog_Axiata",
+			"facts": {
+				"country": "LK"
+			},
+			"lookup": {
+				"wiki": "Dialog Axiata"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vinaphone",
+			"label": "VinaPhone",
+			"wikidata": "Q7931361",
+			"aliases": [],
+			"explain": {
+				"standard": "Vietnamese mobile operator that began as a GSM network on 26 June 1996 and is the country's second largest"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vinaphone",
+			"facts": {
+				"year": 1996,
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "Vinaphone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mobifone",
+			"label": "MobiFone",
+			"wikidata": "Q6886703",
+			"aliases": [],
+			"explain": {
+				"standard": "Vietnamese mobile operator that began as a GSM network on 16 April 1993, headquartered in Hanoi"
+			},
+			"link": "https://en.wikipedia.org/wiki/MobiFone",
+			"facts": {
+				"year": 1993,
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "MobiFone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spark",
+			"label": "Spark",
+			"wikidata": "Q1549526",
+			"aliases": [
+				"Spark New Zealand",
+				"Telecom New Zealand",
+				"Telecom NZ"
+			],
+			"explain": {
+				"standard": "New Zealand operator called Telecom New Zealand until it rebranded as Spark on 8 August 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spark_New_Zealand",
+			"facts": {
+				"country": "NZ"
+			},
+			"lookup": {
+				"wiki": "Spark New Zealand"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stc",
+			"label": "stc",
+			"wikidata": "Q1535171",
+			"aliases": [
+				"Saudi Telecom Company",
+				"STC Group",
+				"Saudi Telecom"
+			],
+			"explain": {
+				"standard": "Saudi operator selling mobile, landline and broadband service at home and in other Middle East and European markets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stc_Group",
+			"facts": {
+				"country": "SA"
+			},
+			"lookup": {
+				"wiki": "Stc Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zain",
+			"label": "Zain",
+			"wikidata": "Q144364",
+			"aliases": [
+				"Zain Group"
+			],
+			"explain": {
+				"standard": "Kuwaiti operator founded in 1983 as MTC, renamed Zain in 2007, with a presence in eight Middle East countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zain_Group",
+			"facts": {
+				"year": 1983,
+				"country": "KW"
+			},
+			"lookup": {
+				"wiki": "Zain Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vodacom",
+			"label": "Vodacom",
+			"wikidata": "Q1856518",
+			"aliases": [
+				"Vodacom Group"
+			],
+			"explain": {
+				"standard": "South African operator serving more than 130 million customers in several African countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vodacom",
+			"facts": {
+				"country": "ZA"
+			},
+			"lookup": {
+				"wiki": "Vodacom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telkom-sa",
+			"label": "Telkom",
+			"wikidata": "Q1818970",
+			"aliases": [
+				"Telkom South Africa",
+				"Telkom SA"
+			],
+			"explain": {
+				"standard": "South African operator of wire and wireless networks in more than 38 African countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telkom_(South_Africa)",
+			"facts": {
+				"country": "ZA"
+			},
+			"lookup": {
+				"wiki": "Telkom (South Africa)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maroc-telecom",
+			"label": "Maroc Telecom",
+			"wikidata": "Q2299942",
+			"aliases": [],
+			"explain": {
+				"standard": "Moroccan operator whose GSM mobile network covered 97% of the population, with 33 million customers in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maroc_Telecom",
+			"facts": {
+				"country": "MA"
+			},
+			"lookup": {
+				"wiki": "Maroc Telecom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "syriatel",
+			"label": "Syriatel",
+			"wikidata": "Q1584130",
+			"aliases": [],
+			"explain": {
+				"standard": "One of Syria's two mobile providers, whose LTE service is sold under the name Super Surf"
+			},
+			"link": "https://en.wikipedia.org/wiki/Syriatel",
+			"facts": {
+				"country": "SY"
+			},
+			"lookup": {
+				"wiki": "Syriatel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "partner",
+			"label": "Partner",
+			"wikidata": "Q2000500",
+			"aliases": [
+				"Partner Communications",
+				"Orange Israel"
+			],
+			"explain": {
+				"standard": "Israeli mobile operator, formerly known as Orange Israel, running a network with a standalone 5G core"
+			},
+			"link": "https://en.wikipedia.org/wiki/Partner_Communications_Company",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Partner Communications Company"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cellcom-israel",
+			"label": "Cellcom",
+			"wikidata": "Q2450722",
+			"aliases": [
+				"Cellcom Israel"
+			],
+			"explain": {
+				"standard": "Israeli firm founded in 1994, most of whose business is wireless service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cellcom_(Israel)",
+			"facts": {
+				"year": 1994,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Cellcom (Israel)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pelephone",
+			"label": "Pelephone",
+			"wikidata": "Q1536651",
+			"aliases": [],
+			"explain": {
+				"standard": "First company to offer mobile phone service in Israel, so its name became the everyday word for a mobile phone there"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pelephone",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Pelephone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telcel",
+			"label": "Telcel",
+			"wikidata": "Q3517255",
+			"aliases": [],
+			"explain": {
+				"standard": "Mexican wireless company founded in 1984 that holds licences to run networks in all nine regions of Mexico"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telcel",
+			"facts": {
+				"year": 1984,
+				"country": "MX"
+			},
+			"lookup": {
+				"wiki": "Telcel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vivo",
+			"label": "Vivo",
+			"wikidata": "Q1428656",
+			"aliases": [
+				"Vivo Brazil",
+				"Vivo Brasil",
+				"Telefônica Vivo"
+			],
+			"explain": {
+				"standard": "Telefónica's Brazilian brand, which began as a mobile phone service in April 2003 and is run from São Paulo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vivo_(telecommunications_company)",
+			"facts": {
+				"country": "BR",
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Vivo (telecommunications company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oi",
+			"label": "Oi",
+			"wikidata": "Q1538731",
+			"aliases": [
+				"Telemar"
+			],
+			"explain": {
+				"standard": "Brazilian operator, once called Telemar, that was the country's largest landline operator and fourth mobile one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oi_(telecommunications)",
+			"facts": {
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "Oi (telecommunications)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telecom-argentina",
+			"label": "Telecom Argentina",
+			"wikidata": "Q1544312",
+			"aliases": [
+				"Personal",
+				"Telecom Personal"
+			],
+			"explain": {
+				"standard": "Argentine phone company that sells mobile service under the brand Personal, and is just 'Telecom' to locals"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telecom_Argentina",
+			"facts": {
+				"country": "AR"
+			},
+			"lookup": {
+				"wiki": "Telecom Argentina"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digicel",
+			"label": "Digicel",
+			"wikidata": "Q2117506",
+			"aliases": [],
+			"explain": {
+				"standard": "Jamaican-based provider of mobile networks and home entertainment in 25 Caribbean and other markets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digicel",
+			"facts": {
+				"country": "JM"
+			},
+			"lookup": {
+				"wiki": "Digicel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "three-uk",
+			"label": "Three UK",
+			"wikidata": "Q19840922",
+			"aliases": [
+				"Three"
+			],
+			"explain": {
+				"standard": "Opened in March 2003 as Britain's first commercial 3G network, and was folded into a joint company with Vodafone's British arm in 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Three_UK",
+			"facts": {
+				"year": 2003,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Three UK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metro-by-t-mobile",
+			"label": "Metro by T-Mobile",
+			"wikidata": "Q1925685",
+			"aliases": [
+				"MetroPCS",
+				"Metro"
+			],
+			"explain": {
+				"standard": "American prepaid phone service that began as MetroPCS and was merged into T-Mobile in 2013, moving its customers onto T-Mobile's network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Metro_by_T-Mobile",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Metro by T-Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freedom-mobile",
+			"label": "Freedom Mobile",
+			"wikidata": "Q8023931",
+			"aliases": [
+				"Wind Mobile"
+			],
+			"explain": {
+				"standard": "Canadian network that began as Wind Mobile, switching on in Toronto on 16 December 2009 and in Calgary two days later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Freedom_Mobile",
+			"facts": {
+				"year": 2008,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Freedom Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "free-mobile",
+			"label": "Free Mobile",
+			"wikidata": "Q2058517",
+			"aliases": [
+				"Free"
+			],
+			"explain": {
+				"standard": "Opened on 10 January 2012 with two offers that had no commitment and no subsidised phones, using Orange's network to fill gaps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Free_Mobile",
+			"facts": {
+				"year": 2007,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Free Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "safaricom",
+			"label": "Safaricom",
+			"wikidata": "Q7398410",
+			"aliases": [
+				"Safaricom PLC"
+			],
+			"explain": {
+				"standard": "Kenyan network behind M-PESA, a service for sending and saving money from an ordinary mobile phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Safaricom",
+			"facts": {
+				"year": 1997,
+				"country": "KE"
+			},
+			"lookup": {
+				"wiki": "Safaricom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "glo",
+			"label": "Glo",
+			"wikidata": "Q5570033",
+			"aliases": [
+				"Globacom",
+				"Glo Mobile"
+			],
+			"explain": {
+				"standard": "Nigerian network that launched in August 2003 with per-second billing and also built a submarine cable running from Britain to Nigeria"
+			},
+			"link": "https://en.wikipedia.org/wiki/Glo_(company)",
+			"facts": {
+				"year": 2003,
+				"country": "NG"
+			},
+			"lookup": {
+				"wiki": "Glo (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "du",
+			"label": "du",
+			"wikidata": "Q3595390",
+			"aliases": [
+				"Emirates Integrated Telecommunications Company",
+				"EITC"
+			],
+			"explain": {
+				"standard": "One of the two main phone companies of the United Arab Emirates, with its mobile service launched in February 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Du_(company)",
+			"facts": {
+				"year": 2005,
+				"country": "AE"
+			},
+			"lookup": {
+				"wiki": "Du (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "entel",
+			"label": "Entel",
+			"wikidata": "Q450420",
+			"aliases": [
+				"Entel Chile",
+				"Empresa Nacional de Telecomunicaciones"
+			],
+			"explain": {
+				"standard": "Chile's largest telecommunications company, known for the 127-metre Torre Entel that rises over central Santiago"
+			},
+			"link": "https://en.wikipedia.org/wiki/Entel_(Chile)",
+			"facts": {
+				"country": "CL"
+			},
+			"lookup": {
+				"wiki": "Entel (Chile)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m1",
+			"label": "M1",
+			"wikidata": "Q6713673",
+			"aliases": [
+				"MobileOne",
+				"M1 Limited"
+			],
+			"explain": {
+				"standard": "Singapore operator that began as the MobileOne consortium and won the first cellular licence outside Singtel"
+			},
+			"link": "https://en.wikipedia.org/wiki/M1_(Singaporean_company)",
+			"facts": {
+				"year": 1994,
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "M1 (Singaporean company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alltel",
+			"label": "Alltel",
+			"wikidata": "Q684083",
+			"aliases": [],
+			"explain": {
+				"standard": "Once ran the US phone network with the widest area, in 34 states, until Verizon and AT&T bought it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alltel",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alltel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nextel",
+			"label": "Nextel",
+			"wikidata": "Q17071758",
+			"aliases": [
+				"Nextel Communications"
+			],
+			"explain": {
+				"standard": "American operator whose walkie-talkie style push-to-talk calls on its iDEN network set it apart from other phone companies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nextel",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Nextel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

@@ -1,0 +1,364 @@
+{
+	"set": "keyboard-keys",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"space-bar": {
+			"langs": 22,
+			"views": 23586,
+			"so": null,
+			"links": null
+		},
+		"enter": {
+			"langs": 31,
+			"views": 26238,
+			"so": null,
+			"links": null
+		},
+		"return": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tab": {
+			"langs": 32,
+			"views": 36936,
+			"so": null,
+			"links": null
+		},
+		"backspace": {
+			"langs": 27,
+			"views": 21186,
+			"so": null,
+			"links": null
+		},
+		"delete": {
+			"langs": 22,
+			"views": 20736,
+			"so": null,
+			"links": null
+		},
+		"insert": {
+			"langs": 20,
+			"views": 22548,
+			"so": null,
+			"links": null
+		},
+		"home": {
+			"langs": 16,
+			"views": 23994,
+			"so": null,
+			"links": null
+		},
+		"end": {
+			"langs": 14,
+			"views": 9306,
+			"so": null,
+			"links": null
+		},
+		"page-up": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"page-down": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"arrow-keys": {
+			"langs": 24,
+			"views": 28122,
+			"so": null,
+			"links": null
+		},
+		"escape": {
+			"langs": 27,
+			"views": 14592,
+			"so": null,
+			"links": null
+		},
+		"caps-lock": {
+			"langs": 30,
+			"views": 23460,
+			"so": null,
+			"links": null
+		},
+		"num-lock": {
+			"langs": 23,
+			"views": 17850,
+			"so": null,
+			"links": null
+		},
+		"scroll-lock": {
+			"langs": 24,
+			"views": 35214,
+			"so": null,
+			"links": null
+		},
+		"shift": {
+			"langs": 31,
+			"views": 61818,
+			"so": null,
+			"links": null
+		},
+		"control": {
+			"langs": 30,
+			"views": 34254,
+			"so": null,
+			"links": null
+		},
+		"alt": {
+			"langs": 33,
+			"views": 20244,
+			"so": null,
+			"links": null
+		},
+		"altgr": {
+			"langs": 24,
+			"views": 51306,
+			"so": null,
+			"links": null
+		},
+		"option": {
+			"langs": 12,
+			"views": 19440,
+			"so": null,
+			"links": null
+		},
+		"command": {
+			"langs": 19,
+			"views": 37182,
+			"so": null,
+			"links": null
+		},
+		"windows-key": {
+			"langs": 23,
+			"views": 50952,
+			"so": null,
+			"links": null
+		},
+		"meta": {
+			"langs": 10,
+			"views": 16212,
+			"so": null,
+			"links": null
+		},
+		"hyper": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fn": {
+			"langs": 12,
+			"views": 41550,
+			"so": null,
+			"links": null
+		},
+		"function-keys": {
+			"langs": 25,
+			"views": 18990,
+			"so": null,
+			"links": null
+		},
+		"print-screen": {
+			"langs": 21,
+			"views": 13062,
+			"so": null,
+			"links": null
+		},
+		"pause-break": {
+			"langs": 19,
+			"views": 23904,
+			"so": null,
+			"links": null
+		},
+		"sysrq": {
+			"langs": 17,
+			"views": 9792,
+			"so": null,
+			"links": null
+		},
+		"menu": {
+			"langs": 15,
+			"views": 20172,
+			"so": null,
+			"links": null
+		},
+		"compose": {
+			"langs": 16,
+			"views": 35118,
+			"so": null,
+			"links": null
+		},
+		"dead-key": {
+			"langs": 18,
+			"views": 21144,
+			"so": null,
+			"links": null
+		},
+		"help": {
+			"langs": 3,
+			"views": 846,
+			"so": null,
+			"links": null
+		},
+		"power": {
+			"langs": 6,
+			"views": 2976,
+			"so": null,
+			"links": null
+		},
+		"sleep": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"wake": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"language-input-keys": {
+			"langs": 5,
+			"views": 10260,
+			"so": null,
+			"links": null
+		},
+		"macro": {
+			"langs": 3,
+			"views": 2064,
+			"so": null,
+			"links": null
+		},
+		"gold": {
+			"langs": 1,
+			"views": 2754,
+			"so": null,
+			"links": null
+		},
+		"copilot": {
+			"langs": 4,
+			"views": 1242,
+			"so": null,
+			"links": null
+		},
+		"f-lock": {
+			"langs": 6,
+			"views": 2910,
+			"so": null,
+			"links": null
+		},
+		"eject": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"media-keys": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"clear": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"globe": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tilde": {
+			"langs": 67,
+			"views": 247968,
+			"so": null,
+			"links": null
+		},
+		"minus": {
+			"langs": 19,
+			"views": 26190,
+			"so": null,
+			"links": null
+		},
+		"equals": {
+			"langs": 48,
+			"views": 122724,
+			"so": null,
+			"links": null
+		},
+		"square-brackets": {
+			"langs": 77,
+			"views": 399948,
+			"so": null,
+			"links": null
+		},
+		"backslash": {
+			"langs": 38,
+			"views": 307266,
+			"so": null,
+			"links": null
+		},
+		"semicolon": {
+			"langs": 73,
+			"views": 142968,
+			"so": null,
+			"links": null
+		},
+		"apostrophe": {
+			"langs": 79,
+			"views": 282018,
+			"so": null,
+			"links": null
+		},
+		"comma": {
+			"langs": 88,
+			"views": 144840,
+			"so": null,
+			"links": null
+		},
+		"period": {
+			"langs": 94,
+			"views": 517368,
+			"so": null,
+			"links": null
+		},
+		"slash": {
+			"langs": 56,
+			"views": 446448,
+			"so": null,
+			"links": null
+		},
+		"hash": {
+			"langs": 44,
+			"views": 335808,
+			"so": null,
+			"links": null
+		},
+		"plus": {
+			"langs": 29,
+			"views": 281634,
+			"so": null,
+			"links": null
+		},
+		"asterisk": {
+			"langs": 57,
+			"views": 161880,
+			"so": null,
+			"links": null
+		}
+	}
+}

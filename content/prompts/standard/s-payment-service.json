@@ -1,0 +1,182 @@
+{
+	"id": "s-payment-service",
+	"round": "standard",
+	"track": "companies",
+	"text": "Name an online payment service",
+	"scope": "A service that people or businesses use to pay or get paid online or by phone, old or new: a payment service, digital wallet, mobile payment system, payment gateway or money-transfer service.",
+	"set": "payment-services",
+	"only": null,
+	"help": "A service for paying or sending money online, old or new. A bank does not count.",
+	"affixes": [
+		"payment",
+		"payments",
+		"service",
+		"services",
+		"online",
+		"app",
+		"company",
+		"inc",
+		"ltd",
+		"limited",
+		"corp",
+		"group",
+		"plc"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "card-networks",
+			"forms": [
+				"visa",
+				"mastercard",
+				"american express",
+				"amex",
+				"discover",
+				"unionpay",
+				"jcb",
+				"diners club",
+				"rupay"
+			],
+			"reason": "A card network or card brand: its cards work in shops and online, but it is the rails behind the cards, not an account you pay from",
+			"duringPlay": true
+		},
+		{
+			"id": "banks",
+			"forms": [
+				"revolut",
+				"monzo",
+				"chime",
+				"nubank",
+				"n26",
+				"starling",
+				"bank",
+				"bank transfer",
+				"wire transfer",
+				"chase"
+			],
+			"reason": "A bank, or an app that works like one: it holds deposits and lends, which is a bigger job than a service made for paying",
+			"duringPlay": true
+		},
+		{
+			"id": "cryptocurrencies",
+			"forms": [
+				"bitcoin",
+				"ethereum",
+				"litecoin",
+				"dogecoin",
+				"crypto",
+				"cryptocurrency",
+				"coinbase",
+				"binance",
+				"stablecoin",
+				"circle"
+			],
+			"reason": "A digital currency, or a market for trading it: it is the money or the exchange itself, not a service for paying with everyday money",
+			"duringPlay": true
+		},
+		{
+			"id": "cash-transfer",
+			"forms": [
+				"western union",
+				"moneygram",
+				"ria money transfer"
+			],
+			"reason": "A money-transfer firm best known for agent shops that hand out notes and coins; this list is for services made for paying online or by phone",
+			"duringPlay": true
+		},
+		{
+			"id": "interbank-networks",
+			"forms": [
+				"fednow",
+				"sepa",
+				"ach",
+				"swift",
+				"faster payments",
+				"rtgs",
+				"neft",
+				"imps",
+				"wire"
+			],
+			"reason": "A behind-the-scenes network that moves money between banks; people reach it through their bank, so it is not a service of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "card-types",
+			"forms": [
+				"apple card",
+				"credit card",
+				"debit card",
+				"prepaid card",
+				"gift card"
+			],
+			"reason": "A card that borrows or spends money at a till; it is something you pay with, not an online payment service",
+			"duringPlay": true
+		},
+		{
+			"id": "terminal-makers",
+			"forms": [
+				"verifone",
+				"ingenico",
+				"pax",
+				"card reader",
+				"pos"
+			],
+			"reason": "Makes or names the card machines in shops; the machine takes the payment, but the service behind it is a different thing",
+			"duringPlay": true
+		},
+		{
+			"id": "shops-and-platforms",
+			"forms": [
+				"ebay",
+				"amazon",
+				"alibaba",
+				"woocommerce",
+				"tencent",
+				"ant group"
+			],
+			"reason": "A shop, marketplace or parent company where payments happen; it is not the payment service itself",
+			"duringPlay": true
+		},
+		{
+			"id": "sellers-and-software",
+			"forms": [
+				"etsy",
+				"starbucks",
+				"amazon prime",
+				"squarespace",
+				"gumroad",
+				"patreon",
+				"quickbooks",
+				"bill.com",
+				"plaid"
+			],
+			"reason": "A shop, a membership site or business software: it takes or connects to payments, but is not a service for paying",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"digicash",
+		"flattr",
+		"microsoft-pay"
+	],
+	"picks": [],
+	"overrides": [
+		{
+			"id": "stripe",
+			"level": 2,
+			"reason": "The simulated players typed it 23 times in 340 inputs, as often as Venmo and Cash App, but its page views and editions rank it below Zelle and Paytm"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

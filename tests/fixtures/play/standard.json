@@ -1,0 +1,8 @@
+[
+	{ "wait": 10000 },
+	{ "type": "html" },
+	{ "enter": true },
+	{ "wait": 20000 },
+	{ "type": "java" },
+	{ "enter": true }
+]

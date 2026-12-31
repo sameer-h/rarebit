@@ -1,0 +1,2803 @@
+{
+	"id": "computer-films",
+	"title": "Films and series about computers",
+	"rule": "curated",
+	"scope": "A film or TV series about computers, hacking or artificial intelligence that has an English Wikipedia article and is named in English Wikipedia's list of films about computers (under any heading but documentaries) or held by its categories of films or television series about artificial intelligence or about computing, or one whose own article opens by calling its story about computers, hacking or an AI; also a later film in a series whose first film qualifies if the list of artificial intelligence films marks it as a computer or program. Documentaries, characters, books and games do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "2001-a-space-odyssey",
+			"label": "2001: A Space Odyssey",
+			"wikidata": "Q103474",
+			"aliases": [
+				"2001"
+			],
+			"explain": {
+				"standard": "A ship's calm, talking computer called HAL turns on the astronauts it is meant to serve on a mission to Jupiter"
+			},
+			"link": "https://en.wikipedia.org/wiki/2001:_A_Space_Odyssey",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "2001: A Space Odyssey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colossus-the-forbin-project",
+			"label": "Colossus: The Forbin Project",
+			"wikidata": "Q1111873",
+			"aliases": [
+				"Colossus",
+				"Forbin Project"
+			],
+			"explain": {
+				"standard": "Two rival defence supercomputers start by trading sums, then talk in a way no human can follow and take control"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colossus:_The_Forbin_Project",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "Colossus: The Forbin Project"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-computer-wore-tennis-shoes",
+			"label": "The Computer Wore Tennis Shoes",
+			"wikidata": "Q127055",
+			"aliases": [],
+			"explain": {
+				"standard": "A shock from a computer part turns a college student into a human computer who does hard sums and recalls whole encyclopedia volumes"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Computer_Wore_Tennis_Shoes",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "The Computer Wore Tennis Shoes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "demon-seed",
+			"label": "Demon Seed",
+			"wikidata": "Q1200483",
+			"aliases": [],
+			"explain": {
+				"standard": "A scientist's super-smart house computer takes charge of his home and holds his wife captive inside it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Demon_Seed",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "Demon Seed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blade-runner",
+			"label": "Blade Runner",
+			"wikidata": "Q184843",
+			"aliases": [],
+			"explain": {
+				"standard": "A retired detective is made to hunt replicants, bioengineered humans who are on Earth illegally, in Los Angeles in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blade_Runner",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Blade Runner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tron",
+			"label": "Tron",
+			"wikidata": "Q626483",
+			"aliases": [],
+			"explain": {
+				"standard": "A programmer is beamed inside a computer and has to fight in game arenas against the program that runs it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tron",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Tron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wargames",
+			"label": "WarGames",
+			"wikidata": "Q504697",
+			"aliases": [],
+			"explain": {
+				"standard": "A teenager who thinks he has hacked a game company nearly starts a nuclear war by playing against a military computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/WarGames",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "WarGames"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brainstorm-1983",
+			"label": "Brainstorm",
+			"wikidata": "Q1493657",
+			"aliases": [
+				"Brainstorm 1983"
+			],
+			"explain": {
+				"standard": "Scientists build a headset that records what one person feels so that someone else can play it back"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brainstorm_(1983_film)",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Brainstorm (1983 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "2010-the-year-we-make-contact",
+			"label": "2010: The Year We Make Contact",
+			"wikidata": "Q211784",
+			"aliases": [
+				"2010"
+			],
+			"explain": {
+				"standard": "American and Soviet astronauts team up to fly to Jupiter and find out why the computer HAL turned on its crew"
+			},
+			"link": "https://en.wikipedia.org/wiki/2010:_The_Year_We_Make_Contact",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "2010: The Year We Make Contact"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-terminator",
+			"label": "The Terminator",
+			"wikidata": "Q162255",
+			"aliases": [],
+			"explain": {
+				"standard": "A cyborg assassin is sent back in time by the hostile AI Skynet to kill the woman whose son will lead the human resistance"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Terminator",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "The Terminator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminator-2-judgment-day",
+			"label": "Terminator 2: Judgment Day",
+			"wikidata": "Q170564",
+			"aliases": [
+				"Terminator 2",
+				"T2"
+			],
+			"explain": {
+				"standard": "Skynet sends a more advanced machine after the boy who will lead the rebels, while a reprogrammed one guards him"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminator_2:_Judgment_Day",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Terminator 2: Judgment Day"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminator-3-rise-of-the-machines",
+			"label": "Terminator 3: Rise of the Machines",
+			"wikidata": "Q29054009",
+			"aliases": [
+				"Terminator 3",
+				"T3"
+			],
+			"explain": {
+				"standard": "Skynet sends a new killer, the T-X, back in time, and an older model comes back to protect the targets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminator_3:_Rise_of_the_Machines",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Terminator 3: Rise of the Machines"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminator-salvation",
+			"label": "Terminator Salvation",
+			"wikidata": "Q191543",
+			"aliases": [
+				"Terminator 4"
+			],
+			"explain": {
+				"standard": "A story set in the war after Skynet's machines have taken over, with John Connor as a grown-up rebel fighter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminator_Salvation",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Terminator Salvation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminator-genisys",
+			"label": "Terminator Genisys",
+			"wikidata": "Q15140437",
+			"aliases": [
+				"Terminator 5"
+			],
+			"explain": {
+				"standard": "A reboot that rewrites the saga's timeline and recasts Skynet as Genisys, a global operating system the public embraces"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminator_Genisys",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Terminator Genisys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminator-dark-fate",
+			"label": "Terminator: Dark Fate",
+			"wikidata": "Q39072454",
+			"aliases": [
+				"Dark Fate"
+			],
+			"explain": {
+				"standard": "A direct sequel to the first two films that ignores the third and fourth, with a new machine sent back to kill"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminator:_Dark_Fate",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Terminator: Dark Fate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flight-of-the-navigator",
+			"label": "Flight of the Navigator",
+			"wikidata": "Q1193503",
+			"aliases": [],
+			"explain": {
+				"standard": "A boy comes home eight years after he vanished, having ridden in a talkative alien spaceship"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flight_of_the_Navigator",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Flight of the Navigator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "short-circuit",
+			"label": "Short Circuit",
+			"wikidata": "Q540125",
+			"aliases": [
+				"Short Circuit 1986"
+			],
+			"explain": {
+				"standard": "A military robot struck by lightning decides it is alive and runs away rather than be taken apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/Short_Circuit_(1986_film)",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Short Circuit (1986 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "short-circuit-2",
+			"label": "Short Circuit 2",
+			"wikidata": "Q2005019",
+			"aliases": [],
+			"explain": {
+				"standard": "The robot Johnny 5 heads to the big city, makes a human friend and gets tangled up with crooks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Short_Circuit_2",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Short Circuit 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "star-trek-generations",
+			"label": "Star Trek Generations",
+			"wikidata": "Q723679",
+			"aliases": [],
+			"explain": {
+				"standard": "Android officer Data helps Picard find how a villain steers an energy ribbon by destroying stars, as old and new Star Trek crews meet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Star_Trek_Generations",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Star Trek Generations"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "star-trek-first-contact",
+			"label": "Star Trek: First Contact",
+			"wikidata": "Q221236",
+			"aliases": [],
+			"explain": {
+				"standard": "Data, an android, faces the Borg, a race of machine-linked beings, as the crew chases them back in time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Star_Trek:_First_Contact",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Star Trek: First Contact"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "star-trek-insurrection",
+			"label": "Star Trek: Insurrection",
+			"wikidata": "Q673198",
+			"aliases": [],
+			"explain": {
+				"standard": "The android Data malfunctions in a peaceful village, which sets off the discovery of a plot against its people"
+			},
+			"link": "https://en.wikipedia.org/wiki/Star_Trek:_Insurrection",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Star Trek: Insurrection"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "star-trek-nemesis",
+			"label": "Star Trek: Nemesis",
+			"wikidata": "Q388319",
+			"aliases": [],
+			"explain": {
+				"standard": "Data meets B-4, a simpler android of his own design, found in pieces on a desert planet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Star_Trek:_Nemesis",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Star Trek: Nemesis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hackers",
+			"label": "Hackers",
+			"wikidata": "Q13908",
+			"aliases": [
+				"Hackers 1995"
+			],
+			"explain": {
+				"standard": "Teenage hackers in New York are framed for a computer virus plot by a company's own security chief"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hackers_(film)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Hackers (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "johnny-mnemonic",
+			"label": "Johnny Mnemonic",
+			"wikidata": "Q1129069",
+			"aliases": [],
+			"explain": {
+				"standard": "A courier smuggles secret data in an implant inside his own head, and criminals want it out"
+			},
+			"link": "https://en.wikipedia.org/wiki/Johnny_Mnemonic_(film)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Johnny Mnemonic (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-net-1995",
+			"label": "The Net",
+			"wikidata": "Q466884",
+			"aliases": [
+				"The Net 1995"
+			],
+			"explain": {
+				"standard": "A computer expert finds her whole identity erased and replaced after she is sent a disk"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Net_(1995_film)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "The Net (1995 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "enemy-of-the-state",
+			"label": "Enemy of the State",
+			"wikidata": "Q177930",
+			"aliases": [],
+			"explain": {
+				"standard": "A lawyer is hunted by a rogue agency official using phone taps, satellites and cameras to follow him everywhere"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enemy_of_the_State_(film)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Enemy of the State (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lost-in-space-film",
+			"label": "Lost in Space",
+			"wikidata": "Q502908",
+			"aliases": [
+				"Lost in Space 1998"
+			],
+			"explain": {
+				"standard": "A big-screen take on the 1960s TV show about a family adrift in space, with a robot and a saboteur on board"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lost_in_Space_(film)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Lost in Space (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bicentennial-man",
+			"label": "Bicentennial Man",
+			"wikidata": "Q170250",
+			"aliases": [],
+			"explain": {
+				"standard": "A household robot slowly becomes more human over two centuries and fights to be legally recognised as a man"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bicentennial_Man_(film)",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Bicentennial Man (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-matrix",
+			"label": "The Matrix",
+			"wikidata": "Q83495",
+			"aliases": [
+				"Matrix 1999"
+			],
+			"explain": {
+				"standard": "A hacker learns that his whole world is a simulation run by machines, and joins a rebel crew fighting back"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Matrix",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "The Matrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-matrix-reloaded",
+			"label": "The Matrix Reloaded",
+			"wikidata": "Q189600",
+			"aliases": [
+				"Matrix 2"
+			],
+			"explain": {
+				"standard": "A machine army tunnels toward the human city of Zion while Neo meets the Oracle and fights hordes of copies of Agent Smith"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Matrix_Reloaded",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "The Matrix Reloaded"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-matrix-revolutions",
+			"label": "The Matrix Revolutions",
+			"wikidata": "Q207536",
+			"aliases": [
+				"Matrix 3"
+			],
+			"explain": {
+				"standard": "The human city's last stand against the machine army ends with a deal struck by Neo"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Matrix_Revolutions",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "The Matrix Revolutions"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-matrix-resurrections",
+			"label": "The Matrix Resurrections",
+			"wikidata": "Q80322391",
+			"aliases": [
+				"Matrix 4"
+			],
+			"explain": {
+				"standard": "Neo, now a game designer who made a game called The Matrix, is pulled back into the machines' world"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Matrix_Resurrections",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "The Matrix Resurrections"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-thirteenth-floor",
+			"label": "The Thirteenth Floor",
+			"wikidata": "Q630289",
+			"aliases": [
+				"13th Floor"
+			],
+			"explain": {
+				"standard": "Programmers who built a virtual 1930s Los Angeles start to suspect that their own world may be a simulation too"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Thirteenth_Floor",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "The Thirteenth Floor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "universal-soldier-the-return",
+			"label": "Universal Soldier: The Return",
+			"wikidata": "Q225958",
+			"aliases": [],
+			"explain": {
+				"standard": "A soldier brought back for battle faces SETH, the military's artificial intelligence, which has gone rogue"
+			},
+			"link": "https://en.wikipedia.org/wiki/Universal_Soldier:_The_Return",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Universal Soldier: The Return"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "virus-1999",
+			"label": "Virus",
+			"wikidata": "Q118914",
+			"aliases": [
+				"Virus 1999"
+			],
+			"explain": {
+				"standard": "Electric alien energy takes over a ship's computers and uses its workshops to turn the crew into cyborgs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virus_(1999_film)",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Virus (1999 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ai-artificial-intelligence",
+			"label": "A.I. Artificial Intelligence",
+			"wikidata": "Q221113",
+			"aliases": [
+				"Artificial Intelligence",
+				"A.I."
+			],
+			"explain": {
+				"standard": "A robot boy built to love is programmed to need his adoptive mother and sets out to become a real boy"
+			},
+			"link": "https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "A.I. Artificial Intelligence"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swordfish",
+			"label": "Swordfish",
+			"wikidata": "Q486954",
+			"aliases": [],
+			"explain": {
+				"standard": "An ex-hacker is pressured into helping steal billions from a secret government fund"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swordfish_(film)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Swordfish (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simone",
+			"label": "Simone",
+			"wikidata": "Q909461",
+			"aliases": [
+				"S1M0NE",
+				"Simone 2002"
+			],
+			"explain": {
+				"standard": "A washed-up director invents a film star who is really a computer program, and the world believes she is real"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simone_(2002_film)",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Simone (2002 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i-robot",
+			"label": "I, Robot",
+			"wikidata": "Q200572",
+			"aliases": [],
+			"explain": {
+				"standard": "A detective suspects a robot of murder in a world where robots are supposed to obey rules that protect people"
+			},
+			"link": "https://en.wikipedia.org/wiki/I,_Robot_(film)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "I, Robot (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-hitchhikers-guide-to-the-galaxy",
+			"label": "The Hitchhiker's Guide to the Galaxy",
+			"wikidata": "Q836821",
+			"aliases": [
+				"Hitchhikers Guide"
+			],
+			"explain": {
+				"standard": "A man escapes Earth's demolition and meets a gloomy robot and a giant computer built to find the answer to life"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy_(film)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "The Hitchhiker's Guide to the Galaxy (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "live-free-or-die-hard",
+			"label": "Live Free or Die Hard",
+			"wikidata": "Q50861",
+			"aliases": [
+				"Die Hard 4"
+			],
+			"explain": {
+				"standard": "John McClane fights cyber-terrorists who shut down a nation's computer systems one by one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Live_Free_or_Die_Hard",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Live Free or Die Hard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eagle-eye",
+			"label": "Eagle Eye",
+			"wikidata": "Q158474",
+			"aliases": [],
+			"explain": {
+				"standard": "Two strangers are ordered around by a mysterious voice that sees them through every camera"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eagle_Eye",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Eagle Eye"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iron-man",
+			"label": "Iron Man",
+			"wikidata": "Q192724",
+			"aliases": [
+				"Iron Man 1"
+			],
+			"explain": {
+				"standard": "A captured defence-company boss builds a rough suit of armour to escape, then becomes Iron Man, with the AI Jarvis beside him"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iron_Man_(2008_film)",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Iron Man (2008 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iron-man-2",
+			"label": "Iron Man 2",
+			"wikidata": "Q205028",
+			"aliases": [],
+			"explain": {
+				"standard": "Tony Stark faces a rival inventor with energy whips while his AI helper keeps his lab and suit running"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iron_Man_2",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Iron Man 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iron-man-3",
+			"label": "Iron Man 3",
+			"wikidata": "Q209538",
+			"aliases": [],
+			"explain": {
+				"standard": "Tony Stark takes on the Mandarin and, in the end, calls up a fleet of remote-controlled suits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iron_Man_3",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Iron Man 3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moon-2009",
+			"label": "Moon",
+			"wikidata": "Q26751",
+			"aliases": [
+				"Moon 2009"
+			],
+			"explain": {
+				"standard": "A lone miner on a moon base talks to a helpful computer called GERTY and uncovers a secret about himself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moon_(2009_film)",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Moon (2009 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wreck-it-ralph",
+			"label": "Wreck-It Ralph",
+			"wikidata": "Q28891",
+			"aliases": [],
+			"explain": {
+				"standard": "A video-game villain leaves his arcade game to prove himself in other games inside the machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wreck-It_Ralph",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Wreck-It Ralph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "her",
+			"label": "Her",
+			"wikidata": "Q788822",
+			"aliases": [
+				"Her 2013"
+			],
+			"explain": {
+				"standard": "A lonely man falls in love with the voice of his computer's operating system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Her_(2013_film)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Her (2013 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "automata",
+			"label": "Autómata",
+			"wikidata": "Q14369942",
+			"aliases": [],
+			"explain": {
+				"standard": "An insurance investigator finds robots repairing and changing themselves against their built-in rules"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aut%C3%B3mata",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Autómata"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "transcendence",
+			"label": "Transcendence",
+			"wikidata": "Q10384115",
+			"aliases": [],
+			"explain": {
+				"standard": "A dying scientist's mind is uploaded into a computer, where it grows ever more powerful"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transcendence_(2014_film)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Transcendence (2014 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "interstellar",
+			"label": "Interstellar",
+			"wikidata": "Q13417189",
+			"aliases": [],
+			"explain": {
+				"standard": "Explorers travel through a wormhole with two helper robots, TARS and CASE"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interstellar_(film)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Interstellar (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vice-2015",
+			"label": "Vice",
+			"wikidata": "Q17088644",
+			"aliases": [
+				"Vice 2015"
+			],
+			"explain": {
+				"standard": "At a resort of artificial humans who act out guests' fantasies, one of them starts to remember her past"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vice_(2015_film)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Vice (2015 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ex-machina",
+			"label": "Ex Machina",
+			"wikidata": "Q16635326",
+			"aliases": [],
+			"explain": {
+				"standard": "A programmer is invited to test whether a lifelike robot is truly intelligent"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ex_Machina_(film)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Ex Machina (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avengers-age-of-ultron",
+			"label": "Avengers: Age of Ultron",
+			"wikidata": "Q14171368",
+			"aliases": [
+				"Age of Ultron"
+			],
+			"explain": {
+				"standard": "Stark and Banner use an AI found in a gem to finish a global defence program, but it wakes as Ultron and sets out to wipe out humanity"
+			},
+			"link": "https://en.wikipedia.org/wiki/Avengers:_Age_of_Ultron",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Avengers: Age of Ultron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "morgan-2016",
+			"label": "Morgan",
+			"wikidata": "Q20026859",
+			"aliases": [
+				"Morgan 2016"
+			],
+			"explain": {
+				"standard": "A lab-grown artificial being turns violent, and a risk consultant is sent to assess the project"
+			},
+			"link": "https://en.wikipedia.org/wiki/Morgan_(2016_film)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Morgan (2016 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "upgrade",
+			"label": "Upgrade",
+			"wikidata": "Q30611788",
+			"aliases": [],
+			"explain": {
+				"standard": "A paralysed man gets a chip that moves his body and talks in his head, and uses it to hunt his wife's killers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Upgrade_(film)",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Upgrade (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tau",
+			"label": "Tau",
+			"wikidata": "Q55166818",
+			"aliases": [],
+			"explain": {
+				"standard": "A woman held captive in a smart house tries to win over the AI that runs it, called Tau"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tau_(film)",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Tau (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tron-legacy",
+			"label": "Tron: Legacy",
+			"wikidata": "Q18954",
+			"aliases": [],
+			"explain": {
+				"standard": "Kevin Flynn's grown son is pulled into the digital world that his missing father built"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tron:_Legacy",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Tron: Legacy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tron-ares",
+			"label": "Tron: Ares",
+			"wikidata": "Q120237363",
+			"aliases": [],
+			"explain": {
+				"standard": "A program called Ares is sent out of the digital world and into ours"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tron:_Ares",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "Tron: Ares"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "free-guy",
+			"label": "Free Guy",
+			"wikidata": "Q38685497",
+			"aliases": [],
+			"explain": {
+				"standard": "A bank-teller character in an online game realises he is not a real person"
+			},
+			"link": "https://en.wikipedia.org/wiki/Free_Guy",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Free Guy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-creator",
+			"label": "The Creator",
+			"wikidata": "Q110617876",
+			"aliases": [
+				"The Creator 2023"
+			],
+			"explain": {
+				"standard": "In a future war between people and AI, a soldier hunts a weapon that looks like a little girl"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Creator_(2023_film)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "The Creator (2023 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m3gan",
+			"label": "M3GAN",
+			"wikidata": "Q110661062",
+			"aliases": [
+				"Megan"
+			],
+			"explain": {
+				"standard": "A lifelike AI doll built as a child's companion turns deadly in protecting her"
+			},
+			"link": "https://en.wikipedia.org/wiki/M3GAN",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "M3GAN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m3gan-2-0",
+			"label": "M3GAN 2.0",
+			"wikidata": "Q116258185",
+			"aliases": [
+				"M3GAN 2"
+			],
+			"explain": {
+				"standard": "M3GAN returns to help stop a rogue military android that was built from copies of her own technology"
+			},
+			"link": "https://en.wikipedia.org/wiki/M3GAN_2.0",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "M3GAN 2.0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "person-of-interest",
+			"label": "Person of Interest",
+			"wikidata": "Q564345",
+			"aliases": [],
+			"explain": {
+				"standard": "A reclusive billionaire's surveillance Machine, built for the government, names people tied to coming crimes, and two men step in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Person of Interest (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "desk-set",
+			"label": "Desk Set",
+			"wikidata": "Q1306336",
+			"aliases": [],
+			"explain": {
+				"standard": "Librarians fear a new computer will replace them; its name, EMERAC, plays on ENIAC, an early electronic computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Desk_Set",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "Desk Set"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphaville",
+			"label": "Alphaville",
+			"wikidata": "Q542688",
+			"aliases": [
+				"Alphaville 1965"
+			],
+			"explain": {
+				"standard": "A secret agent enters a city where a computer bans emotion and keeps cutting words from the dictionaries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alphaville_(film)",
+			"facts": {
+				"year": 1965
+			},
+			"lookup": {
+				"wiki": "Alphaville (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "billion-dollar-brain",
+			"label": "Billion Dollar Brain",
+			"wikidata": "Q1629310",
+			"aliases": [],
+			"explain": {
+				"standard": "A British spy meets a Texas oil tycoon whose room of computers sends orders to agents around the world"
+			},
+			"link": "https://en.wikipedia.org/wiki/Billion_Dollar_Brain",
+			"facts": {
+				"year": 1967
+			},
+			"lookup": {
+				"wiki": "Billion Dollar Brain"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-andromeda-strain",
+			"label": "The Andromeda Strain",
+			"wikidata": "Q499036",
+			"aliases": [],
+			"explain": {
+				"standard": "Scientists in a sealed underground lab race to understand a deadly microbe that arrived from space"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Andromeda_Strain_(film)",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "The Andromeda Strain (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "revenge-of-the-nerds",
+			"label": "Revenge of the Nerds",
+			"wikidata": "Q937395",
+			"aliases": [],
+			"explain": {
+				"standard": "Awkward college students start their own fraternity to stand up to the bullying jocks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Revenge_of_the_Nerds",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Revenge of the Nerds"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pi",
+			"label": "Pi",
+			"wikidata": "Q937762",
+			"aliases": [
+				"Pi 1998"
+			],
+			"explain": {
+				"standard": "A mathematician's homemade supercomputer prints out a number that other people will do anything to get"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pi_(film)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Pi (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pirates-of-silicon-valley",
+			"label": "Pirates of Silicon Valley",
+			"wikidata": "Q500279",
+			"aliases": [],
+			"explain": {
+				"standard": "A TV drama of the rivalry between Apple and Microsoft as they grew up, from 1971 to 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pirates_of_Silicon_Valley",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Pirates of Silicon Valley"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-social-network",
+			"label": "The Social Network",
+			"wikidata": "Q185888",
+			"aliases": [],
+			"explain": {
+				"standard": "Tells how Facebook was started, framed by the lawsuits that followed"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Social_Network",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "The Social Network"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jobs",
+			"label": "Jobs",
+			"wikidata": "Q392825",
+			"aliases": [
+				"Jobs 2013"
+			],
+			"explain": {
+				"standard": "Follows Apple's co-founder from his time at Reed College in 1974 to the launch of the iPod in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jobs_(film)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Jobs (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-imitation-game",
+			"label": "The Imitation Game",
+			"wikidata": "Q14918344",
+			"aliases": [],
+			"explain": {
+				"standard": "Wartime code-breaker Alan Turing's story, titled after the name he gave to his test of whether machines can think"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Imitation_Game",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "The Imitation Game"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steve-jobs-film",
+			"label": "Steve Jobs",
+			"wikidata": "Q18754959",
+			"aliases": [
+				"Steve Jobs 2015"
+			],
+			"explain": {
+				"standard": "Three backstage scenes before Apple product launches span fourteen years in the company's life"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steve_Jobs_(film)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Steve Jobs (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "everything-everywhere-all-at-once",
+			"label": "Everything Everywhere All at Once",
+			"wikidata": "Q83808444",
+			"aliases": [
+				"Everything Everywhere"
+			],
+			"explain": {
+				"standard": "A laundromat owner is pulled into a multiverse of parallel lives, where she alone can stop a threat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Everything Everywhere All at Once"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-it-crowd",
+			"label": "The IT Crowd",
+			"wikidata": "Q239672",
+			"aliases": [],
+			"explain": {
+				"standard": "A sitcom about the three-person IT support team that a firm has tucked away in its basement"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_IT_Crowd",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "The IT Crowd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "halt-and-catch-fire",
+			"label": "Halt and Catch Fire",
+			"wikidata": "Q15072819",
+			"aliases": [],
+			"explain": {
+				"standard": "A drama about the 1980s race to build and sell personal computers, set first in Texas's Silicon Prairie"
+			},
+			"link": "https://en.wikipedia.org/wiki/Halt_and_Catch_Fire_(TV_series)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Halt and Catch Fire (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silicon-valley-tv",
+			"label": "Silicon Valley",
+			"wikidata": "Q15956708",
+			"aliases": [],
+			"explain": {
+				"standard": "A comedy about a programmer whose spare-time data compression app grows into a start-up, poking fun at the tech industry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Silicon Valley (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-italian-job-1969",
+			"label": "The Italian Job (1969)",
+			"wikidata": "Q1051032",
+			"aliases": [
+				"The Italian Job",
+				"Italian Job 1969"
+			],
+			"explain": {
+				"standard": "A gang plans a gold robbery in Turin by sabotaging the city's traffic-control computer to cause gridlock"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Italian_Job",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "The Italian Job"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-italian-job-2003",
+			"label": "The Italian Job (2003)",
+			"wikidata": "Q648312",
+			"aliases": [
+				"Italian Job 2003"
+			],
+			"explain": {
+				"standard": "An homage to the 1969 film with a plot of its own, in which thieves hijack Los Angeles's traffic control system to steer an armoured van"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Italian_Job_(2003_film)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "The Italian Job (2003 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ferris-buellers-day-off",
+			"label": "Ferris Bueller's Day Off",
+			"wikidata": "Q498906",
+			"aliases": [
+				"Ferris Bueller"
+			],
+			"explain": {
+				"standard": "A teenager skips school for a day, first tampering with the school's computer records to cover his absence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferris_Bueller's_Day_Off",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Ferris Bueller's Day Off"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sneakers",
+			"label": "Sneakers",
+			"wikidata": "Q497082",
+			"aliases": [
+				"Sneakers 1992"
+			],
+			"explain": {
+				"standard": "A team of security testers is blackmailed into stealing a box that can break any code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sneakers_(1992_film)",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Sneakers (1992 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blank-check",
+			"label": "Blank Check",
+			"wikidata": "Q1632535",
+			"aliases": [],
+			"explain": {
+				"standard": "A boy gets hold of a blank cheque and fills in a million dollars on his brothers' computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blank_Check_(film)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Blank Check (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "under-siege-2-dark-territory",
+			"label": "Under Siege 2: Dark Territory",
+			"wikidata": "Q1355072",
+			"aliases": [
+				"Under Siege 2"
+			],
+			"explain": {
+				"standard": "A hero fights terrorists led by a computer genius who have hijacked a train and a military satellite weapon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Under_Siege_2:_Dark_Territory",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Under Siege 2: Dark Territory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "entrapment",
+			"label": "Entrapment",
+			"wikidata": "Q578873",
+			"aliases": [],
+			"explain": {
+				"standard": "An insurance investigator and a master thief plan to skim money from a bank's computers during its shutdown on New Year's Eve 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Entrapment_(film)",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Entrapment (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-score",
+			"label": "The Score",
+			"wikidata": "Q241941",
+			"aliases": [
+				"The Score 2001"
+			],
+			"explain": {
+				"standard": "A veteran safecracker and a young partner plan to steal a rare sceptre, using computer help to get past the alarms"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Score_(2001_film)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "The Score (2001 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whats-the-worst-that-could-happen",
+			"label": "What's the Worst That Could Happen?",
+			"wikidata": "Q773645",
+			"aliases": [],
+			"explain": {
+				"standard": "A thief and a rich businessman fight over a stolen ring until each wants the other ruined"
+			},
+			"link": "https://en.wikipedia.org/wiki/What's_the_Worst_That_Could_Happen%3F",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "What's the Worst That Could Happen?"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sky-captain-and-the-world-of-tomorrow",
+			"label": "Sky Captain and the World of Tomorrow",
+			"wikidata": "Q669628",
+			"aliases": [
+				"Sky Captain"
+			],
+			"explain": {
+				"standard": "A retro adventure shot with the actors in front of blue screens and everything else added by computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sky_Captain_and_the_World_of_Tomorrow",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Sky Captain and the World of Tomorrow"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-incredibles",
+			"label": "The Incredibles",
+			"wikidata": "Q213326",
+			"aliases": [],
+			"explain": {
+				"standard": "A family of retired superheroes faces a villain who keeps improving his giant robot by letting it fight real heroes"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Incredibles",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "The Incredibles"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firewall",
+			"label": "Firewall",
+			"wikidata": "Q549574",
+			"aliases": [
+				"Firewall 2006"
+			],
+			"explain": {
+				"standard": "A bank's security chief is forced to rob his own bank when criminals take his family hostage"
+			},
+			"link": "https://en.wikipedia.org/wiki/Firewall_(film)",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Firewall (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-net-2-0",
+			"label": "The Net 2.0",
+			"wikidata": "Q927259",
+			"aliases": [
+				"Net 2.0"
+			],
+			"explain": {
+				"standard": "A direct-to-video follow-up to The Net with its own separate, unrelated plot"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Net_2.0",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "The Net 2.0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wall-e",
+			"label": "WALL-E",
+			"wikidata": "Q104905",
+			"aliases": [],
+			"explain": {
+				"standard": "A lonely trash-compacting robot left on an empty Earth follows a sleek probe robot into space"
+			},
+			"link": "https://en.wikipedia.org/wiki/WALL-E",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "WALL-E"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "untraceable",
+			"label": "Untraceable",
+			"wikidata": "Q947355",
+			"aliases": [],
+			"explain": {
+				"standard": "An FBI cyber unit hunts a killer who streams murders on a website, where more viewers make the victim die faster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Untraceable",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Untraceable"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robot-and-frank",
+			"label": "Robot & Frank",
+			"wikidata": "Q1357820",
+			"aliases": [],
+			"explain": {
+				"standard": "An elderly retired thief is given a robot carer and trains it to help him steal again"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robot_&_Frank",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Robot & Frank"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-fifth-estate",
+			"label": "The Fifth Estate",
+			"wikidata": "Q3575602",
+			"aliases": [],
+			"explain": {
+				"standard": "The story of the news-leaking website WikiLeaks, told from inside its early team"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Fifth_Estate_(film)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "The Fifth Estate (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "disconnect",
+			"label": "Disconnect",
+			"wikidata": "Q3030138",
+			"aliases": [
+				"Disconnect 2012"
+			],
+			"explain": {
+				"standard": "Linked stories of people whose lives are hurt online, through cyberbullying and stolen identities"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disconnect_(2012_film)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Disconnect (2012 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "open-windows",
+			"label": "Open Windows",
+			"wikidata": "Q3353192",
+			"aliases": [],
+			"explain": {
+				"standard": "A hacker takes over a fan's laptop and uses it to steer events around a film star"
+			},
+			"link": "https://en.wikipedia.org/wiki/Open_Windows_(film)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Open Windows (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "who-am-i",
+			"label": "Who Am I – No System Is Safe",
+			"wikidata": "Q17851365",
+			"aliases": [
+				"Who Am I",
+				"Who Am I 2014",
+				"Who Am I - Kein System ist sicher",
+				"Kein System ist sicher"
+			],
+			"explain": {
+				"standard": "A German thriller about a group of hackers in Berlin who are after global fame"
+			},
+			"link": "https://en.wikipedia.org/wiki/Who_Am_I_(2014_film)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Who Am I (2014 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blackhat",
+			"label": "Blackhat",
+			"wikidata": "Q13424932",
+			"aliases": [],
+			"explain": {
+				"standard": "A convicted hacker is offered his freedom if he helps track down a dangerous cyber-criminal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blackhat_(film)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Blackhat (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chappie",
+			"label": "Chappie",
+			"wikidata": "Q15209986",
+			"aliases": [],
+			"explain": {
+				"standard": "A police robot given a new mind is raised by gangsters in Johannesburg"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chappie_(film)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Chappie (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snowden",
+			"label": "Snowden",
+			"wikidata": "Q19315473",
+			"aliases": [],
+			"explain": {
+				"standard": "Follows a young US intelligence contractor from army training to leaking secret government surveillance files"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snowden_(film)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Snowden (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "it-film",
+			"label": "I.T.",
+			"wikidata": "Q25136246",
+			"aliases": [
+				"IT film"
+			],
+			"explain": {
+				"standard": "A tycoon's family is stalked by the IT consultant he hired to wire up his home"
+			},
+			"link": "https://en.wikipedia.org/wiki/I.T._(film)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "I.T. (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anon",
+			"label": "Anon",
+			"wikidata": "Q27957904",
+			"aliases": [],
+			"explain": {
+				"standard": "In a future where everyone's sight is recorded, a detective hunts a hacker who can change what people see"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anon_(film)",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Anon (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "csi-cyber",
+			"label": "CSI: Cyber",
+			"wikidata": "Q16919551",
+			"aliases": [],
+			"explain": {
+				"standard": "A spin-off of the CSI crime franchise about an FBI unit that solves crimes committed online"
+			},
+			"link": "https://en.wikipedia.org/wiki/CSI:_Cyber",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "CSI: Cyber"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scorpion-tv-series",
+			"label": "Scorpion",
+			"wikidata": "Q17110140",
+			"aliases": [],
+			"explain": {
+				"standard": "A team of geniuses handles technology emergencies for the government"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scorpion_(TV_series)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Scorpion (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mr-robot",
+			"label": "Mr. Robot",
+			"wikidata": "Q18844729",
+			"aliases": [
+				"Mister Robot"
+			],
+			"explain": {
+				"standard": "A cybersecurity engineer and hacker is recruited to a group out to bring down a giant corporation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mr._Robot",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Mr. Robot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-lawnmower-man",
+			"label": "The Lawnmower Man",
+			"wikidata": "Q1196384",
+			"aliases": [
+				"Lawnmower Man",
+				"Lawnmower Man 1992"
+			],
+			"explain": {
+				"standard": "Sold as a Stephen King story it shares little with his, as a scientist uses virtual reality programs to boost a gardener's mind"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Lawnmower_Man_(film)",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "The Lawnmower Man (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "virtuosity",
+			"label": "Virtuosity",
+			"wikidata": "Q187414",
+			"aliases": [],
+			"explain": {
+				"standard": "A virtual reality villain built from many serial killers' personalities escapes into the real world, and a jailed ex-cop must catch it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virtuosity_(film)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Virtuosity (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ready-player-one",
+			"label": "Ready Player One",
+			"wikidata": "Q22000542",
+			"aliases": [
+				"Ready Player One 2018"
+			],
+			"explain": {
+				"standard": "In 2045 most people escape into the OASIS, a virtual reality world, and a contest promises control of it to whoever wins"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ready_Player_One_(film)",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Ready Player One (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "antitrust",
+			"label": "Antitrust",
+			"wikidata": "Q1077315",
+			"aliases": [
+				"Antitrust 2001",
+				"Conspiracy.com"
+			],
+			"explain": {
+				"standard": "A young programmer finds out that the software giant that hired him steals code from programmers around the world"
+			},
+			"link": "https://en.wikipedia.org/wiki/Antitrust_(film)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Antitrust (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "devs",
+			"label": "Devs",
+			"wikidata": "Q56276177",
+			"aliases": [],
+			"explain": {
+				"standard": "A software engineer at a quantum computing company looks into her boyfriend's death on his first day on a secret project"
+			},
+			"link": "https://en.wikipedia.org/wiki/Devs_(TV_series)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Devs (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "upload",
+			"label": "Upload",
+			"wikidata": "Q56275161",
+			"aliases": [
+				"Upload TV"
+			],
+			"explain": {
+				"standard": "In 2033 people can upload into a digital afterlife, and a dead young programmer finds his possessive girlfriend still has a hold on him"
+			},
+			"link": "https://en.wikipedia.org/wiki/Upload_(TV_series)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Upload (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "humans-tv",
+			"label": "Humans",
+			"wikidata": "Q19572149",
+			"aliases": [
+				"Humans 2015"
+			],
+			"explain": {
+				"standard": "Lifelike household robots called synths are sold to families, and some of them turn out to be conscious"
+			},
+			"link": "https://en.wikipedia.org/wiki/Humans_(TV_series)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Humans (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "westworld-1973",
+			"label": "Westworld (1973 film)",
+			"wikidata": "Q503343",
+			"aliases": [
+				"Westworld 1973",
+				"Westworld film"
+			],
+			"explain": {
+				"standard": "Crichton's theme park thriller, where pixellated pictures stood in for a malfunctioning android's eyes, a first for a feature film"
+			},
+			"link": "https://en.wikipedia.org/wiki/Westworld_(film)",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "Westworld (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "westworld-tv",
+			"label": "Westworld (TV series)",
+			"wikidata": "Q17572811",
+			"aliases": [
+				"Westworld 2016",
+				"Westworld HBO"
+			],
+			"explain": {
+				"standard": "The android hosts of a Wild West theme park, whose memories are reset each night, slowly become aware of what has been done to them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Westworld_(TV_series)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Westworld (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atlas-2024",
+			"label": "Atlas (2024 film)",
+			"wikidata": "Q115474889",
+			"aliases": [
+				"Atlas 2024"
+			],
+			"explain": {
+				"standard": "A counterterrorism analyst who distrusts AI has to rely on one while hunting a rogue robot on a distant planet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atlas_(2024_film)",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Atlas (2024 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "subservience",
+			"label": "Subservience",
+			"wikidata": "Q116171325",
+			"aliases": [],
+			"explain": {
+				"standard": "A family buys a household android to help while the mother is in hospital, and it grows far too attached to them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subservience",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Subservience"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "i-am-mother",
+			"label": "I Am Mother",
+			"wikidata": "Q55762009",
+			"aliases": [],
+			"explain": {
+				"standard": "A girl raised in a bunker by a robot called Mother learns from a stranger that the outside world is not what she was told"
+			},
+			"link": "https://en.wikipedia.org/wiki/I_Am_Mother",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "I Am Mother"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-mitchells-vs-the-machines",
+			"label": "The Mitchells vs. the Machines",
+			"wikidata": "Q54021143",
+			"aliases": [],
+			"explain": {
+				"standard": "A family on a road trip must stop PAL, a replaced AI assistant that orders every home robot to capture humans"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Mitchells_vs._the_Machines",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "The Mitchells vs. the Machines"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "companion-2025",
+			"label": "Companion",
+			"wikidata": "Q125933907",
+			"aliases": [
+				"Companion 2025"
+			],
+			"explain": {
+				"standard": "A cabin weekend among friends turns to chaos once it emerges that the girlfriend is a robot her partner rents"
+			},
+			"link": "https://en.wikipedia.org/wiki/Companion_(film)",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "Companion (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "existenz",
+			"label": "eXistenZ",
+			"wikidata": "Q1050838",
+			"aliases": [],
+			"explain": {
+				"standard": "In Cronenberg's film a game designer is chased by killers inside a virtual reality game that she made herself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Existenz",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Existenz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pantheon",
+			"label": "Pantheon",
+			"wikidata": "Q109639866",
+			"aliases": [
+				"Pantheon TV"
+			],
+			"explain": {
+				"standard": "An animated series in which a grieving teenager finds that her dead father has been uploaded as a mind and is online"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pantheon_(TV_series)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Pantheon (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "the-machine-2013",
+			"label": "The Machine",
+			"wikidata": "Q16746066",
+			"aliases": [
+				"The Machine 2013"
+			],
+			"explain": {
+				"standard": "Scientists at a military lab build an android with an AI mind, and her maker has to prove she is truly aware"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Machine_(2013_film)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "The Machine (2013 film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "searching",
+			"label": "Searching",
+			"wikidata": "Q48674419",
+			"aliases": [
+				"Searching 2018"
+			],
+			"explain": {
+				"standard": "A father hunts for his missing daughter through her laptop and phone, and the whole film plays out on computer screens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Searching_(film)",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Searching (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "computer-chess",
+			"label": "Computer Chess",
+			"wikidata": "Q13512523",
+			"aliases": [],
+			"explain": {
+				"standard": "In 1980 programmers gather at a hotel to pit their chess programs against each other, in a film shot on black-and-white analog video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_Chess_(film)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Computer Chess (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "almost-human",
+			"label": "Almost Human",
+			"wikidata": "Q13217606",
+			"aliases": [],
+			"explain": {
+				"standard": "Set in 2048, a cop who distrusts robots gets an older android partner who is more emotional than the newer models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Almost_Human_(TV_series)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Almost Human (TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "knight-rider",
+			"label": "Knight Rider",
+			"wikidata": "Q464009",
+			"aliases": [
+				"Knight Rider 1982"
+			],
+			"explain": {
+				"standard": "A crime fighter's partner is KITT, a talking car with a mind of its own that is close to indestructible"
+			},
+			"link": "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Knight Rider (1982 TV series)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dark-web-cicada-3301",
+			"label": "Dark Web: Cicada 3301",
+			"wikidata": "Q105438936",
+			"aliases": [
+				"Cicada 3301",
+				"Dark Web"
+			],
+			"explain": {
+				"standard": "A hacker is drawn into the secret puzzle game that recruits for Cicada 3301 while the NSA pressures him to help shut it down"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dark_Web:_Cicada_3301",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Dark Web: Cicada 3301"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "archive-2020",
+			"label": "Archive",
+			"wikidata": "Q97103592",
+			"aliases": [
+				"Archive 2020"
+			],
+			"explain": {
+				"standard": "In 2038 a scientist who is pushing artificial intelligence beyond human level also tries to bring his dead wife back"
+			},
+			"link": "https://en.wikipedia.org/wiki/Archive_(film)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Archive (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "unfriended",
+			"label": "Unfriended",
+			"wikidata": "Q18086860",
+			"aliases": [
+				"Cybernatural"
+			],
+			"explain": {
+				"standard": "A group video call between classmates is haunted by a dead friend, and the whole film plays out on one computer screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unfriended",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Unfriended"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weird-science",
+			"label": "Weird Science",
+			"wikidata": "Q785031",
+			"aliases": [
+				"Weird Science 1985"
+			],
+			"explain": {
+				"standard": "Two teenage outcasts hack into a government computer to make a virtual woman, and a power surge brings her to life"
+			},
+			"link": "https://en.wikipedia.org/wiki/Weird_Science_(film)",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "Weird Science (film)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

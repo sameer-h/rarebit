@@ -1,0 +1,441 @@
+{
+	"id": "debian-releases",
+	"title": "Debian release codenames",
+	"rule": "curated",
+	"scope": "The codenames English Wikipedia's Debian version history gives to Debian releases, from Buzz (1.1) to the name the testing branch now carries, plus Sid, the name of the unstable development branch; not releases not yet named for testing, the experimental branch, Ubuntu names or other Toy Story characters.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "buzz",
+			"label": "Buzz",
+			"wikidata": null,
+			"aliases": [
+				"Buzz Lightyear",
+				"1.1",
+				"Buz",
+				"Buzzz"
+			],
+			"explain": {
+				"hard": "After a vendor shipped a development build as 1.0, Debian never released that number; this one finished the switch to ELF binaries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_1.1_(Buzz)",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rex",
+			"label": "Rex",
+			"wikidata": null,
+			"aliases": [
+				"1.2",
+				"Rex the Dinosaur",
+				"Rexx"
+			],
+			"explain": {
+				"hard": "Grew the archive to 848 packages, up from 474 six months earlier, kept by 120 developers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_1.2_(Rex)",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bo",
+			"label": "Bo",
+			"wikidata": null,
+			"aliases": [
+				"Bo Peep",
+				"1.3"
+			],
+			"explain": {
+				"hard": "Closed out the 1.x series with 974 packages from 200 developers, and kept issuing point releases into early 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_1.3_(Bo)",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hamm",
+			"label": "Hamm",
+			"wikidata": "Q110997942",
+			"aliases": [
+				"2.0",
+				"Ham",
+				"Hamm the Pig"
+			],
+			"explain": {
+				"hard": "Moved to libc6 and added the Motorola 68000 port, giving Debian a second CPU family beside the Intel x86 line"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_2.0_(Hamm)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slink",
+			"label": "Slink",
+			"wikidata": "Q110997334",
+			"aliases": [
+				"Slinky",
+				"Slinky Dog",
+				"2.1"
+			],
+			"explain": {
+				"hard": "Introduced APT as the front-end to Debian's package management, and added Alpha and SPARC ports"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_2.1_(Slink)",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "potato",
+			"label": "Potato",
+			"wikidata": "Q2966635",
+			"aliases": [
+				"Mr Potato Head",
+				"Potato Head",
+				"2.2"
+			],
+			"explain": {
+				"hard": "Added OpenSSH, the Postfix mail server, GDM and OpenLDAP to the archive, and gained PowerPC and ARM ports"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_2.2_(Potato)",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "woody",
+			"label": "Woody",
+			"wikidata": "Q2438823",
+			"aliases": [
+				"Sheriff Woody",
+				"3",
+				"3.0",
+				"Woody the Cowboy",
+				"Woodie"
+			],
+			"explain": {
+				"hard": "Added KDE and ports to IA-64, PA-RISC, MIPS and s390, with an archive that reached around 8,500 packages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_3.0_(Woody)",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sarge",
+			"label": "Sarge",
+			"wikidata": "Q4635805",
+			"aliases": [
+				"3.1"
+			],
+			"explain": {
+				"hard": "Came almost three years after Woody and brought OpenOffice.org, GNOME 2.8 and a new installer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_3.1_(Sarge)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "etch",
+			"label": "Etch",
+			"wikidata": "Q2133513",
+			"aliases": [
+				"Etch A Sketch",
+				"4",
+				"4.0"
+			],
+			"explain": {
+				"hard": "Added the amd64 port for x86-64 chips, made UTF-8 and udev the defaults, and dropped the m68k port"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_4.0_(Etch)",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lenny",
+			"label": "Lenny",
+			"wikidata": "Q2603826",
+			"aliases": [
+				"5",
+				"5.0",
+				"Lennie"
+			],
+			"explain": {
+				"hard": "Added the armel port for ARM chips (the EABI) and carried more than 23,000 packages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_5.0_(Lenny)",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "squeeze",
+			"label": "Squeeze",
+			"wikidata": "Q3191612",
+			"aliases": [
+				"6",
+				"6.0"
+			],
+			"explain": {
+				"hard": "The first Debian to keep non-free firmware blobs out of its main archive as a matter of policy; it also shipped Chromium"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_6.0_(Squeeze)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wheezy",
+			"label": "Wheezy",
+			"wikidata": "Q13060338",
+			"aliases": [
+				"7",
+				"7.0",
+				"Wheezy the Penguin"
+			],
+			"explain": {
+				"hard": "Added UEFI support and the armhf and s390x ports, with more than 36,000 packages in the archive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_7_(Wheezy)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jessie",
+			"label": "Jessie",
+			"wikidata": null,
+			"aliases": [
+				"8",
+				"8.0",
+				"Jessie the Cowgirl",
+				"Jessy"
+			],
+			"explain": {
+				"hard": "Made systemd the default init system, which led some developers to fork Devuan, a Debian without systemd"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_8_(Jessie)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stretch",
+			"label": "Stretch",
+			"wikidata": null,
+			"aliases": [
+				"9",
+				"9.0"
+			],
+			"explain": {
+				"hard": "Dropped the PowerPC and Pentium-class i586 builds while adding LXQt and moving KDE to Plasma 5"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_9_(Stretch)",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "buster",
+			"label": "Buster",
+			"wikidata": "Q124885859",
+			"aliases": [
+				"10",
+				"10.0"
+			],
+			"explain": {
+				"hard": "Turned on AppArmor by default, supported UEFI Secure Boot, and ran GNOME on Wayland out of the box"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_10_(Buster)",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bullseye",
+			"label": "Bullseye",
+			"wikidata": "Q124898434",
+			"aliases": [
+				"11",
+				"11.0"
+			],
+			"explain": {
+				"hard": "Dropped Python 2 and the last Qt4 and KDE 4 libraries; its Homeworld artwork won a public vote among eighteen entries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_11_(Bullseye)",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bookworm",
+			"label": "Bookworm",
+			"wikidata": "Q124898527",
+			"aliases": [
+				"12",
+				"12.0"
+			],
+			"explain": {
+				"hard": "Its installer offers non-free firmware by default when hardware needs it, which meant amending the Debian Social Contract"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_12_(Bookworm)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trixie",
+			"label": "Trixie",
+			"wikidata": "Q138009983",
+			"aliases": [
+				"13",
+				"13.0",
+				"Trixy",
+				"Tricksie"
+			],
+			"explain": {
+				"hard": "Added the 64-bit RISC-V port, dropped installers for 32-bit x86 (i386), and moved to KDE Plasma 6"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_13_(Trixie)",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "forky",
+			"label": "Forky",
+			"wikidata": null,
+			"aliases": [
+				"14"
+			],
+			"explain": {
+				"hard": "The name testing took on once Trixie shipped in August 2025, expected to become Debian 14 in 2027"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Debian_14_(Forky)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sid",
+			"label": "Sid",
+			"wikidata": "Q17042847",
+			"aliases": [
+				"Unstable",
+				"Debian Unstable",
+				"Sid Phillips"
+			],
+			"explain": {
+				"hard": "New uploads land here first and pass on to testing after 2 to 10 days if they break nothing; officially not a release"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian_version_history#Release_cycle",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [],
+	"apart": {}
+}

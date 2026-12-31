@@ -1,0 +1,324 @@
+{
+	"id": "s-web-browser",
+	"round": "standard",
+	"track": "web",
+	"text": "Name a web browser",
+	"scope": "An app whose main job is browsing the web, past or present, on any kind of device; search engines, rendering engines, extensions, operating systems and websites do not count.",
+	"set": "web-browsers",
+	"only": null,
+	"help": "Any app for opening web pages, old or new. A search engine does not count.",
+	"affixes": [
+		"browser",
+		"web",
+		"google",
+		"mozilla",
+		"microsoft",
+		"apple"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"firefox": [
+			"Mozilla",
+			"Phoenix",
+			"Firebird",
+			"Mozilla Firebird"
+		],
+		"avast-secure-browser": [
+			"Avast"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "google",
+			"forms": [
+				"google",
+				"google search",
+				"google.com"
+			],
+			"reason": "Google is a search engine you type questions into, and a company; a browser is the app that opens the pages it finds",
+			"duringPlay": true
+		},
+		{
+			"id": "search-engines",
+			"forms": [
+				"bing",
+				"yahoo",
+				"yahoo search",
+				"baidu",
+				"yandex",
+				"ecosia",
+				"qwant",
+				"ask jeeves",
+				"altavista",
+				"lycos",
+				"kagi",
+				"brave search",
+				"startpage",
+				"perplexity"
+			],
+			"reason": "A site you type a question into to find pages; you still need a browser to open the results",
+			"duringPlay": true
+		},
+		{
+			"id": "rendering-engines",
+			"forms": [
+				"blink",
+				"gecko",
+				"webkit",
+				"trident",
+				"edgehtml",
+				"presto",
+				"khtml",
+				"servo",
+				"goanna",
+				"v8"
+			],
+			"reason": "The code inside a browser that draws pages or runs their scripts; many browsers share one, but it is not an app",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-systems",
+			"forms": [
+				"windows",
+				"android",
+				"ios",
+				"macos",
+				"mac os",
+				"linux",
+				"chrome os",
+				"chromeos",
+				"chromebook",
+				"ubuntu",
+				"firefox os",
+				"iphone"
+			],
+			"reason": "The system software on a phone or computer, or a device sold with it; a browser is an app that runs on top of that software",
+			"duringPlay": true
+		},
+		{
+			"id": "extensions",
+			"forms": [
+				"adblock",
+				"adblock plus",
+				"ublock",
+				"ublock origin",
+				"flash",
+				"adobe flash",
+				"java",
+				"silverlight",
+				"noscript",
+				"grammarly",
+				"lastpass"
+			],
+			"reason": "An add-on or plug-in that adds a feature to a browser; it runs inside one and cannot open pages on its own",
+			"duringPlay": true
+		},
+		{
+			"id": "the-internet",
+			"forms": [
+				"internet",
+				"the internet",
+				"www",
+				"the web",
+				"online",
+				"cyberspace",
+				"website"
+			],
+			"reason": "The network that browsers connect to, not an app for visiting it",
+			"duringPlay": true
+		},
+		{
+			"id": "kind-of-app",
+			"forms": [
+				"browser",
+				"web browser",
+				"a web browser",
+				"the web browser",
+				"a browser",
+				"the browser",
+				"browsers",
+				"web browsers",
+				"best browser",
+				"top browser"
+			],
+			"reason": "These words name the whole kind of app; the answer wanted is the own name of one particular browser",
+			"duringPlay": true
+		},
+		{
+			"id": "websites",
+			"forms": [
+				"youtube",
+				"facebook",
+				"wikipedia",
+				"gmail",
+				"twitter",
+				"instagram",
+				"reddit"
+			],
+			"reason": "A place you visit on the web; it is a site or service, not the app used to get there",
+			"duringPlay": true
+		},
+		{
+			"id": "file-managers",
+			"forms": [
+				"windows explorer",
+				"file explorer",
+				"finder",
+				"file manager"
+			],
+			"reason": "A program for browsing the files on your own computer, not pages on the web",
+			"duringPlay": true
+		},
+		{
+			"id": "chatbots",
+			"forms": [
+				"chatgpt",
+				"claude",
+				"gemini",
+				"copilot",
+				"bard",
+				"siri",
+				"alexa"
+			],
+			"reason": "A chatbot or voice assistant you ask questions; it is a service you reach with an app, not an app for opening web pages",
+			"duringPlay": true
+		},
+		{
+			"id": "tech-companies",
+			"forms": [
+				"microsoft",
+				"apple",
+				"amazon",
+				"meta"
+			],
+			"reason": "A company that makes many products; the answer wanted is the browsing app itself, not its maker",
+			"duringPlay": true
+		},
+		{
+			"id": "email-programs",
+			"forms": [
+				"thunderbird",
+				"outlook",
+				"microsoft outlook",
+				"apple mail",
+				"mail",
+				"email",
+				"e-mail",
+				"windows mail"
+			],
+			"reason": "A program for reading and sending email; some browser makers also make one, but it handles mail, not web pages",
+			"duringPlay": true
+		},
+		{
+			"id": "private-mode",
+			"forms": [
+				"incognito",
+				"incognito mode",
+				"private browsing",
+				"private mode",
+				"inprivate",
+				"private window",
+				"private browser"
+			],
+			"reason": "A mode that makes a browser forget your history when you close it; it is a feature inside a browser, not a browser itself",
+			"duringPlay": true
+		},
+		{
+			"id": "game-consoles",
+			"forms": [
+				"playstation",
+				"ps5",
+				"xbox",
+				"xbox one",
+				"xbox 360",
+				"wii",
+				"wii u",
+				"nintendo switch",
+				"switch",
+				"ps3",
+				"ps4",
+				"psp",
+				"playstation 3",
+				"playstation 4",
+				"playstation portable",
+				"ps vita",
+				"3ds",
+				"nintendo 3ds",
+				"ds",
+				"nintendo ds",
+				"dsi",
+				"nintendo dsi",
+				"nintendo wii",
+				"xbox series x",
+				"xbox series s",
+				"nintendo switch 2"
+			],
+			"reason": "A game console; some have a web page viewer built in, but the console is a device, not the app",
+			"duringPlay": true
+		},
+		{
+			"id": "console-unnamed-browsers",
+			"forms": [
+				"xbox browser",
+				"xbox one browser",
+				"xbox series x browser",
+				"xbox series s browser",
+				"switch browser",
+				"nintendo switch browser"
+			],
+			"reason": "Newer Xbox consoles browse with Edge, and the Switch has no browser app; neither has a browser named after the console",
+			"duringPlay": true
+		},
+		{
+			"id": "hidden-web",
+			"forms": [
+				"dark web",
+				"deep web"
+			],
+			"reason": "Parts of the web that search engines do not list, some reached only with special software; they are places on the web, not apps",
+			"duringPlay": true
+		},
+		{
+			"id": "casting-devices",
+			"forms": [
+				"chromecast",
+				"google home",
+				"smart tv",
+				"tv",
+				"tv browser"
+			],
+			"reason": "Hardware for the living room, such as a streaming stick, smart speaker or TV set; it is a device, not an app for opening web pages",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"hotjava",
+		"internet-channel"
+	],
+	"picks": [
+		"duckduckgo",
+		"tor-browser"
+	],
+	"overrides": [
+		{
+			"id": "edge",
+			"level": 1,
+			"reason": "Edge reads as rare only because its article sits on a Wikidata item with 1 language edition; the panel rated it 0.97, views are 0.95, and the simulated players typed it 22 times, fourth most"
+		},
+		{
+			"id": "android-browser",
+			"level": 3,
+			"reason": "The panel puts Android Browser level with Mosaic and Yandex Browser (0.85), but it has no article of its own, so its views and editions read as the floor"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

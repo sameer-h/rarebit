@@ -1,0 +1,1535 @@
+{
+	"id": "np-complete-problems",
+	"title": "NP-complete problems",
+	"rule": "curated",
+	"scope": "Problems that English Wikipedia's list of NP-complete problems or Karp's 21 NP-complete problems names and that have an article of their own, in the decision form that is NP-complete (the travelling salesman problem, for one), but not problems known to be in P, problems not known to be in NP, or problems with no article.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "sat",
+			"label": "Boolean satisfiability problem",
+			"wikidata": "Q875276",
+			"aliases": [
+				"SAT",
+				"Satisfiability",
+				"B-SAT",
+				"3SAT",
+				"3-satisfiability",
+				"Propositional satisfiability problem",
+				"Boolean SAT",
+				"CNF-SAT"
+			],
+			"explain": {
+				"hard": "Asks whether some true/false setting of the variables makes a formula true; the Cook–Levin theorem proved it NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Boolean_satisfiability_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Boolean satisfiability problem",
+				"so": "sat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tsp",
+			"label": "Travelling salesman problem",
+			"wikidata": "Q322212",
+			"aliases": [
+				"Metric TSP",
+				"Decision TSP",
+				"TSP",
+				"Traveling salesman problem",
+				"Travelling salesperson problem",
+				"Traveling salesperson problem",
+				"Salesman problem"
+			],
+			"explain": {
+				"hard": "Finds the shortest round trip through every city once; the yes/no form, is there a tour no longer than k, is the NP-complete one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Travelling_salesman_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Travelling salesman problem",
+				"so": "traveling-salesman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "graph-coloring",
+			"label": "Graph coloring",
+			"wikidata": "Q504843",
+			"aliases": [
+				"3-coloring",
+				"k-coloring",
+				"graph color",
+				"3-colouring",
+				"Graph colouring",
+				"Chromatic number",
+				"Vertex coloring",
+				"Vertex colouring",
+				"K-colorability",
+				"3-colorability"
+			],
+			"explain": {
+				"hard": "Asks whether a graph's vertices can take k colours with no two neighbours alike: easy for two colours, NP-complete from three up"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graph_coloring",
+			"facts": {},
+			"lookup": {
+				"wiki": "Graph coloring",
+				"so": "graph-coloring"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "subset-sum",
+			"label": "Subset sum problem",
+			"wikidata": "Q1154420",
+			"aliases": [
+				"Subset sum",
+				"SSP"
+			],
+			"explain": {
+				"hard": "Asks whether some of the given integers add up exactly to a target; NP-complete, yet dynamic programming copes when the numbers are small"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subset_sum_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Subset sum problem",
+				"so": "subset-sum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "knapsack",
+			"label": "Knapsack problem",
+			"wikidata": "Q864457",
+			"aliases": [
+				"Unbounded knapsack",
+				"Knapsack",
+				"0-1 knapsack",
+				"Rucksack problem",
+				"Knapsack 0/1",
+				"Backpack problem"
+			],
+			"explain": {
+				"hard": "Picks items to maximise total value under a weight limit; its yes/no form is NP-complete, but dynamic programming handles modest weights"
+			},
+			"link": "https://en.wikipedia.org/wiki/Knapsack_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Knapsack problem",
+				"so": "knapsack-problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "partition-problem",
+			"label": "Partition problem",
+			"wikidata": "Q1065968",
+			"aliases": [
+				"Number partitioning",
+				"Equal sum partition",
+				"Partition"
+			],
+			"explain": {
+				"hard": "Asks whether a set of positive integers splits into two halves with equal sums; NP-complete yet nicknamed the easiest hard problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Partition_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Partition problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "three-partition",
+			"label": "3-partition problem",
+			"wikidata": "Q4634256",
+			"aliases": [
+				"3-partition",
+				"Three partition"
+			],
+			"explain": {
+				"hard": "Asks whether a multiset divides into triplets that all share one sum; strongly NP-complete, so small numbers do not rescue it"
+			},
+			"link": "https://en.wikipedia.org/wiki/3-partition_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "3-partition problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clique",
+			"label": "Clique problem",
+			"wikidata": "Q1196873",
+			"aliases": [
+				"Clique",
+				"Maximum clique",
+				"K-clique",
+				"Max clique"
+			],
+			"explain": {
+				"hard": "Looks for vertices that are all joined to one another; whether k of them exist was among Karp's 1972 list of hard problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clique_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Clique problem",
+				"so": "clique"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "vertex-cover",
+			"label": "Vertex cover",
+			"wikidata": "Q11515519",
+			"aliases": [
+				"Vertex cover problem",
+				"Minimum vertex cover",
+				"Node cover"
+			],
+			"explain": {
+				"hard": "Picks a smallest set of vertices that touches every edge; NP-complete, though several simple methods land within a factor of two of the best"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vertex_cover",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vertex cover"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "independent-set",
+			"label": "Independent set",
+			"wikidata": "Q1060343",
+			"aliases": [
+				"Independent set problem",
+				"Maximum independent set",
+				"Stable set"
+			],
+			"explain": {
+				"hard": "Finds vertices with no edge between any two of them, the mirror image of a clique; NP-complete on general graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Independent_set_(graph_theory)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Independent set (graph theory)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hamiltonian-path",
+			"label": "Hamiltonian path problem",
+			"wikidata": "Q987652",
+			"aliases": [
+				"Hamilton cycle",
+				"Hamiltonian path",
+				"Hamiltonian cycle",
+				"Hamiltonian cycle problem",
+				"Hamilton path"
+			],
+			"explain": {
+				"hard": "Asks for a route through a graph that visits each vertex exactly once; NP-complete for directed and undirected graphs alike"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hamiltonian_path_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hamiltonian path problem",
+				"so": "hamiltonian-path"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "longest-path",
+			"label": "Longest path problem",
+			"wikidata": "Q2916352",
+			"aliases": [
+				"Longest path"
+			],
+			"explain": {
+				"hard": "Seeks the longest route that never revisits a vertex; shortest paths are easy but this one is NP-hard, and its yes/no form NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Longest_path_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Longest path problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dominating-set",
+			"label": "Dominating set",
+			"wikidata": "Q2915204",
+			"aliases": [
+				"Dominating set problem",
+				"Domination number",
+				"Minimum dominating set"
+			],
+			"explain": {
+				"hard": "Chooses vertices so that every vertex is picked or next to a picked one; Karp's 1972 set cover result made it NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dominating_set",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dominating set"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "feedback-vertex-set",
+			"label": "Feedback vertex set",
+			"wikidata": "Q1400918",
+			"aliases": [
+				"Feedback vertex set problem",
+				"FVS"
+			],
+			"explain": {
+				"hard": "Removes vertices until no cycle is left; among the first problems shown NP-complete, used in databases and chip design"
+			},
+			"link": "https://en.wikipedia.org/wiki/Feedback_vertex_set",
+			"facts": {},
+			"lookup": {
+				"wiki": "Feedback vertex set"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "feedback-arc-set",
+			"label": "Feedback arc set",
+			"wikidata": "Q1400910",
+			"aliases": [
+				"Feedback arc set problem",
+				"Feedback edge set"
+			],
+			"explain": {
+				"hard": "Deletes edges of a directed graph until no cycle remains, leaving an acyclic graph; one of Karp's NP-complete problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Feedback_arc_set",
+			"facts": {},
+			"lookup": {
+				"wiki": "Feedback arc set"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "set-cover",
+			"label": "Set cover problem",
+			"wikidata": "Q1192100",
+			"aliases": [
+				"Hitting set",
+				"Set cover",
+				"Minimum set cover"
+			],
+			"explain": {
+				"hard": "Chooses the fewest subsets whose union still covers every element; the yes/no form is on Karp's list of 21 NP-complete problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Set_cover_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Set cover problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "set-packing",
+			"label": "Set packing",
+			"wikidata": "Q475603",
+			"aliases": [
+				"Set packing problem"
+			],
+			"explain": {
+				"hard": "Asks whether k of the listed subsets can be chosen with none overlapping another; Karp counted it among his original 21"
+			},
+			"link": "https://en.wikipedia.org/wiki/Set_packing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Set packing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exact-cover",
+			"label": "Exact cover",
+			"wikidata": "Q388260",
+			"aliases": [
+				"Exact cover problem",
+				"X3C"
+			],
+			"explain": {
+				"hard": "Picks subsets so each element lies in exactly one; NP-complete, and Sudoku and pentomino tilings reduce to it, solved by Dancing Links"
+			},
+			"link": "https://en.wikipedia.org/wiki/Exact_cover",
+			"facts": {},
+			"lookup": {
+				"wiki": "Exact cover"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "set-splitting",
+			"label": "Set splitting problem",
+			"wikidata": "Q7456300",
+			"aliases": [
+				"Set splitting",
+				"Hypergraph 2-colorability",
+				"Hypergraph 2-colourability"
+			],
+			"explain": {
+				"hard": "Asks for a two-way split of a set so that no listed subset lands wholly on one side; the same as two-colouring a hypergraph"
+			},
+			"link": "https://en.wikipedia.org/wiki/Set_splitting_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Set splitting problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "three-dimensional-matching",
+			"label": "3-dimensional matching",
+			"wikidata": "Q10866593",
+			"aliases": [
+				"3D matching",
+				"Three-dimensional matching",
+				"3DM"
+			],
+			"explain": {
+				"hard": "Matching pairs is easy, but matching triples across three sets is NP-complete: bipartite matching made hard by one more dimension"
+			},
+			"link": "https://en.wikipedia.org/wiki/3-dimensional_matching",
+			"facts": {},
+			"lookup": {
+				"wiki": "3-dimensional matching"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bin-packing",
+			"label": "Bin packing problem",
+			"wikidata": "Q814581",
+			"aliases": [
+				"Bin packing"
+			],
+			"explain": {
+				"hard": "Fits items of different sizes into the fewest equal bins, as when loading trucks or splitting a network prefix into subnets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bin_packing_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bin packing problem",
+				"so": "bin-packing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "steiner-tree",
+			"label": "Steiner tree problem",
+			"wikidata": "Q1764144",
+			"aliases": [
+				"Steiner tree",
+				"Minimum Steiner tree"
+			],
+			"explain": {
+				"hard": "Links a chosen set of points with the cheapest network, allowing extra junction points; NP-complete when posed on graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steiner_tree_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Steiner tree problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "max-cut",
+			"label": "Maximum cut",
+			"wikidata": "Q942557",
+			"aliases": [
+				"Max-cut",
+				"Maximum cut problem"
+			],
+			"explain": {
+				"hard": "Splits a graph's vertices into two groups so as many edges as possible cross between them; its decision form is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maximum_cut",
+			"facts": {},
+			"lookup": {
+				"wiki": "Maximum cut"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "subgraph-isomorphism",
+			"label": "Subgraph isomorphism problem",
+			"wikidata": "Q2528185",
+			"aliases": [
+				"Subgraph isomorphism",
+				"Subgraph matching"
+			],
+			"explain": {
+				"hard": "Asks whether one graph appears inside another; it contains the clique and Hamiltonian-cycle problems, so it is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subgraph_isomorphism_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Subgraph isomorphism problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "induced-subgraph-isomorphism",
+			"label": "Induced subgraph isomorphism problem",
+			"wikidata": "Q6027240",
+			"aliases": [
+				"Induced subgraph isomorphism"
+			],
+			"explain": {
+				"hard": "Looks for a pattern graph among a larger graph's vertices where edges and non-edges must both match too; NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Induced_subgraph_isomorphism_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Induced subgraph isomorphism problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "integer-programming",
+			"label": "Integer programming",
+			"wikidata": "Q6042592",
+			"aliases": [
+				"Integer linear programming",
+				"ILP",
+				"Zero-one linear programming",
+				"0-1 integer programming",
+				"Integer program"
+			],
+			"explain": {
+				"hard": "Linear programming with whole-number variables; plain LP is solvable in polynomial time, but forcing integers makes it NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Integer_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Integer programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quadratic-assignment",
+			"label": "Quadratic assignment problem",
+			"wikidata": "Q7268356",
+			"aliases": [
+				"QAP"
+			],
+			"explain": {
+				"hard": "Places facilities at sites to minimise flow times distance; first posed by Koopmans and Beckmann in the facility-location setting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quadratic_assignment_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Quadratic assignment problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clique-cover",
+			"label": "Clique cover",
+			"wikidata": "Q1096734",
+			"aliases": [
+				"Clique cover problem",
+				"Partition into cliques"
+			],
+			"explain": {
+				"hard": "Covers a graph with fewest possible cliques; the same task as colouring the complement graph, and on Karp's list"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clique_cover",
+			"facts": {},
+			"lookup": {
+				"wiki": "Clique cover"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graph-partition",
+			"label": "Graph partition",
+			"wikidata": "Q491370",
+			"aliases": [
+				"Graph partitioning",
+				"Graph partition problem"
+			],
+			"explain": {
+				"hard": "Splits nodes into groups with few edges between them, which helps in chip design and scheduling work across processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graph_partition",
+			"facts": {},
+			"lookup": {
+				"wiki": "Graph partition"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "treewidth",
+			"label": "Treewidth",
+			"wikidata": "Q5067368",
+			"aliases": [
+				"Treewidth problem"
+			],
+			"explain": {
+				"hard": "Measures how tree-like a graph is; deciding whether it is at most k is NP-complete, yet easy for each fixed k"
+			},
+			"link": "https://en.wikipedia.org/wiki/Treewidth",
+			"facts": {},
+			"lookup": {
+				"wiki": "Treewidth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pathwidth",
+			"label": "Pathwidth",
+			"wikidata": "Q7144893",
+			"aliases": [
+				"Interval thickness",
+				"Vertex separation number"
+			],
+			"explain": {
+				"hard": "Measures how much a graph must be thickened into a path of vertex groups; deciding whether it is at most k is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pathwidth",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pathwidth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metric-dimension",
+			"label": "Metric dimension",
+			"wikidata": "Q17152964",
+			"aliases": [
+				"Metric dimension of a graph"
+			],
+			"explain": {
+				"hard": "Seeks the fewest landmark vertices whose distances identify every other vertex; the decision version is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Metric_dimension_(graph_theory)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Metric dimension (graph theory)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bipartite-dimension",
+			"label": "Bipartite dimension",
+			"wikidata": "Q4915408",
+			"aliases": [
+				"Biclique cover number",
+				"Biclique cover",
+				"Biclique cover problem"
+			],
+			"explain": {
+				"hard": "Counts the fewest complete bipartite pieces needed to cover every edge; also called the biclique cover number"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bipartite_dimension",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bipartite dimension"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "domatic-number",
+			"label": "Domatic number",
+			"wikidata": "Q3343067",
+			"aliases": [
+				"Domatic partition"
+			],
+			"explain": {
+				"hard": "Splits a graph's vertices into as many disjoint dominating sets as possible, so each set alone watches over every vertex"
+			},
+			"link": "https://en.wikipedia.org/wiki/Domatic_number",
+			"facts": {},
+			"lookup": {
+				"wiki": "Domatic number"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graph-homomorphism",
+			"label": "Graph homomorphism",
+			"wikidata": "Q3385162",
+			"aliases": [
+				"Graph homomorphism problem",
+				"Graph homomorphisms"
+			],
+			"explain": {
+				"hard": "Asks for a vertex map between two graphs that keeps neighbours as neighbours; deciding if one exists is NP-complete in general"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graph_homomorphism",
+			"facts": {},
+			"lookup": {
+				"wiki": "Graph homomorphism"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "job-shop",
+			"label": "Job-shop scheduling",
+			"wikidata": "Q6206757",
+			"aliases": [
+				"Job-shop problem",
+				"JSP",
+				"JSSP"
+			],
+			"explain": {
+				"hard": "Schedules each job's ordered operations across machines so that the whole batch finishes as early as possible"
+			},
+			"link": "https://en.wikipedia.org/wiki/Job-shop_scheduling",
+			"facts": {},
+			"lookup": {
+				"wiki": "Job-shop scheduling"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "open-shop",
+			"label": "Open-shop scheduling",
+			"wikidata": "Q7095711",
+			"aliases": [
+				"Open-shop problem",
+				"OSSP"
+			],
+			"explain": {
+				"hard": "A scheduling variant in which each job's operations may run on the machines in any order, chosen to minimise the finish time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Open-shop_scheduling",
+			"facts": {},
+			"lookup": {
+				"wiki": "Open-shop scheduling"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "closest-string",
+			"label": "Closest string",
+			"wikidata": "Q5135421",
+			"aliases": [
+				"Closest string problem"
+			],
+			"explain": {
+				"hard": "Seeks one string within the smallest Hamming distance of every string in a set; NP-hard, with an NP-complete yes/no form"
+			},
+			"link": "https://en.wikipedia.org/wiki/Closest_string",
+			"facts": {},
+			"lookup": {
+				"wiki": "Closest string"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shortest-common-supersequence",
+			"label": "Shortest common supersequence",
+			"wikidata": "Q11789272",
+			"aliases": [
+				"Shortest common supersequence problem",
+				"SCS"
+			],
+			"explain": {
+				"hard": "Seeks the shortest string that has each input string as a subsequence; easy for two strings, NP-complete over many"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shortest_common_supersequence",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shortest common supersequence"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minimum-k-cut",
+			"label": "Minimum k-cut",
+			"wikidata": "Q6865465",
+			"aliases": [
+				"Min k-cut",
+				"K-cut"
+			],
+			"explain": {
+				"hard": "Removes the cheapest set of edges that leaves a graph in at least k components; it matters in chip layout and data mining"
+			},
+			"link": "https://en.wikipedia.org/wiki/Minimum_k-cut",
+			"facts": {},
+			"lookup": {
+				"wiki": "Minimum k-cut"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "generalized-assignment",
+			"label": "Generalized assignment problem",
+			"wikidata": "Q5532462",
+			"aliases": [
+				"Generalised assignment problem",
+				"GAP"
+			],
+			"explain": {
+				"hard": "Assigns tasks to agents when each task's size varies by agent, extending the classic assignment problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Generalized_assignment_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Generalized assignment problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "modularity-maximization",
+			"label": "Modularity",
+			"wikidata": "Q2006678",
+			"aliases": [
+				"Modularity maximization",
+				"Modularity maximisation"
+			],
+			"explain": {
+				"hard": "Scores how strongly a network divides into dense modules; finding the division with maximum modularity is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Modularity_(networks)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Modularity (networks)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bottleneck-tsp",
+			"label": "Bottleneck traveling salesman problem",
+			"wikidata": "Q4949085",
+			"aliases": [
+				"Bottleneck TSP",
+				"Bottleneck travelling salesman problem"
+			],
+			"explain": {
+				"hard": "Finds the Hamiltonian cycle whose heaviest edge is as light as possible, a minimax twist on the salesman problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bottleneck_traveling_salesman_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bottleneck traveling salesman problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "string-graph",
+			"label": "String graph",
+			"wikidata": "Q7623978",
+			"aliases": [
+				"String graph recognition",
+				"Recognizing string graphs"
+			],
+			"explain": {
+				"hard": "A graph whose vertices are curves in the plane and whose edges are crossings; recognising such graphs is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/String_graph",
+			"facts": {},
+			"lookup": {
+				"wiki": "String graph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "one-planar",
+			"label": "1-planar graph",
+			"wikidata": "Q4545823",
+			"aliases": [
+				"1-planarity",
+				"One-planar graph",
+				"1-planarity testing"
+			],
+			"explain": {
+				"hard": "A graph drawable with each edge crossed at most once; testing whether a graph is 1-planar is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/1-planar_graph",
+			"facts": {},
+			"lookup": {
+				"wiki": "1-planar graph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sudoku",
+			"label": "Sudoku",
+			"wikidata": "Q44914",
+			"aliases": [
+				"Generalized Sudoku",
+				"Generalised Sudoku"
+			],
+			"explain": {
+				"hard": "Filling a 9×9 grid so each row, column and box holds 1 to 9 is easy to check; solving the generalised n²×n² grid is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sudoku",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sudoku",
+				"so": "sudoku"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "minesweeper",
+			"label": "Minesweeper",
+			"wikidata": "Q126194",
+			"aliases": [
+				"Minesweeper consistency problem"
+			],
+			"explain": {
+				"hard": "Whether a partly revealed board can match its number clues is NP-complete, shown in 2000 by turning Boolean circuits into boards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Minesweeper_(video_game)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Minesweeper (video game)",
+				"so": "minesweeper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "nonogram",
+			"label": "Nonogram",
+			"wikidata": "Q835894",
+			"aliases": [
+				"Picross",
+				"Hanjie",
+				"Griddlers",
+				"Paint by numbers",
+				"Pic-a-Pix"
+			],
+			"explain": {
+				"hard": "Numbers at a grid's edges say how many filled cells run together in each row and column; solving the general puzzle is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nonogram",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nonogram"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kakuro",
+			"label": "Kakuro",
+			"wikidata": "Q212785",
+			"aliases": [
+				"Cross sums",
+				"Kakkuro",
+				"Kakoro"
+			],
+			"explain": {
+				"hard": "A crossword of sums: runs of distinct digits must add to the clue; the general puzzle is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kakuro",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kakuro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tetris",
+			"label": "Tetris",
+			"wikidata": "Q71910",
+			"aliases": [
+				"Tetris problems"
+			],
+			"explain": {
+				"hard": "Even with the whole sequence of falling pieces known, playing Tetris optimally is NP-complete, shown by MIT students in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tetris",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tetris"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hashiwokakero",
+			"label": "Hashiwokakero",
+			"wikidata": "Q673276",
+			"aliases": [
+				"Hashi",
+				"Bridges",
+				"Chopsticks",
+				"Ai-Ki-Ai"
+			],
+			"explain": {
+				"hard": "Joins numbered islands with bridges so each island gets its stated count and everything connects; Nikoli's puzzle is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hashiwokakero",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hashiwokakero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "light-up",
+			"label": "Light Up",
+			"wikidata": "Q815412",
+			"aliases": [
+				"Akari"
+			],
+			"explain": {
+				"hard": "Place bulbs on a grid until every square is lit while no bulb sees another; also sold as Akari and NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Light_Up_(puzzle)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Light Up (puzzle)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "masyu",
+			"label": "Masyu",
+			"wikidata": "Q477458",
+			"aliases": [],
+			"explain": {
+				"hard": "Draws one loop through black and white pearls; the name began as a misreading of the kanji for pearl by Nikoli's president"
+			},
+			"link": "https://en.wikipedia.org/wiki/Masyu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Masyu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slitherlink",
+			"label": "Slitherlink",
+			"wikidata": "Q2120242",
+			"aliases": [],
+			"explain": {
+				"hard": "Draws a single closed loop along grid lines so each numbered cell has exactly that many loop edges around it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slitherlink",
+			"facts": {},
+			"lookup": {
+				"wiki": "Slitherlink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heyawake",
+			"label": "Heyawake",
+			"wikidata": "Q477506",
+			"aliases": [
+				"Heyawake puzzle"
+			],
+			"explain": {
+				"hard": "Shaded cells inside numbered rooms may never touch and the white cells must stay connected; it first appeared in Nikoli's issue 39"
+			},
+			"link": "https://en.wikipedia.org/wiki/Heyawake",
+			"facts": {},
+			"lookup": {
+				"wiki": "Heyawake"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fillomino",
+			"label": "Fillomino",
+			"wikidata": "Q1414219",
+			"aliases": [
+				"Allied Occupation"
+			],
+			"explain": {
+				"hard": "Fills a grid with regions so each region of size n contains the number n; also published as Allied Occupation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fillomino",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fillomino"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "numberlink",
+			"label": "Numberlink",
+			"wikidata": "Q716430",
+			"aliases": [],
+			"explain": {
+				"hard": "Joins each pair of matching numbers in a grid with a path so that no two paths cross and the paths fill the grid"
+			},
+			"link": "https://en.wikipedia.org/wiki/Numberlink",
+			"facts": {},
+			"lookup": {
+				"wiki": "Numberlink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peg-solitaire",
+			"label": "Peg solitaire",
+			"wikidata": "Q1411087",
+			"aliases": [
+				"Solo noble",
+				"Solo goli",
+				"Marble solitaire"
+			],
+			"explain": {
+				"hard": "Pegs jump over neighbours and remove them until one remains; the August 1697 issue of Mercure galant described the board and its rules"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peg_solitaire",
+			"facts": {},
+			"lookup": {
+				"wiki": "Peg solitaire"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samegame",
+			"label": "SameGame",
+			"wikidata": "Q224905",
+			"aliases": [
+				"Chain Shot"
+			],
+			"explain": {
+				"hard": "Clearing groups of same-coloured tiles to empty a board is NP-complete; Kuniaki Moribe released the original as Chain Shot in 1985"
+			},
+			"link": "https://en.wikipedia.org/wiki/SameGame",
+			"facts": {},
+			"lookup": {
+				"wiki": "SameGame"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freecell",
+			"label": "FreeCell",
+			"wikidata": "Q1050614",
+			"aliases": [],
+			"explain": {
+				"hard": "Few deals of this card game are unsolvable, yet deciding whether a generalised deal can be won is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/FreeCell",
+			"facts": {},
+			"lookup": {
+				"wiki": "FreeCell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mahjong-solitaire",
+			"label": "Mahjong solitaire",
+			"wikidata": "Q953673",
+			"aliases": [],
+			"explain": {
+				"hard": "Matching free pairs of tiles from a stacked layout; the version where you can see tiles beneath others is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mahjong_solitaire",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mahjong solitaire"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "battleship",
+			"label": "Battleship",
+			"wikidata": "Q953491",
+			"aliases": [],
+			"explain": {
+				"hard": "Checking whether a Battleship fleet layout can satisfy given row and column counts is an NP-complete puzzle, not the game itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Battleship_(game)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Battleship (game)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edge-matching",
+			"label": "Edge-matching puzzle",
+			"wikidata": "Q1720892",
+			"aliases": [],
+			"explain": {
+				"hard": "Tiles with coloured or patterned edges must be laid so touching edges match; deciding whether any arrangement works is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edge-matching_puzzle",
+			"facts": {},
+			"lookup": {
+				"wiki": "Edge-matching puzzle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "instant-insanity",
+			"label": "Instant Insanity",
+			"wikidata": "Q19862728",
+			"aliases": [
+				"Devil's Dice",
+				"Instant Insanity puzzle"
+			],
+			"explain": {
+				"hard": "Four cubes with coloured faces must stack so each colour shows on every side; Parker Brothers sold it in 1967"
+			},
+			"link": "https://en.wikipedia.org/wiki/Instant_Insanity",
+			"facts": {},
+			"lookup": {
+				"wiki": "Instant Insanity"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "verbal-arithmetic",
+			"label": "Verbal arithmetic",
+			"wikidata": "Q1332573",
+			"aliases": [
+				"Alphametics",
+				"Cryptarithm",
+				"Cryptarithmetic",
+				"Word addition"
+			],
+			"explain": {
+				"hard": "Swapping each letter for a digit so a written sum holds, as in SEND+MORE=MONEY; the general puzzle is NP-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Verbal_arithmetic",
+			"facts": {},
+			"lookup": {
+				"wiki": "Verbal arithmetic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lemmings",
+			"label": "Lemmings",
+			"wikidata": "Q864177",
+			"aliases": [],
+			"explain": {
+				"hard": "Graham Cormode showed in 2004 that deciding whether a level can be cleared is NP-hard; DMA Design released the game in 1991"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lemmings_(video_game)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lemmings (video game)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kuromasu",
+			"label": "Kuromasu",
+			"wikidata": "Q570944",
+			"aliases": [
+				"Kurodoko",
+				"Where are the black cells"
+			],
+			"explain": {
+				"hard": "Shades cells black so each number counts the white cells visible from it along its row and column; also called Kurodoko"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kuromasu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kuromasu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shakashaka",
+			"label": "Shakashaka",
+			"wikidata": "Q18378235",
+			"aliases": [],
+			"explain": {
+				"hard": "Fills white cells with half-square triangles so each number sees that many touching it and every white area is a rectangle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shakashaka",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shakashaka"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "max-sat",
+			"label": "Maximum satisfiability problem",
+			"wikidata": "Q17080584",
+			"aliases": [
+				"MAX-SAT",
+				"Max-2-SAT",
+				"Maximum 2-satisfiability"
+			],
+			"explain": {
+				"hard": "Seeks the most clauses of a formula that one assignment can satisfy; APX-complete, so no polynomial approximation scheme unless P = NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maximum_satisfiability_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Maximum satisfiability problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nae3sat",
+			"label": "Not-all-equal 3-satisfiability",
+			"wikidata": "Q48998957",
+			"aliases": [
+				"NAE3SAT",
+				"NAE SAT"
+			],
+			"explain": {
+				"hard": "A SAT variant where each clause needs at least one true and one false literal; NP-complete and a favourite starting point for proofs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Not-all-equal_3-satisfiability",
+			"facts": {},
+			"lookup": {
+				"wiki": "Not-all-equal 3-satisfiability"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rubiks-cube",
+			"label": "Rubik's Cube",
+			"wikidata": "Q47043",
+			"aliases": [
+				"Rubik cube"
+			],
+			"explain": {
+				"hard": "Finding an optimal solution of the generalised N×N×N cube is NP-complete; Ernő Rubik invented the 3×3×3 puzzle in 1974"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rubik's_Cube",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rubik's Cube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

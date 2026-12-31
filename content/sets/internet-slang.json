@@ -1,0 +1,1085 @@
+{
+	"id": "internet-slang",
+	"title": "Internet slang abbreviations",
+	"rule": "curated",
+	"scope": "A shortened form of a word or phrase used in chats, texts and forums that English Wikipedia's article on SMS language lists in its abbreviations or examples, or that English Wikipedia's articles on internet slang name or give a page to (LOL, TL;DR, NSFW); emoticons, emoji, leetspeak and slang words typed in full do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "lol",
+			"label": "LOL",
+			"wikidata": "Q2134",
+			"aliases": [
+				"laugh out loud",
+				"laughing out loud",
+				"lool",
+				"loll"
+			],
+			"explain": {
+				"standard": "Laughing out loud; the Oxford English Dictionary's earliest find, from the 1960s, meant something else: 'little old lady'"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOL",
+			"facts": {},
+			"lookup": {
+				"wiki": "LOL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lmao",
+			"label": "LMAO",
+			"wikidata": null,
+			"aliases": [
+				"lmaoo"
+			],
+			"explain": {
+				"standard": "The stronger cousin of LOL, adding a bodily exaggeration to the laugh; often chained with ROFL as ROFLMAO"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOL#Related",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "rofl",
+			"label": "ROFL",
+			"wikidata": null,
+			"aliases": [
+				"ROTFL",
+				"ROFLMAO",
+				"rolling on the floor laughing"
+			],
+			"explain": {
+				"standard": "Rolling on the floor laughing; a study of online courses picked it out as one students could not decode unaided"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOL#Related",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "brb",
+			"label": "BRB",
+			"wikidata": null,
+			"aliases": [
+				"be right back",
+				"brbb"
+			],
+			"explain": {
+				"standard": "Be right back, a promise to return to the chat soon; the same words title an episode of the series Black Mirror"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "btw",
+			"label": "BTW",
+			"wikidata": null,
+			"aliases": [
+				"by the way",
+				"btww"
+			],
+			"explain": {
+				"standard": "By the way; the joke programming language LOLCODE borrowed it as the word that starts a comment"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "omg",
+			"label": "OMG",
+			"wikidata": null,
+			"aliases": [
+				"oh my god",
+				"oh my gosh",
+				"omgg"
+			],
+			"explain": {
+				"standard": "Oh my God in three letters; an admiral wrote it in a 1917 letter to Winston Churchill"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#History",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "idk",
+			"label": "IDK",
+			"wikidata": null,
+			"aliases": [
+				"i dont know"
+			],
+			"explain": {
+				"standard": "I don't know, a quick shrug in three letters; IHNI ('I have no idea') is another form for much the same thing"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "imo",
+			"label": "IMO",
+			"wikidata": null,
+			"aliases": [
+				"in my opinion"
+			],
+			"explain": {
+				"standard": "In my opinion, the plain form; IMHO adds 'humble' and IMNSHO 'not so humble' to it"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "imho",
+			"label": "IMHO",
+			"wikidata": null,
+			"aliases": [
+				"in my humble opinion",
+				"in my honest opinion"
+			],
+			"explain": {
+				"standard": "In my humble opinion; the list also has IMNSHO, which swaps in 'not so humble' for the middle word"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "tldr",
+			"label": "TL;DR",
+			"wikidata": "Q16886840",
+			"aliases": [
+				"too long didnt read"
+			],
+			"explain": {
+				"standard": "Too long; didn't read: it introduces a summary or waves off a wall of text; the earliest example found is a 2002 Usenet post"
+			},
+			"link": "https://en.wikipedia.org/wiki/TL;DR",
+			"facts": {},
+			"lookup": {
+				"wiki": "TL;DR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "afk",
+			"label": "AFK",
+			"wikidata": null,
+			"aliases": [
+				"away from keyboard"
+			],
+			"explain": {
+				"standard": "Away from keyboard; said in the chat of multiplayer games by a player who is stepping away for a while"
+			},
+			"link": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms#A",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "fyi",
+			"label": "FYI",
+			"wikidata": "Q2757977",
+			"aliases": [
+				"for your information"
+			],
+			"explain": {
+				"standard": "For your information; telegraph senders used it as early as 1915 to save words, and a series of internet notes bore its name until 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/FYI",
+			"facts": {},
+			"lookup": {
+				"wiki": "FYI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asap",
+			"label": "ASAP",
+			"wikidata": null,
+			"aliases": [
+				"as soon as possible"
+			],
+			"explain": {
+				"standard": "As soon as possible, a request for a quick answer or action, squeezed into four initials"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "irl",
+			"label": "IRL",
+			"wikidata": null,
+			"aliases": [
+				"in real life"
+			],
+			"explain": {
+				"standard": "In real life, meaning off the internet; people say they met someone IRL when a chat friend becomes a face to face one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Real_life#As_distinct_from_the_internet",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ttyl",
+			"label": "TTYL",
+			"wikidata": null,
+			"aliases": [
+				"talk to you later"
+			],
+			"explain": {
+				"standard": "Talk to you later; a novel called ttyl, from 2004, was said to be the first written entirely as instant messages"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "smh",
+			"label": "SMH",
+			"wikidata": null,
+			"aliases": [
+				"shaking my head",
+				"smhh"
+			],
+			"explain": {
+				"standard": "Shaking my head, a typed facepalm; it even has an emoji of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Facepalm#Similar_gestures",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "yolo",
+			"label": "YOLO",
+			"wikidata": null,
+			"aliases": [
+				"you only live once",
+				"yoloo"
+			],
+			"explain": {
+				"standard": "You only live once; it took off in 2012 after Drake's song The Motto, though a ranch had been named with it before 1996"
+			},
+			"link": "https://en.wikipedia.org/wiki/YOLO_(aphorism)",
+			"facts": {},
+			"lookup": {
+				"wiki": "YOLO (aphorism)"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wtf",
+			"label": "WTF",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Initials for a blunt 'what the...?' of disbelief; the tamer WTH swaps the last word for 'hell'"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "stfu",
+			"label": "STFU",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Initials for a rude order to be quiet, a modern shorthand that hides a swear word behind letters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fuck#Modern_usage",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "rtfm",
+			"label": "RTFM",
+			"wikidata": "Q1060967",
+			"aliases": [
+				"read the manual",
+				"read the friendly manual",
+				"read the field manual"
+			],
+			"explain": {
+				"standard": "Read the manual, with a rude word in the middle; toned-down versions say 'field' or 'friendly' manual instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/RTFM",
+			"facts": {},
+			"lookup": {
+				"wiki": "RTFM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nsfw",
+			"label": "NSFW",
+			"wikidata": "Q2716583",
+			"aliases": [
+				"not safe for work",
+				"not suitable for work"
+			],
+			"explain": {
+				"standard": "Not safe for work: it tags links you would not want showing on your screen at the office or school; Reddit lets posters apply it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Not_safe_for_work",
+			"facts": {},
+			"lookup": {
+				"wiki": "Not safe for work"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nsfl",
+			"label": "NSFL",
+			"wikidata": null,
+			"aliases": [
+				"not safe for life"
+			],
+			"explain": {
+				"standard": "Not safe for life, a stronger warning than NSFW for content so disturbing it may scar, such as gore"
+			},
+			"link": "https://en.wikipedia.org/wiki/Not_safe_for_work",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "sfw",
+			"label": "SFW",
+			"wikidata": null,
+			"aliases": [
+				"safe for work"
+			],
+			"explain": {
+				"standard": "Safe for work; marks links that might look like NSFW ones from their titles but are not"
+			},
+			"link": "https://en.wikipedia.org/wiki/Not_safe_for_work",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "op",
+			"label": "OP",
+			"wikidata": null,
+			"aliases": [
+				"original post",
+				"original poster"
+			],
+			"explain": {
+				"standard": "Original post, or the person who wrote it: the opening message of a forum thread that every reply hangs from"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_forum#Thread",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "iirc",
+			"label": "IIRC",
+			"wikidata": null,
+			"aliases": [
+				"if i remember correctly",
+				"if i recall correctly"
+			],
+			"explain": {
+				"standard": "If I remember correctly, a hedge before a half-remembered fact"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "afaik",
+			"label": "AFAIK",
+			"wikidata": null,
+			"aliases": [
+				"as far as i know"
+			],
+			"explain": {
+				"standard": "As far as I know, a hedge that admits the writer may be missing something"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ftw",
+			"label": "FTW",
+			"wikidata": null,
+			"aliases": [
+				"for the win"
+			],
+			"explain": {
+				"standard": "For the win; a cheer for something you rate, and the long form is the title of a 2010 Cory Doctorow novel"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "gg",
+			"label": "GG",
+			"wikidata": null,
+			"aliases": [
+				"good game"
+			],
+			"explain": {
+				"standard": "Good game; said at the end of a match as a gesture of sportsmanship, and a mocking spin-off, GGEZ, exists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms#G",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "bff",
+			"label": "BFF",
+			"wikidata": "Q4896851",
+			"aliases": [
+				"best friends forever",
+				"best friend forever"
+			],
+			"explain": {
+				"standard": "Best friends forever, a label for one close mutual friendship between two people"
+			},
+			"link": "https://en.wikipedia.org/wiki/Best_friends_forever",
+			"facts": {},
+			"lookup": {
+				"wiki": "Best friends forever"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tmi",
+			"label": "TMI",
+			"wikidata": null,
+			"aliases": [
+				"too much information"
+			],
+			"explain": {
+				"standard": "Too much information, the cry when someone shares more than you wanted to hear"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "np",
+			"label": "NP",
+			"wikidata": null,
+			"aliases": [
+				"no problem"
+			],
+			"explain": {
+				"standard": "No problem, the easy reply to thanks; the same family as NVM and DW ('don't worry')"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "nvm",
+			"label": "NVM",
+			"wikidata": null,
+			"aliases": [
+				"never mind"
+			],
+			"explain": {
+				"standard": "Never mind, which can also be read as 'no worries mate'; a three-letter wave of the hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "jk",
+			"label": "JK",
+			"wikidata": null,
+			"aliases": [
+				"just kidding"
+			],
+			"explain": {
+				"standard": "Just kidding; in a list of acronyms the same two letters also stand for Jedi Knight and Jammu and Kashmir"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_acronyms:_J",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ikr",
+			"label": "IKR",
+			"wikidata": null,
+			"aliases": [
+				"i know right"
+			],
+			"explain": {
+				"standard": "I know, right?: agreement that adds weight to the other person's point"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ily",
+			"label": "ILY",
+			"wikidata": null,
+			"aliases": [
+				"ILU",
+				"i love you"
+			],
+			"explain": {
+				"standard": "I love you in three letters; ILU is the other common way to type it"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "omw",
+			"label": "OMW",
+			"wikidata": null,
+			"aliases": [
+				"on my way"
+			],
+			"explain": {
+				"standard": "On my way, sent once you are already heading to meet someone; OTW ('on the way') is its twin"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "wyd",
+			"label": "WYD",
+			"wikidata": null,
+			"aliases": [
+				"what are you doing"
+			],
+			"explain": {
+				"standard": "What are you doing, a text that opens a chat by asking what someone is up to right now"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ianal",
+			"label": "IANAL",
+			"wikidata": "Q16846734",
+			"aliases": [
+				"i am not a lawyer"
+			],
+			"explain": {
+				"standard": "I am not a lawyer, a warning put before an opinion on law; the habit was already common on Usenet in the late 1980s"
+			},
+			"link": "https://en.wikipedia.org/wiki/IANAL",
+			"facts": {},
+			"lookup": {
+				"wiki": "IANAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tinla",
+			"label": "TINLA",
+			"wikidata": null,
+			"aliases": [
+				"this is not legal advice"
+			],
+			"explain": {
+				"standard": "This is not legal advice, the partner of IANAL that comes before opinions about law"
+			},
+			"link": "https://en.wikipedia.org/wiki/IANAL",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "fomo",
+			"label": "FOMO",
+			"wikidata": "Q16753510",
+			"aliases": [
+				"fear of missing out"
+			],
+			"explain": {
+				"standard": "Fear of missing out; Patrick McGinnis coined it in a 2004 piece in Harvard Business School's magazine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fear_of_missing_out",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fear of missing out"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asl",
+			"label": "ASL",
+			"wikidata": "Q4691830",
+			"aliases": [
+				"age sex location"
+			],
+			"explain": {
+				"standard": "Age, sex, location: a 2001 survey of teenagers named it the most common question put to people entering chat rooms"
+			},
+			"link": "https://en.wikipedia.org/wiki/Age/sex/location",
+			"facts": {},
+			"lookup": {
+				"wiki": "Age/sex/location"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yoyow",
+			"label": "YOYOW",
+			"wikidata": "Q8045998",
+			"aliases": [
+				"you own your own words"
+			],
+			"explain": {
+				"standard": "You own your own words, the phrase Stewart Brand coined when he launched the online community The WELL"
+			},
+			"link": "https://en.wikipedia.org/wiki/YOYOW",
+			"facts": {},
+			"lookup": {
+				"wiki": "YOYOW"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tba",
+			"label": "TBA",
+			"wikidata": "Q603908",
+			"aliases": [
+				"to be announced"
+			],
+			"explain": {
+				"standard": "To be announced, a placeholder for a detail not yet fixed; a reference work used it as early as 1955"
+			},
+			"link": "https://en.wikipedia.org/wiki/To_be_announced",
+			"facts": {},
+			"lookup": {
+				"wiki": "To be announced"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kiss",
+			"label": "KISS",
+			"wikidata": "Q131560",
+			"aliases": [
+				"keep it simple"
+			],
+			"explain": {
+				"standard": "Design advice to keep things simple, first noted by the US Navy in 1960 and linked to the engineer Kelly Johnson"
+			},
+			"link": "https://en.wikipedia.org/wiki/KISS_principle",
+			"facts": {},
+			"lookup": {
+				"wiki": "KISS principle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tbh",
+			"label": "TBH",
+			"wikidata": null,
+			"aliases": [
+				"to be honest"
+			],
+			"explain": {
+				"standard": "To be honest; tbh was also the name of an anonymous app for US high school students, launched in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_acronyms:_T",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "icymi",
+			"label": "ICYMI",
+			"wikidata": null,
+			"aliases": [
+				"in case you missed it"
+			],
+			"explain": {
+				"standard": "In case you missed it; the musician Eden used it as the title of his 2022 album ICYMI"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_acronyms:_I",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "fwiw",
+			"label": "FWIW",
+			"wikidata": null,
+			"aliases": [
+				"for what its worth"
+			],
+			"explain": {
+				"standard": "For what it's worth, a modest wrapper around a tip or an opinion"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_acronyms:_F",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "cul8r",
+			"label": "CUL8R",
+			"wikidata": null,
+			"aliases": [
+				"see you later"
+			],
+			"explain": {
+				"standard": "See you later, with the digit 8 standing in for the sound 'ate'; letters and a number mixed in one shorthand"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "lmgtfy",
+			"label": "LMGTFY",
+			"wikidata": null,
+			"aliases": [
+				"let me google that for you"
+			],
+			"explain": {
+				"standard": "Short for a mocking invitation to Google it yourself, sent to someone who asked before searching"
+			},
+			"link": "https://en.wikipedia.org/wiki/RTFM#Similar_initialisms",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "thx",
+			"label": "THX",
+			"wikidata": null,
+			"aliases": [
+				"thnx",
+				"thanks",
+				"ty",
+				"tks"
+			],
+			"explain": {
+				"standard": "Thanks, trimmed to three letters; THNX, TKS and TY are other short ways to type it"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "plz",
+			"label": "PLZ",
+			"wikidata": null,
+			"aliases": [
+				"pls",
+				"please"
+			],
+			"explain": {
+				"standard": "Please cut to three letters, with a z where the s would be; PLS is the other short spelling"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "l8r",
+			"label": "L8R",
+			"wikidata": null,
+			"aliases": [
+				"later"
+			],
+			"explain": {
+				"standard": "Later, usually as a sign-off, with the digit 8 for the sound 'ate'; a young adult novel is titled l8r, g8r"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "gr8",
+			"label": "GR8",
+			"wikidata": null,
+			"aliases": [
+				"great"
+			],
+			"explain": {
+				"standard": "Great with the sound 'ate' written as the digit 8; people often use numbers this way sarcastically"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ur",
+			"label": "UR",
+			"wikidata": null,
+			"aliases": [
+				"your"
+			],
+			"explain": {
+				"standard": "Your, typed in two letters; its partner U R stands for 'you are'"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "b4",
+			"label": "B4",
+			"wikidata": null,
+			"aliases": [
+				"before"
+			],
+			"explain": {
+				"standard": "Before, with a digit for the sound 'for'; like other number spellings it is often sarcastic"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ttfn",
+			"label": "TTFN",
+			"wikidata": "Q7671947",
+			"aliases": [
+				"ta ta for now"
+			],
+			"explain": {
+				"standard": "Ta-ta for now; radio listeners knew it from 1940, when Mrs Mopp ended every scene of a comedy with it"
+			},
+			"link": "https://en.wikipedia.org/wiki/TTFN",
+			"facts": {},
+			"lookup": {
+				"wiki": "TTFN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xoxo",
+			"label": "XOXO",
+			"wikidata": "Q11481625",
+			"aliases": [
+				"xo",
+				"hugs and kisses"
+			],
+			"explain": {
+				"standard": "Hugs and kisses; the Oxford English Dictionary's earliest x for a kiss is from an 1878 novel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hugs_and_kisses",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hugs and kisses"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "idc",
+			"label": "IDC",
+			"wikidata": null,
+			"aliases": [
+				"i don't care"
+			],
+			"explain": {
+				"standard": "I don't care, a shrug in three letters that sits one letter from IDK, 'I don't know'"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMS_language#Whole_word_or_phrase_abbreviation",
+			"facts": {},
+			"sources": [
+				"wikipedia-en"
+			],
+			"lookup": {}
+		},
+		{
+			"id": "ootd",
+			"label": "OOTD",
+			"wikidata": "Q16944926",
+			"aliases": [
+				"outfit of the day"
+			],
+			"explain": {
+				"standard": "Outfit of the day, a post showing what you wear; the hashtag had passed 80 million Instagram posts by 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Outfit_of_the_day",
+			"facts": {},
+			"lookup": {
+				"wiki": "Outfit of the day"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

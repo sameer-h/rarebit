@@ -1,0 +1,640 @@
+{
+	"set": "payment-services",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"paypal": {
+			"langs": 92,
+			"views": 803808,
+			"so": null,
+			"links": null
+		},
+		"apple-pay": {
+			"langs": 47,
+			"views": 122016,
+			"so": null,
+			"links": null
+		},
+		"apple-wallet": {
+			"langs": 28,
+			"views": 340560,
+			"so": null,
+			"links": null
+		},
+		"google-pay": {
+			"langs": 41,
+			"views": 207756,
+			"so": null,
+			"links": null
+		},
+		"google-wallet": {
+			"langs": 23,
+			"views": 48378,
+			"so": null,
+			"links": null
+		},
+		"samsung-pay": {
+			"langs": 28,
+			"views": 18138,
+			"so": null,
+			"links": null
+		},
+		"samsung-wallet": {
+			"langs": 5,
+			"views": 13362,
+			"so": null,
+			"links": null
+		},
+		"venmo": {
+			"langs": 15,
+			"views": 179046,
+			"so": null,
+			"links": null
+		},
+		"cash-app": {
+			"langs": 14,
+			"views": 277776,
+			"so": null,
+			"links": null
+		},
+		"zelle": {
+			"langs": 7,
+			"views": 176364,
+			"so": null,
+			"links": null
+		},
+		"stripe": {
+			"langs": 29,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"square-payments": {
+			"langs": 3,
+			"views": 79734,
+			"so": null,
+			"links": null
+		},
+		"amazon-pay": {
+			"langs": 13,
+			"views": 20766,
+			"so": null,
+			"links": null
+		},
+		"alipay": {
+			"langs": 36,
+			"views": 79956,
+			"so": null,
+			"links": null
+		},
+		"wechat-pay": {
+			"langs": 8,
+			"views": 22746,
+			"so": null,
+			"links": null
+		},
+		"shop-pay": {
+			"langs": 2,
+			"views": 28866,
+			"so": null,
+			"links": null
+		},
+		"klarna": {
+			"langs": 22,
+			"views": 330420,
+			"so": null,
+			"links": null
+		},
+		"afterpay": {
+			"langs": 6,
+			"views": 57426,
+			"so": null,
+			"links": null
+		},
+		"sezzle": {
+			"langs": 1,
+			"views": 34968,
+			"so": null,
+			"links": null
+		},
+		"affirm": {
+			"langs": 6,
+			"views": 65994,
+			"so": null,
+			"links": null
+		},
+		"adyen": {
+			"langs": 17,
+			"views": 77478,
+			"so": null,
+			"links": null
+		},
+		"braintree": {
+			"langs": 2,
+			"views": 102624,
+			"so": null,
+			"links": null
+		},
+		"authorize-net": {
+			"langs": 5,
+			"views": 7470,
+			"so": null,
+			"links": null
+		},
+		"skrill": {
+			"langs": 25,
+			"views": 29112,
+			"so": null,
+			"links": null
+		},
+		"neteller": {
+			"langs": 9,
+			"views": 10158,
+			"so": null,
+			"links": null
+		},
+		"paysafecard": {
+			"langs": 13,
+			"views": 25476,
+			"so": null,
+			"links": null
+		},
+		"payoneer": {
+			"langs": 15,
+			"views": 57558,
+			"so": null,
+			"links": null
+		},
+		"wise": {
+			"langs": 24,
+			"views": 261510,
+			"so": null,
+			"links": null
+		},
+		"worldremit": {
+			"langs": 7,
+			"views": 12726,
+			"so": null,
+			"links": null
+		},
+		"remitly": {
+			"langs": 3,
+			"views": 54870,
+			"so": null,
+			"links": null
+		},
+		"ofx": {
+			"langs": 2,
+			"views": 12630,
+			"so": null,
+			"links": null
+		},
+		"webmoney": {
+			"langs": 17,
+			"views": 9108,
+			"so": null,
+			"links": null
+		},
+		"qiwi": {
+			"langs": 12,
+			"views": 11118,
+			"so": null,
+			"links": null
+		},
+		"yoomoney": {
+			"langs": 15,
+			"views": 13836,
+			"so": null,
+			"links": null
+		},
+		"paytm": {
+			"langs": 24,
+			"views": 119988,
+			"so": null,
+			"links": null
+		},
+		"phonepe": {
+			"langs": 12,
+			"views": 225162,
+			"so": null,
+			"links": null
+		},
+		"bhim": {
+			"langs": 9,
+			"views": 54654,
+			"so": null,
+			"links": null
+		},
+		"mobikwik": {
+			"langs": 7,
+			"views": 29742,
+			"so": null,
+			"links": null
+		},
+		"freecharge": {
+			"langs": 4,
+			"views": 27990,
+			"so": null,
+			"links": null
+		},
+		"m-pesa": {
+			"langs": 17,
+			"views": 348,
+			"so": null,
+			"links": null
+		},
+		"bkash": {
+			"langs": 7,
+			"views": 28188,
+			"so": null,
+			"links": null
+		},
+		"nagad": {
+			"langs": 5,
+			"views": 11556,
+			"so": null,
+			"links": null
+		},
+		"easypaisa": {
+			"langs": 2,
+			"views": 24852,
+			"so": null,
+			"links": null
+		},
+		"jazzcash": {
+			"langs": 3,
+			"views": 26652,
+			"so": null,
+			"links": null
+		},
+		"gcash": {
+			"langs": 3,
+			"views": 71136,
+			"so": null,
+			"links": null
+		},
+		"kakao-pay": {
+			"langs": 4,
+			"views": 3000,
+			"so": null,
+			"links": null
+		},
+		"naver-pay": {
+			"langs": 5,
+			"views": 2322,
+			"so": null,
+			"links": null
+		},
+		"paypay": {
+			"langs": 9,
+			"views": 27618,
+			"so": null,
+			"links": null
+		},
+		"twint": {
+			"langs": 4,
+			"views": 11460,
+			"so": null,
+			"links": null
+		},
+		"swish": {
+			"langs": 9,
+			"views": 22764,
+			"so": null,
+			"links": null
+		},
+		"vipps": {
+			"langs": 8,
+			"views": 11958,
+			"so": null,
+			"links": null
+		},
+		"mobilepay": {
+			"langs": 9,
+			"views": 17226,
+			"so": null,
+			"links": null
+		},
+		"bizum": {
+			"langs": 8,
+			"views": 14298,
+			"so": null,
+			"links": null
+		},
+		"blik": {
+			"langs": 6,
+			"views": 25044,
+			"so": null,
+			"links": null
+		},
+		"wero": {
+			"langs": 10,
+			"views": 3606,
+			"so": null,
+			"links": null
+		},
+		"payconiq": {
+			"langs": 4,
+			"views": 6660,
+			"so": null,
+			"links": null
+		},
+		"paym": {
+			"langs": 2,
+			"views": 2514,
+			"so": null,
+			"links": null
+		},
+		"pingit": {
+			"langs": 2,
+			"views": 1536,
+			"so": null,
+			"links": null
+		},
+		"touch-n-go-ewallet": {
+			"langs": 4,
+			"views": 15276,
+			"so": null,
+			"links": null
+		},
+		"truemoney": {
+			"langs": 3,
+			"views": 8256,
+			"so": null,
+			"links": null
+		},
+		"paynow": {
+			"langs": 4,
+			"views": 9996,
+			"so": null,
+			"links": null
+		},
+		"payme": {
+			"langs": 5,
+			"views": 6210,
+			"so": null,
+			"links": null
+		},
+		"sberpay": {
+			"langs": 3,
+			"views": 1746,
+			"so": null,
+			"links": null
+		},
+		"mir-pay": {
+			"langs": 6,
+			"views": 5814,
+			"so": null,
+			"links": null
+		},
+		"orange-money": {
+			"langs": 4,
+			"views": 6396,
+			"so": null,
+			"links": null
+		},
+		"boku": {
+			"langs": 4,
+			"views": 8442,
+			"so": null,
+			"links": null
+		},
+		"paymentwall": {
+			"langs": 3,
+			"views": 3420,
+			"so": null,
+			"links": null
+		},
+		"dwolla": {
+			"langs": 2,
+			"views": 4410,
+			"so": null,
+			"links": null
+		},
+		"wepay": {
+			"langs": 5,
+			"views": 8808,
+			"so": null,
+			"links": null
+		},
+		"checkout-com": {
+			"langs": 3,
+			"views": 34092,
+			"so": null,
+			"links": null
+		},
+		"worldline": {
+			"langs": 32,
+			"views": 21708,
+			"so": null,
+			"links": null
+		},
+		"nexi": {
+			"langs": 11,
+			"views": 15930,
+			"so": null,
+			"links": null
+		},
+		"nuvei": {
+			"langs": 3,
+			"views": 27054,
+			"so": null,
+			"links": null
+		},
+		"paysafe": {
+			"langs": 10,
+			"views": 26064,
+			"so": null,
+			"links": null
+		},
+		"trustly": {
+			"langs": 4,
+			"views": 21150,
+			"so": null,
+			"links": null
+		},
+		"payu": {
+			"langs": 6,
+			"views": 21294,
+			"so": null,
+			"links": null
+		},
+		"paystack": {
+			"langs": 1,
+			"views": 15408,
+			"so": null,
+			"links": null
+		},
+		"flutterwave": {
+			"langs": 3,
+			"views": 25890,
+			"so": null,
+			"links": null
+		},
+		"fortumo": {
+			"langs": 3,
+			"views": 3120,
+			"so": null,
+			"links": null
+		},
+		"elavon": {
+			"langs": 5,
+			"views": 14448,
+			"so": null,
+			"links": null
+		},
+		"global-payments": {
+			"langs": 8,
+			"views": 49356,
+			"so": null,
+			"links": null
+		},
+		"first-data": {
+			"langs": 9,
+			"views": 31260,
+			"so": null,
+			"links": null
+		},
+		"sage-pay": {
+			"langs": 2,
+			"views": 3576,
+			"so": null,
+			"links": null
+		},
+		"google-checkout": {
+			"langs": 21,
+			"views": 3570,
+			"so": null,
+			"links": null
+		},
+		"billpoint": {
+			"langs": 1,
+			"views": 1980,
+			"so": null,
+			"links": null
+		},
+		"microsoft-pay": {
+			"langs": 9,
+			"views": 4068,
+			"so": null,
+			"links": null
+		},
+		"lg-pay": {
+			"langs": 5,
+			"views": 1824,
+			"so": null,
+			"links": null
+		},
+		"softcard": {
+			"langs": 2,
+			"views": 4302,
+			"so": null,
+			"links": null
+		},
+		"clinkle": {
+			"langs": 3,
+			"views": 7866,
+			"so": null,
+			"links": null
+		},
+		"flooz": {
+			"langs": 3,
+			"views": 4590,
+			"so": null,
+			"links": null
+		},
+		"digicash": {
+			"langs": 8,
+			"views": 10854,
+			"so": null,
+			"links": null
+		},
+		"cybercash": {
+			"langs": 3,
+			"views": 2298,
+			"so": null,
+			"links": null
+		},
+		"ukash": {
+			"langs": 7,
+			"views": 2586,
+			"so": null,
+			"links": null
+		},
+		"wirecard": {
+			"langs": 22,
+			"views": 69228,
+			"so": null,
+			"links": null
+		},
+		"flattr": {
+			"langs": 15,
+			"views": 3906,
+			"so": null,
+			"links": null
+		},
+		"bitpay": {
+			"langs": 6,
+			"views": 11286,
+			"so": null,
+			"links": null
+		},
+		"paze": {
+			"langs": 1,
+			"views": 28518,
+			"so": null,
+			"links": null
+		},
+		"gopay": {
+			"langs": 1,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"interac-e-transfer": {
+			"langs": 3,
+			"views": 18840,
+			"so": null,
+			"links": null
+		},
+		"poli-payments": {
+			"langs": 1,
+			"views": 3048,
+			"so": null,
+			"links": null
+		},
+		"giropay": {
+			"langs": 6,
+			"views": 6156,
+			"so": null,
+			"links": null
+		},
+		"upi": {
+			"langs": 20,
+			"views": 253170,
+			"so": null,
+			"links": null
+		},
+		"pix": {
+			"langs": 16,
+			"views": 91548,
+			"so": null,
+			"links": null
+		},
+		"currentc": {
+			"langs": 3,
+			"views": 2754,
+			"so": null,
+			"links": null
+		},
+		"ideal": {
+			"langs": 6,
+			"views": 17094,
+			"so": null,
+			"links": null
+		}
+	}
+}

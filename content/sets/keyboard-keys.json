@@ -1,0 +1,1322 @@
+{
+	"id": "keyboard-keys",
+	"title": "Keyboard keys",
+	"rule": "curated",
+	"scope": "One named key of a computer keyboard that is not a letter or a digit, past or present and from any maker, with the keys that sit together under one name taken as one answer (the arrows, the function row, the square brackets); a key repeated on the number pad is the same answer, key combinations, pointing devices and buttons on a computer's case are not keys of it.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "space-bar",
+			"label": "Space bar",
+			"wikidata": "Q1072900",
+			"aliases": [
+				"Space"
+			],
+			"explain": {
+				"standard": "Began on typewriters as a metal bar across the whole keyboard; in video games it is the usual key for jumping"
+			},
+			"link": "https://en.wikipedia.org/wiki/Space_bar",
+			"facts": {},
+			"lookup": {
+				"wiki": "Space bar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "enter",
+			"label": "Enter",
+			"wikidata": "Q651095",
+			"aliases": [
+				"Numpad Enter",
+				"Keypad Enter",
+				"Numeric Enter"
+			],
+			"explain": {
+				"standard": "A computer invention, not a typewriter one: it tells the program to carry out what you typed, like running a command"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enter_and_return_keys",
+			"facts": {},
+			"lookup": {
+				"wiki": "Enter and return keys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "return",
+			"label": "Return",
+			"wikidata": "Q31301317",
+			"aliases": [
+				"Carriage return"
+			],
+			"explain": {
+				"standard": "Named after the typewriter move that sent the carriage back to the start of the line; US Apple keyboards label the main one with this word"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enter_and_return_keys#Location",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tab",
+			"label": "Tab",
+			"wikidata": "Q378910",
+			"aliases": [
+				"Tabulator",
+				"Tabb"
+			],
+			"explain": {
+				"standard": "Short for tabulate: on a typewriter it jumped to a preset stop for lining up tables, and on a computer it hops to the next form field"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tab_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tab key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "backspace",
+			"label": "Backspace",
+			"wikidata": "Q798515",
+			"aliases": [
+				"Bksp"
+			],
+			"explain": {
+				"standard": "On a typewriter it pushed the carriage back one step; on US Mac keyboards the key that does this job is labelled delete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Backspace",
+			"facts": {},
+			"lookup": {
+				"wiki": "Backspace"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "delete",
+			"label": "Delete",
+			"wikidata": "Q1339493",
+			"aliases": [
+				"Del",
+				"Forward delete"
+			],
+			"explain": {
+				"standard": "Deletes the letter to the right of the cursor, the opposite of backspace; on most Apple keyboards the key marked delete is really backspace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Delete_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Delete key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "insert",
+			"label": "Insert",
+			"wikidata": "Q391956",
+			"aliases": [
+				"Ins"
+			],
+			"explain": {
+				"standard": "Flips between pushing new text in and typing over what is already there, and is often pressed by accident"
+			},
+			"link": "https://en.wikipedia.org/wiki/Insert_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Insert key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "home",
+			"label": "Home",
+			"wikidata": "Q289188",
+			"aliases": [],
+			"explain": {
+				"standard": "On Windows it takes the cursor to the start of a line; on keyboards without one, holding Fn and pressing the left arrow does the job"
+			},
+			"link": "https://en.wikipedia.org/wiki/Home_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Home key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "end",
+			"label": "End",
+			"wikidata": "Q1139235",
+			"aliases": [],
+			"explain": {
+				"standard": "On Windows it jumps the cursor to the last spot on its line, the mirror of Home; held with Control it reaches the bottom of a document"
+			},
+			"link": "https://en.wikipedia.org/wiki/End_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "End key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "page-up",
+			"label": "Page Up",
+			"wikidata": "Q27884960",
+			"aliases": [
+				"PgUp",
+				"Previous page"
+			],
+			"explain": {
+				"standard": "Scrolls up by about a screenful, though in a word processor it may jump a whole printed page instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Page_Up_and_Page_Down_keys#Page_Up",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "page-down",
+			"label": "Page Down",
+			"wikidata": "Q27884965",
+			"aliases": [
+				"PgDn",
+				"PgDown",
+				"Page dn",
+				"Next page"
+			],
+			"explain": {
+				"standard": "Moves the view down, but when a document is shorter than the screen it often does nothing at all"
+			},
+			"link": "https://en.wikipedia.org/wiki/Page_Up_and_Page_Down_keys#Page_Down",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arrow-keys",
+			"label": "Arrow keys",
+			"wikidata": "Q1199954",
+			"aliases": [
+				"Arrows",
+				"Up arrow",
+				"Down arrow",
+				"Left arrow",
+				"Right arrow",
+				"Directional keys",
+				"Up",
+				"Down",
+				"Left",
+				"Right",
+				"Arrow up",
+				"Arrow down",
+				"Arrow left",
+				"Arrow right"
+			],
+			"explain": {
+				"standard": "Four keys in an upside-down T, a layout made standard by a 1982 Digital keyboard; the first Macintosh had none"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arrow_keys",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arrow keys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "escape",
+			"label": "Escape",
+			"wikidata": "Q1060285",
+			"aliases": [
+				"Esc"
+			],
+			"explain": {
+				"standard": "Usually means stop or cancel; on some early Teletype keyboards the same key was labelled Alt Mode"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esc_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Esc key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "caps-lock",
+			"label": "Caps Lock",
+			"wikidata": "Q729752",
+			"aliases": [
+				"Caps",
+				"Shift lock",
+				"Capslk"
+			],
+			"explain": {
+				"standard": "Keeps capitals switched on; Chromebooks replace it by default with a search key, and a key combination turns capitals on instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Caps_Lock",
+			"facts": {},
+			"lookup": {
+				"wiki": "Caps Lock"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "num-lock",
+			"label": "Num Lock",
+			"wikidata": "Q665331",
+			"aliases": [
+				"Num",
+				"Number lock"
+			],
+			"explain": {
+				"standard": "Exists because early IBM PC keyboards shared one block for numbers and arrows, and this key chose between them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Num_Lock",
+			"facts": {},
+			"lookup": {
+				"wiki": "Num Lock"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scroll-lock",
+			"label": "Scroll Lock",
+			"wikidata": "Q859033",
+			"aliases": [
+				"Scroll",
+				"ScrLk"
+			],
+			"explain": {
+				"standard": "Left over from the original IBM PC, where it made the arrow keys scroll the window; Excel still responds to it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scroll_Lock",
+			"facts": {},
+			"lookup": {
+				"wiki": "Scroll Lock"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shift",
+			"label": "Shift",
+			"wikidata": "Q827156",
+			"aliases": [
+				"Left shift",
+				"Right shift",
+				"Sfhit",
+				"LShift",
+				"RShift"
+			],
+			"explain": {
+				"standard": "Named for shifting a typewriter's type upward to print capitals; it came with the 1878 Remington No. 2, as the No. 1 had capitals only"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shift_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shift key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "control",
+			"label": "Control",
+			"wikidata": "Q423813",
+			"aliases": [
+				"Ctrl",
+				"Ctl",
+				"Strg",
+				"Left control",
+				"Right control",
+				"Left ctrl",
+				"Right ctrl",
+				"Ctlr",
+				"Crtl",
+				"Cntrl"
+			],
+			"explain": {
+				"standard": "On old terminals it turned the next key into a control code, and in some command lines Ctrl+C still tells the running program to stop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Control_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Control key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alt",
+			"label": "Alt",
+			"wikidata": "Q148742",
+			"aliases": [
+				"Alternate",
+				"Left alt",
+				"Right alt",
+				"Altt"
+			],
+			"explain": {
+				"standard": "Held with another key for shortcuts, such as Alt+Tab to switch windows or Alt+F4 to close one; on a Mac the same key is called Option"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alt_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Alt key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "altgr",
+			"label": "AltGr",
+			"wikidata": "Q433164",
+			"aliases": [
+				"Alt Graph",
+				"Alt Graphic",
+				"Alternate graphic"
+			],
+			"explain": {
+				"standard": "Short for alternate graphic; many non-US keyboards have it right of the space bar in place of a second Alt, for extra symbols"
+			},
+			"link": "https://en.wikipedia.org/wiki/AltGr_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "AltGr key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "option",
+			"label": "Option",
+			"wikidata": "Q2032918",
+			"aliases": [
+				"Opt"
+			],
+			"explain": {
+				"standard": "Apple's key between Control and Command; it types extras like the cent sign and stands in for Alt on a Mac"
+			},
+			"link": "https://en.wikipedia.org/wiki/Option_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Option key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "command",
+			"label": "Command",
+			"wikidata": "Q814188",
+			"aliases": [
+				"Cmd",
+				"Apple key",
+				"Open Apple",
+				"Looped square"
+			],
+			"explain": {
+				"standard": "Carries the looped-square sign because Steve Jobs said an Apple logo in every menu would be taking it in vain"
+			},
+			"link": "https://en.wikipedia.org/wiki/Command_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Command key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "windows-key",
+			"label": "Windows key",
+			"wikidata": "Q430873",
+			"aliases": [
+				"Win",
+				"Windows",
+				"Windows logo",
+				"Start",
+				"Logo",
+				"Flag",
+				"Super"
+			],
+			"explain": {
+				"standard": "Debuted on Microsoft's 1994 Natural Keyboard and opens the Start menu; Linux calls the same key Super"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_key",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Windows key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meta",
+			"label": "Meta",
+			"wikidata": "Q976383",
+			"aliases": [],
+			"explain": {
+				"standard": "The modifier first appeared on Stanford's AI lab keyboard in 1970; where a keyboard lacks one, the Emacs text editor uses Esc or Alt instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meta_key",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "Meta key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hyper",
+			"label": "Hyper",
+			"wikidata": "Q123277689",
+			"aliases": [],
+			"explain": {
+				"standard": "Came with MIT's 1978 space-cadet keyboard, whose four shortcut keys, Control, Meta, Super and Hyper, could all be held down with one hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Space-cadet_keyboard#Description",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fn",
+			"label": "Fn",
+			"wikidata": "Q1434969",
+			"aliases": [],
+			"explain": {
+				"standard": "Usually changes other keys inside the keyboard itself, so the computer never learns it was pressed and software cannot normally reassign it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fn_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fn key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "function-keys",
+			"label": "Function keys",
+			"wikidata": "Q25423",
+			"aliases": [
+				"Function",
+				"F1",
+				"F2",
+				"F3",
+				"F4",
+				"F5",
+				"F6",
+				"F7",
+				"F8",
+				"F9",
+				"F10",
+				"F11",
+				"F12",
+				"F13",
+				"F14",
+				"F15",
+				"F16",
+				"F17",
+				"F18",
+				"F19",
+				"F20",
+				"F21",
+				"F22",
+				"F23",
+				"F24",
+				"F keys",
+				"Function row"
+			],
+			"explain": {
+				"standard": "The row labelled F1 to F12, which each program can assign; a 1965 Flexowriter typewriter already had F1 to F13"
+			},
+			"link": "https://en.wikipedia.org/wiki/Function_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Function key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "print-screen",
+			"label": "Print Screen",
+			"wikidata": "Q1066298",
+			"aliases": [
+				"PrtSc",
+				"PrtScn",
+				"PrtScr",
+				"Prnt Scrn",
+				"Print Scrn",
+				"Print Scr",
+				"Screenshot",
+				"Print"
+			],
+			"explain": {
+				"standard": "Once sent the text on the screen to a printer; now it usually saves a picture of the screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Print_Screen",
+			"facts": {},
+			"lookup": {
+				"wiki": "Print Screen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pause-break",
+			"label": "Pause/Break",
+			"wikidata": "Q588105",
+			"aliases": [
+				"Pause",
+				"Break",
+				"Brk"
+			],
+			"explain": {
+				"standard": "Named for a telegraph trick: breaking the circuit let a listener stop the sender; now it has no fixed job, but Pause can freeze startup text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Break_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Break key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sysrq",
+			"label": "SysRq",
+			"wikidata": "Q1726064",
+			"aliases": [
+				"System request",
+				"Sys request",
+				"SysReq",
+				"Magic SysRq"
+			],
+			"explain": {
+				"standard": "Added on the IBM PC/AT to let one machine switch between operating systems; it has no standard use, but Linux uses it for crash recovery"
+			},
+			"link": "https://en.wikipedia.org/wiki/System_request",
+			"facts": {},
+			"lookup": {
+				"wiki": "System request"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "menu",
+			"label": "Menu key",
+			"wikidata": "Q1364418",
+			"aliases": [
+				"Application",
+				"Apps",
+				"Context menu"
+			],
+			"explain": {
+				"standard": "Brings up the right-click menu without a mouse; Windows keyboards gained it in 1994, alongside the Windows key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Menu_key",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Menu key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "compose",
+			"label": "Compose",
+			"wikidata": "Q432280",
+			"aliases": [],
+			"explain": {
+				"standard": "DEC added it to its 1983 LK201 keyboard: press it, then two keys, to type a letter like ñ; Windows and macOS lack it by default"
+			},
+			"link": "https://en.wikipedia.org/wiki/Compose_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Compose key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dead-key",
+			"label": "Dead key",
+			"wikidata": "Q1077101",
+			"aliases": [],
+			"explain": {
+				"standard": "Prints nothing alone and adds its accent to the next key struck; dead comes from typewriters, where this key did not move the paper on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dead_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dead key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "help",
+			"label": "Help",
+			"wikidata": "Q5710148",
+			"aliases": [],
+			"explain": {
+				"standard": "Amiga keyboards and Atari's 16-bit ones had a dedicated one above the arrow keys, while IBM-compatible PCs used F1 instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Help_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Help key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "power",
+			"label": "Power",
+			"wikidata": "Q27884981",
+			"aliases": [],
+			"explain": {
+				"standard": "Apple Desktop Bus keyboards, from 1986, had a large one that could switch the computer on, over a spare pin in the keyboard plug"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Power key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sleep",
+			"label": "Sleep",
+			"wikidata": "Q27884982",
+			"aliases": [],
+			"explain": {
+				"standard": "Puts the computer to sleep without shutting it down; some Windows keyboards carry one in place of a power key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_key#Windows",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wake",
+			"label": "Wake",
+			"wikidata": "Q27884983",
+			"aliases": [
+				"Wake up"
+			],
+			"explain": {
+				"standard": "Wakes a sleeping computer, though after a light sleep any key does that too; waking from hibernation needs the power button"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_key#Windows",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "language-input-keys",
+			"label": "Language input keys",
+			"wikidata": "Q3331451",
+			"aliases": [
+				"Language key",
+				"IME",
+				"Kana",
+				"Hanja",
+				"Henkan",
+				"Muhenkan",
+				"Kanji",
+				"Hiragana",
+				"Eisu"
+			],
+			"explain": {
+				"standard": "Japanese and Korean keyboards carry them to turn typed letters into the right script; Henkan, right of the space bar, turns kana into kanji"
+			},
+			"link": "https://en.wikipedia.org/wiki/Language_input_keys",
+			"facts": {},
+			"lookup": {
+				"wiki": "Language input keys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macro",
+			"label": "Macro",
+			"wikidata": "Q6725143",
+			"aliases": [
+				"Programmable key",
+				"Programmable"
+			],
+			"explain": {
+				"standard": "Runs steps you choose; a few early PC keyboards had just one, tucked near the Z key or the right Control key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Macro_key",
+			"facts": {},
+			"lookup": {
+				"wiki": "Macro key"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gold",
+			"label": "Gold",
+			"wikidata": "Q7917541",
+			"aliases": [],
+			"explain": {
+				"standard": "Pressed first, then another key, to run editing commands on DEC terminals; on the VT100 it was simply labelled PF1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gold_key_(DEC)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gold key (DEC)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "copilot",
+			"label": "Copilot",
+			"wikidata": "Q133577933",
+			"aliases": [],
+			"explain": {
+				"standard": "Replaced the menu key on some Windows keyboards in 2024, and actually sends Shift, Windows and F23 together"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Copilot#Copilot_key",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "f-lock",
+			"label": "F-Lock",
+			"wikidata": "Q3719591",
+			"aliases": [
+				"Function lock"
+			],
+			"explain": {
+				"standard": "Microsoft's 2001 key that switched the F1 to F12 row between its normal jobs and shortcuts such as open and spell"
+			},
+			"link": "https://en.wikipedia.org/wiki/F-Lock",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "F-Lock"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eject",
+			"label": "Eject",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Opened the disc drive on Macs that had one; on later Apple keyboards, held with Control, it acted like the old power key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_keyboards#Layout_and_features",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "media-keys",
+			"label": "Media keys",
+			"wikidata": null,
+			"aliases": [
+				"Multimedia keys",
+				"Media",
+				"Multimedia",
+				"Volume",
+				"Volume up",
+				"Volume down",
+				"Mute",
+				"Brightness",
+				"Play",
+				"Play pause",
+				"Stop",
+				"Next",
+				"Previous",
+				"Next track",
+				"Previous track",
+				"Skip",
+				"Mail",
+				"Email",
+				"Calculator",
+				"Browser",
+				"Internet",
+				"Search",
+				"Refresh",
+				"Launch"
+			],
+			"explain": {
+				"standard": "Volume controls and other multimedia keys that some keyboards add, alongside keys for the web and for mail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_keyboard#Miscellaneous",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clear",
+			"label": "Clear",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Apple's number pad has this key where PC keyboards have Num Lock, because that pad always types numbers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_keyboards#Layout_and_features",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "globe",
+			"label": "Globe",
+			"wikidata": "Q133825505",
+			"aliases": [
+				"Globe key",
+				"Emoji",
+				"Emoji key",
+				"Language switch"
+			],
+			"explain": {
+				"standard": "Opens the emoji keyboard on a Mac; Apple's third-generation Magic Keyboard gave it a key of its own, in the lower left beside Control"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magic_Keyboard_(Mac)#Third_generation",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tilde",
+			"label": "Tilde",
+			"wikidata": "Q11167",
+			"aliases": [
+				"Backtick",
+				"Backquote",
+				"Grave",
+				"Grave accent"
+			],
+			"explain": {
+				"standard": "Shares a key with the backtick on American keyboards but sits beside Enter, with #, on UK Windows ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tilde",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tilde"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minus",
+			"label": "Minus",
+			"wikidata": "Q617884",
+			"aliases": [
+				"Hyphen",
+				"Dash",
+				"Hyphen minus",
+				"Minus sign",
+				"Subtract",
+				"Subtraction",
+				"Numpad minus",
+				"Keypad minus"
+			],
+			"explain": {
+				"standard": "One key serves as hyphen, minus sign and dash, because most keyboards have no other mark that looks like any of the three"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hyphen-minus",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hyphen-minus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "equals",
+			"label": "Equals",
+			"wikidata": "Q214796",
+			"aliases": [
+				"Equal",
+				"Equal sign",
+				"Equals sign",
+				"Equality sign"
+			],
+			"explain": {
+				"standard": "In C, Python and Perl it stores a value, so X = 2 sets X to 2, but in Pascal and Ada it tests whether two things are equal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Equals_sign",
+			"facts": {},
+			"lookup": {
+				"wiki": "Equals sign"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "square-brackets",
+			"label": "Square brackets",
+			"wikidata": "Q174565",
+			"aliases": [
+				"Square bracket",
+				"Left square bracket",
+				"Right square bracket"
+			],
+			"explain": {
+				"standard": "Most typewriters had only round brackets; the square pair arrived with some teleprinters, and the 1961 ASCII standard included it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bracket",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bracket"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "backslash",
+			"label": "Backslash",
+			"wikidata": "Q11185",
+			"aliases": [
+				"Reverse slash",
+				"Backward slash",
+				"Reverse solidus"
+			],
+			"explain": {
+				"standard": "Windows file paths use it where other systems use the slash, because MS-DOS had already given the slash to command options"
+			},
+			"link": "https://en.wikipedia.org/wiki/Backslash",
+			"facts": {},
+			"lookup": {
+				"wiki": "Backslash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "semicolon",
+			"label": "Semicolon",
+			"wikidata": "Q104394",
+			"aliases": [],
+			"explain": {
+				"standard": "On a QWERTY keyboard it sits under the right little finger on the home row; programming languages often use it to end an instruction"
+			},
+			"link": "https://en.wikipedia.org/wiki/Semicolon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Semicolon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apostrophe",
+			"label": "Apostrophe",
+			"wikidata": "Q436048",
+			"aliases": [
+				"Quote",
+				"Quotes",
+				"Single quote",
+				"Inverted comma",
+				"Inverted commas"
+			],
+			"explain": {
+				"standard": "Typewriters had one straight mark for the apostrophe and both single quotes, a shortcut that computer keyboards copied"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apostrophe",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apostrophe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "comma",
+			"label": "Comma",
+			"wikidata": "Q161736",
+			"aliases": [],
+			"explain": {
+				"standard": "Types the character that separates values in CSV files, a format very commonly used to exchange data between spreadsheets and databases"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comma",
+			"facts": {},
+			"lookup": {
+				"wiki": "Comma"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "period",
+			"label": "Period",
+			"wikidata": "Q172008",
+			"aliases": [
+				"Full stop",
+				"Dot",
+				"Decimal point",
+				"Decimal",
+				"Full point"
+			],
+			"explain": {
+				"standard": "Called a period in North American English and a full stop in Commonwealth English; computer people say dot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Full_stop",
+			"facts": {},
+			"lookup": {
+				"wiki": "Full stop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slash",
+			"label": "Slash",
+			"wikidata": "Q4684340",
+			"aliases": [
+				"Forward slash",
+				"Solidus",
+				"Virgule",
+				"Divide",
+				"Division",
+				"Numpad divide",
+				"Numpad slash",
+				"Keypad divide"
+			],
+			"explain": {
+				"standard": "Separates the levels of a file path on Unix, Linux and macOS; web addresses copied the habit from files on Unix servers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slash_(punctuation)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Slash (punctuation)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hash",
+			"label": "Hash key",
+			"wikidata": "Q175743",
+			"aliases": [
+				"Sharp key",
+				"Number sign",
+				"Hash sign",
+				"Hashtag",
+				"Octothorpe"
+			],
+			"explain": {
+				"standard": "Shift+3 on American keyboards, but UK Windows ones give it a key of its own next to Enter, since the pound sign takes its place on the 3 key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Number_sign",
+			"facts": {},
+			"lookup": {
+				"wiki": "Number sign"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plus",
+			"label": "Plus key",
+			"wikidata": "Q747083",
+			"aliases": [
+				"Plus sign",
+				"Add",
+				"Addition",
+				"Numpad plus",
+				"Number pad plus",
+				"Keypad plus"
+			],
+			"explain": {
+				"standard": "A quick way of writing the Latin word et, the way the ampersand began too; plus itself is Latin for more"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plus_and_minus_signs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Plus and minus signs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asterisk",
+			"label": "Asterisk key",
+			"wikidata": "Q190212",
+			"aliases": [
+				"Star key",
+				"Multiply",
+				"Multiplication",
+				"Numpad multiply",
+				"Numpad star",
+				"Numpad asterisk",
+				"Asterix"
+			],
+			"explain": {
+				"standard": "A star that mostly points to a footnote; at a command line it stands for any characters, so Document* finds every file starting Document"
+			},
+			"link": "https://en.wikipedia.org/wiki/Asterisk",
+			"facts": {},
+			"lookup": {
+				"wiki": "Asterisk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

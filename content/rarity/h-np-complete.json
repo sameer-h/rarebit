@@ -1,0 +1,1160 @@
+{
+	"prompt": "h-np-complete",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "tsp",
+			"signals": {
+				"panel": 1,
+				"views": 0.957143,
+				"langs": 0.957143,
+				"so": 0.971429,
+				"crowd": 0.985714
+			},
+			"composite": 0.984615,
+			"rank": 0,
+			"share": 0.217115,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "knapsack",
+			"signals": {
+				"panel": 0.971429,
+				"views": 0.914286,
+				"langs": 0.885714,
+				"so": 0.985714,
+				"crowd": 0.971429
+			},
+			"composite": 0.961484,
+			"rank": 1,
+			"share": 0.117617,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sat",
+			"signals": {
+				"panel": 0.985714,
+				"views": 0.871429,
+				"langs": 0.85,
+				"so": 0.928571,
+				"crowd": 1
+			},
+			"composite": 0.957115,
+			"rank": 2,
+			"share": 0.078545,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sudoku",
+			"signals": {
+				"panel": 0.942857,
+				"views": 0.985714,
+				"langs": 0.985714,
+				"so": 1,
+				"crowd": 0.8
+			},
+			"composite": 0.953846,
+			"rank": 3,
+			"share": 0.058096,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "graph-coloring",
+			"signals": {
+				"panel": 0.957143,
+				"views": 0.814286,
+				"langs": 0.928571,
+				"so": 0.9,
+				"crowd": 0.942857
+			},
+			"composite": 0.931758,
+			"rank": 4,
+			"share": 0.045663,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "minesweeper",
+			"signals": {
+				"panel": 0.871429,
+				"views": 0.942857,
+				"langs": 0.942857,
+				"so": 0.942857,
+				"crowd": 0.735714
+			},
+			"composite": 0.895934,
+			"rank": 5,
+			"share": 0.037368,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "subset-sum",
+			"signals": {
+				"panel": 0.885714,
+				"views": 0.771429,
+				"langs": 0.742857,
+				"so": 0.957143,
+				"crowd": 0.9
+			},
+			"composite": 0.890604,
+			"rank": 6,
+			"share": 0.031472,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "clique",
+			"signals": {
+				"panel": 0.914286,
+				"views": 0.685714,
+				"langs": 0.764286,
+				"so": 0.885714,
+				"crowd": 0.914286
+			},
+			"composite": 0.871786,
+			"rank": 7,
+			"share": 0.027083,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hamiltonian-path",
+			"signals": {
+				"panel": 0.928571,
+				"views": 0.657143,
+				"langs": 0.6,
+				"so": 0.871429,
+				"crowd": 0.957143
+			},
+			"composite": 0.867912,
+			"rank": 8,
+			"share": 0.023699,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tetris",
+			"signals": {
+				"panel": 0.814286,
+				"views": 1,
+				"langs": 0.971429,
+				"so": 0.428571,
+				"crowd": 0.735714
+			},
+			"composite": 0.841538,
+			"rank": 9,
+			"share": 0.021017,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "bin-packing",
+			"signals": {
+				"panel": 0.857143,
+				"views": 0.8,
+				"langs": 0.6,
+				"so": 0.914286,
+				"crowd": 0.842857
+			},
+			"composite": 0.84044,
+			"rank": 10,
+			"share": 0.018843,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "vertex-cover",
+			"signals": {
+				"panel": 0.9,
+				"views": 0.7,
+				"langs": 0.721429,
+				"so": 0.428571,
+				"crowd": 0.928571
+			},
+			"composite": 0.809533,
+			"rank": 11,
+			"share": 0.017049,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rubiks-cube",
+			"signals": {
+				"panel": 0.657143,
+				"views": 0.971429,
+				"langs": 1,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.792692,
+			"rank": 12,
+			"share": 0.015545,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "independent-set",
+			"signals": {
+				"panel": 0.842857,
+				"views": 0.714286,
+				"langs": 0.814286,
+				"so": 0.428571,
+				"crowd": 0.885714
+			},
+			"composite": 0.792637,
+			"rank": 13,
+			"share": 0.014268,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "set-cover",
+			"signals": {
+				"panel": 0.828571,
+				"views": 0.742857,
+				"langs": 0.664286,
+				"so": 0.428571,
+				"crowd": 0.871429
+			},
+			"composite": 0.765467,
+			"rank": 14,
+			"share": 0.01317,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "integer-programming",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.785714,
+				"langs": 0.8,
+				"so": 0.428571,
+				"crowd": 0.842857
+			},
+			"composite": 0.759203,
+			"rank": 15,
+			"share": 0.012219,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nonogram",
+			"signals": {
+				"panel": 0.657143,
+				"views": 0.9,
+				"langs": 0.85,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.736731,
+			"rank": 16,
+			"share": 0.011386,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "partition-problem",
+			"signals": {
+				"panel": 0.8,
+				"views": 0.6,
+				"langs": 0.628571,
+				"so": 0.428571,
+				"crowd": 0.842857
+			},
+			"composite": 0.730549,
+			"rank": 17,
+			"share": 0.010651,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "battleship",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.885714,
+				"langs": 0.914286,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.704093,
+			"rank": 18,
+			"share": 0.009999,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "max-cut",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.671429,
+				"langs": 0.557143,
+				"so": 0.428571,
+				"crowd": 0.8
+			},
+			"composite": 0.6975,
+			"rank": 19,
+			"share": 0.009417,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "steiner-tree",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.757143,
+				"langs": 0.7,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.679643,
+			"rank": 20,
+			"share": 0.008893,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "longest-path",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.542857,
+				"langs": 0.664286,
+				"so": 0.428571,
+				"crowd": 0.735714
+			},
+			"composite": 0.676154,
+			"rank": 21,
+			"share": 0.008421,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dominating-set",
+			"signals": {
+				"panel": 0.692857,
+				"views": 0.628571,
+				"langs": 0.664286,
+				"so": 0.428571,
+				"crowd": 0.735714
+			},
+			"composite": 0.668022,
+			"rank": 22,
+			"share": 0.007993,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "job-shop",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.557143,
+				"langs": 0.492857,
+				"so": 0.428571,
+				"crowd": 0.735714
+			},
+			"composite": 0.654231,
+			"rank": 23,
+			"share": 0.007603,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "exact-cover",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.585714,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.8
+			},
+			"composite": 0.654038,
+			"rank": 24,
+			"share": 0.007247,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lemmings",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.928571,
+				"langs": 0.871429,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.649533,
+			"rank": 25,
+			"share": 0.00692,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "kakuro",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.728571,
+				"langs": 0.9,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.648846,
+			"rank": 26,
+			"share": 0.006619,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "freecell",
+			"signals": {
+				"panel": 0.607143,
+				"views": 0.842857,
+				"langs": 0.785714,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.640357,
+			"rank": 27,
+			"share": 0.006341,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "peg-solitaire",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.828571,
+				"langs": 0.828571,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.625879,
+			"rank": 28,
+			"share": 0.006084,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "mahjong-solitaire",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.857143,
+				"langs": 0.557143,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.60022,
+			"rank": 29,
+			"share": 0.005846,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "subgraph-isomorphism",
+			"signals": {
+				"panel": 0.692857,
+				"views": 0.428571,
+				"langs": 0.528571,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.599973,
+			"rank": 30,
+			"share": 0.005624,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "slitherlink",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.571429,
+				"langs": 0.664286,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.590247,
+			"rank": 31,
+			"share": 0.005417,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "three-dimensional-matching",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.314286,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.735714
+			},
+			"composite": 0.560714,
+			"rank": 32,
+			"share": 0.005223,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "graph-partition",
+			"signals": {
+				"panel": 0.607143,
+				"views": 0.485714,
+				"langs": 0.492857,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.557912,
+			"rank": 33,
+			"share": 0.005042,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "verbal-arithmetic",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.528571,
+				"langs": 0.764286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.553516,
+			"rank": 34,
+			"share": 0.004872,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hashiwokakero",
+			"signals": {
+				"panel": 0.192857,
+				"views": 0.5,
+				"langs": 0.721429,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.546044,
+			"rank": 35,
+			"share": 0.004712,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "set-packing",
+			"signals": {
+				"panel": 0.607143,
+				"views": 0.342857,
+				"langs": 0.428571,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.53772,
+			"rank": 36,
+			"share": 0.004562,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "max-sat",
+			"signals": {
+				"panel": 0.657143,
+				"views": 0.371429,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.522143,
+			"rank": 37,
+			"share": 0.00442,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "feedback-vertex-set",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.271429,
+				"langs": 0.428571,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.517143,
+			"rank": 38,
+			"share": 0.004286,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "treewidth",
+			"signals": {
+				"panel": 0.607143,
+				"views": 0.614286,
+				"langs": 0.428571,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.505247,
+			"rank": 39,
+			"share": 0.00416,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "graph-homomorphism",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.471429,
+				"langs": 0.6,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.4775,
+			"rank": 40,
+			"share": 0.00404,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "modularity-maximization",
+			"signals": {
+				"panel": 0.278571,
+				"views": 0.642857,
+				"langs": 0.428571,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.454203,
+			"rank": 41,
+			"share": 0.003926,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "minimum-k-cut",
+			"signals": {
+				"panel": 0.135714,
+				"views": 0.185714,
+				"langs": 0.2,
+				"so": 0.428571,
+				"crowd": 0.607143
+			},
+			"composite": 0.405412,
+			"rank": 42,
+			"share": 0.003818,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "light-up",
+			"signals": {
+				"panel": 0.192857,
+				"views": 0.328571,
+				"langs": 0.557143,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.404258,
+			"rank": 43,
+			"share": 0.003715,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "samegame",
+			"signals": {
+				"panel": 0.278571,
+				"views": 0.514286,
+				"langs": 0.364286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.396593,
+			"rank": 44,
+			"share": 0.003617,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "clique-cover",
+			"signals": {
+				"panel": 0.342857,
+				"views": 0.214286,
+				"langs": 0.492857,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.395357,
+			"rank": 45,
+			"share": 0.003524,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "feedback-arc-set",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.357143,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.374533,
+			"rank": 46,
+			"share": 0.003435,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "masyu",
+			"signals": {
+				"panel": 0.135714,
+				"views": 0.4,
+				"langs": 0.492857,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.371319,
+			"rank": 47,
+			"share": 0.00335,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "quadratic-assignment",
+			"signals": {
+				"panel": 0.342857,
+				"views": 0.442857,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.370934,
+			"rank": 48,
+			"share": 0.003269,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nae3sat",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.128571,
+				"langs": 0.014286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.369725,
+			"rank": 49,
+			"share": 0.003192,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "three-partition",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.385714,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.353764,
+			"rank": 50,
+			"share": 0.003118,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pathwidth",
+			"signals": {
+				"panel": 0.278571,
+				"views": 0.257143,
+				"langs": 0.364286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.35011,
+			"rank": 51,
+			"share": 0.003047,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "shortest-common-supersequence",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.157143,
+				"langs": 0.2,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.346841,
+			"rank": 52,
+			"share": 0.002978,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "edge-matching",
+			"signals": {
+				"panel": 0.421429,
+				"views": 0.3,
+				"langs": 0.05,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.338187,
+			"rank": 53,
+			"share": 0.002913,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "instant-insanity",
+			"signals": {
+				"panel": 0.192857,
+				"views": 0.457143,
+				"langs": 0.2,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.336566,
+			"rank": 54,
+			"share": 0.00285,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fillomino",
+			"signals": {
+				"panel": 0.192857,
+				"views": 0.285714,
+				"langs": 0.364286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.336264,
+			"rank": 55,
+			"share": 0.00279,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "numberlink",
+			"signals": {
+				"panel": 0.192857,
+				"views": 0.414286,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.336071,
+			"rank": 56,
+			"share": 0.002731,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "generalized-assignment",
+			"signals": {
+				"panel": 0.278571,
+				"views": 0.228571,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.314148,
+			"rank": 57,
+			"share": 0.002676,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bipartite-dimension",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.1,
+				"langs": 0.428571,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.304341,
+			"rank": 58,
+			"share": 0.002622,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "open-shop",
+			"signals": {
+				"panel": 0.278571,
+				"views": 0.085714,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.30261,
+			"rank": 59,
+			"share": 0.00257,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "kuromasu",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.171429,
+				"langs": 0.364286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.301456,
+			"rank": 60,
+			"share": 0.00252,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "bottleneck-tsp",
+			"signals": {
+				"panel": 0.342857,
+				"views": 0.042857,
+				"langs": 0.014286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.297802,
+			"rank": 61,
+			"share": 0.002471,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "one-planar",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.242857,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.296648,
+			"rank": 62,
+			"share": 0.002425,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "heyawake",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.2,
+				"langs": 0.285714,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.293187,
+			"rank": 63,
+			"share": 0.00238,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "induced-subgraph-isomorphism",
+			"signals": {
+				"panel": 0.278571,
+				"views": 0.028571,
+				"langs": 0.05,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.289341,
+			"rank": 64,
+			"share": 0.002336,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "set-splitting",
+			"signals": {
+				"panel": 0.192857,
+				"views": 0,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.279533,
+			"rank": 65,
+			"share": 0.002294,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "closest-string",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.071429,
+				"langs": 0.2,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.271264,
+			"rank": 66,
+			"share": 0.002253,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "domatic-number",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.014286,
+				"langs": 0.2,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.266648,
+			"rank": 67,
+			"share": 0.002214,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "shakashaka",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.114286,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.263187,
+			"rank": 68,
+			"share": 0.002176,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "string-graph",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.057143,
+				"langs": 0.114286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.258571,
+			"rank": 69,
+			"share": 0.002139,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "metric-dimension",
+			"signals": {
+				"panel": 0.057143,
+				"views": 0.142857,
+				"langs": 0.014286,
+				"so": 0.428571,
+				"crowd": 0.257143
+			},
+			"composite": 0.252033,
+			"rank": 70,
+			"share": 0.002103,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

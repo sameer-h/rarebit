@@ -1,0 +1,1614 @@
+{
+	"id": "data-units",
+	"title": "Units of digital data",
+	"rule": "curated",
+	"scope": "A named unit for an amount of digital data or information: the bit and the byte, their decimal and binary multiples up to the newest prefixes, the odd fixed sizes (nibble, octet, sextet) and machine-dependent ones (word, syllable, block, page) that articles describe as units of information, and information-theory units (shannon, nat, hartley, deciban, trit) and informal giants that an article names (brontobyte, hellabyte); a rate (bits per second, baud), a count of something else (pixels, characters), a size of storage that is not fixed (a disk sector or a network packet) and a unit of quantum information (the qubit) do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "bit",
+			"label": "Bit",
+			"wikidata": "Q8805",
+			"aliases": [
+				"bits",
+				"binary digit",
+				"binary digits",
+				"binit",
+				"bitt",
+				"unibit"
+			],
+			"explain": {
+				"standard": "The answer to one yes-or-no question, a single 0 or 1; the name, short for 'binary digit', is credited to John Tukey in 1947"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "byte",
+			"label": "Byte",
+			"wikidata": "Q8799",
+			"aliases": [
+				"B",
+				"bytes",
+				"byt",
+				"bte",
+				"bytte",
+				"bute",
+				"bite"
+			],
+			"explain": {
+				"standard": "Eight bits, enough for a number from 0 to 255; Werner Buchholz coined the name in 1956, spelling 'bite' with a y so it wasn't read as bit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte",
+			"facts": {
+				"year": 1956
+			},
+			"lookup": {
+				"wiki": "Byte"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nibble",
+			"label": "Nibble",
+			"wikidata": "Q740943",
+			"aliases": [
+				"nibbles",
+				"nybble",
+				"nybbles",
+				"nyble",
+				"nybl",
+				"half byte",
+				"tetrad",
+				"tetrade",
+				"quadbit",
+				"semi-octet"
+			],
+			"explain": {
+				"standard": "Half a byte, four bits, enough for one hexadecimal digit; the name is a pun on 'byte' sounding like 'bite'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nibble",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nibble"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "octet",
+			"label": "Octet",
+			"wikidata": "Q851872",
+			"aliases": [
+				"octets",
+				"octad"
+			],
+			"explain": {
+				"standard": "Exactly eight bits; network standards use the name because 'byte' once meant other sizes, and an IPv4 address is four of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Octet_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Octet (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "word",
+			"label": "Word",
+			"wikidata": "Q625642",
+			"aliases": [
+				"words",
+				"machine word",
+				"data word"
+			],
+			"explain": {
+				"standard": "The chunk a processor handles in one go: 36 bits on old Univac mainframes, 32 or 64 on modern processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Word_(computer_architecture)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Word (computer architecture)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hextet",
+			"label": "Hextet",
+			"wikidata": "Q18207756",
+			"aliases": [
+				"hextets",
+				"hexadectet"
+			],
+			"explain": {
+				"standard": "Sixteen bits, though the name would properly mean six; it is also the unofficial name of each of an IPv6 address's eight blocks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hextet",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hextet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "syllable",
+			"label": "Syllable",
+			"wikidata": "Q25208574",
+			"aliases": [
+				"syllables"
+			],
+			"explain": {
+				"standard": "A data size peculiar to 1960s and 70s machines: 12 bits on NCR computers, 6 on the Burroughs B8500, 8 on the English Electric KDF9"
+			},
+			"link": "https://en.wikipedia.org/wiki/Syllable_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Syllable (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slab",
+			"label": "Slab",
+			"wikidata": null,
+			"aliases": [
+				"slabs"
+			],
+			"explain": {
+				"standard": "The NCR 315's 12-bit memory cell, short for 'syllable'; it held three digits or two letters"
+			},
+			"link": "https://en.wikipedia.org/wiki/NCR_315#Memory_organization",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shannon",
+			"label": "Shannon",
+			"wikidata": "Q15551713",
+			"aliases": [
+				"shannons"
+			],
+			"explain": {
+				"standard": "The information you gain when a fifty-fifty event happens; named for Claude Shannon, founder of information theory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shannon_(unit)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shannon (unit)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nat",
+			"label": "Nat",
+			"wikidata": "Q376660",
+			"aliases": [
+				"nats",
+				"natural unit of information",
+				"nepit",
+				"natural unit"
+			],
+			"explain": {
+				"standard": "Information counted with natural logarithms instead of base 2; one nat is about 1.44 bits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nat_(unit)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nat (unit)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hartley",
+			"label": "Hartley",
+			"wikidata": "Q324923",
+			"aliases": [
+				"hartleys",
+				"ban",
+				"decimal digit",
+				"decit"
+			],
+			"explain": {
+				"standard": "The information in one decimal digit, about 3.32 bits; named for Ralph Hartley, who proposed measuring information this way in 1928"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hartley_(unit)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hartley (unit)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trit",
+			"label": "Trit",
+			"wikidata": "Q4463210",
+			"aliases": [
+				"trits",
+				"ternary digit",
+				"trinary digit"
+			],
+			"explain": {
+				"standard": "One ternary digit, with three possible values instead of two, so it carries about 1.58 bits of information"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ternary_numeral_system#Trit",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tryte",
+			"label": "Tryte",
+			"wikidata": "Q23977997",
+			"aliases": [
+				"trytes"
+			],
+			"explain": {
+				"standard": "Six trits on the Soviet Setun computer: 729 possible values, about 9.5 bits, which is more than a byte holds"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ternary_numeral_system#Tryte",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dibit",
+			"label": "Dibit",
+			"wikidata": null,
+			"aliases": [
+				"dibits",
+				"crumb",
+				"crumbs",
+				"nyp",
+				"quartic digit",
+				"semi-nibble"
+			],
+			"explain": {
+				"standard": "Two bits, also called a crumb, just enough to name any one base pair of DNA"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tribit",
+			"label": "Tribit",
+			"wikidata": null,
+			"aliases": [
+				"tribits",
+				"triad",
+				"triads",
+				"triade"
+			],
+			"explain": {
+				"standard": "Three bits, the size of one octal digit; it is also called a triad"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pentad",
+			"label": "Pentad",
+			"wikidata": null,
+			"aliases": [
+				"pentads",
+				"pentade"
+			],
+			"explain": {
+				"standard": "Five bits, the size of each character code in the Baudot code used by telex machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sextet",
+			"label": "Sextet",
+			"wikidata": null,
+			"aliases": [
+				"sextets",
+				"hexad",
+				"hexade"
+			],
+			"explain": {
+				"standard": "Six bits, the size of a Base64 character and of the old IBM and Univac character codes; early IBM machines called it a byte"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heptad",
+			"label": "Heptad",
+			"wikidata": null,
+			"aliases": [
+				"heptads",
+				"heptade"
+			],
+			"explain": {
+				"standard": "Seven bits, the size of an ASCII character, and enough to hold two decimal digits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "decabit",
+			"label": "Decabit",
+			"wikidata": "Q24038958",
+			"aliases": [
+				"decabits"
+			],
+			"explain": {
+				"standard": "Ten bits: one byte plus a start mark and a stop mark, the most common way for computers to send each byte down a serial line"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parcel",
+			"label": "Parcel",
+			"wikidata": null,
+			"aliases": [
+				"parcels"
+			],
+			"explain": {
+				"standard": "A unit whose size depended on the machine: 15 bits on the CDC 6600 and 7600, 16 bits on the Cray-1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paragraph",
+			"label": "Paragraph",
+			"wikidata": null,
+			"aliases": [
+				"paragraphs"
+			],
+			"explain": {
+				"standard": "Sixteen bytes, or 128 bits; on old Intel PCs each block of memory had to start on a multiple of this size"
+			},
+			"link": "https://en.wikipedia.org/wiki/X86_memory_segmentation#Real_mode",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hexlet",
+			"label": "Hexlet",
+			"wikidata": null,
+			"aliases": [
+				"hexlets"
+			],
+			"explain": {
+				"standard": "Sixteen octets, 128 bits, the size of an IPv6 address; the name comes from the IEEE 1754 standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quadlet",
+			"label": "Quadlet",
+			"wikidata": null,
+			"aliases": [
+				"quadlets"
+			],
+			"explain": {
+				"standard": "Thirty-two bits, or four octets; the size of an IPv4 address"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "octlet",
+			"label": "Octlet",
+			"wikidata": null,
+			"aliases": [
+				"octlets"
+			],
+			"explain": {
+				"standard": "Sixty-four bits, or eight octets, enough for over 18 quintillion different values"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "doublet",
+			"label": "Doublet",
+			"wikidata": null,
+			"aliases": [
+				"doublets",
+				"wyde"
+			],
+			"explain": {
+				"standard": "Sixteen bits, or two octets, enough for 65,536 different values; also nicknamed a wyde"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dword",
+			"label": "Double word",
+			"wikidata": "Q3716831",
+			"aliases": [
+				"dword",
+				"double words",
+				"dwords"
+			],
+			"explain": {
+				"standard": "Two words as one: 32 bits in Windows programming, because 'word' there still means the old 16-bit size"
+			},
+			"link": "https://en.wikipedia.org/wiki/Word_(computer_architecture)#Size_families",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qword",
+			"label": "Quad word",
+			"wikidata": "Q3928093",
+			"aliases": [
+				"qword",
+				"quadruple word",
+				"quad words",
+				"qwords"
+			],
+			"explain": {
+				"standard": "Four words as one: 64 bits on Intel PCs, where a word is still 16 bits, but 128 on IBM's z/Architecture, where a word is 32"
+			},
+			"link": "https://en.wikipedia.org/wiki/Word_(computer_architecture)#Size_families",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kilobyte",
+			"label": "Kilobyte",
+			"wikidata": "Q79726",
+			"aliases": [
+				"KB",
+				"kilobytes",
+				"K",
+				"kbyte",
+				"kilobyte (KB)",
+				"KB (kilobyte)",
+				"KBs",
+				"kilobite",
+				"kilobites",
+				"kilobyt",
+				"kilobyts",
+				"kilibyte",
+				"1kb",
+				"10kb",
+				"100kb",
+				"500kb",
+				"128kb",
+				"256kb",
+				"512kb"
+			],
+			"explain": {
+				"standard": "A thousand bytes, or 1,024 in memory; a page of typed text takes about two kilobytes, so a 500-page book needs around a thousand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kilobyte",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kilobyte"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "megabyte",
+			"label": "Megabyte",
+			"wikidata": "Q79735",
+			"aliases": [
+				"MB",
+				"megabytes",
+				"M",
+				"mbyte",
+				"meg",
+				"megs",
+				"megabyte (MB)",
+				"MB (megabyte)",
+				"MBs",
+				"megabite",
+				"megabites",
+				"megabyt",
+				"megabyts",
+				"1mb",
+				"10mb",
+				"100mb",
+				"500mb",
+				"128mb",
+				"256mb",
+				"512mb"
+			],
+			"explain": {
+				"standard": "A million bytes: about one good 1024 × 768 photo, while an average MP3 song is around four; the '1.44 MB' floppy mixed two meanings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Megabyte",
+			"facts": {},
+			"lookup": {
+				"wiki": "Megabyte"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gigabyte",
+			"label": "Gigabyte",
+			"wikidata": "Q79738",
+			"aliases": [
+				"GB",
+				"gigabytes",
+				"G",
+				"gbyte",
+				"gig",
+				"gigs",
+				"gigabyte (GB)",
+				"GB (gigabyte)",
+				"GBs",
+				"gigabite",
+				"gigabites",
+				"gigabyt",
+				"gigabyts",
+				"gigibyte",
+				"1gb",
+				"2gb",
+				"4gb",
+				"8gb",
+				"16gb",
+				"32gb",
+				"64gb",
+				"100gb",
+				"128gb",
+				"256gb",
+				"500gb",
+				"512gb"
+			],
+			"explain": {
+				"standard": "A billion bytes; a single-layer DVD holds 4.7 of them, and Windows shows a 400 GB drive as 372 GB because it counts in steps of 1,024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gigabyte",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gigabyte"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terabyte",
+			"label": "Terabyte",
+			"wikidata": "Q79741",
+			"aliases": [
+				"TB",
+				"terabytes",
+				"T",
+				"tbyte",
+				"terabyte (TB)",
+				"TB (terabyte)",
+				"TBs",
+				"terabite",
+				"terabites",
+				"terabyt",
+				"terabyts",
+				"terrabyte",
+				"terrabytes",
+				"teribyte",
+				"1tb",
+				"2tb",
+				"4tb",
+				"8tb"
+			],
+			"explain": {
+				"standard": "A thousand gigabytes; in 2010 a 1 TB hard disk cost about 80 US dollars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "petabyte",
+			"label": "Petabyte",
+			"wikidata": "Q79744",
+			"aliases": [
+				"PB",
+				"petabytes",
+				"pbyte",
+				"petabyte (PB)",
+				"PB (petabyte)",
+				"PBs",
+				"petabite",
+				"petabites",
+				"petabyt",
+				"petabyts",
+				"1pb"
+			],
+			"explain": {
+				"standard": "A thousand terabytes; the Internet Archive's collection topped ten of them in October 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exabyte",
+			"label": "Exabyte",
+			"wikidata": "Q79745",
+			"aliases": [
+				"EB",
+				"exabytes",
+				"ebyte",
+				"EBs",
+				"exabite",
+				"exabites",
+				"exabyt",
+				"exabyts"
+			],
+			"explain": {
+				"standard": "A thousand petabytes; Google's data warehouse was estimated at about 15 of them in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zettabyte",
+			"label": "Zettabyte",
+			"wikidata": "Q79747",
+			"aliases": [
+				"ZB",
+				"zettabytes",
+				"zbyte",
+				"ZBs",
+				"zettabite",
+				"zettabites",
+				"zettabyt",
+				"zettabyts"
+			],
+			"explain": {
+				"standard": "A thousand exabytes; all the hard drives shipped in 2016 together held about 0.6 of one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yottabyte",
+			"label": "Yottabyte",
+			"wikidata": "Q79752",
+			"aliases": [
+				"YB",
+				"yottabytes",
+				"ybyte",
+				"YBs",
+				"yottabite",
+				"yottabites",
+				"yottabyt",
+				"yottabyts"
+			],
+			"explain": {
+				"standard": "A thousand zettabytes; its yotta prefix dates from 1991, and ronna and quetta only joined above it in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ronnabyte",
+			"label": "Ronnabyte",
+			"wikidata": "Q115280832",
+			"aliases": [
+				"RB",
+				"ronnabytes",
+				"rbyte"
+			],
+			"explain": {
+				"standard": "A thousand yottabytes; the ronna prefix was added in 2022 because data science was expected to need sizes this big"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quettabyte",
+			"label": "Quettabyte",
+			"wikidata": "Q115277430",
+			"aliases": [
+				"QB",
+				"quettabytes",
+				"qbyte"
+			],
+			"explain": {
+				"standard": "A thousand ronnabytes; Q was one of only two Latin letters still free for a prefix symbol when quetta was adopted in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Byte#Multiple-byte_units",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kilobit",
+			"label": "Kilobit",
+			"wikidata": "Q3194304",
+			"aliases": [
+				"Kbit",
+				"kilobits",
+				"Kbits"
+			],
+			"explain": {
+				"standard": "A thousand bits, or 125 bytes; a standard magnetic stripe card can hold at most about 1.3 of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "megabit",
+			"label": "Megabit",
+			"wikidata": "Q3332814",
+			"aliases": [
+				"Mbit",
+				"megabits",
+				"Mbits",
+				"1mbit",
+				"10mbit",
+				"100mbit"
+			],
+			"explain": {
+				"standard": "A million bits; a 500-page book of plain text, at 2,000 characters a page and one byte each, takes about eight of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gigabit",
+			"label": "Gigabit",
+			"wikidata": "Q3105497",
+			"aliases": [
+				"Gbit",
+				"gigabits",
+				"Gbits",
+				"1gbit",
+				"10gbit",
+				"100gbit"
+			],
+			"explain": {
+				"standard": "A billion bits; the human genome comes to about 6.4 of them at two bits per base pair"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terabit",
+			"label": "Terabit",
+			"wikidata": "Q1152323",
+			"aliases": [
+				"Tbit",
+				"terabits",
+				"Tbits"
+			],
+			"explain": {
+				"standard": "A trillion bits, or 125 gigabytes; an average hard disk of 2008 held about 1.6 of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "petabit",
+			"label": "Petabit",
+			"wikidata": "Q1152074",
+			"aliases": [
+				"Pbit",
+				"petabits",
+				"Pbits"
+			],
+			"explain": {
+				"standard": "A thousand terabits; the fictional Star Trek character Data was given a storage capacity of 800 of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exabit",
+			"label": "Exabit",
+			"wikidata": "Q1195111",
+			"aliases": [
+				"Ebit",
+				"exabits",
+				"Ebits"
+			],
+			"explain": {
+				"standard": "A million terabits; Facebook's data warehouse held about two of them in mid-2013, growing by 15 petabytes a month"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zettabit",
+			"label": "Zettabit",
+			"wikidata": "Q1140444",
+			"aliases": [
+				"Zbit",
+				"zettabits",
+				"Zbits"
+			],
+			"explain": {
+				"standard": "A billion terabits; all digitally stored information in the world came to about 4.7 of them in May 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yottabit",
+			"label": "Yottabit",
+			"wikidata": "Q1140577",
+			"aliases": [
+				"Ybit",
+				"yottabits",
+				"Ybits"
+			],
+			"explain": {
+				"standard": "A trillion terabits; 18 grams of water is estimated to hold around 7.3 of them as information"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ronnabit",
+			"label": "Ronnabit",
+			"wikidata": "Q115485168",
+			"aliases": [
+				"Rbit",
+				"ronnabits",
+				"Rbits"
+			],
+			"explain": {
+				"standard": "A thousand yottabits, or 10^27 bits; ronna was adopted in 2022 partly because unofficial prefixes of that size were already circulating"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quettabit",
+			"label": "Quettabit",
+			"wikidata": "Q115485169",
+			"aliases": [
+				"quettabits"
+			],
+			"explain": {
+				"standard": "A thousand ronnabits (10^30 bits); recreating a human brain at quantum level is estimated to need 2.6 × 10^42 bits, trillions of times more"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kibibyte",
+			"label": "Kibibyte",
+			"wikidata": "Q79756",
+			"aliases": [
+				"KiB",
+				"kibibytes",
+				"KiBs"
+			],
+			"explain": {
+				"standard": "Exactly 1,024 bytes; its prefix is short for 'kilobinary', and in 1999 Donald Knuth suggested the nickname 'large kilobyte'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mebibyte",
+			"label": "Mebibyte",
+			"wikidata": "Q79758",
+			"aliases": [
+				"MiB",
+				"mebibytes",
+				"MiBs"
+			],
+			"explain": {
+				"standard": "Exactly 1,048,576 bytes, the size Windows is counting when it shows memory in 'MB'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gibibyte",
+			"label": "Gibibyte",
+			"wikidata": "Q79765",
+			"aliases": [
+				"GiB",
+				"gibibytes",
+				"GiBs"
+			],
+			"explain": {
+				"standard": "Exactly 1,073,741,824 bytes; four of them was the most memory an Intel 80386 computer of 1985 could use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tebibyte",
+			"label": "Tebibyte",
+			"wikidata": "Q79769",
+			"aliases": [
+				"TiB",
+				"tebibytes",
+				"TiBs"
+			],
+			"explain": {
+				"standard": "About 10% bigger than a terabyte, which is why Windows shows a 1 TB drive as only 931 GB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pebibyte",
+			"label": "Pebibyte",
+			"wikidata": "Q79774",
+			"aliases": [
+				"PiB",
+				"pebibytes"
+			],
+			"explain": {
+				"standard": "About 12.6% bigger than a petabyte, as the 2.4% gap at the kilo step compounds with each step up"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exbibyte",
+			"label": "Exbibyte",
+			"wikidata": "Q79777",
+			"aliases": [
+				"EiB",
+				"exbibytes"
+			],
+			"explain": {
+				"standard": "Sixteen of them, 2^64 bytes, is the most memory that a 64-bit address can reach directly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zebibyte",
+			"label": "Zebibyte",
+			"wikidata": "Q79779",
+			"aliases": [
+				"ZiB",
+				"zebibytes"
+			],
+			"explain": {
+				"standard": "About 18% bigger than a zettabyte; the IEC added it in 2005, with yobi, so every metric prefix had a binary twin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yobibyte",
+			"label": "Yobibyte",
+			"wikidata": "Q79781",
+			"aliases": [
+				"YiB",
+				"yobibytes"
+			],
+			"explain": {
+				"standard": "About 21% bigger than a yottabyte; that gap was only 2.4% at the kilo step"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robibyte",
+			"label": "Robibyte",
+			"wikidata": "Q116481010",
+			"aliases": [
+				"RiB",
+				"robibytes"
+			],
+			"explain": {
+				"standard": "About 24% bigger than a ronnabyte; its prefix robi arrived in 2025, three years after ronna"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quebibyte",
+			"label": "Quebibyte",
+			"wikidata": "Q121037570",
+			"aliases": [
+				"QiB",
+				"quebibytes"
+			],
+			"explain": {
+				"standard": "The tenth and top step of the IEC binary ladder, about 27% bigger than a quettabyte; its prefix arrived in 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Binary_prefix#Definitions",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kibibit",
+			"label": "Kibibit",
+			"wikidata": "Q3815076",
+			"aliases": [
+				"Kibit",
+				"kibibits",
+				"Kibits"
+			],
+			"explain": {
+				"standard": "1,024 bits, or 128 bytes: all the RAM an Atari 2600 game console had"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mebibit",
+			"label": "Mebibit",
+			"wikidata": "Q1194580",
+			"aliases": [
+				"Mibit",
+				"mebibits",
+				"Mibits"
+			],
+			"explain": {
+				"standard": "1,048,576 bits, or 128 kibibytes; about the memory of an 8-bit home computer such as the Commodore 128"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gibibit",
+			"label": "Gibibit",
+			"wikidata": "Q1204894",
+			"aliases": [
+				"Gibit",
+				"gibibits",
+				"Gibits"
+			],
+			"explain": {
+				"standard": "1,073,741,824 bits, or 128 mebibytes; a compact disc holds about five of them (650 mebibytes)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tebibit",
+			"label": "Tebibit",
+			"wikidata": "Q389062",
+			"aliases": [
+				"Tibit",
+				"tebibits",
+				"Tibits"
+			],
+			"explain": {
+				"standard": "Exactly 2^40 bits, 128 gibibytes; the largest known genome, that of Polychaos dubium, is estimated at about that size"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pebibit",
+			"label": "Pebibit",
+			"wikidata": "Q1351334",
+			"aliases": [
+				"Pibit",
+				"pebibits",
+				"Pibits"
+			],
+			"explain": {
+				"standard": "Exactly 2^50 bits, or 128 tebibytes, about 12.6% more than a petabit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exbibit",
+			"label": "Exbibit",
+			"wikidata": "Q1351253",
+			"aliases": [
+				"Eibit",
+				"exbibits",
+				"Eibits"
+			],
+			"explain": {
+				"standard": "Exactly 128 pebibytes: the most storage that the ATA-6 disk standard of 2002 could handle with its 48-bit addresses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zebibit",
+			"label": "Zebibit",
+			"wikidata": "Q1042866",
+			"aliases": [
+				"Zibit",
+				"zebibits",
+				"Zibits"
+			],
+			"explain": {
+				"standard": "1,024 exbibits; a gram of DNA could hold about three of them (3.4 × 10^21 bits)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yobibit",
+			"label": "Yobibit",
+			"wikidata": "Q855161",
+			"aliases": [
+				"Yibit",
+				"yobibits",
+				"Yibits"
+			],
+			"explain": {
+				"standard": "1,024 zebibits, about twice the information estimated to sit in 12 grams of graphite"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robibit",
+			"label": "Robibit",
+			"wikidata": "Q131395783",
+			"aliases": [
+				"Ribit",
+				"robibits",
+				"Ribits"
+			],
+			"explain": {
+				"standard": "2^90 bits, about 24% more than a ronnabit; its prefix robi was only added in 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quebibit",
+			"label": "Quebibit",
+			"wikidata": "Q131395793",
+			"aliases": [
+				"Qibit",
+				"quebibits",
+				"Qibits"
+			],
+			"explain": {
+				"standard": "1,024 robibits, or 2^100 bits, written Qibit; about 27% more than a quettabit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orders_of_magnitude_(data)#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "page",
+			"label": "Page",
+			"wikidata": null,
+			"aliases": [
+				"pages",
+				"memory page",
+				"memory pages",
+				"virtual memory page"
+			],
+			"explain": {
+				"standard": "A chunk of memory moved around as one piece: 256 bytes on early Intel chips, 4,096 on Intel PCs since the 80386"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Word,_block,_and_page",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "block",
+			"label": "Block",
+			"wikidata": null,
+			"aliases": [
+				"blocks",
+				"cache block",
+				"cache blocks",
+				"cache line",
+				"cache lines",
+				"disk block",
+				"disk blocks",
+				"memory block"
+			],
+			"explain": {
+				"standard": "A run of neighbouring data that a computer handles as one piece; in some older UNIX file systems a block was 1,024 bytes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Word,_block,_and_page",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nonet",
+			"label": "Nonet",
+			"wikidata": null,
+			"aliases": [
+				"nonets"
+			],
+			"explain": {
+				"standard": "Nine bits, enough for 512 different values; the name is rarely used, though 1960s computers with nine-bit bytes were common"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "declet",
+			"label": "Declet",
+			"wikidata": null,
+			"aliases": [
+				"declets",
+				"decle"
+			],
+			"explain": {
+				"standard": "Ten bits, which hold 1,024 different values: enough for any three-digit decimal number from 000 to 999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Units_of_information#Obsolete_and_unusual_units",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deciban",
+			"label": "Deciban",
+			"wikidata": null,
+			"aliases": [
+				"decibans"
+			],
+			"explain": {
+				"standard": "A tenth of a ban, a unit Alan Turing and Jack Good invented at Bletchley Park to measure the information codebreakers could deduce"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hartley_(unit)#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brontobyte",
+			"label": "Brontobyte",
+			"wikidata": null,
+			"aliases": [
+				"brontobytes"
+			],
+			"explain": {
+				"standard": "An informal name for 10^27 bytes, from the unofficial prefix 'bronto', which has also been used for sizes from 10^15 up"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unit_prefix#Unofficial_prefixes",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hellabyte",
+			"label": "Hellabyte",
+			"wikidata": "Q115682597",
+			"aliases": [
+				"hellabytes"
+			],
+			"explain": {
+				"standard": "An informal name for 10^27 bytes, suggested in 2013 with the slang 'hella'; ronna became the official prefix for that size in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hella#SI_prefix",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

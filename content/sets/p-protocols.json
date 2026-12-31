@@ -1,0 +1,2175 @@
+{
+	"id": "p-protocols",
+	"title": "Internet protocols ending in P",
+	"rule": "curated",
+	"scope": "A network protocol with an article of its own on English Wikipedia, named in its List of network protocols (OSI model), its List of IP protocol numbers or its category of Internet protocols, whose usual abbreviation ends in the letter P.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "http",
+			"label": "HTTP",
+			"wikidata": "Q8777",
+			"aliases": [
+				"Hypertext Transfer Protocol",
+				"HTTP/1.1",
+				"HTTP/2",
+				"HTTP/3",
+				"HTPP",
+				"HTTTP"
+			],
+			"explain": {
+				"hard": "The request and response protocol of the web; HTTP/2 multiplexes many requests on one connection and HTTP/3 swaps TCP for QUIC"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTP",
+				"so": "http"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tcp",
+			"label": "TCP",
+			"wikidata": "Q8803",
+			"aliases": [
+				"Transmission Control Protocol"
+			],
+			"explain": {
+				"hard": "Turns unreliable IP into an ordered byte stream by numbering segments and resending lost ones, which also creates retransmission ambiguity"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Transmission Control Protocol",
+				"so": "tcp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "udp",
+			"label": "UDP",
+			"wikidata": "Q11163",
+			"aliases": [
+				"User Datagram Protocol",
+				"UPD",
+				"UDPP"
+			],
+			"explain": {
+				"hard": "Sends datagrams with no prior handshake between the two hosts, so it adds no setup delay but also gives no delivery or order guarantee"
+			},
+			"link": "https://en.wikipedia.org/wiki/User_Datagram_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "User Datagram Protocol",
+				"so": "udp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ftp",
+			"label": "FTP",
+			"wikidata": "Q42283",
+			"aliases": [
+				"File Transfer Protocol"
+			],
+			"explain": {
+				"hard": "Uses one connection for commands and another for file data, and sends passwords in plain text unless wrapped in TLS"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_Transfer_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "File Transfer Protocol",
+				"so": "ftp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "smtp",
+			"label": "SMTP",
+			"wikidata": "Q160453",
+			"aliases": [
+				"Simple Mail Transfer Protocol",
+				"ESMTP",
+				"SMPT",
+				"SMTTP"
+			],
+			"explain": {
+				"hard": "Carries outgoing email from a client to its server and onward between mail servers; reading the mail afterwards is left to IMAP or POP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Simple Mail Transfer Protocol",
+				"so": "smtp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "internet-protocol",
+			"label": "IP",
+			"wikidata": "Q8795",
+			"aliases": [
+				"Internet Protocol",
+				"IPv4",
+				"IPv6"
+			],
+			"explain": {
+				"hard": "Relays datagrams across network boundaries, hop by hop, which is the function that turns separate networks into one internet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pop",
+			"label": "POP",
+			"wikidata": "Q1268005",
+			"aliases": [
+				"POP3",
+				"Post Office Protocol"
+			],
+			"explain": {
+				"hard": "Lets a mail client pull messages down from a server, with version 3 the one in use; the usual alternative to IMAP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Post_Office_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Post Office Protocol",
+				"so": "pop3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "imap",
+			"label": "IMAP",
+			"wikidata": "Q166936",
+			"aliases": [
+				"IMAP4",
+				"Internet Message Access Protocol",
+				"IMPA"
+			],
+			"explain": {
+				"hard": "Keeps mail on the server and lets many clients manage one mailbox, including creating and renaming its folders"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Message Access Protocol",
+				"so": "imap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "snmp",
+			"label": "SNMP",
+			"wikidata": "Q184230",
+			"aliases": [
+				"Simple Network Management Protocol",
+				"SNPM"
+			],
+			"explain": {
+				"hard": "A manager polls an agent running on a router, switch or printer to read its counters and change its settings, over UDP port 161"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Simple Network Management Protocol",
+				"so": "snmp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ntp",
+			"label": "NTP",
+			"wikidata": "Q217491",
+			"aliases": [
+				"Network Time Protocol"
+			],
+			"explain": {
+				"hard": "Keeps clocks in step across networks with variable delay; David Mills at Delaware designed it, and it ran before 1985"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_Time_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Network Time Protocol",
+				"so": "ntp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rip",
+			"label": "RIP",
+			"wikidata": "Q207580",
+			"aliases": [
+				"Routing Information Protocol",
+				"RIPng"
+			],
+			"explain": {
+				"hard": "Routes by counting hops and treats 15 as the longest allowed path, which caps the size of network it can serve"
+			},
+			"link": "https://en.wikipedia.org/wiki/Routing_Information_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Routing Information Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bgp",
+			"label": "BGP",
+			"wikidata": "Q11155",
+			"aliases": [
+				"Border Gateway Protocol"
+			],
+			"explain": {
+				"hard": "Autonomous systems tell each other which networks they can reach, and each chooses routes by the paths advertised and its own policies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Border Gateway Protocol",
+				"so": "bgp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "arp",
+			"label": "ARP",
+			"wikidata": "Q15171",
+			"aliases": [
+				"Address Resolution Protocol",
+				"ARPP"
+			],
+			"explain": {
+				"hard": "Asks the local link who owns an IPv4 address and gets back a MAC address; RFC 826 fixed it in 1982"
+			},
+			"link": "https://en.wikipedia.org/wiki/Address_Resolution_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Address Resolution Protocol",
+				"so": "arp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dhcp",
+			"label": "DHCP",
+			"wikidata": "Q11166",
+			"aliases": [
+				"Dynamic Host Configuration Protocol",
+				"DCHP"
+			],
+			"explain": {
+				"hard": "Hands a device an IP address and settings such as the gateway the moment it joins a network, so nobody types them in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dynamic Host Configuration Protocol",
+				"so": "dhcp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bootp",
+			"label": "BOOTP",
+			"wikidata": "Q753479",
+			"aliases": [
+				"Bootstrap Protocol"
+			],
+			"explain": {
+				"hard": "Gave a machine its IP address from a configuration server (RFC 951, 1985); DHCP was built as an extension of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bootstrap_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bootstrap Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icmp",
+			"label": "ICMP",
+			"wikidata": "Q13162",
+			"aliases": [
+				"Internet Control Message Protocol",
+				"ICPM",
+				"ICMPv6"
+			],
+			"explain": {
+				"hard": "Routers report errors such as an unreachable host in these messages, and ping works by sending its echo request and reply"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Control_Message_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Control Message Protocol",
+				"so": "icmp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "igmp",
+			"label": "IGMP",
+			"wikidata": "Q14149",
+			"aliases": [
+				"Internet Group Management Protocol"
+			],
+			"explain": {
+				"hard": "Hosts on IPv4 networks tell their neighbouring routers which multicast groups they want, so streams are forwarded only where wanted"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Group_Management_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Group Management Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sip",
+			"label": "SIP",
+			"wikidata": "Q191018",
+			"aliases": [
+				"Session Initiation Protocol"
+			],
+			"explain": {
+				"hard": "Rings, answers and hangs up calls: it sets up and ends voice, video and messaging sessions, and it signals VoLTE calls on phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Session_Initiation_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Session Initiation Protocol",
+				"so": "sip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rtp",
+			"label": "RTP",
+			"wikidata": "Q321213",
+			"aliases": [
+				"Real-time Transport Protocol"
+			],
+			"explain": {
+				"hard": "Packages audio and video into timed packets for telephony and streaming, and carries the media in WebRTC calls"
+			},
+			"link": "https://en.wikipedia.org/wiki/Real-time_Transport_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Real-time Transport Protocol",
+				"so": "rtp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rtsp",
+			"label": "RTSP",
+			"wikidata": "Q682598",
+			"aliases": [
+				"Real-Time Streaming Protocol"
+			],
+			"explain": {
+				"hard": "A remote control for a media server: its commands play, pause and tear down streams, while the media itself travels separately"
+			},
+			"link": "https://en.wikipedia.org/wiki/Real-Time_Streaming_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Real-Time Streaming Protocol",
+				"so": "rtsp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rtcp",
+			"label": "RTCP",
+			"wikidata": "Q749940",
+			"aliases": [
+				"RTP Control Protocol"
+			],
+			"explain": {
+				"hard": "Travels beside RTP carrying statistics and control information for the session, but never any media itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/RTP_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "RTP Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sctp",
+			"label": "SCTP",
+			"wikidata": "Q576997",
+			"aliases": [
+				"Stream Control Transmission Protocol"
+			],
+			"explain": {
+				"hard": "Message-oriented like UDP yet reliable and congestion-controlled like TCP; it was first meant to carry telephone SS7 signalling over IP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stream Control Transmission Protocol",
+				"so": "sctp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dccp",
+			"label": "DCCP",
+			"wikidata": "Q1049960",
+			"aliases": [
+				"Datagram Congestion Control Protocol"
+			],
+			"explain": {
+				"hard": "Gives datagrams a connection and congestion control but no promise of delivery; the IETF published it as RFC 4340 in March 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Datagram_Congestion_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Datagram Congestion Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tftp",
+			"label": "TFTP",
+			"wikidata": "Q612640",
+			"aliases": [
+				"Trivial File Transfer Protocol",
+				"TFPT"
+			],
+			"explain": {
+				"hard": "So bare-bones that devices use it early in booting to fetch an operating system or firmware image from a file server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trivial File Transfer Protocol",
+				"so": "tftp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sftp",
+			"label": "SFTP",
+			"wikidata": "Q1126823",
+			"aliases": [
+				"SSH File Transfer Protocol",
+				"Secure File Transfer Protocol",
+				"SFPT"
+			],
+			"explain": {
+				"hard": "Offers file access and transfer over an SSH 2.0 session; the IETF designed it as an SSH extension, not as FTP with encryption added"
+			},
+			"link": "https://en.wikipedia.org/wiki/SSH_File_Transfer_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "SSH File Transfer Protocol",
+				"so": "sftp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scp",
+			"label": "SCP",
+			"wikidata": "Q1135046",
+			"aliases": [
+				"Secure copy protocol",
+				"Secure copy"
+			],
+			"explain": {
+				"hard": "Copies files between hosts over SSH, and the name covers both the protocol and the command-line program that speaks it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Secure_copy_protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Secure copy protocol",
+				"so": "scp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ldap",
+			"label": "LDAP",
+			"wikidata": "Q188816",
+			"aliases": [
+				"Lightweight Directory Access Protocol",
+				"LDPA"
+			],
+			"explain": {
+				"hard": "Reads and searches directory data, such as who is in an organisation, modelled on the X.500 directory standard; RFC 4510 is its roadmap"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lightweight Directory Access Protocol",
+				"so": "ldap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "serial-line-internet-protocol",
+			"label": "SLIP",
+			"wikidata": "Q1342337",
+			"aliases": [
+				"Serial Line Internet Protocol"
+			],
+			"explain": {
+				"hard": "Wraps IP packets for a serial port with minimal overhead; PCs moved on to PPP, but microcontrollers still prefer it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Serial_Line_Internet_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Serial Line Internet Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "point-to-point-protocol",
+			"label": "PPP",
+			"wikidata": "Q215179",
+			"aliases": [
+				"Point-to-Point Protocol"
+			],
+			"explain": {
+				"hard": "A link-layer protocol between two directly joined routers, adding loop detection, authentication, encryption and compression"
+			},
+			"link": "https://en.wikipedia.org/wiki/Point-to-Point_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Point-to-Point Protocol",
+				"so": "ppp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pptp",
+			"label": "PPTP",
+			"wikidata": "Q1163955",
+			"aliases": [
+				"Point-to-Point Tunneling Protocol",
+				"Point-to-Point Tunnelling Protocol"
+			],
+			"explain": {
+				"hard": "An obsolete way to build a VPN, still remembered for its well-known security problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Point-to-Point_Tunneling_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Point-to-Point Tunneling Protocol",
+				"so": "pptp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "l2tp",
+			"label": "L2TP",
+			"wikidata": "Q546739",
+			"aliases": [
+				"Layer 2 Tunneling Protocol",
+				"Layer 2 Tunnelling Protocol",
+				"L2TP/IPsec"
+			],
+			"explain": {
+				"hard": "A VPN tunnel that encrypts nothing but its own control messages, which is why IPsec is often layered over it to protect the contents"
+			},
+			"link": "https://en.wikipedia.org/wiki/Layer_2_Tunneling_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Layer 2 Tunneling Protocol",
+				"so": "l2tp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "egp",
+			"label": "EGP",
+			"wikidata": "Q1385050",
+			"aliases": [
+				"Exterior Gateway Protocol"
+			],
+			"explain": {
+				"hard": "Let the Internet's separate networks swap routes from the mid-1980s, until BGP took over around the mid-1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Exterior_Gateway_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Exterior Gateway Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rdp",
+			"label": "RDP",
+			"wikidata": "Q49150",
+			"aliases": [
+				"Remote Desktop Protocol"
+			],
+			"explain": {
+				"hard": "Microsoft's protocol for a graphical session on another machine; server and professional Windows ship an RDP server, on port 3389"
+			},
+			"link": "https://en.wikipedia.org/wiki/Remote_Desktop_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Remote Desktop Protocol",
+				"so": "rdp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "reliable-data-protocol",
+			"label": "Reliable Data Protocol",
+			"wikidata": "Q48739717",
+			"aliases": [],
+			"explain": {
+				"hard": "Moves bulk data reliably, defined in RFC 908 and updated in RFC 1151, with remote loading and debugging of machines in mind"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reliable_Data_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reliable Data Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rsvp",
+			"label": "RSVP",
+			"wikidata": "Q640435",
+			"aliases": [
+				"Resource Reservation Protocol"
+			],
+			"explain": {
+				"hard": "The receiver asks each router along a path to set aside capacity; it reserves resources but carries no application data itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Resource_Reservation_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Resource Reservation Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vrrp",
+			"label": "VRRP",
+			"wikidata": "Q1244243",
+			"aliases": [
+				"Virtual Router Redundancy Protocol"
+			],
+			"explain": {
+				"hard": "Several physical routers share one virtual IP address, so the default gateway survives the failure of any one of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virtual_Router_Redundancy_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Virtual Router Redundancy Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hsrp",
+			"label": "HSRP",
+			"wikidata": "Q1630757",
+			"aliases": [
+				"Hot Standby Router Protocol"
+			],
+			"explain": {
+				"hard": "Cisco's own take on a fault-tolerant default gateway, laid out in RFC 2281 in 1998; a second version added IPv6 with no RFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hot_Standby_Router_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hot Standby Router Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "glbp",
+			"label": "GLBP",
+			"wikidata": "Q3099269",
+			"aliases": [
+				"Gateway Load Balancing Protocol"
+			],
+			"explain": {
+				"hard": "Cisco's answer to the limits of other first-hop redundancy protocols: it also shares traffic over several gateways at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gateway_Load_Balancing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gateway Load Balancing Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lldp",
+			"label": "LLDP",
+			"wikidata": "Q742003",
+			"aliases": [
+				"Link Layer Discovery Protocol"
+			],
+			"explain": {
+				"hard": "Devices on an Ethernet LAN advertise their identity, capabilities and neighbours to the device at the other end of the cable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Link_Layer_Discovery_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Link Layer Discovery Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cdp",
+			"label": "CDP",
+			"wikidata": "Q1093194",
+			"aliases": [
+				"Cisco Discovery Protocol"
+			],
+			"explain": {
+				"hard": "Keith McCloghrie and Dino Farinacci made it at Cisco in 1994 so directly connected Cisco devices share their OS version and IP address"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cisco_Discovery_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cisco Discovery Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ndp",
+			"label": "NDP",
+			"wikidata": "Q1547947",
+			"aliases": [
+				"Neighbor Discovery Protocol",
+				"Neighbour Discovery Protocol"
+			],
+			"explain": {
+				"hard": "IPv6's stand-in for ARP and router discovery, built on five ICMPv6 message types; it also notices when a neighbour stops answering"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neighbor_Discovery_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Neighbor Discovery Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stp",
+			"label": "STP",
+			"wikidata": "Q852555",
+			"aliases": [
+				"Spanning Tree Protocol"
+			],
+			"explain": {
+				"hard": "Switches elect one root bridge and block every redundant link, preventing loops, and reopen a blocked link if the preferred one fails"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spanning_Tree_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spanning Tree Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vtp",
+			"label": "VTP",
+			"wikidata": "Q1382530",
+			"aliases": [
+				"VLAN Trunking Protocol"
+			],
+			"explain": {
+				"hard": "A Cisco protocol that copies VLAN definitions to every switch in a domain, so a VLAN is created once rather than on each switch"
+			},
+			"link": "https://en.wikipedia.org/wiki/VLAN_Trunking_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "VLAN Trunking Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dtp",
+			"label": "DTP",
+			"wikidata": "Q826835",
+			"aliases": [
+				"Dynamic Trunking Protocol"
+			],
+			"explain": {
+				"hard": "Two Cisco switches use it to negotiate on their own whether a link becomes a VLAN trunk, and whether it uses 802.1Q or ISL"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dynamic_Trunking_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dynamic Trunking Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nntp",
+			"label": "NNTP",
+			"wikidata": "Q219730",
+			"aliases": [
+				"Network News Transfer Protocol"
+			],
+			"explain": {
+				"hard": "Moves Usenet articles between news servers and lets readers fetch and post them; Brian Kantor and Phil Lapsley wrote its RFC 977"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_News_Transfer_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Network News Transfer Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xmpp",
+			"label": "XMPP",
+			"wikidata": "Q188951",
+			"aliases": [
+				"Extensible Messaging and Presence Protocol",
+				"Jabber"
+			],
+			"explain": {
+				"hard": "Chat built on streamed XML with no central server: anyone can run one and users get a Jabber ID like an email address"
+			},
+			"link": "https://en.wikipedia.org/wiki/XMPP",
+			"facts": {},
+			"lookup": {
+				"wiki": "XMPP",
+				"so": "xmpp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "smpp",
+			"label": "SMPP",
+			"wikidata": "Q1886728",
+			"aliases": [
+				"Short Message Peer-to-Peer"
+			],
+			"explain": {
+				"hard": "The telecom interface through which outside messaging entities hand text messages to the SMS centre of a mobile operator"
+			},
+			"link": "https://en.wikipedia.org/wiki/Short_Message_Peer-to-Peer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Short Message Peer-to-Peer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ssdp",
+			"label": "SSDP",
+			"wikidata": "Q1089572",
+			"aliases": [
+				"Simple Service Discovery Protocol"
+			],
+			"explain": {
+				"hard": "Devices announce themselves and find each other with no configuration server; Microsoft and HP drafted it in 1999 for UPnP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Simple Service Discovery Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "upnp",
+			"label": "UPnP",
+			"wikidata": "Q284935",
+			"aliases": [
+				"Universal Plug and Play"
+			],
+			"explain": {
+				"hard": "A bundle of protocols letting printers, gateways and access points discover each other at home; only UPnP and UPnP+ are trademarked"
+			},
+			"link": "https://en.wikipedia.org/wiki/UPnP",
+			"facts": {},
+			"lookup": {
+				"wiki": "UPnP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wap",
+			"label": "WAP",
+			"wikidata": "Q186224",
+			"aliases": [
+				"Wireless Application Protocol"
+			],
+			"explain": {
+				"hard": "Introduced in 1999 to let early mobile phones browse news and weather pages, with Japan's i-mode as its rival; now obsolete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wireless_Application_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wireless Application Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coap",
+			"label": "CoAP",
+			"wikidata": "Q5164354",
+			"aliases": [
+				"Constrained Application Protocol"
+			],
+			"explain": {
+				"hard": "A lean UDP-based protocol, defined in RFC 7252, for tiny devices that must talk to the wider Internet; it has even run over SMS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Constrained_Application_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Constrained Application Protocol",
+				"so": "coap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "amqp",
+			"label": "AMQP",
+			"wikidata": "Q379626",
+			"aliases": [
+				"Advanced Message Queuing Protocol"
+			],
+			"explain": {
+				"hard": "An open wire protocol for message-oriented middleware, with queuing, routing, reliability and security as its defining features"
+			},
+			"link": "https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Advanced Message Queuing Protocol",
+				"so": "amqp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "stomp",
+			"label": "STOMP",
+			"wikidata": "Q3500209",
+			"aliases": [
+				"Streaming Text Oriented Messaging Protocol",
+				"Simple Text Oriented Messaging Protocol",
+				"TTMP"
+			],
+			"explain": {
+				"hard": "A plain-text wire format that lets a client talk to any message broker supporting it; it was first called TTMP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Streaming_Text_Oriented_Messaging_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Streaming Text Oriented Messaging Protocol",
+				"so": "stomp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "icap",
+			"label": "ICAP",
+			"wikidata": "Q177827",
+			"aliases": [
+				"Internet Content Adaptation Protocol"
+			],
+			"explain": {
+				"hard": "An HTTP-like protocol that lets a proxy hand traffic to outside servers for virus scanning, content filtering or translation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Content_Adaptation_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Content Adaptation Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wccp",
+			"label": "WCCP",
+			"wikidata": "Q2042840",
+			"aliases": [
+				"Web Cache Communication Protocol"
+			],
+			"explain": {
+				"hard": "A Cisco protocol that redirects traffic flows to caches in real time, with built-in load balancing and failover"
+			},
+			"link": "https://en.wikipedia.org/wiki/Web_Cache_Communication_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Web Cache Communication Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chap",
+			"label": "CHAP",
+			"wikidata": "Q1060131",
+			"aliases": [
+				"Challenge-Handshake Authentication Protocol"
+			],
+			"explain": {
+				"hard": "Checks a user for PPP with a challenge and hashed response rather than sending a password; RADIUS and Diameter carry it too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Challenge-Handshake_Authentication_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Challenge-Handshake Authentication Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pap",
+			"label": "PAP",
+			"wikidata": "Q959710",
+			"aliases": [
+				"Password Authentication Protocol"
+			],
+			"explain": {
+				"hard": "The simplest PPP login: the user and password simply cross the link, as RFC 1334 specifies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Password_Authentication_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Password Authentication Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eap",
+			"label": "EAP",
+			"wikidata": "Q1146165",
+			"aliases": [
+				"Extensible Authentication Protocol"
+			],
+			"explain": {
+				"hard": "Not one login method but a framework that carries many, which is why Wi-Fi and network access can swap methods freely; RFC 3748"
+			},
+			"link": "https://en.wikipedia.org/wiki/Extensible_Authentication_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Extensible Authentication Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peap",
+			"label": "PEAP",
+			"wikidata": "Q2314635",
+			"aliases": [
+				"Protected Extensible Authentication Protocol",
+				"Protected EAP"
+			],
+			"explain": {
+				"hard": "Wraps EAP inside an encrypted, authenticated TLS tunnel to fix EAP's assumption that its link was already protected"
+			},
+			"link": "https://en.wikipedia.org/wiki/Protected_Extensible_Authentication_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Protected Extensible Authentication Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lcp",
+			"label": "LCP",
+			"wikidata": "Q1826817",
+			"aliases": [
+				"Link Control Protocol"
+			],
+			"explain": {
+				"hard": "The first thing both ends of a PPP link do is swap LCP packets to agree the terms of the connection that follows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Link_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Link Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipcp",
+			"label": "IPCP",
+			"wikidata": "Q1667988",
+			"aliases": [
+				"Internet Protocol Control Protocol"
+			],
+			"explain": {
+				"hard": "The PPP stage that configures IP: it sets the addresses and switches the IP protocol modules on and off at both ends of the link"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Protocol_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Protocol Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ldp",
+			"label": "LDP",
+			"wikidata": "Q1288390",
+			"aliases": [
+				"Label Distribution Protocol"
+			],
+			"explain": {
+				"hard": "MPLS routers swap label mappings with their LDP peers to build the label-switched paths that traffic follows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Label_Distribution_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Label Distribution Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hip",
+			"label": "HIP",
+			"wikidata": "Q1541964",
+			"aliases": [
+				"Host Identity Protocol"
+			],
+			"explain": {
+				"hard": "Splits an IP address's two jobs, who a host is and where it is, so a machine keeps its identity while its address changes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Host_Identity_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Host Identity Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rtmp",
+			"label": "RTMP",
+			"wikidata": "Q787012",
+			"aliases": [
+				"Real-Time Messaging Protocol"
+			],
+			"explain": {
+				"hard": "Macromedia made it to stream between Flash Player and its server; Adobe later published an incomplete public specification"
+			},
+			"link": "https://en.wikipedia.org/wiki/Real-Time_Messaging_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Real-Time Messaging Protocol",
+				"so": "rtmp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ptp",
+			"label": "PTP",
+			"wikidata": "Q1143243",
+			"aliases": [
+				"Precision Time Protocol"
+			],
+			"explain": {
+				"hard": "Syncs clocks more tightly than NTP, to under a microsecond on a LAN, for uses such as timing financial deals and phone towers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Precision_Time_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Precision Time Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "isakmp",
+			"label": "ISAKMP",
+			"wikidata": "Q1667995",
+			"aliases": [
+				"Internet Security Association and Key Management Protocol"
+			],
+			"explain": {
+				"hard": "Defines how two ends set up a security association and keys, as a framework left independent of any particular key exchange"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Security_Association_and_Key_Management_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Security Association and Key Management Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipp",
+			"label": "IPP",
+			"wikidata": "Q1667982",
+			"aliases": [
+				"Internet Printing Protocol"
+			],
+			"explain": {
+				"hard": "Clients send print jobs to a printer or print server over a network or USB, and can ask about the printer's status"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Printing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Printing Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slp",
+			"label": "SLP",
+			"wikidata": "Q897701",
+			"aliases": [
+				"Service Location Protocol"
+			],
+			"explain": {
+				"hard": "Finds printers and servers on a LAN with no prior configuration, scaling from home networks to enterprises; RFC 2608"
+			},
+			"link": "https://en.wikipedia.org/wiki/Service_Location_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Service Location Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-control-protocol",
+			"label": "PCP",
+			"wikidata": "Q17156884",
+			"aliases": [
+				"Port Control Protocol"
+			],
+			"explain": {
+				"hard": "Lets a host ask the NAT router upstream to open specific ports for it, on IPv4 or IPv6 networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Port_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Port Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nat-pmp",
+			"label": "NAT-PMP",
+			"wikidata": "Q497452",
+			"aliases": [
+				"NAT Port Mapping Protocol"
+			],
+			"explain": {
+				"hard": "Learns a gateway's external IPv4 address and sets up port forwarding automatically, with no user effort"
+			},
+			"link": "https://en.wikipedia.org/wiki/NAT_Port_Mapping_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "NAT Port Mapping Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sap",
+			"label": "SAP",
+			"wikidata": "Q1424967",
+			"aliases": [
+				"Session Announcement Protocol"
+			],
+			"explain": {
+				"hard": "An experimental protocol that advertises multicast sessions, usually describing them in SDP and sending the notices over UDP multicast"
+			},
+			"link": "https://en.wikipedia.org/wiki/Session_Announcement_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Session Announcement Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "srtp",
+			"label": "SRTP",
+			"wikidata": "Q1529243",
+			"aliases": [
+				"Secure Real-time Transport Protocol",
+				"Secure RTP"
+			],
+			"explain": {
+				"hard": "A profile of RTP that adds encryption, message authentication and replay protection to the media stream"
+			},
+			"link": "https://en.wikipedia.org/wiki/Secure_Real-time_Transport_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Secure Real-time Transport Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mgcp",
+			"label": "MGCP",
+			"wikidata": "Q1483431",
+			"aliases": [
+				"Media Gateway Control Protocol"
+			],
+			"explain": {
+				"hard": "Call control that lets VoIP systems run media gateways connected to the traditional telephone network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Media_Gateway_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Media Gateway Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sdp",
+			"label": "SDP",
+			"wikidata": "Q1148274",
+			"aliases": [
+				"Session Description Protocol"
+			],
+			"explain": {
+				"hard": "A text format, not a transport, for describing a call or stream so that SIP and RTSP can announce and invite"
+			},
+			"link": "https://en.wikipedia.org/wiki/Session_Description_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Session Description Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hmp",
+			"label": "HMP",
+			"wikidata": "Q5909221",
+			"aliases": [
+				"Host Monitoring Protocol"
+			],
+			"explain": {
+				"hard": "A retired protocol for monitoring hosts in the TCP/IP suite, specified in RFC 869 and given IP protocol number 20"
+			},
+			"link": "https://en.wikipedia.org/wiki/Host_Monitoring_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Host Monitoring Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ggp",
+			"label": "GGP",
+			"wikidata": "Q5527193",
+			"aliases": [
+				"Gateway-to-Gateway Protocol"
+			],
+			"explain": {
+				"hard": "An obsolete protocol, first outlined in 1982, with which Internet gateways routed datagrams among themselves"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gateway-to-Gateway_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gateway-to-Gateway Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xtp",
+			"label": "XTP",
+			"wikidata": "Q8044996",
+			"aliases": [
+				"Xpress Transport Protocol"
+			],
+			"explain": {
+				"hard": "A high-speed transport promoted by the XTP Forum as a TCP replacement, with one packet-exchange scheme for every kind of traffic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xpress_Transport_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xpress Transport Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "igrp",
+			"label": "IGRP",
+			"wikidata": "Q784844",
+			"aliases": [
+				"Interior Gateway Routing Protocol"
+			],
+			"explain": {
+				"hard": "Cisco's distance-vector routing inside an autonomous system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interior_Gateway_Routing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Interior Gateway Routing Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmip",
+			"label": "CMIP",
+			"wikidata": "Q2626647",
+			"aliases": [
+				"Common Management Information Protocol"
+			],
+			"explain": {
+				"hard": "The network management protocol that the OSI model itself specified"
+			},
+			"link": "https://en.wikipedia.org/wiki/Common_Management_Information_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Common Management Information Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "epp",
+			"label": "EPP",
+			"wikidata": "Q197876",
+			"aliases": [
+				"Extensible Provisioning Protocol"
+			],
+			"explain": {
+				"hard": "ICANN's registry contract requires it, so every generic top-level domain registry takes registrations through EPP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Extensible_Provisioning_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Extensible Provisioning Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lmtp",
+			"label": "LMTP",
+			"wikidata": "Q1867169",
+			"aliases": [
+				"Local Mail Transfer Protocol"
+			],
+			"explain": {
+				"hard": "An SMTP variant (RFC 2033, 1996) for a receiving side that keeps no mail queue, such as a final delivery agent"
+			},
+			"link": "https://en.wikipedia.org/wiki/Local_Mail_Transfer_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Local Mail Transfer Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "msnp",
+			"label": "MSNP",
+			"wikidata": "Q2159843",
+			"aliases": [
+				"Microsoft Notification Protocol",
+				"MSN Messenger Protocol"
+			],
+			"explain": {
+				"hard": "Spoken by MSN Messenger from 1999 and by Skype from 2014 until April 2019; Pidgin and Trillian spoke it too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Notification_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft Notification Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icp",
+			"label": "ICP",
+			"wikidata": "Q763118",
+			"aliases": [
+				"Internet Cache Protocol"
+			],
+			"explain": {
+				"hard": "Web caches ask their neighbours over UDP which of them holds an object, so a request goes to the best source"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Cache_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Cache Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gtp",
+			"label": "GTP",
+			"wikidata": "Q1486488",
+			"aliases": [
+				"GPRS Tunnelling Protocol",
+				"GPRS Tunneling Protocol"
+			],
+			"explain": {
+				"hard": "Splits into GTP-C for signalling, GTP-U for user data and GTP prime for charging records sent to billing"
+			},
+			"link": "https://en.wikipedia.org/wiki/GPRS_Tunnelling_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "GPRS Tunnelling Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "9p",
+			"label": "9P",
+			"wikidata": "Q1207141",
+			"aliases": [
+				"Plan 9 protocol"
+			],
+			"explain": {
+				"hard": "Plan 9's single protocol for reaching its resources, where windows, connections and processes are all files"
+			},
+			"link": "https://en.wikipedia.org/wiki/9P_(protocol)",
+			"facts": {},
+			"lookup": {
+				"wiki": "9P (protocol)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "afp",
+			"label": "AFP",
+			"wikidata": "Q621240",
+			"aliases": [
+				"Apple Filing Protocol",
+				"AppleTalk Filing Protocol"
+			],
+			"explain": {
+				"hard": "Apple's file service for the Mac, supporting resource forks and Unicode names; it was originally called AppleTalk Filing Protocol"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Filing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apple Filing Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mrcp",
+			"label": "MRCP",
+			"wikidata": "Q1916177",
+			"aliases": [
+				"Media Resource Control Protocol"
+			],
+			"explain": {
+				"hard": "Lets a client use a speech server for recognition and synthesis, setting up its sessions through SIP or RTSP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Media_Resource_Control_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Media Resource Control Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fxp",
+			"label": "FXP",
+			"wikidata": "Q1929728",
+			"aliases": [
+				"File eXchange Protocol"
+			],
+			"explain": {
+				"hard": "Lets a slow client order one FTP server to send files to another; servers often disable it by default over the FTP bounce risk"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_eXchange_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "File eXchange Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ocsp",
+			"label": "OCSP",
+			"wikidata": "Q603970",
+			"aliases": [
+				"Online Certificate Status Protocol"
+			],
+			"explain": {
+				"hard": "Asks whether one X.509 certificate has been revoked, avoiding the need to download whole revocation lists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Online_Certificate_Status_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Online Certificate Status Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scep",
+			"label": "SCEP",
+			"wikidata": "Q3484689",
+			"aliases": [
+				"Simple Certificate Enrollment Protocol"
+			],
+			"explain": {
+				"hard": "Hands out digital certificates to network equipment; older versions were a de facto standard before RFC 8894"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Certificate_Enrollment_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Simple Certificate Enrollment Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmp",
+			"label": "CMP",
+			"wikidata": "Q1056222",
+			"aliases": [
+				"Certificate Management Protocol"
+			],
+			"explain": {
+				"hard": "The IETF-standardised way for a client to request public-key certificates inside a PKI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Certificate_Management_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Certificate Management Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rdap",
+			"label": "RDAP",
+			"wikidata": "Q25099349",
+			"aliases": [
+				"Registration Data Access Protocol"
+			],
+			"explain": {
+				"hard": "The IETF's 2015 successor to WHOIS for looking up who registered a domain or address block"
+			},
+			"link": "https://en.wikipedia.org/wiki/Registration_Data_Access_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Registration Data Access Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rudp",
+			"label": "RUDP",
+			"wikidata": "Q2387128",
+			"aliases": [
+				"Reliable User Datagram Protocol"
+			],
+			"explain": {
+				"hard": "Bell Labs designed it for Plan 9 as a middle path: guaranteed packet order without TCP's overhead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reliable_User_Datagram_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reliable User Datagram Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "utp",
+			"label": "uTP",
+			"wikidata": "Q1063888",
+			"aliases": [
+				"Micro Transport Protocol",
+				"µTP"
+			],
+			"explain": {
+				"hard": "BitTorrent's UDP-based variant, meant to ease the latency and congestion problems of BitTorrent over TCP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Micro_Transport_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Micro Transport Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dvmrp",
+			"label": "DVMRP",
+			"wikidata": "Q1229379",
+			"aliases": [
+				"Distance Vector Multicast Routing Protocol"
+			],
+			"explain": {
+				"hard": "Defined in RFC 1075, it carried IP multicast between routers and formed the basis of the old Mbone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Distance_Vector_Multicast_Routing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Distance Vector Multicast Routing Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "msdp",
+			"label": "MSDP",
+			"wikidata": "Q6934586",
+			"aliases": [
+				"Multicast Source Discovery Protocol"
+			],
+			"explain": {
+				"hard": "Became the de facto IPv4 standard for inter-domain multicast even though development stopped in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multicast_Source_Discovery_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multicast Source Discovery Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "msp",
+			"label": "MSP",
+			"wikidata": "Q6821798",
+			"aliases": [
+				"Message Send Protocol"
+			],
+			"explain": {
+				"hard": "A tiny application protocol for sending a short message to a node, published in 1990 and revised in 1992"
+			},
+			"link": "https://en.wikipedia.org/wiki/Message_Send_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Message Send Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ltp",
+			"label": "LTP",
+			"wikidata": "Q6543508",
+			"aliases": [
+				"Licklider Transmission Protocol"
+			],
+			"explain": {
+				"hard": "Built for links in deep space, and usually the layer beneath the Bundle Protocols"
+			},
+			"link": "https://en.wikipedia.org/wiki/Licklider_Transmission_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Licklider Transmission Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "soap",
+			"label": "SOAP",
+			"wikidata": "Q189620",
+			"aliases": [
+				"Simple Object Access Protocol"
+			],
+			"explain": {
+				"hard": "An XML message format for web services that usually travels over HTTP, though some legacy systems use SMTP"
+			},
+			"link": "https://en.wikipedia.org/wiki/SOAP",
+			"facts": {},
+			"lookup": {
+				"wiki": "SOAP",
+				"so": "soap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sstp",
+			"label": "SSTP",
+			"wikidata": "Q666515",
+			"aliases": [
+				"Secure Socket Tunneling Protocol"
+			],
+			"explain": {
+				"hard": "Carries PPP traffic for a VPN through an SSL/TLS channel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Secure_Socket_Tunneling_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Secure Socket Tunneling Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eigrp",
+			"label": "EIGRP",
+			"wikidata": "Q1091139",
+			"aliases": [
+				"Enhanced Interior Gateway Routing Protocol"
+			],
+			"explain": {
+				"hard": "Cisco's upgraded routing protocol that replaced IGRP in 1993; its details became an informational RFC only in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enhanced_Interior_Gateway_Routing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Enhanced Interior Gateway Routing Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rarp",
+			"label": "RARP",
+			"wikidata": "Q721869",
+			"aliases": [
+				"Reverse Address Resolution Protocol"
+			],
+			"explain": {
+				"hard": "Let a machine that knew only its hardware address ask for an IP address, until BOOTP and then DHCP made it obsolete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reverse_Address_Resolution_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reverse Address Resolution Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "esp",
+			"label": "ESP",
+			"wikidata": "Q7887068",
+			"aliases": [
+				"Encapsulating Security Payload",
+				"IP Encapsulating Security Payload"
+			],
+			"explain": {
+				"hard": "The IPsec part that encrypts and authenticates each packet's payload; it began as a Naval Research Laboratory project in 1992"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPsec#Encapsulating_Security_Payload",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [],
+	"apart": {}
+}

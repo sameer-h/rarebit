@@ -1,0 +1,344 @@
+{
+	"id": "s-pc-part",
+	"round": "standard",
+	"track": "gadgets",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a part inside a desktop PC",
+	"scope": "A kind of part fitted inside a desktop PC's case, such as a board, chip, drive, card or cooler.",
+	"set": "pc-parts",
+	"only": null,
+	"help": "Any part that sits inside the case. A monitor or mouse does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"pc-speaker",
+		"northbridge",
+		"floppy-drive"
+	],
+	"picks": [
+		"heat-sink",
+		"cpu-cooler",
+		"optical-drive"
+	],
+	"overrides": [],
+	"affixes": [
+		"part",
+		"parts",
+		"component",
+		"components"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"ram": [
+			"Memory",
+			"Memory stick",
+			"Memory sticks",
+			"Memory module",
+			"Memory modules",
+			"RAM stick",
+			"RAM sticks",
+			"RAM module",
+			"DIMM",
+			"DIMMs",
+			"SODIMM",
+			"DDR",
+			"DDR4",
+			"DDR5"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "outside-devices",
+			"forms": [
+				"monitor",
+				"screen",
+				"display",
+				"mouse",
+				"keyboard",
+				"printer",
+				"speakers",
+				"speaker",
+				"computer speakers",
+				"webcam",
+				"headset",
+				"headphones",
+				"microphone",
+				"scanner",
+				"external hard drive",
+				"usb stick",
+				"flash drive",
+				"touchpad",
+				"joystick",
+				"gamepad"
+			],
+			"reason": "Sits outside the case, or plugs in from outside; this question asks about parts inside the box",
+			"duringPlay": true
+		},
+		{
+			"id": "the-case",
+			"forms": [
+				"case",
+				"pc case",
+				"computer case",
+				"tower",
+				"pc tower",
+				"chassis",
+				"computer tower",
+				"cabinet"
+			],
+			"reason": "The box that holds the parts, not a part held inside it",
+			"duringPlay": true
+		},
+		{
+			"id": "bare-electronics",
+			"forms": [
+				"capacitor",
+				"capacitors",
+				"resistor",
+				"resistors",
+				"transistor",
+				"transistors",
+				"diode",
+				"led",
+				"leds",
+				"wire",
+				"wires",
+				"cable",
+				"cables",
+				"screw",
+				"screws",
+				"solder",
+				"fuse"
+			],
+			"reason": "A tiny electronic piece or the wiring and screws that hold things together; the question wants a whole named part of the computer",
+			"duringPlay": true
+		},
+		{
+			"id": "standards-and-ports",
+			"forms": [
+				"pcie",
+				"pci express",
+				"pci",
+				"sata",
+				"usb",
+				"ide",
+				"m.2",
+				"agp",
+				"hdmi",
+				"displayport",
+				"ethernet",
+				"wifi",
+				"wi-fi",
+				"bluetooth",
+				"ports",
+				"usb port",
+				"usb ports",
+				"atx",
+				"micro atx",
+				"mini itx"
+			],
+			"reason": "A standard that parts follow, or a port they offer, rather than a part itself",
+			"duringPlay": true
+		},
+		{
+			"id": "slots",
+			"forms": [
+				"slot",
+				"slots",
+				"expansion slot",
+				"pci slot",
+				"pcie slot",
+				"ram slot",
+				"memory slot",
+				"dimm slot"
+			],
+			"reason": "A connector on the board that a part pushes into; the part that goes in it is what counts",
+			"duringPlay": true
+		},
+		{
+			"id": "software",
+			"forms": [
+				"operating system",
+				"os",
+				"windows",
+				"linux",
+				"driver",
+				"drivers",
+				"software",
+				"program",
+				"programs",
+				"app",
+				"apps"
+			],
+			"reason": "Software rather than a physical part; it runs on the parts inside the machine",
+			"duringPlay": true
+		},
+		{
+			"id": "brands-and-models",
+			"forms": [
+				"intel",
+				"amd",
+				"nvidia",
+				"asus",
+				"gigabyte",
+				"msi",
+				"corsair",
+				"samsung",
+				"seagate",
+				"western digital",
+				"kingston",
+				"core i7",
+				"core i5",
+				"core i9",
+				"ryzen",
+				"geforce",
+				"radeon",
+				"rtx",
+				"pentium",
+				"celeron",
+				"athlon",
+				"threadripper",
+				"xeon",
+				"nvidia card",
+				"rtx 4090",
+				"intel core",
+				"noctua fan",
+				"geforce rtx",
+				"core i3",
+				"core ultra"
+			],
+			"reason": "A maker, or a brand or model line of a part; the question wants the kind of part, not who makes it",
+			"duringPlay": true
+		},
+		{
+			"id": "too-general",
+			"forms": [
+				"drive",
+				"drives",
+				"disk",
+				"disc",
+				"storage",
+				"card",
+				"cards",
+				"chip",
+				"chips",
+				"board",
+				"cooling",
+				"electronics",
+				"hardware",
+				"circuit",
+				"circuits"
+			],
+			"reason": "Too general: several different parts go by this word, so name the kind you mean",
+			"duringPlay": true
+		},
+		{
+			"id": "cables-and-connectors",
+			"forms": [
+				"sata cable",
+				"psu cable",
+				"power cable",
+				"pci-e cable",
+				"pcie cable",
+				"8 pin",
+				"24 pin",
+				"atx connector",
+				"molex",
+				"sata power",
+				"header",
+				"headers",
+				"cable management"
+			],
+			"reason": "A lead or plug that joins parts together, not a part itself; the question wants a named part of the computer",
+			"duringPlay": true
+		},
+		{
+			"id": "case-features",
+			"forms": [
+				"front panel",
+				"power button",
+				"reset button",
+				"gpu bracket",
+				"standoffs",
+				"standoff",
+				"brackets",
+				"dust filter"
+			],
+			"reason": "A switch, panel or fixing on the case or its frame; the question wants a part that works inside it",
+			"duringPlay": true
+		},
+		{
+			"id": "lighting",
+			"forms": [
+				"rgb",
+				"rgb lights",
+				"led strip",
+				"led strips",
+				"lighting",
+				"lights"
+			],
+			"reason": "Decoration that lights up the case; it does not do any of the computer’s work",
+			"duringPlay": true
+		},
+		{
+			"id": "cooling-loop-pieces",
+			"forms": [
+				"water pump",
+				"pump",
+				"reservoir",
+				"tubing",
+				"fan controller",
+				"heat pipe",
+				"heat pipes",
+				"heatspreader",
+				"heat spreader"
+			],
+			"reason": "A small piece of a cooling system or of the processor itself, not a part fitted in the case on its own",
+			"duringPlay": true
+		},
+		{
+			"id": "socket-types",
+			"forms": [
+				"am5",
+				"am4",
+				"lga 1700",
+				"lga 1200",
+				"lga 1151",
+				"socket am4",
+				"socket am5"
+			],
+			"reason": "One particular design of processor holder, a model of the part rather than the kind of part",
+			"duringPlay": true
+		},
+		{
+			"id": "generic-electronics",
+			"forms": [
+				"circuit board",
+				"pcb",
+				"microchip",
+				"silicon",
+				"integrated circuit"
+			],
+			"reason": "A general word for electronics; the question wants the named part of the computer",
+			"duringPlay": true
+		},
+		{
+			"id": "outside-network",
+			"forms": [
+				"modem",
+				"router",
+				"access point"
+			],
+			"reason": "A box that sits outside the computer and connects it to a network, so it is not inside the case",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

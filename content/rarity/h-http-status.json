@@ -1,0 +1,955 @@
+{
+	"prompt": "h-http-status",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "http-404",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.221071,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "http-403",
+			"signals": {
+				"panel": 0.951613,
+				"views": 0.983871,
+				"langs": 0.983871,
+				"so": 0.983871
+			},
+			"composite": 0.975968,
+			"rank": 1,
+			"share": 0.11976,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "http-301",
+			"signals": {
+				"panel": 0.919355,
+				"views": 0.951613,
+				"langs": 0.951613,
+				"so": 0.967742
+			},
+			"composite": 0.951371,
+			"rank": 2,
+			"share": 0.079976,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "http-500",
+			"signals": {
+				"panel": 0.967742,
+				"views": 0.887097,
+				"langs": 0.822581,
+				"so": 0.919355
+			},
+			"composite": 0.925403,
+			"rank": 3,
+			"share": 0.059154,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "http-302",
+			"signals": {
+				"panel": 0.870968,
+				"views": 0.935484,
+				"langs": 0.935484,
+				"so": 0.903226
+			},
+			"composite": 0.914032,
+			"rank": 4,
+			"share": 0.046495,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "http-503",
+			"signals": {
+				"panel": 0.887097,
+				"views": 0.790323,
+				"langs": 0.822581,
+				"so": 0.870968
+			},
+			"composite": 0.862823,
+			"rank": 5,
+			"share": 0.038049,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-502",
+			"signals": {
+				"panel": 0.822581,
+				"views": 0.870968,
+				"langs": 0.887097,
+				"so": 0.790323
+			},
+			"composite": 0.852661,
+			"rank": 6,
+			"share": 0.032046,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-401",
+			"signals": {
+				"panel": 0.935484,
+				"views": 0.83871,
+				"langs": 0.387097,
+				"so": 0.951613
+			},
+			"composite": 0.837016,
+			"rank": 7,
+			"share": 0.027576,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-400",
+			"signals": {
+				"panel": 0.903226,
+				"views": 0.822581,
+				"langs": 0.387097,
+				"so": 0.935484
+			},
+			"composite": 0.819758,
+			"rank": 8,
+			"share": 0.024131,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-504",
+			"signals": {
+				"panel": 0.758065,
+				"views": 0.758065,
+				"langs": 0.822581,
+				"so": 0.854839
+			},
+			"composite": 0.815323,
+			"rank": 9,
+			"share": 0.0214,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-200",
+			"signals": {
+				"panel": 0.983871,
+				"views": 0.854839,
+				"langs": 0.387097,
+				"so": 0.693548
+			},
+			"composite": 0.815081,
+			"rank": 10,
+			"share": 0.019187,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "http-405",
+			"signals": {
+				"panel": 0.701613,
+				"views": 0.725806,
+				"langs": 0.822581,
+				"so": 0.887097
+			},
+			"composite": 0.813427,
+			"rank": 11,
+			"share": 0.01736,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-303",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.919355,
+				"langs": 0.919355,
+				"so": 0.645161
+			},
+			"composite": 0.786411,
+			"rank": 12,
+			"share": 0.015829,
+			"auto": 2,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-410",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.741935,
+				"langs": 0.903226,
+				"so": 0.725806
+			},
+			"composite": 0.774234,
+			"rank": 13,
+			"share": 0.014528,
+			"auto": 2,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-307",
+			"signals": {
+				"panel": 0.733871,
+				"views": 0.693548,
+				"langs": 0.822581,
+				"so": 0.677419
+			},
+			"composite": 0.761895,
+			"rank": 14,
+			"share": 0.01341,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-429",
+			"signals": {
+				"panel": 0.806452,
+				"views": 0.806452,
+				"langs": 0.387097,
+				"so": 0.83871
+			},
+			"composite": 0.748387,
+			"rank": 15,
+			"share": 0.012441,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-451",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.967742,
+				"langs": 0.967742,
+				"so": 0.241935
+			},
+			"composite": 0.743911,
+			"rank": 16,
+			"share": 0.011593,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "http-304",
+			"signals": {
+				"panel": 0.782258,
+				"views": 0.774194,
+				"langs": 0.387097,
+				"so": 0.822581
+			},
+			"composite": 0.731411,
+			"rank": 17,
+			"share": 0.010845,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-418",
+			"signals": {
+				"panel": 0.854839,
+				"views": 0.435484,
+				"langs": 0.822581,
+				"so": 0.241935
+			},
+			"composite": 0.697903,
+			"rank": 18,
+			"share": 0.010181,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-204",
+			"signals": {
+				"panel": 0.782258,
+				"views": 0.709677,
+				"langs": 0.387097,
+				"so": 0.709677
+			},
+			"composite": 0.692782,
+			"rank": 19,
+			"share": 0.009588,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-402",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.903226,
+				"langs": 0.822581,
+				"so": 0.241935
+			},
+			"composite": 0.692379,
+			"rank": 20,
+			"share": 0.009056,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "http-201",
+			"signals": {
+				"panel": 0.83871,
+				"views": 0.629032,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.633226,
+			"rank": 21,
+			"share": 0.008575,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "http-409",
+			"signals": {
+				"panel": 0.701613,
+				"views": 0.66129,
+				"langs": 0.387097,
+				"so": 0.629032
+			},
+			"composite": 0.629637,
+			"rank": 22,
+			"share": 0.008139,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-422",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.564516,
+				"langs": 0.387097,
+				"so": 0.741935
+			},
+			"composite": 0.619718,
+			"rank": 23,
+			"share": 0.007742,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-406",
+			"signals": {
+				"panel": 0.395161,
+				"views": 0.677419,
+				"langs": 0.387097,
+				"so": 0.806452
+			},
+			"composite": 0.61875,
+			"rank": 24,
+			"share": 0.007379,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-100",
+			"signals": {
+				"panel": 0.733871,
+				"views": 0.403226,
+				"langs": 0.387097,
+				"so": 0.580645
+			},
+			"composite": 0.611653,
+			"rank": 25,
+			"share": 0.007046,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-413",
+			"signals": {
+				"panel": 0.459677,
+				"views": 0.580645,
+				"langs": 0.387097,
+				"so": 0.758065
+			},
+			"composite": 0.601411,
+			"rank": 26,
+			"share": 0.00674,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-415",
+			"signals": {
+				"panel": 0.459677,
+				"views": 0.5,
+				"langs": 0.387097,
+				"so": 0.774194
+			},
+			"composite": 0.600605,
+			"rank": 27,
+			"share": 0.006457,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-407",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.467742,
+				"langs": 0.387097,
+				"so": 0.66129
+			},
+			"composite": 0.57125,
+			"rank": 28,
+			"share": 0.006195,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-308",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.629032,
+				"langs": 0.387097,
+				"so": 0.564516
+			},
+			"composite": 0.561573,
+			"rank": 29,
+			"share": 0.005952,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "http-408",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.596774,
+				"langs": 0.387097,
+				"so": 0.548387
+			},
+			"composite": 0.545685,
+			"rank": 30,
+			"share": 0.005726,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-202",
+			"signals": {
+				"panel": 0.677419,
+				"views": 0.516129,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.533468,
+			"rank": 31,
+			"share": 0.005515,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-300",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.629032,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.505121,
+			"rank": 32,
+			"share": 0.005318,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-412",
+			"signals": {
+				"panel": 0.427419,
+				"views": 0.467742,
+				"langs": 0.387097,
+				"so": 0.596774
+			},
+			"composite": 0.50504,
+			"rank": 33,
+			"share": 0.005134,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-414",
+			"signals": {
+				"panel": 0.427419,
+				"views": 0.540323,
+				"langs": 0.387097,
+				"so": 0.5
+			},
+			"composite": 0.47879,
+			"rank": 34,
+			"share": 0.004961,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-501",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.370968,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.461089,
+			"rank": 35,
+			"share": 0.004798,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-411",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.370968,
+				"langs": 0.387097,
+				"so": 0.612903
+			},
+			"composite": 0.461048,
+			"rank": 36,
+			"share": 0.004645,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-101",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.298387,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.453468,
+			"rank": 37,
+			"share": 0.004501,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-206",
+			"signals": {
+				"panel": 0.572581,
+				"views": 0.298387,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.453468,
+			"rank": 38,
+			"share": 0.004364,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-505",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.298387,
+				"langs": 0.387097,
+				"so": 0.532258
+			},
+			"composite": 0.415121,
+			"rank": 39,
+			"share": 0.004235,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-421",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.298387,
+				"langs": 0.387097,
+				"so": 0.516129
+			},
+			"composite": 0.40746,
+			"rank": 40,
+			"share": 0.004113,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-416",
+			"signals": {
+				"panel": 0.395161,
+				"views": 0.467742,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.396331,
+			"rank": 41,
+			"share": 0.003997,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-305",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.540323,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.392137,
+			"rank": 42,
+			"share": 0.003887,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "http-417",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.419355,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.343145,
+			"rank": 43,
+			"share": 0.003783,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-207",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.370968,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.328387,
+			"rank": 44,
+			"share": 0.003683,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-423",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.233871,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.313992,
+			"rank": 45,
+			"share": 0.003588,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-431",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.233871,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.313992,
+			"rank": 46,
+			"share": 0.003498,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-205",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.185484,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.308911,
+			"rank": 47,
+			"share": 0.003412,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-426",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.185484,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.308911,
+			"rank": 48,
+			"share": 0.003329,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-511",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.185484,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.308911,
+			"rank": 49,
+			"share": 0.00325,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-102",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.145161,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.304677,
+			"rank": 50,
+			"share": 0.003174,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "http-203",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.080645,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.297903,
+			"rank": 51,
+			"share": 0.003102,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-428",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.080645,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.297903,
+			"rank": 52,
+			"share": 0.003033,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "http-425",
+			"signals": {
+				"panel": 0.104839,
+				"views": 0.298387,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.283226,
+			"rank": 53,
+			"share": 0.002966,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "http-306",
+			"signals": {
+				"panel": 0.064516,
+				"views": 0.298387,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.273347,
+			"rank": 54,
+			"share": 0.002902,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "http-507",
+			"signals": {
+				"panel": 0.104839,
+				"views": 0.185484,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.271371,
+			"rank": 55,
+			"share": 0.00284,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "http-424",
+			"signals": {
+				"panel": 0.104839,
+				"views": 0.080645,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.260363,
+			"rank": 56,
+			"share": 0.002781,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "http-508",
+			"signals": {
+				"panel": 0.104839,
+				"views": 0.080645,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.260363,
+			"rank": 57,
+			"share": 0.002724,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "http-506",
+			"signals": {
+				"panel": 0.024194,
+				"views": 0.080645,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.240605,
+			"rank": 58,
+			"share": 0.002669,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "http-510",
+			"signals": {
+				"panel": 0.024194,
+				"views": 0.080645,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.240605,
+			"rank": 59,
+			"share": 0.002617,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "http-208",
+			"signals": {
+				"panel": 0.024194,
+				"views": 0.008065,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.232984,
+			"rank": 60,
+			"share": 0.002566,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "http-226",
+			"signals": {
+				"panel": 0.024194,
+				"views": 0.008065,
+				"langs": 0.387097,
+				"so": 0.241935
+			},
+			"composite": 0.232984,
+			"rank": 61,
+			"share": 0.002516,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "http-103",
+			"signals": {
+				"panel": 0.258065,
+				"views": 0.080645,
+				"langs": 0,
+				"so": 0.241935
+			},
+			"composite": 0.191452,
+			"rank": 62,
+			"share": 0.002469,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

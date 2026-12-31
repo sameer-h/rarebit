@@ -1,0 +1,1704 @@
+{
+	"prompt": "h-graph-algorithm",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "dijkstra",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 0.981982
+			},
+			"composite": 0.996847,
+			"rank": 0,
+			"share": 0.203918,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "breadth-first-search",
+			"signals": {
+				"panel": 0.990991,
+				"views": 0.972973,
+				"langs": 0.981982,
+				"so": 0.990991
+			},
+			"composite": 0.987523,
+			"rank": 1,
+			"share": 0.110468,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "depth-first-search",
+			"signals": {
+				"panel": 0.981982,
+				"views": 0.954955,
+				"langs": 0.972973,
+				"so": 1
+			},
+			"composite": 0.986126,
+			"rank": 2,
+			"share": 0.073771,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "a-star",
+			"signals": {
+				"panel": 0.972973,
+				"views": 0.990991,
+				"langs": 0.959459,
+				"so": 0.972973
+			},
+			"composite": 0.977905,
+			"rank": 3,
+			"share": 0.054564,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "pagerank",
+			"signals": {
+				"panel": 0.918919,
+				"views": 0.981982,
+				"langs": 0.990991,
+				"so": 0.954955
+			},
+			"composite": 0.966081,
+			"rank": 4,
+			"share": 0.042887,
+			"auto": 1,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "kruskal",
+			"signals": {
+				"panel": 0.963964,
+				"views": 0.918919,
+				"langs": 0.945946,
+				"so": 0.936937
+			},
+			"composite": 0.951351,
+			"rank": 5,
+			"share": 0.035097,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "prim",
+			"signals": {
+				"panel": 0.954955,
+				"views": 0.90991,
+				"langs": 0.959459,
+				"so": 0.90991
+			},
+			"composite": 0.944482,
+			"rank": 6,
+			"share": 0.029559,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "topological-sorting",
+			"signals": {
+				"panel": 0.927928,
+				"views": 0.963964,
+				"langs": 0.918919,
+				"so": 0.945946
+			},
+			"composite": 0.944099,
+			"rank": 7,
+			"share": 0.025437,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bellman-ford",
+			"signals": {
+				"panel": 0.945946,
+				"views": 0.936937,
+				"langs": 0.936937,
+				"so": 0.927928
+			},
+			"composite": 0.94027,
+			"rank": 8,
+			"share": 0.022259,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "floyd-warshall",
+			"signals": {
+				"panel": 0.936937,
+				"views": 0.900901,
+				"langs": 0.927928,
+				"so": 0.918919
+			},
+			"composite": 0.928423,
+			"rank": 9,
+			"share": 0.01974,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "flood-fill",
+			"signals": {
+				"panel": 0.891892,
+				"views": 0.873874,
+				"langs": 0.873874,
+				"so": 0.963964
+			},
+			"composite": 0.921081,
+			"rank": 10,
+			"share": 0.017698,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hungarian",
+			"signals": {
+				"panel": 0.878378,
+				"views": 0.945946,
+				"langs": 0.90991,
+				"so": 0.891892
+			},
+			"composite": 0.913626,
+			"rank": 11,
+			"share": 0.016013,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ford-fulkerson",
+			"signals": {
+				"panel": 0.90991,
+				"views": 0.864865,
+				"langs": 0.900901,
+				"so": 0.900901
+			},
+			"composite": 0.902027,
+			"rank": 12,
+			"share": 0.0146,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tarjan-scc",
+			"signals": {
+				"panel": 0.900901,
+				"views": 0.855856,
+				"langs": 0.783784,
+				"so": 0.864865
+			},
+			"composite": 0.869369,
+			"rank": 13,
+			"share": 0.013401,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "edmonds-karp",
+			"signals": {
+				"panel": 0.878378,
+				"views": 0.810811,
+				"langs": 0.873874,
+				"so": 0.846847
+			},
+			"composite": 0.864977,
+			"rank": 14,
+			"share": 0.01237,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "beam-search",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.891892,
+				"langs": 0.806306,
+				"so": 0.855856
+			},
+			"composite": 0.847432,
+			"rank": 15,
+			"share": 0.011476,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "best-first-search",
+			"signals": {
+				"panel": 0.851351,
+				"views": 0.72973,
+				"langs": 0.846847,
+				"so": 0.828829
+			},
+			"composite": 0.833851,
+			"rank": 16,
+			"share": 0.010693,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "iterative-deepening-dfs",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.738739,
+				"langs": 0.806306,
+				"so": 0.882883
+			},
+			"composite": 0.833378,
+			"rank": 17,
+			"share": 0.010004,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gale-shapley",
+			"signals": {
+				"panel": 0.851351,
+				"views": 0.927928,
+				"langs": 0.689189,
+				"so": 0.391892
+			},
+			"composite": 0.773581,
+			"rank": 18,
+			"share": 0.009391,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "bidirectional-search",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.576577,
+				"langs": 0.765766,
+				"so": 0.801802
+			},
+			"composite": 0.770743,
+			"rank": 19,
+			"share": 0.008844,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "force-directed",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.837838,
+				"langs": 0.630631,
+				"so": 0.81982
+			},
+			"composite": 0.768626,
+			"rank": 20,
+			"share": 0.008353,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "kosaraju",
+			"signals": {
+				"panel": 0.864865,
+				"views": 0.828829,
+				"langs": 0.765766,
+				"so": 0.391892
+			},
+			"composite": 0.760968,
+			"rank": 21,
+			"share": 0.007909,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "d-star",
+			"signals": {
+				"panel": 0.662162,
+				"views": 0.675676,
+				"langs": 0.738739,
+				"so": 0.837838
+			},
+			"composite": 0.760428,
+			"rank": 22,
+			"share": 0.007507,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "boruvka",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.783784,
+				"langs": 0.873874,
+				"so": 0.391892
+			},
+			"composite": 0.741441,
+			"rank": 23,
+			"share": 0.007141,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nearest-neighbour",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.720721,
+				"langs": 0.806306,
+				"so": 0.391892
+			},
+			"composite": 0.72259,
+			"rank": 24,
+			"share": 0.006806,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "uniform-cost-search",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.288288,
+				"langs": 0.630631,
+				"so": 0.810811
+			},
+			"composite": 0.721104,
+			"rank": 25,
+			"share": 0.006499,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "johnson",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.711712,
+				"langs": 0.846847,
+				"so": 0.391892
+			},
+			"composite": 0.721036,
+			"rank": 26,
+			"share": 0.006217,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dinic",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.693694,
+				"langs": 0.806306,
+				"so": 0.391892
+			},
+			"composite": 0.719752,
+			"rank": 27,
+			"share": 0.005956,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hopcroft-karp",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.756757,
+				"langs": 0.765766,
+				"so": 0.391892
+			},
+			"composite": 0.716577,
+			"rank": 28,
+			"share": 0.005715,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "christofides",
+			"signals": {
+				"panel": 0.662162,
+				"views": 0.765766,
+				"langs": 0.846847,
+				"so": 0.391892
+			},
+			"composite": 0.713468,
+			"rank": 29,
+			"share": 0.00549,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "louvain",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.882883,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.699369,
+			"rank": 30,
+			"share": 0.005282,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "karger",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.63964,
+				"langs": 0.689189,
+				"so": 0.391892
+			},
+			"composite": 0.690878,
+			"rank": 31,
+			"share": 0.005088,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "blossom",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.801802,
+				"langs": 0.689189,
+				"so": 0.391892
+			},
+			"composite": 0.689392,
+			"rank": 32,
+			"share": 0.004906,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "greedy-coloring",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.558559,
+				"langs": 0.689189,
+				"so": 0.391892
+			},
+			"composite": 0.682365,
+			"rank": 33,
+			"share": 0.004736,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hits",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.621622,
+				"langs": 0.828829,
+				"so": 0.391892
+			},
+			"composite": 0.676532,
+			"rank": 34,
+			"share": 0.004576,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "prufer",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.702703,
+				"langs": 0.891892,
+				"so": 0.391892
+			},
+			"composite": 0.667545,
+			"rank": 35,
+			"share": 0.004426,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tarjan-lca",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.378378,
+				"langs": 0.630631,
+				"so": 0.873874
+			},
+			"composite": 0.666712,
+			"rank": 36,
+			"share": 0.004285,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "leiden",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.846847,
+				"langs": 0.432432,
+				"so": 0.792793
+			},
+			"composite": 0.658919,
+			"rank": 37,
+			"share": 0.004152,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "two-opt",
+			"signals": {
+				"panel": 0.662162,
+				"views": 0.792793,
+				"langs": 0.509009,
+				"so": 0.391892
+			},
+			"composite": 0.640968,
+			"rank": 38,
+			"share": 0.004026,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "push-relabel",
+			"signals": {
+				"panel": 0.563063,
+				"views": 0.585586,
+				"langs": 0.738739,
+				"so": 0.391892
+			},
+			"composite": 0.618919,
+			"rank": 39,
+			"share": 0.003907,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bron-kerbosch",
+			"signals": {
+				"panel": 0.662162,
+				"views": 0.612613,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.591532,
+			"rank": 40,
+			"share": 0.003794,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "layered-drawing",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.81982,
+				"langs": 0.509009,
+				"so": 0.391892
+			},
+			"composite": 0.591216,
+			"rank": 41,
+			"share": 0.003687,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "depth-limited-search",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.216216,
+				"langs": 0.738739,
+				"so": 0.391892
+			},
+			"composite": 0.591171,
+			"rank": 42,
+			"share": 0.003586,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "held-karp",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.774775,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.589685,
+			"rank": 43,
+			"share": 0.003489,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "chu-liu-edmonds",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.666667,
+				"langs": 0.720721,
+				"so": 0.391892
+			},
+			"composite": 0.582455,
+			"rank": 44,
+			"share": 0.003397,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ida-star",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.657658,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.581667,
+			"rank": 45,
+			"share": 0.00331,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "girvan-newman",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.54955,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.55545,
+			"rank": 46,
+			"share": 0.003227,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "havel-hakimi",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.648649,
+				"langs": 0.630631,
+				"so": 0.391892
+			},
+			"composite": 0.543176,
+			"rank": 47,
+			"share": 0.003147,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "post-order",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.171171,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.535225,
+			"rank": 48,
+			"share": 0.003071,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "in-order",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.162162,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.534279,
+			"rank": 49,
+			"share": 0.002998,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pre-order",
+			"signals": {
+				"panel": 0.716216,
+				"views": 0.153153,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.533333,
+			"rank": 50,
+			"share": 0.002928,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "contraction-hierarchies",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.684685,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.523086,
+			"rank": 51,
+			"share": 0.002861,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "kahn",
+			"signals": {
+				"panel": 0.797297,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.5225,
+			"rank": 52,
+			"share": 0.002797,
+			"auto": 4,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cuthill-mckee",
+			"signals": {
+				"panel": 0.247748,
+				"views": 0.567568,
+				"langs": 0.689189,
+				"so": 0.391892
+			},
+			"composite": 0.516239,
+			"rank": 53,
+			"share": 0.002736,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lee",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.423423,
+				"langs": 0.630631,
+				"so": 0.391892
+			},
+			"composite": 0.514122,
+			"rank": 54,
+			"share": 0.002677,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "jump-point-search",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.603604,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.51232,
+			"rank": 55,
+			"share": 0.00262,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "reverse-delete",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.405405,
+				"langs": 0.630631,
+				"so": 0.391892
+			},
+			"composite": 0.51223,
+			"rank": 56,
+			"share": 0.002565,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "weisfeiler-leman",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.747748,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.509212,
+			"rank": 57,
+			"share": 0.002513,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "yen",
+			"signals": {
+				"panel": 0.563063,
+				"views": 0.594595,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.505676,
+			"rank": 58,
+			"share": 0.002462,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "node2vec",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.441441,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.504685,
+			"rank": 59,
+			"share": 0.002414,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sma-star",
+			"signals": {
+				"panel": 0.247748,
+				"views": 0.333333,
+				"langs": 0.689189,
+				"so": 0.391892
+			},
+			"composite": 0.491644,
+			"rank": 60,
+			"share": 0.002367,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kernighan-lin",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.531532,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.491239,
+			"rank": 61,
+			"share": 0.002321,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lin-kernighan",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.630631,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.483851,
+			"rank": 62,
+			"share": 0.002277,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "stoer-wagner",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.45045,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.482725,
+			"rank": 63,
+			"share": 0.002235,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "heavy-light",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.36036,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.474099,
+			"rank": 64,
+			"share": 0.002194,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lexicographic-bfs",
+			"signals": {
+				"panel": 0.247748,
+				"views": 0.396396,
+				"langs": 0.630631,
+				"so": 0.391892
+			},
+			"composite": 0.47045,
+			"rank": 65,
+			"share": 0.002155,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "network-simplex",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.513514,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.453761,
+			"rank": 66,
+			"share": 0.002116,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "theta-star",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.522523,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.440068,
+			"rank": 67,
+			"share": 0.002079,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "spfa",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.243243,
+				"langs": 0.486486,
+				"so": 0.391892
+			},
+			"composite": 0.426734,
+			"rank": 68,
+			"share": 0.002044,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dsatur",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.486486,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.425473,
+			"rank": 69,
+			"share": 0.002009,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gomory-hu",
+			"signals": {
+				"panel": 0.247748,
+				"views": 0.540541,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.423874,
+			"rank": 70,
+			"share": 0.001975,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bipartiteness-test",
+			"signals": {
+				"panel": 0.608108,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.419392,
+			"rank": 71,
+			"share": 0.001942,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "b-star",
+			"signals": {
+				"panel": 0.130631,
+				"views": 0.459459,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.414144,
+			"rank": 72,
+			"share": 0.001911,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "label-propagation",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.504505,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.410698,
+			"rank": 73,
+			"share": 0.00188,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chaitin",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.369369,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.391554,
+			"rank": 74,
+			"share": 0.00185,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fringe-search",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.306306,
+				"langs": 0.558559,
+				"so": 0.391892
+			},
+			"composite": 0.380405,
+			"rank": 75,
+			"share": 0.001821,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "brandes",
+			"signals": {
+				"panel": 0.202703,
+				"views": 0.477477,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.369955,
+			"rank": 76,
+			"share": 0.001793,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tutte-embedding",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.495495,
+				"langs": 0.486486,
+				"so": 0.391892
+			},
+			"composite": 0.368739,
+			"rank": 77,
+			"share": 0.001766,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "suurballe",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.468468,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.348333,
+			"rank": 78,
+			"share": 0.001739,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "stress-majorization",
+			"signals": {
+				"panel": 0.162162,
+				"views": 0.324324,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.34777,
+			"rank": 79,
+			"share": 0.001713,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "path-based-scc",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.315315,
+				"langs": 0.486486,
+				"so": 0.391892
+			},
+			"composite": 0.347117,
+			"rank": 80,
+			"share": 0.001688,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hierholzer",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.338266,
+			"rank": 81,
+			"share": 0.001663,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lpa-star",
+			"signals": {
+				"panel": 0.162162,
+				"views": 0.414414,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.334482,
+			"rank": 82,
+			"share": 0.00164,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "karger-klein-tarjan",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.387387,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.329009,
+			"rank": 83,
+			"share": 0.001616,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "colour-refinement",
+			"signals": {
+				"panel": 0.247748,
+				"views": 0.342342,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.319054,
+			"rank": 84,
+			"share": 0.001594,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "coffman-graham",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.432432,
+				"langs": 0.333333,
+				"so": 0.391892
+			},
+			"composite": 0.316396,
+			"rank": 85,
+			"share": 0.001572,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fleury",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 86,
+			"share": 0.00155,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "fruchterman-reingold",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 87,
+			"share": 0.001529,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "k-core",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 88,
+			"share": 0.001509,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kamada-kawai",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 89,
+			"share": 0.001489,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "karger-stein",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 90,
+			"share": 0.001469,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lengauer-tarjan",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 91,
+			"share": 0.00145,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tarjan-bridges",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 92,
+			"share": 0.001431,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ullmann",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 93,
+			"share": 0.001413,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "warnsdorff",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 94,
+			"share": 0.001396,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "welsh-powell",
+			"signals": {
+				"panel": 0.414414,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.313829,
+			"rank": 95,
+			"share": 0.001378,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "misra-gries",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.234234,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.312928,
+			"rank": 96,
+			"share": 0.001361,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "out-of-kilter",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.207207,
+				"langs": 0.432432,
+				"so": 0.391892
+			},
+			"composite": 0.31009,
+			"rank": 97,
+			"share": 0.001345,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "anytime-a-star",
+			"signals": {
+				"panel": 0.202703,
+				"views": 0.351351,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.308964,
+			"rank": 98,
+			"share": 0.001329,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "spectral-layout",
+			"signals": {
+				"panel": 0.202703,
+				"views": 0.297297,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.303288,
+			"rank": 99,
+			"share": 0.001313,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "transit-node-routing",
+			"signals": {
+				"panel": 0.162162,
+				"views": 0.261261,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.289572,
+			"rank": 100,
+			"share": 0.001297,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hub-labels",
+			"signals": {
+				"panel": 0.130631,
+				"views": 0.252252,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.280901,
+			"rank": 101,
+			"share": 0.001282,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vf2",
+			"signals": {
+				"panel": 0.247748,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.266239,
+			"rank": 102,
+			"share": 0.001267,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "seidel",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.279279,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.266081,
+			"rank": 103,
+			"share": 0.001253,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rlf",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.27027,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.265135,
+			"rank": 104,
+			"share": 0.001238,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "simpath",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.225225,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.260405,
+			"rank": 105,
+			"share": 0.001224,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "maxcliquedyn",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.198198,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.257568,
+			"rank": 106,
+			"share": 0.001211,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kleitman-wang",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.189189,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.256622,
+			"rank": 107,
+			"share": 0.001197,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rocha-thatte",
+			"signals": {
+				"panel": 0.058559,
+				"views": 0.18018,
+				"langs": 0.207207,
+				"so": 0.391892
+			},
+			"composite": 0.255676,
+			"rank": 108,
+			"share": 0.001184,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hopcroft-tarjan-planarity",
+			"signals": {
+				"panel": 0.202703,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.255203,
+			"rank": 109,
+			"share": 0.001171,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "boyer-myrvold",
+			"signals": {
+				"panel": 0.162162,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.24527,
+			"rank": 110,
+			"share": 0.001159,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dial",
+			"signals": {
+				"panel": 0.162162,
+				"views": 0.072072,
+				"langs": 0.067568,
+				"so": 0.391892
+			},
+			"composite": 0.24527,
+			"rank": 111,
+			"share": 0.001147,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

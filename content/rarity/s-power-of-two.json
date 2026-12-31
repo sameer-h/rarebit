@@ -1,0 +1,325 @@
+{
+	"prompt": "s-power-of-two",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "two-1024",
+			"signals": {
+				"panel": 1,
+				"views": 0.5,
+				"langs": 0.55,
+				"crowd": 1
+			},
+			"composite": 0.86913,
+			"rank": 0,
+			"share": 0.328611,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "two-16",
+			"signals": {
+				"panel": 0.95,
+				"views": 0.75,
+				"langs": 0.8,
+				"crowd": 0.6
+			},
+			"composite": 0.837391,
+			"rank": 1,
+			"share": 0.160729,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "two-2",
+			"signals": {
+				"panel": 0.85,
+				"views": 0.9,
+				"langs": 0.95,
+				"crowd": 0.425
+			},
+			"composite": 0.822174,
+			"rank": 2,
+			"share": 0.100349,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "two-256",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.65,
+				"langs": 0.6,
+				"crowd": 0.95
+			},
+			"composite": 0.813043,
+			"rank": 3,
+			"share": 0.070585,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "two-8",
+			"signals": {
+				"panel": 0.9,
+				"views": 0.85,
+				"langs": 0.85,
+				"crowd": 0.425
+			},
+			"composite": 0.799565,
+			"rank": 4,
+			"share": 0.053297,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "two-4",
+			"signals": {
+				"panel": 0.8,
+				"views": 0.95,
+				"langs": 0.9,
+				"crowd": 0.3
+			},
+			"composite": 0.788696,
+			"rank": 5,
+			"share": 0.042182,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "two-32",
+			"signals": {
+				"panel": 0.65,
+				"views": 0.8,
+				"langs": 0.75,
+				"crowd": 0.65
+			},
+			"composite": 0.73,
+			"rank": 6,
+			"share": 0.034524,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "two-64",
+			"signals": {
+				"panel": 0.7,
+				"views": 0.7,
+				"langs": 0.7,
+				"crowd": 0.75
+			},
+			"composite": 0.72413,
+			"rank": 7,
+			"share": 0.028975,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "two-512",
+			"signals": {
+				"panel": 0.55,
+				"views": 0.45,
+				"langs": 0.5,
+				"crowd": 0.9
+			},
+			"composite": 0.697609,
+			"rank": 8,
+			"share": 0.024797,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "two-128",
+			"signals": {
+				"panel": 0.6,
+				"views": 0.55,
+				"langs": 0.65,
+				"crowd": 0.8
+			},
+			"composite": 0.695,
+			"rank": 9,
+			"share": 0.021555,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "two-1",
+			"signals": {
+				"panel": 0.35,
+				"views": 1,
+				"langs": 1,
+				"crowd": 0.175
+			},
+			"composite": 0.691087,
+			"rank": 10,
+			"share": 0.018977,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "two-2048",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.35,
+				"langs": 0.4,
+				"crowd": 0.85
+			},
+			"composite": 0.633913,
+			"rank": 11,
+			"share": 0.016886,
+			"auto": 4,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "two-65536",
+			"signals": {
+				"panel": 0.45,
+				"views": 0.6,
+				"langs": 0.45,
+				"crowd": 0.7
+			},
+			"composite": 0.593478,
+			"rank": 12,
+			"share": 0.015162,
+			"auto": 4,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "two-4096",
+			"signals": {
+				"panel": 0.4,
+				"views": 0.05,
+				"langs": 0.2,
+				"crowd": 0.55
+			},
+			"composite": 0.394783,
+			"rank": 13,
+			"share": 0.013718,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "two-8192",
+			"signals": {
+				"panel": 0.175,
+				"views": 0.4,
+				"langs": 0.35,
+				"crowd": 0.5
+			},
+			"composite": 0.387391,
+			"rank": 14,
+			"share": 0.012495,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "two-32768",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.3,
+				"langs": 0.275,
+				"crowd": 0.3
+			},
+			"composite": 0.284783,
+			"rank": 15,
+			"share": 0.011448,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "two-16384",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.05,
+				"langs": 0.125,
+				"crowd": 0.3
+			},
+			"composite": 0.240652,
+			"rank": 16,
+			"share": 0.010543,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "two-1048576",
+			"signals": {
+				"panel": 0.175,
+				"views": 0.15,
+				"langs": 0.275,
+				"crowd": 0.175
+			},
+			"composite": 0.21337,
+			"rank": 17,
+			"share": 0.009754,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "two-131072",
+			"signals": {
+				"panel": 0.05,
+				"views": 0.25,
+				"langs": 0,
+				"crowd": 0.075
+			},
+			"composite": 0.138913,
+			"rank": 18,
+			"share": 0.009061,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "two-262144",
+			"signals": {
+				"panel": 0.05,
+				"views": 0.2,
+				"langs": 0.125,
+				"crowd": 0.075
+			},
+			"composite": 0.131522,
+			"rank": 19,
+			"share": 0.008448,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "two-524288",
+			"signals": {
+				"panel": 0.05,
+				"views": 0.05,
+				"langs": 0.05,
+				"crowd": 0
+			},
+			"composite": 0.04087,
+			"rank": 20,
+			"share": 0.007903,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

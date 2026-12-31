@@ -1,0 +1,1932 @@
+{
+	"id": "esoteric-languages",
+	"title": "Esoteric programming languages",
+	"rule": "curated",
+	"scope": "A programming language made as a joke, puzzle, code-golf entry, proof of concept or work of art, to test the limits of language design and not for everyday work, and described by an article or a section of one on English Wikipedia, or by a page on the Esolang wiki.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow",
+		"esolang"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "brainfuck",
+			"label": "Brainfuck",
+			"wikidata": "Q244627",
+			"aliases": [
+				"BF",
+				"Brainf*ck",
+				"Brainf**k",
+				"Brainf***",
+				"Brain****",
+				"Brainfu*k",
+				"Brainf*",
+				"Brainfck",
+				"Brainfsck",
+				"Brainfrick",
+				"Brainfreeze",
+				"Branflakes",
+				"Brainoof",
+				"Brainfk",
+				"BrainF",
+				"Brainf**",
+				"Brainf#ck"
+			],
+			"explain": {
+				"hard": "Eight commands move a pointer along a tape of cells; built in 1993 to have the smallest possible compiler, 296 bytes at first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brainfuck",
+			"facts": {
+				"year": 1993,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Brainfuck",
+				"so": "brainfuck",
+				"esolang": "Brainfuck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow",
+				"esolang"
+			]
+		},
+		{
+			"id": "intercal",
+			"label": "INTERCAL",
+			"wikidata": "Q1054365",
+			"aliases": [
+				"C-INTERCAL",
+				"Compiler Language With No Pronounceable Acronym"
+			],
+			"explain": {
+				"hard": "Written in 1972 by two Princeton students to satirise 1960s languages; a program is refused if it lacks PLEASE, or has too much of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/INTERCAL",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "INTERCAL",
+				"so": "intercal",
+				"esolang": "INTERCAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow",
+				"esolang"
+			]
+		},
+		{
+			"id": "malbolge",
+			"label": "Malbolge",
+			"wikidata": "Q517956",
+			"aliases": [
+				"Malebolge"
+			],
+			"explain": {
+				"hard": "Built to be nearly unusable, with base-three maths and self-altering code; its first program took two years and was found by search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Malbolge",
+			"facts": {
+				"year": 1998,
+				"namedAfter": "Malebolge, the eighth circle of hell in Dante's Inferno"
+			},
+			"lookup": {
+				"wiki": "Malbolge",
+				"esolang": "Malbolge"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "befunge",
+			"label": "Befunge",
+			"wikidata": "Q814269",
+			"aliases": [
+				"Befunge-93",
+				"Befunge-98"
+			],
+			"explain": {
+				"hard": "Programs sit on a two-dimensional grid and arrows steer the flow; Chris Pressey designed it in 1993 to give compilers a hard time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Befunge",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Befunge",
+				"so": "befunge",
+				"esolang": "Befunge"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow",
+				"esolang"
+			]
+		},
+		{
+			"id": "whitespace",
+			"label": "Whitespace",
+			"wikidata": "Q378222",
+			"aliases": [],
+			"explain": {
+				"hard": "Only spaces, tabs and line breaks mean anything, so a program can hide in the blank space of code written in another language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whitespace_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Whitespace (programming language)",
+				"so": "whitespace",
+				"esolang": "Whitespace"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow",
+				"esolang"
+			]
+		},
+		{
+			"id": "lolcode",
+			"label": "LOLCODE",
+			"wikidata": "Q513238",
+			"aliases": [],
+			"explain": {
+				"hard": "Keywords come from lolcat meme speech, so a loop opens with IM IN YR; Adam Lindsay of Lancaster University created it in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOLCODE",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "LOLCODE",
+				"so": "lolcode",
+				"esolang": "LOLCODE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow",
+				"esolang"
+			]
+		},
+		{
+			"id": "piet",
+			"label": "Piet",
+			"wikidata": "Q1886145",
+			"aliases": [
+				"Peit"
+			],
+			"explain": {
+				"hard": "Programs are abstract-art bitmaps run by a pointer crossing coloured regions; David Morgan-Mar named it for Piet Mondrian"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esoteric_programming_language#Piet",
+			"facts": {
+				"namedAfter": "Piet Mondrian"
+			},
+			"lookup": {
+				"esolang": "Piet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "shakespeare",
+			"label": "Shakespeare Programming Language",
+			"wikidata": "Q1140574",
+			"aliases": [
+				"Shakespeare",
+				"SPL",
+				"Shakespearean"
+			],
+			"explain": {
+				"hard": "Programs read as Shakespeare plays: named characters hold values and change each other through dialogue, and acts and scenes are jump labels"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shakespeare_Programming_Language",
+			"facts": {
+				"namedAfter": "William Shakespeare"
+			},
+			"lookup": {
+				"wiki": "Shakespeare Programming Language",
+				"esolang": "Shakespeare"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "chef",
+			"label": "Chef",
+			"wikidata": "Q359122",
+			"aliases": [
+				"Chef recipe language"
+			],
+			"explain": {
+				"hard": "Programs are written as recipes that also run, a double reading called multicoding; David Morgan-Mar made it in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esoteric_programming_language#Chef",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"esolang": "Chef"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "unlambda",
+			"label": "Unlambda",
+			"wikidata": "Q670180",
+			"aliases": [],
+			"explain": {
+				"hard": "A functional language with no variables, built from the s and k functions and a backquote that applies one to another; by David Madore"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unlambda",
+			"facts": {},
+			"lookup": {
+				"wiki": "Unlambda",
+				"esolang": "Unlambda"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "fractran",
+			"label": "FRACTRAN",
+			"wikidata": "Q3063395",
+			"aliases": [],
+			"explain": {
+				"hard": "A program is a list of fractions: multiply the number by the first one that gives a whole number, and repeat; invented by John Conway"
+			},
+			"link": "https://en.wikipedia.org/wiki/FRACTRAN",
+			"facts": {},
+			"lookup": {
+				"wiki": "FRACTRAN",
+				"esolang": "Fractran"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "jsfuck",
+			"label": "JSFuck",
+			"wikidata": "Q25304718",
+			"aliases": [
+				"JSF*ck",
+				"JSF**k",
+				"JSFck",
+				"JSFk"
+			],
+			"explain": {
+				"hard": "JavaScript that runs using only six characters, ( ) [ ] ! and +; a 22-character alert call grows to 6448 of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/JSFuck",
+			"facts": {},
+			"lookup": {
+				"wiki": "JSFuck",
+				"esolang": "JSFuck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "iota-and-jot",
+			"label": "Iota and Jot",
+			"wikidata": "Q3154138",
+			"aliases": [
+				"Iota Jot",
+				"Iota",
+				"Jot"
+			],
+			"explain": {
+				"hard": "Two ultra-minimal languages made by Chris Barker in 2001, each using just two symbols and resting on combinatory logic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iota_and_Jot",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Iota and Jot",
+				"esolang": "Iota"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "beatnik",
+			"label": "Beatnik",
+			"wikidata": "Q23663311",
+			"aliases": [],
+			"explain": {
+				"hard": "Each word scores as in Scrabble and the score picks the operation, so a program can read as a poem; by Cliff L. Biffle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Beatnik_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Beatnik (programming language)",
+				"esolang": "Beatnik"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "leet",
+			"label": "Leet",
+			"wikidata": "Q2623912",
+			"aliases": [
+				"L33t",
+				"1337"
+			],
+			"explain": {
+				"hard": "Words in leetspeak become instructions by adding up their digits, so l33t scores 6; it is loosely based on Brainfuck"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leet_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Leet (programming language)",
+				"esolang": "L33t"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "bloop-and-floop",
+			"label": "BlooP and FlooP",
+			"wikidata": "Q4927494",
+			"aliases": [
+				"BlooP",
+				"FlooP",
+				"BlooP FlooP"
+			],
+			"explain": {
+				"hard": "Hofstadter's pair from Gödel, Escher, Bach: bounded loops only, then unbounded ones that can express any computable function"
+			},
+			"link": "https://en.wikipedia.org/wiki/BlooP_and_FlooP",
+			"facts": {},
+			"lookup": {
+				"wiki": "BlooP and FlooP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "false",
+			"label": "FALSE",
+			"wikidata": "Q2293248",
+			"aliases": [],
+			"explain": {
+				"hard": "Made in 1993 by Wouter van Oortmerssen, with a compiler of only 1024 bytes; it inspired Brainfuck's still smaller one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esoteric_programming_language#History",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"esolang": "FALSE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "ook",
+			"label": "Ook!",
+			"wikidata": "Q1754680",
+			"aliases": [],
+			"explain": {
+				"hard": "A parody of Brainfuck that swaps its eight commands for orangutan sounds, pairs such as Ook. and Ook?"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esoteric_programming_language#Parody_and_spoof",
+			"facts": {},
+			"lookup": {
+				"esolang": "Ook!"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "velato",
+			"label": "Velato",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Source code is a MIDI file: each instruction is the interval between successive notes, so a program can double as music"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esoteric_programming_language#Velato",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"esolang": "Velato"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "binary-lambda-calculus",
+			"label": "Binary lambda calculus",
+			"wikidata": "Q4913897",
+			"aliases": [
+				"BLC",
+				"Binary lambda"
+			],
+			"explain": {
+				"hard": "Designed for the densest code from an information-theory view: a 29-byte self-interpreter and an interpreter for Brainfuck in 112 bytes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esoteric_programming_language#Binary_lambda_calculus",
+			"facts": {},
+			"lookup": {
+				"esolang": "Binary lambda calculus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "golfscript",
+			"label": "GolfScript",
+			"wikidata": "Q17326337",
+			"aliases": [],
+			"explain": {
+				"hard": "The first dedicated golfing language on record, released in 2007; its interpreter is written in Ruby"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_golf#Dedicated_golfing_languages",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"esolang": "GolfScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "cjam",
+			"label": "CJam",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Created by aditsu in 2014 and inspired by GolfScript; it motivated the golfing language Jelly the next year"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_golf#History",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"esolang": "CJam"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "jelly",
+			"label": "Jelly",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Dennis Mitchell's 2015 golfing language, with its own 256-character code page, inspired by J and aimed at the tersest programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_golf#History",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"esolang": "Jelly"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "japt",
+			"label": "Japt",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Shortens method names to single letters, with no dot before and no bracket after, and takes input and gives output implicitly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_golf#Design",
+			"facts": {},
+			"lookup": {
+				"esolang": "Japt"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "pyth",
+			"label": "Pyth",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Prefix notation compiled to Python: every function is one character with a fixed arity, so parentheses are rarely needed; isaacg, 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_golf#Design",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"esolang": "Pyth"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "vyxal",
+			"label": "Vyxal",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Lyxal's 2020 stack-based golfing language that aims for readable, mnemonic code, borrowing functions and lambdas from practical languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_golf#Design",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"esolang": "Vyxal"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "arnoldc",
+			"label": "ArnoldC",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "An offshoot of LOLCODE whose keywords are quotes from Arnold Schwarzenegger movies instead of lolspeak"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOLCODE#Related_projects",
+			"facts": {},
+			"lookup": {
+				"esolang": "ArnoldC"
+			},
+			"sources": [
+				"wikipedia-en",
+				"esolang"
+			]
+		},
+		{
+			"id": "wenyan-lang",
+			"label": "wenyan-lang",
+			"wikidata": "Q108770579",
+			"aliases": [],
+			"explain": {
+				"hard": "Source code is Classical Chinese, compiled by backends to JavaScript, Python and Ruby; LingDong- made it in 2019"
+			},
+			"link": "https://esolangs.org/wiki/Wenyan",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"esolang": "Wenyan"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "rockstar",
+			"label": "Rockstar",
+			"wikidata": "Q109379986",
+			"aliases": [],
+			"explain": {
+				"hard": "Programs double as song lyrics in the style of 1980s hard rock; created in 2018 after a tweet joked about confusing recruiters"
+			},
+			"link": "https://esolangs.org/wiki/Rockstar",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"esolang": "Rockstar"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "hq9-plus",
+			"label": "HQ9+",
+			"wikidata": "Q1335195",
+			"aliases": [
+				"HQ9"
+			],
+			"explain": {
+				"hard": "Four commands: print hello world, print its own source, print 99 Bottles of Beer, and bump an accumulator; by Cliff L. Biffle, 2001"
+			},
+			"link": "https://esolangs.org/wiki/HQ9+",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"esolang": "HQ9+"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "deadfish",
+			"label": "Deadfish",
+			"wikidata": "Q43267126",
+			"aliases": [],
+			"explain": {
+				"hard": "Four commands, increment, decrement, square and output, from Jonathan Todd Skinner, who is said to have written it in under an hour"
+			},
+			"link": "https://esolangs.org/wiki/Deadfish",
+			"facts": {},
+			"lookup": {
+				"esolang": "Deadfish"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "cow",
+			"label": "COW",
+			"wikidata": null,
+			"aliases": [
+				"Cow programming language"
+			],
+			"explain": {
+				"hard": "A Brainfuck variant with twelve commands that are mostly moos in varying capitals, such as mOo and MOO; by Sean Heber in 2003"
+			},
+			"link": "https://esolangs.org/wiki/COW",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"esolang": "COW"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "thue",
+			"label": "Thue",
+			"wikidata": "Q3526013",
+			"aliases": [],
+			"explain": {
+				"hard": "Programs are substitution rules applied to one string, the rule picked arbitrarily, until none applies; John Colagioia, 2000"
+			},
+			"link": "https://esolangs.org/wiki/Thue",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"esolang": "Thue"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "underload",
+			"label": "Underload",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A stack-based language by ais523 from 2006 whose evaluation operator ^ is its only flow control"
+			},
+			"link": "https://esolangs.org/wiki/Underload",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"esolang": "Underload"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "whenever",
+			"label": "Whenever",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Programs are a to-do list that the interpreter may run in any order, with lines that wait on conditions; by David Morgan-Mar"
+			},
+			"link": "https://esolangs.org/wiki/Whenever",
+			"facts": {},
+			"lookup": {
+				"esolang": "Whenever"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "hexagony",
+			"label": "Hexagony",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Martin Ender's language whose instruction pointer walks a hexagonal grid; the name joins hexagon and agony"
+			},
+			"link": "https://esolangs.org/wiki/Hexagony",
+			"facts": {},
+			"lookup": {
+				"esolang": "Hexagony"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "emojicode",
+			"label": "Emojicode",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Uses emoji as its reserved words and function names, so code reads as a row of pictures"
+			},
+			"link": "https://esolangs.org/wiki/Emojicode",
+			"facts": {},
+			"lookup": {
+				"esolang": "Emojicode"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "taxi",
+			"label": "Taxi",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Programs give a taxi directions between places on a town map, carrying up to three data passengers and needing fuel; by Sean Heber, 2005"
+			},
+			"link": "https://esolangs.org/wiki/Taxi",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "Taxi"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "var-aq",
+			"label": "Var'aq",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Takes its words from fictional Klingon, with one keyword set in Klingon and one in English; Brian Connors made it in 2000"
+			},
+			"link": "https://esolangs.org/wiki/Var'aq",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"esolang": "Var'aq"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "folders",
+			"label": "Folders",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "The program is a tree of directories, with the number of nested folders giving each command; Daniel Temkin, 2015"
+			},
+			"link": "https://esolangs.org/wiki/Folders",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"esolang": "Folders"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "lenguage",
+			"label": "Lenguage",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Only a program's length counts: read in binary it becomes Brainfuck commands, so even hello world is astronomically long"
+			},
+			"link": "https://esolangs.org/wiki/Lenguage",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"esolang": "Lenguage"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "binaryfuck",
+			"label": "Binaryfuck",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Brainfuck's eight commands recoded as three-bit groups, so a program is nothing but 0s and 1s"
+			},
+			"link": "https://esolangs.org/wiki/Binaryfuck",
+			"facts": {},
+			"lookup": {
+				"esolang": "Binaryfuck"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "aheui",
+			"label": "Aheui",
+			"wikidata": "Q55731562",
+			"aliases": [],
+			"explain": {
+				"hard": "Written in Hangul syllables, whose consonants choose the instruction and vowels steer the pointer; much of its model comes from Befunge"
+			},
+			"link": "https://esolangs.org/wiki/Aheui",
+			"facts": {},
+			"lookup": {
+				"esolang": "Aheui"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "spoon",
+			"label": "Spoon",
+			"wikidata": "Q3539109",
+			"aliases": [],
+			"explain": {
+				"hard": "A Brainfuck derivative from 1998 that writes each command as a Huffman-coded run of binary digits"
+			},
+			"link": "https://esolangs.org/wiki/Spoon",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"esolang": "Spoon"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "emmental",
+			"label": "Emmental",
+			"wikidata": "Q43556346",
+			"aliases": [],
+			"explain": {
+				"hard": "Chris Pressey's 2007 self-modifying language, defined by an interpreter written in Emmental itself that can redefine instructions"
+			},
+			"link": "https://esolangs.org/wiki/Emmental",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"esolang": "Emmental"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "glass",
+			"label": "Glass",
+			"wikidata": "Q43556364",
+			"aliases": [],
+			"explain": {
+				"hard": "Gregor Richards' 2005 mix of postfix notation and heavy object orientation, built in a way its author calls idiotic"
+			},
+			"link": "https://esolangs.org/wiki/Glass",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "Glass"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "argh",
+			"label": "Argh!",
+			"wikidata": "Q1853192",
+			"aliases": [
+				"Aargh!"
+			],
+			"explain": {
+				"hard": "A Befunge-like two-dimensional language by Sascha Wilde; its successor Aargh! has unlimited rows so it can be Turing-complete"
+			},
+			"link": "https://esolangs.org/wiki/Argh!",
+			"facts": {},
+			"lookup": {
+				"esolang": "Argh!"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "lazy-k",
+			"label": "Lazy K",
+			"wikidata": "Q11229880",
+			"aliases": [],
+			"explain": {
+				"hard": "Ben Rudiak-Gould's lazy, purely functional Turing tarpit on combinatory logic, made as the functional answer to Brainfuck"
+			},
+			"link": "https://esolangs.org/wiki/Lazy_K",
+			"facts": {},
+			"lookup": {
+				"esolang": "Lazy K"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "05ab1e",
+			"label": "05AB1E",
+			"wikidata": null,
+			"aliases": [
+				"Osabie"
+			],
+			"explain": {
+				"hard": "A stack-based golfing language by Adnan with over 250 command characters doing some 400 functions"
+			},
+			"link": "https://esolangs.org/wiki/05AB1E",
+			"facts": {},
+			"lookup": {
+				"esolang": "05AB1E"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "charcoal",
+			"label": "Charcoal",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A prefix golfing language built for ASCII art, whose expressions print themselves and arrows set the direction; it first appeared in 2016"
+			},
+			"link": "https://esolangs.org/wiki/Charcoal",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"esolang": "Charcoal"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "funciton",
+			"label": "Funciton",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Timwi's 2011 language whose code is dataflow diagrams drawn with Unicode box-drawing characters"
+			},
+			"link": "https://esolangs.org/wiki/Funciton",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"esolang": "Funciton"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "smallfuck",
+			"label": "Smallfuck",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Brainfuck cut down to bits and five commands with no input or output, made in 2002 so it could be compiled to SMETANA"
+			},
+			"link": "https://esolangs.org/wiki/Smallfuck",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"esolang": "Smallfuck"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "snusp",
+			"label": "SNUSP",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A Brainfuck descendant with two-dimensional control flow, inspired by PATH; Daniel Brockman invented it in 2003"
+			},
+			"link": "https://esolangs.org/wiki/SNUSP",
+			"facts": {},
+			"lookup": {
+				"esolang": "SNUSP"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "kipple",
+			"label": "Kipple",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Rune Berge's 2003 language of stacks named a to z, four operators and one control structure"
+			},
+			"link": "https://esolangs.org/wiki/Kipple",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"esolang": "Kipple"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "dis",
+			"label": "Dis",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Ben Olmstead's gentler sibling of Malbolge, aimed at the line between humanly impossible and merely painful"
+			},
+			"link": "https://esolangs.org/wiki/Dis",
+			"facts": {},
+			"lookup": {
+				"esolang": "Dis"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "wierd",
+			"label": "Wierd",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Code is a line of characters that bends through whitespace, and each turn runs an instruction by its angle; the name fuses weird and wired"
+			},
+			"link": "https://esolangs.org/wiki/Wierd",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"esolang": "Wierd"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "boolfuck",
+			"label": "Boolfuck",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A Brainfuck variant that works on single bits yet still has input and output"
+			},
+			"link": "https://esolangs.org/wiki/Boolfuck",
+			"facts": {},
+			"lookup": {
+				"esolang": "Boolfuck"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "brainloller",
+			"label": "Brainloller",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Brainfuck whose commands are the coloured pixels of a PNG image, with two extra turn commands; Lode Vandevenne, 2005"
+			},
+			"link": "https://esolangs.org/wiki/Brainloller",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "Brainloller"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "cardinal",
+			"label": "Cardinal",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A two-dimensional language where many instruction pointers set out in all four directions from each % and must communicate"
+			},
+			"link": "https://esolangs.org/wiki/Cardinal",
+			"facts": {},
+			"lookup": {
+				"esolang": "Cardinal"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "subleq",
+			"label": "Subleq",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A one-instruction language: subtract, and jump if the result is zero or less, written as three addresses"
+			},
+			"link": "https://esolangs.org/wiki/Subleq",
+			"facts": {},
+			"lookup": {
+				"esolang": "Subleq"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "biota",
+			"label": "Biota",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Ward Cunningham's 1991 two-dimensional language, built for experiments with mutating code and predating Befunge"
+			},
+			"link": "https://esolangs.org/wiki/Biota",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"esolang": "Biota"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "smetana",
+			"label": "SMETANA",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Programs are numbered steps that can only go to another step or swap two steps; Chris Pressey, around 1994"
+			},
+			"link": "https://esolangs.org/wiki/SMETANA",
+			"facts": {},
+			"lookup": {
+				"esolang": "SMETANA"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "unreadable",
+			"label": "Unreadable",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Written only with the quote and apostrophe characters, which look alike in many fonts, so nobody can tell what they wrote"
+			},
+			"link": "https://esolangs.org/wiki/Unreadable",
+			"facts": {},
+			"lookup": {
+				"esolang": "Unreadable"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "rail",
+			"label": "Rail",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Jonathon Duerig's 2005 two-dimensional language where the program counter is a train on tracks, yet it has procedures and lists"
+			},
+			"link": "https://esolangs.org/wiki/Rail",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "Rail"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "labyrinth",
+			"label": "Labyrinth",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Martin Ender's maze-shaped stack language: no control-flow operators, and rows and columns can be shifted while it runs"
+			},
+			"link": "https://esolangs.org/wiki/Labyrinth",
+			"facts": {},
+			"lookup": {
+				"esolang": "Labyrinth"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "path",
+			"label": "PATH",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Francis Rogers' August 2003 grid language that borrows from Brainfuck and from Befunge"
+			},
+			"link": "https://esolangs.org/wiki/PATH",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"esolang": "PATH"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "bitchanger",
+			"label": "BitChanger",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A one-bit Brainfuck with only four instructions, created by Jeffry Johnston in December 2000"
+			},
+			"link": "https://esolangs.org/wiki/BitChanger",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"esolang": "BitChanger"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "ork",
+			"label": "ORK",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Gregor Richards' 2005 object-oriented language with a verbose, English-like syntax, meant as the polar opposite of Brainfuck"
+			},
+			"link": "https://esolangs.org/wiki/ORK",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "ORK"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "chicken",
+			"label": "Chicken",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "The only token is the word chicken, and the number of chickens on a line sets its opcode; by Torbjörn Söderstedt"
+			},
+			"link": "https://esolangs.org/wiki/Chicken",
+			"facts": {},
+			"lookup": {
+				"esolang": "Chicken"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "grass-esolang",
+			"label": "Grass",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A functional language based on lambda calculus whose whole alphabet is the letters W, w and v, so it slips into ASCII art"
+			},
+			"link": "https://esolangs.org/wiki/Grass",
+			"facts": {},
+			"lookup": {
+				"esolang": "Grass"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "fish",
+			"label": "><> (Fish)",
+			"wikidata": null,
+			"aliases": [
+				"Fish language"
+			],
+			"explain": {
+				"hard": "A stack-based two-dimensional language, pronounced fish, that draws on Befunge; User:Harpyon invented it in 2009"
+			},
+			"link": "https://esolangs.org/wiki/Fish",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"esolang": "Fish"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "alice",
+			"label": "Alice",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Martin Ender's two-dimensional stack language, a Fungeoid with a twist on how mirrors steer the flow"
+			},
+			"link": "https://esolangs.org/wiki/Alice",
+			"facts": {},
+			"lookup": {
+				"esolang": "Alice"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "slashalash",
+			"label": "Slashalash",
+			"wikidata": "Q16321601",
+			"aliases": [
+				"Slashes",
+				"Slash",
+				"Slash slash",
+				"Slash slash slash",
+				"Three slashes",
+				"Triple slash"
+			],
+			"explain": {
+				"hard": "Its single operation is replacing text by pattern, written /pattern/replacement/; Sophie Swett invented it in 2006"
+			},
+			"link": "https://esolangs.org/wiki////",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"esolang": "///"
+			},
+			"sources": [
+				"wikidata",
+				"esolang"
+			]
+		},
+		{
+			"id": "retina",
+			"label": "Retina",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Martin Ender's regex-based language, run on the .NET regex engine and designed to need as little boilerplate as possible; mostly for golf"
+			},
+			"link": "https://esolangs.org/wiki/Retina",
+			"facts": {},
+			"lookup": {
+				"esolang": "Retina"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "husk",
+			"label": "Husk",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A strongly typed prefix golfing language related to Haskell, with its own 8-bit character set; it picks among overloads by type"
+			},
+			"link": "https://esolangs.org/wiki/Husk",
+			"facts": {},
+			"lookup": {
+				"esolang": "Husk"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "matl",
+			"label": "MATL",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A golfing language based on MATLAB and Octave, stack-oriented and postfix, with clipboards to copy values off the stack"
+			},
+			"link": "https://esolangs.org/wiki/MATL",
+			"facts": {},
+			"lookup": {
+				"esolang": "MATL"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "brachylog",
+			"label": "Brachylog",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A declarative golfing language that writes SWI-Prolog code tersely; every predicate has an input and an output; Fatalize, 2015"
+			},
+			"link": "https://esolangs.org/wiki/Brachylog",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"esolang": "Brachylog"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "pip",
+			"label": "Pip",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "DLosc's imperative golfing language with C-like infix operators, made for answering on Code Golf Stack Exchange"
+			},
+			"link": "https://esolangs.org/wiki/Pip",
+			"facts": {},
+			"lookup": {
+				"esolang": "Pip"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "gulf-of-mexico",
+			"label": "Gulf of Mexico (DreamBerd)",
+			"wikidata": null,
+			"aliases": [
+				"DreamBerd",
+				"Gulf of Mexico"
+			],
+			"explain": {
+				"hard": "A joke language where reserved words can be deleted and the declaration with most exclamation marks wins; Lu Wilson, 2022"
+			},
+			"link": "https://esolangs.org/wiki/Gulf_of_Mexico",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"esolang": "Gulf of Mexico"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "orthogonal",
+			"label": "Orthogonal",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Brian Raiter's two-dimensional language from 1996, devised without knowledge of Befunge"
+			},
+			"link": "https://esolangs.org/wiki/Orthogonal",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"esolang": "Orthogonal"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "eta",
+			"label": "ETA",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Mike Taylor's 1999 language: its instructions are the commonest letters of English and its numbers are base 7"
+			},
+			"link": "https://esolangs.org/wiki/ETA",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"esolang": "ETA"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "zombie",
+			"label": "ZOMBIE",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "David Morgan-Mar's language for necromancers, where zombies, vampires, ghosts, demons and djinn each act differently in parallel"
+			},
+			"link": "https://esolangs.org/wiki/ZOMBIE",
+			"facts": {},
+			"lookup": {
+				"esolang": "ZOMBIE"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "stuck",
+			"label": "Stuck",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A Python-based stack language from the Code Golf SE user Shebang, inspired by CJam and GolfScript, with math and SciPy plugins"
+			},
+			"link": "https://esolangs.org/wiki/Stuck",
+			"facts": {},
+			"lookup": {
+				"esolang": "Stuck"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "brainfork",
+			"label": "Brainfork",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Multithreaded Brainfuck: a ninth command, Y, forks the current thread; Asger Ipsen devised it in 2004"
+			},
+			"link": "https://esolangs.org/wiki/Brainfork",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"esolang": "Brainfork"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "pbrain",
+			"label": "pbrain",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Brainfuck extended with procedures, defined between parentheses and called by number; Paul M. Parks, 2004"
+			},
+			"link": "https://esolangs.org/wiki/pbrain",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"esolang": "pbrain"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "whirl",
+			"label": "Whirl",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Only the instructions 0 and 1, which rotate two twelve-sector rings, leaving the programmer to remember the orientation; Sean Heber, 2004"
+			},
+			"link": "https://esolangs.org/wiki/Whirl",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"esolang": "Whirl"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "omgrofl",
+			"label": "Omgrofl",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Keywords imitate internet slang, and the name joins omg and rofl, which is also one of its commands; Juraj Borza, 2006"
+			},
+			"link": "https://esolangs.org/wiki/Omgrofl",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"esolang": "Omgrofl"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "mornington-crescent",
+			"label": "Mornington Crescent",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "The data pointer rides the London Underground, hopping from stop to stop between two visits to Mornington Crescent; Timwi, 2013"
+			},
+			"link": "https://esolangs.org/wiki/Mornington_Crescent",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"esolang": "Mornington Crescent"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "cubix",
+			"label": "Cubix",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A stack-based two-dimensional language whose code is wrapped around the faces of a cube; inspired by Labyrinth and Hexagony"
+			},
+			"link": "https://esolangs.org/wiki/Cubix",
+			"facts": {},
+			"lookup": {
+				"esolang": "Cubix"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "prelude",
+			"label": "Prelude",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Several voices, one per line of text, each with its own stack and running in parallel; Nikita Ayzikovsky, 2005"
+			},
+			"link": "https://esolangs.org/wiki/Prelude",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "Prelude"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "fugue",
+			"label": "Fugue",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Prelude with music as source: the interval between one note and the next in a voice is the instruction; Nikita Ayzikovsky, 2005"
+			},
+			"link": "https://esolangs.org/wiki/Fugue",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"esolang": "Fugue"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "fission",
+			"label": "Fission",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Programs are atoms with mass and energy flying about a grid, bouncing off mirrors until a component destroys them"
+			},
+			"link": "https://esolangs.org/wiki/Fission",
+			"facts": {},
+			"lookup": {
+				"esolang": "Fission"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "marbelous",
+			"label": "Marbelous",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Numbered marbles fall down a board of devices that change them; it grew out of 2014 chat among Programming Puzzles and Code Golf users"
+			},
+			"link": "https://esolangs.org/wiki/Marbelous",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"esolang": "Marbelous"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "ouroboros",
+			"label": "Ouroboros",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Each line of code is a snake eating its own tail, and swallowing or regurgitating part of the tail changes the flow"
+			},
+			"link": "https://esolangs.org/wiki/Ouroboros",
+			"facts": {},
+			"lookup": {
+				"esolang": "Ouroboros"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "seriously",
+			"label": "Seriously",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A stack-based golfing language by Mego from 2015, with overloaded single-byte commands and two named registers"
+			},
+			"link": "https://esolangs.org/wiki/Seriously",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"esolang": "Seriously"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "lost",
+			"label": "Lost",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A two-dimensional language by WheatWizard whose pointer starts at a random place going a random way, yet programs can be deterministic"
+			},
+			"link": "https://esolangs.org/wiki/Lost",
+			"facts": {},
+			"lookup": {
+				"esolang": "Lost"
+			},
+			"sources": [
+				"esolang"
+			]
+		},
+		{
+			"id": "wumpus",
+			"label": "Wumpus",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Its instruction pointer walks a triangular grid, and 20 registers sit on the faces of an icosahedron; named for Hunt the Wumpus"
+			},
+			"link": "https://esolangs.org/wiki/Wumpus",
+			"facts": {},
+			"lookup": {
+				"esolang": "Wumpus"
+			},
+			"sources": [
+				"esolang"
+			]
+		}
+	],
+	"also": []
+}

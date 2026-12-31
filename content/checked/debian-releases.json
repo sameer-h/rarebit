@@ -1,0 +1,26 @@
+{
+	"set": "debian-releases",
+	"date": "2026-12-19",
+	"checked": {
+		"buzz": "89c6cb1a1afb",
+		"rex": "56ff7392690e",
+		"bo": "4faf93ede9b7",
+		"hamm": "bbe93dc43735",
+		"slink": "3e4121518abf",
+		"potato": "a09782e583ed",
+		"woody": "9b0f5cb2aa35",
+		"sarge": "9ce632b8429b",
+		"etch": "f129518e0fc3",
+		"lenny": "d9ead275ae33",
+		"squeeze": "bc9908ef70f5",
+		"wheezy": "2bfcecfe2845",
+		"jessie": "26ffeedc21d9",
+		"stretch": "3aed6261229a",
+		"buster": "c12cd65280cc",
+		"bullseye": "83e6acd1821c",
+		"bookworm": "ba6edc654771",
+		"trixie": "f93c0c520cd2",
+		"forky": "9a5a47dfea7a",
+		"sid": "25896f8f09df"
+	}
+}

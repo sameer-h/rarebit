@@ -1,0 +1,363 @@
+{
+	"id": "s-wireless-tech",
+	"round": "standard",
+	"track": "how",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a wireless technology used by everyday devices",
+	"scope": "A wireless technology, standard or system that everyday devices use to connect to each other or to the internet, to find their place, to stay in touch with a phone network or to charge without a cable, counted when its own English Wikipedia article opens by calling it a wireless technology, standard, protocol, system or radio method (so mobile network generations and standards such as 3G, GSM, LTE and 5G, Wi-Fi generations and satellite navigation systems such as GPS count); products, apps, features, devices and services built on them, and standards still in development do not count.",
+	"set": "wireless-technologies",
+	"only": null,
+	"help": "A way gadgets send or get signals, or charge, with no wire. A cable does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"li-fi",
+		"dect",
+		"felica"
+	],
+	"picks": [
+		"infrared",
+		"qi"
+	],
+	"overrides": [],
+	"affixes": [
+		"wireless",
+		"technology",
+		"technologies",
+		"tech",
+		"standard",
+		"protocol",
+		"connection",
+		"signal"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"gps": [
+			"gnss",
+			"satellite navigation",
+			"sat nav",
+			"satnav",
+			"a-gps",
+			"assisted gps",
+			"gps tracking"
+		],
+		"bluetooth": [
+			"bluetooth classic",
+			"bluetooth 5",
+			"bluetooth 5.0",
+			"bluetooth 4",
+			"bluetooth 4.0",
+			"bluetooth 3",
+			"bluetooth 2",
+			"bluetooth 4.2",
+			"bluetooth 5.3"
+		]
+	},
+	"shown": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "wired-links",
+			"forms": [
+				"ethernet",
+				"ethernet cable",
+				"usb cable",
+				"usb-c",
+				"usb c",
+				"lightning cable",
+				"hdmi",
+				"hdmi cable",
+				"cable",
+				"cables",
+				"plug",
+				"wire",
+				"wires",
+				"fibre",
+				"fiber",
+				"fibre optic",
+				"fiber optic",
+				"aux",
+				"aux cable",
+				"power cable",
+				"usb"
+			],
+			"reason": "Carries signals or power through a wire or a plug; the question wants a way to do it through the air",
+			"duringPlay": true
+		},
+		{
+			"id": "sharing-devices",
+			"forms": [
+				"router",
+				"modem",
+				"hotspot",
+				"mobile hotspot",
+				"personal hotspot",
+				"tethering",
+				"access point",
+				"antenna",
+				"wifi router",
+				"wifi extender",
+				"mesh router",
+				"cell tower"
+			],
+			"reason": "A box or setting that shares a connection with other gadgets; the question wants the kind of signal it uses to do so",
+			"duringPlay": true
+		},
+		{
+			"id": "phone-parts",
+			"forms": [
+				"sim",
+				"sim card",
+				"esim",
+				"airplane mode",
+				"flight mode",
+				"roaming",
+				"data plan"
+			],
+			"reason": "A chip or setting inside a phone that goes with its network; none of them is itself a way of sending signals",
+			"duringPlay": true
+		},
+		{
+			"id": "sharing-features",
+			"forms": [
+				"airdrop",
+				"quick share",
+				"nearby share",
+				"wifi calling",
+				"wi-fi calling",
+				"screen sharing",
+				"file transfer"
+			],
+			"reason": "A feature that phones or computers offer, which rides on some other wireless link rather than being a link of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "paying",
+			"forms": [
+				"apple pay",
+				"google pay",
+				"samsung pay",
+				"contactless",
+				"contactless payment",
+				"tap to pay",
+				"tap and pay",
+				"paywave",
+				"paypass"
+			],
+			"reason": "A way of paying by holding a card or phone near a reader; the wireless link behind the tap is what the question asks for",
+			"duringPlay": true
+		},
+		{
+			"id": "messaging",
+			"forms": [
+				"sms",
+				"text message",
+				"text messages",
+				"texting",
+				"mms",
+				"rcs",
+				"imessage",
+				"whatsapp",
+				"email",
+				"voip",
+				"skype",
+				"zoom"
+			],
+			"reason": "A way of sending messages or calls, carried over a carrier or the internet rather than being a wireless link itself",
+			"duringPlay": true
+		},
+		{
+			"id": "the-internet",
+			"forms": [
+				"internet",
+				"the internet",
+				"web",
+				"the web",
+				"cloud",
+				"lan",
+				"wan",
+				"vpn",
+				"tcp ip",
+				"ip",
+				"dns",
+				"broadband",
+				"dsl",
+				"fibre broadband",
+				"isp"
+			],
+			"reason": "A network of computers, or a way of reaching it; the question asks for the wireless link between a device and it",
+			"duringPlay": true
+		},
+		{
+			"id": "everyday-gadgets",
+			"forms": [
+				"remote control",
+				"remote",
+				"walkie talkie",
+				"walkie-talkie",
+				"baby monitor",
+				"cordless phone",
+				"garage door opener",
+				"key fob",
+				"car key",
+				"smartwatch",
+				"airpods",
+				"earbuds",
+				"headphones",
+				"speaker",
+				"bluetooth speaker",
+				"smart speaker",
+				"alexa",
+				"phone",
+				"smartphone",
+				"cell phone",
+				"cellphone",
+				"mobile phone",
+				"smart tv",
+				"laptop",
+				"tv",
+				"television",
+				"satellite dish",
+				"dish",
+				"tv remote",
+				"remote controller",
+				"controller",
+				"gamepad",
+				"mouse",
+				"wireless mouse",
+				"wireless keyboard",
+				"keyboard",
+				"printer",
+				"wireless printer",
+				"car",
+				"camera"
+			],
+			"reason": "A gadget that uses a wireless link, not a link itself; the question asks which technology it uses inside",
+			"duringPlay": true
+		},
+		{
+			"id": "future-generations",
+			"forms": [
+				"6g",
+				"6g network",
+				"wi-fi 8",
+				"wifi 8",
+				"802.11bn",
+				"ultra high reliability",
+				"7g"
+			],
+			"reason": "Still being designed, so no everyday device can use it yet",
+			"duringPlay": true
+		},
+		{
+			"id": "satellites",
+			"forms": [
+				"starlink",
+				"satellite",
+				"satellites",
+				"satellite internet",
+				"satellite phone",
+				"satellite tv",
+				"iridium"
+			],
+			"reason": "A craft in orbit, or a service built on it such as satellite internet; the question wants what gadgets carry inside",
+			"duringPlay": true
+		},
+		{
+			"id": "smart-home-layer",
+			"forms": [
+				"matter",
+				"homekit",
+				"smartthings",
+				"smart home",
+				"alexa smart home",
+				"hue",
+				"ifttt",
+				"mqtt"
+			],
+			"reason": "A smart-home standard or app that sets how gadgets talk to each other, travelling over other wireless links rather than being one",
+			"duringPlay": true
+		},
+		{
+			"id": "not-radio",
+			"forms": [
+				"radar",
+				"sonar",
+				"ultrasound",
+				"laser",
+				"lidar",
+				"x-ray",
+				"x-rays"
+			],
+			"reason": "A way of sensing or imaging things with waves or light, not a way for gadgets to send each other data",
+			"duringPlay": true
+		},
+		{
+			"id": "microwave",
+			"forms": [
+				"microwave",
+				"microwaves",
+				"microwave oven"
+			],
+			"reason": "A band of waves that also heats food in an oven; the question wants a named system gadgets use to talk",
+			"duringPlay": true
+		},
+		{
+			"id": "charging-brands",
+			"forms": [
+				"magsafe",
+				"magsafe charger",
+				"powermat",
+				"wireless power bank",
+				"power bank"
+			],
+			"reason": "A product design or brand, such as Apple's magnet ring, rather than a way of sending signals",
+			"duringPlay": true
+		},
+		{
+			"id": "old-tech",
+			"forms": [
+				"telegraph",
+				"telegram",
+				"morse code",
+				"pager",
+				"pagers",
+				"paging",
+				"semaphore",
+				"carrier pigeon",
+				"smoke signals",
+				"fax",
+				"telex",
+				"dial up",
+				"dial-up",
+				"landline",
+				"telephone",
+				"phone line"
+			],
+			"reason": "Older ways to send a message, mostly over wires, or a long way from the wireless links gadgets use today",
+			"duringPlay": true
+		},
+		{
+			"id": "internet-of-things",
+			"forms": [
+				"iot",
+				"internet of things",
+				"smart devices",
+				"wearables",
+				"smart tags",
+				"airtag",
+				"tile",
+				"tile tracker"
+			],
+			"reason": "A whole class of connected gadgets, or one product in it, rather than the wireless link they use",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

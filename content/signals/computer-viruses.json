@@ -1,0 +1,520 @@
+{
+	"set": "computer-viruses",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"creeper": {
+			"langs": 17,
+			"views": 24240,
+			"so": null,
+			"links": null
+		},
+		"elk-cloner": {
+			"langs": 16,
+			"views": 14304,
+			"so": null,
+			"links": null
+		},
+		"brain": {
+			"langs": 27,
+			"views": 50484,
+			"so": null,
+			"links": null
+		},
+		"ping-pong": {
+			"langs": 5,
+			"views": 1068,
+			"so": null,
+			"links": null
+		},
+		"stoned": {
+			"langs": 9,
+			"views": 6894,
+			"so": null,
+			"links": null
+		},
+		"cascade": {
+			"langs": 10,
+			"views": 4008,
+			"so": null,
+			"links": null
+		},
+		"jerusalem": {
+			"langs": 13,
+			"views": 6576,
+			"so": null,
+			"links": null
+		},
+		"christmas-tree-exec": {
+			"langs": 6,
+			"views": 5724,
+			"so": null,
+			"links": null
+		},
+		"morris-worm": {
+			"langs": 34,
+			"views": 99444,
+			"so": null,
+			"links": null
+		},
+		"father-christmas": {
+			"langs": 2,
+			"views": 2856,
+			"so": null,
+			"links": null
+		},
+		"aids-trojan": {
+			"langs": 8,
+			"views": 14040,
+			"so": null,
+			"links": null
+		},
+		"form": {
+			"langs": 2,
+			"views": 2712,
+			"so": null,
+			"links": null
+		},
+		"michelangelo": {
+			"langs": 14,
+			"views": 10188,
+			"so": null,
+			"links": null
+		},
+		"concept": {
+			"langs": 1,
+			"views": 552,
+			"so": null,
+			"links": null
+		},
+		"staog": {
+			"langs": 9,
+			"views": 2022,
+			"so": null,
+			"links": null
+		},
+		"esperanto": {
+			"langs": 5,
+			"views": 1848,
+			"so": null,
+			"links": null
+		},
+		"cih": {
+			"langs": 22,
+			"views": 28050,
+			"so": null,
+			"links": null
+		},
+		"happy99": {
+			"langs": 9,
+			"views": 8898,
+			"so": null,
+			"links": null
+		},
+		"sub7": {
+			"langs": 9,
+			"views": 14382,
+			"so": null,
+			"links": null
+		},
+		"melissa": {
+			"langs": 28,
+			"views": 24564,
+			"so": null,
+			"links": null
+		},
+		"explorezip": {
+			"langs": 6,
+			"views": 1686,
+			"so": null,
+			"links": null
+		},
+		"kak": {
+			"langs": 5,
+			"views": 1452,
+			"so": null,
+			"links": null
+		},
+		"iloveyou": {
+			"langs": 39,
+			"views": 218388,
+			"so": null,
+			"links": null
+		},
+		"pikachu-virus": {
+			"langs": 13,
+			"views": 18732,
+			"so": null,
+			"links": null
+		},
+		"anna-kournikova": {
+			"langs": 14,
+			"views": 21354,
+			"so": null,
+			"links": null
+		},
+		"magistr": {
+			"langs": 1,
+			"views": 1590,
+			"so": null,
+			"links": null
+		},
+		"sadmind": {
+			"langs": 3,
+			"views": 726,
+			"so": null,
+			"links": null
+		},
+		"sircam": {
+			"langs": 3,
+			"views": 1302,
+			"so": null,
+			"links": null
+		},
+		"code-red": {
+			"langs": 20,
+			"views": 29058,
+			"so": null,
+			"links": null
+		},
+		"code-red-ii": {
+			"langs": 3,
+			"views": 2190,
+			"so": null,
+			"links": null
+		},
+		"nimda": {
+			"langs": 14,
+			"views": 9300,
+			"so": null,
+			"links": null
+		},
+		"klez": {
+			"langs": 7,
+			"views": 3756,
+			"so": null,
+			"links": null
+		},
+		"simile": {
+			"langs": 2,
+			"views": 3654,
+			"so": null,
+			"links": null
+		},
+		"mylife": {
+			"langs": 4,
+			"views": 1374,
+			"so": null,
+			"links": null
+		},
+		"sql-slammer": {
+			"langs": 17,
+			"views": 16698,
+			"so": null,
+			"links": null
+		},
+		"blaster": {
+			"langs": 20,
+			"views": 26166,
+			"so": null,
+			"links": null
+		},
+		"welchia": {
+			"langs": 5,
+			"views": 5958,
+			"so": null,
+			"links": null
+		},
+		"sobig": {
+			"langs": 7,
+			"views": 5232,
+			"so": null,
+			"links": null
+		},
+		"swen": {
+			"langs": 1,
+			"views": 1068,
+			"so": null,
+			"links": null
+		},
+		"sober": {
+			"langs": 5,
+			"views": 654,
+			"so": null,
+			"links": null
+		},
+		"agobot": {
+			"langs": 4,
+			"views": 5748,
+			"so": null,
+			"links": null
+		},
+		"bagle": {
+			"langs": 7,
+			"views": 2274,
+			"so": null,
+			"links": null
+		},
+		"mydoom": {
+			"langs": 24,
+			"views": 42954,
+			"so": null,
+			"links": null
+		},
+		"netsky": {
+			"langs": 7,
+			"views": 3780,
+			"so": null,
+			"links": null
+		},
+		"witty": {
+			"langs": 3,
+			"views": 912,
+			"so": null,
+			"links": null
+		},
+		"sasser": {
+			"langs": 20,
+			"views": 13980,
+			"so": null,
+			"links": null
+		},
+		"cabir": {
+			"langs": 8,
+			"views": 2904,
+			"so": null,
+			"links": null
+		},
+		"vundo": {
+			"langs": 7,
+			"views": 3510,
+			"so": null,
+			"links": null
+		},
+		"santy": {
+			"langs": 7,
+			"views": 1632,
+			"so": null,
+			"links": null
+		},
+		"zotob": {
+			"langs": 4,
+			"views": 1392,
+			"so": null,
+			"links": null
+		},
+		"samy": {
+			"langs": 5,
+			"views": 18924,
+			"so": null,
+			"links": null
+		},
+		"zlob": {
+			"langs": 2,
+			"views": 1812,
+			"so": null,
+			"links": null
+		},
+		"kama-sutra": {
+			"langs": 7,
+			"views": 1062,
+			"so": null,
+			"links": null
+		},
+		"leap": {
+			"langs": 3,
+			"views": 1302,
+			"so": null,
+			"links": null
+		},
+		"brontok": {
+			"langs": 8,
+			"views": 3204,
+			"so": null,
+			"links": null
+		},
+		"stration": {
+			"langs": 1,
+			"views": 1146,
+			"so": null,
+			"links": null
+		},
+		"storm-worm": {
+			"langs": 11,
+			"views": 3312,
+			"so": null,
+			"links": null
+		},
+		"zeus": {
+			"langs": 15,
+			"views": 26190,
+			"so": null,
+			"links": null
+		},
+		"torpig": {
+			"langs": 5,
+			"views": 3408,
+			"so": null,
+			"links": null
+		},
+		"koobface": {
+			"langs": 10,
+			"views": 10098,
+			"so": null,
+			"links": null
+		},
+		"conficker": {
+			"langs": 31,
+			"views": 27600,
+			"so": null,
+			"links": null
+		},
+		"psyb0t": {
+			"langs": 2,
+			"views": 1170,
+			"so": null,
+			"links": null
+		},
+		"mocmex": {
+			"langs": 3,
+			"views": 798,
+			"so": null,
+			"links": null
+		},
+		"ikee": {
+			"langs": 2,
+			"views": 1452,
+			"so": null,
+			"links": null
+		},
+		"kenzero": {
+			"langs": 3,
+			"views": 894,
+			"so": null,
+			"links": null
+		},
+		"daprosy": {
+			"langs": 1,
+			"views": 786,
+			"so": null,
+			"links": null
+		},
+		"stuxnet": {
+			"langs": 42,
+			"views": 385446,
+			"so": null,
+			"links": null
+		},
+		"here-you-have": {
+			"langs": 2,
+			"views": 1596,
+			"so": null,
+			"links": null
+		},
+		"duqu": {
+			"langs": 13,
+			"views": 12330,
+			"so": null,
+			"links": null
+		},
+		"flame": {
+			"langs": 20,
+			"views": 22992,
+			"so": null,
+			"links": null
+		},
+		"shamoon": {
+			"langs": 5,
+			"views": 21480,
+			"so": null,
+			"links": null
+		},
+		"cryptolocker": {
+			"langs": 22,
+			"views": 18120,
+			"so": null,
+			"links": null
+		},
+		"linux-darlloz": {
+			"langs": 3,
+			"views": 858,
+			"so": null,
+			"links": null
+		},
+		"gameover-zeus": {
+			"langs": 7,
+			"views": 12492,
+			"so": null,
+			"links": null
+		},
+		"regin": {
+			"langs": 15,
+			"views": 5820,
+			"so": null,
+			"links": null
+		},
+		"bashlite": {
+			"langs": 4,
+			"views": 3792,
+			"so": null,
+			"links": null
+		},
+		"linux-wifatch": {
+			"langs": 6,
+			"views": 1440,
+			"so": null,
+			"links": null
+		},
+		"mirai": {
+			"langs": 18,
+			"views": 62010,
+			"so": null,
+			"links": null
+		},
+		"locky": {
+			"langs": 6,
+			"views": 5442,
+			"so": null,
+			"links": null
+		},
+		"tiny-banker": {
+			"langs": 3,
+			"views": 8670,
+			"so": null,
+			"links": null
+		},
+		"memz": {
+			"langs": 13,
+			"views": 41298,
+			"so": null,
+			"links": null
+		},
+		"petya": {
+			"langs": 29,
+			"views": 58218,
+			"so": null,
+			"links": null
+		},
+		"wannacry": {
+			"langs": 25,
+			"views": 376548,
+			"so": null,
+			"links": null
+		},
+		"xafecopy": {
+			"langs": 3,
+			"views": 462,
+			"so": null,
+			"links": null
+		},
+		"emotet": {
+			"langs": 12,
+			"views": 10548,
+			"so": null,
+			"links": null
+		}
+	}
+}

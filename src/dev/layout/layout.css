@@ -1,0 +1,42 @@
+.layout-picker {
+	position: absolute;
+	right: 0;
+	bottom: calc(var(--px) * 6);
+	left: 0;
+	box-sizing: border-box;
+	width: min(calc(var(--px) * 212), calc(100% - var(--px) * 12));
+	margin: 0 auto;
+	color: var(--fg);
+}
+
+.layout-h1 {
+	margin: 0;
+	font: inherit;
+	color: var(--dim);
+}
+
+.layout-picker--wide {
+	bottom: calc(var(--px) * 2);
+	width: max-content;
+	max-width: calc(100% - var(--px) * 12);
+}
+
+.layout-picker--wide .px-panel {
+	display: flex;
+	flex-wrap: nowrap;
+	align-items: center;
+	gap: calc(var(--px) * 8);
+	padding: calc(var(--px) * 4);
+}
+
+.layout-picker--wide .layout-h1 {
+	flex: none;
+	white-space: nowrap;
+}
+
+.layout-picker--wide .game-row {
+	flex-wrap: nowrap;
+	min-width: 0;
+	margin-top: 0;
+	overflow-x: auto;
+}

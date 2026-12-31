@@ -1,0 +1,839 @@
+{
+	"prompt": "s-port-connector",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "usb",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"crowd": 0.981481
+			},
+			"composite": 0.996618,
+			"rank": 0,
+			"share": 0.290489,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "usb-c",
+			"signals": {
+				"panel": 0.962963,
+				"views": 0.981481,
+				"langs": 0.944444,
+				"crowd": 1
+			},
+			"composite": 0.981401,
+			"rank": 1,
+			"share": 0.142083,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "hdmi",
+			"signals": {
+				"panel": 0.981481,
+				"views": 0.962963,
+				"langs": 0.962963,
+				"crowd": 0.962963
+			},
+			"composite": 0.973027,
+			"rank": 2,
+			"share": 0.088708,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ethernet",
+			"signals": {
+				"panel": 0.925926,
+				"views": 0.925926,
+				"langs": 0.981481,
+				"crowd": 0.916667
+			},
+			"composite": 0.947665,
+			"rank": 3,
+			"share": 0.062397,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "headphone-jack",
+			"signals": {
+				"panel": 0.944444,
+				"views": 0.814815,
+				"langs": 0.638889,
+				"crowd": 0.944444
+			},
+			"composite": 0.88752,
+			"rank": 4,
+			"share": 0.047114,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "thunderbolt",
+			"signals": {
+				"panel": 0.842593,
+				"views": 0.907407,
+				"langs": 0.861111,
+				"crowd": 0.888889
+			},
+			"composite": 0.882609,
+			"rank": 5,
+			"share": 0.037289,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "displayport",
+			"signals": {
+				"panel": 0.777778,
+				"views": 0.944444,
+				"langs": 0.824074,
+				"crowd": 0.842593
+			},
+			"composite": 0.870612,
+			"rank": 6,
+			"share": 0.030519,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "lightning",
+			"signals": {
+				"panel": 0.907407,
+				"views": 0.87037,
+				"langs": 0.611111,
+				"crowd": 0.916667
+			},
+			"composite": 0.870169,
+			"rank": 7,
+			"share": 0.025614,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "vga",
+			"signals": {
+				"panel": 0.888889,
+				"views": 0.759259,
+				"langs": 0.675926,
+				"crowd": 0.842593
+			},
+			"composite": 0.834783,
+			"rank": 8,
+			"share": 0.02192,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sata",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.888889,
+				"langs": 0.907407,
+				"crowd": 0.62037
+			},
+			"composite": 0.793559,
+			"rank": 9,
+			"share": 0.019054,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "serial-port",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.648148,
+				"langs": 0.861111,
+				"crowd": 0.842593
+			},
+			"composite": 0.777979,
+			"rank": 10,
+			"share": 0.016776,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rca",
+			"signals": {
+				"panel": 0.796296,
+				"views": 0.796296,
+				"langs": 0.787037,
+				"crowd": 0.62037
+			},
+			"composite": 0.763043,
+			"rank": 11,
+			"share": 0.014927,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "magsafe",
+			"signals": {
+				"panel": 0.842593,
+				"views": 0.703704,
+				"langs": 0.592593,
+				"crowd": 0.62037
+			},
+			"composite": 0.750443,
+			"rank": 12,
+			"share": 0.013403,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "firewire",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.351852,
+				"langs": 0.925926,
+				"crowd": 0.787037
+			},
+			"composite": 0.750081,
+			"rank": 13,
+			"share": 0.012127,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ps2",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.685185,
+				"langs": 0.759259,
+				"crowd": 0.731481
+			},
+			"composite": 0.72037,
+			"rank": 14,
+			"share": 0.011046,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "parallel-port",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.5,
+				"langs": 0.824074,
+				"crowd": 0.731481
+			},
+			"composite": 0.719525,
+			"rank": 15,
+			"share": 0.01012,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dvi",
+			"signals": {
+				"panel": 0.740741,
+				"views": 0.777778,
+				"langs": 0.787037,
+				"crowd": 0.453704
+			},
+			"composite": 0.713486,
+			"rank": 16,
+			"share": 0.00932,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "s-video",
+			"signals": {
+				"panel": 0.583333,
+				"views": 0.740741,
+				"langs": 0.712963,
+				"crowd": 0.62037
+			},
+			"composite": 0.677053,
+			"rank": 17,
+			"share": 0.008622,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "micro-usb",
+			"signals": {
+				"panel": 0.87037,
+				"views": 0.12963,
+				"langs": 0.240741,
+				"crowd": 0.842593
+			},
+			"composite": 0.675926,
+			"rank": 18,
+			"share": 0.00801,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "m2",
+			"signals": {
+				"panel": 0.453704,
+				"views": 0.833333,
+				"langs": 0.712963,
+				"crowd": 0.453704
+			},
+			"composite": 0.656924,
+			"rank": 19,
+			"share": 0.007468,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "rj45",
+			"signals": {
+				"panel": 0.759259,
+				"views": 0.027778,
+				"langs": 0.638889,
+				"crowd": 0.731481
+			},
+			"composite": 0.628221,
+			"rank": 20,
+			"share": 0.006986,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "apple-30-pin",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.37037,
+				"langs": 0.203704,
+				"crowd": 0.787037
+			},
+			"composite": 0.623309,
+			"rank": 21,
+			"share": 0.006555,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mini-displayport",
+			"signals": {
+				"panel": 0.537037,
+				"views": 0.518519,
+				"langs": 0.407407,
+				"crowd": 0.731481
+			},
+			"composite": 0.612279,
+			"rank": 22,
+			"share": 0.006168,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "parallel-ata",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.611111,
+				"langs": 0.888889,
+				"crowd": 0.175926
+			},
+			"composite": 0.583414,
+			"rank": 23,
+			"share": 0.005819,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "usb-a",
+			"signals": {
+				"panel": 0.814815,
+				"views": 0.092593,
+				"langs": 0.037037,
+				"crowd": 0.453704
+			},
+			"composite": 0.544283,
+			"rank": 24,
+			"share": 0.005502,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "toslink",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.592593,
+				"langs": 0.546296,
+				"crowd": 0.62037
+			},
+			"composite": 0.539493,
+			"rank": 25,
+			"share": 0.005213,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bnc",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.722222,
+				"langs": 0.675926,
+				"crowd": 0.175926
+			},
+			"composite": 0.524396,
+			"rank": 26,
+			"share": 0.00495,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "scart",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.62963,
+				"langs": 0.740741,
+				"crowd": 0.175926
+			},
+			"composite": 0.523752,
+			"rank": 27,
+			"share": 0.004708,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iec-60320",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.851852,
+				"langs": 0.453704,
+				"crowd": 0.175926
+			},
+			"composite": 0.517633,
+			"rank": 28,
+			"share": 0.004486,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "telephone-jack",
+			"signals": {
+				"panel": 0.583333,
+				"views": 0.481481,
+				"langs": 0.361111,
+				"crowd": 0.453704
+			},
+			"composite": 0.51711,
+			"rank": 29,
+			"share": 0.004282,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mini-usb",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.074074,
+				"langs": 0.138889,
+				"crowd": 0.62037
+			},
+			"composite": 0.503784,
+			"rank": 30,
+			"share": 0.004093,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "d-sub",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.666667,
+				"langs": 0.546296,
+				"crowd": 0.175926
+			},
+			"composite": 0.483494,
+			"rank": 31,
+			"share": 0.003918,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "barrel-connector",
+			"signals": {
+				"panel": 0.537037,
+				"views": 0.555556,
+				"langs": 0.138889,
+				"crowd": 0.453704
+			},
+			"composite": 0.481723,
+			"rank": 32,
+			"share": 0.003755,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "game-port",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.444444,
+				"langs": 0.546296,
+				"crowd": 0.453704
+			},
+			"composite": 0.464291,
+			"rank": 33,
+			"share": 0.003603,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "din",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.574074,
+				"langs": 0.546296,
+				"crowd": 0.175926
+			},
+			"composite": 0.441626,
+			"rank": 34,
+			"share": 0.003462,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mini-hdmi",
+			"signals": {
+				"panel": 0.537037,
+				"views": 0.027778,
+				"langs": 0.009259,
+				"crowd": 0.62037
+			},
+			"composite": 0.435507,
+			"rank": 35,
+			"share": 0.00333,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "micro-hdmi",
+			"signals": {
+				"panel": 0.490741,
+				"views": 0.027778,
+				"langs": 0.009259,
+				"crowd": 0.62037
+			},
+			"composite": 0.424235,
+			"rank": 36,
+			"share": 0.003206,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "molex",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.537037,
+				"langs": 0.453704,
+				"crowd": 0.175926
+			},
+			"composite": 0.413607,
+			"rank": 37,
+			"share": 0.00309,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "esata",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.462963,
+				"langs": 0.203704,
+				"crowd": 0.453704
+			},
+			"composite": 0.400403,
+			"rank": 38,
+			"share": 0.002981,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rj11",
+			"signals": {
+				"panel": 0.453704,
+				"views": 0.027778,
+				"langs": 0.305556,
+				"crowd": 0.453704
+			},
+			"composite": 0.370853,
+			"rank": 39,
+			"share": 0.002879,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "scsi",
+			"signals": {
+				"panel": 0.490741,
+				"views": 0.388889,
+				"langs": 0.064815,
+				"crowd": 0.175926
+			},
+			"composite": 0.365902,
+			"rank": 40,
+			"share": 0.002782,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mini-din",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.407407,
+				"langs": 0.5,
+				"crowd": 0.175926
+			},
+			"composite": 0.350081,
+			"rank": 41,
+			"share": 0.002691,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mhl",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.425926,
+				"langs": 0.481481,
+				"crowd": 0.175926
+			},
+			"composite": 0.345089,
+			"rank": 42,
+			"share": 0.002605,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "db-25",
+			"signals": {
+				"panel": 0.240741,
+				"views": 0.185185,
+				"langs": 0.064815,
+				"crowd": 0.453704
+			},
+			"composite": 0.313647,
+			"rank": 43,
+			"share": 0.002523,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "de-9",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.203704,
+				"langs": 0.092593,
+				"crowd": 0.453704
+			},
+			"composite": 0.30632,
+			"rank": 44,
+			"share": 0.002446,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "atari-joystick-port",
+			"signals": {
+				"panel": 0.342593,
+				"views": 0.314815,
+				"langs": 0.305556,
+				"crowd": 0.175926
+			},
+			"composite": 0.303422,
+			"rank": 45,
+			"share": 0.002373,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "apple-display-connector",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.296296,
+				"langs": 0.407407,
+				"crowd": 0.175926
+			},
+			"composite": 0.264815,
+			"rank": 46,
+			"share": 0.002303,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mini-vga",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.222222,
+				"langs": 0.361111,
+				"crowd": 0.175926
+			},
+			"composite": 0.263325,
+			"rank": 47,
+			"share": 0.002237,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dms-59",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.277778,
+				"langs": 0.407407,
+				"crowd": 0.175926
+			},
+			"composite": 0.261997,
+			"rank": 48,
+			"share": 0.002174,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mini-dvi",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.259259,
+				"langs": 0.333333,
+				"crowd": 0.175926
+			},
+			"composite": 0.227939,
+			"rank": 49,
+			"share": 0.002114,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "berg",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.333333,
+				"langs": 0.203704,
+				"crowd": 0.175926
+			},
+			"composite": 0.22343,
+			"rank": 50,
+			"share": 0.002056,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "micro-dvi",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.166667,
+				"langs": 0.268519,
+				"crowd": 0.175926
+			},
+			"composite": 0.186514,
+			"rank": 51,
+			"share": 0.002002,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pop-port",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.148148,
+				"langs": 0.268519,
+				"crowd": 0.175926
+			},
+			"composite": 0.183696,
+			"rank": 52,
+			"share": 0.00195,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "db13w3",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.240741,
+				"langs": 0.138889,
+				"crowd": 0.175926
+			},
+			"composite": 0.173671,
+			"rank": 53,
+			"share": 0.0019,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xjack",
+			"signals": {
+				"panel": 0.064815,
+				"views": 0.111111,
+				"langs": 0.138889,
+				"crowd": 0.175926
+			},
+			"composite": 0.134501,
+			"rank": 54,
+			"share": 0.001852,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

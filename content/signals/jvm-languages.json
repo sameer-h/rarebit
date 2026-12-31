@@ -1,0 +1,322 @@
+{
+	"set": "jvm-languages",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"kotlin": {
+			"langs": 60,
+			"views": 133116,
+			"so": 97581,
+			"links": null
+		},
+		"scala": {
+			"langs": 47,
+			"views": 101310,
+			"so": 112782,
+			"links": null
+		},
+		"groovy": {
+			"langs": 34,
+			"views": 36708,
+			"so": 30333,
+			"links": null
+		},
+		"clojure": {
+			"langs": 35,
+			"views": 69450,
+			"so": 17770,
+			"links": null
+		},
+		"ballerina": {
+			"langs": 5,
+			"views": 6402,
+			"so": 682,
+			"links": null
+		},
+		"beanshell": {
+			"langs": 10,
+			"views": 3930,
+			"so": 962,
+			"links": null
+		},
+		"ceylon": {
+			"langs": 19,
+			"views": 5058,
+			"so": 113,
+			"links": null
+		},
+		"cfml": {
+			"langs": 8,
+			"views": 10542,
+			"so": 878,
+			"links": null
+		},
+		"fantom": {
+			"langs": 9,
+			"views": 3168,
+			"so": 62,
+			"links": null
+		},
+		"flix": {
+			"langs": 1,
+			"views": 3228,
+			"so": null,
+			"links": null
+		},
+		"fortress": {
+			"langs": 7,
+			"views": 5856,
+			"so": null,
+			"links": null
+		},
+		"golo": {
+			"langs": 1,
+			"views": 846,
+			"so": null,
+			"links": null
+		},
+		"gosu": {
+			"langs": 3,
+			"views": 7746,
+			"so": 161,
+			"links": null
+		},
+		"haxe": {
+			"langs": 20,
+			"views": 23016,
+			"so": 1632,
+			"links": null
+		},
+		"join-java": {
+			"langs": 2,
+			"views": 1608,
+			"so": null,
+			"links": null
+		},
+		"joy": {
+			"langs": 7,
+			"views": 11160,
+			"so": null,
+			"links": null
+		},
+		"mirah": {
+			"langs": 1,
+			"views": 1248,
+			"so": null,
+			"links": null
+		},
+		"netlogo": {
+			"langs": 17,
+			"views": 9864,
+			"so": 4206,
+			"links": null
+		},
+		"noop": {
+			"langs": 3,
+			"views": 3648,
+			"so": null,
+			"links": null
+		},
+		"pizza": {
+			"langs": 5,
+			"views": 2856,
+			"so": null,
+			"links": null
+		},
+		"pnuts": {
+			"langs": 3,
+			"views": 816,
+			"so": null,
+			"links": null
+		},
+		"processing": {
+			"langs": 30,
+			"views": 31158,
+			"so": 6834,
+			"links": null
+		},
+		"rascal": {
+			"langs": 1,
+			"views": 1260,
+			"so": null,
+			"links": null
+		},
+		"whiley": {
+			"langs": 3,
+			"views": 1500,
+			"so": null,
+			"links": null
+		},
+		"x10": {
+			"langs": 7,
+			"views": 2232,
+			"so": 18,
+			"links": null
+		},
+		"xtend": {
+			"langs": 6,
+			"views": 2058,
+			"so": 420,
+			"links": null
+		},
+		"ateji-px": {
+			"langs": 1,
+			"views": 768,
+			"so": null,
+			"links": null
+		},
+		"jython": {
+			"langs": 28,
+			"views": 12054,
+			"so": 2783,
+			"links": null
+		},
+		"jruby": {
+			"langs": 16,
+			"views": 3858,
+			"so": 2840,
+			"links": null
+		},
+		"oxygene": {
+			"langs": 9,
+			"views": 4884,
+			"so": 106,
+			"links": null
+		},
+		"ruby": {
+			"langs": 78,
+			"views": 149388,
+			"so": 229123,
+			"links": null
+		},
+		"common-lisp": {
+			"langs": 33,
+			"views": 54420,
+			"so": 6439,
+			"links": null
+		},
+		"scheme": {
+			"langs": 51,
+			"views": 75660,
+			"so": 8213,
+			"links": null
+		},
+		"ocaml": {
+			"langs": 38,
+			"views": 139206,
+			"so": 7664,
+			"links": null
+		},
+		"standard-ml": {
+			"langs": 26,
+			"views": 37968,
+			"so": 2097,
+			"links": null
+		},
+		"rexx": {
+			"langs": 30,
+			"views": 16170,
+			"so": 173,
+			"links": null
+		},
+		"netrexx": {
+			"langs": 2,
+			"views": 1368,
+			"so": 3,
+			"links": null
+		},
+		"mercury": {
+			"langs": 17,
+			"views": 11694,
+			"so": 43,
+			"links": null
+		},
+		"go": {
+			"langs": 66,
+			"views": 423510,
+			"so": 74447,
+			"links": null
+		},
+		"raku": {
+			"langs": 18,
+			"views": 32172,
+			"so": 2094,
+			"links": null
+		},
+		"e-language": {
+			"langs": 10,
+			"views": 12768,
+			"so": null,
+			"links": null
+		},
+		"java": {
+			"langs": 124,
+			"views": 466320,
+			"so": null,
+			"links": null
+		},
+		"python": {
+			"langs": 122,
+			"views": 1407432,
+			"so": null,
+			"links": null
+		},
+		"javascript": {
+			"langs": 119,
+			"views": 655872,
+			"so": null,
+			"links": null
+		},
+		"php-language": {
+			"langs": 123,
+			"views": 266892,
+			"so": 1460611,
+			"links": null
+		},
+		"r-language": {
+			"langs": 61,
+			"views": 531534,
+			"so": 510375,
+			"links": null
+		},
+		"haskell": {
+			"langs": 58,
+			"views": 138960,
+			"so": 51842,
+			"links": null
+		},
+		"cobol": {
+			"langs": 76,
+			"views": 257370,
+			"so": 1800,
+			"links": null
+		},
+		"simula": {
+			"langs": 37,
+			"views": 34314,
+			"so": null,
+			"links": null
+		},
+		"pascal": {
+			"langs": 80,
+			"views": 151236,
+			"so": 2512,
+			"links": null
+		},
+		"smalltalk": {
+			"langs": 48,
+			"views": 112752,
+			"so": 1719,
+			"links": null
+		},
+		"prolog": {
+			"langs": 61,
+			"views": 108102,
+			"so": 13460,
+			"links": null
+		}
+	}
+}

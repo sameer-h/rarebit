@@ -1,0 +1,167 @@
+{
+	"id": "s-social-network",
+	"round": "standard",
+	"track": "web",
+	"text": "Name a social network",
+	"scope": "A website or app that its own English Wikipedia article calls a social network, social networking service or social media platform, past or present, or that English Wikipedia's list of social networking services names and gives an article; blogging engines, wikis, dating-only apps, video streaming services and chat apps called only messaging do not count.",
+	"set": "social-networks",
+	"only": null,
+	"help": "Any social site or app, old or new. A wiki or a dating-only app does not count.",
+	"affixes": [
+		"social",
+		"network",
+		"networking",
+		"media",
+		"app",
+		"site",
+		"website",
+		"platform"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"shown": {
+		"meerkat": {
+			"line": "A phone app for broadcasting live video that could post straight to Twitter and Facebook"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "wikipedia-sites",
+			"forms": [
+				"wikipedia",
+				"wikis",
+				"wiki",
+				"fandom"
+			],
+			"reason": "An online encyclopedia or wiki that anyone can edit; people write articles together rather than following each other",
+			"duringPlay": true
+		},
+		{
+			"id": "dating-apps",
+			"forms": [
+				"tinder",
+				"bumble",
+				"hinge",
+				"match.com",
+				"okcupid",
+				"eharmony"
+			],
+			"reason": "A service built for finding dates and matches rather than for following friends and sharing updates",
+			"duringPlay": true
+		},
+		{
+			"id": "streaming-sites",
+			"forms": [
+				"netflix",
+				"spotify",
+				"hulu",
+				"disney plus",
+				"twitch",
+				"prime video",
+				"rumble"
+			],
+			"reason": "A service for watching or listening to shows and music that others made, rather than a place to follow people",
+			"duringPlay": true
+		},
+		{
+			"id": "messaging-apps",
+			"forms": [
+				"messenger",
+				"facebook messenger",
+				"signal",
+				"imessage",
+				"sms",
+				"skype",
+				"viber",
+				"line",
+				"zoom",
+				"kakaotalk",
+				"kakao talk",
+				"kakao"
+			],
+			"reason": "An app built mainly for private chats and calls between people who already know each other, rather than a social network",
+			"duringPlay": true
+		},
+		{
+			"id": "blog-engines",
+			"forms": [
+				"wordpress",
+				"blogger",
+				"medium",
+				"substack",
+				"wix"
+			],
+			"reason": "A tool or site for publishing a blog or a newsletter, rather than a network of members who follow each other",
+			"duringPlay": true
+		},
+		{
+			"id": "search-companies",
+			"forms": [
+				"google",
+				"bing",
+				"yahoo",
+				"amazon",
+				"apple",
+				"microsoft",
+				"meta"
+			],
+			"reason": "A company or a search site; it makes many products, but the question wants one social site or app by its name",
+			"duringPlay": true
+		},
+		{
+			"id": "code-sites",
+			"forms": [
+				"github",
+				"stack overflow",
+				"quora",
+				"steam"
+			],
+			"reason": "A site built for sharing code, answering questions or buying games, with social features added to its main job",
+			"duringPlay": true
+		},
+		{
+			"id": "work-and-mail-tools",
+			"forms": [
+				"gmail",
+				"slack",
+				"microsoft teams",
+				"teams"
+			],
+			"reason": "A tool for email or for chat and meetings at work, rather than a network of members who follow each other",
+			"duringPlay": true
+		},
+		{
+			"id": "pay-and-review-sites",
+			"forms": [
+				"onlyfans",
+				"patreon",
+				"yelp",
+				"goodreads",
+				"strava"
+			],
+			"reason": "A site built for paying creators, rating places or books, or logging workouts, with social features added to its main job",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"miiverse",
+		"jaiku",
+		"sixdegrees"
+	],
+	"picks": [
+		"whatsapp",
+		"discord"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

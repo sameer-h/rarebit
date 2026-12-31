@@ -1,0 +1,208 @@
+{
+	"set": "languages-named-after-people",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"ada-language": {
+			"langs": 70,
+			"views": 156270,
+			"so": 2453,
+			"links": null
+		},
+		"haskell": {
+			"langs": 58,
+			"views": 138960,
+			"so": 51842,
+			"links": null
+		},
+		"erlang-language": {
+			"langs": 41,
+			"views": 106638,
+			"so": 9696,
+			"links": null
+		},
+		"godel-language": {
+			"langs": 5,
+			"views": 1902,
+			"so": null,
+			"links": null
+		},
+		"turing-language": {
+			"langs": 6,
+			"views": 6948,
+			"so": null,
+			"links": null
+		},
+		"babbage-language": {
+			"langs": 3,
+			"views": 1086,
+			"so": null,
+			"links": null
+		},
+		"eiffel-language": {
+			"langs": 38,
+			"views": 26754,
+			"so": 292,
+			"links": null
+		},
+		"occam": {
+			"langs": 20,
+			"views": 8586,
+			"so": null,
+			"links": null
+		},
+		"curry-language": {
+			"langs": 14,
+			"views": 7716,
+			"so": null,
+			"links": null
+		},
+		"brook": {
+			"langs": 4,
+			"views": 3288,
+			"so": null,
+			"links": null
+		},
+		"escher-language": {
+			"langs": 2,
+			"views": 870,
+			"so": null,
+			"links": null
+		},
+		"nyquist-language": {
+			"langs": 10,
+			"views": 3510,
+			"so": null,
+			"links": null
+		},
+		"hope-language": {
+			"langs": 5,
+			"views": 5004,
+			"so": null,
+			"links": null
+		},
+		"gnu-octave": {
+			"langs": 43,
+			"views": 38592,
+			"so": 5313,
+			"links": null
+		},
+		"stan-language": {
+			"langs": 6,
+			"views": 10548,
+			"so": 416,
+			"links": null
+		},
+		"karel": {
+			"langs": 12,
+			"views": 10398,
+			"so": null,
+			"links": null
+		},
+		"max-language": {
+			"langs": 13,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"wolfram-language": {
+			"langs": 18,
+			"views": 30234,
+			"so": 4475,
+			"links": null
+		},
+		"awk": {
+			"langs": 47,
+			"views": 66426,
+			"so": 33261,
+			"links": null
+		},
+		"r-language": {
+			"langs": 61,
+			"views": 531534,
+			"so": 510375,
+			"links": null
+		},
+		"zsh": {
+			"langs": 27,
+			"views": 69318,
+			"so": 6212,
+			"links": null
+		},
+		"bourne-shell": {
+			"langs": 28,
+			"views": 56550,
+			"so": null,
+			"links": null
+		},
+		"cangjie": {
+			"langs": 4,
+			"views": 15408,
+			"so": null,
+			"links": null
+		},
+		"linda-language": {
+			"langs": 6,
+			"views": 9420,
+			"so": null,
+			"links": null
+		},
+		"hume": {
+			"langs": 2,
+			"views": 1770,
+			"so": null,
+			"links": null
+		},
+		"franz-lisp": {
+			"langs": 3,
+			"views": 2760,
+			"so": null,
+			"links": null
+		},
+		"coq": {
+			"langs": 16,
+			"views": 55266,
+			"so": null,
+			"links": null
+		},
+		"shakespeare": {
+			"langs": 13,
+			"views": 24246,
+			"so": null,
+			"links": 37
+		},
+		"pascal": {
+			"langs": 80,
+			"views": 151236,
+			"so": 2512,
+			"links": null
+		},
+		"euler": {
+			"langs": 9,
+			"views": 2580,
+			"so": null,
+			"links": null
+		},
+		"piet": {
+			"langs": 15,
+			"views": 4842,
+			"so": null,
+			"links": 45
+		},
+		"jovial": {
+			"langs": 15,
+			"views": 12096,
+			"so": null,
+			"links": null
+		},
+		"laning-and-zierler-system": {
+			"langs": 2,
+			"views": 2112,
+			"so": null,
+			"links": null
+		}
+	}
+}

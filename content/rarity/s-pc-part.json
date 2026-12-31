@@ -1,0 +1,552 @@
+{
+	"prompt": "s-pc-part",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "cpu",
+			"signals": {
+				"panel": 0.985714,
+				"views": 1,
+				"langs": 0.971429,
+				"crowd": 0.957143
+			},
+			"composite": 0.985217,
+			"rank": 0,
+			"share": 0.304549,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ram",
+			"signals": {
+				"panel": 0.914286,
+				"views": 0.971429,
+				"langs": 0.942857,
+				"crowd": 0.957143
+			},
+			"composite": 0.951429,
+			"rank": 1,
+			"share": 0.14896,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "graphics-card",
+			"signals": {
+				"panel": 0.985714,
+				"views": 0.771429,
+				"langs": 0.885714,
+				"crowd": 1
+			},
+			"composite": 0.947826,
+			"rank": 2,
+			"share": 0.093001,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "hard-disk-drive",
+			"signals": {
+				"panel": 0.857143,
+				"views": 0.914286,
+				"langs": 1,
+				"crowd": 0.857143
+			},
+			"composite": 0.926087,
+			"rank": 3,
+			"share": 0.065416,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "motherboard",
+			"signals": {
+				"panel": 0.942857,
+				"views": 0.857143,
+				"langs": 0.914286,
+				"crowd": 0.885714
+			},
+			"composite": 0.915901,
+			"rank": 4,
+			"share": 0.049394,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ssd",
+			"signals": {
+				"panel": 0.828571,
+				"views": 0.942857,
+				"langs": 0.828571,
+				"crowd": 0.914286
+			},
+			"composite": 0.895901,
+			"rank": 5,
+			"share": 0.039094,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "power-supply",
+			"signals": {
+				"panel": 0.885714,
+				"views": 0.742857,
+				"langs": 0.714286,
+				"crowd": 0.8
+			},
+			"composite": 0.827453,
+			"rank": 6,
+			"share": 0.031996,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "network-card",
+			"signals": {
+				"panel": 0.657143,
+				"views": 0.714286,
+				"langs": 0.785714,
+				"crowd": 0.585714
+			},
+			"composite": 0.707019,
+			"rank": 7,
+			"share": 0.026853,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "case-fan",
+			"signals": {
+				"panel": 0.8,
+				"views": 0.485714,
+				"langs": 0.228571,
+				"crowd": 0.828571
+			},
+			"composite": 0.696398,
+			"rank": 8,
+			"share": 0.022981,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "heat-sink",
+			"signals": {
+				"panel": 0.714286,
+				"views": 0.685714,
+				"langs": 0.6,
+				"crowd": 0.685714
+			},
+			"composite": 0.690807,
+			"rank": 9,
+			"share": 0.019976,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "optical-drive",
+			"signals": {
+				"panel": 0.685714,
+				"views": 0.628571,
+				"langs": 0.571429,
+				"crowd": 0.728571
+			},
+			"composite": 0.683789,
+			"rank": 10,
+			"share": 0.017588,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sound-card",
+			"signals": {
+				"panel": 0.771429,
+				"views": 0.6,
+				"langs": 0.785714,
+				"crowd": 0.357143
+			},
+			"composite": 0.675714,
+			"rank": 11,
+			"share": 0.01565,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bios-chip",
+			"signals": {
+				"panel": 0.342857,
+				"views": 0.885714,
+				"langs": 0.857143,
+				"crowd": 0.357143
+			},
+			"composite": 0.65354,
+			"rank": 12,
+			"share": 0.014051,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cpu-socket",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.657143,
+				"langs": 0.657143,
+				"crowd": 0.657143
+			},
+			"composite": 0.625839,
+			"rank": 13,
+			"share": 0.012714,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "chipset",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.542857,
+				"langs": 0.742857,
+				"crowd": 0.357143
+			},
+			"composite": 0.589814,
+			"rank": 14,
+			"share": 0.01158,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tpm",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.828571,
+				"langs": 0.428571,
+				"crowd": 0.585714
+			},
+			"composite": 0.575528,
+			"rank": 15,
+			"share": 0.01061,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cpu-cooler",
+			"signals": {
+				"panel": 0.742857,
+				"views": 0.014286,
+				"langs": 0.071429,
+				"crowd": 0.771429
+			},
+			"composite": 0.564037,
+			"rank": 16,
+			"share": 0.009771,
+			"auto": 4,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cpu-cache",
+			"signals": {
+				"panel": 0.414286,
+				"views": 0.8,
+				"langs": 0.542857,
+				"crowd": 0.085714
+			},
+			"composite": 0.544348,
+			"rank": 17,
+			"share": 0.009039,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "expansion-card",
+			"signals": {
+				"panel": 0.414286,
+				"views": 0.457143,
+				"langs": 0.685714,
+				"crowd": 0.357143
+			},
+			"composite": 0.524845,
+			"rank": 18,
+			"share": 0.008397,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "thermal-paste",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.571429,
+				"langs": 0.471429,
+				"crowd": 0.357143
+			},
+			"composite": 0.509689,
+			"rank": 19,
+			"share": 0.007829,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wifi-card",
+			"signals": {
+				"panel": 0.628571,
+				"views": 0.171429,
+				"langs": 0.157143,
+				"crowd": 0.585714
+			},
+			"composite": 0.493789,
+			"rank": 20,
+			"share": 0.007324,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "liquid-cooler",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.014286,
+				"langs": 0,
+				"crowd": 0.728571
+			},
+			"composite": 0.482484,
+			"rank": 21,
+			"share": 0.006873,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmos-battery",
+			"signals": {
+				"panel": 0.342857,
+				"views": 0.228571,
+				"langs": 0.271429,
+				"crowd": 0.585714
+			},
+			"composite": 0.433975,
+			"rank": 22,
+			"share": 0.006467,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "floppy-drive",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.057143,
+				"langs": 0.342857,
+				"crowd": 0.357143
+			},
+			"composite": 0.402919,
+			"rank": 23,
+			"share": 0.0061,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "northbridge",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.514286,
+				"langs": 0.514286,
+				"crowd": 0.357143
+			},
+			"composite": 0.402112,
+			"rank": 24,
+			"share": 0.005768,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "southbridge",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.428571,
+				"langs": 0.471429,
+				"crowd": 0.357143
+			},
+			"composite": 0.370994,
+			"rank": 25,
+			"share": 0.005466,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tv-tuner",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.2,
+				"langs": 0.628571,
+				"crowd": 0.085714
+			},
+			"composite": 0.352919,
+			"rank": 26,
+			"share": 0.005189,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "integrated-graphics",
+			"signals": {
+				"panel": 0.528571,
+				"views": 0.085714,
+				"langs": 0.071429,
+				"crowd": 0.085714
+			},
+			"composite": 0.324658,
+			"rank": 27,
+			"share": 0.004936,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jumper",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.314286,
+				"langs": 0.4,
+				"crowd": 0.357143
+			},
+			"composite": 0.323478,
+			"rank": 28,
+			"share": 0.004704,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "vrm",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.342857,
+				"langs": 0.2,
+				"crowd": 0.357143
+			},
+			"composite": 0.290621,
+			"rank": 29,
+			"share": 0.004489,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hybrid-drive",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.4,
+				"langs": 0.371429,
+				"crowd": 0.085714
+			},
+			"composite": 0.283478,
+			"rank": 30,
+			"share": 0.004291,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "drive-bay",
+			"signals": {
+				"panel": 0.342857,
+				"views": 0.371429,
+				"langs": 0.114286,
+				"crowd": 0.085714
+			},
+			"composite": 0.280994,
+			"rank": 31,
+			"share": 0.004107,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "raid-controller",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.114286,
+				"langs": 0.028571,
+				"crowd": 0.357143
+			},
+			"composite": 0.234969,
+			"rank": 32,
+			"share": 0.003937,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "riser-card",
+			"signals": {
+				"panel": 0.028571,
+				"views": 0.142857,
+				"langs": 0.157143,
+				"crowd": 0.357143
+			},
+			"composite": 0.220186,
+			"rank": 33,
+			"share": 0.003778,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pc-speaker",
+			"signals": {
+				"panel": 0.171429,
+				"views": 0.285714,
+				"langs": 0.271429,
+				"crowd": 0.085714
+			},
+			"composite": 0.219627,
+			"rank": 34,
+			"share": 0.00363,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "super-io",
+			"signals": {
+				"panel": 0,
+				"views": 0.257143,
+				"langs": 0.314286,
+				"crowd": 0.085714
+			},
+			"composite": 0.187329,
+			"rank": 35,
+			"share": 0.003491,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,1949 @@
+{
+	"id": "linux-distributions",
+	"title": "Linux distributions",
+	"rule": "curated",
+	"scope": "A Linux distribution named in English Wikipedia's List of Linux distributions, in its tables or as the head of a section, whose Wikidata item has an article in at least 17 language editions; Android-based systems are left out, and so are distributions with fewer editions.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "ubuntu",
+			"label": "Ubuntu",
+			"wikidata": "Q381",
+			"aliases": [
+				"Ubuntu Desktop",
+				"Ubuntu Server"
+			],
+			"explain": {
+				"hard": "Canonical's Debian-based system, named for the Nguni idea of ubuntu, in a Desktop and a Server edition, plus a Core one for IoT and robots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Ubuntu",
+				"so": "ubuntu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "debian",
+			"label": "Debian",
+			"wikidata": "Q7715973",
+			"aliases": [],
+			"explain": {
+				"hard": "Only Slackware is older among distributions still maintained, and many others derive from Debian"
+			},
+			"link": "https://en.wikipedia.org/wiki/Debian",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Debian",
+				"so": "debian"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fedora",
+			"label": "Fedora Linux",
+			"wikidata": "Q48267",
+			"aliases": [
+				"Fedora Core",
+				"Fedora Silverblue",
+				"Fedora Workstation"
+			],
+			"explain": {
+				"hard": "Grew out of Red Hat Linux in 2003, and today RHEL and CentOS Stream both take their code from it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fedora_Linux",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Fedora Linux",
+				"so": "fedora"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "linux-mint",
+			"label": "Linux Mint",
+			"wikidata": "Q2027",
+			"aliases": [
+				"LMDE",
+				"Linux Mint Debian Edition"
+			],
+			"explain": {
+				"hard": "Built on Ubuntu around its own Cinnamon desktop, with a second edition, LMDE, that is based on Debian instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linux_Mint",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Linux Mint",
+				"so": "linux-mint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kubuntu",
+			"label": "Kubuntu",
+			"wikidata": "Q11250",
+			"aliases": [],
+			"explain": {
+				"hard": "The Ubuntu flavour that puts the KDE Plasma desktop where GNOME would be, on the same repositories and release schedule"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kubuntu",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Kubuntu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arch-linux",
+			"label": "Arch Linux",
+			"wikidata": "Q185576",
+			"aliases": [],
+			"explain": {
+				"hard": "A rolling release that hands you a deliberately minimal base and expects you to add only what you need while installing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arch_Linux",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Arch Linux",
+				"so": "archlinux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "chromeos",
+			"label": "ChromeOS",
+			"wikidata": "Q79531",
+			"aliases": [],
+			"explain": {
+				"hard": "Google's proprietary system whose main interface is the Chrome browser; its open-source parent project is ChromiumOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChromeOS",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "ChromeOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slackware",
+			"label": "Slackware",
+			"wikidata": "Q58436",
+			"aliases": [],
+			"explain": {
+				"hard": "Patrick Volkerding's 1993 distribution, grown from Softlanding Linux System and the oldest one still maintained"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slackware",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Slackware",
+				"so": "slackware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "knoppix",
+			"label": "Knoppix",
+			"wikidata": "Q102410",
+			"aliases": [],
+			"explain": {
+				"hard": "An early live distribution to gain a following: it runs from a CD, DVD or USB stick, decompressing itself into a RAM drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Knoppix",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Knoppix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mandriva-linux",
+			"label": "Mandriva Linux",
+			"wikidata": "Q173005",
+			"aliases": [
+				"Mandrake Linux",
+				"Mandrake"
+			],
+			"explain": {
+				"hard": "Fused France's Mandrake Linux with Brazil's Conectiva; after the last release in 2011 its developers moved to Mageia and OpenMandriva"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mandriva_Linux",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Mandriva Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opensuse",
+			"label": "openSUSE",
+			"wikidata": "Q16691",
+			"aliases": [
+				"openSUSE Leap",
+				"openSUSE Tumbleweed",
+				"Tumbleweed"
+			],
+			"explain": {
+				"hard": "Comes as rolling Tumbleweed or stable Leap, and Leap is built from the code of SUSE Linux Enterprise"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenSUSE",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenSUSE",
+				"so": "opensuse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kali-linux",
+			"label": "Kali Linux",
+			"wikidata": "Q8364850",
+			"aliases": [],
+			"explain": {
+				"hard": "Debian-testing-based toolkit for penetration testing and forensics, built by Offensive Security as the rebuilt successor to BackTrack"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kali_Linux",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Kali Linux",
+				"so": "kali-linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lubuntu",
+			"label": "Lubuntu",
+			"wikidata": "Q39238",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu flavour that swaps GNOME for the LXQt desktop, first pitched as lighter, less hungry on resources and more energy-efficient"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lubuntu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lubuntu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xubuntu",
+			"label": "Xubuntu",
+			"wikidata": "Q72688",
+			"aliases": [],
+			"explain": {
+				"hard": "Its name blends Xfce and Ubuntu, because it puts the Xfce desktop where Ubuntu has its customised GNOME"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xubuntu",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Xubuntu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "red-hat-linux",
+			"label": "Red Hat Linux",
+			"wikidata": "Q220182",
+			"aliases": [],
+			"explain": {
+				"hard": "Red Hat's widely used commercial distribution until it ended in 2004, when Fedora and Red Hat Enterprise Linux took over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Red_Hat_Linux",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Red Hat Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "manjaro",
+			"label": "Manjaro",
+			"wikidata": "Q3285992",
+			"aliases": [],
+			"explain": {
+				"hard": "Arch-based with a friendlier setup and extra testing before updates reach users; its team is centred in Austria, France and Germany"
+			},
+			"link": "https://en.wikipedia.org/wiki/Manjaro",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Manjaro",
+				"so": "manjaro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "centos",
+			"label": "CentOS",
+			"wikidata": "Q207542",
+			"aliases": [
+				"CentOS Linux"
+			],
+			"explain": {
+				"hard": "Free community platform compatible with RHEL; it joined Red Hat in January 2014 yet stayed independent, and CentOS Linux is discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/CentOS",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "CentOS",
+				"so": "centos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "elementary-os",
+			"label": "elementary OS",
+			"wikidata": "Q1321517",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu LTS underneath, with its own desktop and apps from elementary, Inc.; users may pay what they like for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elementary_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Elementary OS",
+				"so": "elementary-os"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "red-hat-enterprise-linux",
+			"label": "Red Hat Enterprise Linux",
+			"wikidata": "Q215273",
+			"aliases": [
+				"RHEL",
+				"Red Hat Enterprise"
+			],
+			"explain": {
+				"hard": "Red Hat's commercial server and workstation system, with Fedora Linux and CentOS Stream as its upstream sources"
+			},
+			"link": "https://en.wikipedia.org/wiki/Red_Hat_Enterprise_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Red Hat Enterprise Linux",
+				"so": "rhel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "deepin",
+			"label": "Deepin",
+			"wikidata": "Q129145",
+			"aliases": [],
+			"explain": {
+				"hard": "Chinese distribution built around its own Deepin Desktop Environment, which is also packaged for many other distributions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deepin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Deepin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firefox-os",
+			"label": "Firefox OS",
+			"wikidata": "Q550303",
+			"aliases": [],
+			"explain": {
+				"hard": "Mozilla's system for phones, tablets and TVs, built on the Gecko engine and the Linux kernel and first sold in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Firefox_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Firefox OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "damn-small-linux",
+			"label": "Damn Small Linux",
+			"wikidata": "Q192546",
+			"aliases": [
+				"DSL"
+			],
+			"explain": {
+				"hard": "Aimed at running graphical programs on older PCs; Robert Shingledecker, who built its MyDSL extension system, later created Tiny Core Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Damn_Small_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Damn Small Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edubuntu",
+			"label": "Edubuntu",
+			"wikidata": "Q39208",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu derivative made for classrooms in schools, homes and communities"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edubuntu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Edubuntu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slitaz",
+			"label": "SliTaz",
+			"wikidata": "Q208462",
+			"aliases": [
+				"SliTaz GNU/Linux"
+			],
+			"explain": {
+				"hard": "Its name is an acronym ending in Temporary Autonomous Zone, spelled out on the boot screen; it suits older hardware"
+			},
+			"link": "https://en.wikipedia.org/wiki/SliTaz",
+			"facts": {},
+			"lookup": {
+				"wiki": "SliTaz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zorin-os",
+			"label": "Zorin OS",
+			"wikidata": "Q2625341",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu-based, with a heavily customised desktop made to feel familiar to Windows, ChromeOS and macOS users, plus a paid Pro tier"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zorin_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Zorin OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pclinuxos",
+			"label": "PCLinuxOS",
+			"wikidata": "Q324583",
+			"aliases": [
+				"PCLOS"
+			],
+			"explain": {
+				"hard": "A rolling-release desktop distribution, often called PCLOS, that began as a derivative of Mandrake 9.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/PCLinuxOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "PCLinuxOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "red-star-os",
+			"label": "Red Star OS",
+			"wikidata": "Q646983",
+			"aliases": [
+				"Red Star"
+			],
+			"explain": {
+				"hard": "North Korean distribution from the Korea Computer Center, where development began in 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/Red_Star_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Red Star OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trisquel",
+			"label": "Trisquel",
+			"wikidata": "Q1588573",
+			"aliases": [
+				"Trisquel GNU/Linux"
+			],
+			"explain": {
+				"hard": "Derived from Ubuntu with the non-free code stripped from its kernel, and a triskelion, a Celtic symbol, for a logo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trisquel",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trisquel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meego",
+			"label": "MeeGo",
+			"wikidata": "Q241874",
+			"aliases": [],
+			"explain": {
+				"hard": "Linux Foundation system made from the code of Moblin (Intel) and Maemo (Nokia), aimed at phones, netbooks and tablets, then discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/MeeGo",
+			"facts": {},
+			"lookup": {
+				"wiki": "MeeGo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steamos",
+			"label": "SteamOS",
+			"wikidata": "Q14944085",
+			"aliases": [],
+			"explain": {
+				"hard": "Valve's Arch-based system built around the Steam store, and the default on its Steam Deck handheld"
+			},
+			"link": "https://en.wikipedia.org/wiki/SteamOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "SteamOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ubuntu-studio",
+			"label": "Ubuntu Studio",
+			"wikidata": "Q214390",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu flavour for multimedia production; the first version came out in May 2007, built on release 7.04"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_Studio",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubuntu Studio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maemo",
+			"label": "Maemo",
+			"wikidata": "Q239749",
+			"aliases": [],
+			"explain": {
+				"hard": "Nokia's Linux platform for Internet tablets and smartphones, whose shipped devices were the 2005 tablets and the N900"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maemo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Maemo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slax",
+			"label": "Slax",
+			"wikidata": "Q337503",
+			"aliases": [],
+			"explain": {
+				"hard": "A pocket-sized live distribution by Tomáš Matějíček that adds software as modules or through the apt package manager"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slax",
+			"facts": {},
+			"lookup": {
+				"wiki": "Slax"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "backtrack",
+			"label": "BackTrack",
+			"wikidata": "Q319307",
+			"aliases": [],
+			"explain": {
+				"hard": "Security-testing live system built on Knoppix; in March 2013 its team rebuilt it on Debian and renamed it Kali Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/BackTrack",
+			"facts": {},
+			"lookup": {
+				"wiki": "BackTrack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tails",
+			"label": "Tails",
+			"wikidata": "Q2801412",
+			"aliases": [
+				"The Amnesic Incognito Live System"
+			],
+			"explain": {
+				"hard": "A live system that sends all its traffic through Tor and, unless told otherwise, never writes to the machine's own drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tails_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tails (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sabayon-linux",
+			"label": "Sabayon Linux",
+			"wikidata": "Q640467",
+			"aliases": [
+				"MocaccinoOS",
+				"Mocaccino"
+			],
+			"explain": {
+				"hard": "Italian Gentoo-based distribution by Fabio Erculiani that came ready to use out of the box; MocaccinoOS succeeded it"
+			},
+			"link": "https://en.wikipedia.org/wiki/MocaccinoOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "MocaccinoOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mageia",
+			"label": "Mageia",
+			"wikidata": "Q1129541",
+			"aliases": [],
+			"explain": {
+				"hard": "Forked from Mandriva Linux, and named with the Greek word for magic, μαγεία"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mageia",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mageia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "openwrt",
+			"label": "OpenWrt",
+			"wikidata": "Q1140401",
+			"aliases": [],
+			"explain": {
+				"hard": "Embedded Linux for home routers, built from musl and BusyBox so that it fits their small storage and memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenWrt",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenWrt",
+				"so": "openwrt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ubuntu-touch",
+			"label": "Ubuntu Touch",
+			"wikidata": "Q2595413",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu for touchscreens, now run by the UBports community, with an original goal of one system from phones to desktops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_Touch",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubuntu Touch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ubuntu-mate",
+			"label": "Ubuntu MATE",
+			"wikidata": "Q18915790",
+			"aliases": [],
+			"explain": {
+				"hard": "Official Ubuntu derivative that ships MATE, a desktop forked from the now-defunct GNOME 2, in place of Ubuntu's GNOME"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_MATE",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubuntu MATE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chromiumos",
+			"label": "ChromiumOS",
+			"wikidata": "Q79534",
+			"aliases": [],
+			"explain": {
+				"hard": "The open-source core of ChromeOS, made to run web apps and browse the web"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChromiumOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "ChromiumOS",
+				"so": "chromium-os"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tiny-core-linux",
+			"label": "Tiny Core Linux",
+			"wikidata": "Q1151758",
+			"aliases": [
+				"TCL"
+			],
+			"explain": {
+				"hard": "A minimal base on BusyBox and FLTK that grows by loading extensions, written by Robert Shingledecker, who earlier worked on Damn Small Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tiny_Core_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tiny Core Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "solus",
+			"label": "Solus",
+			"wikidata": "Q22013701",
+			"aliases": [],
+			"explain": {
+				"hard": "Independent system with its own eopkg package manager, taken from Pardus's PiSi, and a semi-rolling release with updates each Friday"
+			},
+			"link": "https://en.wikipedia.org/wiki/Solus_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Solus (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnewsense",
+			"label": "gNewSense",
+			"wikidata": "Q305901",
+			"aliases": [],
+			"explain": {
+				"hard": "Debian-based and sponsored at first by the Free Software Foundation, which judged it entirely free software; active from 2006 to 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNewSense",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNewSense"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raspberry-pi-os",
+			"label": "Raspberry Pi OS",
+			"wikidata": "Q890474",
+			"aliases": [
+				"Raspbian"
+			],
+			"explain": {
+				"hard": "Debian-based system for the Raspberry Pi boards, released in 2012 under the name Raspbian"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raspberry_Pi_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Raspberry Pi OS",
+				"so": "raspbian"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ubuntu-kylin",
+			"label": "Ubuntu Kylin",
+			"wikidata": "Q12226408",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu's Chinese edition, made under a 2013 deal between Canonical and China's industry and information technology ministry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_Kylin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubuntu Kylin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linux-lite",
+			"label": "Linux Lite",
+			"wikidata": "Q17620102",
+			"aliases": [],
+			"explain": {
+				"hard": "Based on Ubuntu LTS by a team led by Jerry Bezencon, built since 2012 around a customised Xfce desktop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linux_Lite",
+			"facts": {},
+			"lookup": {
+				"wiki": "Linux Lite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kaios",
+			"label": "KaiOS",
+			"wikidata": "Q48774201",
+			"aliases": [],
+			"explain": {
+				"hard": "A fork of Firefox OS for keypad feature phones, running web apps on the Gecko engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/KaiOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "KaiOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xandros",
+			"label": "Xandros",
+			"wikidata": "Q596710",
+			"aliases": [],
+			"explain": {
+				"hard": "A commercial desktop distribution whose name joins the X Window System to the Greek island of Andros"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xandros",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xandros"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scientific-linux",
+			"label": "Scientific Linux",
+			"wikidata": "Q839735",
+			"aliases": [],
+			"explain": {
+				"hard": "Built on top of RHEL and produced jointly by Fermilab, CERN, DESY and ETH Zurich, now discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scientific_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Scientific Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sailfish-os",
+			"label": "Sailfish OS",
+			"wikidata": "Q81229",
+			"aliases": [],
+			"explain": {
+				"hard": "Jolla's Linux-based phone system, with a proprietary AppSupport layer that runs Android apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sailfish_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sailfish OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alpine-linux",
+			"label": "Alpine Linux",
+			"wikidata": "Q4033826",
+			"aliases": [],
+			"explain": {
+				"hard": "Uses musl, BusyBox and OpenRC where most distributions use glibc, the GNU core utilities and systemd"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alpine_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Alpine Linux",
+				"so": "alpine-linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "oracle-linux",
+			"label": "Oracle Linux",
+			"wikidata": "Q46094",
+			"aliases": [],
+			"explain": {
+				"hard": "Partly built from Red Hat's RHEL source code with Oracle's branding in place of Red Hat's, and used by Oracle Cloud and Exadata"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oracle_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Oracle Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zenwalk",
+			"label": "Zenwalk",
+			"wikidata": "Q191317",
+			"aliases": [],
+			"explain": {
+				"hard": "Slackware-compatible desktop system founded by Jean-Philippe Guillemin, with very few changes at the system level"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zenwalk",
+			"facts": {},
+			"lookup": {
+				"wiki": "Zenwalk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mepis",
+			"label": "MEPIS",
+			"wikidata": "Q823184",
+			"aliases": [],
+			"explain": {
+				"hard": "A Live CD distribution started by Warren Woodford whose community later joined antiX's to make MX Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/MEPIS",
+			"facts": {},
+			"lookup": {
+				"wiki": "MEPIS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "void-linux",
+			"label": "Void Linux",
+			"wikidata": "Q19310966",
+			"aliases": [],
+			"explain": {
+				"hard": "Independent distribution that pairs runit as its init with XBPS, a package manager the project wrote itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Void_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Void Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parrot-os",
+			"label": "Parrot OS",
+			"wikidata": "Q19768087",
+			"aliases": [],
+			"explain": {
+				"hard": "Debian-based system pitched at security work, privacy and development"
+			},
+			"link": "https://en.wikipedia.org/wiki/ParrotOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "ParrotOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mx-linux",
+			"label": "MX Linux",
+			"wikidata": "Q28127271",
+			"aliases": [],
+			"explain": {
+				"hard": "A joint effort of antiX and ex-MEPIS communities; the MX in its name takes M from MEPIS and X from antiX"
+			},
+			"link": "https://en.wikipedia.org/wiki/MX_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "MX Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bodhi-linux",
+			"label": "Bodhi Linux",
+			"wikidata": "Q832919",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu-based, with a minimal install around Moksha, a desktop forked from Enlightenment DR17"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bodhi_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bodhi Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pardus",
+			"label": "Pardus",
+			"wikidata": "Q1325811",
+			"aliases": [],
+			"explain": {
+				"hard": "Developed with support from the Turkish government and aimed at office work in its agencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pardus_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pardus (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "antix",
+			"label": "antiX",
+			"wikidata": "Q3618804",
+			"aliases": [],
+			"explain": {
+				"hard": "A systemd-free Debian derivative that began as a MEPIS spin-off, trading KDE for Fluxbox and IceWM"
+			},
+			"link": "https://en.wikipedia.org/wiki/AntiX",
+			"facts": {},
+			"lookup": {
+				"wiki": "AntiX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "endeavouros",
+			"label": "EndeavourOS",
+			"wikidata": "Q67907497",
+			"aliases": [],
+			"explain": {
+				"hard": "Arch-based successor to the discontinued Antergos, with periodically refreshed installation media"
+			},
+			"link": "https://en.wikipedia.org/wiki/EndeavourOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "EndeavourOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pop-os",
+			"label": "Pop!_OS",
+			"wikidata": "Q81388644",
+			"aliases": [],
+			"explain": {
+				"hard": "System76's Ubuntu-based system, made for its own computers, with the Rust-written COSMIC desktop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pop!_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pop! OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yellow-dog-linux",
+			"label": "Yellow Dog Linux",
+			"wikidata": "Q1136408",
+			"aliases": [],
+			"explain": {
+				"hard": "First released in spring 1999 for Apple Macintosh, and later aimed at high-performance computing on GPU systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yellow_Dog_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yellow Dog Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parabola",
+			"label": "Parabola GNU/Linux-libre",
+			"wikidata": "Q3308694",
+			"aliases": [
+				"Parabola"
+			],
+			"explain": {
+				"hard": "Arch-based but offering only free software, and running the Linux-libre kernel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parabola_GNU/Linux-libre",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parabola GNU/Linux-libre"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qubes-os",
+			"label": "Qubes OS",
+			"wikidata": "Q7269652",
+			"aliases": [],
+			"explain": {
+				"hard": "Splits applications into virtual machines called qubes on the Xen hypervisor, so that a breach stays compartmentalised"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qubes_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Qubes OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nixos",
+			"label": "NixOS",
+			"wikidata": "Q21998874",
+			"aliases": [],
+			"explain": {
+				"hard": "Configured by declarations in the Nix language, so identical systems can be rebuilt from the same config files"
+			},
+			"link": "https://en.wikipedia.org/wiki/NixOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "NixOS",
+				"so": "nixos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kde-neon",
+			"label": "KDE neon",
+			"wikidata": "Q52056988",
+			"aliases": [],
+			"explain": {
+				"hard": "KDE's own Ubuntu LTS-based system carrying the newest Plasma and Qt; Kubuntu's founder Jonathan Riddell announced it in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/KDE_neon",
+			"facts": {},
+			"lookup": {
+				"wiki": "KDE neon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crunchbang-linux",
+			"label": "CrunchBang Linux",
+			"wikidata": "Q11983",
+			"aliases": [
+				"CrunchBang",
+				"#!"
+			],
+			"explain": {
+				"hard": "A small Debian-based live system with the Openbox window manager, made by Philip Newborough and now unmaintained"
+			},
+			"link": "https://en.wikipedia.org/wiki/CrunchBang_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "CrunchBang Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gos",
+			"label": "gOS",
+			"wikidata": "Q306004",
+			"aliases": [
+				"good OS"
+			],
+			"explain": {
+				"hard": "Ubuntu-based system from the Los Angeles company Good OS, built to put Google and other Web 2.0 applications within reach"
+			},
+			"link": "https://en.wikipedia.org/wiki/GOS_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "GOS (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gobuntu",
+			"label": "Gobuntu",
+			"wikidata": "Q375150",
+			"aliases": [],
+			"explain": {
+				"hard": "A short-lived official Ubuntu derivative made only from free software, first released in October 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gobuntu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gobuntu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moblin",
+			"label": "Moblin",
+			"wikidata": "Q862025",
+			"aliases": [],
+			"explain": {
+				"hard": "Short for mobile Linux: a stack for netbooks, nettops and Mobile Internet Devices that MeeGo replaced"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moblin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Moblin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rocky-linux",
+			"label": "Rocky Linux",
+			"wikidata": "Q104102686",
+			"aliases": [],
+			"explain": {
+				"hard": "A free rebuild of Red Hat Enterprise Linux source code that aims to stay binary-compatible"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rocky_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rocky Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "red-flag-linux",
+			"label": "Red Flag Linux",
+			"wikidata": "Q594397",
+			"aliases": [],
+			"explain": {
+				"hard": "A Chinese distribution from Red Flag Software, optimised for the Chinese market"
+			},
+			"link": "https://en.wikipedia.org/wiki/Red_Flag_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Red Flag Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elive",
+			"label": "Elive",
+			"wikidata": "Q930714",
+			"aliases": [],
+			"explain": {
+				"hard": "Debian-based and built around the Enlightenment desktop, offered as a live DVD and as a USB image that keeps changes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elive",
+			"facts": {},
+			"lookup": {
+				"wiki": "Elive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dreamlinux",
+			"label": "Dreamlinux",
+			"wikidata": "Q1256268",
+			"aliases": [],
+			"explain": {
+				"hard": "Brazilian Debian-based system with a centred animated toolbar, discontinued by October 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dreamlinux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dreamlinux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "antergos",
+			"label": "Antergos",
+			"wikidata": "Q13422835",
+			"aliases": [],
+			"explain": {
+				"hard": "Began as Cinnarch in 2012 and by June 2013 ranked among the top 40 on DistroWatch; EndeavourOS continues it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Antergos",
+			"facts": {},
+			"lookup": {
+				"wiki": "Antergos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "devuan",
+			"label": "Devuan",
+			"wikidata": "Q18601928",
+			"aliases": [],
+			"explain": {
+				"hard": "A Debian fork made by people unhappy that Debian 8 adopted systemd; it offers sysvinit, runit and OpenRC instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Devuan",
+			"facts": {},
+			"lookup": {
+				"wiki": "Devuan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "almalinux",
+			"label": "AlmaLinux",
+			"wikidata": "Q106601457",
+			"aliases": [],
+			"explain": {
+				"hard": "Binary-compatible with RHEL, and named for the Spanish word for soul as a nod to the Linux community"
+			},
+			"link": "https://en.wikipedia.org/wiki/AlmaLinux",
+			"facts": {},
+			"lookup": {
+				"wiki": "AlmaLinux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dd-wrt",
+			"label": "DD-WRT",
+			"wikidata": "Q1152232",
+			"aliases": [],
+			"explain": {
+				"hard": "Router firmware that began on the Linksys WRT54G and now replaces the stock firmware on many more models"
+			},
+			"link": "https://en.wikipedia.org/wiki/DD-WRT",
+			"facts": {},
+			"lookup": {
+				"wiki": "DD-WRT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "suse-linux-enterprise",
+			"label": "SUSE Linux Enterprise",
+			"wikidata": "Q1759786",
+			"aliases": [
+				"SLES",
+				"SLED",
+				"SUSE Linux Enterprise Server",
+				"SUSE Linux Enterprise Desktop"
+			],
+			"explain": {
+				"hard": "SUSE's commercial system, in a Server edition for servers and mainframes and a Desktop one for workstations"
+			},
+			"link": "https://en.wikipedia.org/wiki/SUSE_Linux_Enterprise",
+			"facts": {},
+			"lookup": {
+				"wiki": "SUSE Linux Enterprise",
+				"so": "suse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sparkylinux",
+			"label": "SparkyLinux",
+			"wikidata": "Q3896010",
+			"aliases": [],
+			"explain": {
+				"hard": "Debian-based desktop system with a choice of desktops, released three or four times a year"
+			},
+			"link": "https://en.wikipedia.org/wiki/SparkyLinux",
+			"facts": {},
+			"lookup": {
+				"wiki": "SparkyLinux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "garuda-linux",
+			"label": "Garuda Linux",
+			"wikidata": "Q12483555",
+			"aliases": [],
+			"explain": {
+				"hard": "Arch-based with KDE Plasma by default, named for the divine eagle that carries Vishnu in Hinduism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Garuda_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Garuda Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ubuntu-budgie",
+			"label": "Ubuntu Budgie",
+			"wikidata": "Q27964209",
+			"aliases": [],
+			"explain": {
+				"hard": "Ubuntu flavour paired with Budgie, a desktop environment developed independently of Ubuntu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_Budgie",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubuntu Budgie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blackarch",
+			"label": "BlackArch Linux",
+			"wikidata": "Q28402512",
+			"aliases": [
+				"BlackArch"
+			],
+			"explain": {
+				"hard": "Arch-based penetration-testing system whose repository holds more than 2,800 security tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/BlackArch",
+			"facts": {},
+			"lookup": {
+				"wiki": "BlackArch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nura",
+			"label": "Nura",
+			"wikidata": "Q42851482",
+			"aliases": [
+				"postmarketOS",
+				"pmOS"
+			],
+			"explain": {
+				"hard": "Smartphone system formerly called postmarketOS, built on Alpine Linux and under development since 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nura_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nura (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asahi-linux",
+			"label": "Asahi Linux",
+			"wikidata": "Q106405442",
+			"aliases": [],
+			"explain": {
+				"hard": "A project started by Hector Martin to port Linux to Apple Silicon Macs by reverse-engineering their chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Asahi_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Asahi Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ututo",
+			"label": "Ututo",
+			"wikidata": "Q864899",
+			"aliases": [],
+			"explain": {
+				"hard": "Free-software-only distribution named for a gecko found in northern Argentina"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ututo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ututo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "softlanding-linux-system",
+			"label": "Softlanding Linux System",
+			"wikidata": "Q1757001",
+			"aliases": [
+				"SLS"
+			],
+			"explain": {
+				"hard": "Peter MacDonald's May 1992 release was the first broader distribution, bundling the X Window System with the kernel and GNU tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/Softlanding_Linux_System",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Softlanding Linux System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whonix",
+			"label": "Whonix",
+			"wikidata": "Q10853309",
+			"aliases": [],
+			"explain": {
+				"hard": "Anonymity-focused system built on Kicksecure that runs as two virtual machines, one a workstation and one a Tor gateway"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whonix",
+			"facts": {},
+			"lookup": {
+				"wiki": "Whonix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peppermint-os",
+			"label": "Peppermint OS",
+			"wikidata": "Q12065614",
+			"aliases": [],
+			"explain": {
+				"hard": "Xfce-based, newcomer-friendly system that draws on Debian and Devuan, and earlier on Ubuntu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peppermint_OS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Peppermint OS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ubuntu-gnome",
+			"label": "Ubuntu GNOME",
+			"wikidata": "Q13402878",
+			"aliases": [],
+			"explain": {
+				"hard": "Pure GNOME 3 on Ubuntu, an official flavour from version 13.04 until it was discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_GNOME",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubuntu GNOME"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "astra-linux",
+			"label": "Astra Linux",
+			"wikidata": "Q17320061",
+			"aliases": [],
+			"explain": {
+				"hard": "Russian distribution first built for the country's military and intelligence services"
+			},
+			"link": "https://en.wikipedia.org/wiki/Astra_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Astra Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "systemrescue",
+			"label": "SystemRescue",
+			"wikidata": "Q571041",
+			"aliases": [],
+			"explain": {
+				"hard": "A live system for repairing unbootable or crashed machines, designed under François Dupoux's lead"
+			},
+			"link": "https://en.wikipedia.org/wiki/SystemRescue",
+			"facts": {},
+			"lookup": {
+				"wiki": "SystemRescue"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blag-linux-and-gnu",
+			"label": "BLAG Linux and GNU",
+			"wikidata": "Q796216",
+			"aliases": [
+				"BLAG"
+			],
+			"explain": {
+				"hard": "Discontinued distribution from the Brixton Linux Action Group, made up entirely of free software"
+			},
+			"link": "https://en.wikipedia.org/wiki/BLAG_Linux_and_GNU",
+			"facts": {},
+			"lookup": {
+				"wiki": "BLAG Linux and GNU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "archbang",
+			"label": "ArchBang",
+			"wikidata": "Q926712",
+			"aliases": [],
+			"explain": {
+				"hard": "A lightweight Arch-based live system built around the i3 tiling window manager, once briefly named GreenBANG"
+			},
+			"link": "https://en.wikipedia.org/wiki/ArchBang",
+			"facts": {},
+			"lookup": {
+				"wiki": "ArchBang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nova",
+			"label": "Nova",
+			"wikidata": "Q974188",
+			"aliases": [],
+			"explain": {
+				"hard": "Cuban state-sponsored system from a Havana university, launched in 2009 on Gentoo and moved to Ubuntu from version 2.1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nova_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nova (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crux",
+			"label": "CRUX",
+			"wikidata": "Q1142124",
+			"aliases": [],
+			"explain": {
+				"hard": "Based on no other distribution, with a tar.gz package system and a ports tree, aimed at experienced users"
+			},
+			"link": "https://en.wikipedia.org/wiki/CRUX",
+			"facts": {},
+			"lookup": {
+				"wiki": "CRUX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chakra-linux",
+			"label": "Chakra Linux",
+			"wikidata": "Q2457713",
+			"aliases": [],
+			"explain": {
+				"hard": "Arch-derived distribution built around KDE and Qt, avoiding other widget toolkits where it could"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chakra_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chakra (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cachyos",
+			"label": "CachyOS",
+			"wikidata": "Q116777127",
+			"aliases": [],
+			"explain": {
+				"hard": "Arch-based with performance tuning on by default, including packages compiled for specific CPU architectures"
+			},
+			"link": "https://en.wikipedia.org/wiki/CachyOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "CachyOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"gentoo",
+		"puppy"
+	]
+}

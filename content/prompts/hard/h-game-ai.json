@@ -1,0 +1,142 @@
+{
+	"id": "h-game-ai",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a computer program famous for playing a game",
+	"scope": "A named program, or the dedicated machine built to run one, whose own English Wikipedia article says it plays a game (chess, Go, checkers, poker, a quiz show, a video game), but not a search method, a person, a website or the game itself.",
+	"set": "game-playing-programs",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"program",
+		"engine",
+		"bot",
+		"software",
+		"computer",
+		"machine",
+		"ai"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "akinator",
+			"forms": [
+				"akinator"
+			],
+			"reason": "A question-asking guessing game that works out who you are thinking of, rather than playing a game against you",
+			"duringPlay": true
+		},
+		{
+			"id": "chatbots",
+			"forms": [
+				"chatgpt",
+				"chat gpt",
+				"eliza",
+				"gpt 4",
+				"gpt4",
+				"gpt-4",
+				"siri",
+				"alexa"
+			],
+			"reason": "A chatbot or voice assistant built to hold a conversation or answer requests; it is not a program known for playing a game",
+			"duringPlay": true
+		},
+		{
+			"id": "human-opponents",
+			"forms": [
+				"kasparov",
+				"garry kasparov",
+				"lee sedol",
+				"ken jennings",
+				"fan hui"
+			],
+			"reason": "A human player who faced a program in a famous match; the question asks for the program, not its opponent",
+			"duringPlay": true
+		},
+		{
+			"id": "companies",
+			"forms": [
+				"deepmind",
+				"google deepmind",
+				"ibm",
+				"openai",
+				"carnegie mellon"
+			],
+			"reason": "A company or lab behind game players; the question asks for one named program, not the organisation",
+			"duringPlay": true
+		},
+		{
+			"id": "search-methods",
+			"forms": [
+				"minimax",
+				"alpha beta",
+				"alpha beta pruning",
+				"monte carlo tree search",
+				"mcts",
+				"neural network",
+				"reinforcement learning"
+			],
+			"reason": "A technique that game players are built from; it is a method, not a program with a name of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "play-sites",
+			"forms": [
+				"lichess",
+				"chess com",
+				"chesscom"
+			],
+			"reason": "A website where people play each other; the engines that analyse games are separate programs",
+			"duringPlay": true
+		},
+		{
+			"id": "hal-9000",
+			"forms": [
+				"hal 9000",
+				"hal9000"
+			],
+			"reason": "A fictional computer from 2001: A Space Odyssey, so not a real program",
+			"duringPlay": true
+		},
+		{
+			"id": "games-themselves",
+			"forms": [
+				"chess",
+				"go",
+				"checkers",
+				"draughts",
+				"poker",
+				"backgammon",
+				"jeopardy",
+				"starcraft",
+				"dota 2",
+				"pac man",
+				"pacman",
+				"pong",
+				"tetris"
+			],
+			"reason": "A game that programs play, or a game people play; the question wants a program that plays one, not the game",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"chiptest",
+		"rog-o-matic",
+		"crazy-stone"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

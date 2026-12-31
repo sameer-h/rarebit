@@ -1,0 +1,396 @@
+{
+	"prompt": "h-unix-signal",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "sigkill",
+			"signals": {
+				"panel": 1,
+				"langs": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.251818,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sigterm",
+			"signals": {
+				"panel": 0.948276,
+				"langs": 0.913793
+			},
+			"composite": 0.938218,
+			"rank": 1,
+			"share": 0.136417,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sigsegv",
+			"signals": {
+				"panel": 0.896552,
+				"langs": 0.965517
+			},
+			"composite": 0.937356,
+			"rank": 2,
+			"share": 0.091099,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sigint",
+			"signals": {
+				"panel": 0.948276,
+				"langs": 0.844828
+			},
+			"composite": 0.918103,
+			"rank": 3,
+			"share": 0.067382,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sighup",
+			"signals": {
+				"panel": 0.862069,
+				"langs": 0.741379
+			},
+			"composite": 0.826868,
+			"rank": 4,
+			"share": 0.052962,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigalrm",
+			"signals": {
+				"panel": 0.689655,
+				"langs": 0.913793
+			},
+			"composite": 0.82227,
+			"rank": 5,
+			"share": 0.043341,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigstop",
+			"signals": {
+				"panel": 0.827586,
+				"langs": 0.741379
+			},
+			"composite": 0.802443,
+			"rank": 6,
+			"share": 0.036502,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigabrt",
+			"signals": {
+				"panel": 0.655172,
+				"langs": 0.844828
+			},
+			"composite": 0.767385,
+			"rank": 7,
+			"share": 0.031412,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigpipe",
+			"signals": {
+				"panel": 0.793103,
+				"langs": 0.568966
+			},
+			"composite": 0.72773,
+			"rank": 8,
+			"share": 0.027487,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigusr1",
+			"signals": {
+				"panel": 0.758621,
+				"langs": 0.568966
+			},
+			"composite": 0.703305,
+			"rank": 9,
+			"share": 0.024376,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigquit",
+			"signals": {
+				"panel": 0.62069,
+				"langs": 0.741379
+			},
+			"composite": 0.692098,
+			"rank": 10,
+			"share": 0.021855,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigchld",
+			"signals": {
+				"panel": 0.724138,
+				"langs": 0.568966
+			},
+			"composite": 0.678879,
+			"rank": 11,
+			"share": 0.019774,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sigfpe",
+			"signals": {
+				"panel": 0.586207,
+				"langs": 0.741379
+			},
+			"composite": 0.678017,
+			"rank": 12,
+			"share": 0.01803,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigcont",
+			"signals": {
+				"panel": 0.534483,
+				"langs": 0.568966
+			},
+			"composite": 0.554885,
+			"rank": 13,
+			"share": 0.016548,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigtstp",
+			"signals": {
+				"panel": 0.534483,
+				"langs": 0.568966
+			},
+			"composite": 0.554885,
+			"rank": 14,
+			"share": 0.015276,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigbus",
+			"signals": {
+				"panel": 0.431034,
+				"langs": 0.568966
+			},
+			"composite": 0.512644,
+			"rank": 15,
+			"share": 0.014171,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigtrap",
+			"signals": {
+				"panel": 0.362069,
+				"langs": 0.327586
+			},
+			"composite": 0.352011,
+			"rank": 16,
+			"share": 0.013205,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigusr2",
+			"signals": {
+				"panel": 0.482759,
+				"langs": 0.034483
+			},
+			"composite": 0.352011,
+			"rank": 17,
+			"share": 0.012353,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sigill",
+			"signals": {
+				"panel": 0.431034,
+				"langs": 0.034483
+			},
+			"composite": 0.315374,
+			"rank": 18,
+			"share": 0.011597,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigwinch",
+			"signals": {
+				"panel": 0.362069,
+				"langs": 0.137931
+			},
+			"composite": 0.296695,
+			"rank": 19,
+			"share": 0.010922,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigpoll",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 20,
+			"share": 0.010315,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigprof",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 21,
+			"share": 0.009767,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigsys",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 22,
+			"share": 0.009271,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigttin",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 23,
+			"share": 0.008819,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigttou",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 24,
+			"share": 0.008405,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigvtalrm",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 25,
+			"share": 0.008026,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigxcpu",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.327586
+			},
+			"composite": 0.257184,
+			"rank": 26,
+			"share": 0.007677,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sigrtmin",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.137931
+			},
+			"composite": 0.150144,
+			"rank": 27,
+			"share": 0.007355,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "sigxfsz",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.137931
+			},
+			"composite": 0.150144,
+			"rank": 28,
+			"share": 0.007057,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "sigurg",
+			"signals": {
+				"panel": 0.155172,
+				"langs": 0.034483
+			},
+			"composite": 0.119971,
+			"rank": 29,
+			"share": 0.00678,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		}
+	]
+}

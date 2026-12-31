@@ -1,0 +1,257 @@
+{
+	"id": "s-ai-assistant",
+	"round": "standard",
+	"track": "web",
+	"text": "Name an AI chatbot or voice assistant",
+	"scope": "A piece of software that holds a conversation with its user, by text or voice, past or present, in any country, which its own English Wikipedia article calls a chatbot, virtual assistant or intelligent personal assistant or which Wikipedia's List of chatbots names.",
+	"set": "ai-assistants",
+	"only": null,
+	"help": "Any chatbot or voice assistant, old or new. A smart speaker alone does not count.",
+	"affixes": [
+		"ai",
+		"bot",
+		"chatbot",
+		"chat",
+		"assistant",
+		"voice",
+		"virtual"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"you-com": [
+			"YouChat",
+			"You Chat"
+		]
+	},
+	"shown": {
+		"you-com": {
+			"line": "Launched a chatbot called YouChat in December 2022, which answers questions in conversation using live web results"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "companies",
+			"forms": [
+				"openai",
+				"anthropic",
+				"google",
+				"microsoft",
+				"apple",
+				"amazon",
+				"samsung",
+				"deepmind",
+				"xai",
+				"nvidia",
+				"baidu",
+				"tencent",
+				"alibaba"
+			],
+			"reason": "A company, not a product; the question wants the chatbot or assistant that a company makes",
+			"duringPlay": true
+		},
+		{
+			"id": "language-models",
+			"forms": [
+				"gpt-2",
+				"gpt-3",
+				"gpt-4",
+				"gpt-4o",
+				"gpt-5",
+				"gpt 4",
+				"gpt4",
+				"llama",
+				"llama 2",
+				"llama 3",
+				"palm",
+				"palm 2",
+				"lamda",
+				"bert",
+				"gemma",
+				"mixtral",
+				"llm",
+				"large language model",
+				"transformer",
+				"openai gpt"
+			],
+			"reason": "A language model is the engine inside a chatbot; the chatbot or assistant built on top of it is what counts",
+			"duringPlay": true
+		},
+		{
+			"id": "devices",
+			"forms": [
+				"echo",
+				"amazon echo",
+				"echo dot",
+				"homepod",
+				"apple homepod",
+				"google home",
+				"nest",
+				"nest hub",
+				"smart speaker",
+				"sonos",
+				"rabbit r1",
+				"rabbit",
+				"google nest"
+			],
+			"reason": "A speaker or screen that an assistant runs on; the voice answering inside it is what counts",
+			"duringPlay": true
+		},
+		{
+			"id": "office-helpers",
+			"forms": [
+				"clippy",
+				"clippit",
+				"office assistant",
+				"microsoft clippy"
+			],
+			"reason": "A cartoon paperclip that offered tips inside Microsoft Office; it was a help feature, not a chatbot or voice assistant",
+			"duringPlay": true
+		},
+		{
+			"id": "fiction",
+			"forms": [
+				"jarvis",
+				"j.a.r.v.i.s.",
+				"hal",
+				"hal 9000",
+				"skynet",
+				"kitt",
+				"c-3po",
+				"her",
+				"samantha",
+				"terminator",
+				"friday",
+				"data",
+				"wall-e",
+				"wall e",
+				"bumblebee"
+			],
+			"reason": "A fictional AI from a film, book or show; it is not a real product that people can talk to",
+			"duringPlay": true
+		},
+		{
+			"id": "search",
+			"forms": [
+				"bing",
+				"google search",
+				"duckduckgo",
+				"ask jeeves",
+				"wolframalpha",
+				"wolfram alpha",
+				"wolfram"
+			],
+			"reason": "A tool that looks things up and returns results or calculations; it does not hold a conversation with the user",
+			"duringPlay": true
+		},
+		{
+			"id": "watson",
+			"forms": [
+				"watson",
+				"ibm watson"
+			],
+			"reason": "IBM's AI platform for building many kinds of tools, rather than one chatbot or assistant",
+			"duringPlay": true
+		},
+		{
+			"id": "robots-toys",
+			"forms": [
+				"jibo",
+				"furby",
+				"my friend cayla",
+				"cayla",
+				"talking tom",
+				"talking angela",
+				"tamagotchi",
+				"roomba",
+				"tesla bot",
+				"optimus",
+				"boston dynamics"
+			],
+			"reason": "A robot, toy or game figure that talks back; it is entertainment or hardware, not a general chatbot or assistant",
+			"duringPlay": true
+		},
+		{
+			"id": "single-task",
+			"forms": [
+				"speech recognition",
+				"voice recognition",
+				"text to speech",
+				"google translate",
+				"grammarly",
+				"deepl",
+				"dragon naturally speaking"
+			],
+			"reason": "A tool for one job, such as dictating, translating or correcting text, rather than something that holds a conversation",
+			"duringPlay": true
+		},
+		{
+			"id": "image-makers",
+			"forms": [
+				"midjourney",
+				"dall-e",
+				"dalle",
+				"stable diffusion",
+				"sora"
+			],
+			"reason": "Turns a text prompt into pictures or video; it does not carry on a conversation",
+			"duringPlay": true
+		},
+		{
+			"id": "apps",
+			"forms": [
+				"duolingo",
+				"duolingo max",
+				"cursor",
+				"zoom",
+				"netflix",
+				"spotify",
+				"google maps",
+				"waze",
+				"tiktok",
+				"notion ai",
+				"jasper",
+				"jasper ai",
+				"copy.ai",
+				"writesonic",
+				"tesla",
+				"apple intelligence"
+			],
+			"reason": "An app or company whose AI features sit inside a product made for something else; it is not a chatbot or voice assistant of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "kinds",
+			"forms": [
+				"chatbot",
+				"a chatbot",
+				"bot",
+				"robot",
+				"assistant",
+				"voice assistant",
+				"computer",
+				"hey computer",
+				"ai"
+			],
+			"reason": "That is the kind of thing the question asks for, not the name of one",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"dr-sbaitso",
+		"simsimi",
+		"xiaoice"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

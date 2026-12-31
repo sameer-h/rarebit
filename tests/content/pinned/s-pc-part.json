@@ -1,0 +1,21 @@
+[
+	["CPU", "accept cpu"],
+	["Processor", "accept cpu"],
+	["gpu", "accept graphics-card"],
+	["Video Card", "accept graphics-card"],
+	["RAM", "accept ram"],
+	["memory", "accept ram"],
+	["PSU", "accept power-supply"],
+	["power supply", "accept power-supply"],
+	["SSD", "accept ssd"],
+	["hard drive", "accept hard-disk-drive"],
+	["HDD", "accept hard-disk-drive"],
+	["MOBO", "accept motherboard"],
+	["case fan", "accept case-fan"],
+	["cd drive", "accept optical-drive"],
+	["wifi card", "accept wifi-card"],
+	["motherboardd", "ask motherboard"],
+	["monitor", "wrong"],
+	["intel", "wrong"],
+	["idk", "no"]
+]

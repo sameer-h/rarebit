@@ -1,0 +1,218 @@
+{
+	"id": "h-hash-function",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name a cryptographic hash function",
+	"scope": "A named algorithm that English Wikipedia calls a cryptographic hash function, or a password-hashing function such as bcrypt, scrypt or Argon2.",
+	"set": "hash-functions",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"hash",
+		"hashing",
+		"function",
+		"algorithm",
+		"cryptographic",
+		"crypto"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"sha-2": [
+			"SHA"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "checksums",
+			"forms": [
+				"crc32",
+				"crc",
+				"adler32",
+				"checksum",
+				"parity bit",
+				"luhn"
+			],
+			"reason": "Checksums catch accidental errors such as a flipped bit, but are easy to forge on purpose, so they are not cryptographic",
+			"duringPlay": true
+		},
+		{
+			"id": "fast-hashes",
+			"forms": [
+				"murmurhash",
+				"murmur",
+				"xxhash",
+				"fnv",
+				"cityhash",
+				"siphash",
+				"djb2",
+				"fnv1",
+				"fnv1a",
+				"fnv-1a"
+			],
+			"reason": "Fast hashes spread keys across hash tables; none is a keyless fingerprint built to withstand someone hunting for collisions",
+			"duringPlay": true
+		},
+		{
+			"id": "macs",
+			"forms": [
+				"hmac",
+				"cmac",
+				"poly1305",
+				"gmac"
+			],
+			"reason": "Combines a message with a secret key to prove who sent it and that it is unchanged; the hash is only an ingredient or absent",
+			"duringPlay": true
+		},
+		{
+			"id": "block-ciphers",
+			"forms": [
+				"aes",
+				"des",
+				"3des",
+				"blowfish",
+				"twofish",
+				"rc4",
+				"chacha20",
+				"serpent",
+				"salsa20"
+			],
+			"reason": "Encrypts data so a key can reverse it; a hash has no key and no way back",
+			"duringPlay": true
+		},
+		{
+			"id": "public-key",
+			"forms": [
+				"rsa",
+				"ecdsa",
+				"diffie hellman",
+				"dsa",
+				"ed25519"
+			],
+			"reason": "Public-key schemes encrypt, sign or swap keys with a key pair; a hash takes no key at all",
+			"duringPlay": true
+		},
+		{
+			"id": "encodings",
+			"forms": [
+				"base64",
+				"hex",
+				"utf-8",
+				"ascii",
+				"url encoding"
+			],
+			"reason": "A reversible way to write data as text; anyone can undo it, so it protects nothing",
+			"duringPlay": true
+		},
+		{
+			"id": "hash-tools",
+			"forms": [
+				"md5sum",
+				"sha1sum",
+				"sha256sum",
+				"shasum",
+				"openssl",
+				"certutil"
+			],
+			"reason": "Command-line programs that print a file's hash; they run a hash function and are not one themselves",
+			"duringPlay": true
+		},
+		{
+			"id": "hkdf",
+			"forms": [
+				"hkdf",
+				"kdf1",
+				"kdf2",
+				"key derivation"
+			],
+			"reason": "Stretches one secret into several keys for later use; it is not meant to fingerprint a message",
+			"duringPlay": true
+		},
+		{
+			"id": "crypt",
+			"forms": [
+				"crypt",
+				"unix crypt",
+				"ccrypt",
+				"crypt3"
+			],
+			"reason": "Names the old Unix call for storing password hashes, or a file-encryption tool; it is not one hashing algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "windows-passwords",
+			"forms": [
+				"ntlm",
+				"lm hash",
+				"lanman",
+				"sam"
+			],
+			"reason": "Windows' older ways of storing or checking passwords: a protocol, a store or a legacy scheme with no article of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "hash-tables",
+			"forms": [
+				"hash table",
+				"hashmap",
+				"hash map",
+				"dictionary",
+				"bloom filter"
+			],
+			"reason": "A data structure that uses a quick hash to find stored values; it needs no security against forged collisions",
+			"duringPlay": true
+		},
+		{
+			"id": "fuzzy-hashes",
+			"forms": [
+				"ssdeep",
+				"fuzzy",
+				"simhash",
+				"minhash",
+				"perceptual",
+				"phash"
+			],
+			"reason": "Gives similar files similar fingerprints, the opposite of a cryptographic hash, where any change scrambles the output",
+			"duringPlay": true
+		},
+		{
+			"id": "randomness",
+			"forms": [
+				"salt",
+				"pepper",
+				"nonce",
+				"rainbow table",
+				"random oracle"
+			],
+			"reason": "Part of how hashes are used or attacked, not a hash function itself",
+			"duringPlay": true
+		},
+		{
+			"id": "merkle",
+			"forms": [
+				"merkle tree",
+				"blockchain",
+				"merkle damgard",
+				"proof of work"
+			],
+			"reason": "A construction or system built from hashes; it is not itself a hash function",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"kupyna"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

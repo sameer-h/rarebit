@@ -1,0 +1,873 @@
+{
+	"id": "unix-word-commands",
+	"title": "Unix commands that are ordinary words",
+	"rule": "curated",
+	"scope": "A command that English Wikipedia's list of POSIX commands or its list of GNU Core Utilities commands names, whose name is a word an ordinary English dictionary has, plus less, the pager its own article describes; a shell is not a command.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "cmd-alias",
+			"label": "alias",
+			"wikidata": "Q285142",
+			"aliases": [],
+			"explain": {
+				"hard": "Lets you give a short word to a longer command line, which the shell swaps in before it runs anything"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alias_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Alias (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-at",
+			"label": "at",
+			"wikidata": "Q283937",
+			"aliases": [],
+			"explain": {
+				"hard": "Runs a command once, at a future time you name, so a job can wait instead of running right now"
+			},
+			"link": "https://en.wikipedia.org/wiki/At_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "At (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-command",
+			"label": "command",
+			"wikidata": "Q86762017",
+			"aliases": [],
+			"explain": {
+				"hard": "Looks up commands by name to show what the shell would run for them, instead of working on files or text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Command_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Command (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-compress",
+			"label": "compress",
+			"wikidata": "Q291486",
+			"aliases": [],
+			"explain": {
+				"hard": "Shrinks files with the LZW algorithm; its companion uncompress restores the original"
+			},
+			"link": "https://en.wikipedia.org/wiki/Compress_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Compress (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-cut",
+			"label": "cut",
+			"wikidata": "Q283916",
+			"aliases": [],
+			"explain": {
+				"hard": "Pulls chosen byte, character or field ranges out of every line of its input, counting positions from 1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cut_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cut (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-date",
+			"label": "date",
+			"wikidata": "Q133816331",
+			"aliases": [],
+			"explain": {
+				"hard": "Prints the system clock or sets it, and also does calendar and timestamp arithmetic on the way"
+			},
+			"link": "https://en.wikipedia.org/wiki/Date_(Unix_command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Date (Unix command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-echo",
+			"label": "echo",
+			"wikidata": "Q709571",
+			"aliases": [],
+			"explain": {
+				"hard": "Writes its arguments back out as text; scripts lean on it to log progress and show messages to the user"
+			},
+			"link": "https://en.wikipedia.org/wiki/Echo_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Echo (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-expand",
+			"label": "expand",
+			"wikidata": "Q4038444",
+			"aliases": [],
+			"explain": {
+				"hard": "Turns each tab character into spaces while keeping the text vertically aligned, and is standardized by POSIX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Expand_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Expand (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-factor",
+			"label": "factor",
+			"wikidata": "Q5428706",
+			"aliases": [],
+			"explain": {
+				"hard": "Breaks a whole number down into the prime numbers that multiply together to give it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Factor_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Factor (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-false",
+			"label": "false",
+			"wikidata": "Q1743703",
+			"aliases": [],
+			"explain": {
+				"hard": "Exits at once with status 1, which shells read as failure; set as a user's login shell, it blocks interactive logins"
+			},
+			"link": "https://en.wikipedia.org/wiki/True_and_false_(commands)",
+			"facts": {},
+			"lookup": {
+				"wiki": "True and false (commands)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-file",
+			"label": "file",
+			"wikidata": "Q181820",
+			"aliases": [],
+			"explain": {
+				"hard": "Reports what kind of data a file holds by checking its leading bytes against a database of magic numbers, so it can be fooled"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "File (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-find",
+			"label": "find",
+			"wikidata": "Q114633",
+			"aliases": [
+				"fnid"
+			],
+			"explain": {
+				"hard": "Walks a directory tree and picks files by name pattern, type or modification time, then can act on each match"
+			},
+			"link": "https://en.wikipedia.org/wiki/Find_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Find (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-fold",
+			"label": "fold",
+			"wikidata": "Q5464254",
+			"aliases": [],
+			"explain": {
+				"hard": "Wraps long lines at a set width so a file stays readable on a narrow terminal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fold_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fold (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-hash",
+			"label": "hash",
+			"wikidata": "Q12871895",
+			"aliases": [],
+			"explain": {
+				"hard": "Remembers where the shell found each command you have run, and prints those remembered locations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hash_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hash (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-head",
+			"label": "head",
+			"wikidata": "Q283926",
+			"aliases": [],
+			"explain": {
+				"hard": "Prints only the first lines of a file or stream, so you can peek at something big without opening all of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Head_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Head (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-install",
+			"label": "install",
+			"wikidata": "Q6038648",
+			"aliases": [],
+			"explain": {
+				"hard": "Copies files for a software installation, and can also create directories, set permissions and owner, or strip executables on the way"
+			},
+			"link": "https://en.wikipedia.org/wiki/Install_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Install (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-join",
+			"label": "join",
+			"wikidata": "Q377551",
+			"aliases": [],
+			"explain": {
+				"hard": "Merges lines from two sorted files that share a common field, much as a database join does with tables"
+			},
+			"link": "https://en.wikipedia.org/wiki/Join_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Join (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-kill",
+			"label": "kill",
+			"wikidata": "Q283834",
+			"aliases": [],
+			"explain": {
+				"hard": "Sends a signal to a process; the default one asks it to terminate, giving the program a chance to clean up first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kill_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kill (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-less",
+			"label": "less",
+			"wikidata": "Q345096",
+			"aliases": [],
+			"explain": {
+				"hard": "A pager that scrolls backward as well as forward and starts at once without reading the whole file first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Less_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Less (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-link",
+			"label": "link",
+			"wikidata": "Q6554234",
+			"aliases": [],
+			"explain": {
+				"hard": "Makes a hard link by calling the link system function directly, with no error checking beforehand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Link_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Link (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-make",
+			"label": "make",
+			"wikidata": "Q300867",
+			"aliases": [],
+			"explain": {
+				"hard": "Rebuilds only what is out of date, following a makefile; Stuart Feldman had an early version finished at Bell Labs in April 1976"
+			},
+			"link": "https://en.wikipedia.org/wiki/Make_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Make (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-man",
+			"label": "man",
+			"wikidata": "Q47512572",
+			"aliases": [
+				"man page",
+				"manual page"
+			],
+			"explain": {
+				"hard": "Shows the manual page for a program, library or system call straight from the command line, with no Internet access needed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Man_page",
+			"facts": {},
+			"lookup": {
+				"wiki": "Man page"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-more",
+			"label": "more",
+			"wikidata": "Q253509",
+			"aliases": [],
+			"explain": {
+				"hard": "Shows a file one screenful at a time; early versions could only move forward through it"
+			},
+			"link": "https://en.wikipedia.org/wiki/More_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "More (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-nice",
+			"label": "nice",
+			"wikidata": "Q1050563",
+			"aliases": [],
+			"explain": {
+				"hard": "Starts a program at a chosen scheduling priority; niceness of -20 is the highest priority, and the default is usually 0"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nice_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nice (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-patch",
+			"label": "patch",
+			"wikidata": "Q300846",
+			"aliases": [],
+			"explain": {
+				"hard": "Applies a file of differences, as made by diff, to turn an old version of a text file into the new one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Patch_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Patch (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-paste",
+			"label": "paste",
+			"wikidata": "Q709094",
+			"aliases": [],
+			"explain": {
+				"hard": "Glues the matching lines of several files into one line, separated by tabs, so the files sit side by side"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paste_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Paste (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-pax",
+			"label": "pax",
+			"wikidata": "Q289323",
+			"aliases": [],
+			"explain": {
+				"hard": "Designed by the IEEE to settle the clashing options of tar and cpio, so one archiver can handle formats from both"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pax_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pax (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-read",
+			"label": "read",
+			"wikidata": "Q3421541",
+			"aliases": [],
+			"explain": {
+				"hard": "Takes a line of input and splits it into words that fill the variables you list, the last one taking any leftovers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Read_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Read (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-shred",
+			"label": "shred",
+			"wikidata": "Q306996",
+			"aliases": [],
+			"explain": {
+				"hard": "Overwrites a file so it is hard to recover, following the Gutmann method, which has drawn criticism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shred_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shred (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-sleep",
+			"label": "sleep",
+			"wikidata": "Q693387",
+			"aliases": [],
+			"explain": {
+				"hard": "Pauses for a set number of seconds, minutes, hours or days; the GNU version also takes fractions such as 5.5h"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sleep_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sleep (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-sort",
+			"label": "sort",
+			"wikidata": "Q709123",
+			"aliases": [],
+			"explain": {
+				"hard": "Puts lines in order using one or more keys taken from each line, with the result affected by the locale settings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sort_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sort (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-split",
+			"label": "split",
+			"wikidata": "Q283962",
+			"aliases": [],
+			"explain": {
+				"hard": "Chops a big file into smaller pieces of 1000 lines each by default, named xaa, xab, xac and so on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Split_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Split (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-strings",
+			"label": "strings",
+			"wikidata": "Q709099",
+			"aliases": [],
+			"explain": {
+				"hard": "Pulls runs of printable characters out of a binary file, a quick way to see what an unreadable program mentions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Strings_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Strings (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-strip",
+			"label": "strip",
+			"wikidata": "Q838070",
+			"aliases": [],
+			"explain": {
+				"hard": "Removes debugging data and symbol tables from an executable, which makes the file smaller"
+			},
+			"link": "https://en.wikipedia.org/wiki/Strip_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Strip (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-tail",
+			"label": "tail",
+			"wikidata": "Q310583",
+			"aliases": [
+				"tial"
+			],
+			"explain": {
+				"hard": "By default shows the final ten lines of a file, and with -f keeps watching it so new lines show up as a log grows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tail_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tail (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-talk",
+			"label": "talk",
+			"wikidata": "Q225244",
+			"aliases": [],
+			"explain": {
+				"hard": "A text chat that began between users logged on to one shared computer and was later extended to other systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Talk_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Talk (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-tee",
+			"label": "tee",
+			"wikidata": "Q284337",
+			"aliases": [],
+			"explain": {
+				"hard": "Copies its input to files and on to the screen, named for a pipe fitting although it duplicates the flow rather than dividing it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tee_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tee (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-test",
+			"label": "test",
+			"wikidata": "Q257491",
+			"aliases": [],
+			"explain": {
+				"hard": "Evaluates a condition for scripts; it became a shell builtin in 1981 and also answers to the name ["
+			},
+			"link": "https://en.wikipedia.org/wiki/Test_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Test (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-time",
+			"label": "time",
+			"wikidata": "Q284081",
+			"aliases": [],
+			"explain": {
+				"hard": "Runs another command and reports how long it took: CPU time in the program, CPU time in the kernel for it, and real elapsed time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Time_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Time (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-touch",
+			"label": "touch",
+			"wikidata": "Q284243",
+			"aliases": [],
+			"explain": {
+				"hard": "Sets a file modification time to now, and makes a new empty file if the path does not exist yet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Touch_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Touch (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-true",
+			"label": "true",
+			"wikidata": "Q1743703",
+			"aliases": [],
+			"explain": {
+				"hard": "Exits at once with status 0, which shells read as success; scripts use it where a command that always succeeds is needed"
+			},
+			"link": "https://en.wikipedia.org/wiki/True_and_false_(commands)",
+			"facts": {},
+			"lookup": {
+				"wiki": "True and false (commands)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-type",
+			"label": "type",
+			"wikidata": "Q1325930",
+			"aliases": [],
+			"explain": {
+				"hard": "Explains how the shell would interpret a name if you used it as a command"
+			},
+			"link": "https://en.wikipedia.org/wiki/Type_(Unix_command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Type (Unix command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-unlink",
+			"label": "unlink",
+			"wikidata": "Q3550167",
+			"aliases": [],
+			"explain": {
+				"hard": "Deletes a file name by calling the unlink system call directly; the file itself goes once no program has it open"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unlink_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Unlink (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-wait",
+			"label": "wait",
+			"wikidata": "Q1944708",
+			"aliases": [],
+			"explain": {
+				"hard": "Pauses a shell until a background process has finished running"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wait_(command)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wait (command)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-who",
+			"label": "who",
+			"wikidata": "Q311681",
+			"aliases": [],
+			"explain": {
+				"hard": "Shows which users are logged in to the computer right now"
+			},
+			"link": "https://en.wikipedia.org/wiki/Who_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Who (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-write",
+			"label": "write",
+			"wikidata": "Q709113",
+			"aliases": [],
+			"explain": {
+				"hard": "Types a message straight onto another logged-in user's terminal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Write_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Write (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmd-yes",
+			"label": "yes",
+			"wikidata": "Q306574",
+			"aliases": [],
+			"explain": {
+				"hard": "Prints an affirmative reply, or any text you choose, over and over until you stop it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yes_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yes (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"cat"
+	],
+	"apart": {
+		"cmd-false": "A separate command from true: it exits with status 1 where true exits with 0, though one article covers both"
+	}
+}

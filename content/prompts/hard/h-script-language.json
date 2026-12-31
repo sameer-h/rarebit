@@ -1,0 +1,138 @@
+{
+	"id": "h-script-language",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a programming language whose name ends in Script",
+	"scope": "A programming language whose name ends in the letters script, with an article or a section of an article on English Wikipedia, or named in its list of programming languages.",
+	"set": "script-languages",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"language",
+		"programming",
+		"lang"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "java",
+			"forms": [
+				"java"
+			],
+			"reason": "A compiled, class-based language from Sun Microsystems; its name does not end in Script, and it is a different language from the look-alike",
+			"duringPlay": true
+		},
+		{
+			"id": "scripting-kinds",
+			"forms": [
+				"script",
+				"scripts",
+				"scripting",
+				"scripting language",
+				"shell script",
+				"bash script",
+				"batch script"
+			],
+			"reason": "A kind of file or of language, not one language by name; the answer must itself be a language whose name ends in Script",
+			"duringPlay": true
+		},
+		{
+			"id": "scripting-languages-other-names",
+			"forms": [
+				"python",
+				"ruby",
+				"perl",
+				"lua",
+				"php",
+				"tcl",
+				"groovy",
+				"bash",
+				"powershell",
+				"zsh"
+			],
+			"reason": "Popular for scripting, but the name does not end in Script, so it is not an answer to this question",
+			"duringPlay": true
+		},
+		{
+			"id": "runtimes-and-libraries",
+			"forms": [
+				"node",
+				"nodejs",
+				"node js",
+				"deno",
+				"bun",
+				"react",
+				"jquery",
+				"angular",
+				"vue",
+				"jsx",
+				"json"
+			],
+			"reason": "A runtime, framework, library or data format used with the web scripting language; none of these is itself a language named ...Script",
+			"duringPlay": true
+		},
+		{
+			"id": "ghostscript",
+			"forms": [
+				"ghostscript",
+				"ghost script"
+			],
+			"reason": "Software built around an interpreter that renders documents for screen and print; it is a program, not a language",
+			"duringPlay": true
+		},
+		{
+			"id": "jscript-net",
+			"forms": [
+				"jscript net",
+				"jscript .net"
+			],
+			"reason": "A Microsoft programming language for the .NET framework; its name ends in .NET, not in Script",
+			"duringPlay": true
+		},
+		{
+			"id": "compiled-to-web",
+			"forms": [
+				"elm",
+				"dart",
+				"haxe",
+				"reason",
+				"reasonml",
+				"kotlin",
+				"scala js"
+			],
+			"reason": "Languages that can also target the browser, but their names do not end in Script",
+			"duringPlay": true
+		},
+		{
+			"id": "visual-basic",
+			"forms": [
+				"visual basic",
+				"vb",
+				"vba",
+				"vb6",
+				"vb.net"
+			],
+			"reason": "Microsoft's event-driven Basic language and its macro dialect for Office; the name does not end in Script",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"nwscript",
+		"brightscript",
+		"cfscript"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

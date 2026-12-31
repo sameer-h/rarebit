@@ -1,0 +1,210 @@
+{
+	"id": "s-iphone-model",
+	"round": "standard",
+	"track": "past",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a model of iPhone",
+	"scope": "A model of iPhone that English Wikipedia's list of iPhone models names, from the first iPhone of 2007 to the iPhone Duo of 2026, with models sold side by side under one article (the 6 and 6 Plus, the 12 Pro and 12 Pro Max) counted as one answer that accepts either name; the iPhone as a product line, other Apple devices and other makers' phones do not count.",
+	"set": "iphone-models",
+	"only": null,
+	"help": "Any iPhone Apple has sold, old or new. A rival phone or an iPad does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"iphone-3gs",
+		"iphone-5c",
+		"iphone-se-1st-generation"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"iphone",
+		"iphones",
+		"apple",
+		"model",
+		"phone",
+		"generation",
+		"gen"
+	],
+	"typos": true,
+	"flags": [],
+	"exact": [],
+	"extra": {
+		"iphone-x": [
+			"iphone",
+			"the iphone"
+		],
+		"iphone-se-3rd-generation": [
+			"se",
+			"iphone se"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "skipped-numbers",
+			"forms": [
+				"iphone 9",
+				"iphone 19",
+				"iphone 20",
+				"iphone 2",
+				"iphone 3"
+			],
+			"reason": "Apple never sold a phone under this plain number; the numbering skipped it or used other words after it",
+			"duringPlay": true
+		},
+		{
+			"id": "no-such-plain-number",
+			"forms": [
+				"iphone 18",
+				"iphone 17 plus",
+				"iphone 18 plus",
+				"iphone 13 plus",
+				"iphone 12 plus",
+				"iphone 11 plus",
+				"iphone 99",
+				"iphone 69",
+				"iphone 111",
+				"iphone 122",
+				"iphone 155",
+				"iphone 420",
+				"iphone 9000",
+				"iphone 13 max",
+				"iphone pro 15",
+				"iphone se plus",
+				"iphone flip",
+				"iphone ultra",
+				"iphone classic",
+				"iphone lite",
+				"iphone infinity"
+			],
+			"reason": "Apple sold no iPhone under exactly this name",
+			"duringPlay": true
+		},
+		{
+			"id": "no-such-mini",
+			"forms": [
+				"iphone 11 mini",
+				"iphone 14 mini",
+				"iphone 15 mini",
+				"iphone 16 mini",
+				"iphone 17 mini",
+				"iphone 18 mini"
+			],
+			"reason": "Apple sold small mini iPhones for only two generations, and none carried this number",
+			"duringPlay": true
+		},
+		{
+			"id": "rumoured-names",
+			"forms": [
+				"iphone se 4",
+				"se 4",
+				"iphone se4",
+				"iphone se 2024",
+				"iphone 5se",
+				"iphone 6c"
+			],
+			"reason": "A name that was rumoured before a launch; Apple sold the phone under a different name, or never sold it",
+			"duringPlay": true
+		},
+		{
+			"id": "size-names",
+			"forms": [
+				"iphone pro",
+				"iphone plus",
+				"iphone mini",
+				"iphone pro max",
+				"pro max",
+				"pro",
+				"plus",
+				"mini",
+				"max"
+			],
+			"reason": "A size or tier name used in several years, not one model; the number that goes with it picks the phone",
+			"duringPlay": true
+		},
+		{
+			"id": "other-apple-devices",
+			"forms": [
+				"ipad",
+				"ipod",
+				"ipod touch",
+				"apple watch",
+				"airpods",
+				"macbook",
+				"imac",
+				"apple tv",
+				"vision pro",
+				"homepod",
+				"ipad mini",
+				"ipad pro"
+			],
+			"reason": "Another Apple product; it is not a phone",
+			"duringPlay": true
+		},
+		{
+			"id": "the-brand",
+			"forms": [
+				"apple",
+				"ios",
+				"iphone os",
+				"siri",
+				"jobs",
+				"steve jobs",
+				"tim cook",
+				"ios 17",
+				"ios 18"
+			],
+			"reason": "The maker, its software or its people, not one phone it sold",
+			"duringPlay": true
+		},
+		{
+			"id": "rival-phones",
+			"forms": [
+				"samsung galaxy",
+				"galaxy",
+				"pixel",
+				"google pixel",
+				"nexus",
+				"oneplus",
+				"huawei",
+				"nokia lumia",
+				"blackberry",
+				"motorola razr",
+				"razr",
+				"xiaomi",
+				"sony xperia",
+				"htc one",
+				"galaxy s24",
+				"galaxy s23",
+				"android",
+				"pixel 7",
+				"pixel 8",
+				"nokia 3310",
+				"nokia"
+			],
+			"reason": "A phone, phone maker or phone software from outside Apple; the prompt wants a phone that Apple sold as an iPhone",
+			"duringPlay": true
+		},
+		{
+			"id": "iphone-hardware-parts",
+			"forms": [
+				"dynamic island",
+				"notch",
+				"home button",
+				"face id",
+				"touch id",
+				"lightning",
+				"magsafe",
+				"retina"
+			],
+			"reason": "A feature or part found on some iPhones, not a phone itself",
+			"duringPlay": true
+		}
+	]
+}

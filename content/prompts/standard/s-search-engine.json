@@ -1,0 +1,570 @@
+{
+	"id": "s-search-engine",
+	"round": "standard",
+	"track": "web",
+	"text": "Name a search engine",
+	"scope": "A service that searches the internet for you, open to the public, past or present, in any country or language, which its own English Wikipedia article calls a search engine or metasearch engine or which Wikipedia's list of search engines names, down to the earliest tools that searched file archives and menus; engines for one kind of thing, one site or one server, prototypes never opened to the public, directories and portals that article and list do not name as search engines, chatbots, voice assistants, software a site uses for its own search, and the search box of a shop, video site or encyclopedia do not count.",
+	"set": "search-engines",
+	"only": null,
+	"help": "Any service for searching the internet, old or new. A browser does not count.",
+	"affixes": [
+		"search",
+		"engine",
+		"web",
+		"com",
+		"www"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [
+		"you",
+		"info",
+		"live",
+		"worm",
+		"windows live",
+		"allthe",
+		"ali",
+		"pre",
+		"wikia",
+		"360",
+		"go"
+	],
+	"invalid": [
+		{
+			"id": "browsers",
+			"forms": [
+				"chrome",
+				"google chrome",
+				"chrome browser",
+				"firefox",
+				"firefox browser",
+				"mozilla firefox",
+				"safari",
+				"safari browser",
+				"edge",
+				"edge browser",
+				"microsoft edge",
+				"internet explorer",
+				"ie",
+				"opera",
+				"opera browser",
+				"opera gx",
+				"vivaldi",
+				"tor",
+				"tor browser",
+				"brave",
+				"brave browser",
+				"duckduckgo browser",
+				"ecosia browser",
+				"samsung internet",
+				"uc browser",
+				"netscape",
+				"netscape navigator",
+				"mosaic",
+				"chromium",
+				"arc",
+				"browser",
+				"web browser",
+				"a browser",
+				"internet browser",
+				"vivaldi browser",
+				"internet explorer browser",
+				"ie browser",
+				"samsung internet browser",
+				"arc browser",
+				"netscape browser",
+				"opera gx browser",
+				"chromium browser",
+				"mosaic browser",
+				"microsoft edge browser",
+				"mozilla firefox browser",
+				"google chrome browser",
+				"uc browser browser",
+				"waterfox",
+				"waterfox browser",
+				"librewolf",
+				"maxthon",
+				"maxthon browser",
+				"dolphin browser",
+				"puffin browser",
+				"yandex browser",
+				"baidu browser",
+				"sogou explorer",
+				"cliqz browser",
+				"orion browser",
+				"naver whale",
+				"whale browser",
+				"opera mini",
+				"firefox focus",
+				"brave.com",
+				"brave com",
+				"kiwi browser",
+				"pale moon",
+				"epic browser",
+				"zen browser",
+				"midori",
+				"konqueror",
+				"lynx",
+				"floorp",
+				"ie11",
+				"ie 11",
+				"internet explorer 11",
+				"google browser",
+				"bing browser",
+				"yahoo browser",
+				"duckduckgo privacy browser",
+				"android browser",
+				"aloha browser",
+				"coc coc browser",
+				"cốc cốc browser"
+			],
+			"reason": "A browser is the app that opens web pages; a search engine is a site you type a question into, which a browser then visits",
+			"duringPlay": true
+		},
+		{
+			"id": "social-networks",
+			"forms": [
+				"facebook",
+				"instagram",
+				"twitter",
+				"x",
+				"tiktok",
+				"snapchat",
+				"linkedin",
+				"reddit",
+				"pinterest",
+				"whatsapp",
+				"threads",
+				"facebook graph search",
+				"graph search",
+				"tumblr",
+				"telegram"
+			],
+			"reason": "A social network or messaging app where people post and talk to each other; its search finds only what is on it, not the internet",
+			"duringPlay": true
+		},
+		{
+			"id": "email",
+			"forms": [
+				"gmail",
+				"hotmail",
+				"outlook",
+				"yahoo mail",
+				"ymail",
+				"protonmail",
+				"proton mail",
+				"icloud mail",
+				"aol mail",
+				"email",
+				"e-mail",
+				"mail"
+			],
+			"reason": "A service for sending and receiving email; some firms that run search engines also run one, but it handles mail, not searches",
+			"duringPlay": true
+		},
+		{
+			"id": "encyclopedias",
+			"forms": [
+				"wikipedia",
+				"wiki",
+				"britannica",
+				"encyclopedia",
+				"encyclopedia britannica"
+			],
+			"reason": "An online encyclopedia of articles that people read and write; its search box finds only its own articles, not pages across the internet",
+			"duringPlay": true
+		},
+		{
+			"id": "video-sites",
+			"forms": [
+				"youtube",
+				"vimeo",
+				"twitch",
+				"netflix",
+				"dailymotion"
+			],
+			"reason": "A site for watching videos; its search box finds only videos on that site, so it is not a way to search the internet",
+			"duringPlay": true
+		},
+		{
+			"id": "voice-assistants",
+			"forms": [
+				"siri",
+				"alexa",
+				"cortana",
+				"bixby",
+				"google assistant",
+				"ok google",
+				"hey google",
+				"hey siri",
+				"voice assistant"
+			],
+			"reason": "A voice assistant you talk to; it may look things up for you, but it is a helper on a device, not a site for searching",
+			"duringPlay": true
+		},
+		{
+			"id": "chatbots",
+			"forms": [
+				"chatgpt",
+				"chat gpt",
+				"gpt",
+				"claude",
+				"gemini",
+				"google gemini",
+				"bard",
+				"copilot",
+				"microsoft copilot",
+				"grok",
+				"deepseek",
+				"meta ai",
+				"llama",
+				"bing chat"
+			],
+			"reason": "A program you chat with, or the language model behind it; looking things up on the web, if it does at all, is a side feature",
+			"duringPlay": true
+		},
+		{
+			"id": "answer-engines",
+			"forms": [
+				"wolframalpha",
+				"wolfram alpha",
+				"wolfram"
+			],
+			"reason": "An answer engine works out a reply from its own stored data instead of listing pages from across the internet",
+			"duringPlay": true
+		},
+		{
+			"id": "shops",
+			"forms": [
+				"amazon",
+				"ebay",
+				"alibaba",
+				"aliexpress",
+				"walmart",
+				"etsy",
+				"temu",
+				"shein"
+			],
+			"reason": "A shop or marketplace; its search box finds only its own products, not pages across the internet",
+			"duringPlay": true
+		},
+		{
+			"id": "one-kind-of-thing",
+			"forms": [
+				"google scholar",
+				"scholar",
+				"google images",
+				"google image",
+				"bing images",
+				"bing image",
+				"image search",
+				"google maps",
+				"maps",
+				"google news",
+				"google shopping",
+				"google flights",
+				"google patents",
+				"google lens",
+				"pubmed",
+				"tineye",
+				"shodan",
+				"indeed",
+				"glassdoor",
+				"zillow",
+				"kayak",
+				"skyscanner",
+				"trivago",
+				"momondo",
+				"yelp",
+				"tripadvisor",
+				"craigslist"
+			],
+			"reason": "A search for one kind of thing, such as pictures, scholarly papers, maps, jobs or flights, not for pages of every kind",
+			"duringPlay": true
+		},
+		{
+			"id": "directories-portals",
+			"forms": [
+				"yahoo directory",
+				"dmoz",
+				"open directory",
+				"directory",
+				"web directory",
+				"portal",
+				"msn",
+				"yellow pages",
+				"white pages"
+			],
+			"reason": "A directory is a list of sites or businesses sorted by people, and a portal a home page of news and mail, not a place built for searching",
+			"duringPlay": true
+		},
+		{
+			"id": "site-search-software",
+			"forms": [
+				"elasticsearch",
+				"elastic search",
+				"solr",
+				"apache solr",
+				"lucene",
+				"algolia",
+				"opensearch",
+				"swiftype",
+				"google programmable search",
+				"google custom search",
+				"spotlight",
+				"windows search",
+				"everything",
+				"ctrl f",
+				"find in page",
+				"grep"
+			],
+			"reason": "Software that searches your own files or one site, or that sites build their own search on; it does not search the internet at large",
+			"duringPlay": true
+		},
+		{
+			"id": "crawlers",
+			"forms": [
+				"googlebot",
+				"bingbot",
+				"crawler",
+				"spider",
+				"web spider",
+				"robot",
+				"bot",
+				"applebot",
+				"gptbot"
+			],
+			"reason": "A program that visits web pages and copies them, usually for a search engine to index; it feeds one, but is not one",
+			"duringPlay": true
+		},
+		{
+			"id": "kind-of-thing",
+			"forms": [
+				"search",
+				"search engine",
+				"search engines",
+				"a search engine",
+				"the search engine",
+				"web search",
+				"internet search",
+				"online search",
+				"search site",
+				"search bar",
+				"search box",
+				"address bar",
+				"url",
+				"internet",
+				"the internet",
+				"web",
+				"www",
+				"the web",
+				"online",
+				"website",
+				"site",
+				"information",
+				"engine",
+				"metasearch",
+				"meta search",
+				"metasearch engine",
+				"meta search engine",
+				"ai",
+				"ai search",
+				"ai search engine",
+				"chatbot",
+				"ai chatbot",
+				"ai assistant"
+			],
+			"reason": "A general word for the kind of thing, or for the network and tools around it; the answer wanted is one search engine by its own name",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-systems",
+			"forms": [
+				"windows",
+				"macos",
+				"mac os",
+				"linux",
+				"android",
+				"ios",
+				"chromeos",
+				"chrome os",
+				"finder",
+				"file explorer",
+				"start menu",
+				"apple spotlight",
+				"macos search"
+			],
+			"reason": "The software that runs a computer or phone, or a part of it; its built-in search mainly finds your own files and apps",
+			"duringPlay": true
+		},
+		{
+			"id": "other-products-of-search-makers",
+			"forms": [
+				"google earth",
+				"google translate",
+				"google drive",
+				"google docs",
+				"google photos",
+				"google play",
+				"google pay",
+				"google trends",
+				"google now",
+				"google calendar",
+				"google meet",
+				"yahoo finance",
+				"yahoo news",
+				"yahoo sports"
+			],
+			"reason": "A different product from a company that also runs a search engine, such as a map, a translator or file storage; it does another job",
+			"duringPlay": true
+		},
+		{
+			"id": "question-and-code-sites",
+			"forms": [
+				"quora",
+				"stack overflow",
+				"stackoverflow",
+				"stack exchange",
+				"github",
+				"gitlab",
+				"yahoo answers",
+				"ask.fm",
+				"askfm"
+			],
+			"reason": "A site where people post questions and other people answer them, or share code; its search box finds only what is posted there",
+			"duringPlay": true
+		},
+		{
+			"id": "one-site-or-server",
+			"forms": [
+				"jughead"
+			],
+			"reason": "It searched one server at a time, so it could not search the internet at large",
+			"duringPlay": true
+		},
+		{
+			"id": "wikipedia-and-linked-pages",
+			"forms": [
+				"wikiseek"
+			],
+			"reason": "It searched Wikipedia and the pages its articles link to, not the internet at large",
+			"duringPlay": true
+		},
+		{
+			"id": "never-opened",
+			"forms": [
+				"dragonfly",
+				"project dragonfly"
+			],
+			"reason": "A search prototype that was built but never opened to the public, so nobody could use it",
+			"duringPlay": true
+		},
+		{
+			"id": "search-features",
+			"forms": [
+				"ai mode",
+				"ai overviews",
+				"ai overview"
+			],
+			"reason": "A feature inside a search engine's own page, not a service of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "companies",
+			"forms": [
+				"microsoft",
+				"apple",
+				"alphabet",
+				"meta",
+				"mozilla",
+				"tencent",
+				"sohu",
+				"netease",
+				"huawei",
+				"ibm",
+				"disney",
+				"openai",
+				"anthropic",
+				"qihoo",
+				"qihoo 360",
+				"360 security"
+			],
+			"reason": "A company that makes many products; the answer wanted is one search engine by its own name, not the firm behind it",
+			"duringPlay": true
+		},
+		{
+			"id": "internet-providers",
+			"forms": [
+				"comcast",
+				"verizon",
+				"at&t",
+				"att",
+				"bt",
+				"spectrum",
+				"xfinity",
+				"isp",
+				"internet provider",
+				"internet service provider"
+			],
+			"reason": "A company you pay for an internet connection; it gets you online but is not a service for searching",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"jumpstation",
+		"veronica",
+		"wikia-search"
+	],
+	"picks": [],
+	"overrides": [
+		{
+			"id": "yahoo-search",
+			"level": 1,
+			"reason": "sim.ts --counts: typed 24 times in 300 against 9 for Baidu; the panel's crowd put 10, 8, 10, 7 and 11 of 100 on it against 3, 2, 3, 3 and 3 for Baidu; its page views (0.77) and editions (0.86) come from an article about one product of a portal"
+		},
+		{
+			"id": "baidu",
+			"level": 2,
+			"reason": "sim.ts --counts: typed 9 times in 300 against 24 for Yahoo Search; the panel's crowd put 3, 2, 3, 3 and 3 of 100 on it against 10, 8, 10, 7 and 11 for Yahoo Search, so it sits with Ask.com (10 typed) and Yandex (8) on level 2"
+		},
+		{
+			"id": "aol-search",
+			"level": 3,
+			"reason": "sim.ts --counts: typed twice in 300, as often as Dogpile and Startpage on level 3; the panel rated it 0.89 and put 1 of 100 players on it in every run, but its article is about the AOL company and so counts 0.01 on views and 0 on editions"
+		},
+		{
+			"id": "naver",
+			"level": 3,
+			"reason": "sim.ts --counts: typed once in 300 against 3 each for Kagi and Qwant, which the panel rates 0.83, exactly as it rates Naver; only the page views (0.89) and editions (0.92) of a portal's article put it on level 2"
+		},
+		{
+			"id": "rediff",
+			"level": 5,
+			"reason": "sim.ts --counts: typed 0 times in 300, where level 3 answers such as Dogpile and Startpage were typed twice; the panel rated it 1 of 4 in all five runs and put 0 of 100 players on it in every run, so it sits with Ms. Dewey and Presearch; only the page views (0.85) and editions (0.84) of a portal's article put it on level 3"
+		},
+		{
+			"id": "daum",
+			"level": 4,
+			"reason": "sim.ts --counts: typed 0 times in 300, where level 3 answers such as Dogpile and Startpage were typed twice; the panel rated it 1 of 4 in all five runs and put 0 of 100 players on it in every run, so it sits with Infoseek and Archie; only the page views (0.61) and editions (0.84) of a portal's article put it on level 3"
+		},
+		{
+			"id": "yacy",
+			"level": 4,
+			"reason": "sim.ts --counts: typed 0 times in 300, where level 3 answers such as Dogpile and Startpage were typed twice; the panel rated it 1 of 4 in all five runs and put 0 of 100 players on it in every run, so it sits with Infoseek and Archie; only the page views (0.64) and editions (0.84) of a project's article put it on level 3"
+		},
+		{
+			"id": "go-com",
+			"level": 5,
+			"reason": "sim.ts --counts: typed 0 times in 300, where level 4 answers such as Infoseek and Archie were typed once; the panel rated it 1 of 4 in all five runs and put 0 of 100 players on it in every run, as it did Ms. Dewey on level 5; its page views (0.58) are those of a portal a film company ran"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,153 @@
+{
+	"id": "h-debian-codename",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a Debian release codename",
+	"scope": "A codename English Wikipedia's Debian version history gives to a Debian release, from Buzz (1.1) to the name testing now carries, or Sid, the name of the unstable branch.",
+	"set": "debian-releases",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"debian",
+		"release",
+		"codename",
+		"version",
+		"gnu",
+		"linux"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "duke",
+			"forms": [
+				"duke",
+				"duke caboom",
+				"15"
+			],
+			"reason": "A Toy Story character, but no Debian release or branch carries the name; it is not a release name yet",
+			"duringPlay": true
+		},
+		{
+			"id": "experimental",
+			"forms": [
+				"rc-buggy",
+				"rc buggy",
+				"buggy",
+				"experimental"
+			],
+			"reason": "A temporary staging area for software likely to break the system, and not a full distribution; it is not a release",
+			"duringPlay": true
+		},
+		{
+			"id": "ubuntu-codenames",
+			"forms": [
+				"warty warthog",
+				"jammy jellyfish",
+				"noble numbat",
+				"focal fossa",
+				"bionic beaver",
+				"trusty tahr",
+				"ubuntu",
+				"jammy",
+				"noble",
+				"focal",
+				"bionic",
+				"trusty",
+				"warty",
+				"xenial xerus",
+				"xenial"
+			],
+			"reason": "Ubuntu pairs an adjective with an animal for each release; it is built on Debian but has names of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "branches",
+			"forms": [
+				"stable",
+				"testing",
+				"oldstable",
+				"oldoldstable",
+				"next-stable"
+			],
+			"reason": "These name the role a release plays at a given moment; every release also carries a character name of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "other-characters",
+			"forms": [
+				"andy",
+				"molly",
+				"ken",
+				"barbie",
+				"zurg",
+				"lotso",
+				"stinky pete",
+				"bonnie",
+				"dolly",
+				"mr pricklepants"
+			],
+			"reason": "A Toy Story character, but Debian has not used the name for a release",
+			"duringPlay": true
+		},
+		{
+			"id": "debian-1-0",
+			"forms": [
+				"1.0",
+				"0.93",
+				"0.90",
+				"0.91"
+			],
+			"reason": "Debian 1.0 was never released, as a vendor accidentally shipped a development build under that number; 0.9x were earlier builds",
+			"duringPlay": true
+		},
+		{
+			"id": "other-distributions",
+			"forms": [
+				"kali",
+				"mint",
+				"tara",
+				"ulyana",
+				"fedora",
+				"arch",
+				"linux"
+			],
+			"reason": "A different Linux distribution or one of its releases (or Linux itself); Debian's release names come from Toy Story",
+			"duringPlay": true
+		},
+		{
+			"id": "toy-story-itself",
+			"forms": [
+				"toy story",
+				"pixar"
+			],
+			"reason": "The franchise the names are taken from; a release needs the name of one character",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"slink",
+		"hamm",
+		"bo"
+	],
+	"picks": [],
+	"overrides": [
+		{
+			"id": "buzz",
+			"level": 2,
+			"reason": "Buzz is the first release and the best-known Toy Story name: the panel named it in all five runs and the simulated players typed it 12 times in 300, as often as Squeeze, while its page-view and language-edition signals sit at the floor because the name has no article of its own on this subject"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

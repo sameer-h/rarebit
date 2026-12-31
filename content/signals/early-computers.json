@@ -1,0 +1,1012 @@
+{
+	"set": "early-computers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"abc": {
+			"langs": 23,
+			"views": 26646,
+			"so": null,
+			"links": null
+		},
+		"colossus": {
+			"langs": 35,
+			"views": 93852,
+			"so": null,
+			"links": null
+		},
+		"eniac": {
+			"langs": 73,
+			"views": 279048,
+			"so": null,
+			"links": null
+		},
+		"manchester-baby": {
+			"langs": 26,
+			"views": 30240,
+			"so": null,
+			"links": null
+		},
+		"manchester-mark-1": {
+			"langs": 20,
+			"views": 14934,
+			"so": null,
+			"links": null
+		},
+		"edsac": {
+			"langs": 29,
+			"views": 22842,
+			"so": null,
+			"links": null
+		},
+		"edsac-2": {
+			"langs": 4,
+			"views": 1950,
+			"so": null,
+			"links": null
+		},
+		"binac": {
+			"langs": 13,
+			"views": 6042,
+			"so": null,
+			"links": null
+		},
+		"csirac": {
+			"langs": 9,
+			"views": 17952,
+			"so": null,
+			"links": null
+		},
+		"seac": {
+			"langs": 6,
+			"views": 3942,
+			"so": null,
+			"links": null
+		},
+		"swac": {
+			"langs": 10,
+			"views": 2316,
+			"so": null,
+			"links": null
+		},
+		"pilot-ace": {
+			"langs": 11,
+			"views": 5418,
+			"so": null,
+			"links": null
+		},
+		"elliott-152": {
+			"langs": 1,
+			"views": 858,
+			"so": null,
+			"links": null
+		},
+		"harvard-mark-i": {
+			"langs": 34,
+			"views": 42276,
+			"so": null,
+			"links": null
+		},
+		"harvard-mark-ii": {
+			"langs": 7,
+			"views": 11766,
+			"so": null,
+			"links": null
+		},
+		"harvard-mark-iii": {
+			"langs": 4,
+			"views": 3288,
+			"so": null,
+			"links": null
+		},
+		"harvard-mark-iv": {
+			"langs": 6,
+			"views": 2592,
+			"so": null,
+			"links": null
+		},
+		"ferranti-mark-1": {
+			"langs": 17,
+			"views": 22218,
+			"so": null,
+			"links": null
+		},
+		"edvac": {
+			"langs": 31,
+			"views": 20490,
+			"so": null,
+			"links": null
+		},
+		"harwell-computer": {
+			"langs": 10,
+			"views": 6672,
+			"so": null,
+			"links": null
+		},
+		"whirlwind-i": {
+			"langs": 15,
+			"views": 15126,
+			"so": null,
+			"links": null
+		},
+		"univac-i": {
+			"langs": 23,
+			"views": 49254,
+			"so": null,
+			"links": null
+		},
+		"univac-ii": {
+			"langs": 5,
+			"views": 2208,
+			"so": null,
+			"links": null
+		},
+		"leo-i": {
+			"langs": 12,
+			"views": 12144,
+			"so": null,
+			"links": null
+		},
+		"mesm": {
+			"langs": 11,
+			"views": 5880,
+			"so": null,
+			"links": null
+		},
+		"ias-machine": {
+			"langs": 13,
+			"views": 13116,
+			"so": null,
+			"links": null
+		},
+		"univac-1101": {
+			"langs": 5,
+			"views": 3624,
+			"so": null,
+			"links": null
+		},
+		"univac-1103": {
+			"langs": 7,
+			"views": 3372,
+			"so": null,
+			"links": null
+		},
+		"univac-1105": {
+			"langs": 1,
+			"views": 1068,
+			"so": null,
+			"links": null
+		},
+		"apexc": {
+			"langs": 2,
+			"views": 2754,
+			"so": null,
+			"links": null
+		},
+		"hollerith-electronic-computer": {
+			"langs": 2,
+			"views": 1500,
+			"so": null,
+			"links": null
+		},
+		"ordvac": {
+			"langs": 6,
+			"views": 3066,
+			"so": null,
+			"links": null
+		},
+		"illiac-i": {
+			"langs": 6,
+			"views": 4938,
+			"so": null,
+			"links": null
+		},
+		"maniac-i": {
+			"langs": 11,
+			"views": 13680,
+			"so": null,
+			"links": null
+		},
+		"maniac-ii": {
+			"langs": 2,
+			"views": 1890,
+			"so": null,
+			"links": null
+		},
+		"ibm-701": {
+			"langs": 15,
+			"views": 19938,
+			"so": null,
+			"links": null
+		},
+		"besm": {
+			"langs": 16,
+			"views": 5406,
+			"so": null,
+			"links": null
+		},
+		"bull-gamma-3": {
+			"langs": 2,
+			"views": 2964,
+			"so": null,
+			"links": null
+		},
+		"arra": {
+			"langs": 3,
+			"views": 1116,
+			"so": null,
+			"links": null
+		},
+		"treac": {
+			"langs": 1,
+			"views": 420,
+			"so": null,
+			"links": null
+		},
+		"avidac": {
+			"langs": 4,
+			"views": 1140,
+			"so": null,
+			"links": null
+		},
+		"johnniac": {
+			"langs": 6,
+			"views": 3246,
+			"so": null,
+			"links": null
+		},
+		"midac": {
+			"langs": 1,
+			"views": 354,
+			"so": null,
+			"links": null
+		},
+		"oracle": {
+			"langs": 2,
+			"views": 1356,
+			"so": null,
+			"links": null
+		},
+		"raydac": {
+			"langs": 5,
+			"views": 1152,
+			"so": null,
+			"links": null
+		},
+		"strela": {
+			"langs": 9,
+			"views": 3138,
+			"so": null,
+			"links": null
+		},
+		"flac": {
+			"langs": 1,
+			"views": 438,
+			"so": null,
+			"links": null
+		},
+		"speedac": {
+			"langs": 1,
+			"views": 438,
+			"so": null,
+			"links": null
+		},
+		"besk": {
+			"langs": 4,
+			"views": 3354,
+			"so": null,
+			"links": null
+		},
+		"wisc": {
+			"langs": 2,
+			"views": 948,
+			"so": null,
+			"links": null
+		},
+		"dyseac": {
+			"langs": 3,
+			"views": 2142,
+			"so": null,
+			"links": null
+		},
+		"ibm-650": {
+			"langs": 16,
+			"views": 18414,
+			"so": null,
+			"links": null
+		},
+		"ibm-704": {
+			"langs": 15,
+			"views": 26058,
+			"so": null,
+			"links": null
+		},
+		"ibm-norc": {
+			"langs": 5,
+			"views": 2184,
+			"so": null,
+			"links": null
+		},
+		"datatron": {
+			"langs": 2,
+			"views": 1368,
+			"so": null,
+			"links": null
+		},
+		"harwell-cadet": {
+			"langs": 3,
+			"views": 2028,
+			"so": null,
+			"links": null
+		},
+		"tradic": {
+			"langs": 9,
+			"views": 4134,
+			"so": null,
+			"links": null
+		},
+		"dask": {
+			"langs": 6,
+			"views": 1332,
+			"so": null,
+			"links": null
+		},
+		"nusse": {
+			"langs": 4,
+			"views": 444,
+			"so": null,
+			"links": null
+		},
+		"ermeth": {
+			"langs": 2,
+			"views": 2814,
+			"so": null,
+			"links": null
+		},
+		"perm": {
+			"langs": 4,
+			"views": 582,
+			"so": null,
+			"links": null
+		},
+		"ibm-702": {
+			"langs": 7,
+			"views": 4662,
+			"so": null,
+			"links": null
+		},
+		"ibm-705": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ibm-709": {
+			"langs": 5,
+			"views": 7584,
+			"so": null,
+			"links": null
+		},
+		"ibm-305-ramac": {
+			"langs": 14,
+			"views": 14694,
+			"so": null,
+			"links": null
+		},
+		"ibm-610": {
+			"langs": 7,
+			"views": 3264,
+			"so": null,
+			"links": null
+		},
+		"ibm-7090": {
+			"langs": 11,
+			"views": 54876,
+			"so": null,
+			"links": null
+		},
+		"ibm-1401": {
+			"langs": 10,
+			"views": 26520,
+			"so": null,
+			"links": null
+		},
+		"ibm-1620": {
+			"langs": 8,
+			"views": 13206,
+			"so": null,
+			"links": null
+		},
+		"ibm-ssec": {
+			"langs": 8,
+			"views": 4320,
+			"so": null,
+			"links": null
+		},
+		"ibm-cpc": {
+			"langs": 2,
+			"views": 2628,
+			"so": null,
+			"links": null
+		},
+		"an-fsq-7": {
+			"langs": 8,
+			"views": 11628,
+			"so": null,
+			"links": null
+		},
+		"mobidic": {
+			"langs": 2,
+			"views": 1512,
+			"so": null,
+			"links": null
+		},
+		"philco-transac-s-2000": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tx-0": {
+			"langs": 14,
+			"views": 10626,
+			"so": null,
+			"links": null
+		},
+		"tx-2": {
+			"langs": 8,
+			"views": 5994,
+			"so": null,
+			"links": null
+		},
+		"pdp-1": {
+			"langs": 23,
+			"views": 37536,
+			"so": null,
+			"links": null
+		},
+		"ncr-304": {
+			"langs": 1,
+			"views": 648,
+			"so": null,
+			"links": null
+		},
+		"rca-501": {
+			"langs": 2,
+			"views": 1656,
+			"so": null,
+			"links": null
+		},
+		"recomp-ii": {
+			"langs": 1,
+			"views": 270,
+			"so": null,
+			"links": null
+		},
+		"clary-de-60": {
+			"langs": 1,
+			"views": 414,
+			"so": null,
+			"links": null
+		},
+		"datamatic-1000": {
+			"langs": 1,
+			"views": 1110,
+			"so": null,
+			"links": null
+		},
+		"bizmac": {
+			"langs": 2,
+			"views": 1338,
+			"so": null,
+			"links": null
+		},
+		"bendix-g-15": {
+			"langs": 6,
+			"views": 10308,
+			"so": null,
+			"links": null
+		},
+		"lgp-30": {
+			"langs": 6,
+			"views": 10746,
+			"so": null,
+			"links": null
+		},
+		"caldic": {
+			"langs": 3,
+			"views": 1272,
+			"so": null,
+			"links": null
+		},
+		"cyclone": {
+			"langs": 1,
+			"views": 600,
+			"so": null,
+			"links": null
+		},
+		"rice-institute-computer": {
+			"langs": 1,
+			"views": 882,
+			"so": null,
+			"links": null
+		},
+		"utec": {
+			"langs": 3,
+			"views": 1128,
+			"so": null,
+			"links": null
+		},
+		"drte-computer": {
+			"langs": 1,
+			"views": 570,
+			"so": null,
+			"links": null
+		},
+		"bertie-the-brain": {
+			"langs": 18,
+			"views": 23082,
+			"so": null,
+			"links": null
+		},
+		"maddida": {
+			"langs": 4,
+			"views": 1158,
+			"so": null,
+			"links": null
+		},
+		"simon": {
+			"langs": 7,
+			"views": 4650,
+			"so": null,
+			"links": null
+		},
+		"nimrod": {
+			"langs": 17,
+			"views": 12396,
+			"so": null,
+			"links": null
+		},
+		"geniac": {
+			"langs": 1,
+			"views": 8604,
+			"so": null,
+			"links": null
+		},
+		"reeves-electronic-analog-computer": {
+			"langs": 1,
+			"views": 708,
+			"so": null,
+			"links": null
+		},
+		"fermiac": {
+			"langs": 8,
+			"views": 3576,
+			"so": null,
+			"links": null
+		},
+		"rockefeller-differential-analyzer": {
+			"langs": 2,
+			"views": 372,
+			"so": null,
+			"links": null
+		},
+		"differential-analyser": {
+			"langs": 15,
+			"views": 15834,
+			"so": null,
+			"links": null
+		},
+		"oslo-analyzer": {
+			"langs": 3,
+			"views": 486,
+			"so": null,
+			"links": null
+		},
+		"mallock-machine": {
+			"langs": 1,
+			"views": 684,
+			"so": null,
+			"links": null
+		},
+		"phillips-machine": {
+			"langs": 11,
+			"views": 19956,
+			"so": null,
+			"links": null
+		},
+		"torpedo-data-computer": {
+			"langs": 7,
+			"views": 14040,
+			"so": null,
+			"links": null
+		},
+		"water-integrator": {
+			"langs": 10,
+			"views": 9822,
+			"so": null,
+			"links": null
+		},
+		"tide-predicting-machine": {
+			"langs": 4,
+			"views": 10572,
+			"so": null,
+			"links": null
+		},
+		"network-analyzer": {
+			"langs": 1,
+			"views": 2316,
+			"so": null,
+			"links": null
+		},
+		"eucrates": {
+			"langs": 2,
+			"views": 348,
+			"so": null,
+			"links": null
+		},
+		"akat-1": {
+			"langs": 5,
+			"views": 2148,
+			"so": null,
+			"links": null
+		},
+		"model-v": {
+			"langs": 2,
+			"views": 1920,
+			"so": null,
+			"links": null
+		},
+		"complex-number-calculator": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"z1": {
+			"langs": 21,
+			"views": 39912,
+			"so": null,
+			"links": null
+		},
+		"z2": {
+			"langs": 14,
+			"views": 13764,
+			"so": null,
+			"links": null
+		},
+		"z3": {
+			"langs": 34,
+			"views": 78480,
+			"so": null,
+			"links": null
+		},
+		"z4": {
+			"langs": 18,
+			"views": 24300,
+			"so": null,
+			"links": null
+		},
+		"z5": {
+			"langs": 3,
+			"views": 5910,
+			"so": null,
+			"links": null
+		},
+		"z11": {
+			"langs": 2,
+			"views": 3450,
+			"so": null,
+			"links": null
+		},
+		"z22": {
+			"langs": 5,
+			"views": 5442,
+			"so": null,
+			"links": null
+		},
+		"mailufterl": {
+			"langs": 4,
+			"views": 1170,
+			"so": null,
+			"links": null
+		},
+		"electrologica-x1": {
+			"langs": 3,
+			"views": 1854,
+			"so": null,
+			"links": null
+		},
+		"zebra": {
+			"langs": 2,
+			"views": 1272,
+			"so": null,
+			"links": null
+		},
+		"bark": {
+			"langs": 7,
+			"views": 2070,
+			"so": null,
+			"links": null
+		},
+		"sara": {
+			"langs": 2,
+			"views": 612,
+			"so": null,
+			"links": null
+		},
+		"smil": {
+			"langs": 3,
+			"views": 834,
+			"so": null,
+			"links": null
+		},
+		"facit-edb": {
+			"langs": 2,
+			"views": 888,
+			"so": null,
+			"links": null
+		},
+		"xyz": {
+			"langs": 3,
+			"views": 1188,
+			"so": null,
+			"links": null
+		},
+		"sapo": {
+			"langs": 4,
+			"views": 1338,
+			"so": null,
+			"links": null
+		},
+		"cifa-1": {
+			"langs": 3,
+			"views": 678,
+			"so": null,
+			"links": null
+		},
+		"djs-1": {
+			"langs": 2,
+			"views": 990,
+			"so": null,
+			"links": null
+		},
+		"m-1": {
+			"langs": 1,
+			"views": 654,
+			"so": null,
+			"links": null
+		},
+		"setun": {
+			"langs": 16,
+			"views": 29184,
+			"so": null,
+			"links": null
+		},
+		"olivetti-elea": {
+			"langs": 4,
+			"views": 4764,
+			"so": null,
+			"links": null
+		},
+		"fujic": {
+			"langs": 3,
+			"views": 1500,
+			"so": null,
+			"links": null
+		},
+		"facom-100": {
+			"langs": 2,
+			"views": 1032,
+			"so": null,
+			"links": null
+		},
+		"facom-128": {
+			"langs": 1,
+			"views": 1230,
+			"so": null,
+			"links": null
+		},
+		"musasino-1": {
+			"langs": 3,
+			"views": 1110,
+			"so": null,
+			"links": null
+		},
+		"pc-1": {
+			"langs": 2,
+			"views": 1332,
+			"so": null,
+			"links": null
+		},
+		"silliac": {
+			"langs": 4,
+			"views": 1614,
+			"so": null,
+			"links": null
+		},
+		"weizac": {
+			"langs": 6,
+			"views": 3090,
+			"so": null,
+			"links": null
+		},
+		"emidec-1100": {
+			"langs": 1,
+			"views": 1266,
+			"so": null,
+			"links": null
+		},
+		"metrovick-950": {
+			"langs": 3,
+			"views": 1590,
+			"so": null,
+			"links": null
+		},
+		"elliott-803": {
+			"langs": 2,
+			"views": 3990,
+			"so": null,
+			"links": null
+		},
+		"ferranti-mercury": {
+			"langs": 6,
+			"views": 2364,
+			"so": null,
+			"links": null
+		},
+		"ferranti-pegasus": {
+			"langs": 1,
+			"views": 3486,
+			"so": null,
+			"links": null
+		},
+		"ferranti-perseus": {
+			"langs": 2,
+			"views": 306,
+			"so": null,
+			"links": null
+		},
+		"english-electric-deuce": {
+			"langs": 4,
+			"views": 2472,
+			"so": null,
+			"links": null
+		},
+		"mosaic-computer": {
+			"langs": 1,
+			"views": 1338,
+			"so": null,
+			"links": null
+		},
+		"solidac": {
+			"langs": 1,
+			"views": 474,
+			"so": null,
+			"links": null
+		},
+		"marconi-tac": {
+			"langs": 1,
+			"views": 330,
+			"so": null,
+			"links": null
+		},
+		"automatic-relay-calculator": {
+			"langs": 1,
+			"views": 1128,
+			"so": null,
+			"links": null
+		},
+		"antikythera-mechanism": {
+			"langs": 71,
+			"views": 809052,
+			"so": null,
+			"links": null
+		},
+		"honeywell-800": {
+			"langs": 1,
+			"views": 2208,
+			"so": null,
+			"links": null
+		},
+		"bull-gamma-60": {
+			"langs": 3,
+			"views": 2712,
+			"so": null,
+			"links": null
+		},
+		"tifrac": {
+			"langs": 2,
+			"views": 7914,
+			"so": null,
+			"links": null
+		},
+		"manchester-transistor-computer": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"etl-mark-iii": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ural": {
+			"langs": 9,
+			"views": 3396,
+			"so": null,
+			"links": null
+		},
+		"dumaresq": {
+			"langs": 4,
+			"views": 5766,
+			"so": null,
+			"links": null
+		},
+		"rangekeeper": {
+			"langs": 4,
+			"views": 7632,
+			"so": null,
+			"links": null
+		},
+		"ibm-608": {
+			"langs": 5,
+			"views": 4464,
+			"so": null,
+			"links": null
+		},
+		"remington-rand-409": {
+			"langs": 4,
+			"views": 1182,
+			"so": null,
+			"links": null
+		},
+		"ibm-7070": {
+			"langs": 6,
+			"views": 5058,
+			"so": null,
+			"links": null
+		},
+		"leo-ii": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"elliott-405": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"siemens-2002": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"neac-2201": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gottingen-g1": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gottingen-g2": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

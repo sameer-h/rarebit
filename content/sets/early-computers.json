@@ -1,0 +1,4008 @@
+{
+	"id": "early-computers",
+	"title": "Computers built before 1960",
+	"rule": "curated",
+	"scope": "A named machine, with an article of its own on English Wikipedia or a section of one, that its article calls a computer in its opening or its fact box, or that one of English Wikipedia's own lists of computers (the lists of vacuum-tube and of transistorized computers, or a table of early computers in the history of computing hardware) names, and that was completed, first run, announced or introduced in 1959 or earlier. The kind of computer does not matter: digital or analogue, electronic, relay or mechanical, built to run any program or for one job, a one-off or a model sold in series, or a kind of computer of which several were built, such as the differential analyser, where the first was built before 1960; a name for a whole system stays a name of its computer. A machine its article calls a calculator, a device, a toy or only a machine, never a computer, is not an answer unless such a list names it. A design never built in its day is not an answer, nor is a machine for which neither its article nor the list's row gives a year before 1960; where a working prototype ran before 1960 and the full machine came later, the prototype's year counts, and a machine announced before 1960 counts under the year of its announcement. The year recorded is the one in the article's fact box for when the machine was completed, introduced, released or first run, or the earlier year of an announcement or a prototype that the rule above counts; where there is no fact box, the year its text gives; only where the article is silent, the year of the list's row or Wikidata, and the line then does not lean on the year. The country is where the machine was built, by the maker or laboratory the article names, and for a machine designed in one country and built in another the builder's. Slide rules, abacuses, cipher machines, abstract models, people, makers, fiction and a system of many machines are not answers either; a machine older than the year 1000 has no year recorded.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "abc",
+			"label": "Atanasoff–Berry computer",
+			"wikidata": "Q522906",
+			"aliases": [
+				"ABC",
+				"Atanasoff Berry"
+			],
+			"explain": {
+				"hard": "Solved systems of linear equations with vacuum tubes and capacitor memory, but could not be reprogrammed for other jobs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atanasoff%E2%80%93Berry_computer",
+			"facts": {
+				"year": 1942,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Atanasoff–Berry computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colossus",
+			"label": "Colossus",
+			"wikidata": "Q770597",
+			"aliases": [
+				"Colossus Mark 1",
+				"Colossus Mark I",
+				"Colossus Mark 2",
+				"Colossus Mark II",
+				"Colossus Mk 1",
+				"Colossus Mk 2",
+				"Colossus 1",
+				"Colossus 2",
+				"Colossus Mark One",
+				"Colossus Mark Two",
+				"Bletchley Colossus",
+				"Bletchley Park Colossus",
+				"Collosus"
+			],
+			"explain": {
+				"hard": "Post Office engineers built it to break the Lorenz cipher; it read looped paper tape and was set up with switches and plug panels"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colossus_computer",
+			"facts": {
+				"year": 1943,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Colossus computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eniac",
+			"label": "ENIAC",
+			"wikidata": "Q169399",
+			"aliases": [
+				"Electronic Numerical Integrator and Computer",
+				"Penn ENIAC",
+				"Moore School ENIAC"
+			],
+			"explain": {
+				"hard": "Decimal rather than binary, it was programmed by rewiring until a 1948 conversion let it run stored programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/ENIAC",
+			"facts": {
+				"year": 1945,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ENIAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "manchester-baby",
+			"label": "Manchester Baby",
+			"wikidata": "Q514818",
+			"aliases": [
+				"Small-Scale Experimental Machine",
+				"SSEM",
+				"Baby",
+				"The Baby",
+				"Manchester Small-Scale Experimental Machine",
+				"Manchester SSEM"
+			],
+			"explain": {
+				"hard": "Built to test whether Williams-tube memory worked, then expanded by the university into the full-scale Manchester Mark 1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Manchester_Baby",
+			"facts": {
+				"year": 1948,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Manchester Baby"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "manchester-mark-1",
+			"label": "Manchester Mark 1",
+			"wikidata": "Q1463814",
+			"aliases": [
+				"Manchester Mark I",
+				"Manchester Mark One",
+				"Manchester Mk 1",
+				"Manchester Mk I"
+			],
+			"explain": {
+				"hard": "Grew from the Baby and ran a search for Mersenne primes error-free for nine hours in June 1949"
+			},
+			"link": "https://en.wikipedia.org/wiki/Manchester_Mark_1",
+			"facts": {
+				"year": 1949,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Manchester Mark 1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edsac",
+			"label": "EDSAC",
+			"wikidata": "Q863565",
+			"aliases": [
+				"Electronic Delay Storage Automatic Calculator",
+				"EDSAC 1",
+				"EDSAC I",
+				"Cambridge EDSAC"
+			],
+			"explain": {
+				"hard": "Cambridge machine of Maurice Wilkes and his team that ran a computing service for the university from 1949 until 1958"
+			},
+			"link": "https://en.wikipedia.org/wiki/EDSAC",
+			"facts": {
+				"year": 1949,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "EDSAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edsac-2",
+			"label": "EDSAC 2",
+			"wikidata": "Q5322872",
+			"aliases": [
+				"EDSAC II"
+			],
+			"explain": {
+				"hard": "Cambridge's successor to EDSAC, with microcoded control and hardware built in bit-slices, running until 1965"
+			},
+			"link": "https://en.wikipedia.org/wiki/EDSAC_2",
+			"facts": {
+				"year": 1958,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "EDSAC 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "binac",
+			"label": "BINAC",
+			"wikidata": "Q795989",
+			"aliases": [
+				"Binary Automatic Computer",
+				"Northrop BINAC",
+				"Eckert-Mauchly BINAC"
+			],
+			"explain": {
+				"hard": "Built by the Eckert–Mauchly company for Northrop, with two CPUs that checked each other, but it never ran properly after delivery"
+			},
+			"link": "https://en.wikipedia.org/wiki/BINAC",
+			"facts": {
+				"year": 1949,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "BINAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "csirac",
+			"label": "CSIRAC",
+			"wikidata": "Q2590905",
+			"aliases": [
+				"CSIR Mk 1",
+				"CSIR Mk I",
+				"CSIR Mark 1"
+			],
+			"explain": {
+				"hard": "Australia's pioneer machine and the oldest surviving electronic computer of its generation; it played digital music"
+			},
+			"link": "https://en.wikipedia.org/wiki/CSIRAC",
+			"facts": {
+				"year": 1949,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "CSIRAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seac",
+			"label": "SEAC",
+			"wikidata": "Q1975789",
+			"aliases": [
+				"Standards Electronic Automatic Computer",
+				"National Bureau of Standards Interim Computer",
+				"NBS SEAC"
+			],
+			"explain": {
+				"hard": "Built quickly as an interim machine for the National Bureau of Standards, with diode logic and acoustic delay-line memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/SEAC_(computer)",
+			"facts": {
+				"year": 1950,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SEAC (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swac",
+			"label": "SWAC",
+			"wikidata": "Q1629241",
+			"aliases": [
+				"Standards Western Automatic Computer",
+				"NBS SWAC"
+			],
+			"explain": {
+				"hard": "Built in Los Angeles for the National Bureau of Standards, with 2,300 tubes and 256 words of Williams-tube memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/SWAC_(computer)",
+			"facts": {
+				"year": 1950,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SWAC (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pilot-ace",
+			"label": "Pilot ACE",
+			"wikidata": "Q937690",
+			"aliases": [
+				"Pilot Automatic Computing Engine",
+				"NPL Pilot ACE",
+				"ACE",
+				"Turing's ACE",
+				"NPL ACE"
+			],
+			"explain": {
+				"hard": "The pilot of Alan Turing's ACE design: the National Physical Laboratory built this cut-down version, finishing it after he had left"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pilot_ACE",
+			"facts": {
+				"year": 1950,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Pilot ACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elliott-152",
+			"label": "Elliott 152",
+			"wikidata": "Q48791153",
+			"aliases": [
+				"Elliott 152 computer"
+			],
+			"explain": {
+				"hard": "Elliott Brothers' first computer, a one-off fixed-program real-time machine made for naval gunnery control"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elliott_152",
+			"facts": {
+				"year": 1950,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Elliott 152"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harvard-mark-i",
+			"label": "Harvard Mark I",
+			"wikidata": "Q776823",
+			"aliases": [
+				"Harvard Mark 1",
+				"IBM Automatic Sequence Controlled Calculator",
+				"Automatic Sequence Controlled Calculator",
+				"IBM ASCC",
+				"ASCC",
+				"Harvard Mark One",
+				"Harvard Mk 1",
+				"Harvard Mk I",
+				"IBM Mark I",
+				"IBM Mark 1"
+			],
+			"explain": {
+				"hard": "Designed by Howard Aiken and built by IBM as an electromechanical machine 51 feet long, then handed to Harvard in 1944"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harvard_Mark_I",
+			"facts": {
+				"year": 1944,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Harvard Mark I"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harvard-mark-ii",
+			"label": "Harvard Mark II",
+			"wikidata": "Q3128018",
+			"aliases": [
+				"Harvard Mark 2",
+				"Harvard Mark Two",
+				"Aiken Relay Calculator"
+			],
+			"explain": {
+				"hard": "Relay machine completed in 1947 under Howard Aiken, paid for by the Navy for ballistics work at Dahlgren"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harvard_Mark_II",
+			"facts": {
+				"year": 1947,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Harvard Mark II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harvard-mark-iii",
+			"label": "Harvard Mark III",
+			"wikidata": "Q5676506",
+			"aliases": [
+				"Harvard Mark 3",
+				"ADEC",
+				"Aiken Dahlgren Electronic Calculator"
+			],
+			"explain": {
+				"hard": "Partly electronic and partly electromechanical, it was built for Dahlgren and is also called ADEC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harvard_Mark_III",
+			"facts": {
+				"year": 1950,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Harvard Mark III"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harvard-mark-iv",
+			"label": "Harvard Mark IV",
+			"wikidata": "Q649871",
+			"aliases": [
+				"Harvard Mark 4"
+			],
+			"explain": {
+				"hard": "Electronic stored-program machine built at Harvard under Howard Aiken for the Air Force, which kept using it there"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harvard_Mark_IV",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Harvard Mark IV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ferranti-mark-1",
+			"label": "Ferranti Mark 1",
+			"wikidata": "Q675128",
+			"aliases": [
+				"Ferranti Mark I",
+				"Manchester Electronic Computer",
+				"Manchester Ferranti",
+				"Ferranti Mk 1",
+				"Ferranti Mk I"
+			],
+			"explain": {
+				"hard": "Tidied-up commercial version of the Manchester Mark 1; the first one went to Manchester University in February 1951"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferranti_Mark_1",
+			"facts": {
+				"year": 1951,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Ferranti Mark 1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edvac",
+			"label": "EDVAC",
+			"wikidata": "Q834849",
+			"aliases": [
+				"Electronic Discrete Variable Automatic Computer"
+			],
+			"explain": {
+				"hard": "Binary and stored-program, unlike ENIAC; it reached the Army ballistics lab in 1949 but began working in 1951"
+			},
+			"link": "https://en.wikipedia.org/wiki/EDVAC",
+			"facts": {
+				"year": 1951,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "EDVAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harwell-computer",
+			"label": "Harwell computer",
+			"wikidata": "Q77163",
+			"aliases": [
+				"WITCH",
+				"Harwell WITCH",
+				"Harwell Dekatron",
+				"Harwell Dekatron Computer",
+				"Wolverhampton Instrument for Teaching Computing from Harwell"
+			],
+			"explain": {
+				"hard": "Valve-and-relay machine with dekatron memory tubes, now back in working order and used by a museum to teach schoolchildren"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harwell_computer",
+			"facts": {
+				"year": 1952,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Harwell computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whirlwind-i",
+			"label": "Whirlwind I",
+			"wikidata": "Q1413683",
+			"aliases": [
+				"Whirlwind",
+				"Whirlwind 1",
+				"MIT Whirlwind"
+			],
+			"explain": {
+				"hard": "MIT built it for the Navy to compute in real time, and it was the second machine to use magnetic-core memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whirlwind_I",
+			"facts": {
+				"year": 1951,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Whirlwind I"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "univac-i",
+			"label": "UNIVAC I",
+			"wikidata": "Q1044055",
+			"aliases": [
+				"UNIVAC",
+				"UNIVAC 1",
+				"Universal Automatic Computer",
+				"Remington Rand UNIVAC",
+				"Remington Rand UNIVAC I"
+			],
+			"explain": {
+				"hard": "The Census Bureau took the first in 1951, and a later one predicted the 1952 US election live on CBS television"
+			},
+			"link": "https://en.wikipedia.org/wiki/UNIVAC_I",
+			"facts": {
+				"year": 1951,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "UNIVAC I"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "univac-ii",
+			"label": "UNIVAC II",
+			"wikidata": "Q145647",
+			"aliases": [
+				"UNIVAC 2"
+			],
+			"explain": {
+				"hard": "Improved UNIVAC I with core memory of up to 10,000 words that still ran every program and read the old tapes"
+			},
+			"link": "https://en.wikipedia.org/wiki/UNIVAC_II",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "UNIVAC II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leo-i",
+			"label": "LEO I",
+			"wikidata": "Q2991842",
+			"aliases": [
+				"LEO",
+				"LEO 1",
+				"Lyons Electronic Office",
+				"Lyons Electronic Office I",
+				"LEO computer"
+			],
+			"explain": {
+				"hard": "Lyons built it, closely modelled on EDSAC, to run its own business jobs; its first business application ran in 1951"
+			},
+			"link": "https://en.wikipedia.org/wiki/LEO_(computer)",
+			"facts": {
+				"year": 1951,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "LEO (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mesm",
+			"label": "MESM",
+			"wikidata": "Q2364890",
+			"aliases": [
+				"Small Electronic Calculating Machine",
+				"MECM"
+			],
+			"explain": {
+				"hard": "Lebedev's team built it near Kyiv with 6,000 tubes, giving the Soviet Union its first universally programmable electronic computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/MESM",
+			"facts": {
+				"year": 1950,
+				"country": "UA"
+			},
+			"lookup": {
+				"wiki": "MESM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ias-machine",
+			"label": "IAS machine",
+			"wikidata": "Q2535967",
+			"aliases": [
+				"IAS computer",
+				"Von Neumann machine",
+				"Institute for Advanced Study computer",
+				"Princeton IAS machine"
+			],
+			"explain": {
+				"hard": "Begun in 1946 at Princeton's Institute for Advanced Study; its nickname, the von Neumann machine, comes from the paper on its design"
+			},
+			"link": "https://en.wikipedia.org/wiki/IAS_machine",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IAS machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "univac-1101",
+			"label": "UNIVAC 1101",
+			"wikidata": "Q532714",
+			"aliases": [
+				"ERA 1101",
+				"ERA Atlas",
+				"UNIVAC 1101 computer",
+				"1101"
+			],
+			"explain": {
+				"hard": "Its military model, named ERA Atlas, was the earliest stored-program machine shipped out of its factory to a distant site"
+			},
+			"link": "https://en.wikipedia.org/wiki/UNIVAC_1101",
+			"facts": {
+				"year": 1950,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "UNIVAC 1101"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "univac-1103",
+			"label": "UNIVAC 1103",
+			"wikidata": "Q684957",
+			"aliases": [
+				"ERA 1103",
+				"1103",
+				"UNIVAC 1103 computer"
+			],
+			"explain": {
+				"hard": "Successor to the UNIVAC 1101; it carried Seymour Cray's earliest credit for design work on a computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/UNIVAC_1103",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "UNIVAC 1103"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "univac-1105",
+			"label": "UNIVAC 1105",
+			"wikidata": "Q7865326",
+			"aliases": [
+				"1105",
+				"UNIVAC 1105 computer"
+			],
+			"explain": {
+				"hard": "Sperry Rand brought it out in September 1958 as the follow-on to the 1103A, using tubes, diodes and some transistors"
+			},
+			"link": "https://en.wikipedia.org/wiki/UNIVAC_1105",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "UNIVAC 1105"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apexc",
+			"label": "APEXC",
+			"wikidata": "Q476193",
+			"aliases": [
+				"All Purpose Electronic (X) Computer"
+			],
+			"explain": {
+				"hard": "Kathleen Booth built it at Birkbeck College from Andrew Booth's design, and it was first operated in May 1952"
+			},
+			"link": "https://en.wikipedia.org/wiki/APEXC",
+			"facts": {
+				"year": 1952,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "APEXC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hollerith-electronic-computer",
+			"label": "Hollerith Electronic Computer",
+			"wikidata": "Q24964906",
+			"aliases": [
+				"HEC",
+				"HEC 1",
+				"BTM HEC"
+			],
+			"explain": {
+				"hard": "British Tabulating Machine Company made it in numbers for business from a Birkbeck design; a prototype was running by late 1951"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hollerith_Electronic_Computer",
+			"facts": {
+				"year": 1951,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Hollerith Electronic Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ordvac",
+			"label": "ORDVAC",
+			"wikidata": "Q2917691",
+			"aliases": [
+				"Ordnance Variable Automatic Computer"
+			],
+			"explain": {
+				"hard": "ILLIAC I's twin, an Illinois university machine for the Aberdeen ballistics laboratory; it passed acceptance tests in March 1952"
+			},
+			"link": "https://en.wikipedia.org/wiki/ORDVAC",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ORDVAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "illiac-i",
+			"label": "ILLIAC I",
+			"wikidata": "Q3290836",
+			"aliases": [
+				"ILLIAC",
+				"ILLIAC 1",
+				"Illinois Automatic Computer",
+				"Illinois ILLIAC",
+				"University of Illinois ILLIAC"
+			],
+			"explain": {
+				"hard": "Built and owned wholly by the University of Illinois, it was used to calculate the orbit of Sputnik in 1957"
+			},
+			"link": "https://en.wikipedia.org/wiki/ILLIAC_I",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ILLIAC I"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maniac-i",
+			"label": "MANIAC I",
+			"wikidata": "Q1785781",
+			"aliases": [
+				"MANIAC",
+				"MANIAC 1"
+			],
+			"explain": {
+				"hard": "Los Alamos built it on the IAS design, and its name was picked in the hope of stopping silly machine acronyms"
+			},
+			"link": "https://en.wikipedia.org/wiki/MANIAC_I",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MANIAC I"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maniac-ii",
+			"label": "MANIAC II",
+			"wikidata": "Q10865238",
+			"aliases": [
+				"MANIAC 2"
+			],
+			"explain": {
+				"hard": "Los Alamos successor to MANIAC I with magnetic-core memory backed by Williams tubes, using 5,190 vacuum tubes in all"
+			},
+			"link": "https://en.wikipedia.org/wiki/MANIAC_II",
+			"facts": {
+				"year": 1957,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MANIAC II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-701",
+			"label": "IBM 701",
+			"wikidata": "Q1653104",
+			"aliases": [
+				"701",
+				"Defense Calculator",
+				"IBM Defense Calculator",
+				"IBM 701 Electronic Data Processing Machine"
+			],
+			"explain": {
+				"hard": "Called the Defense Calculator in development, this was IBM's first scientific computer sold commercially; nineteen shipped"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_701",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 701"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "besm",
+			"label": "BESM",
+			"wikidata": "Q787327",
+			"aliases": [
+				"BESM-1",
+				"BESM-2",
+				"Big Electronic Calculating Machine"
+			],
+			"explain": {
+				"hard": "Soviet series whose first model, completed in 1952 with about 5,000 tubes, was a single machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/BESM",
+			"facts": {
+				"year": 1952,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "BESM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bull-gamma-3",
+			"label": "Bull Gamma 3",
+			"wikidata": "Q113833918",
+			"aliases": [
+				"Gamma 3",
+				"Machines Bull Gamma 3"
+			],
+			"explain": {
+				"hard": "Bull's vacuum-tube computer with delay-line and drum memory that sold more than 1,200 units over a decade"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bull_Gamma_3",
+			"facts": {
+				"year": 1952,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Bull Gamma 3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arra",
+			"label": "ARRA",
+			"wikidata": "Q2612880",
+			"aliases": [
+				"ARRA I",
+				"ARRA 1"
+			],
+			"explain": {
+				"hard": "Built from relays for the Mathematical Centre in Amsterdam, it proved unreliable and was replaced by a new design, the ARRA II"
+			},
+			"link": "https://en.wikipedia.org/wiki/ARRA_(computer)",
+			"facts": {
+				"year": 1952,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "ARRA (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "treac",
+			"label": "TREAC",
+			"wikidata": "Q85804784",
+			"aliases": [
+				"TRE Automatic Computer",
+				"Telecommunications Research Establishment Automatic Computer"
+			],
+			"explain": {
+				"hard": "Built at the Telecommunications Research Establishment under Albert Uttley; it ran its first program in 1953 and was switched off in 1962"
+			},
+			"link": "https://en.wikipedia.org/wiki/TREAC",
+			"facts": {
+				"year": 1953,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "TREAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avidac",
+			"label": "AVIDAC",
+			"wikidata": "Q4655049",
+			"aliases": [
+				"Argonne AVIDAC"
+			],
+			"explain": {
+				"hard": "Argonne's IAS-based machine, running from January 1953, could not share programs even with other IAS machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/AVIDAC",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AVIDAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "johnniac",
+			"label": "JOHNNIAC",
+			"wikidata": "Q3293447",
+			"aliases": [
+				"John von Neumann Numerical Integrator and Automatic Computer",
+				"RAND JOHNNIAC"
+			],
+			"explain": {
+				"hard": "RAND's IAS-style machine swapped its Selectron tubes for core memory in 1955 and gave its name to the novice-friendly JOSS language"
+			},
+			"link": "https://en.wikipedia.org/wiki/JOHNNIAC",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "JOHNNIAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "midac",
+			"label": "MIDAC",
+			"wikidata": "Q85782838",
+			"aliases": [
+				"Michigan Digital Automatic Computer"
+			],
+			"explain": {
+				"hard": "The University of Michigan's first computer, patterned after SEAC and online from June 1953 to help with military problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/MIDAC",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MIDAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oracle",
+			"label": "ORACLE",
+			"wikidata": "Q7072898",
+			"aliases": [
+				"Oak Ridge Automatic Computer and Logical Engine",
+				"Oak Ridge ORACLE"
+			],
+			"explain": {
+				"hard": "Oak Ridge's vacuum-tube machine on the IAS plan, used for radiation and shielding problems, with 1,024 words at first"
+			},
+			"link": "https://en.wikipedia.org/wiki/ORACLE_(computer)",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ORACLE (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raydac",
+			"label": "RAYDAC",
+			"wikidata": "Q7275900",
+			"aliases": [
+				"Raytheon Digital Automatic Computer",
+				"Raytheon RAYDAC"
+			],
+			"explain": {
+				"hard": "One-off Raytheon machine of 5,200 tubes, begun in 1949, completed in 1953 and sent to a Navy missile test center in California"
+			},
+			"link": "https://en.wikipedia.org/wiki/RAYDAC",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "RAYDAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "strela",
+			"label": "Strela",
+			"wikidata": "Q572955",
+			"aliases": [
+				"Strela computer",
+				"Strela-1",
+				"Arrow"
+			],
+			"explain": {
+				"hard": "Soviet vacuum-tube mainframe built serially from 1953, seven in all, using Williams-tube memory of 2,048 words"
+			},
+			"link": "https://en.wikipedia.org/wiki/Strela_computer",
+			"facts": {
+				"year": 1953,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Strela computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flac",
+			"label": "FLAC",
+			"wikidata": "Q5461214",
+			"aliases": [
+				"Florida Automatic Computer"
+			],
+			"explain": {
+				"hard": "Air Force computer at Patrick base in Florida for reducing missile data, which began service in 1953"
+			},
+			"link": "https://en.wikipedia.org/wiki/Florida_Automatic_Computer",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Florida Automatic Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "speedac",
+			"label": "SPEEDAC",
+			"wikidata": "Q21041418",
+			"aliases": [
+				"Sperry Electronic Digital Automatic Computer"
+			],
+			"explain": {
+				"hard": "Sperry's digital computer with 800 vacuum tubes and a magnetic drum holding 4,096 words of 18 bits"
+			},
+			"link": "https://en.wikipedia.org/wiki/SPEEDAC",
+			"facts": {
+				"year": 1953,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SPEEDAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "besk",
+			"label": "BESK",
+			"wikidata": "Q4384176",
+			"aliases": [],
+			"explain": {
+				"hard": "Valve-based rather than relay-based, it opened electronic computing in Sweden and was briefly the fastest computer anywhere"
+			},
+			"link": "https://en.wikipedia.org/wiki/BESK",
+			"facts": {
+				"year": 1953,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "BESK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wisc",
+			"label": "WISC",
+			"wikidata": "Q8027210",
+			"aliases": [
+				"Wisconsin Integrally Synchronized Computer"
+			],
+			"explain": {
+				"hard": "Operational in 1954 at Madison, Wisconsin, it was the state's first digital computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wisconsin_Integrally_Synchronized_Computer",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Wisconsin Integrally Synchronized Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dyseac",
+			"label": "DYSEAC",
+			"wikidata": "Q4036953",
+			"aliases": [
+				"Second Standards Electronic Automatic Computer"
+			],
+			"explain": {
+				"hard": "The second of the Bureau of Standards' automatic computers, made for the Army Signal Corps with 900 tubes and 24,500 diodes"
+			},
+			"link": "https://en.wikipedia.org/wiki/DYSEAC",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "DYSEAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-650",
+			"label": "IBM 650",
+			"wikidata": "Q628643",
+			"aliases": [
+				"650",
+				"IBM 650 Magnetic Drum Data-Processing Machine"
+			],
+			"explain": {
+				"hard": "Drum-memory decimal machine whose almost 2,000 units made it the most popular computer of its decade"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_650",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 650"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-704",
+			"label": "IBM 704",
+			"wikidata": "Q25826",
+			"aliases": [
+				"704"
+			],
+			"explain": {
+				"hard": "John Backus and Gene Amdahl designed it with floating-point arithmetic built into the hardware; IBM built 123"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_704",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 704"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-norc",
+			"label": "IBM NORC",
+			"wikidata": "Q1118975",
+			"aliases": [
+				"NORC",
+				"Naval Ordnance Research Calculator",
+				"IBM Naval Ordnance Research Calculator"
+			],
+			"explain": {
+				"hard": "One-off machine IBM built for Navy ordnance work, in service from December 1954 and probably the most powerful of its day"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Naval_Ordnance_Research_Calculator",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM Naval Ordnance Research Calculator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "datatron",
+			"label": "Datatron",
+			"wikidata": "Q31839732",
+			"aliases": [
+				"ElectroData Datatron",
+				"Burroughs 205",
+				"Burroughs 220",
+				"Burroughs Datatron"
+			],
+			"explain": {
+				"hard": "Decimal vacuum-tube family: its earliest systems of 1954 went to JPL and the Bureau of Standards, and Burroughs sold it later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Datatron",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Datatron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harwell-cadet",
+			"label": "Harwell CADET",
+			"wikidata": "Q5677823",
+			"aliases": [
+				"CADET"
+			],
+			"explain": {
+				"hard": "Transistor-only machine from the Atomic Energy Research Establishment, the first in Europe and possibly in the world"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harwell_CADET",
+			"facts": {
+				"year": 1955,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Harwell CADET"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tradic",
+			"label": "TRADIC",
+			"wikidata": "Q1428282",
+			"aliases": [
+				"Transistor Digital Computer"
+			],
+			"explain": {
+				"hard": "Finished in 1954 at Bell Labs, it was the first transistorized computer built in the United States"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRADIC",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TRADIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dask",
+			"label": "DASK",
+			"wikidata": "Q3267708",
+			"aliases": [
+				"Dansk Aritmetisk Sekvens Kalkulator"
+			],
+			"explain": {
+				"hard": "Denmark's first computer, whose acronym means slap in Danish, so Regnecentralen nearly refused the name"
+			},
+			"link": "https://en.wikipedia.org/wiki/DASK",
+			"facts": {
+				"year": 1957,
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "DASK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nusse",
+			"label": "NUSSE",
+			"wikidata": "Q4571076",
+			"aliases": [],
+			"explain": {
+				"hard": "Built under Thomas Hysing at Oslo's industrial research institute, it was Norway's first electronic computer, unveiled in 1954"
+			},
+			"link": "https://en.wikipedia.org/wiki/NUSSE",
+			"facts": {
+				"year": 1954,
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "NUSSE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ermeth",
+			"label": "ERMETH",
+			"wikidata": "Q1275795",
+			"aliases": [
+				"Elektronische Rechenmaschine der ETH"
+			],
+			"explain": {
+				"hard": "ETH Zurich built this decimal stored-program machine from 1948 to 1956; it is now on show at Bern's Museum of Communication"
+			},
+			"link": "https://en.wikipedia.org/wiki/ERMETH",
+			"facts": {
+				"year": 1956,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "ERMETH"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "perm",
+			"label": "PERM",
+			"wikidata": "Q392576",
+			"aliases": [],
+			"explain": {
+				"hard": "Munich stored-program computer built 1952–1956 under Hans Piloty and Robert Sauer, jokingly named Pilotys erstes RechenMonster"
+			},
+			"link": "https://en.wikipedia.org/wiki/PERM_(computer)",
+			"facts": {
+				"year": 1956,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "PERM (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-702",
+			"label": "IBM 702",
+			"wikidata": "Q1653097",
+			"aliases": [
+				"702"
+			],
+			"explain": {
+				"hard": "Tube-based business computer, IBM's answer to UNIVAC; announced in 1953, but first installed only in July 1955"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_702",
+			"facts": {
+				"year": 1955,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 702"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-705",
+			"label": "IBM 705",
+			"wikidata": "Q24867438",
+			"aliases": [
+				"705"
+			],
+			"explain": {
+				"hard": "Business machine that could run many IBM 702 programs unchanged, and ancestor of the transistorized 7080"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_700/7000_series#Commercial_architecture_(702/705/7080)",
+			"facts": {
+				"year": 1954,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-709",
+			"label": "IBM 709",
+			"wikidata": "Q548219",
+			"aliases": [
+				"709"
+			],
+			"explain": {
+				"hard": "Improved 704, announced in January 1957 and first put in service in August 1958, with overlapped input and output"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_709",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 709"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-305-ramac",
+			"label": "IBM 305 RAMAC",
+			"wikidata": "Q980941",
+			"aliases": [
+				"RAMAC",
+				"305 RAMAC",
+				"IBM RAMAC",
+				"IBM 305",
+				"305"
+			],
+			"explain": {
+				"hard": "Business computer whose 5-megabyte hard disk had a head that moved across the platters, announced in September 1956"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_305_RAMAC",
+			"facts": {
+				"year": 1956,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 305 RAMAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-610",
+			"label": "IBM 610",
+			"wikidata": "Q5968705",
+			"aliases": [
+				"610",
+				"IBM 610 Auto-Point Computer",
+				"Auto-Point"
+			],
+			"explain": {
+				"hard": "Keyboard-controlled computer meant for one person who had only used desk calculators before; 180 were shipped"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_610",
+			"facts": {
+				"year": 1957,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 610"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-7090",
+			"label": "IBM 7090",
+			"wikidata": "Q2701019",
+			"aliases": [
+				"7090"
+			],
+			"explain": {
+				"hard": "Transistorized version of the 709, first installed in December 1959; a typical system was priced at $2.9 million in 1960"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_7090",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 7090"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-1401",
+			"label": "IBM 1401",
+			"wikidata": "Q1066933",
+			"aliases": [
+				"1401"
+			],
+			"explain": {
+				"hard": "Decimal business machine announced in October 1959, with over 12,000 built and often compared to the Model T"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_1401",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 1401"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-1620",
+			"label": "IBM 1620",
+			"wikidata": "Q955489",
+			"aliases": [
+				"1620"
+			],
+			"explain": {
+				"hard": "Cheap scientific minicomputer announced in October 1959; about two thousand were made before it was withdrawn in 1970"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_1620",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 1620"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-ssec",
+			"label": "IBM SSEC",
+			"wikidata": "Q362849",
+			"aliases": [
+				"SSEC",
+				"Selective Sequence Electronic Calculator",
+				"IBM Selective Sequence Electronic Calculator"
+			],
+			"explain": {
+				"hard": "Electromechanical machine with tube arithmetic that could treat its instructions as data, running from 1948 to 1952"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_SSEC",
+			"facts": {
+				"year": 1948,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM SSEC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-cpc",
+			"label": "IBM CPC",
+			"wikidata": "Q5968792",
+			"aliases": [
+				"CPC",
+				"Card-Programmed Electronic Calculator",
+				"IBM Card-Programmed Calculator",
+				"IBM Card-Programmed Electronic Calculator"
+			],
+			"explain": {
+				"hard": "Announced in 1949; fields on its punched cards chose among routines wired on the plugboard of its 604 calculating unit"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_CPC",
+			"facts": {
+				"year": 1949,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM CPC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "an-fsq-7",
+			"label": "AN/FSQ-7",
+			"wikidata": "Q963418",
+			"aliases": [
+				"AN/FSQ-7 Combat Direction Central",
+				"FSQ-7",
+				"SAGE computer",
+				"SAGE",
+				"Q7"
+			],
+			"explain": {
+				"hard": "Air-defense computer of the SAGE network: 24 were installed, each weighing 250 tons, and a single machine used 60,000 vacuum tubes"
+			},
+			"link": "https://en.wikipedia.org/wiki/AN/FSQ-7_Combat_Direction_Central",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AN/FSQ-7 Combat Direction Central"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mobidic",
+			"label": "MOBIDIC",
+			"wikidata": "Q6716950",
+			"aliases": [
+				"MOBile DIgital Computer",
+				"Sylvania MOBIDIC",
+				"AN/MYK-1"
+			],
+			"explain": {
+				"hard": "Sylvania built this transistorized computer into semi-trailers for the Army's Fieldata plan to automate battlefield reports"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOBIDIC",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MOBIDIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "philco-transac-s-2000",
+			"label": "Philco TRANSAC S-2000",
+			"wikidata": null,
+			"aliases": [
+				"TRANSAC S-2000",
+				"Philco S-2000",
+				"S-2000",
+				"Philco 2000"
+			],
+			"explain": {
+				"hard": "Transistorized 48-bit mainframe for business and science, the commercial form of a Navy design called the CXPQ"
+			},
+			"link": "https://en.wikipedia.org/wiki/Philco_computers#S-2000",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tx-0",
+			"label": "TX-0",
+			"wikidata": "Q521408",
+			"aliases": [
+				"Transistorized Experimental computer zero",
+				"Tixo"
+			],
+			"explain": {
+				"hard": "Fully transistorized MIT machine with about 3,600 surface-barrier transistors and 64K words of core memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/TX-0",
+			"facts": {
+				"year": 1956,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TX-0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tx-2",
+			"label": "TX-2",
+			"wikidata": "Q1155378",
+			"aliases": [],
+			"explain": {
+				"hard": "MIT Lincoln Laboratory successor to the TX-0, notable for work on artificial intelligence and on how people interact with computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/TX-2",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TX-2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pdp-1",
+			"label": "PDP-1",
+			"wikidata": "Q1758866",
+			"aliases": [
+				"Programmed Data Processor 1"
+			],
+			"explain": {
+				"hard": "Digital Equipment Corporation's first PDP-series machine, the platform for Spacewar! and for hacker culture at MIT"
+			},
+			"link": "https://en.wikipedia.org/wiki/PDP-1",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "PDP-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ncr-304",
+			"label": "NCR 304",
+			"wikidata": "Q16909315",
+			"aliases": [
+				"304"
+			],
+			"explain": {
+				"hard": "NCR's first transistor computer, built with General Electric, which used it too; announced in 1957 and first delivered in 1959"
+			},
+			"link": "https://en.wikipedia.org/wiki/NCR_304",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "NCR 304"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rca-501",
+			"label": "RCA 501",
+			"wikidata": "Q28126608",
+			"aliases": [],
+			"explain": {
+				"hard": "All-transistor RCA business computer in a modular, color-coded design by an industrial designer; English Electric sold a version"
+			},
+			"link": "https://en.wikipedia.org/wiki/RCA_501",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "RCA 501"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "recomp-ii",
+			"label": "Autonetics RECOMP II",
+			"wikidata": "Q4826764",
+			"aliases": [
+				"RECOMP II",
+				"RECOMP 2",
+				"Autonetics RECOMP 2"
+			],
+			"explain": {
+				"hard": "Desk-sized bit-serial computer for engineers and scientists, with fixed-head disk memory and built-in floating point"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autonetics_RECOMP_II",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Autonetics RECOMP II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clary-de-60",
+			"label": "Clary DE-60",
+			"wikidata": "Q60742113",
+			"aliases": [
+				"DE-60"
+			],
+			"explain": {
+				"hard": "Desk-sized transistor computer with a 32-word drum memory, programmed from its keyboard or from plugboards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clary_DE-60",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Clary DE-60"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "datamatic-1000",
+			"label": "DATAmatic 1000",
+			"wikidata": "Q85755067",
+			"aliases": [
+				"Honeywell DATAmatic 1000"
+			],
+			"explain": {
+				"hard": "Honeywell's vacuum-tube system that stored data on an unusual magnetic tape format of 36 tracks and 3-inch width"
+			},
+			"link": "https://en.wikipedia.org/wiki/DATAmatic_1000",
+			"facts": {
+				"year": 1957,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "DATAmatic 1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bizmac",
+			"label": "BIZMAC",
+			"wikidata": "Q25105264",
+			"aliases": [
+				"RCA BIZMAC"
+			],
+			"explain": {
+				"hard": "RCA's business computer of 1956, the largest of the vacuum-tube machines of its day, filling 20,000 square feet with as many as 30,000 tubes"
+			},
+			"link": "https://en.wikipedia.org/wiki/BIZMAC",
+			"facts": {
+				"year": 1956,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "BIZMAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bendix-g-15",
+			"label": "Bendix G-15",
+			"wikidata": "Q4887139",
+			"aliases": [
+				"G-15"
+			],
+			"explain": {
+				"hard": "Compact drum-memory computer designed by Harry Huskey; about 400 were sold, from $49,500 for the base system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bendix_G-15",
+			"facts": {
+				"year": 1956,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bendix G-15"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lgp-30",
+			"label": "LGP-30",
+			"wikidata": "Q6458339",
+			"aliases": [
+				"Librascope General Purpose",
+				"Royal McBee LGP-30"
+			],
+			"explain": {
+				"hard": "Off-the-shelf computer from Librascope of Glendale, first made in 1956 and priced at $47,000"
+			},
+			"link": "https://en.wikipedia.org/wiki/LGP-30",
+			"facts": {
+				"year": 1956,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "LGP-30"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "caldic",
+			"label": "CALDIC",
+			"wikidata": "Q3648467",
+			"aliases": [
+				"California Digital Computer"
+			],
+			"explain": {
+				"hard": "Built at Berkeley with Navy research money from 1951 to 1955 to be cheap and simple to use, with decimal arithmetic"
+			},
+			"link": "https://en.wikipedia.org/wiki/CALDIC",
+			"facts": {
+				"year": 1955,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "CALDIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyclone",
+			"label": "Cyclone",
+			"wikidata": "Q5014926",
+			"aliases": [
+				"Iowa State Cyclone",
+				"Cyclone computer"
+			],
+			"explain": {
+				"hard": "Iowa State College built it on the ILLIAC design and commissioned it in July 1959; each word held a pair of 20-bit instructions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyclone_(computer)",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cyclone (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rice-institute-computer",
+			"label": "Rice Institute Computer",
+			"wikidata": "Q7323013",
+			"aliases": [
+				"Rice Computer",
+				"R1",
+				"Rice R1",
+				"Rice University computer"
+			],
+			"explain": {
+				"hard": "Rice University's own 54-bit tagged-architecture design, partly working in 1959 and decommissioned in 1971"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rice_Institute_Computer",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rice Institute Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "utec",
+			"label": "UTEC",
+			"wikidata": "Q7875994",
+			"aliases": [
+				"UTEC Mark I",
+				"University of Toronto Electronic Computer"
+			],
+			"explain": {
+				"hard": "University of Toronto prototype whose expansion money instead bought a Ferranti machine from Britain"
+			},
+			"link": "https://en.wikipedia.org/wiki/UTEC",
+			"facts": {
+				"year": 1951,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "UTEC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "drte-computer",
+			"label": "DRTE Computer",
+			"wikidata": "Q5206077",
+			"aliases": [
+				"DRTE",
+				"Defence Research Telecommunications Establishment computer"
+			],
+			"explain": {
+				"hard": "Canadian transistor computer, running as a prototype in 1957 and in finished form in 1960, but no firm ever took it up"
+			},
+			"link": "https://en.wikipedia.org/wiki/DRTE_Computer",
+			"facts": {
+				"year": 1957,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "DRTE Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bertie-the-brain",
+			"label": "Bertie the Brain",
+			"wikidata": "Q19579878",
+			"aliases": [
+				"Bertie"
+			],
+			"explain": {
+				"hard": "Four-meter-tall machine built by Josef Kates in Toronto, where visitors to the 1950 exhibition played tic-tac-toe against it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bertie_the_Brain",
+			"facts": {
+				"year": 1950,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Bertie the Brain"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maddida",
+			"label": "MADDIDA",
+			"wikidata": "Q6731468",
+			"aliases": [
+				"Magnetic Drum Digital Differential Analyzer",
+				"Magnetic Drum Digital Differential Analyser"
+			],
+			"explain": {
+				"hard": "Differential-equation machine, credited as the first computer to hold bits as voltage levels, its entire logic specified in Boolean algebra"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magnetic_Drum_Digital_Differential_Analyzer",
+			"facts": {
+				"year": 1949,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Magnetic Drum Digital Differential Analyzer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simon",
+			"label": "Simon",
+			"wikidata": "Q2287343",
+			"aliases": [
+				"Simple Simon",
+				"Berkeley Simon"
+			],
+			"explain": {
+				"hard": "Relay machine described in thirteen magazine articles from 1950 to teach digital computers; it handled just two-bit numbers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simon_(computer)",
+			"facts": {
+				"year": 1950,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Simon (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nimrod",
+			"label": "Nimrod",
+			"wikidata": "Q1974600",
+			"aliases": [
+				"Ferranti Nimrod"
+			],
+			"explain": {
+				"hard": "Ferranti built it to play Nim at the Festival of Britain in 1951, after the earlier Nimatron"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nimrod_(computer)",
+			"facts": {
+				"year": 1951,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Nimrod (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "geniac",
+			"label": "Geniac",
+			"wikidata": "Q5533156",
+			"aliases": [
+				"Genius Almost-automatic Computer"
+			],
+			"explain": {
+				"hard": "Educational toy computer sold from 1955; the name abbreviates Genius Almost-automatic Computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Geniac",
+			"facts": {
+				"year": 1955,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Geniac"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reeves-electronic-analog-computer",
+			"label": "Reeves Electronic Analog Computer",
+			"wikidata": "Q108337100",
+			"aliases": [
+				"REAC",
+				"Reeves REAC",
+				"Reeves Analog Computer",
+				"Reeves Electronic Analogue Computer"
+			],
+			"explain": {
+				"hard": "Family of analog computers from Reeves Instrument, made from 1946 into the 1960s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reeves_Electronic_Analog_Computer",
+			"facts": {
+				"year": 1946,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Reeves Electronic Analog Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fermiac",
+			"label": "FERMIAC",
+			"wikidata": "Q2020546",
+			"aliases": [
+				"Monte Carlo trolley",
+				"Fermi Monte Carlo trolley"
+			],
+			"explain": {
+				"hard": "Trolley that Enrico Fermi invented to trace neutron paths in Monte Carlo studies, used at Los Alamos from 1947"
+			},
+			"link": "https://en.wikipedia.org/wiki/FERMIAC",
+			"facts": {
+				"year": 1947,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "FERMIAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockefeller-differential-analyzer",
+			"label": "Rockefeller Differential Analyzer",
+			"wikidata": "Q2160616",
+			"aliases": [
+				"RDA",
+				"Rockefeller Differential Analyser",
+				"Rockefeller Analyzer"
+			],
+			"explain": {
+				"hard": "Electromechanical successor to the MIT differential analyzer, working in 1942 with 18 integrators in three sections"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockefeller_Differential_Analyzer",
+			"facts": {
+				"year": 1942,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rockefeller Differential Analyzer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "differential-analyser",
+			"label": "Differential analyser",
+			"wikidata": "Q953377",
+			"aliases": [
+				"Differential analyzer",
+				"Bush differential analyzer",
+				"MIT differential analyzer"
+			],
+			"explain": {
+				"hard": "Mechanical analogue computer that integrated with wheel-and-disc mechanisms; the practical MIT version used six integrators"
+			},
+			"link": "https://en.wikipedia.org/wiki/Differential_analyser",
+			"facts": {
+				"year": 1931,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Differential analyser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oslo-analyzer",
+			"label": "Oslo Analyzer",
+			"wikidata": "Q6977030",
+			"aliases": [
+				"Oslo Analyser",
+				"Oslo differential analyzer"
+			],
+			"explain": {
+				"hard": "Norwegian mechanical differential analyzer built from 1938 to 1942, the largest of its kind when it was completed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oslo_Analyzer",
+			"facts": {
+				"year": 1942,
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Oslo Analyzer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mallock-machine",
+			"label": "Mallock machine",
+			"wikidata": "Q6744245",
+			"aliases": [
+				"Mallock"
+			],
+			"explain": {
+				"hard": "Cambridge electrical analog computer that used coupled transformers to solve up to ten linear differential equations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mallock_machine",
+			"facts": {
+				"year": 1933,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Mallock machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "phillips-machine",
+			"label": "Phillips Machine",
+			"wikidata": "Q1161046",
+			"aliases": [
+				"MONIAC",
+				"Phillips Hydraulic Computer",
+				"Financephalograph",
+				"Monetary National Income Analogue Computer"
+			],
+			"explain": {
+				"hard": "Analogue computer in which flowing water modeled the economy of the United Kingdom, built by Bill Phillips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Phillips_Machine",
+			"facts": {
+				"year": 1949,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Phillips Machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "torpedo-data-computer",
+			"label": "Torpedo Data Computer",
+			"wikidata": "Q4051606",
+			"aliases": [
+				"TDC"
+			],
+			"explain": {
+				"hard": "Electromechanical analog computer on American submarines that tracked the target automatically while aiming torpedoes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Torpedo_Data_Computer",
+			"facts": {
+				"year": 1938,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Torpedo Data Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "water-integrator",
+			"label": "Water integrator",
+			"wikidata": "Q136177",
+			"aliases": [
+				"Hydraulic integrator",
+				"Lukyanov water integrator"
+			],
+			"explain": {
+				"hard": "Soviet analog computer in which water levels in pipes stood for numbers, used until the late 1980s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Water_integrator",
+			"facts": {
+				"year": 1936,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Water integrator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tide-predicting-machine",
+			"label": "Tide-predicting machine",
+			"wikidata": "Q387847",
+			"aliases": [
+				"Tide predictor",
+				"Kelvin tide predictor",
+				"Tidal predictor"
+			],
+			"explain": {
+				"hard": "Mechanical analog computer that summed tidal harmonics with a chain over pulleys; the first one dates from 1872–73"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tide-predicting_machine",
+			"facts": {
+				"year": 1873,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Tide-predicting machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "network-analyzer",
+			"label": "AC network analyzer",
+			"wikidata": "Q7000954",
+			"aliases": [
+				"AC network analyser",
+				"Network analyzer",
+				"Network analyser",
+				"AC calculating board"
+			],
+			"explain": {
+				"hard": "Analog computer that modeled alternating-current power systems; MIT and General Electric demonstrated one in June 1929"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_analyzer_(AC_power)",
+			"facts": {
+				"year": 1929,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Network analyzer (AC power)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eucrates",
+			"label": "Eucrates",
+			"wikidata": "Q65052814",
+			"aliases": [],
+			"explain": {
+				"hard": "Gordon Pask's hybrid analog computer for teaching, made in 1956 for Solartron's stand at a Physical Society exhibition"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eucrates",
+			"facts": {
+				"year": 1956,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Eucrates"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "akat-1",
+			"label": "AKAT-1",
+			"wikidata": "Q9137119",
+			"aliases": [],
+			"explain": {
+				"hard": "Polish transistorised analog computer for differential equations, a prototype that never reached production"
+			},
+			"link": "https://en.wikipedia.org/wiki/AKAT-1",
+			"facts": {
+				"year": 1959,
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "AKAT-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "model-v",
+			"label": "Model V",
+			"wikidata": "Q60741799",
+			"aliases": [
+				"Bell Model V",
+				"Bell Labs Model V",
+				"Bell Laboratories Model V",
+				"Model 5"
+			],
+			"explain": {
+				"hard": "Bell Telephone Laboratories relay computer designed by George Stibitz that became operational in 1946"
+			},
+			"link": "https://en.wikipedia.org/wiki/Model_V",
+			"facts": {
+				"year": 1946,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Model V"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "complex-number-calculator",
+			"label": "Complex Number Calculator",
+			"wikidata": "Q9195650",
+			"aliases": [
+				"CNC",
+				"Model I Relay Calculator",
+				"Bell Labs Model I",
+				"Bell Model I",
+				"Bell Labs Complex Number Calculator"
+			],
+			"explain": {
+				"hard": "Stibitz's relay machine for complex numbers, used from Dartmouth over telegraph lines in 1940 as remote computing"
+			},
+			"link": "https://en.wikipedia.org/wiki/George_Stibitz#Computer",
+			"facts": {
+				"year": 1939,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z1",
+			"label": "Z1",
+			"wikidata": "Q230810",
+			"aliases": [
+				"Zuse Z1",
+				"V1",
+				"Versuchsmodell 1"
+			],
+			"explain": {
+				"hard": "Konrad Zuse built it in his parents' home as a mechanical binary machine reading punched film, its clock driven by an electric motor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z1_(computer)",
+			"facts": {
+				"year": 1938,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z1 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z2",
+			"label": "Z2",
+			"wikidata": "Q230811",
+			"aliases": [
+				"Zuse Z2",
+				"V2"
+			],
+			"explain": {
+				"hard": "Kept the Z1's mechanical memory but swapped the arithmetic for 600 relay circuits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z2_(computer)",
+			"facts": {
+				"year": 1940,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z2 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z3",
+			"label": "Z3",
+			"wikidata": "Q222419",
+			"aliases": [
+				"Zuse Z3",
+				"Konrad Zuse's Z3",
+				"Z3 Zuse",
+				"V3",
+				"Versuchsmodell 3"
+			],
+			"explain": {
+				"hard": "Electromechanical machine of 2,600 relays and 22-bit words that read its program from punched film"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z3_(computer)",
+			"facts": {
+				"year": 1941,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z3 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z4",
+			"label": "Z4",
+			"wikidata": "Q230825",
+			"aliases": [
+				"Zuse Z4"
+			],
+			"explain": {
+				"hard": "Zuse's relay machine, finished in Göttingen in 1945 and used at ETH Zurich from 1950; the oldest surviving programmable computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z4_(computer)",
+			"facts": {
+				"year": 1945,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z4 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z5",
+			"label": "Z5",
+			"wikidata": "Q8062912",
+			"aliases": [
+				"Zuse Z5"
+			],
+			"explain": {
+				"hard": "Relay machine ordered by Leitz of Wetzlar to help design lens systems and delivered in July 1953"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z5_(computer)",
+			"facts": {
+				"year": 1953,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z5 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z11",
+			"label": "Z11",
+			"wikidata": "Q8062892",
+			"aliases": [
+				"Zuse Z11"
+			],
+			"explain": {
+				"hard": "Relay computer that was the first machine Zuse KG made in series; 48 were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z11_(computer)",
+			"facts": {
+				"year": 1955,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z11 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z22",
+			"label": "Z22",
+			"wikidata": "Q230807",
+			"aliases": [
+				"Zuse Z22"
+			],
+			"explain": {
+				"hard": "Valve computer, Zuse's seventh model and the first of his with vacuum tubes instead of relays; 55 were made"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z22_(computer)",
+			"facts": {
+				"year": 1955,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Z22 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailufterl",
+			"label": "Mailüfterl",
+			"wikidata": "Q1885484",
+			"aliases": [
+				"Mailuefterl",
+				"Maiufterl",
+				"Binär dezimaler Volltransistor-Rechenautomat"
+			],
+			"explain": {
+				"hard": "Vienna University of Technology's all-transistor machine, built 1956 to 1958 by Heinz Zemanek; its first program computed a large prime"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mail%C3%BCfterl",
+			"facts": {
+				"year": 1958,
+				"country": "AT"
+			},
+			"lookup": {
+				"wiki": "Mailüfterl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "electrologica-x1",
+			"label": "Electrologica X1",
+			"wikidata": "Q1325989",
+			"aliases": [
+				"X1",
+				"EL X1"
+			],
+			"explain": {
+				"hard": "Transistor computer designed at the Mathematical Centre in Amsterdam and made by Electrologica; about 30 were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Electrologica_X1",
+			"facts": {
+				"year": 1958,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Electrologica X1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zebra",
+			"label": "ZEBRA",
+			"wikidata": "Q2489568",
+			"aliases": [
+				"STC ZEBRA",
+				"Stantec ZEBRA"
+			],
+			"explain": {
+				"hard": "Designed in the Netherlands by Willem van der Poel and made in 55 units by Britain's Standard Telephones and Cables"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZEBRA_(computer)",
+			"facts": {
+				"year": 1958,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "ZEBRA (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bark",
+			"label": "BARK",
+			"wikidata": "Q4384247",
+			"aliases": [],
+			"explain": {
+				"hard": "Swedish relay computer with 32-bit binary words; Howard Aiken said it was the first he had seen outside Harvard that really worked"
+			},
+			"link": "https://en.wikipedia.org/wiki/BARK_(computer)",
+			"facts": {
+				"year": 1950,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "BARK (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sara",
+			"label": "SARA",
+			"wikidata": "Q2947440",
+			"aliases": [
+				"Saab räkneautomat"
+			],
+			"explain": {
+				"hard": "SAAB built it from BESK's drawings when BESK's capacity ran short, and it led to Datasaab"
+			},
+			"link": "https://en.wikipedia.org/wiki/SARA_(computer)",
+			"facts": {
+				"year": 1956,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "SARA (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smil",
+			"label": "SMIL",
+			"wikidata": "Q7391167",
+			"aliases": [],
+			"explain": {
+				"hard": "Lund University's first computer, on the IAS plan, in operation from 1956 to 1970 and among the earliest in Sweden"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMIL_(computer)",
+			"facts": {
+				"year": 1956,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "SMIL (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "facit-edb",
+			"label": "FACIT EDB",
+			"wikidata": "Q23397528",
+			"aliases": [
+				"EDB",
+				"Facit EDB-1"
+			],
+			"explain": {
+				"hard": "Åtvidabergs Industrier made it from BESK's plans with 18 staff from BESK's board, the first fully Swedish computer built in series"
+			},
+			"link": "https://en.wikipedia.org/wiki/FACIT_EDB",
+			"facts": {
+				"year": 1957,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "FACIT EDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xyz",
+			"label": "XYZ",
+			"wikidata": "Q11838237",
+			"aliases": [
+				"XYZ computer"
+			],
+			"explain": {
+				"hard": "Warsaw laboratory model with mercury delay-line memory, the basis of the ZAM-2 series; a tic-tac-toe program that never lost ran on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/XYZ_(computer)",
+			"facts": {
+				"year": 1958,
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "XYZ (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sapo",
+			"label": "SAPO",
+			"wikidata": "Q7388701",
+			"aliases": [],
+			"explain": {
+				"hard": "The first Czechoslovak computer, run from 1957 to 1960, with three arithmetic units that voted on every result"
+			},
+			"link": "https://en.wikipedia.org/wiki/SAPO_(computer)",
+			"facts": {
+				"year": 1957,
+				"country": "CZ"
+			},
+			"lookup": {
+				"wiki": "SAPO (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cifa-1",
+			"label": "CIFA-1",
+			"wikidata": "Q12723201",
+			"aliases": [
+				"CIFA",
+				"Calculatorul Institutului de Fizică Atomică"
+			],
+			"explain": {
+				"hard": "Romanian computer designed under Victor Toma, first made with vacuum tubes and later copied in transistor versions"
+			},
+			"link": "https://en.wikipedia.org/wiki/CIFA_(computer)",
+			"facts": {
+				"year": 1957,
+				"country": "RO"
+			},
+			"lookup": {
+				"wiki": "CIFA (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "djs-1",
+			"label": "DJS-1",
+			"wikidata": "Q28415446",
+			"aliases": [
+				"Model 103",
+				"Type 103"
+			],
+			"explain": {
+				"hard": "China's first manufactured general-purpose electronic computer, vacuum-tube based; about 49 were built from 1958 to 1966"
+			},
+			"link": "https://en.wikipedia.org/wiki/DJS-1",
+			"facts": {
+				"year": 1958,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "DJS-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m-1",
+			"label": "M-1",
+			"wikidata": "Q4826509",
+			"aliases": [
+				"ATSVM",
+				"Automatic Digital Computer M-1",
+				"ADC M-1"
+			],
+			"explain": {
+				"hard": "Soviet machine finished in late 1951 at the Energetics Institute, with oscilloscope-tube memory holding 256 words"
+			},
+			"link": "https://en.wikipedia.org/wiki/Automatic_Digital_Computer_M-1",
+			"facts": {
+				"year": 1951,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Automatic Digital Computer M-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "setun",
+			"label": "Setun",
+			"wikidata": "Q2877829",
+			"aliases": [],
+			"explain": {
+				"hard": "Moscow State University's ternary computer, using balanced ternary and three-valued logic instead of binary; about 50 were made"
+			},
+			"link": "https://en.wikipedia.org/wiki/Setun",
+			"facts": {
+				"year": 1959,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Setun"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "olivetti-elea",
+			"label": "Olivetti Elea",
+			"wikidata": "Q3881825",
+			"aliases": [
+				"Elea",
+				"ELEA 9003",
+				"ELEA 9001",
+				"Olivetti ELEA 9003"
+			],
+			"explain": {
+				"hard": "Olivetti's all-transistor mainframe line, led by Mario Tchou with design by Ettore Sottsass; about forty reached customers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Olivetti_Elea",
+			"facts": {
+				"year": 1957,
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Olivetti Elea"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fujic",
+			"label": "FUJIC",
+			"wikidata": "Q5427274",
+			"aliases": [],
+			"explain": {
+				"hard": "Japan's first working electronic digital computer, built almost entirely by Bunji Okazaki to calculate lens designs"
+			},
+			"link": "https://en.wikipedia.org/wiki/FUJIC",
+			"facts": {
+				"year": 1956,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "FUJIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "facom-100",
+			"label": "FACOM 100",
+			"wikidata": "Q85760200",
+			"aliases": [],
+			"explain": {
+				"hard": "Fujitsu's relay machine of 1954; lessons from building it fed into the FACOM 128 that followed"
+			},
+			"link": "https://en.wikipedia.org/wiki/FACOM_100",
+			"facts": {
+				"year": 1954,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "FACOM 100"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "facom-128",
+			"label": "FACOM 128",
+			"wikidata": "Q85760202",
+			"aliases": [
+				"FACOM 128A",
+				"FACOM 128B"
+			],
+			"explain": {
+				"hard": "Fujitsu relay computer in two models; a FACOM 128B from 1959 still worked in a Numazu facility in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/FACOM_128",
+			"facts": {
+				"year": 1956,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "FACOM 128"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "musasino-1",
+			"label": "MUSASINO-1",
+			"wikidata": "Q6719084",
+			"aliases": [
+				"Musashino-1"
+			],
+			"explain": {
+				"hard": "Mixed 519 tubes with 5,400 parametrons, and ran most ILLIAC I programs because its instructions included all of that machine's"
+			},
+			"link": "https://en.wikipedia.org/wiki/MUSASINO-1",
+			"facts": {
+				"year": 1957,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "MUSASINO-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-1",
+			"label": "PC-1",
+			"wikidata": "Q19946059",
+			"aliases": [
+				"Parametron Computer 1",
+				"Parametron Computer"
+			],
+			"explain": {
+				"hard": "Tokyo University machine finished in March 1958, built from parametrons with core memory driven at two frequencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC-1_(computer)",
+			"facts": {
+				"year": 1958,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PC-1 (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silliac",
+			"label": "SILLIAC",
+			"wikidata": "Q2039732",
+			"aliases": [
+				"Sydney ILLIAC"
+			],
+			"explain": {
+				"hard": "University of Sydney's copy of the ILLIAC design; its first scientific computation ran in June 1956 and it served until 1968"
+			},
+			"link": "https://en.wikipedia.org/wiki/SILLIAC",
+			"facts": {
+				"year": 1956,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "SILLIAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weizac",
+			"label": "WEIZAC",
+			"wikidata": "Q2890035",
+			"aliases": [
+				"Weizmann Automatic Computer"
+			],
+			"explain": {
+				"hard": "Weizmann Institute's machine on the IAS plan; its first calculation came in October 1955 and it ran until 1963"
+			},
+			"link": "https://en.wikipedia.org/wiki/WEIZAC",
+			"facts": {
+				"year": 1955,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "WEIZAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "emidec-1100",
+			"label": "EMIDEC 1100",
+			"wikidata": "Q5323502",
+			"aliases": [
+				"EMIDEC",
+				"EMIDEC 1100 computer"
+			],
+			"explain": {
+				"hard": "EMI machine built under Godfrey Hounsfield with transistors and core memory, claimed as the UK's first large commercial transistor computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/EMIDEC_1100",
+			"facts": {
+				"year": 1959,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "EMIDEC 1100"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metrovick-950",
+			"label": "Metrovick 950",
+			"wikidata": "Q6825393",
+			"aliases": [
+				"Metropolitan-Vickers 950",
+				"Metrovick 950 computer"
+			],
+			"explain": {
+				"hard": "Metropolitan-Vickers built six or seven of these transistor computers, mainly for use inside the company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Metrovick_950",
+			"facts": {
+				"year": 1956,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Metrovick 950"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elliott-803",
+			"label": "Elliott 803",
+			"wikidata": "Q5365608",
+			"aliases": [
+				"Elliott 803A",
+				"Elliott 803B"
+			],
+			"explain": {
+				"hard": "Small transistor computer from Elliott Brothers; about 211 were built, the first 803A in 1959"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elliott_803",
+			"facts": {
+				"year": 1959,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Elliott 803"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ferranti-mercury",
+			"label": "Ferranti Mercury",
+			"wikidata": "Q5445241",
+			"aliases": [
+				"Mercury",
+				"Ferranti Mercury computer"
+			],
+			"explain": {
+				"hard": "Ferranti's successor to the Mark 1, with core memory and hardware floating point; nineteen were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferranti_Mercury",
+			"facts": {
+				"year": 1957,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Ferranti Mercury"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ferranti-pegasus",
+			"label": "Ferranti Pegasus",
+			"wikidata": "Q5445243",
+			"aliases": [
+				"Pegasus",
+				"Ferranti Package Computer"
+			],
+			"explain": {
+				"hard": "Ferranti's valve computer built for usability, with plug-in packages and 38 sales, making it their most popular"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferranti_Pegasus",
+			"facts": {
+				"year": 1956,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Ferranti Pegasus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ferranti-perseus",
+			"label": "Ferranti Perseus",
+			"wikidata": "Q55643026",
+			"aliases": [
+				"Perseus"
+			],
+			"explain": {
+				"hard": "Valve computer developed from the Pegasus for large data-processing jobs; both machines sold went to insurers overseas"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferranti_Perseus",
+			"facts": {
+				"year": 1959,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Ferranti Perseus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "english-electric-deuce",
+			"label": "English Electric DEUCE",
+			"wikidata": "Q4036880",
+			"aliases": [
+				"DEUCE",
+				"Digital Electronic Universal Computing Engine"
+			],
+			"explain": {
+				"hard": "Sold from 1955 by English Electric as the commercial build of the Pilot ACE; 33 units shipped"
+			},
+			"link": "https://en.wikipedia.org/wiki/English_Electric_DEUCE",
+			"facts": {
+				"year": 1955,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "English Electric DEUCE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mosaic-computer",
+			"label": "MOSAIC",
+			"wikidata": "Q138003592",
+			"aliases": [
+				"Ministry of Supply Automatic Integrator and Computer"
+			],
+			"explain": {
+				"hard": "Designed at the Post Office Research Station on the ACE plan for a radar establishment, with 6,480 tubes and mercury delay lines"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOSAIC_(computer)",
+			"facts": {
+				"year": 1955,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "MOSAIC (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "solidac",
+			"label": "SOLIDAC",
+			"wikidata": "Q28126869",
+			"aliases": [
+				"Solid-state Automatic Computer"
+			],
+			"explain": {
+				"hard": "Glasgow University's transistor computer from Barr & Stroud, on which some early computer music was made"
+			},
+			"link": "https://en.wikipedia.org/wiki/SOLIDAC",
+			"facts": {
+				"year": 1959,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "SOLIDAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marconi-tac",
+			"label": "Marconi Transistorised Automatic Computer",
+			"wikidata": "Q25210990",
+			"aliases": [
+				"MTAC",
+				"Marconi Transistorized Automatic Computer",
+				"Marconi S3301"
+			],
+			"explain": {
+				"hard": "Marconi's all-germanium-transistor computer with a 500 kHz clock and 20-bit words; the National Museum of Computing keeps one working"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marconi_Transistorised_Automatic_Computer",
+			"facts": {
+				"year": 1959,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Marconi Transistorised Automatic Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "automatic-relay-calculator",
+			"label": "Automatic Relay Calculator",
+			"wikidata": "Q137710720",
+			"aliases": [
+				"ARC",
+				"Birkbeck ARC",
+				"Booth ARC",
+				"Automatic Relay Computer"
+			],
+			"explain": {
+				"hard": "Birkbeck College relay machine that was the platform for Kathleen Booth's first assembly language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Automatic_Relay_Calculator",
+			"facts": {
+				"year": 1948,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Automatic Relay Calculator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "antikythera-mechanism",
+			"label": "Antikythera mechanism",
+			"wikidata": "Q182324",
+			"aliases": [
+				"Antikythera"
+			],
+			"explain": {
+				"hard": "Ancient Greek geared device from the 2nd century BC that predicted eclipses and astronomical positions; found in 1901"
+			},
+			"link": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+			"facts": {
+				"country": "GR"
+			},
+			"lookup": {
+				"wiki": "Antikythera mechanism"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "honeywell-800",
+			"label": "Honeywell 800",
+			"wikidata": "Q5893980",
+			"aliases": [
+				"H-800",
+				"Honeywell H-800"
+			],
+			"explain": {
+				"hard": "Announced by Honeywell in 1958 as a 48-bit descendant of the DATAmatic 1000; the first was installed in 1960 and 89 were delivered"
+			},
+			"link": "https://en.wikipedia.org/wiki/Honeywell_800",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Honeywell 800"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bull-gamma-60",
+			"label": "Bull Gamma 60",
+			"wikidata": "Q3095015",
+			"aliases": [
+				"Gamma 60"
+			],
+			"explain": {
+				"hard": "Announced in 1957 as a transistorized machine built for parallel work, with up to 25 processing units; its first unit shipped in 1960"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bull_Gamma_60",
+			"facts": {
+				"year": 1957,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Bull Gamma 60"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tifrac",
+			"label": "TIFRAC",
+			"wikidata": "Q16948405",
+			"aliases": [
+				"Tata Institute of Fundamental Research Automatic Calculator",
+				"TIFR Pilot Machine"
+			],
+			"explain": {
+				"hard": "The first Indian-developed computer, on the IAS design: a pilot machine ran in 1956 and Nehru named the full machine in 1960"
+			},
+			"link": "https://en.wikipedia.org/wiki/TIFRAC",
+			"facts": {
+				"year": 1956,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "TIFRAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "manchester-transistor-computer",
+			"label": "Manchester Transistor Computer",
+			"wikidata": null,
+			"aliases": [
+				"Manchester TC",
+				"Manchester University Transistor Computer"
+			],
+			"explain": {
+				"hard": "Its prototype ran from November 1953 on 92 transistors, but valves still made its clock pulses, so it was not fully transistorised"
+			},
+			"link": "https://en.wikipedia.org/wiki/Manchester_computers#Transistor_Computer",
+			"facts": {
+				"year": 1953,
+				"country": "GB"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "etl-mark-iii",
+			"label": "ETL Mark III",
+			"wikidata": "Q11197829",
+			"aliases": [
+				"ETL Mark 3",
+				"Electrotechnical Laboratory Mark III"
+			],
+			"explain": {
+				"hard": "Operational in July 1956 at Japan's Electrotechnical Laboratory, it was the first transistorized computer in Asia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transistor_computer#Other_early_machines",
+			"facts": {
+				"year": 1956,
+				"country": "JP"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ural",
+			"label": "Ural",
+			"wikidata": "Q640511",
+			"aliases": [
+				"Ural-1"
+			],
+			"explain": {
+				"hard": "Soviet vacuum-tube series made from 1956 whose name gave Estonian its first word for a computer, raal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ural_(computer)",
+			"facts": {
+				"year": 1956,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Ural (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dumaresq",
+			"label": "Dumaresq",
+			"wikidata": "Q5313625",
+			"aliases": [],
+			"explain": {
+				"hard": "Royal Navy analog computer of sliding bars and dials that models the motion of two ships so a gun's sights can be kept set"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dumaresq",
+			"facts": {
+				"year": 1902,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Dumaresq"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rangekeeper",
+			"label": "Rangekeeper",
+			"wikidata": "Q1707586",
+			"aliases": [
+				"Rangekeepers"
+			],
+			"explain": {
+				"hard": "Analog fire-control computers of warships that tracked a moving target and predicted where to aim; the US Navy first deployed one in 1916"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rangekeeper",
+			"facts": {
+				"year": 1916,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rangekeeper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-608",
+			"label": "IBM 608",
+			"wikidata": "Q9006325",
+			"aliases": [
+				"608",
+				"IBM 608 Transistor Calculator"
+			],
+			"explain": {
+				"hard": "Plugboard-programmable calculator and IBM's first product with transistor circuits and no vacuum tubes, released December 1957"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_608",
+			"facts": {
+				"year": 1957,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 608"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "remington-rand-409",
+			"label": "Remington Rand 409",
+			"wikidata": "Q742401",
+			"aliases": [
+				"Remington Rand Model 409",
+				"Univac 60",
+				"RR 409",
+				"UNIVAC 120"
+			],
+			"explain": {
+				"hard": "Plugboard-programmed punched-card calculator sold in a series, after a prototype designed in 1949"
+			},
+			"link": "https://en.wikipedia.org/wiki/Remington_Rand_409",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Remington Rand 409"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-7070",
+			"label": "IBM 7070",
+			"wikidata": "Q1653089",
+			"aliases": [
+				"7070"
+			],
+			"explain": {
+				"hard": "Transistorized decimal data-processing system for business, built on IBM's modular circuit cards instead of tubes"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_7070",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM 7070"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leo-ii",
+			"label": "LEO II",
+			"wikidata": null,
+			"aliases": [
+				"LEO 2"
+			],
+			"explain": {
+				"hard": "Lyons' commercial version of the LEO I prototype; the firm gave one of these machines over to bureau services for other companies"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers",
+			"facts": {
+				"year": 1957,
+				"country": "GB"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elliott-405",
+			"label": "Elliott 405",
+			"wikidata": null,
+			"aliases": [
+				"National-Elliott 405"
+			],
+			"explain": {
+				"hard": "Elliott's first commercial business machine, sold as the National-Elliott 405"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers",
+			"facts": {
+				"year": 1956,
+				"country": "GB"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "siemens-2002",
+			"label": "Siemens 2002",
+			"wikidata": null,
+			"aliases": [
+				"Siemens System 2002"
+			],
+			"explain": {
+				"hard": "Siemens' transistor machine: a prototype ran from 1956, and the first production machine went into operation in 1958"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_transistorized_computers#1958",
+			"facts": {
+				"year": 1956,
+				"country": "DE"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neac-2201",
+			"label": "NEAC-2201",
+			"wikidata": null,
+			"aliases": [
+				"NEC NEAC-2201"
+			],
+			"explain": {
+				"hard": "NEC's first fully transistorized computer, built in September 1958"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_transistorized_computers#1959",
+			"facts": {
+				"year": 1958,
+				"country": "JP"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gottingen-g1",
+			"label": "Göttingen G1",
+			"wikidata": null,
+			"aliases": [
+				"G1",
+				"Billing G1"
+			],
+			"explain": {
+				"hard": "Heinz Billing's machine at the Max Planck Institute for Physics in Göttingen, built with about 100 mechanical relays"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers",
+			"facts": {
+				"year": 1952,
+				"country": "DE"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gottingen-g2",
+			"label": "Göttingen G2",
+			"wikidata": null,
+			"aliases": [
+				"G2",
+				"Billing G2"
+			],
+			"explain": {
+				"hard": "Built by Heinz Billing at the Max Planck Institute for Physics in Göttingen, three years after his relay-based G1"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_vacuum-tube_computers",
+			"facts": {
+				"year": 1955,
+				"country": "DE"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

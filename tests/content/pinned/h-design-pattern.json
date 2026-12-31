@@ -1,0 +1,20 @@
+[
+	["singleton", "accept singleton"],
+	["Singleton pattern", "accept singleton"],
+	["SINGLETON", "accept singleton"],
+	["observer design pattern", "accept observer"],
+	["factory", "accept factory-method"],
+	["factory pattern", "accept factory-method"],
+	["abstract-factory", "accept abstract-factory"],
+	["chain of responsibility", "accept chain-of-responsibility"],
+	["policy", "accept strategy"],
+	["façade", "accept facade"],
+	["template", "ask template-method"],
+	["adaptor", "ask adapter"],
+	["command", "accept command-pattern"],
+	["gang of four singleton", "accept singleton"],
+	["mvc", "wrong"],
+	["dependency injection", "wrong"],
+	["wrapper", "no"],
+	["idk", "no"]
+]

@@ -1,0 +1,458 @@
+{
+	"prompt": "h-unix-shell",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "bash",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.255351,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "zsh",
+			"signals": {
+				"panel": 0.962963,
+				"views": 0.925926,
+				"langs": 0.888889,
+				"so": 0.925926,
+				"crowd": 0.962963
+			},
+			"composite": 0.945014,
+			"rank": 1,
+			"share": 0.138331,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "powershell",
+			"signals": {
+				"panel": 0.925926,
+				"views": 0.962963,
+				"langs": 0.962963,
+				"so": 0.962963,
+				"crowd": 0.703704
+			},
+			"composite": 0.914103,
+			"rank": 2,
+			"share": 0.092377,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "korn-shell",
+			"signals": {
+				"panel": 0.814815,
+				"views": 0.851852,
+				"langs": 0.814815,
+				"so": 0.888889,
+				"crowd": 0.833333
+			},
+			"composite": 0.852991,
+			"rank": 3,
+			"share": 0.068327,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "bourne-shell",
+			"signals": {
+				"panel": 0.851852,
+				"views": 0.888889,
+				"langs": 0.925926,
+				"so": 0.407407,
+				"crowd": 0.888889
+			},
+			"composite": 0.833191,
+			"rank": 4,
+			"share": 0.053705,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "fish-shell",
+			"signals": {
+				"panel": 0.888889,
+				"views": 0.740741,
+				"langs": 0.740741,
+				"so": 0.407407,
+				"crowd": 0.925926
+			},
+			"composite": 0.809259,
+			"rank": 5,
+			"share": 0.043949,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tcsh",
+			"signals": {
+				"panel": 0.703704,
+				"views": 0.703704,
+				"langs": 0.777778,
+				"so": 0.851852,
+				"crowd": 0.777778
+			},
+			"composite": 0.790028,
+			"rank": 6,
+			"share": 0.037015,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-shell",
+			"signals": {
+				"panel": 0.777778,
+				"views": 0.814815,
+				"langs": 0.851852,
+				"so": 0.407407,
+				"crowd": 0.740741
+			},
+			"composite": 0.757123,
+			"rank": 7,
+			"share": 0.031853,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "dash",
+			"signals": {
+				"panel": 0.740741,
+				"views": 0.592593,
+				"langs": 0.666667,
+				"so": 0.407407,
+				"crowd": 0.833333
+			},
+			"composite": 0.716667,
+			"rank": 8,
+			"share": 0.027873,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "almquist-shell",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.777778,
+				"langs": 0.666667,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.591311,
+			"rank": 9,
+			"share": 0.024718,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "rc-shell",
+			"signals": {
+				"panel": 0.537037,
+				"views": 0.62963,
+				"langs": 0.592593,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.556339,
+			"rank": 10,
+			"share": 0.022162,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "thompson-shell",
+			"signals": {
+				"panel": 0.537037,
+				"views": 0.666667,
+				"langs": 0.666667,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.526567,
+			"rank": 11,
+			"share": 0.020052,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nushell",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.666667
+			},
+			"composite": 0.513604,
+			"rank": 12,
+			"share": 0.018283,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "xonsh",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.459544,
+			"rank": 13,
+			"share": 0.016781,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "scsh",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.481481,
+				"langs": 0.351852,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.441667,
+			"rank": 14,
+			"share": 0.01549,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wish",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.444444,
+				"langs": 0.555556,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.428917,
+			"rank": 15,
+			"share": 0.01437,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eshell",
+			"signals": {
+				"panel": 0.611111,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.405698,
+			"rank": 16,
+			"share": 0.013391,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "restricted-shell",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.518519,
+				"langs": 0.351852,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.396368,
+			"rank": 17,
+			"share": 0.012527,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "es-shell",
+			"signals": {
+				"panel": 0.148148,
+				"views": 0.296296,
+				"langs": 0.351852,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.384829,
+			"rank": 18,
+			"share": 0.01176,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mksh",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.38084,
+			"rank": 19,
+			"share": 0.011075,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "oil-shell",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.38084,
+			"rank": 20,
+			"share": 0.01046,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pdksh",
+			"signals": {
+				"panel": 0.37037,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.5
+			},
+			"composite": 0.38084,
+			"rank": 21,
+			"share": 0.009904,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hamilton-c-shell",
+			"signals": {
+				"panel": 0.037037,
+				"views": 0.555556,
+				"langs": 0.462963,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.362607,
+			"rank": 22,
+			"share": 0.009401,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "stand-alone-shell",
+			"signals": {
+				"panel": 0.111111,
+				"views": 0.37037,
+				"langs": 0.518519,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.357977,
+			"rank": 23,
+			"share": 0.008942,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "pwb-shell",
+			"signals": {
+				"panel": 0.037037,
+				"views": 0.407407,
+				"langs": 0.462963,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.322863,
+			"rank": 24,
+			"share": 0.008523,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "qshell",
+			"signals": {
+				"panel": 0.037037,
+				"views": 0.333333,
+				"langs": 0.351852,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.285256,
+			"rank": 25,
+			"share": 0.008139,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "yash",
+			"signals": {
+				"panel": 0.185185,
+				"views": 0.12963,
+				"langs": 0.259259,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.284259,
+			"rank": 26,
+			"share": 0.007785,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ion-shell",
+			"signals": {
+				"panel": 0.222222,
+				"views": 0.12963,
+				"langs": 0.111111,
+				"so": 0.407407,
+				"crowd": 0.166667
+			},
+			"composite": 0.271296,
+			"rank": 27,
+			"share": 0.007458,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

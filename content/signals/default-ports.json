@@ -1,0 +1,466 @@
+{
+	"set": "default-ports",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"port-7": {
+			"langs": null,
+			"views": 7062,
+			"so": null,
+			"links": null
+		},
+		"port-9": {
+			"langs": null,
+			"views": 5358,
+			"so": null,
+			"links": null
+		},
+		"port-13": {
+			"langs": null,
+			"views": 4386,
+			"so": null,
+			"links": null
+		},
+		"port-17": {
+			"langs": null,
+			"views": 12660,
+			"so": null,
+			"links": null
+		},
+		"port-19": {
+			"langs": null,
+			"views": 4194,
+			"so": null,
+			"links": null
+		},
+		"port-20": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-21": {
+			"langs": null,
+			"views": 173526,
+			"so": null,
+			"links": null
+		},
+		"port-22": {
+			"langs": null,
+			"views": 6594,
+			"so": null,
+			"links": null
+		},
+		"port-23": {
+			"langs": null,
+			"views": 94218,
+			"so": null,
+			"links": null
+		},
+		"port-25": {
+			"langs": null,
+			"views": 140508,
+			"so": null,
+			"links": null
+		},
+		"port-37": {
+			"langs": null,
+			"views": 4554,
+			"so": null,
+			"links": null
+		},
+		"port-43": {
+			"langs": null,
+			"views": 52266,
+			"so": null,
+			"links": null
+		},
+		"port-53": {
+			"langs": null,
+			"views": 411162,
+			"so": null,
+			"links": null
+		},
+		"port-67": {
+			"langs": null,
+			"views": 186516,
+			"so": null,
+			"links": null
+		},
+		"port-68": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-69": {
+			"langs": null,
+			"views": 36132,
+			"so": null,
+			"links": null
+		},
+		"port-70": {
+			"langs": null,
+			"views": 120774,
+			"so": null,
+			"links": null
+		},
+		"port-79": {
+			"langs": null,
+			"views": 19500,
+			"so": null,
+			"links": null
+		},
+		"port-80": {
+			"langs": null,
+			"views": 425658,
+			"so": null,
+			"links": null
+		},
+		"port-88": {
+			"langs": null,
+			"views": 122382,
+			"so": null,
+			"links": null
+		},
+		"port-110": {
+			"langs": null,
+			"views": 42534,
+			"so": null,
+			"links": null
+		},
+		"port-111": {
+			"langs": null,
+			"views": 5070,
+			"so": null,
+			"links": null
+		},
+		"port-119": {
+			"langs": null,
+			"views": 15270,
+			"so": null,
+			"links": null
+		},
+		"port-123": {
+			"langs": null,
+			"views": 686832,
+			"so": null,
+			"links": null
+		},
+		"port-137": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-138": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-139": {
+			"langs": null,
+			"views": 29574,
+			"so": null,
+			"links": null
+		},
+		"port-143": {
+			"langs": null,
+			"views": 66540,
+			"so": null,
+			"links": null
+		},
+		"port-161": {
+			"langs": null,
+			"views": 110892,
+			"so": null,
+			"links": null
+		},
+		"port-162": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-179": {
+			"langs": null,
+			"views": 128916,
+			"so": null,
+			"links": null
+		},
+		"port-194": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-389": {
+			"langs": null,
+			"views": 111420,
+			"so": null,
+			"links": null
+		},
+		"port-443": {
+			"langs": null,
+			"views": 479394,
+			"so": null,
+			"links": null
+		},
+		"port-445": {
+			"langs": null,
+			"views": 115122,
+			"so": null,
+			"links": null
+		},
+		"port-465": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-500": {
+			"langs": null,
+			"views": 26214,
+			"so": null,
+			"links": null
+		},
+		"port-514": {
+			"langs": null,
+			"views": 58956,
+			"so": null,
+			"links": null
+		},
+		"port-515": {
+			"langs": null,
+			"views": 9948,
+			"so": null,
+			"links": null
+		},
+		"port-520": {
+			"langs": null,
+			"views": 27486,
+			"so": null,
+			"links": null
+		},
+		"port-554": {
+			"langs": null,
+			"views": 49074,
+			"so": null,
+			"links": null
+		},
+		"port-587": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-631": {
+			"langs": null,
+			"views": 25530,
+			"so": null,
+			"links": null
+		},
+		"port-636": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-853": {
+			"langs": null,
+			"views": 56472,
+			"so": null,
+			"links": null
+		},
+		"port-873": {
+			"langs": null,
+			"views": 85476,
+			"so": null,
+			"links": null
+		},
+		"port-989": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-990": {
+			"langs": null,
+			"views": 23850,
+			"so": null,
+			"links": null
+		},
+		"port-993": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-995": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-1080": {
+			"langs": null,
+			"views": 93594,
+			"so": null,
+			"links": null
+		},
+		"port-1194": {
+			"langs": null,
+			"views": 121884,
+			"so": null,
+			"links": null
+		},
+		"port-1414": {
+			"langs": null,
+			"views": 16740,
+			"so": null,
+			"links": null
+		},
+		"port-1433": {
+			"langs": null,
+			"views": 89424,
+			"so": null,
+			"links": null
+		},
+		"port-1723": {
+			"langs": null,
+			"views": 18936,
+			"so": null,
+			"links": null
+		},
+		"port-1812": {
+			"langs": null,
+			"views": 53106,
+			"so": null,
+			"links": null
+		},
+		"port-1883": {
+			"langs": null,
+			"views": 134472,
+			"so": null,
+			"links": null
+		},
+		"port-1900": {
+			"langs": null,
+			"views": 28320,
+			"so": null,
+			"links": null
+		},
+		"port-2049": {
+			"langs": null,
+			"views": 81678,
+			"so": null,
+			"links": null
+		},
+		"port-3306": {
+			"langs": null,
+			"views": 207846,
+			"so": null,
+			"links": null
+		},
+		"port-3389": {
+			"langs": null,
+			"views": 69468,
+			"so": null,
+			"links": null
+		},
+		"port-3478": {
+			"langs": null,
+			"views": 68478,
+			"so": null,
+			"links": null
+		},
+		"port-3690": {
+			"langs": null,
+			"views": 51462,
+			"so": null,
+			"links": null
+		},
+		"port-5060": {
+			"langs": null,
+			"views": 100896,
+			"so": null,
+			"links": null
+		},
+		"port-5222": {
+			"langs": null,
+			"views": 66720,
+			"so": null,
+			"links": null
+		},
+		"port-5353": {
+			"langs": null,
+			"views": 89802,
+			"so": null,
+			"links": null
+		},
+		"port-5432": {
+			"langs": null,
+			"views": 300960,
+			"so": null,
+			"links": null
+		},
+		"port-5672": {
+			"langs": null,
+			"views": 37866,
+			"so": null,
+			"links": null
+		},
+		"port-5683": {
+			"langs": null,
+			"views": 24846,
+			"so": null,
+			"links": null
+		},
+		"port-5900": {
+			"langs": null,
+			"views": 50808,
+			"so": null,
+			"links": null
+		},
+		"port-5984": {
+			"langs": null,
+			"views": 12372,
+			"so": null,
+			"links": null
+		},
+		"port-6379": {
+			"langs": null,
+			"views": 141786,
+			"so": null,
+			"links": null
+		},
+		"port-6667": {
+			"langs": null,
+			"views": 184086,
+			"so": null,
+			"links": null
+		},
+		"port-8080": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"port-9418": {
+			"langs": null,
+			"views": 452238,
+			"so": null,
+			"links": null
+		},
+		"port-502": {
+			"langs": null,
+			"views": 138216,
+			"so": null,
+			"links": null
+		}
+	}
+}

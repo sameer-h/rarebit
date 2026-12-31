@@ -1,0 +1,160 @@
+{
+	"id": "h-data-structure",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name a data structure",
+	"scope": "A named data structure or abstract data type with an English Wikipedia article of its own, as its list of data structures names them.",
+	"set": "data-structures",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"data",
+		"structure",
+		"structures",
+		"type",
+		"abstract"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "primitive-types",
+			"forms": [
+				"integer",
+				"int",
+				"boolean",
+				"bool",
+				"float",
+				"double",
+				"char",
+				"character",
+				"byte",
+				"long",
+				"number",
+				"enum",
+				"enumerated type",
+				"primitive type",
+				"data type"
+			],
+			"reason": "A single value such as a number, flag or character; structures are what hold and organise many of those values",
+			"duringPlay": true
+		},
+		{
+			"id": "pointers",
+			"forms": [
+				"pointer",
+				"reference",
+				"handle",
+				"null",
+				"pointers"
+			],
+			"reason": "A value that holds the location of another value; structures are built out of them, but one alone organises nothing",
+			"duringPlay": true
+		},
+		{
+			"id": "algorithms",
+			"forms": [
+				"binary search",
+				"linear search",
+				"quicksort",
+				"merge sort",
+				"bubble sort",
+				"heapsort",
+				"dijkstra",
+				"dfs",
+				"bfs",
+				"depth first search",
+				"breadth first search",
+				"recursion",
+				"dynamic programming",
+				"hashing",
+				"hash function",
+				"sorting"
+			],
+			"reason": "A procedure that works on data, or a technique for doing so, rather than a way of arranging data in memory",
+			"duringPlay": true
+		},
+		{
+			"id": "storage-formats",
+			"forms": [
+				"database",
+				"sql",
+				"json",
+				"xml",
+				"csv",
+				"spreadsheet",
+				"file",
+				"mongodb",
+				"redis"
+			],
+			"reason": "A system or format for storing and exchanging data, not an in-memory way of arranging it",
+			"duringPlay": true
+		},
+		{
+			"id": "classes",
+			"forms": [
+				"object",
+				"class",
+				"variable",
+				"interface",
+				"module",
+				"function",
+				"api"
+			],
+			"reason": "A building block of program code, such as a class, variable or function; none is a particular way of arranging data",
+			"duringPlay": true
+		},
+		{
+			"id": "memory-areas",
+			"forms": [
+				"memory heap",
+				"heap memory",
+				"dynamic memory",
+				"stack memory",
+				"memory stack"
+			],
+			"reason": "A region of memory a running program draws on, not a way of arranging values",
+			"duringPlay": true
+		},
+		{
+			"id": "big-o",
+			"forms": [
+				"big o",
+				"time complexity",
+				"algorithm",
+				"data structure",
+				"big o notation"
+			],
+			"reason": "A word for the topic, or a way of measuring it, not one particular structure",
+			"duringPlay": true
+		},
+		{
+			"id": "blockchain",
+			"forms": [
+				"blockchain",
+				"ledger"
+			],
+			"reason": "A shared, append-only ledger kept by many computers; it is a system built on hashes, not a single structure",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"xor-linked-list",
+		"scapegoat-tree",
+		"binomial-heap"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

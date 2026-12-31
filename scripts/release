@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+[ "$#" -le 1 ] || { echo "release: one argument at most, --build-only" >&2; exit 2; }
+case "${1:-}" in
+"" | --build-only) ;;
+*)
+	echo "release: unknown argument $1 (the only one is --build-only)" >&2
+	exit 2
+	;;
+esac
+REF=$(git rev-parse --verify --quiet "${RAREBIT_REF:-HEAD}^{commit}") || { echo "release: ${RAREBIT_REF:-HEAD} is not a commit" >&2; exit 2; }
+if [ -z "${RAREBIT_REF:-}" ]; then
+	[ -z "$(git status --porcelain -- src themes tools scripts wrangler.jsonc package.json)" ] || { echo "release: commit or put aside changes to the site's code first" >&2; exit 1; }
+fi
+T=$(mktemp -d "${TMPDIR:-/tmp}/rb-release.XXXXXX")
+git archive "$REF" | tar -x -C "$T"
+ln -s "$PWD/node_modules" "$T/node_modules"
+echo "release: building commit $(git rev-parse --short "$REF") in $T"
+cd "$T"
+sh scripts/deploy "$@"

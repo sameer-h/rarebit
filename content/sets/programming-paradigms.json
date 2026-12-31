@@ -1,0 +1,1154 @@
+{
+	"id": "programming-paradigms",
+	"title": "Programming paradigms",
+	"rule": "curated",
+	"scope": "A named way of structuring or approaching programs that English Wikipedia's article on programming paradigms names as a paradigm, or whose own article calls it a programming paradigm; not a language, a methodology, a design pattern or a single feature.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "imperative",
+			"label": "Imperative programming",
+			"wikidata": "Q275596",
+			"aliases": [
+				"Imperative",
+				"Imp"
+			],
+			"explain": {
+				"hard": "Programs are lists of commands that change stored state step by step, much as the imperative mood gives commands in speech"
+			},
+			"link": "https://en.wikipedia.org/wiki/Imperative_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Imperative programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "procedural",
+			"label": "Procedural programming",
+			"wikidata": "Q1418502",
+			"aliases": [
+				"Procedural",
+				"Proc"
+			],
+			"explain": {
+				"hard": "Organises a program as procedures that call each other, giving a hierarchy of calls; it is a kind of imperative programming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Procedural_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Procedural programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "structured",
+			"label": "Structured programming",
+			"wikidata": "Q223335",
+			"aliases": [],
+			"explain": {
+				"hard": "Builds control flow from blocks of sequence, selection and iteration, a style that arose to tame goto-ridden spaghetti code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Structured_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Structured programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "object-oriented",
+			"label": "Object-oriented programming",
+			"wikidata": "Q79872",
+			"aliases": [
+				"OOP",
+				"OO",
+				"Object oriented",
+				"Obj oriented",
+				"Object",
+				"Objects"
+			],
+			"explain": {
+				"hard": "Bundles data with the functions that act on it into objects that interact; which features make a language count is contested"
+			},
+			"link": "https://en.wikipedia.org/wiki/Object-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Object-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "class-based",
+			"label": "Class-based programming",
+			"wikidata": "Q4479242",
+			"aliases": [
+				"Class based",
+				"Class-oriented"
+			],
+			"explain": {
+				"hard": "Every object is created from a class, which holds the state and behaviour its instances share; one way of doing object orientation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Class_(programming)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Class (programming)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "object-based",
+			"label": "Object-based programming",
+			"wikidata": "Q899523",
+			"aliases": [
+				"Object based"
+			],
+			"explain": {
+				"hard": "Has objects that hold state and behaviour but no inheritance or subtyping, which is what keeps it short of object-oriented"
+			},
+			"link": "https://en.wikipedia.org/wiki/Object-based_language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Object-based language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "prototype-based",
+			"label": "Prototype-based programming",
+			"wikidata": "Q180868",
+			"aliases": [
+				"Prototypal",
+				"Classless programming",
+				"Prototype-oriented",
+				"Instance-based programming"
+			],
+			"explain": {
+				"hard": "Without classes, objects get behaviour from other objects they inherit from directly, and a new one can be made by cloning an existing one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prototype-based_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Prototype-based programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dci",
+			"label": "Data, context and interaction",
+			"wikidata": "Q1172196",
+			"aliases": [
+				"DCI"
+			],
+			"explain": {
+				"hard": "Moves what a system does into roles that objects play in each interaction, keeping fast-changing behaviour apart from stable domain data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Data,_context_and_interaction",
+			"facts": {},
+			"lookup": {
+				"wiki": "Data, context and interaction"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "declarative",
+			"label": "Declarative programming",
+			"wikidata": "Q531152",
+			"aliases": [
+				"Declarative"
+			],
+			"explain": {
+				"hard": "You state the properties the result must have and leave the order of execution to the system; SQL queries are declarative in principle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Declarative_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Declarative programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "functional",
+			"label": "Functional programming",
+			"wikidata": "Q193076",
+			"aliases": [
+				"FP",
+				"Functional",
+				"Func"
+			],
+			"explain": {
+				"hard": "Builds programs by applying and composing functions that map values to values, in place of a sequence of statements updating state"
+			},
+			"link": "https://en.wikipedia.org/wiki/Functional_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Functional programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "purely-functional",
+			"label": "Purely functional programming",
+			"wikidata": "Q28453809",
+			"aliases": [
+				"Pure functional",
+				"Pure functional programming"
+			],
+			"explain": {
+				"hard": "Treats all computation as evaluating mathematical functions that depend only on their arguments, so state is passed along as explicit values"
+			},
+			"link": "https://en.wikipedia.org/wiki/Purely_functional_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Purely functional programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "logic",
+			"label": "Logic programming",
+			"wikidata": "Q275603",
+			"aliases": [
+				"Logic"
+			],
+			"explain": {
+				"hard": "A program is a set of facts and rules, and running it means asking a question that the system answers by logical reasoning"
+			},
+			"link": "https://en.wikipedia.org/wiki/Logic_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Logic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reactive",
+			"label": "Reactive programming",
+			"wikidata": "Q4354073",
+			"aliases": [
+				"Reactive"
+			],
+			"explain": {
+				"hard": "Declares values in terms of data streams, so when an input changes everything inferred from it updates automatically"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reactive_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reactive programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "functional-reactive",
+			"label": "Functional reactive programming",
+			"wikidata": "Q5508843",
+			"aliases": [
+				"FRP",
+				"Functional reactive"
+			],
+			"explain": {
+				"hard": "Introduced in the 1997 paper Functional Reactive Animation, where a value that changes continuously over time is called a behavior"
+			},
+			"link": "https://en.wikipedia.org/wiki/Functional_reactive_programming",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Functional reactive programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "concurrent",
+			"label": "Concurrent programming",
+			"wikidata": "Q128392",
+			"aliases": [
+				"Concurrency",
+				"Concurrent"
+			],
+			"explain": {
+				"hard": "Has language features for tasks that run in overlapping time periods, such as threads, message passing and futures"
+			},
+			"link": "https://en.wikipedia.org/wiki/Concurrent_computing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Concurrent computing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "actor",
+			"label": "Actor programming",
+			"wikidata": "Q344524",
+			"aliases": [
+				"Actor model",
+				"Actors"
+			],
+			"explain": {
+				"hard": "Splits work into actors that keep their own state and talk only by messages, each deciding locally how to react to the next one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Actor_model",
+			"facts": {},
+			"lookup": {
+				"wiki": "Actor model"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "constraint",
+			"label": "Constraint programming",
+			"wikidata": "Q528588",
+			"aliases": [
+				"Constraint"
+			],
+			"explain": {
+				"hard": "States restrictions on variables and lets the system find values that satisfy them, which suits combinatorial problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Constraint_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Constraint programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dataflow",
+			"label": "Dataflow programming",
+			"wikidata": "Q1172543",
+			"aliases": [
+				"Data flow"
+			],
+			"explain": {
+				"hard": "Treats operations as black boxes joined by explicit inputs and outputs, each running as soon as all its inputs are valid"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dataflow_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dataflow programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "distributed",
+			"label": "Distributed programming",
+			"wikidata": "Q180634",
+			"aliases": [
+				"Distributed"
+			],
+			"explain": {
+				"hard": "For software spread over several autonomous computers that cooperate by passing messages across a network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Distributed_computing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Distributed computing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "generic",
+			"label": "Generic programming",
+			"wikidata": "Q1051282",
+			"aliases": [
+				"Generic",
+				"Generics"
+			],
+			"explain": {
+				"hard": "Writes an algorithm once against types to be named later, then instantiates it for real types; pioneered in the language ML in 1973"
+			},
+			"link": "https://en.wikipedia.org/wiki/Generic_programming",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "Generic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metaprogramming",
+			"label": "Metaprogramming",
+			"wikidata": "Q661075",
+			"aliases": [],
+			"explain": {
+				"hard": "Programs that read, generate or transform other programs as their data, sometimes doing at compile time what would otherwise run later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Metaprogramming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Metaprogramming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "template-metaprogramming",
+			"label": "Template metaprogramming",
+			"wikidata": "Q773763",
+			"aliases": [
+				"TMP",
+				"Template programming"
+			],
+			"explain": {
+				"hard": "Uses a compiler's templates to generate source code during compilation, producing constants, data structures and whole functions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Template_metaprogramming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Template metaprogramming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reflective",
+			"label": "Reflective programming",
+			"wikidata": "Q1056451",
+			"aliases": [
+				"Reflection",
+				"Reflective"
+			],
+			"explain": {
+				"hard": "Lets a program inspect itself while it runs and change how it is built or behaves; the earliest assembly programs did this by default"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reflective_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reflective programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pipeline",
+			"label": "Pipeline programming",
+			"wikidata": "Q2165493",
+			"aliases": [
+				"Pipelines",
+				"Pipeline"
+			],
+			"explain": {
+				"hard": "Chains processing steps so that each one's output feeds the next, with some buffering between them, as in the pipes of Unix-like systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pipeline_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pipeline (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rule-based",
+			"label": "Rule-based programming",
+			"wikidata": "Q1417149",
+			"aliases": [
+				"Rule based",
+				"Rules-based"
+			],
+			"explain": {
+				"hard": "Stores a domain's knowledge as rules and solves problems by general reasoning over them, as in the production systems of 1970s AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rule-based_system",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rule-based system"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "visual",
+			"label": "Visual programming",
+			"wikidata": "Q683111",
+			"aliases": [
+				"Visual",
+				"Diagrammatic programming",
+				"Block coding"
+			],
+			"explain": {
+				"hard": "Builds programs by arranging graphical blocks and connections, not by typing text; Simulink is one example"
+			},
+			"link": "https://en.wikipedia.org/wiki/Visual_programming_language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Visual programming language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "symbolic",
+			"label": "Symbolic programming",
+			"wikidata": "Q7661185",
+			"aliases": [
+				"Symbolic"
+			],
+			"explain": {
+				"hard": "Lets a program manipulate its own formulas and parts as plain data, which suits AI, expert systems and language processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Symbolic_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Symbolic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "differentiable",
+			"label": "Differentiable programming",
+			"wikidata": "Q63100473",
+			"aliases": [
+				"Differentiable"
+			],
+			"explain": {
+				"hard": "Writes numeric programs so that automatic differentiation can take gradients through all of it, letting gradient descent tune its parameters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Differentiable_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Differentiable programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "literate",
+			"label": "Literate programming",
+			"wikidata": "Q607703",
+			"aliases": [
+				"Literate"
+			],
+			"explain": {
+				"hard": "A program is written as an explanation in natural language with code snippets embedded in it, introduced by Donald Knuth in 1984"
+			},
+			"link": "https://en.wikipedia.org/wiki/Literate_programming",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Literate programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "event-driven",
+			"label": "Event-driven programming",
+			"wikidata": "Q1135914",
+			"aliases": [
+				"Event driven",
+				"Event-based programming",
+				"Events"
+			],
+			"explain": {
+				"hard": "Lets external events such as clicks, key presses or sensor readings decide what code runs next"
+			},
+			"link": "https://en.wikipedia.org/wiki/Event-driven_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Event-driven programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "array",
+			"label": "Array programming",
+			"wikidata": "Q4307787",
+			"aliases": [
+				"Array",
+				"Vectorised programming",
+				"Vectorized programming",
+				"Array-oriented"
+			],
+			"explain": {
+				"hard": "Applies an operation to a whole set of values at once, instead of looping over them one by one, common in scientific work"
+			},
+			"link": "https://en.wikipedia.org/wiki/Array_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Array programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aspect-oriented",
+			"label": "Aspect-oriented programming",
+			"wikidata": "Q30267",
+			"aliases": [
+				"Aspect oriented",
+				"AOP"
+			],
+			"explain": {
+				"hard": "Adds behaviour such as logging to existing code without editing it, by stating with a pointcut where it should apply"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aspect-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Aspect-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "automata-based",
+			"label": "Automata-based programming",
+			"wikidata": "Q4056322",
+			"aliases": [
+				"Automata based",
+				"Automaton programming",
+				"State machine programming"
+			],
+			"explain": {
+				"hard": "A finite-state machine view where the named state is all that passes between steps: no hidden locals or return addresses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Automata-based_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Automata-based programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flow-based",
+			"label": "Flow-based programming",
+			"wikidata": "Q5462045",
+			"aliases": [
+				"Flow based",
+				"FBP"
+			],
+			"explain": {
+				"hard": "Black-box processes joined by fixed data connections; J. Paul Morrison devised it in the early 1970s, first building it for a Canadian bank"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flow-based_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flow-based programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "modular",
+			"label": "Modular programming",
+			"wikidata": "Q6453666",
+			"aliases": [
+				"Modular",
+				"Modularity"
+			],
+			"explain": {
+				"hard": "Keeps each part of a program in a self-contained module with a stated interface, so a codebase can be worked on in separable pieces"
+			},
+			"link": "https://en.wikipedia.org/wiki/Modular_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Modular programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stack-oriented",
+			"label": "Stack-oriented programming",
+			"wikidata": "Q52845127",
+			"aliases": [
+				"Stack oriented",
+				"Stack-based programming",
+				"Concatenative programming"
+			],
+			"explain": {
+				"hard": "Relies on stacks to pass parameters and manipulate data, so commands usually follow their arguments in postfix order"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stack-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stack-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tacit",
+			"label": "Tacit programming",
+			"wikidata": "Q3305965",
+			"aliases": [
+				"Point-free",
+				"Point-free style",
+				"Tacit"
+			],
+			"explain": {
+				"hard": "Defines functions without naming their arguments, only composing other functions and combinators; also called point-free style"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tacit_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tacit programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "probabilistic",
+			"label": "Probabilistic programming",
+			"wikidata": "Q7246865",
+			"aliases": [
+				"Probabilistic"
+			],
+			"explain": {
+				"hard": "Describes a probabilistic model declaratively and leaves the inference over it to be performed automatically"
+			},
+			"link": "https://en.wikipedia.org/wiki/Probabilistic_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Probabilistic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "process-oriented",
+			"label": "Process-oriented programming",
+			"wikidata": "Q7247229",
+			"aliases": [
+				"Process oriented"
+			],
+			"explain": {
+				"hard": "Keeps big, persistent data apart from the parallel processes that work on it, which can share the same data sets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Process-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Process-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "agent-oriented",
+			"label": "Agent-oriented programming",
+			"wikidata": "Q139008",
+			"aliases": [
+				"Agent oriented",
+				"Agent-based programming"
+			],
+			"explain": {
+				"hard": "Centres software on agents that exchange messages and interpret them, as object-oriented code centres on objects"
+			},
+			"link": "https://en.wikipedia.org/wiki/Agent-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Agent-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "subject-oriented",
+			"label": "Subject-oriented programming",
+			"wikidata": "Q4445096",
+			"aliases": [
+				"Subject oriented"
+			],
+			"explain": {
+				"hard": "Treats an object's state and methods as supplied by different subjective views of it, not as belonging to the object itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subject-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Subject-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "language-oriented",
+			"label": "Language-oriented programming",
+			"wikidata": "Q6486619",
+			"aliases": [
+				"Language oriented",
+				"LOP"
+			],
+			"explain": {
+				"hard": "Begins by designing small special-purpose languages for the problem, then writes the solution in them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Language-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Language-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "total-functional",
+			"label": "Total functional programming",
+			"wikidata": "Q17146827",
+			"aliases": [
+				"Total programming"
+			],
+			"explain": {
+				"hard": "Restricts programs to those that provably terminate, by requiring every function to be total; as a result it is not Turing-complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Total_functional_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Total functional programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "data-driven",
+			"label": "Data-driven programming",
+			"wikidata": "Q287472",
+			"aliases": [
+				"Data driven"
+			],
+			"explain": {
+				"hard": "Statements describe the data to match and the processing to do on it, as in sed, AWK and XSLT, rather than a sequence of steps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Data-driven_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Data-driven programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "non-structured",
+			"label": "Non-structured programming",
+			"wikidata": "Q905156",
+			"aliases": [
+				"Unstructured programming",
+				"Non structured"
+			],
+			"explain": {
+				"hard": "The way coding looked before structured programming: selection and iteration built from goto jumps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Non-structured_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Non-structured programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "service-oriented",
+			"label": "Service-oriented programming",
+			"wikidata": "Q7455648",
+			"aliases": [
+				"Service oriented"
+			],
+			"explain": {
+				"hard": "Treats a service as the building block of an application, with services standing in for the steps of a business process"
+			},
+			"link": "https://en.wikipedia.org/wiki/Service-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Service-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "functional-logic",
+			"label": "Functional logic programming",
+			"wikidata": "Q5508829",
+			"aliases": [
+				"Functional-logic"
+			],
+			"explain": {
+				"hard": "Combines functional and logic programming in one language; Curry and Mercury are examples"
+			},
+			"link": "https://en.wikipedia.org/wiki/Functional_logic_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Functional logic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "data-oriented",
+			"label": "Data-oriented design",
+			"wikidata": "Q24882785",
+			"aliases": [
+				"Data-oriented",
+				"Data-oriented programming",
+				"DOD"
+			],
+			"explain": {
+				"hard": "Organises code around data layout so the CPU's cache is used well, common in game development; whether it is a paradigm is argued"
+			},
+			"link": "https://en.wikipedia.org/wiki/Data-oriented_design",
+			"facts": {},
+			"lookup": {
+				"wiki": "Data-oriented design"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parallel",
+			"label": "Parallel programming",
+			"wikidata": "Q232661",
+			"aliases": [
+				"Parallel"
+			],
+			"explain": {
+				"hard": "Splits a large problem into parts worked on at the same time, in forms from bit-level and instruction-level to data and task parallelism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parallel_computing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parallel computing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "choreographic",
+			"label": "Choreographic programming",
+			"wikidata": "Q110555114",
+			"aliases": [
+				"Choreographic"
+			],
+			"explain": {
+				"hard": "Writes a distributed system as one composition of the interactions between all its participants, rather than a program per participant"
+			},
+			"link": "https://en.wikipedia.org/wiki/Choreographic_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Choreographic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "multitier",
+			"label": "Multitier programming",
+			"wikidata": "Q110208418",
+			"aliases": [],
+			"explain": {
+				"hard": "Also called tierless programming: client, server and database logic can be written together in one compilation unit and one language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multitier_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multitier programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macroprogramming",
+			"label": "Macroprogramming",
+			"wikidata": "Q116967008",
+			"aliases": [],
+			"explain": {
+				"hard": "Expresses the global behaviour of a whole system of devices in one program, from which each device's local program is compiled"
+			},
+			"link": "https://en.wikipedia.org/wiki/Macroprogramming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Macroprogramming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "set-theoretic",
+			"label": "Set theoretic programming",
+			"wikidata": "Q7456315",
+			"aliases": [],
+			"explain": {
+				"hard": "Rests on mathematical set theory, as in the language SETL, aiming to raise programmer speed and clarity"
+			},
+			"link": "https://en.wikipedia.org/wiki/Set_theoretic_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Set theoretic programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "function-level",
+			"label": "Function-level programming",
+			"wikidata": "Q2496566",
+			"aliases": [],
+			"explain": {
+				"hard": "Backus set it against value-level programming: programs built by combining functions, in the line of his 1977 Turing lecture"
+			},
+			"link": "https://en.wikipedia.org/wiki/Function-level_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Function-level programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "feature-oriented",
+			"label": "Feature-oriented programming",
+			"wikidata": "Q1399326",
+			"aliases": [
+				"Feature oriented",
+				"FOP",
+				"Feature-oriented software development"
+			],
+			"explain": {
+				"hard": "Builds the programs of a software product line by composing features, and develops a program step by step as features are added"
+			},
+			"link": "https://en.wikipedia.org/wiki/Feature-oriented_programming",
+			"facts": {},
+			"lookup": {
+				"wiki": "Feature-oriented programming"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

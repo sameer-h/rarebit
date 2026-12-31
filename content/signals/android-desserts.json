@@ -1,0 +1,184 @@
+{
+	"set": "android-desserts",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"cupcake": {
+			"langs": 28,
+			"views": 25560,
+			"so": null,
+			"links": null
+		},
+		"donut": {
+			"langs": 23,
+			"views": 24630,
+			"so": null,
+			"links": null
+		},
+		"eclair": {
+			"langs": 25,
+			"views": 29082,
+			"so": null,
+			"links": null
+		},
+		"froyo": {
+			"langs": 23,
+			"views": 31326,
+			"so": null,
+			"links": null
+		},
+		"gingerbread": {
+			"langs": 27,
+			"views": 43872,
+			"so": null,
+			"links": null
+		},
+		"honeycomb": {
+			"langs": 26,
+			"views": 31554,
+			"so": null,
+			"links": null
+		},
+		"ice-cream-sandwich": {
+			"langs": 31,
+			"views": 59874,
+			"so": null,
+			"links": null
+		},
+		"jelly-bean": {
+			"langs": 31,
+			"views": 60498,
+			"so": null,
+			"links": null
+		},
+		"kitkat": {
+			"langs": 32,
+			"views": 66942,
+			"so": null,
+			"links": null
+		},
+		"lollipop": {
+			"langs": 39,
+			"views": 89166,
+			"so": null,
+			"links": null
+		},
+		"marshmallow": {
+			"langs": 40,
+			"views": 84960,
+			"so": null,
+			"links": null
+		},
+		"nougat": {
+			"langs": 42,
+			"views": 79044,
+			"so": null,
+			"links": null
+		},
+		"oreo": {
+			"langs": 40,
+			"views": 80058,
+			"so": null,
+			"links": null
+		},
+		"pie": {
+			"langs": 33,
+			"views": 64734,
+			"so": null,
+			"links": null
+		},
+		"quince-tart": {
+			"langs": 31,
+			"views": 97614,
+			"so": null,
+			"links": null
+		},
+		"red-velvet-cake": {
+			"langs": 32,
+			"views": 87126,
+			"so": null,
+			"links": null
+		},
+		"snow-cone": {
+			"langs": 38,
+			"views": 93768,
+			"so": null,
+			"links": null
+		},
+		"tiramisu": {
+			"langs": 35,
+			"views": 123876,
+			"so": null,
+			"links": null
+		},
+		"upside-down-cake": {
+			"langs": 33,
+			"views": 131244,
+			"so": null,
+			"links": null
+		},
+		"vanilla-ice-cream": {
+			"langs": 28,
+			"views": 147882,
+			"so": null,
+			"links": null
+		},
+		"baklava": {
+			"langs": 29,
+			"views": 371334,
+			"so": null,
+			"links": null
+		},
+		"cinnamon-bun": {
+			"langs": 23,
+			"views": 394416,
+			"so": null,
+			"links": null
+		},
+		"petit-four": {
+			"langs": 9,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"key-lime-pie": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"lemon-meringue-pie": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"macadamia-nut-cookie": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"new-york-cheesecake": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"oatmeal-cookie": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pistachio-ice-cream": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

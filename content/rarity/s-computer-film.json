@@ -1,0 +1,2008 @@
+{
+	"prompt": "s-computer-film",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "the-matrix",
+			"signals": {
+				"panel": 1,
+				"views": 0.969466,
+				"langs": 0.984733,
+				"crowd": 1
+			},
+			"composite": 0.993495,
+			"rank": 0,
+			"share": 0.270251,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "the-terminator",
+			"signals": {
+				"panel": 0.992366,
+				"views": 0.946565,
+				"langs": 0.992366,
+				"crowd": 0.969466
+			},
+			"composite": 0.981215,
+			"rank": 1,
+			"share": 0.132184,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "2001-a-space-odyssey",
+			"signals": {
+				"panel": 0.984733,
+				"views": 0.977099,
+				"langs": 0.969466,
+				"crowd": 0.877863
+			},
+			"composite": 0.962197,
+			"rank": 2,
+			"share": 0.082528,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "blade-runner",
+			"signals": {
+				"panel": 0.931298,
+				"views": 0.961832,
+				"langs": 0.923664,
+				"crowd": 0.942748
+			},
+			"composite": 0.946266,
+			"rank": 3,
+			"share": 0.058049,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "the-social-network",
+			"signals": {
+				"panel": 0.969466,
+				"views": 0.923664,
+				"langs": 0.90458,
+				"crowd": 0.908397
+			},
+			"composite": 0.943445,
+			"rank": 4,
+			"share": 0.043832,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "wall-e",
+			"signals": {
+				"panel": 0.961832,
+				"views": 0.862595,
+				"langs": 1,
+				"crowd": 0.790076
+			},
+			"composite": 0.931464,
+			"rank": 5,
+			"share": 0.034691,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "mr-robot",
+			"signals": {
+				"panel": 0.954198,
+				"views": 0.801527,
+				"langs": 0.778626,
+				"crowd": 0.992366
+			},
+			"composite": 0.928012,
+			"rank": 6,
+			"share": 0.028393,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "i-robot",
+			"signals": {
+				"panel": 0.908397,
+				"views": 0.992366,
+				"langs": 0.80916,
+				"crowd": 0.790076
+			},
+			"composite": 0.912678,
+			"rank": 7,
+			"share": 0.023829,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ex-machina",
+			"signals": {
+				"panel": 0.900763,
+				"views": 0.854962,
+				"langs": 0.740458,
+				"crowd": 0.977099
+			},
+			"composite": 0.911118,
+			"rank": 8,
+			"share": 0.020393,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "her",
+			"signals": {
+				"panel": 0.89313,
+				"views": 0.847328,
+				"langs": 0.866412,
+				"crowd": 0.942748
+			},
+			"composite": 0.906854,
+			"rank": 9,
+			"share": 0.017727,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "avengers-age-of-ultron",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.824427,
+				"langs": 0.954198,
+				"crowd": 0.877863
+			},
+			"composite": 0.890773,
+			"rank": 10,
+			"share": 0.015607,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "terminator-2-judgment-day",
+			"signals": {
+				"panel": 0.977099,
+				"views": 0.938931,
+				"langs": 0.946565,
+				"crowd": 0.549618
+			},
+			"composite": 0.889512,
+			"rank": 11,
+			"share": 0.013887,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "the-imitation-game",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.89313,
+				"langs": 0.89313,
+				"crowd": 0.908397
+			},
+			"composite": 0.885629,
+			"rank": 12,
+			"share": 0.012469,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "westworld-tv",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.916031,
+				"langs": 0.801527,
+				"crowd": 0.923664
+			},
+			"composite": 0.88533,
+			"rank": 13,
+			"share": 0.011282,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tron",
+			"signals": {
+				"panel": 0.938931,
+				"views": 0.671756,
+				"langs": 0.790076,
+				"crowd": 0.942748
+			},
+			"composite": 0.881995,
+			"rank": 14,
+			"share": 0.010276,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wargames",
+			"signals": {
+				"panel": 0.946565,
+				"views": 0.717557,
+				"langs": 0.618321,
+				"crowd": 0.961832
+			},
+			"composite": 0.879124,
+			"rank": 15,
+			"share": 0.009415,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ai-artificial-intelligence",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.877863,
+				"langs": 0.847328,
+				"crowd": 0.877863
+			},
+			"composite": 0.862994,
+			"rank": 16,
+			"share": 0.00867,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hackers",
+			"signals": {
+				"panel": 0.885496,
+				"views": 0.618321,
+				"langs": 0.618321,
+				"crowd": 0.984733
+			},
+			"composite": 0.860206,
+			"rank": 17,
+			"share": 0.008021,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "iron-man",
+			"signals": {
+				"panel": 0.923664,
+				"views": 0.908397,
+				"langs": 0.938931,
+				"crowd": 0.549618
+			},
+			"composite": 0.859476,
+			"rank": 18,
+			"share": 0.007452,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "silicon-valley-tv",
+			"signals": {
+				"panel": 0.916031,
+				"views": 0.80916,
+				"langs": 0.450382,
+				"crowd": 0.942748
+			},
+			"composite": 0.855974,
+			"rank": 19,
+			"share": 0.006948,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tron-legacy",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.679389,
+				"langs": 0.763359,
+				"crowd": 0.908397
+			},
+			"composite": 0.837305,
+			"rank": 20,
+			"share": 0.0065,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "person-of-interest",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.984733,
+				"langs": 0.69084,
+				"crowd": 0.790076
+			},
+			"composite": 0.820478,
+			"rank": 21,
+			"share": 0.006099,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "interstellar",
+			"signals": {
+				"panel": 0.832061,
+				"views": 1,
+				"langs": 0.977099,
+				"crowd": 0.187023
+			},
+			"composite": 0.807866,
+			"rank": 22,
+			"share": 0.005739,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "ready-player-one",
+			"signals": {
+				"panel": 0.877863,
+				"views": 0.885496,
+				"langs": 0.763359,
+				"crowd": 0.549618
+			},
+			"composite": 0.807434,
+			"rank": 23,
+			"share": 0.005413,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "free-guy",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.740458,
+				"langs": 0.706107,
+				"crowd": 0.790076
+			},
+			"composite": 0.795121,
+			"rank": 24,
+			"share": 0.005118,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "the-matrix-resurrections",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.900763,
+				"langs": 0.790076,
+				"crowd": 0.549618
+			},
+			"composite": 0.77763,
+			"rank": 25,
+			"share": 0.00485,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "m3gan",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.732824,
+				"langs": 0.541985,
+				"crowd": 0.790076
+			},
+			"composite": 0.773979,
+			"rank": 26,
+			"share": 0.004605,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "terminator-3-rise-of-the-machines",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.78626,
+				"langs": 0.885496,
+				"crowd": 0.549618
+			},
+			"composite": 0.767242,
+			"rank": 27,
+			"share": 0.00438,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "the-matrix-reloaded",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.748092,
+				"langs": 0.828244,
+				"crowd": 0.549618
+			},
+			"composite": 0.767242,
+			"rank": 28,
+			"share": 0.004174,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "the-it-crowd",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.687023,
+				"langs": 0.484733,
+				"crowd": 0.790076
+			},
+			"composite": 0.76004,
+			"rank": 29,
+			"share": 0.003984,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "the-matrix-revolutions",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.694656,
+				"langs": 0.828244,
+				"crowd": 0.549618
+			},
+			"composite": 0.729157,
+			"rank": 30,
+			"share": 0.003808,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "knight-rider",
+			"signals": {
+				"panel": 0.832061,
+				"views": 0.59542,
+				"langs": 0.667939,
+				"crowd": 0.549618
+			},
+			"composite": 0.724494,
+			"rank": 31,
+			"share": 0.003645,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "the-mitchells-vs-the-machines",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.549618,
+				"langs": 0.866412,
+				"crowd": 0.549618
+			},
+			"composite": 0.723183,
+			"rank": 32,
+			"share": 0.003493,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "terminator-salvation",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.770992,
+				"langs": 0.847328,
+				"crowd": 0.549618
+			},
+			"composite": 0.721872,
+			"rank": 33,
+			"share": 0.003352,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "everything-everywhere-all-at-once",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.954198,
+				"langs": 0.877863,
+				"crowd": 0.187023
+			},
+			"composite": 0.719316,
+			"rank": 34,
+			"share": 0.003221,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "live-free-or-die-hard",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.541985,
+				"langs": 0.847328,
+				"crowd": 0.549618
+			},
+			"composite": 0.713973,
+			"rank": 35,
+			"share": 0.003098,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "the-incredibles",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.832061,
+				"langs": 0.961832,
+				"crowd": 0.187023
+			},
+			"composite": 0.713243,
+			"rank": 36,
+			"share": 0.002983,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iron-man-2",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.755725,
+				"langs": 0.923664,
+				"crowd": 0.187023
+			},
+			"composite": 0.712479,
+			"rank": 37,
+			"share": 0.002875,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iron-man-3",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.763359,
+				"langs": 0.90458,
+				"crowd": 0.187023
+			},
+			"composite": 0.705592,
+			"rank": 38,
+			"share": 0.002774,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wreck-it-ralph",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.70229,
+				"langs": 0.923664,
+				"crowd": 0.187023
+			},
+			"composite": 0.704348,
+			"rank": 39,
+			"share": 0.002678,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "terminator-genisys",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.778626,
+				"langs": 0.816794,
+				"crowd": 0.549618
+			},
+			"composite": 0.693428,
+			"rank": 40,
+			"share": 0.002588,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "the-creator",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.793893,
+				"langs": 0.618321,
+				"crowd": 0.549618
+			},
+			"composite": 0.681447,
+			"rank": 41,
+			"share": 0.002504,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "terminator-dark-fate",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.839695,
+				"langs": 0.763359,
+				"crowd": 0.187023
+			},
+			"composite": 0.680551,
+			"rank": 42,
+			"share": 0.002423,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "swordfish",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.366412,
+				"langs": 0.572519,
+				"crowd": 0.790076
+			},
+			"composite": 0.680534,
+			"rank": 43,
+			"share": 0.002347,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "short-circuit",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.496183,
+				"langs": 0.362595,
+				"crowd": 0.790076
+			},
+			"composite": 0.674726,
+			"rank": 44,
+			"share": 0.002276,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "the-net-1995",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.236641,
+				"langs": 0.618321,
+				"crowd": 0.790076
+			},
+			"composite": 0.666362,
+			"rank": 45,
+			"share": 0.002207,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "companion-2025",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.931298,
+				"langs": 0.484733,
+				"crowd": 0.549618
+			},
+			"composite": 0.665051,
+			"rank": 46,
+			"share": 0.002143,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "steve-jobs-film",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.572519,
+				"langs": 0.717557,
+				"crowd": 0.549618
+			},
+			"composite": 0.66389,
+			"rank": 47,
+			"share": 0.002081,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sneakers",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.412214,
+				"langs": 0.362595,
+				"crowd": 0.790076
+			},
+			"composite": 0.661948,
+			"rank": 48,
+			"share": 0.002022,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "johnny-mnemonic",
+			"signals": {
+				"panel": 0.431298,
+				"views": 0.419847,
+				"langs": 0.541985,
+				"crowd": 0.877863
+			},
+			"composite": 0.658546,
+			"rank": 49,
+			"share": 0.001966,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ferris-buellers-day-off",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.870229,
+				"langs": 0.618321,
+				"crowd": 0.187023
+			},
+			"composite": 0.649751,
+			"rank": 50,
+			"share": 0.001913,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "the-lawnmower-man",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.396947,
+				"langs": 0.255725,
+				"crowd": 0.877863
+			},
+			"composite": 0.645304,
+			"rank": 51,
+			"share": 0.001862,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tron-ares",
+			"signals": {
+				"panel": 0.477099,
+				"views": 0.816794,
+				"langs": 0.484733,
+				"crowd": 0.549618
+			},
+			"composite": 0.644872,
+			"rank": 52,
+			"share": 0.001814,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "eagle-eye",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.465649,
+				"langs": 0.667939,
+				"crowd": 0.549618
+			},
+			"composite": 0.640441,
+			"rank": 53,
+			"share": 0.001767,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "weird-science",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.603053,
+				"langs": 0.362595,
+				"crowd": 0.549618
+			},
+			"composite": 0.624179,
+			"rank": 54,
+			"share": 0.001723,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "snowden",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.435115,
+				"langs": 0.541985,
+				"crowd": 0.549618
+			},
+			"composite": 0.620461,
+			"rank": 55,
+			"share": 0.00168,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "jobs",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.312977,
+				"langs": 0.618321,
+				"crowd": 0.549618
+			},
+			"composite": 0.611168,
+			"rank": 56,
+			"share": 0.00164,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "chappie",
+			"signals": {
+				"panel": 0.477099,
+				"views": 0.526718,
+				"langs": 0.725191,
+				"crowd": 0.549618
+			},
+			"composite": 0.602522,
+			"rank": 57,
+			"share": 0.001601,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "upload",
+			"signals": {
+				"panel": 0.431298,
+				"views": 0.633588,
+				"langs": 0.110687,
+				"crowd": 0.790076
+			},
+			"composite": 0.5962,
+			"rank": 58,
+			"share": 0.001563,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "humans-tv",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.450382,
+				"langs": 0.110687,
+				"crowd": 0.790076
+			},
+			"composite": 0.593412,
+			"rank": 59,
+			"share": 0.001527,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "star-trek-first-contact",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.480916,
+				"langs": 0.740458,
+				"crowd": 0.187023
+			},
+			"composite": 0.593395,
+			"rank": 60,
+			"share": 0.001492,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "the-italian-job-2003",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.641221,
+				"langs": 0.740458,
+				"crowd": 0.187023
+			},
+			"composite": 0.59084,
+			"rank": 61,
+			"share": 0.001459,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "moon-2009",
+			"signals": {
+				"panel": 0.477099,
+				"views": 0.648855,
+				"langs": 0.618321,
+				"crowd": 0.549618
+			},
+			"composite": 0.585197,
+			"rank": 62,
+			"share": 0.001427,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "devs",
+			"signals": {
+				"panel": 0.431298,
+				"views": 0.557252,
+				"langs": 0.110687,
+				"crowd": 0.790076
+			},
+			"composite": 0.584583,
+			"rank": 63,
+			"share": 0.001396,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "transcendence",
+			"signals": {
+				"panel": 0.477099,
+				"views": 0.473282,
+				"langs": 0.69084,
+				"crowd": 0.549618
+			},
+			"composite": 0.579904,
+			"rank": 64,
+			"share": 0.001366,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "unfriended",
+			"signals": {
+				"panel": 0.71374,
+				"views": 0.343511,
+				"langs": 0.320611,
+				"crowd": 0.549618
+			},
+			"composite": 0.579572,
+			"rank": 65,
+			"share": 0.001338,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "blackhat",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.381679,
+				"langs": 0.450382,
+				"crowd": 0.790076
+			},
+			"composite": 0.578775,
+			"rank": 66,
+			"share": 0.00131,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pi",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.519084,
+				"langs": 0.484733,
+				"crowd": 0.790076
+			},
+			"composite": 0.573199,
+			"rank": 67,
+			"share": 0.001283,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pirates-of-silicon-valley",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.229008,
+				"langs": 0.194656,
+				"crowd": 0.790076
+			},
+			"composite": 0.569947,
+			"rank": 68,
+			"share": 0.001258,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "enemy-of-the-state",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.656489,
+				"langs": 0.667939,
+				"crowd": 0.187023
+			},
+			"composite": 0.545851,
+			"rank": 69,
+			"share": 0.001233,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "existenz",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.389313,
+				"langs": 0.28626,
+				"crowd": 0.790076
+			},
+			"composite": 0.52929,
+			"rank": 70,
+			"share": 0.001209,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "searching",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.503817,
+				"langs": 0.362595,
+				"crowd": 0.549618
+			},
+			"composite": 0.516163,
+			"rank": 71,
+			"share": 0.001185,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bicentennial-man",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.625954,
+				"langs": 0.541985,
+				"crowd": 0.187023
+			},
+			"composite": 0.513276,
+			"rank": 72,
+			"share": 0.001163,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "subservience",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.709924,
+				"langs": 0.049618,
+				"crowd": 0.549618
+			},
+			"composite": 0.511981,
+			"rank": 73,
+			"share": 0.001141,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "halt-and-catch-fire",
+			"signals": {
+				"panel": 0.431298,
+				"views": 0.587786,
+				"langs": 0.28626,
+				"crowd": 0.549618
+			},
+			"composite": 0.506007,
+			"rank": 74,
+			"share": 0.00112,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "westworld-1973",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.51145,
+				"langs": 0.541985,
+				"crowd": 0.187023
+			},
+			"composite": 0.505709,
+			"rank": 75,
+			"share": 0.001099,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "m3gan-2-0",
+			"signals": {
+				"panel": 0.477099,
+				"views": 0.664122,
+				"langs": 0.423664,
+				"crowd": 0.187023
+			},
+			"composite": 0.502191,
+			"rank": 76,
+			"share": 0.00108,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "upgrade",
+			"signals": {
+				"panel": 0.603053,
+				"views": 0.580153,
+				"langs": 0.28626,
+				"crowd": 0.187023
+			},
+			"composite": 0.485032,
+			"rank": 77,
+			"share": 0.00106,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "star-trek-nemesis",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.442748,
+				"langs": 0.706107,
+				"crowd": 0.187023
+			},
+			"composite": 0.483886,
+			"rank": 78,
+			"share": 0.001042,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "scorpion-tv-series",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.564885,
+				"langs": 0.28626,
+				"crowd": 0.549618
+			},
+			"composite": 0.475207,
+			"rank": 79,
+			"share": 0.001024,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pantheon",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.725191,
+				"langs": 0.01145,
+				"crowd": 0.549618
+			},
+			"composite": 0.461268,
+			"rank": 80,
+			"share": 0.001006,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "the-hitchhikers-guide-to-the-galaxy",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.534351,
+				"langs": 0.423664,
+				"crowd": 0.187023
+			},
+			"composite": 0.457451,
+			"rank": 81,
+			"share": 0.000989,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "2010-the-year-we-make-contact",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.610687,
+				"langs": 0.484733,
+				"crowd": 0.187023
+			},
+			"composite": 0.453867,
+			"rank": 82,
+			"share": 0.000973,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "who-am-i",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.061069,
+				"langs": 0.255725,
+				"crowd": 0.790076
+			},
+			"composite": 0.453319,
+			"rank": 83,
+			"share": 0.000957,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "atlas-2024",
+			"signals": {
+				"panel": 0.477099,
+				"views": 0.274809,
+				"langs": 0.221374,
+				"crowd": 0.549618
+			},
+			"composite": 0.450183,
+			"rank": 84,
+			"share": 0.000941,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "star-trek-insurrection",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.290076,
+				"langs": 0.667939,
+				"crowd": 0.187023
+			},
+			"composite": 0.444557,
+			"rank": 85,
+			"share": 0.000926,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "star-trek-generations",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.427481,
+				"langs": 0.618321,
+				"crowd": 0.187023
+			},
+			"composite": 0.44454,
+			"rank": 86,
+			"share": 0.000911,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "i-am-mother",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.328244,
+				"langs": 0.28626,
+				"crowd": 0.549618
+			},
+			"composite": 0.434617,
+			"rank": 87,
+			"share": 0.000897,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "revenge-of-the-nerds",
+			"signals": {
+				"panel": 0.534351,
+				"views": 0.48855,
+				"langs": 0.240458,
+				"crowd": 0.187023
+			},
+			"composite": 0.428178,
+			"rank": 88,
+			"share": 0.000883,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "the-fifth-estate",
+			"signals": {
+				"panel": 0.431298,
+				"views": 0.129771,
+				"langs": 0.618321,
+				"crowd": 0.187023
+			},
+			"composite": 0.419681,
+			"rank": 89,
+			"share": 0.000869,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "entrapment",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.335878,
+				"langs": 0.580153,
+				"crowd": 0.187023
+			},
+			"composite": 0.414504,
+			"rank": 90,
+			"share": 0.000856,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "antitrust",
+			"signals": {
+				"panel": 0.431298,
+				"views": 0.076336,
+				"langs": 0.194656,
+				"crowd": 0.549618
+			},
+			"composite": 0.405576,
+			"rank": 91,
+			"share": 0.000843,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "virtuosity",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0,
+				"langs": 0.320611,
+				"crowd": 0.549618
+			},
+			"composite": 0.388848,
+			"rank": 92,
+			"share": 0.00083,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "flight-of-the-navigator",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.374046,
+				"langs": 0.484733,
+				"crowd": 0.187023
+			},
+			"composite": 0.38007,
+			"rank": 93,
+			"share": 0.000818,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "automata",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.183206,
+				"langs": 0.221374,
+				"crowd": 0.549618
+			},
+			"composite": 0.373979,
+			"rank": 94,
+			"share": 0.000806,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "demon-seed",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.160305,
+				"langs": 0.221374,
+				"crowd": 0.549618
+			},
+			"composite": 0.370495,
+			"rank": 95,
+			"share": 0.000794,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "the-italian-job-1969",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.40458,
+				"langs": 0.450382,
+				"crowd": 0.187023
+			},
+			"composite": 0.370229,
+			"rank": 96,
+			"share": 0.000783,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "the-score",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.458015,
+				"langs": 0.541985,
+				"crowd": 0.187023
+			},
+			"composite": 0.364023,
+			"rank": 97,
+			"share": 0.000772,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "csi-cyber",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.145038,
+				"langs": 0.362595,
+				"crowd": 0.549618
+			},
+			"composite": 0.36306,
+			"rank": 98,
+			"share": 0.000761,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "almost-human",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.152672,
+				"langs": 0.167939,
+				"crowd": 0.549618
+			},
+			"composite": 0.362828,
+			"rank": 99,
+			"share": 0.00075,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sky-captain-and-the-world-of-tomorrow",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.267176,
+				"langs": 0.541985,
+				"crowd": 0.187023
+			},
+			"composite": 0.357285,
+			"rank": 100,
+			"share": 0.00074,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "colossus-the-forbin-project",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.351145,
+				"langs": 0.049618,
+				"crowd": 0.549618
+			},
+			"composite": 0.356323,
+			"rank": 101,
+			"share": 0.00073,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "lost-in-space-film",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.358779,
+				"langs": 0.400763,
+				"crowd": 0.187023
+			},
+			"composite": 0.342333,
+			"rank": 102,
+			"share": 0.00072,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "archive-2020",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.221374,
+				"langs": 0.030534,
+				"crowd": 0.549618
+			},
+			"composite": 0.334252,
+			"rank": 103,
+			"share": 0.00071,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "the-machine-2013",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.038168,
+				"langs": 0.022901,
+				"crowd": 0.549618
+			},
+			"composite": 0.327746,
+			"rank": 104,
+			"share": 0.000701,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "morgan-2016",
+			"signals": {
+				"panel": 0.091603,
+				"views": 0.198473,
+				"langs": 0.076336,
+				"crowd": 0.549618
+			},
+			"composite": 0.327049,
+			"rank": 105,
+			"share": 0.000692,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "the-andromeda-strain",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.305344,
+				"langs": 0.362595,
+				"crowd": 0.187023
+			},
+			"composite": 0.318105,
+			"rank": 106,
+			"share": 0.000683,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tau",
+			"signals": {
+				"panel": 0.057252,
+				"views": 0.045802,
+				"langs": 0.194656,
+				"crowd": 0.549618
+			},
+			"composite": 0.309857,
+			"rank": 107,
+			"share": 0.000674,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "open-windows",
+			"signals": {
+				"panel": 0.057252,
+				"views": 0.030534,
+				"langs": 0.110687,
+				"crowd": 0.549618
+			},
+			"composite": 0.297312,
+			"rank": 108,
+			"share": 0.000665,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dark-web-cicada-3301",
+			"signals": {
+				"panel": 0.003817,
+				"views": 0.19084,
+				"langs": 0.01145,
+				"crowd": 0.549618
+			},
+			"composite": 0.296615,
+			"rank": 109,
+			"share": 0.000657,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "alphaville",
+			"signals": {
+				"panel": 0.022901,
+				"views": 0.206107,
+				"langs": 0.51145,
+				"crowd": 0.187023
+			},
+			"composite": 0.286791,
+			"rank": 110,
+			"share": 0.000649,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "the-thirteenth-floor",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.29771,
+				"langs": 0.362595,
+				"crowd": 0.187023
+			},
+			"composite": 0.286276,
+			"rank": 111,
+			"share": 0.000641,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "untraceable",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.114504,
+				"langs": 0.423664,
+				"crowd": 0.187023
+			},
+			"composite": 0.284152,
+			"rank": 112,
+			"share": 0.000633,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "under-siege-2-dark-territory",
+			"signals": {
+				"panel": 0.057252,
+				"views": 0.320611,
+				"langs": 0.423664,
+				"crowd": 0.187023
+			},
+			"composite": 0.275556,
+			"rank": 113,
+			"share": 0.000625,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "virus-1999",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.21374,
+				"langs": 0.362595,
+				"crowd": 0.187023
+			},
+			"composite": 0.273498,
+			"rank": 114,
+			"share": 0.000618,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "computer-chess",
+			"signals": {
+				"panel": 0.022901,
+				"views": 0.015267,
+				"langs": 0,
+				"crowd": 0.549618
+			},
+			"composite": 0.27315,
+			"rank": 115,
+			"share": 0.00061,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "firewall",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.083969,
+				"langs": 0.400763,
+				"crowd": 0.187023
+			},
+			"composite": 0.269847,
+			"rank": 116,
+			"share": 0.000603,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "simone",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.244275,
+				"langs": 0.320611,
+				"crowd": 0.187023
+			},
+			"composite": 0.260438,
+			"rank": 117,
+			"share": 0.000596,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "short-circuit-2",
+			"signals": {
+				"panel": 0.347328,
+				"views": 0.137405,
+				"langs": 0.110687,
+				"crowd": 0.187023
+			},
+			"composite": 0.257302,
+			"rank": 118,
+			"share": 0.000589,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "disconnect",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.251908,
+				"langs": 0.167939,
+				"crowd": 0.187023
+			},
+			"composite": 0.222403,
+			"rank": 119,
+			"share": 0.000582,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "brainstorm-1983",
+			"signals": {
+				"panel": 0.129771,
+				"views": 0.259542,
+				"langs": 0.167939,
+				"crowd": 0.187023
+			},
+			"composite": 0.203551,
+			"rank": 120,
+			"share": 0.000575,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "universal-soldier-the-return",
+			"signals": {
+				"panel": 0.057252,
+				"views": 0.167939,
+				"langs": 0.28626,
+				"crowd": 0.187023
+			},
+			"composite": 0.194374,
+			"rank": 121,
+			"share": 0.000569,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "blank-check",
+			"signals": {
+				"panel": 0.091603,
+				"views": 0.282443,
+				"langs": 0.049618,
+				"crowd": 0.187023
+			},
+			"composite": 0.190209,
+			"rank": 122,
+			"share": 0.000562,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "robot-and-frank",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.091603,
+				"langs": 0.145038,
+				"crowd": 0.187023
+			},
+			"composite": 0.18606,
+			"rank": 123,
+			"share": 0.000556,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "anon",
+			"signals": {
+				"panel": 0.091603,
+				"views": 0.175573,
+				"langs": 0.240458,
+				"crowd": 0.187023
+			},
+			"composite": 0.184583,
+			"rank": 124,
+			"share": 0.00055,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "desk-set",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.053435,
+				"langs": 0.145038,
+				"crowd": 0.187023
+			},
+			"composite": 0.180252,
+			"rank": 125,
+			"share": 0.000544,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "the-computer-wore-tennis-shoes",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.10687,
+				"langs": 0.049618,
+				"crowd": 0.187023
+			},
+			"composite": 0.176767,
+			"rank": 126,
+			"share": 0.000538,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vice-2015",
+			"signals": {
+				"panel": 0.221374,
+				"views": 0.022901,
+				"langs": 0.145038,
+				"crowd": 0.187023
+			},
+			"composite": 0.175606,
+			"rank": 127,
+			"share": 0.000532,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "billion-dollar-brain",
+			"signals": {
+				"panel": 0.003817,
+				"views": 0.099237,
+				"langs": 0.194656,
+				"crowd": 0.187023
+			},
+			"composite": 0.132277,
+			"rank": 128,
+			"share": 0.000526,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "it-film",
+			"signals": {
+				"panel": 0.057252,
+				"views": 0.122137,
+				"langs": 0.076336,
+				"crowd": 0.187023
+			},
+			"composite": 0.132078,
+			"rank": 129,
+			"share": 0.000521,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "whats-the-worst-that-could-happen",
+			"signals": {
+				"panel": 0.022901,
+				"views": 0.068702,
+				"langs": 0.110687,
+				"crowd": 0.187023
+			},
+			"composite": 0.119764,
+			"rank": 130,
+			"share": 0.000515,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "the-net-2-0",
+			"signals": {
+				"panel": 0.057252,
+				"views": 0.007634,
+				"langs": 0.076336,
+				"crowd": 0.187023
+			},
+			"composite": 0.114653,
+			"rank": 131,
+			"share": 0.00051,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,1726 @@
+{
+	"id": "file-systems",
+	"title": "File systems",
+	"rule": "curated",
+	"scope": "Named file systems, formats and file-system protocols for storing or sharing files, as English Wikipedia's list of file systems names them or its articles call them a file system, but only those with an article or section of their own; not partition tables, volume managers, file formats or storage platforms.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "apfs",
+			"label": "APFS",
+			"wikidata": "Q24577174",
+			"aliases": [
+				"Apple File System",
+				"apsf",
+				"afps"
+			],
+			"explain": {
+				"hard": "Replaced HFS+ across Apple's devices, with snapshots, encryption and a design tuned for solid-state drives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apple File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "btrfs",
+			"label": "Btrfs",
+			"wikidata": "Q283820",
+			"aliases": [
+				"Butter FS",
+				"B-tree FS",
+				"Better FS"
+			],
+			"explain": {
+				"hard": "Pairs copy-on-write with a volume manager; Chris Mason started it in 2007 and its disk layout counted as stable from late 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Btrfs",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Btrfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zfs",
+			"label": "ZFS",
+			"wikidata": "Q136113",
+			"aliases": [
+				"OpenZFS",
+				"zsf",
+				"Z File System",
+				"ZFS on Linux"
+			],
+			"explain": {
+				"hard": "Folds volume management into the file system; it began inside Sun's Solaris, then spread by ports to Linux, macOS and FreeBSD"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZFS",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "ZFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ntfs",
+			"label": "NTFS",
+			"wikidata": "Q183205",
+			"aliases": [
+				"NT File System",
+				"New Technology File System",
+				"ntsf",
+				"nfts",
+				"ntfs5"
+			],
+			"explain": {
+				"hard": "Microsoft's journaling file system from the 1990s for Windows NT; its version 3.0 added per-file encryption through EFS"
+			},
+			"link": "https://en.wikipedia.org/wiki/NTFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "NTFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "refs",
+			"label": "ReFS",
+			"wikidata": "Q1445119",
+			"aliases": [
+				"Resilient File System",
+				"Protogon"
+			],
+			"explain": {
+				"hard": "Microsoft's resilience-minded format that arrived with Windows Server 2012 as the intended successor to NTFS, codenamed Protogon"
+			},
+			"link": "https://en.wikipedia.org/wiki/ReFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "ReFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exfat",
+			"label": "exFAT",
+			"wikidata": "Q306233",
+			"aliases": [
+				"Extended FAT"
+			],
+			"explain": {
+				"hard": "Microsoft's 2006 format for flash drives and SD cards; the specification stayed proprietary until August 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/ExFAT",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "ExFAT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fat",
+			"label": "FAT",
+			"wikidata": "Q190167",
+			"aliases": [
+				"File Allocation Table",
+				"FAT12",
+				"FAT16",
+				"VFAT"
+			],
+			"explain": {
+				"hard": "Born in 1977 for floppy disks, then stretched through FAT12, FAT16 and FAT32 as drive capacities outgrew each table"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_Allocation_Table",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "File Allocation Table"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fat32",
+			"label": "FAT32",
+			"wikidata": "Q2622047",
+			"aliases": [
+				"fat23"
+			],
+			"explain": {
+				"hard": "Arrived with Windows 95 OSR2 in 1996, though disks had to be reformatted to use it; Windows 98 added a lossless converter from FAT16"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_Allocation_Table#FAT32",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ext",
+			"label": "ext",
+			"wikidata": "Q1045719",
+			"aliases": [
+				"Extended file system",
+				"ext1",
+				"extfs"
+			],
+			"explain": {
+				"hard": "Rémy Card's first file system written for the Linux kernel, from April 1992, built to get past the limits of the MINIX file system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Extended_file_system",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Extended file system"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ext2",
+			"label": "ext2",
+			"wikidata": "Q283527",
+			"aliases": [
+				"Second extended file system"
+			],
+			"explain": {
+				"hard": "Rémy Card's replacement for ext, built on Berkeley Fast File System principles and called the first commercial-grade file system for Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ext2",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ext2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ext3",
+			"label": "ext3",
+			"wikidata": "Q283390",
+			"aliases": [
+				"Third extended file system"
+			],
+			"explain": {
+				"hard": "Adds a journal to ext2 so an unclean shutdown no longer forces a full check of the disk; ext4 later supplanted it as the usual default"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ext3",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ext3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ext4",
+			"label": "ext4",
+			"wikidata": "Q283827",
+			"aliases": [
+				"Fourth extended file system",
+				"ex4",
+				"etx4",
+				"ext4fs"
+			],
+			"explain": {
+				"hard": "Replaces ext3's block mapping with extents, ranges of contiguous blocks that cut fragmentation; marked stable in Linux 2.6.28 in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ext4",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ext4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hfs",
+			"label": "HFS",
+			"wikidata": "Q1058465",
+			"aliases": [
+				"Hierarchical File System",
+				"Mac OS Standard",
+				"Mac OS Standard format"
+			],
+			"explain": {
+				"hard": "Apple's September 1985 file system for the Macintosh's first hard drive, replacing MFS; each file held two forks, for data and for resources"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hierarchical_File_System_(Apple)",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "Hierarchical File System (Apple)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hfs-plus",
+			"label": "HFS Plus",
+			"wikidata": "Q1071337",
+			"aliases": [
+				"Mac OS Extended",
+				"Mac OS Extended format",
+				"HFSX"
+			],
+			"explain": {
+				"hard": "Replaced HFS as the Mac's main format with Mac OS 8.1 in 1998, gained journaling in 2002, and held on until APFS took over in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/HFS_Plus",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "HFS Plus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mfs",
+			"label": "MFS",
+			"wikidata": "Q4043554",
+			"aliases": [
+				"Macintosh File System"
+			],
+			"explain": {
+				"hard": "The format for the 400K floppy disks of the original Macintosh of January 1984, replaced by HFS a year and a half later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Macintosh_File_System",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Macintosh File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xfs",
+			"label": "XFS",
+			"wikidata": "Q394011",
+			"aliases": [],
+			"explain": {
+				"hard": "Silicon Graphics built it for IRIX in 1993 and it reached Linux in 2001; Red Hat Enterprise Linux has used it as its default"
+			},
+			"link": "https://en.wikipedia.org/wiki/XFS",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "XFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jfs",
+			"label": "JFS",
+			"wikidata": "Q1455872",
+			"aliases": [
+				"Journaled File System",
+				"IBM JFS"
+			],
+			"explain": {
+				"hard": "IBM's 64-bit journaling file system shipped for AIX and OS/2, then released as free software for Linux; HP-UX's JFS is a different thing"
+			},
+			"link": "https://en.wikipedia.org/wiki/JFS_(file_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "JFS (file system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reiserfs",
+			"label": "ReiserFS",
+			"wikidata": "Q687074",
+			"aliases": [],
+			"explain": {
+				"hard": "The first journaling file system in the standard Linux kernel, from 2.4.1; SUSE Linux Enterprise moved its default to ext3 in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/ReiserFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "ReiserFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reiser4",
+			"label": "Reiser4",
+			"wikidata": "Q2293002",
+			"aliases": [],
+			"explain": {
+				"hard": "Namesys rewrote it from scratch as ReiserFS's successor, with DARPA sponsorship, and it has stayed a patch set outside the mainline kernel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reiser4",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reiser4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "f2fs",
+			"label": "F2FS",
+			"wikidata": "Q1442119",
+			"aliases": [
+				"Flash-Friendly File System"
+			],
+			"explain": {
+				"hard": "Log-structured design for NAND flash, which its main author says avoids the wandering trees and cleaning overhead of older ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/F2FS",
+			"facts": {},
+			"lookup": {
+				"wiki": "F2FS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ufs",
+			"label": "UFS",
+			"wikidata": "Q1046338",
+			"aliases": [
+				"Unix File System",
+				"Berkeley Fast File System",
+				"UFS2",
+				"FFS"
+			],
+			"explain": {
+				"hard": "A family descended from Version 7 Unix's file system; Kirk McKusick's cylinder groups in BSD 4.2's Fast File System cut disk-head thrashing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unix_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Unix File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iso-9660",
+			"label": "ISO 9660",
+			"wikidata": "Q815645",
+			"aliases": [
+				"CDFS",
+				"ISO"
+			],
+			"explain": {
+				"hard": "International standard for optical disc media with a public specification, so many systems implement it; Joliet and Rock Ridge extend it"
+			},
+			"link": "https://en.wikipedia.org/wiki/ISO_9660",
+			"facts": {},
+			"lookup": {
+				"wiki": "ISO 9660"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "udf",
+			"label": "UDF",
+			"wikidata": "Q853645",
+			"aliases": [
+				"Universal Disk Format"
+			],
+			"explain": {
+				"hard": "Vendor-neutral format kept by OSTA, suited to incremental updates on rewritable discs, and mostly met on DVDs where it supplanted ISO 9660"
+			},
+			"link": "https://en.wikipedia.org/wiki/Universal_Disk_Format",
+			"facts": {},
+			"lookup": {
+				"wiki": "Universal Disk Format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hpfs",
+			"label": "HPFS",
+			"wikidata": "Q127319",
+			"aliases": [
+				"High Performance File System"
+			],
+			"explain": {
+				"hard": "Written for OS/2 1.2 by a Microsoft team including Gordon Letwin, to escape the limits of FAT; released in 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/High_Performance_File_System",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "High Performance File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "befs",
+			"label": "BeFS",
+			"wikidata": "Q812816",
+			"aliases": [
+				"Be File System",
+				"BFS",
+				"OpenBFS"
+			],
+			"explain": {
+				"hard": "Native file system of BeOS; the Linux kernel calls it BeFS to avoid confusion with the Boot File System"
+			},
+			"link": "https://en.wikipedia.org/wiki/Be_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Be File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adfs",
+			"label": "ADFS",
+			"wikidata": "Q379528",
+			"aliases": [
+				"Advanced Disc Filing System",
+				"Advanced Disk Filing System"
+			],
+			"explain": {
+				"hard": "Acorn's file system for its own computers and RISC OS, renamed from the Winchester Filing System when floppy support arrived"
+			},
+			"link": "https://en.wikipedia.org/wiki/Advanced_Disc_Filing_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Advanced Disc Filing System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amiga-ffs",
+			"label": "Amiga FFS",
+			"wikidata": "Q370047",
+			"aliases": [
+				"Amiga Fast File System"
+			],
+			"explain": {
+				"hard": "Speeded up the Amiga after its original unnamed DOS file system was retroactively labelled OFS to tell the two apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amiga_Fast_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Amiga Fast File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amiga-ofs",
+			"label": "Amiga OFS",
+			"wikidata": "Q4746198",
+			"aliases": [
+				"Amiga Old File System",
+				"Old File System"
+			],
+			"explain": {
+				"hard": "Reserved part of every 512-byte block for metadata, leaving 488 bytes of data; fit floppies and little else before FFS replaced it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amiga_Old_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Amiga Old File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sfs",
+			"label": "Smart File System",
+			"wikidata": "Q1054031",
+			"aliases": [],
+			"explain": {
+				"hard": "Journaling file system for Amiga machines and AmigaOS descendants, aimed at performance, scalability and integrity"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smart_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Smart File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "files-11",
+			"label": "Files-11",
+			"wikidata": "Q4038737",
+			"aliases": [
+				"ODS-2",
+				"ODS-5"
+			],
+			"explain": {
+				"hard": "Digital's file system for RSX-11 and OpenVMS, with record-oriented I/O and file versioning; ODS-2 added a directory hierarchy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Files-11",
+			"facts": {},
+			"lookup": {
+				"wiki": "Files-11"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minix-fs",
+			"label": "MINIX file system",
+			"wikidata": "Q685924",
+			"aliases": [
+				"Minix FS"
+			],
+			"explain": {
+				"hard": "Andrew Tanenbaum wrote it in the 1980s as a teaching aid, copying Unix's structure; ext2 pulled Linux users away from it by 1994"
+			},
+			"link": "https://en.wikipedia.org/wiki/MINIX_file_system",
+			"facts": {},
+			"lookup": {
+				"wiki": "MINIX file system"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nss",
+			"label": "NSS",
+			"wikidata": "Q579538",
+			"aliases": [
+				"Novell Storage Services"
+			],
+			"explain": {
+				"hard": "The file system of Novell NetWare, which reached SUSE Linux in 2004 through the NCPFS protocol"
+			},
+			"link": "https://en.wikipedia.org/wiki/Novell_Storage_Services",
+			"facts": {},
+			"lookup": {
+				"wiki": "Novell Storage Services"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "onefs",
+			"label": "OneFS",
+			"wikidata": "Q7092375",
+			"aliases": [
+				"OneFS distributed file system",
+				"Isilon OneFS"
+			],
+			"explain": {
+				"hard": "Isilon's parallel distributed file system, run by an operating system that is a FreeBSD variant"
+			},
+			"link": "https://en.wikipedia.org/wiki/OneFS_distributed_file_system",
+			"facts": {},
+			"lookup": {
+				"wiki": "OneFS distributed file system"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wafl",
+			"label": "WAFL",
+			"wikidata": "Q963254",
+			"aliases": [
+				"Write Anywhere File Layout"
+			],
+			"explain": {
+				"hard": "NetApp's file system for its storage appliances; built for big RAID arrays and for restarting fast after a crash without lengthy checks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Write_Anywhere_File_Layout",
+			"facts": {},
+			"lookup": {
+				"wiki": "Write Anywhere File Layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lustre",
+			"label": "Lustre",
+			"wikidata": "Q1877782",
+			"aliases": [],
+			"explain": {
+				"hard": "Its name blends Linux and cluster; from June 2005 at least half of the ten fastest supercomputers ran it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lustre_(file_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lustre (file system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hammer",
+			"label": "HAMMER",
+			"wikidata": "Q2498917",
+			"aliases": [],
+			"explain": {
+				"hard": "Matthew Dillon's B+ tree file system for DragonFly BSD, with fsckless mounts and cheap snapshots, declared production-ready in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAMMER_(file_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "HAMMER (file system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hammer2",
+			"label": "HAMMER2",
+			"wikidata": "Q48850854",
+			"aliases": [],
+			"explain": {
+				"hard": "Redesigned from the ground up for clustering, with compression and deduplication; DragonFly adopted it as its default in April 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAMMER_(file_system)#Development",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bcachefs",
+			"label": "bcachefs",
+			"wikidata": "Q60754748",
+			"aliases": [],
+			"explain": {
+				"hard": "Copy-on-write Linux file system meant to compete with the feature sets of ZFS and Btrfs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bcachefs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bcachefs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nilfs",
+			"label": "NILFS",
+			"wikidata": "Q3334447",
+			"aliases": [
+				"NILFS2"
+			],
+			"explain": {
+				"hard": "Log-structured Linux file system built by NTT's CyberSpace Laboratories together with a worldwide community"
+			},
+			"link": "https://en.wikipedia.org/wiki/NILFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "NILFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "logfs",
+			"label": "LogFS",
+			"wikidata": "Q849005",
+			"aliases": [],
+			"explain": {
+				"hard": "Jörn Engel's log-structured flash file system for Linux, aimed at large flash devices and meant to scale where JFFS2 did not"
+			},
+			"link": "https://en.wikipedia.org/wiki/LogFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "LogFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jffs",
+			"label": "JFFS",
+			"wikidata": "Q1037309",
+			"aliases": [
+				"Journaling Flash File System"
+			],
+			"explain": {
+				"hard": "Log-structured Linux file system made for NOR flash memory, and superseded by JFFS2"
+			},
+			"link": "https://en.wikipedia.org/wiki/JFFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "JFFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jffs2",
+			"label": "JFFS2",
+			"wikidata": "Q1330453",
+			"aliases": [
+				"Journalling Flash File System 2"
+			],
+			"explain": {
+				"hard": "Merged into Linux 2.4.10 in 2001; its best-known user is OpenWrt, on routers with little flash storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/JFFS2",
+			"facts": {},
+			"lookup": {
+				"wiki": "JFFS2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yaffs",
+			"label": "YAFFS",
+			"wikidata": "Q2492291",
+			"aliases": [
+				"Yet Another Flash File System"
+			],
+			"explain": {
+				"hard": "Charles Manning wrote it for the company Aleph One as a log-structured flash file system; Android 2.3 moved to ext4 away from it"
+			},
+			"link": "https://en.wikipedia.org/wiki/YAFFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "YAFFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ubifs",
+			"label": "UBIFS",
+			"wikidata": "Q1018125",
+			"aliases": [
+				"Unsorted Block Image File System"
+			],
+			"explain": {
+				"hard": "Built by Nokia engineers with the University of Szeged for raw flash, working on top of a separate UBI layer; stable in Linux 2.6.27"
+			},
+			"link": "https://en.wikipedia.org/wiki/UBIFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "UBIFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "squashfs",
+			"label": "SquashFS",
+			"wikidata": "Q389314",
+			"aliases": [],
+			"explain": {
+				"hard": "Read-only compressed file system for Linux with block sizes up to 1 MiB and a choice of compression algorithms"
+			},
+			"link": "https://en.wikipedia.org/wiki/SquashFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "SquashFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cramfs",
+			"label": "cramfs",
+			"wikidata": "Q747406",
+			"aliases": [
+				"Compressed ROM file system",
+				"Compressed ROM/RAM file system"
+			],
+			"explain": {
+				"hard": "Read-only Linux file system made for simplicity and small size, found mainly in embedded devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cramfs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cramfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tmpfs",
+			"label": "tmpfs",
+			"wikidata": "Q285946",
+			"aliases": [
+				"Temporary file system"
+			],
+			"explain": {
+				"hard": "Keeps its files in volatile memory instead of on a disk, yet appears as an ordinary mounted file system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tmpfs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tmpfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "procfs",
+			"label": "procfs",
+			"wikidata": "Q285091",
+			"aliases": [
+				"proc",
+				"proc filesystem"
+			],
+			"explain": {
+				"hard": "Shows information about running processes as files, normally mounted at /proc, instead of making programs probe kernel memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Procfs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Procfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sysfs",
+			"label": "sysfs",
+			"wikidata": "Q1932562",
+			"aliases": [],
+			"explain": {
+				"hard": "Linux pseudo file system exporting the kernel's view of devices and drivers as virtual files, which can also be written to configure them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sysfs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sysfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "overlayfs",
+			"label": "OverlayFS",
+			"wikidata": "Q18215953",
+			"aliases": [
+				"Overlay filesystem",
+				"overlay2"
+			],
+			"explain": {
+				"hard": "Stacks a writable layer over a read-only one, as on LiveCDs, and is the way Docker layers its images"
+			},
+			"link": "https://en.wikipedia.org/wiki/OverlayFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "OverlayFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "unionfs",
+			"label": "UnionFS",
+			"wikidata": "Q1886171",
+			"aliases": [
+				"Union file system"
+			],
+			"explain": {
+				"hard": "Overlays separate directories, called branches, into one merged view while their real contents stay apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/UnionFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "UnionFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aufs",
+			"label": "aufs",
+			"wikidata": "Q286403",
+			"aliases": [
+				"AnotherUnionFS"
+			],
+			"explain": {
+				"hard": "A union mount for Linux whose name abbreviated AnotherUnionFS until its second major version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aufs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Aufs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nfs",
+			"label": "NFS",
+			"wikidata": "Q623494",
+			"aliases": [
+				"Network File System"
+			],
+			"explain": {
+				"hard": "Sun Microsystems made it in 1984 so clients could use remote files like local ones; later versions became open IETF standards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_File_System",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Network File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smb",
+			"label": "SMB",
+			"wikidata": "Q857655",
+			"aliases": [
+				"Server Message Block",
+				"CIFS",
+				"Common Internet File System"
+			],
+			"explain": {
+				"hard": "The sharing protocol of Windows networks, first designed by IBM; SMB1 was later reverse engineered and reached Xenix, OS/2 and VMS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Server_Message_Block",
+			"facts": {},
+			"lookup": {
+				"wiki": "Server Message Block"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "afs",
+			"label": "AFS",
+			"wikidata": "Q504669",
+			"aliases": [
+				"Andrew File System",
+				"OpenAFS"
+			],
+			"explain": {
+				"hard": "Carnegie Mellon's distributed file system, named for Andrew Carnegie and Andrew Mellon; it lives on as OpenAFS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andrew_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Andrew File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coda",
+			"label": "Coda",
+			"wikidata": "Q663456",
+			"aliases": [
+				"Coda file system"
+			],
+			"explain": {
+				"hard": "A Carnegie Mellon research project since 1987, descended from AFS-2, that keeps working when a laptop is disconnected from the network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coda_(file_system)",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Coda (file system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fossil-plan-9",
+			"label": "Fossil",
+			"wikidata": "Q11681908",
+			"aliases": [
+				"Fossil file system"
+			],
+			"explain": {
+				"hard": "Plan 9's default file system, which can snapshot everything on command or on its own and keeps old snapshots while space allows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fossil_(file_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fossil (file system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vxfs",
+			"label": "VxFS",
+			"wikidata": "Q2064372",
+			"aliases": [
+				"Veritas File System",
+				"OnlineJFS"
+			],
+			"explain": {
+				"hard": "Extent-based design from VERITAS that began in AT&T's Unix lab and became HP-UX's primary file system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Veritas_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Veritas File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gpfs",
+			"label": "GPFS",
+			"wikidata": "Q2389927",
+			"aliases": [
+				"General Parallel File System",
+				"IBM Spectrum Scale"
+			],
+			"explain": {
+				"hard": "IBM's clustered file system, able to run with shared disks or with none shared, used on supercomputers of the Top 500 list"
+			},
+			"link": "https://en.wikipedia.org/wiki/GPFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "GPFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gfs2",
+			"label": "GFS2",
+			"wikidata": "Q5486715",
+			"aliases": [
+				"Global File System 2"
+			],
+			"explain": {
+				"hard": "Lets every node of a Linux cluster read and write the same shared block storage at once, or serves a single computer on its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/GFS2",
+			"facts": {},
+			"lookup": {
+				"wiki": "GFS2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ocfs2",
+			"label": "OCFS2",
+			"wikidata": "Q1433184",
+			"aliases": [
+				"Oracle Cluster File System"
+			],
+			"explain": {
+				"hard": "Oracle's cluster file system; the first version served its database and was not POSIX-compliant, version 2 added that"
+			},
+			"link": "https://en.wikipedia.org/wiki/OCFS2",
+			"facts": {},
+			"lookup": {
+				"wiki": "OCFS2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vmfs",
+			"label": "VMFS",
+			"wikidata": "Q7907332",
+			"aliases": [
+				"VMware VMFS",
+				"Virtual Machine File System"
+			],
+			"explain": {
+				"hard": "VMware's clustered file system for virtual machine disk images, where servers share one volume while each machine's files are locked"
+			},
+			"link": "https://en.wikipedia.org/wiki/VMware_VMFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "VMware VMFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beegfs",
+			"label": "BeeGFS",
+			"wikidata": "Q1418202",
+			"aliases": [],
+			"explain": {
+				"hard": "Parallel file system for high-performance computing, with distributed metadata and an emphasis on data throughput"
+			},
+			"link": "https://en.wikipedia.org/wiki/BeeGFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "BeeGFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipfs",
+			"label": "IPFS",
+			"wikidata": "Q21422344",
+			"aliases": [
+				"InterPlanetary File System"
+			],
+			"explain": {
+				"hard": "Content addressing means a file is named by what it contains, not where it sits, on a peer-to-peer network"
+			},
+			"link": "https://en.wikipedia.org/wiki/InterPlanetary_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "InterPlanetary File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tahoe-lafs",
+			"label": "Tahoe-LAFS",
+			"wikidata": "Q7675605",
+			"aliases": [
+				"Tahoe"
+			],
+			"explain": {
+				"hard": "Encrypted and decentralised, it can pool many disks into one reliable store, like RAID spread across a network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tahoe-LAFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tahoe-LAFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moosefs",
+			"label": "MooseFS",
+			"wikidata": "Q2328609",
+			"aliases": [
+				"Moose File System"
+			],
+			"explain": {
+				"hard": "Core Technology's fault-tolerant distributed file system, proprietary at first and open-sourced on 30 May 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moose_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Moose File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "winfs",
+			"label": "WinFS",
+			"wikidata": "Q1046390",
+			"aliases": [],
+			"explain": {
+				"hard": "Microsoft's cancelled project, first shown in 2003, to store a Windows machine's files in a relational database"
+			},
+			"link": "https://en.wikipedia.org/wiki/WinFS",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "WinFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "efs",
+			"label": "EFS",
+			"wikidata": "Q1088609",
+			"aliases": [
+				"Encrypting File System"
+			],
+			"explain": {
+				"hard": "Encrypts individual files on NTFS volumes, so a person holding the machine in hand still cannot read them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Encrypting_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Encrypting File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ecryptfs",
+			"label": "eCryptfs",
+			"wikidata": "Q1103264",
+			"aliases": [
+				"Enterprise Cryptographic Filesystem"
+			],
+			"explain": {
+				"hard": "Filesystem-level encryption layer for Linux, aiming at GnuPG-like protection inside the operating system, in the kernel since 2.6.19"
+			},
+			"link": "https://en.wikipedia.org/wiki/ECryptfs",
+			"facts": {},
+			"lookup": {
+				"wiki": "ECryptfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "encfs",
+			"label": "EncFS",
+			"wikidata": "Q1339972",
+			"aliases": [],
+			"explain": {
+				"hard": "Encrypts each file and its name into an ordinary directory through FUSE, while a mount point shows the plain versions"
+			},
+			"link": "https://en.wikipedia.org/wiki/EncFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "EncFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ltfs",
+			"label": "LTFS",
+			"wikidata": "Q6553401",
+			"aliases": [
+				"Linear Tape File System"
+			],
+			"explain": {
+				"hard": "Lets files on magnetic tape be browsed like those on a disk, using a defined tape format plus software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linear_Tape_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Linear Tape File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gfs-google",
+			"label": "Google File System",
+			"wikidata": "Q1537683",
+			"aliases": [
+				"GFS"
+			],
+			"explain": {
+				"hard": "Google's proprietary distributed file system for clusters of commodity hardware, replaced by Colossus in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "next3",
+			"label": "Next3",
+			"wikidata": "Q4045318",
+			"aliases": [],
+			"explain": {
+				"hard": "Gives ext3 snapshots while keeping the same on-disk format, so existing ext3 volumes stay compatible"
+			},
+			"link": "https://en.wikipedia.org/wiki/Next3",
+			"facts": {},
+			"lookup": {
+				"wiki": "Next3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tux3",
+			"label": "Tux3",
+			"wikidata": "Q17087716",
+			"aliases": [],
+			"explain": {
+				"hard": "Daniel Phillips built it after patents tripped up his Tux2; he had earlier made the Htree indexing that ext3 adopted"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tux3",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tux3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xsan",
+			"label": "Xsan",
+			"wikidata": "Q1195367",
+			"aliases": [],
+			"explain": {
+				"hard": "Apple's clustered file system that lets several Macs and Xserves read and write one shared volume over Fibre Channel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xsan",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xsan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stornext",
+			"label": "StorNext",
+			"wikidata": "Q2351971",
+			"aliases": [
+				"StorNext File System",
+				"SNFS"
+			],
+			"explain": {
+				"hard": "Quantum's shared-disk file system for places handling very large files, shared by Windows, Linux and Apple workstations"
+			},
+			"link": "https://en.wikipedia.org/wiki/StorNext_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "StorNext File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xiafs",
+			"label": "Xiafs",
+			"wikidata": "Q1106699",
+			"aliases": [
+				"Xia file system"
+			],
+			"explain": {
+				"hard": "Frank Xia's Linux file system built on the MINIX one; it is obsolete and survives at most in some historic installations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xiafs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xiafs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orangefs",
+			"label": "OrangeFS",
+			"wikidata": "Q17073339",
+			"aliases": [],
+			"explain": {
+				"hard": "The next generation of PVFS, spreading file data over several servers for parallel programs on large clusters"
+			},
+			"link": "https://en.wikipedia.org/wiki/OrangeFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "OrangeFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pvfs",
+			"label": "PVFS",
+			"wikidata": "Q6055546",
+			"aliases": [
+				"Parallel Virtual File System",
+				"PVFS2"
+			],
+			"explain": {
+				"hard": "Open-source parallel file system for large clusters, tuned for fast access to big data sets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parallel_Virtual_File_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parallel Virtual File System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xtreemfs",
+			"label": "XtreemFS",
+			"wikidata": "Q8045068",
+			"aliases": [],
+			"explain": {
+				"hard": "Object-based wide-area file system that replicates files and metadata using Paxos-based leases to stay fault tolerant"
+			},
+			"link": "https://en.wikipedia.org/wiki/XtreemFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "XtreemFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hdfs",
+			"label": "HDFS",
+			"wikidata": "Q56377723",
+			"aliases": [
+				"Hadoop Distributed File System"
+			],
+			"explain": {
+				"hard": "The storage half of Apache Hadoop: it cuts files into big blocks and spreads them over a cluster's nodes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Hadoop#Architecture",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qfs",
+			"label": "QFS",
+			"wikidata": "Q786132",
+			"aliases": [
+				"Quick File System",
+				"SAM-QFS",
+				"Sun QFS"
+			],
+			"explain": {
+				"hard": "Oracle file system built to pair with an archiving manager that moves rarely used files to cheaper storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/QFS",
+			"facts": {},
+			"lookup": {
+				"wiki": "QFS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "romfs",
+			"label": "romfs",
+			"wikidata": "Q16963448",
+			"aliases": [
+				"ROM file system"
+			],
+			"explain": {
+				"hard": "Tiny read-only Linux file system for read-only memory chips; it keeps no modification dates and no Unix permissions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Romfs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Romfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "glusterfs",
+			"label": "GlusterFS",
+			"wikidata": "Q830550",
+			"aliases": [
+				"Gluster",
+				"Gluster file system"
+			],
+			"explain": {
+				"hard": "Pools the disks of many servers into one network volume, placing files by hashing names instead of asking a central index"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gluster#GlusterFS",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

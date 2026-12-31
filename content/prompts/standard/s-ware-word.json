@@ -1,0 +1,133 @@
+{
+	"id": "s-ware-word",
+	"round": "standard",
+	"track": "words",
+	"text": "Name a tech word ending in ware",
+	"scope": "A word ending in ware that is the title of an English Wikipedia article about computing or computer-linked technology, or the name of a section such an article's redirect leads to.",
+	"set": "ware-words",
+	"only": null,
+	"help": "A computing word that ends in ware. Dishes or a US state do not count.",
+	"affixes": [
+		"word",
+		"term"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"shown": {
+		"rogue-security-software": {
+			"label": "Rogueware"
+		},
+		"slackware": {
+			"line": "A Linux distribution made by Patrick Volkerding in 1993, and the oldest one that is still maintained"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "household-ware",
+			"forms": [
+				"kitchenware",
+				"tableware",
+				"silverware",
+				"glassware",
+				"earthenware",
+				"stoneware",
+				"tupperware",
+				"homeware",
+				"housewares",
+				"cookware",
+				"dinnerware",
+				"delaware"
+			],
+			"reason": "Plates, pots and other goods for the home, or a US state, that happen to end in ware; the question wants a word from computing",
+			"duringPlay": true
+		},
+		{
+			"id": "part-of-word",
+			"forms": [
+				"soft",
+				"hard",
+				"ware",
+				"wares",
+				"mal",
+				"spy",
+				"wear"
+			],
+			"reason": "Only a piece of a word, or a word that sounds like one; the question wants a whole word that ends in ware",
+			"duringPlay": true
+		},
+		{
+			"id": "software-kinds",
+			"forms": [
+				"open source",
+				"operating system",
+				"app",
+				"freemium",
+				"saas",
+				"drivers",
+				"apps",
+				"anti-virus software",
+				"software engineering",
+				"operating software"
+			],
+			"reason": "A kind of software, a way of selling it or a field of work whose name does not end in ware; the question wants a word that does",
+			"duringPlay": true
+		},
+		{
+			"id": "products",
+			"forms": [
+				"windows",
+				"linux",
+				"microsoft",
+				"norton",
+				"java",
+				"photoshop",
+				"microsoft software"
+			],
+			"reason": "The name of a product, a language, a family of systems or a company; the question wants a word for a kind of software or hardware",
+			"duringPlay": true
+		},
+		{
+			"id": "piracy",
+			"forms": [
+				"warez",
+				"pirated software",
+				"cracked software"
+			],
+			"reason": "Slang for illegally copied software; the word itself does not end in ware",
+			"duringPlay": true
+		},
+		{
+			"id": "malware-kinds",
+			"forms": [
+				"trojan",
+				"virus",
+				"worm",
+				"rootkit",
+				"keylogger",
+				"wiper",
+				"botnet"
+			],
+			"reason": "A kind of harmful program, or a network of machines taken over by one, that does not end in ware; the question wants a word that does",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"crippleware",
+		"careware"
+	],
+	"picks": [
+		"bloatware"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

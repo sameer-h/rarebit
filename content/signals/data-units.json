@@ -1,0 +1,454 @@
+{
+	"set": "data-units",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"bit": {
+			"langs": 102,
+			"views": 132018,
+			"so": null,
+			"links": null
+		},
+		"byte": {
+			"langs": 97,
+			"views": 209190,
+			"so": null,
+			"links": null
+		},
+		"nibble": {
+			"langs": 34,
+			"views": 46686,
+			"so": null,
+			"links": null
+		},
+		"octet": {
+			"langs": 29,
+			"views": 34692,
+			"so": null,
+			"links": null
+		},
+		"word": {
+			"langs": 37,
+			"views": 51258,
+			"so": null,
+			"links": null
+		},
+		"hextet": {
+			"langs": 4,
+			"views": 2790,
+			"so": null,
+			"links": null
+		},
+		"syllable": {
+			"langs": 1,
+			"views": 2322,
+			"so": null,
+			"links": null
+		},
+		"slab": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"shannon": {
+			"langs": 17,
+			"views": 13608,
+			"so": null,
+			"links": null
+		},
+		"nat": {
+			"langs": 19,
+			"views": 14700,
+			"so": null,
+			"links": null
+		},
+		"hartley": {
+			"langs": 12,
+			"views": 6270,
+			"so": null,
+			"links": null
+		},
+		"trit": {
+			"langs": 7,
+			"views": 840,
+			"so": null,
+			"links": null
+		},
+		"tryte": {
+			"langs": 4,
+			"views": 1566,
+			"so": null,
+			"links": null
+		},
+		"dibit": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tribit": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pentad": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sextet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"heptad": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"decabit": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"parcel": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"paragraph": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hexlet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"quadlet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"octlet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"doublet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dword": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"qword": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kilobyte": {
+			"langs": 66,
+			"views": 68712,
+			"so": null,
+			"links": null
+		},
+		"megabyte": {
+			"langs": 67,
+			"views": 92958,
+			"so": null,
+			"links": null
+		},
+		"gigabyte": {
+			"langs": 64,
+			"views": 131034,
+			"so": null,
+			"links": null
+		},
+		"terabyte": {
+			"langs": 52,
+			"views": 13368,
+			"so": null,
+			"links": null
+		},
+		"petabyte": {
+			"langs": 45,
+			"views": 13236,
+			"so": null,
+			"links": null
+		},
+		"exabyte": {
+			"langs": 40,
+			"views": 10902,
+			"so": null,
+			"links": null
+		},
+		"zettabyte": {
+			"langs": 34,
+			"views": 5022,
+			"so": null,
+			"links": null
+		},
+		"yottabyte": {
+			"langs": 36,
+			"views": 5730,
+			"so": null,
+			"links": null
+		},
+		"ronnabyte": {
+			"langs": 8,
+			"views": 210,
+			"so": null,
+			"links": null
+		},
+		"quettabyte": {
+			"langs": 9,
+			"views": 522,
+			"so": null,
+			"links": null
+		},
+		"kilobit": {
+			"langs": 29,
+			"views": 3426,
+			"so": null,
+			"links": null
+		},
+		"megabit": {
+			"langs": 30,
+			"views": 5034,
+			"so": null,
+			"links": null
+		},
+		"gigabit": {
+			"langs": 27,
+			"views": 2190,
+			"so": null,
+			"links": null
+		},
+		"terabit": {
+			"langs": 19,
+			"views": 1050,
+			"so": null,
+			"links": null
+		},
+		"petabit": {
+			"langs": 18,
+			"views": 1254,
+			"so": null,
+			"links": null
+		},
+		"exabit": {
+			"langs": 17,
+			"views": 168,
+			"so": null,
+			"links": null
+		},
+		"zettabit": {
+			"langs": 18,
+			"views": 156,
+			"so": null,
+			"links": null
+		},
+		"yottabit": {
+			"langs": 19,
+			"views": 234,
+			"so": null,
+			"links": null
+		},
+		"ronnabit": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"quettabit": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kibibyte": {
+			"langs": 33,
+			"views": 18336,
+			"so": null,
+			"links": null
+		},
+		"mebibyte": {
+			"langs": 31,
+			"views": 15612,
+			"so": null,
+			"links": null
+		},
+		"gibibyte": {
+			"langs": 29,
+			"views": 10632,
+			"so": null,
+			"links": null
+		},
+		"tebibyte": {
+			"langs": 29,
+			"views": 6066,
+			"so": null,
+			"links": null
+		},
+		"pebibyte": {
+			"langs": 27,
+			"views": 1362,
+			"so": null,
+			"links": null
+		},
+		"exbibyte": {
+			"langs": 28,
+			"views": 6204,
+			"so": null,
+			"links": null
+		},
+		"zebibyte": {
+			"langs": 27,
+			"views": 1236,
+			"so": null,
+			"links": null
+		},
+		"yobibyte": {
+			"langs": 25,
+			"views": 2022,
+			"so": null,
+			"links": null
+		},
+		"robibyte": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"quebibyte": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kibibit": {
+			"langs": 19,
+			"views": 1032,
+			"so": null,
+			"links": null
+		},
+		"mebibit": {
+			"langs": 19,
+			"views": 726,
+			"so": null,
+			"links": null
+		},
+		"gibibit": {
+			"langs": 18,
+			"views": 546,
+			"so": null,
+			"links": null
+		},
+		"tebibit": {
+			"langs": 18,
+			"views": 780,
+			"so": null,
+			"links": null
+		},
+		"pebibit": {
+			"langs": 16,
+			"views": 144,
+			"so": null,
+			"links": null
+		},
+		"exbibit": {
+			"langs": 15,
+			"views": 144,
+			"so": null,
+			"links": null
+		},
+		"zebibit": {
+			"langs": 12,
+			"views": 144,
+			"so": null,
+			"links": null
+		},
+		"yobibit": {
+			"langs": 12,
+			"views": 150,
+			"so": null,
+			"links": null
+		},
+		"robibit": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"quebibit": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"page": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"block": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"nonet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"declet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"deciban": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"brontobyte": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hellabyte": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

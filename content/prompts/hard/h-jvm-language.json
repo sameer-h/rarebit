@@ -1,0 +1,225 @@
+{
+	"id": "h-jvm-language",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name a programming language that runs on the Java virtual machine",
+	"scope": "A programming language that English Wikipedia's List of JVM languages names as running on the Java virtual machine, including Jython and JRuby for the languages they run; not a runtime, engine or library.",
+	"set": "jvm-languages",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"language",
+		"programming",
+		"jvm"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"clojure": [
+			"Clj"
+		],
+		"java": [
+			"Javva",
+			"Java8"
+		],
+		"scala": [
+			"Slaca",
+			"Scala3"
+		],
+		"groovy": [
+			"Gruvy"
+		],
+		"jython": [
+			"Jiton"
+		],
+		"kotlin": [
+			"Kotlin Multiplatform"
+		],
+		"jruby": [
+			"Ruby on JVM"
+		]
+	},
+	"shown": {
+		"java": {
+			"line": "Compiles to bytecode that runs on any Java virtual machine, which is the platform every language on this list shares"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "js-engines",
+			"forms": [
+				"rhino",
+				"nashorn",
+				"graal js",
+				"graaljs",
+				"nashhorn",
+				"rinho",
+				"rhino js"
+			],
+			"reason": "Script engines that run web-page scripting code on the JVM; they are interpreters for a language, not languages of their own",
+			"duringPlay": true
+		},
+		{
+			"id": "clojurescript",
+			"forms": [
+				"clojurescript",
+				"clojure script",
+				"cljs"
+			],
+			"reason": "A variant of a JVM language that compiles to scripts that run in web browsers, so it does not target the JVM",
+			"duringPlay": true
+		},
+		{
+			"id": "jvm-platform",
+			"forms": [
+				"java virtual machine",
+				"jre",
+				"jdk",
+				"openjdk",
+				"hotspot",
+				"graalvm",
+				"java bytecode",
+				"jvm",
+				"bytecode",
+				"jvm bytecode",
+				"jasmin"
+			],
+			"reason": "The runtime, kit or instruction set that these languages run on or compile to, not a language one writes",
+			"duringPlay": true
+		},
+		{
+			"id": "native-languages",
+			"forms": [
+				"c",
+				"c++",
+				"cpp",
+				"rust",
+				"swift",
+				"objective-c",
+				"eiffel"
+			],
+			"reason": "Usually compiled ahead of time to native machine code, directly or by way of C code, rather than to JVM bytecode",
+			"duringPlay": true
+		},
+		{
+			"id": "dotnet-languages",
+			"forms": [
+				"c#",
+				"c sharp",
+				"f#",
+				"f sharp",
+				"vb.net",
+				"csharp"
+			],
+			"reason": "Compiled for Microsoft's .NET runtime, the Common Language Runtime, which is the counterpart of the JVM",
+			"duringPlay": true
+		},
+		{
+			"id": "browser-languages",
+			"forms": [
+				"typescript",
+				"dart",
+				"coffeescript"
+			],
+			"reason": "Compiled to browser scripts or run by its own virtual machine rather than turned into JVM bytecode",
+			"duringPlay": true
+		},
+		{
+			"id": "jvm-tools",
+			"forms": [
+				"gradle",
+				"maven",
+				"ant",
+				"spring",
+				"hibernate",
+				"android",
+				"apache spark",
+				"hadoop",
+				"sbt",
+				"akka",
+				"tomcat",
+				"jenkins",
+				"xtext"
+			],
+			"reason": "A build tool, framework or platform used with JVM languages; you build with it or on it, but it is not a language you write in",
+			"duringPlay": true
+		},
+		{
+			"id": "other-scripting",
+			"forms": [
+				"perl",
+				"lua",
+				"bash",
+				"powershell",
+				"sql"
+			],
+			"reason": "Normally run by its own interpreter rather than on the JVM, and the list of JVM languages does not name it",
+			"duringPlay": true
+		},
+		{
+			"id": "jvm-implementations",
+			"forms": [
+				"kawa",
+				"abcl",
+				"armed bear common lisp",
+				"renjin",
+				"jscheme",
+				"sisc",
+				"jess"
+			],
+			"reason": "An implementation of another language, written in Java; the language it runs is the answer, not the implementation",
+			"duringPlay": true
+		},
+		{
+			"id": "no-article-languages",
+			"forms": [
+				"eta",
+				"frege",
+				"ioke",
+				"judoscript",
+				"luaj",
+				"jacl",
+				"concurnas",
+				"boxlang",
+				"nice",
+				"sleep"
+			],
+			"reason": "A real language for the JVM, but the encyclopedia this game checks its answers against has no article on it, so it is not accepted",
+			"duringPlay": true
+		},
+		{
+			"id": "platform-dsls",
+			"forms": [
+				"pig",
+				"pig latin",
+				"hive",
+				"hiveql",
+				"cypher",
+				"apex",
+				"salesforce apex"
+			],
+			"reason": "A domain-specific language tied to one product (Hadoop, Neo4j or Salesforce) and run by that product, not a general language for the JVM",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"mercury",
+		"e-language"
+	],
+	"picks": [
+		"jruby",
+		"jython"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

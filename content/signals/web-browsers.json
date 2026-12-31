@@ -1,0 +1,555 @@
+{
+	"set": "web-browsers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"chrome": {
+			"langs": 121,
+			"views": 6354216,
+			"so": null
+		},
+		"firefox": {
+			"langs": 137,
+			"views": 951162,
+			"so": null
+		},
+		"safari": {
+			"langs": 77,
+			"views": 529302,
+			"so": null
+		},
+		"edge": {
+			"langs": 1,
+			"views": 296346,
+			"so": null
+		},
+		"internet-explorer": {
+			"langs": 93,
+			"views": 265338,
+			"so": null
+		},
+		"opera": {
+			"langs": 87,
+			"views": 286554,
+			"so": null
+		},
+		"brave": {
+			"langs": 50,
+			"views": 497934,
+			"so": null
+		},
+		"vivaldi": {
+			"langs": 41,
+			"views": 148806,
+			"so": null
+		},
+		"samsung-internet": {
+			"langs": 29,
+			"views": 49278,
+			"so": null
+		},
+		"uc-browser": {
+			"langs": 30,
+			"views": 185340,
+			"so": null
+		},
+		"netscape": {
+			"langs": 51,
+			"views": 103998,
+			"so": null
+		},
+		"mosaic": {
+			"langs": 40,
+			"views": 53472,
+			"so": null
+		},
+		"worldwideweb": {
+			"langs": 33,
+			"views": 50502,
+			"so": null
+		},
+		"lynx": {
+			"langs": 41,
+			"views": 68502,
+			"so": null
+		},
+		"tor-browser": {
+			"langs": 9,
+			"views": 8862,
+			"so": null
+		},
+		"duckduckgo": {
+			"langs": 5,
+			"views": 85254,
+			"so": null
+		},
+		"opera-mini": {
+			"langs": 39,
+			"views": 127356,
+			"so": null
+		},
+		"yandex-browser": {
+			"langs": 27,
+			"views": 71796,
+			"so": null
+		},
+		"qq-browser": {
+			"langs": 5,
+			"views": 15714,
+			"so": null
+		},
+		"360-secure-browser": {
+			"langs": 7,
+			"views": 11490,
+			"so": null
+		},
+		"baidu-browser": {
+			"langs": 3,
+			"views": 6102,
+			"so": null
+		},
+		"maxthon": {
+			"langs": 37,
+			"views": 11772,
+			"so": null
+		},
+		"coc-coc": {
+			"langs": 8,
+			"views": 22170,
+			"so": null
+		},
+		"naver-whale": {
+			"langs": 11,
+			"views": 7146,
+			"so": null
+		},
+		"arc": {
+			"langs": 19,
+			"views": 101184,
+			"so": null
+		},
+		"amazon-silk": {
+			"langs": 13,
+			"views": 16794,
+			"so": null
+		},
+		"konqueror": {
+			"langs": 49,
+			"views": 34380,
+			"so": null
+		},
+		"seamonkey": {
+			"langs": 38,
+			"views": 40236,
+			"so": null
+		},
+		"mozilla-application-suite": {
+			"langs": 28,
+			"views": 15822,
+			"so": null
+		},
+		"camino": {
+			"langs": 28,
+			"views": 6450,
+			"so": null
+		},
+		"galeon": {
+			"langs": 22,
+			"views": 4044,
+			"so": null
+		},
+		"k-meleon": {
+			"langs": 26,
+			"views": 19584,
+			"so": null
+		},
+		"pale-moon": {
+			"langs": 24,
+			"views": 47178,
+			"so": null
+		},
+		"waterfox": {
+			"langs": 25,
+			"views": 98508,
+			"so": null
+		},
+		"midori": {
+			"langs": 27,
+			"views": 32916,
+			"so": null
+		},
+		"gnome-web": {
+			"langs": 34,
+			"views": 31890,
+			"so": null
+		},
+		"falkon": {
+			"langs": 19,
+			"views": 22830,
+			"so": null
+		},
+		"dolphin-browser": {
+			"langs": 18,
+			"views": 9306,
+			"so": null
+		},
+		"puffin": {
+			"langs": 15,
+			"views": 13830,
+			"so": null
+		},
+		"flock": {
+			"langs": 33,
+			"views": 16392,
+			"so": null
+		},
+		"lunascape": {
+			"langs": 15,
+			"views": 5442,
+			"so": null
+		},
+		"sleipnir": {
+			"langs": 15,
+			"views": 8124,
+			"so": null
+		},
+		"omniweb": {
+			"langs": 18,
+			"views": 4854,
+			"so": null
+		},
+		"icab": {
+			"langs": 13,
+			"views": 6594,
+			"so": null
+		},
+		"netfront": {
+			"langs": 12,
+			"views": 7500,
+			"so": null
+		},
+		"nintendo-ds-browser": {
+			"langs": 18,
+			"views": 10320,
+			"so": null
+		},
+		"internet-channel": {
+			"langs": 11,
+			"views": 1662,
+			"so": null
+		},
+		"internet-explorer-mobile": {
+			"langs": 19,
+			"views": 5388,
+			"so": null
+		},
+		"opera-mobile": {
+			"langs": 23,
+			"views": 14430,
+			"so": null
+		},
+		"opera-coast": {
+			"langs": 5,
+			"views": 2442,
+			"so": null
+		},
+		"firefox-focus": {
+			"langs": 21,
+			"views": 17004,
+			"so": null
+		},
+		"chatgpt-atlas": {
+			"langs": 20,
+			"views": 56574,
+			"so": null
+		},
+		"comet": {
+			"langs": 9,
+			"views": 29922,
+			"so": null
+		},
+		"zen-browser": {
+			"langs": 13,
+			"views": 122040,
+			"so": null
+		},
+		"librewolf": {
+			"langs": 17,
+			"views": 106434,
+			"so": null
+		},
+		"floorp": {
+			"langs": 10,
+			"views": 33156,
+			"so": null
+		},
+		"ladybird": {
+			"langs": 12,
+			"views": 63078,
+			"so": null
+		},
+		"dillo": {
+			"langs": 27,
+			"views": 22902,
+			"so": null
+		},
+		"netsurf": {
+			"langs": 15,
+			"views": 24096,
+			"so": null
+		},
+		"links": {
+			"langs": 24,
+			"views": 29460,
+			"so": null
+		},
+		"elinks": {
+			"langs": 16,
+			"views": 11316,
+			"so": null
+		},
+		"w3m": {
+			"langs": 24,
+			"views": 22434,
+			"so": null
+		},
+		"amaya": {
+			"langs": 22,
+			"views": 4056,
+			"so": null
+		},
+		"arachne": {
+			"langs": 15,
+			"views": 7494,
+			"so": null
+		},
+		"cello": {
+			"langs": 11,
+			"views": 5190,
+			"so": null
+		},
+		"erwise": {
+			"langs": 8,
+			"views": 5964,
+			"so": null
+		},
+		"violawww": {
+			"langs": 11,
+			"views": 14388,
+			"so": null
+		},
+		"line-mode-browser": {
+			"langs": 8,
+			"views": 12924,
+			"so": null
+		},
+		"hotjava": {
+			"langs": 12,
+			"views": 4446,
+			"so": null
+		},
+		"epic": {
+			"langs": 12,
+			"views": 9516,
+			"so": null
+		},
+		"torch": {
+			"langs": 9,
+			"views": 26652,
+			"so": null
+		},
+		"comodo-dragon": {
+			"langs": 15,
+			"views": 8184,
+			"so": null
+		},
+		"avast-secure-browser": {
+			"langs": 14,
+			"views": 8406,
+			"so": null
+		},
+		"srware-iron": {
+			"langs": 21,
+			"views": 8346,
+			"so": null
+		},
+		"chromium": {
+			"langs": 53,
+			"views": 346788,
+			"so": null
+		},
+		"ungoogled-chromium": {
+			"langs": 10,
+			"views": 37056,
+			"so": null
+		},
+		"rockmelt": {
+			"langs": 16,
+			"views": 5880,
+			"so": null
+		},
+		"otter": {
+			"langs": 9,
+			"views": 12972,
+			"so": null
+		},
+		"orion": {
+			"langs": 2,
+			"views": 666,
+			"so": null
+		},
+		"gnu-icecat": {
+			"langs": 25,
+			"views": 39336,
+			"so": null
+		},
+		"basilisk": {
+			"langs": 5,
+			"views": 24696,
+			"so": null
+		},
+		"beaker": {
+			"langs": 6,
+			"views": 5082,
+			"so": null
+		},
+		"bolt": {
+			"langs": 8,
+			"views": 3588,
+			"so": null
+		},
+		"salamweb": {
+			"langs": 8,
+			"views": 2592,
+			"so": null
+		},
+		"nokia-browser": {
+			"langs": 7,
+			"views": 2688,
+			"so": null
+		},
+		"aol-explorer": {
+			"langs": 8,
+			"views": 5748,
+			"so": null
+		},
+		"shiira": {
+			"langs": 13,
+			"views": 2364,
+			"so": null
+		},
+		"arora": {
+			"langs": 17,
+			"views": 5184,
+			"so": null
+		},
+		"conkeror": {
+			"langs": 8,
+			"views": 3612,
+			"so": null
+		},
+		"browsh": {
+			"langs": 4,
+			"views": 7140,
+			"so": null
+		},
+		"qutebrowser": {
+			"langs": 7,
+			"views": 18750,
+			"so": null
+		},
+		"uzbl": {
+			"langs": 11,
+			"views": 3792,
+			"so": null
+		},
+		"ghostzilla": {
+			"langs": 7,
+			"views": 1722,
+			"so": null
+		},
+		"gazelle": {
+			"langs": 6,
+			"views": 1014,
+			"so": null
+		},
+		"cm-browser": {
+			"langs": 6,
+			"views": 3516,
+			"so": null
+		},
+		"naenara": {
+			"langs": 10,
+			"views": 0,
+			"so": null
+		},
+		"mullvad-browser": {
+			"langs": 2,
+			"views": 4344,
+			"so": null
+		},
+		"dia": {
+			"langs": 0,
+			"views": null,
+			"so": null
+		},
+		"aloha-browser": {
+			"langs": 1,
+			"views": null,
+			"so": null
+		},
+		"huawei-browser": {
+			"langs": 1,
+			"views": null,
+			"so": null
+		},
+		"avant-browser": {
+			"langs": 22,
+			"views": null,
+			"so": null
+		},
+		"android-browser": {
+			"langs": 1,
+			"views": null,
+			"so": null
+		},
+		"nintendo-3ds-browser": {
+			"langs": 7,
+			"views": 1554,
+			"so": null
+		},
+		"playstation-browser": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"slimbrowser": {
+			"langs": 10,
+			"views": 5856,
+			"so": null
+		},
+		"slimjet": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"sogou-browser": {
+			"langs": 1,
+			"views": null,
+			"so": null
+		},
+		"iridium": {
+			"langs": 2,
+			"views": null,
+			"so": null
+		},
+		"rekonq": {
+			"langs": 16,
+			"views": null,
+			"so": null
+		}
+	}
+}

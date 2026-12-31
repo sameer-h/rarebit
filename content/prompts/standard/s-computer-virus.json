@@ -1,0 +1,145 @@
+{
+	"id": "s-computer-virus",
+	"round": "standard",
+	"track": "past",
+	"text": "Name a computer virus or worm",
+	"scope": "A named malicious program with an article of its own on English Wikipedia that the encyclopedia's timeline of notable computer viruses and worms names: a virus, a worm, or a Trojan or ransomware program people call a virus; a kind of malware, an attack or incident, a hacker group or person, a spyware product, an antivirus program and anything with no article of its own do not count.",
+	"set": "computer-viruses",
+	"only": null,
+	"help": "A harmful program with its own name, old or new. Antivirus software does not count.",
+	"affixes": [
+		"virus",
+		"worm",
+		"computer",
+		"malware",
+		"trojan",
+		"ransomware",
+		"botnet"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "kinds-of-malware",
+			"forms": [
+				"trojan",
+				"trojan horse",
+				"ransomware",
+				"spyware",
+				"adware",
+				"rootkit",
+				"botnet",
+				"keylogger",
+				"backdoor",
+				"logic bomb",
+				"wiper",
+				"macro virus",
+				"boot sector virus",
+				"polymorphic virus",
+				"scareware",
+				"malware",
+				"antivirus"
+			],
+			"reason": "A kind of harmful program, not one named example; the question asks for a particular program with its own name",
+			"duringPlay": true
+		},
+		{
+			"id": "security-software",
+			"forms": [
+				"norton",
+				"mcafee",
+				"kaspersky",
+				"avast",
+				"malwarebytes",
+				"windows defender",
+				"defender",
+				"clamav",
+				"avg",
+				"bitdefender"
+			],
+			"reason": "Security software that finds and removes harmful programs; it protects computers rather than harming them",
+			"duringPlay": true
+		},
+		{
+			"id": "software-flaws",
+			"forms": [
+				"heartbleed",
+				"shellshock",
+				"log4shell",
+				"spectre",
+				"meltdown",
+				"eternalblue",
+				"zero day",
+				"y2k",
+				"y2k bug",
+				"millennium bug"
+			],
+			"reason": "A weakness or bug in software or hardware, not a program written to cause harm, though harmful programs may use such weaknesses",
+			"duringPlay": true
+		},
+		{
+			"id": "attack-methods",
+			"forms": [
+				"phishing",
+				"spear phishing",
+				"ddos",
+				"dos attack",
+				"sql injection",
+				"social engineering",
+				"brute force",
+				"man in the middle",
+				"spoofing",
+				"spam",
+				"scam"
+			],
+			"reason": "A way of attacking or tricking people or websites; it is a method, not a named program",
+			"duringPlay": true
+		},
+		{
+			"id": "hacker-groups",
+			"forms": [
+				"anonymous",
+				"lulzsec",
+				"lazarus group",
+				"shadow brokers",
+				"equation group",
+				"fancy bear",
+				"cozy bear",
+				"apt28",
+				"apt29"
+			],
+			"reason": "A group of hackers, not a program; the question wants the harmful program itself",
+			"duringPlay": true
+		},
+		{
+			"id": "spying-products",
+			"forms": [
+				"pegasus",
+				"pegasus spyware",
+				"bonzi buddy",
+				"sony rootkit",
+				"finfisher"
+			],
+			"reason": "Software that spied, annoyed or hid on a computer without being built to copy itself from one machine to the next",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"cabir",
+		"happy99",
+		"christmas-tree-exec"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

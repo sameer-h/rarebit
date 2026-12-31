@@ -1,0 +1,848 @@
+{
+	"id": "browser-engines",
+	"title": "Browser and JavaScript engines",
+	"rule": "curated",
+	"scope": "A software engine that draws web pages (a browser engine) or runs JavaScript (a JavaScript engine), past or present, which English Wikipedia's Comparison of browser engines or List of JavaScript engines names or whose own article calls it one, but not the browsers that use them, runtimes, frameworks, parts inside an engine, or other kinds of engine.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "webkit",
+			"label": "WebKit",
+			"wikidata": "Q654034",
+			"aliases": [
+				"WebKit2"
+			],
+			"explain": {
+				"hard": "Apple's fork of KDE's KHTML for Safari; Apple has made every iOS browser, Chrome included, use it (lifted in the EU in 2024)"
+			},
+			"link": "https://en.wikipedia.org/wiki/WebKit",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "WebKit",
+				"so": "webkit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blink",
+			"label": "Blink",
+			"wikidata": "Q9603949",
+			"aliases": [],
+			"explain": {
+				"hard": "Google's 2013 fork of WebKit for Chrome's multi-process design; named partly for the old blink HTML element it never implemented"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blink_(browser_engine)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Blink (browser engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "servo",
+			"label": "Servo",
+			"wikidata": "Q7455927",
+			"aliases": [
+				"Mozilla Servo"
+			],
+			"explain": {
+				"hard": "Experimental Rust engine begun at Mozilla in 2012 that hands rendering, layout and image decoding to parallel tasks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Servo_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Servo (software)",
+				"so": "servo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "khtml",
+			"label": "KHTML",
+			"wikidata": "Q658029",
+			"aliases": [],
+			"explain": {
+				"hard": "KDE's engine for the Konqueror browser, which Apple forked in 2001 to start WebKit"
+			},
+			"link": "https://en.wikipedia.org/wiki/KHTML",
+			"facts": {},
+			"lookup": {
+				"wiki": "KHTML"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tkhtml",
+			"label": "Tkhtml",
+			"wikidata": "Q4051530",
+			"aliases": [],
+			"explain": {
+				"hard": "Browser engine written in C on the Tk toolkit, used by the Hv3 browser; Python's TkinterWeb package can still embed it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tkhtml",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tkhtml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "libweb",
+			"label": "LibWeb",
+			"wikidata": null,
+			"aliases": [
+				"Ladybird engine",
+				"Ladybird LibWeb"
+			],
+			"explain": {
+				"hard": "The engine of the Ladybird browser, adapted from libraries first written for SerenityOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Browser_engine#Notable_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "goanna",
+			"label": "Goanna",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A fork of Gecko by M. C. Straver that draws pages in Pale Moon, Basilisk and K-Meleon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comparison_of_browser_engines#General_information",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mariner",
+			"label": "Mariner",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Netscape's improved version of its old layout engine, planned for Communicator 5.0 and dropped in 1998 when Netscape chose Gecko"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gecko_(software)#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flow",
+			"label": "Flow",
+			"wikidata": "Q106362772",
+			"aliases": [
+				"Ekioh Flow"
+			],
+			"explain": {
+				"hard": "Cambridge firm Ekioh's own engine for low-power and embedded devices such as the Raspberry Pi, drawing everything on the GPU"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flow_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flow (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trident",
+			"label": "Trident",
+			"wikidata": "Q432145",
+			"aliases": [
+				"MSHTML"
+			],
+			"explain": {
+				"hard": "Microsoft's Internet Explorer engine from version 4, also called MSHTML; Windows 98 to 2000 used it for the file manager too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trident_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trident (software)",
+				"so": "trident"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edgehtml",
+			"label": "EdgeHTML",
+			"wikidata": "Q19668903",
+			"aliases": [],
+			"explain": {
+				"hard": "Microsoft's 2014 fork of Trident for Windows 10's Edge, set aside when Edge moved to Chromium and Blink"
+			},
+			"link": "https://en.wikipedia.org/wiki/EdgeHTML",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "EdgeHTML"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "presto",
+			"label": "Presto",
+			"wikidata": "Q1074972",
+			"aliases": [],
+			"explain": {
+				"hard": "Opera's own engine from Opera 7 in 2003 until Opera 15 moved to Blink in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Presto_(browser_engine)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Presto (browser engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tasman",
+			"label": "Tasman",
+			"wikidata": "Q1091643",
+			"aliases": [],
+			"explain": {
+				"hard": "Microsoft's engine for Internet Explorer 5 on the Mac, once rated the best of its day at following the W3C's web standards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tasman_(browser_engine)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tasman (browser engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "v8",
+			"label": "V8",
+			"wikidata": "Q574992",
+			"aliases": [
+				"Chrome V8"
+			],
+			"explain": {
+				"hard": "Google's engine behind Chrome and Node.js, which runs JavaScript through the Ignition interpreter and the TurboFan optimiser"
+			},
+			"link": "https://en.wikipedia.org/wiki/V8_(JavaScript_engine)",
+			"facts": {},
+			"lookup": {
+				"wiki": "V8 (JavaScript engine)",
+				"so": "v8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spidermonkey",
+			"label": "SpiderMonkey",
+			"wikidata": "Q1848400",
+			"aliases": [],
+			"explain": {
+				"hard": "Mozilla's engine, a rewrite of Netscape's original; its TraceMonkey compiler was the first JavaScript JIT"
+			},
+			"link": "https://en.wikipedia.org/wiki/SpiderMonkey",
+			"facts": {},
+			"lookup": {
+				"wiki": "SpiderMonkey",
+				"so": "spidermonkey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "javascriptcore",
+			"label": "JavaScriptCore",
+			"wikidata": "Q1058028",
+			"aliases": [
+				"JSC",
+				"Nitro"
+			],
+			"explain": {
+				"hard": "Safari's engine, forked from KJS in 2001; the Bun runtime runs on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {
+				"so": "javascriptcore"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chakra",
+			"label": "Chakra",
+			"wikidata": "Q23771532",
+			"aliases": [
+				"ChakraCore"
+			],
+			"explain": {
+				"hard": "Microsoft's engine for Edge Legacy, open-sourced as ChakraCore in 2016 and left to the community after 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chakra_(JavaScript_engine)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chakra (JavaScript engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chakra-ie",
+			"label": "Chakra (Internet Explorer)",
+			"wikidata": "Q1106179",
+			"aliases": [
+				"JScript9",
+				"Chakra JScript9",
+				"IE Chakra"
+			],
+			"explain": {
+				"hard": "Engine of Internet Explorer 9 to 11, previewed at MIX 10 in 2010; a copy still ships in Windows 11 as JScript9Legacy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chakra_(JScript_engine)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chakra (JScript engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nashorn",
+			"label": "Nashorn",
+			"wikidata": "Q6966885",
+			"aliases": [],
+			"explain": {
+				"hard": "Oracle's engine for JDK 8, which used the invokedynamic instruction to beat Rhino; removed from the JDK in 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nashorn_(JavaScript_engine)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nashorn (JavaScript engine)",
+				"so": "nashorn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graaljs",
+			"label": "GraalJS",
+			"wikidata": "Q138808494",
+			"aliases": [],
+			"explain": {
+				"hard": "GraalVM's engine, built on the Truffle framework by partially evaluating an interpreter"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {
+				"so": "graaljs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jerryscript",
+			"label": "JerryScript",
+			"wikidata": "Q24264077",
+			"aliases": [],
+			"explain": {
+				"hard": "Samsung's engine for tiny microcontrollers with under 64 KB of memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/JerryScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "JerryScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kjs",
+			"label": "KJS",
+			"wikidata": "Q944678",
+			"aliases": [],
+			"explain": {
+				"hard": "Konqueror's JavaScript engine, forked in 2001 into JavaScriptCore and removed from KDE Plasma in version 6"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jscript",
+			"label": "JScript",
+			"wikidata": "Q553514",
+			"aliases": [
+				"Microsoft JScript"
+			],
+			"explain": {
+				"hard": "Microsoft's dialect of the ECMAScript standard, first supported in Internet Explorer 3.0 in August 1996; version 9.0 came with IE 9"
+			},
+			"link": "https://en.wikipedia.org/wiki/JScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "JScript",
+				"so": "jscript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jscript-net",
+			"label": "JScript .NET",
+			"wikidata": "Q1417175",
+			"aliases": [
+				"JScript.NET"
+			],
+			"explain": {
+				"hard": "Microsoft's JScript for the .NET Framework, built for ASP.NET with many unique .NET features and dropped from modern .NET"
+			},
+			"link": "https://en.wikipedia.org/wiki/JScript_.NET",
+			"facts": {},
+			"lookup": {
+				"wiki": "JScript .NET",
+				"so": "jscript.net"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "carakan",
+			"label": "Carakan",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Opera's engine for versions 10.50 to 12, with register-based bytecode and a JIT compiler"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qtscript",
+			"label": "QtScript",
+			"wikidata": "Q2562193",
+			"aliases": [],
+			"explain": {
+				"hard": "Qt's scripting engine, built on JavaScriptCore with signal and slot connections; dropped in Qt 6.5"
+			},
+			"link": "https://en.wikipedia.org/wiki/QtScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "QtScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "espruino",
+			"label": "Espruino",
+			"wikidata": "Q55611041",
+			"aliases": [],
+			"explain": {
+				"hard": "Interpreter for microcontrollers that runs in under 8 kB of RAM by executing straight from source text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Espruino",
+			"facts": {},
+			"lookup": {
+				"wiki": "Espruino"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quickjs",
+			"label": "QuickJS",
+			"wikidata": "Q127038098",
+			"aliases": [],
+			"explain": {
+				"hard": "Fabrice Bellard's small engine, which can precompile scripts into a standalone executable with no dependencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {
+				"so": "quickjs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mujs",
+			"label": "MuJS",
+			"wikidata": "Q117023382",
+			"aliases": [],
+			"explain": {
+				"hard": "A small embeddable ES5 interpreter, written for the MuPDF viewer"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hermes",
+			"label": "Hermes",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Facebook's engine for React Native, which precompiles JavaScript to bytecode ahead of time to speed up app start"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {
+				"so": "hermes"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duktape",
+			"label": "Duktape",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A tiny embeddable engine written in C; the NetSurf browser uses it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {
+				"so": "duktape"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xs",
+			"label": "XS",
+			"wikidata": null,
+			"aliases": [
+				"Moddable XS"
+			],
+			"explain": {
+				"hard": "Engine for microcontrollers, begun at Kinoma for its IoT framework and now kept by Moddable"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "libjs",
+			"label": "LibJS",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Engine of SerenityOS and Ladybird, first an AST-walking interpreter and later a bytecode VM"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "v4",
+			"label": "V4",
+			"wikidata": null,
+			"aliases": [
+				"QJSEngine",
+				"Qt V4"
+			],
+			"explain": {
+				"hard": "Qt's own engine for QML, which replaced a wrapper around V8 in Qt 5.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "escargot",
+			"label": "Escargot",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Samsung's lightweight engine aimed at resource-limited devices such as phones and TVs"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "otto",
+			"label": "otto",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "ES5 engine written in pure Go, whose regular expressions are Go's own and so depart from the standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "goja",
+			"label": "Goja",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Pure-Go engine inspired by otto, used by Ethereum's official Go implementation"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "boa-js",
+			"label": "Boa",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Engine written in Rust that implements much of ES2025 without a JIT compiler"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kiesel",
+			"label": "Kiesel",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "An engine written in the Zig language by Linus Groh"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "engine262",
+			"label": "engine262",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "An engine written in TypeScript as a reference implementation, for exploring the language itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#List",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mocha",
+			"label": "Mocha",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Brendan Eich's first JavaScript engine, prototyped in a ten-day sprint in 1995 for Netscape Navigator 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linear-a",
+			"label": "Linear A",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Opera's JavaScript engine for versions 4 to 6, from 2000 to 2002, ahead of Linear B"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linear-b",
+			"label": "Linear B",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Opera's engine from version 7 to 9.27, the one that implemented complete ECMAScript support"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "futhark",
+			"label": "Futhark",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Opera's engine for versions 9.50 to 10.20, between Linear B and Carakan"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "epimetheus",
+			"label": "Epimetheus",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Netscape's experimental engine for its planned JavaScript 2.0, aimed at the ES4 proposal"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "narcissus",
+			"label": "Narcissus",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A JavaScript engine written in JavaScript by Brendan Eich, used to try out features for ES6"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scriptease",
+			"label": "ScriptEase",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Old proprietary engine, last updated in 2003, whose one notable use is in the James Webb Space Telescope"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_JavaScript_engines#Historical_engines",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"gecko",
+		"rhino",
+		"tamarin",
+		"netsurf",
+		"netfront"
+	]
+}

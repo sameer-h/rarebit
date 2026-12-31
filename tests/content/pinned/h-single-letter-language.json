@@ -1,0 +1,23 @@
+[
+	["C", "accept c"],
+	["c language", "accept c"],
+	["the C programming language", "accept c"],
+	["R lang", "accept r-language"],
+	["r", "accept r-language"],
+	["D", "accept d-language"],
+	["dlang", "accept d-language"],
+	["J language", "accept j-language"],
+	["K", "accept k-language"],
+	["q", "accept q-language"],
+	["S-PLUS", "accept s-language"],
+	["vlang", "accept v-language"],
+	["B language", "accept b"],
+	["M", "accept mumps"],
+	["H", "accept language-h"],
+	["e", "accept e-language"],
+	["C++", "wrong"],
+	["C#", "wrong"],
+	["Go", "wrong"],
+	["x", "wrong"],
+	["idk", "no"]
+]

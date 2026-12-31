@@ -1,0 +1,580 @@
+{
+	"set": "early-languages",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"plankalkul": {
+			"langs": 25,
+			"views": 28884,
+			"so": null
+		},
+		"short-code": {
+			"langs": 6,
+			"views": 4926,
+			"so": null
+		},
+		"autocode": {
+			"langs": 10,
+			"views": 8664,
+			"so": null
+		},
+		"speedcoding": {
+			"langs": 5,
+			"views": 14952,
+			"so": null
+		},
+		"superplan": {
+			"langs": 2,
+			"views": 2976,
+			"so": null
+		},
+		"laning-and-zierler-system": {
+			"langs": 2,
+			"views": 2112,
+			"so": null
+		},
+		"address-programming-language": {
+			"langs": 9,
+			"views": 2880,
+			"so": null
+		},
+		"flow-matic": {
+			"langs": 13,
+			"views": 20826,
+			"so": null
+		},
+		"arith-matic": {
+			"langs": 3,
+			"views": 1536,
+			"so": null
+		},
+		"ipl": {
+			"langs": 9,
+			"views": 8490,
+			"so": null
+		},
+		"fortran": {
+			"langs": 84,
+			"views": 249366,
+			"so": 13196
+		},
+		"comtran": {
+			"langs": 2,
+			"views": 2814,
+			"so": null
+		},
+		"comit": {
+			"langs": 9,
+			"views": 1896,
+			"so": null
+		},
+		"george": {
+			"langs": 1,
+			"views": 1302,
+			"so": null
+		},
+		"math-matic": {
+			"langs": 4,
+			"views": 1662,
+			"so": null
+		},
+		"lisp": {
+			"langs": 73,
+			"views": 287118,
+			"so": 7050
+		},
+		"algol": {
+			"langs": 57,
+			"views": 51300,
+			"so": 22
+		},
+		"algol-58": {
+			"langs": 9,
+			"views": 14352,
+			"so": null
+		},
+		"neliac": {
+			"langs": 1,
+			"views": 738,
+			"so": null
+		},
+		"cobol": {
+			"langs": 76,
+			"views": 257370,
+			"so": 1800
+		},
+		"rpg": {
+			"langs": 25,
+			"views": 25470,
+			"so": null
+		},
+		"mad": {
+			"langs": 4,
+			"views": 3732,
+			"so": null
+		},
+		"fact": {
+			"langs": 2,
+			"views": 900,
+			"so": null
+		},
+		"apt": {
+			"langs": 6,
+			"views": 4368,
+			"so": null
+		},
+		"jovial": {
+			"langs": 15,
+			"views": 12096,
+			"so": null
+		},
+		"algol-60": {
+			"langs": 21,
+			"views": 31596,
+			"so": null
+		},
+		"gpss": {
+			"langs": 8,
+			"views": 5724,
+			"so": null
+		},
+		"slip": {
+			"langs": 4,
+			"views": 6882,
+			"so": null
+		},
+		"teco": {
+			"langs": 17,
+			"views": 11142,
+			"so": 1
+		},
+		"snobol": {
+			"langs": 23,
+			"views": 174732,
+			"so": 4
+		},
+		"simscript": {
+			"langs": 5,
+			"views": 3372,
+			"so": 2
+		},
+		"simula": {
+			"langs": 37,
+			"views": 34314,
+			"so": null
+		},
+		"language-h": {
+			"langs": 2,
+			"views": 1548,
+			"so": null
+		},
+		"corc": {
+			"langs": 2,
+			"views": 468,
+			"so": null
+		},
+		"formac": {
+			"langs": 5,
+			"views": 1428,
+			"so": null
+		},
+		"joss": {
+			"langs": 7,
+			"views": 5340,
+			"so": null
+		},
+		"cpl": {
+			"langs": 20,
+			"views": 10362,
+			"so": null
+		},
+		"trac": {
+			"langs": 5,
+			"views": 1968,
+			"so": null
+		},
+		"coral": {
+			"langs": 5,
+			"views": 2394,
+			"so": null
+		},
+		"p-double-prime": {
+			"langs": 6,
+			"views": 12426,
+			"so": null
+		},
+		"lyapas": {
+			"langs": 3,
+			"views": 816,
+			"so": null
+		},
+		"mimic": {
+			"langs": 1,
+			"views": 1272,
+			"so": null
+		},
+		"pl-i": {
+			"langs": 37,
+			"views": 63402,
+			"so": 34
+		},
+		"basic": {
+			"langs": 89,
+			"views": 176646,
+			"so": 872
+		},
+		"ambit": {
+			"langs": 1,
+			"views": 444,
+			"so": null
+		},
+		"apl": {
+			"langs": 49,
+			"views": 82974,
+			"so": 395
+		},
+		"euler": {
+			"langs": 9,
+			"views": 2580,
+			"so": null
+		},
+		"atlas-autocode": {
+			"langs": 4,
+			"views": 1416,
+			"so": null
+		},
+		"telcomp": {
+			"langs": 3,
+			"views": 690,
+			"so": null
+		},
+		"iswim": {
+			"langs": 9,
+			"views": 3372,
+			"so": null
+		},
+		"algol-w": {
+			"langs": 11,
+			"views": 6186,
+			"so": null
+		},
+		"mumps": {
+			"langs": 14,
+			"views": 40398,
+			"so": 90
+		},
+		"edinburgh-imp": {
+			"langs": 2,
+			"views": 1296,
+			"so": null
+		},
+		"pl360": {
+			"langs": 4,
+			"views": 1806,
+			"so": null
+		},
+		"bcpl": {
+			"langs": 35,
+			"views": 38730,
+			"so": 9
+		},
+		"xpl": {
+			"langs": 3,
+			"views": 3378,
+			"so": null
+		},
+		"interlisp": {
+			"langs": 7,
+			"views": 3900,
+			"so": null
+		},
+		"absys": {
+			"langs": 6,
+			"views": 534,
+			"so": null
+		},
+		"logo": {
+			"langs": 49,
+			"views": 69906,
+			"so": null
+		},
+		"pal": {
+			"langs": 2,
+			"views": 1560,
+			"so": null
+		},
+		"cms-2": {
+			"langs": 3,
+			"views": 2562,
+			"so": null
+		},
+		"refal": {
+			"langs": 6,
+			"views": 4134,
+			"so": null
+		},
+		"analitik": {
+			"langs": 4,
+			"views": 768,
+			"so": null
+		},
+		"focal": {
+			"langs": 6,
+			"views": 5820,
+			"so": null
+		},
+		"pilot": {
+			"langs": 4,
+			"views": 2916,
+			"so": null
+		},
+		"algol-68": {
+			"langs": 21,
+			"views": 26850,
+			"so": null
+		},
+		"ttm": {
+			"langs": 1,
+			"views": 966,
+			"so": null
+		},
+		"b": {
+			"langs": 39,
+			"views": 115410,
+			"so": null
+		},
+		"setl": {
+			"langs": 9,
+			"views": 5130,
+			"so": null
+		},
+		"planner": {
+			"langs": 8,
+			"views": 3852,
+			"so": null
+		},
+		"ppl": {
+			"langs": 1,
+			"views": 1716,
+			"so": null
+		},
+		"tutor": {
+			"langs": 2,
+			"views": 1908,
+			"so": null
+		},
+		"basic-plus": {
+			"langs": 3,
+			"views": 2352,
+			"so": null
+		},
+		"pop-2": {
+			"langs": 2,
+			"views": 4500,
+			"so": null
+		},
+		"bliss": {
+			"langs": 12,
+			"views": 8016,
+			"so": null
+		},
+		"dibol": {
+			"langs": 4,
+			"views": 2100,
+			"so": null
+		},
+		"forth": {
+			"langs": 38,
+			"views": 86322,
+			"so": 304
+		},
+		"pascal": {
+			"langs": 80,
+			"views": 151236,
+			"so": 2512
+		},
+		"sail": {
+			"langs": 3,
+			"views": 2514,
+			"so": null
+		},
+		"mdl": {
+			"langs": 2,
+			"views": 4476,
+			"so": null
+		},
+		"pl-11": {
+			"langs": 2,
+			"views": 978,
+			"so": null
+		},
+		"cdl": {
+			"langs": 3,
+			"views": 1794,
+			"so": null
+		},
+		"c": {
+			"langs": 129,
+			"views": 1561764,
+			"so": 408008
+		},
+		"pl-m": {
+			"langs": 17,
+			"views": 17604,
+			"so": null
+		},
+		"sasl": {
+			"langs": 4,
+			"views": 1848,
+			"so": null
+		},
+		"rtl-2": {
+			"langs": 2,
+			"views": 690,
+			"so": null
+		},
+		"smalltalk": {
+			"langs": 48,
+			"views": 112752,
+			"so": 1719
+		},
+		"prolog": {
+			"langs": 61,
+			"views": 108102,
+			"so": 13460
+		},
+		"el-76": {
+			"langs": 2,
+			"views": 1110,
+			"so": null
+		},
+		"ml": {
+			"langs": 33,
+			"views": 58458,
+			"so": null
+		},
+		"cs-4": {
+			"langs": 2,
+			"views": 288,
+			"so": null
+		},
+		"sed": {
+			"langs": 34,
+			"views": 46548,
+			"so": 28986
+		},
+		"grass": {
+			"langs": 3,
+			"views": 2394,
+			"so": null
+		},
+		"elan": {
+			"langs": 2,
+			"views": 1128,
+			"so": null
+		},
+		"sql": {
+			"langs": 91,
+			"views": 317508,
+			"so": null
+		},
+		"prose": {
+			"langs": 1,
+			"views": 726,
+			"so": null
+		},
+		"sp-k": {
+			"langs": 1,
+			"views": 672,
+			"so": null
+		},
+		"lil": {
+			"langs": 1,
+			"views": 408,
+			"so": null
+		},
+		"lis": {
+			"langs": 1,
+			"views": 786,
+			"so": null
+		},
+		"pl-b": {
+			"langs": 3,
+			"views": 1968,
+			"so": null
+		},
+		"hal-s": {
+			"langs": 6,
+			"views": 6786,
+			"so": null
+		},
+		"paf": {
+			"langs": 2,
+			"views": 114,
+			"so": null
+		},
+		"jcl": {
+			"langs": 20,
+			"views": 15708,
+			"so": 494
+		},
+		"tmg": {
+			"langs": 5,
+			"views": 4134,
+			"so": null
+		},
+		"maclisp": {
+			"langs": 14,
+			"views": 5628,
+			"so": null
+		},
+		"pl-c": {
+			"langs": 2,
+			"views": 3546,
+			"so": null
+		},
+		"altran": {
+			"langs": 5,
+			"views": 2814,
+			"so": null
+		},
+		"cgol": {
+			"langs": 1,
+			"views": 1374,
+			"so": null
+		},
+		"basic-8": {
+			"langs": 1,
+			"views": 702,
+			"so": null
+		},
+		"concurrent-pascal": {
+			"langs": 2,
+			"views": 1530,
+			"so": null
+		},
+		"g-code": {
+			"langs": 28,
+			"views": 67578,
+			"so": null
+		},
+		"tree-meta": {
+			"langs": 2,
+			"views": 1020,
+			"so": null
+		},
+		"alcor": {
+			"langs": 1,
+			"views": 672,
+			"so": null
+		},
+		"intercal": {
+			"langs": 24,
+			"views": 28944,
+			"so": 3
+		}
+	}
+}

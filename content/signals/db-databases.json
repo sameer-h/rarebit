@@ -1,0 +1,358 @@
+{
+	"set": "db-databases",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"mongodb": {
+			"langs": 39,
+			"views": 188076,
+			"so": 175153,
+			"links": null
+		},
+		"dynamodb": {
+			"langs": 16,
+			"views": 26526,
+			"so": 14308,
+			"links": null
+		},
+		"rocksdb": {
+			"langs": 7,
+			"views": 18852,
+			"so": 504,
+			"links": null
+		},
+		"leveldb": {
+			"langs": 9,
+			"views": 12636,
+			"so": 411,
+			"links": null
+		},
+		"duckdb": {
+			"langs": 7,
+			"views": 73008,
+			"so": 505,
+			"links": null
+		},
+		"couchdb": {
+			"langs": 17,
+			"views": 12372,
+			"so": 6126,
+			"links": null
+		},
+		"mariadb": {
+			"langs": 35,
+			"views": 79056,
+			"so": 14582,
+			"links": null
+		},
+		"cockroachdb": {
+			"langs": 3,
+			"views": 34962,
+			"so": 467,
+			"links": null
+		},
+		"arangodb": {
+			"langs": 6,
+			"views": 9996,
+			"so": 1961,
+			"links": null
+		},
+		"orientdb": {
+			"langs": 7,
+			"views": 4074,
+			"so": 2668,
+			"links": null
+		},
+		"rethinkdb": {
+			"langs": 6,
+			"views": 3060,
+			"so": 1427,
+			"links": null
+		},
+		"ravendb": {
+			"langs": 8,
+			"views": 3564,
+			"so": 2532,
+			"links": null
+		},
+		"foundationdb": {
+			"langs": 7,
+			"views": 11616,
+			"so": 37,
+			"links": null
+		},
+		"influxdb": {
+			"langs": 10,
+			"views": 35322,
+			"so": 2920,
+			"links": null
+		},
+		"timescaledb": {
+			"langs": 2,
+			"views": 23766,
+			"so": 775,
+			"links": null
+		},
+		"scylladb": {
+			"langs": 11,
+			"views": 18564,
+			"so": 381,
+			"links": null
+		},
+		"yugabytedb": {
+			"langs": 1,
+			"views": 16014,
+			"so": 370,
+			"links": null
+		},
+		"tidb": {
+			"langs": 3,
+			"views": 12414,
+			"so": 102,
+			"links": null
+		},
+		"voltdb": {
+			"langs": 4,
+			"views": 5364,
+			"so": 153,
+			"links": null
+		},
+		"monetdb": {
+			"langs": 3,
+			"views": 3744,
+			"so": 447,
+			"links": null
+		},
+		"hsqldb": {
+			"langs": 17,
+			"views": 5898,
+			"so": 2538,
+			"links": null
+		},
+		"cosmos-db": {
+			"langs": 5,
+			"views": 18618,
+			"so": 7774,
+			"links": null
+		},
+		"simpledb": {
+			"langs": 9,
+			"views": 2898,
+			"so": 387,
+			"links": null
+		},
+		"documentdb": {
+			"langs": 7,
+			"views": 3336,
+			"so": null,
+			"links": null
+		},
+		"berkeley-db": {
+			"langs": 17,
+			"views": 21516,
+			"so": 493,
+			"links": null
+		},
+		"sqream-db": {
+			"langs": 1,
+			"views": 1152,
+			"so": null,
+			"links": null
+		},
+		"gaussdb": {
+			"langs": 1,
+			"views": 2928,
+			"so": null,
+			"links": null
+		},
+		"cratedb": {
+			"langs": 2,
+			"views": 3618,
+			"so": 139,
+			"links": null
+		},
+		"questdb": {
+			"langs": 1,
+			"views": 0,
+			"so": 282,
+			"links": null
+		},
+		"terminusdb": {
+			"langs": 1,
+			"views": 5310,
+			"so": 2,
+			"links": null
+		},
+		"typedb": {
+			"langs": 1,
+			"views": 2424,
+			"so": null,
+			"links": null
+		},
+		"flockdb": {
+			"langs": 1,
+			"views": 1368,
+			"so": 7,
+			"links": null
+		},
+		"memcachedb": {
+			"langs": 4,
+			"views": 888,
+			"so": 37,
+			"links": null
+		},
+		"lmdb": {
+			"langs": 4,
+			"views": 38502,
+			"so": 260,
+			"links": null
+		},
+		"objectdb": {
+			"langs": 2,
+			"views": 1476,
+			"so": 105,
+			"links": null
+		},
+		"objectivity-db": {
+			"langs": 1,
+			"views": 1368,
+			"so": null,
+			"links": null
+		},
+		"extremedb": {
+			"langs": 1,
+			"views": 1626,
+			"so": null,
+			"links": null
+		},
+		"infinitydb": {
+			"langs": 2,
+			"views": 960,
+			"so": null,
+			"links": null
+		},
+		"soliddb": {
+			"langs": 2,
+			"views": 1320,
+			"so": null,
+			"links": null
+		},
+		"nexusdb": {
+			"langs": 2,
+			"views": 1266,
+			"so": 40,
+			"links": null
+		},
+		"nuodb": {
+			"langs": 1,
+			"views": 1986,
+			"so": 42,
+			"links": null
+		},
+		"maxdb": {
+			"langs": 9,
+			"views": 6576,
+			"so": 18,
+			"links": null
+		},
+		"sones-graphdb": {
+			"langs": 1,
+			"views": 378,
+			"so": null,
+			"links": null
+		},
+		"chromadb": {
+			"langs": 3,
+			"views": 9444,
+			"so": 266,
+			"links": null
+		},
+		"indexeddb": {
+			"langs": 8,
+			"views": 12924,
+			"so": 2361,
+			"links": null
+		},
+		"imdb": {
+			"langs": 131,
+			"views": 639132,
+			"so": 398,
+			"links": null
+		},
+		"igdb": {
+			"langs": 11,
+			"views": 8946,
+			"so": null,
+			"links": null
+		},
+		"moddb": {
+			"langs": 15,
+			"views": 1746,
+			"so": null,
+			"links": null
+		},
+		"indiedb": {
+			"langs": 3,
+			"views": 360,
+			"so": null,
+			"links": null
+		},
+		"cddb": {
+			"langs": 12,
+			"views": 11016,
+			"so": null,
+			"links": null
+		},
+		"freedb": {
+			"langs": 15,
+			"views": 6738,
+			"so": null,
+			"links": null
+		},
+		"ibdb": {
+			"langs": 48,
+			"views": 29874,
+			"so": null,
+			"links": null
+		},
+		"isfdb": {
+			"langs": 22,
+			"views": 32700,
+			"so": null,
+			"links": null
+		},
+		"oracle-rdb": {
+			"langs": 4,
+			"views": 2964,
+			"so": 13,
+			"links": null
+		},
+		"infinidb": {
+			"langs": 2,
+			"views": 1002,
+			"so": null,
+			"links": null
+		},
+		"luciddb": {
+			"langs": 1,
+			"views": 492,
+			"so": null,
+			"links": null
+		},
+		"zodb": {
+			"langs": 11,
+			"views": 1386,
+			"so": 190,
+			"links": null
+		},
+		"gundb": {
+			"langs": 2,
+			"views": 2292,
+			"so": null,
+			"links": null
+		}
+	}
+}

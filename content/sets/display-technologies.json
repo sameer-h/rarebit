@@ -1,0 +1,1053 @@
+{
+	"id": "display-technologies",
+	"title": "Display technologies",
+	"rule": "curated",
+	"scope": "Counts if it is a way of making a screen's picture that English Wikipedia's article on display devices lists as a type of display, or its Display technology box names in the rows of video displays, non-video displays and 3D displays, or whose own article calls it a display or screen technology; a resolution, a screen size, a maker's name for a screen, a connector, a touch feature and a device that has a screen do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "lcd",
+			"label": "LCD",
+			"wikidata": "Q83341",
+			"aliases": [
+				"Liquid crystal display",
+				"LCD projector",
+				"LDC"
+			],
+			"explain": {
+				"standard": "Its crystals give off no light of their own, so a backlight shines through them; it spread through calculators and watches in the 1970s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liquid-crystal_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Liquid-crystal display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tft-lcd",
+			"label": "TFT LCD",
+			"wikidata": "Q1366737",
+			"aliases": [
+				"TFT",
+				"Thin-film transistor"
+			],
+			"explain": {
+				"standard": "An LCD where every pixel has its own tiny transistor switch, which holds that pixel steady while the others are updated"
+			},
+			"link": "https://en.wikipedia.org/wiki/TFT_LCD",
+			"facts": {},
+			"lookup": {
+				"wiki": "TFT LCD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ips",
+			"label": "IPS",
+			"wikidata": "Q2634883",
+			"aliases": [
+				"In-plane switching",
+				"IPS LCD"
+			],
+			"explain": {
+				"standard": "Lays its liquid crystals parallel to the glass, a fix for the poor viewing angles and colours of older TN screens"
+			},
+			"link": "https://en.wikipedia.org/wiki/In-plane_switching",
+			"facts": {},
+			"lookup": {
+				"wiki": "In-plane switching"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tn",
+			"label": "Twisted nematic",
+			"wikidata": "Q1778511",
+			"aliases": [
+				"TN",
+				"TN LCD"
+			],
+			"explain": {
+				"standard": "Its twisted liquid crystals ran on tiny voltages, so thin LCDs could work on batteries; the patent was filed in 1970"
+			},
+			"link": "https://en.wikipedia.org/wiki/Twisted_nematic_field_effect",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "Twisted nematic field effect"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "va",
+			"label": "Vertical alignment",
+			"wikidata": "Q10853171",
+			"aliases": [
+				"VA",
+				"VA LCD",
+				"MVA"
+			],
+			"explain": {
+				"standard": "Its crystals stand upright when switched off, which blocks the light and gives deeper blacks and higher contrast"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liquid-crystal_display#Vertical_alignment_(VA)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "led-backlit-lcd",
+			"label": "LED-backlit LCD",
+			"wikidata": "Q12810597",
+			"aliases": [
+				"LED TV",
+				"LED LCD",
+				"LED backlit",
+				"LED backlight"
+			],
+			"explain": {
+				"standard": "Often called an LED screen, but it is an LCD lit from behind by LEDs placed along its edge or across its whole back"
+			},
+			"link": "https://en.wikipedia.org/wiki/LED-backlit_LCD",
+			"facts": {},
+			"lookup": {
+				"wiki": "LED-backlit LCD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-led",
+			"label": "Mini-LED",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A backlight of very many small LEDs behind an LCD; compared with OLED it can stay brighter for longer and avoids burn-in"
+			},
+			"link": "https://en.wikipedia.org/wiki/LED-backlit_LCD#Mini_LED",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oled",
+			"label": "OLED",
+			"wikidata": "Q209593",
+			"aliases": [
+				"Organic LED",
+				"Organic light-emitting diode",
+				"OELD",
+				"OLEDD"
+			],
+			"explain": {
+				"standard": "Each pixel is a thin organic film that glows by itself, so no backlight is needed; Kodak chemists built the first practical one in 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/OLED",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "OLED"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amoled",
+			"label": "AMOLED",
+			"wikidata": "Q527747",
+			"aliases": [
+				"Active-matrix OLED",
+				"Active matrix organic light-emitting diode"
+			],
+			"explain": {
+				"standard": "An OLED with an active matrix, a grid of transistors that switches each pixel; that is the AM in its name"
+			},
+			"link": "https://en.wikipedia.org/wiki/AMOLED",
+			"facts": {},
+			"lookup": {
+				"wiki": "AMOLED"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qled",
+			"label": "QLED",
+			"wikidata": "Q1969361",
+			"aliases": [
+				"Quantum dot",
+				"QD display",
+				"Quantum dots",
+				"QD-LED",
+				"QELD"
+			],
+			"explain": {
+				"standard": "Tiny crystals called quantum dots give pure red, green and blue light; many QLED TVs are LCDs with a layer of them over LED backlights"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quantum_dot_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Quantum dot display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microled",
+			"label": "MicroLED",
+			"wikidata": "Q21041335",
+			"aliases": [
+				"mLED",
+				"uLED"
+			],
+			"explain": {
+				"standard": "Each pixel is a microscopic LED of its own, so the panel makes its own light with no backlight"
+			},
+			"link": "https://en.wikipedia.org/wiki/MicroLED",
+			"facts": {},
+			"lookup": {
+				"wiki": "MicroLED"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "led-display",
+			"label": "LED display",
+			"wikidata": "Q9197445",
+			"aliases": [
+				"LED",
+				"LED board",
+				"LEDs",
+				"LEDD"
+			],
+			"explain": {
+				"standard": "Red, green and blue LEDs act directly as each pixel, as on stadium scoreboards, unlike LCDs that only use LEDs as a backlight"
+			},
+			"link": "https://en.wikipedia.org/wiki/LED_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "LED display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crt",
+			"label": "CRT",
+			"wikidata": "Q83913",
+			"aliases": [
+				"Cathode ray tube",
+				"Picture tube",
+				"Cathode ray",
+				"Cathod ray"
+			],
+			"explain": {
+				"standard": "Fires an electron beam at a glass screen coated with phosphor; Karl Ferdinand Braun invented the first version in 1897"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cathode_ray_tube",
+			"facts": {
+				"year": 1897
+			},
+			"lookup": {
+				"wiki": "Cathode ray tube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plasma",
+			"label": "Plasma display",
+			"wikidata": "Q185146",
+			"aliases": [
+				"PDP"
+			],
+			"explain": {
+				"standard": "Every pixel is a tiny gas cell that works like a fluorescent lamp; built first for the PLATO teaching computer in 1964"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plasma_display",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "Plasma display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e-paper",
+			"label": "Electronic paper",
+			"wikidata": "Q189897",
+			"aliases": [
+				"E-paper",
+				"E Ink",
+				"Electronic ink",
+				"E-inkk"
+			],
+			"explain": {
+				"standard": "Reflects room light the way printed paper does instead of making its own, so it can be read in sunlight; Kindle readers use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Electronic_paper",
+			"facts": {},
+			"lookup": {
+				"wiki": "Electronic paper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dlp",
+			"label": "DLP",
+			"wikidata": "Q523366",
+			"aliases": [
+				"Digital light processing",
+				"DLP projector",
+				"Digital micromirror device",
+				"DMD"
+			],
+			"explain": {
+				"standard": "A chip covered in microscopic mirrors that tilt to build the picture; Larry Hornbeck of Texas Instruments developed it from 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_light_processing",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Digital light processing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lcos",
+			"label": "LCoS",
+			"wikidata": "Q1758065",
+			"aliases": [
+				"Liquid crystal on silicon"
+			],
+			"explain": {
+				"standard": "A tiny reflective LCD built on a silicon chip, first made for projection TVs and later used in near-eye displays too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liquid_crystal_on_silicon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Liquid crystal on silicon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eidophor",
+			"label": "Eidophor",
+			"wikidata": "Q465147",
+			"aliases": [
+				"Eidophor projector"
+			],
+			"explain": {
+				"standard": "Developed in the 1940s to throw theatre-sized TV pictures, it used electric charge to deform a layer of oil"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eidophor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Eidophor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eld",
+			"label": "Electroluminescent display",
+			"wikidata": "Q1058285",
+			"aliases": [
+				"ELD",
+				"EL display"
+			],
+			"explain": {
+				"standard": "A layer of material between conducting plates that glows when electricity passes through it; gallium arsenide is one such material"
+			},
+			"link": "https://en.wikipedia.org/wiki/Electroluminescent_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Electroluminescent display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vfd",
+			"label": "Vacuum fluorescent display",
+			"wikidata": "Q1277396",
+			"aliases": [
+				"VFD"
+			],
+			"explain": {
+				"standard": "The glowing digit panels once common on video players, car radios and microwave ovens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vacuum_fluorescent_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vacuum fluorescent display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nixie-tube",
+			"label": "Nixie tube",
+			"wikidata": "Q289241",
+			"aliases": [
+				"Nixie",
+				"Cold cathode display"
+			],
+			"explain": {
+				"standard": "Shows digits by glow discharge inside a glass tube; Burroughs introduced the Nixie in 1955 and held the name as a trademark"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nixie_tube",
+			"facts": {
+				"year": 1955
+			},
+			"lookup": {
+				"wiki": "Nixie tube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seven-segment",
+			"label": "Seven-segment display",
+			"wikidata": "Q1046569",
+			"aliases": [
+				"7-segment"
+			],
+			"explain": {
+				"standard": "Seven bars that switch on and off to draw the digits, as on pocket calculators and digital watches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segment_display#Seven-segment_display",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fourteen-segment",
+			"label": "Fourteen-segment display",
+			"wikidata": "Q2826068",
+			"aliases": [
+				"14-segment"
+			],
+			"explain": {
+				"standard": "Adds diagonal and extra bars to the seven so that the display can draw letters as well as digits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segment_display#Fourteen-segment_display",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sixteen-segment",
+			"label": "Sixteen-segment display",
+			"wikidata": "Q7533029",
+			"aliases": [
+				"16-segment"
+			],
+			"explain": {
+				"standard": "Splits the horizontal bars in half and adds diagonals so it can draw letters; a version existed on paper as early as 1902"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segment_display#Sixteen-segment_display",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eight-segment",
+			"label": "Eight-segment display",
+			"wikidata": "Q30680593",
+			"aliases": [
+				"8-segment"
+			],
+			"explain": {
+				"standard": "Merges two bars of the seven into one, giving rounder, script-like digits, as on the Sharp EL-8 calculator"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segment_display#Eight-segment_display",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nine-segment",
+			"label": "Nine-segment display",
+			"wikidata": "Q4156508",
+			"aliases": [
+				"9-segment"
+			],
+			"explain": {
+				"standard": "Seven bars plus two extra slanted ones, so it can show letters; some Soviet calculators used it to tell 3 from the letter З"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segment_display#Nine-segment_display",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dot-matrix",
+			"label": "Dot-matrix display",
+			"wikidata": "Q1751778",
+			"aliases": [],
+			"explain": {
+				"standard": "A grid of dots lit in patterns to spell out text on clocks, watches and calculators, at limited resolution"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dot-matrix_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dot-matrix display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "split-flap",
+			"label": "Split-flap display",
+			"wikidata": "Q1394548",
+			"aliases": [
+				"Flap display",
+				"Solari board",
+				"Departure board",
+				"Pragotron"
+			],
+			"explain": {
+				"standard": "Flipping flaps show letters and numbers on airport and station timetables; often called Solari boards after an Italian maker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Split-flap_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Split-flap display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flip-disc",
+			"label": "Flip-disc display",
+			"wikidata": "Q866707",
+			"aliases": [
+				"Flip-dot"
+			],
+			"explain": {
+				"standard": "Tiny discs flipped mechanically between two colours make its dots; used for bus destination signs and sunlit outdoor signs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flip-disc_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flip-disc display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fed",
+			"label": "Field-emission display",
+			"wikidata": "Q971766",
+			"aliases": [
+				"FED"
+			],
+			"explain": {
+				"standard": "A flat panel made of a tiny cathode-ray tube for every sub-pixel, aiming at CRT contrast in an LCD-thin package"
+			},
+			"link": "https://en.wikipedia.org/wiki/Field-emission_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Field-emission display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sed-display",
+			"label": "Surface-conduction electron-emitter display",
+			"wikidata": "Q972851",
+			"aliases": [
+				"SED"
+			],
+			"explain": {
+				"standard": "Canon and Toshiba teamed up on it in 2004 and showed prototypes in 2006; each sub-pixel has a nanoscopic electron emitter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Surface-conduction_electron-emitter_display",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Surface-conduction electron-emitter display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "laser-tv",
+			"label": "Laser TV",
+			"wikidata": "Q1418050",
+			"aliases": [
+				"Laser projection",
+				"Laser colour television",
+				"Laser color TV"
+			],
+			"explain": {
+				"standard": "Scans laser beams of different colours across the screen a dot at a time to paint the picture"
+			},
+			"link": "https://en.wikipedia.org/wiki/Laser_TV",
+			"facts": {},
+			"lookup": {
+				"wiki": "Laser TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flcd",
+			"label": "Ferroelectric LCD",
+			"wikidata": "Q1407962",
+			"aliases": [
+				"FLCD",
+				"Ferroelectric liquid crystal display",
+				"FLC display"
+			],
+			"explain": {
+				"standard": "Clark and Lagerwall proposed it in 1980, and Canon was among the firms that tried to build products from it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferroelectric_liquid_crystal_display",
+			"facts": {
+				"year": 1980
+			},
+			"lookup": {
+				"wiki": "Ferroelectric liquid crystal display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blue-phase-lcd",
+			"label": "Blue phase LCD",
+			"wikidata": "Q4930145",
+			"aliases": [
+				"Blue phase mode LCD",
+				"Blue phase display"
+			],
+			"explain": {
+				"standard": "Proposed in 2007 to show fast-moving pictures better, at 100 to 120 frames a second, with twisted cholesteric crystals"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blue_phase_mode_LCD",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Blue phase mode LCD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imod",
+			"label": "Interferometric modulator display",
+			"wikidata": "Q1666060",
+			"aliases": [
+				"IMOD",
+				"Mirasol"
+			],
+			"explain": {
+				"standard": "Colours come from light interfering inside microscopic cavities; Qualcomm sold it under the name mirasol"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interferometric_modulator_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Interferometric modulator display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fiber-optic-display",
+			"label": "Fiber-optic display",
+			"wikidata": "Q55639709",
+			"aliases": [
+				"Fibre optic display"
+			],
+			"explain": {
+				"standard": "Carries light through optical fibres to show images or text, usually from halogen bulbs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fiber-optic_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fiber-optic display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lightguide",
+			"label": "Lightguide display",
+			"wikidata": "Q6546296",
+			"aliases": [],
+			"explain": {
+				"standard": "An outdated digit display found in calculators, lab meters and pinball machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lightguide_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lightguide display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lec",
+			"label": "Light-emitting electrochemical cell",
+			"wikidata": "Q6545934",
+			"aliases": [
+				"LEC"
+			],
+			"explain": {
+				"standard": "Built like an OLED but with mobile ions in its organic layer, it glows between two plain metal electrodes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Light-emitting_electrochemical_cell",
+			"facts": {},
+			"lookup": {
+				"wiki": "Light-emitting electrochemical cell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gyricon",
+			"label": "Gyricon",
+			"wikidata": "Q824929",
+			"aliases": [],
+			"explain": {
+				"standard": "A flexible kind of electronic paper from Xerox PARC that could be erased and rewritten thousands of times"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gyricon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gyricon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "holographic-display",
+			"label": "Holographic display",
+			"wikidata": "Q3557228",
+			"aliases": [
+				"Hologram"
+			],
+			"explain": {
+				"standard": "Bends light by diffraction to rebuild a scene as a 3D wavefront, so the viewer needs no special glasses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Holographic_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Holographic display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "volumetric-display",
+			"label": "Volumetric display",
+			"wikidata": "Q752712",
+			"aliases": [
+				"Swept-volume display",
+				"Volumetric 3D",
+				"3D volumetric"
+			],
+			"explain": {
+				"standard": "Builds its picture in real three-dimensional space instead of on a flat plane"
+			},
+			"link": "https://en.wikipedia.org/wiki/Volumetric_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Volumetric display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "autostereoscopic",
+			"label": "Autostereoscopic display",
+			"wikidata": "Q7462910",
+			"aliases": [
+				"Autostereoscopy",
+				"Glasses-free 3D",
+				"Glassesless 3D",
+				"Autostereoscopic 3D"
+			],
+			"explain": {
+				"standard": "The 3D screen that needs no special glasses or headgear to show depth"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autostereoscopy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Autostereoscopy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3d-display",
+			"label": "3D display",
+			"wikidata": "Q1191960",
+			"aliases": [
+				"Stereoscopic display",
+				"Stereoscopic 3D",
+				"3D TV"
+			],
+			"explain": {
+				"standard": "Conveys depth to the viewer; many do it with two views, one for each eye, which can tire the eyes"
+			},
+			"link": "https://en.wikipedia.org/wiki/3D_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "3D display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fog-display",
+			"label": "Fog display",
+			"wikidata": "Q5464056",
+			"aliases": [
+				"Vapor screen",
+				"Vapour screen",
+				"Water screen",
+				"FogScreen"
+			],
+			"explain": {
+				"standard": "A thin curtain of haze or water vapour that a projector lights up, so the picture seems to float in mid air"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fog_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fog display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "virtual-retinal-display",
+			"label": "Virtual retinal display",
+			"wikidata": "Q467178",
+			"aliases": [
+				"VRD",
+				"Retinal projection",
+				"Retinal display",
+				"Retinal scan display"
+			],
+			"explain": {
+				"standard": "A proposed technology that draws the picture directly onto your eye instead of onto a screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virtual_retinal_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Virtual retinal display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "head-mounted-display",
+			"label": "Head-mounted display",
+			"wikidata": "Q1333980",
+			"aliases": [
+				"HMD",
+				"VR headset",
+				"Virtual reality headset",
+				"VR display",
+				"Helmet-mounted display"
+			],
+			"explain": {
+				"standard": "A small display optic sits in front of each eye, worn on the head or built into a helmet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Head-mounted_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Head-mounted display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rear-projection",
+			"label": "Rear-projection television",
+			"wikidata": "Q597070",
+			"aliases": [
+				"RPTV",
+				"Projection TV"
+			],
+			"explain": {
+				"standard": "A projector inside the cabinet shoots the picture onto the back of the screen; common for big TVs until about 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rear-projection_television",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rear-projection television"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flexible-display",
+			"label": "Flexible display",
+			"wikidata": "Q5458978",
+			"aliases": [
+				"Rollable display",
+				"Foldable display",
+				"Bendable screen"
+			],
+			"explain": {
+				"standard": "A screen that bends, and some versions can roll up like a scroll with the picture undistorted"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flexible_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flexible display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "see-through-display",
+			"label": "See-through display",
+			"wikidata": "Q7445456",
+			"aliases": [
+				"Transparent display"
+			],
+			"explain": {
+				"standard": "Lets you look through the screen while it shows an image, used in head-up displays and augmented reality"
+			},
+			"link": "https://en.wikipedia.org/wiki/See-through_display",
+			"facts": {},
+			"lookup": {
+				"wiki": "See-through display"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

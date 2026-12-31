@@ -1,0 +1,1467 @@
+{
+	"prompt": "h-esoteric-language",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "brainfuck",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"links": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.207786,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "malbolge",
+			"signals": {
+				"panel": 0.979167,
+				"views": 0.989583,
+				"langs": 0.979167,
+				"links": 0.9375
+			},
+			"composite": 0.976094,
+			"rank": 1,
+			"share": 0.112564,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "intercal",
+			"signals": {
+				"panel": 0.958333,
+				"views": 0.96875,
+				"langs": 0.989583,
+				"links": 0.90625
+			},
+			"composite": 0.965156,
+			"rank": 2,
+			"share": 0.07517,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "befunge",
+			"signals": {
+				"panel": 0.916667,
+				"views": 0.916667,
+				"langs": 0.947917,
+				"links": 0.989583
+			},
+			"composite": 0.956771,
+			"rank": 3,
+			"share": 0.0556,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "whitespace",
+			"signals": {
+				"panel": 0.96875,
+				"views": 0.979167,
+				"langs": 0.963542,
+				"links": 0.848958
+			},
+			"composite": 0.951094,
+			"rank": 4,
+			"share": 0.043701,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "lolcode",
+			"signals": {
+				"panel": 0.989583,
+				"views": 0.958333,
+				"langs": 0.963542,
+				"links": 0.791667
+			},
+			"composite": 0.947109,
+			"rank": 5,
+			"share": 0.035763,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "piet",
+			"signals": {
+				"panel": 0.947917,
+				"views": 0.875,
+				"langs": 0.9375,
+				"links": 0.833333
+			},
+			"composite": 0.918385,
+			"rank": 6,
+			"share": 0.03012,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "shakespeare",
+			"signals": {
+				"panel": 0.9375,
+				"views": 0.947917,
+				"langs": 0.927083,
+				"links": 0.802083
+			},
+			"composite": 0.916198,
+			"rank": 7,
+			"share": 0.025919,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "unlambda",
+			"signals": {
+				"panel": 0.828125,
+				"views": 0.927083,
+				"langs": 0.90625,
+				"links": 0.916667
+			},
+			"composite": 0.89737,
+			"rank": 8,
+			"share": 0.022681,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jsfuck",
+			"signals": {
+				"panel": 0.885417,
+				"views": 0.9375,
+				"langs": 0.875,
+				"links": 0.776042
+			},
+			"composite": 0.885547,
+			"rank": 9,
+			"share": 0.020114,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "chef",
+			"signals": {
+				"panel": 0.927083,
+				"views": 0.84375,
+				"langs": 0.838542,
+				"links": 0.734375
+			},
+			"composite": 0.869115,
+			"rank": 10,
+			"share": 0.018034,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hq9-plus",
+			"signals": {
+				"panel": 0.84375,
+				"views": 0.411458,
+				"langs": 0.916667,
+				"links": 0.958333
+			},
+			"composite": 0.865547,
+			"rank": 11,
+			"share": 0.016317,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "fractran",
+			"signals": {
+				"panel": 0.807292,
+				"views": 0.90625,
+				"langs": 0.895833,
+				"links": 0.8125
+			},
+			"composite": 0.863776,
+			"rank": 12,
+			"share": 0.014877,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ook",
+			"signals": {
+				"panel": 0.875,
+				"views": 0.411458,
+				"langs": 0.885417,
+				"links": 0.734375
+			},
+			"composite": 0.806667,
+			"rank": 13,
+			"share": 0.013655,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "iota-and-jot",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.895833,
+				"langs": 0.859375,
+				"links": 0.755208
+			},
+			"composite": 0.801042,
+			"rank": 14,
+			"share": 0.012605,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "golfscript",
+			"signals": {
+				"panel": 0.786458,
+				"views": 0.833333,
+				"langs": 0.791667,
+				"links": 0.755208
+			},
+			"composite": 0.800885,
+			"rank": 15,
+			"share": 0.011694,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "deadfish",
+			"signals": {
+				"panel": 0.864583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.979167
+			},
+			"composite": 0.782109,
+			"rank": 16,
+			"share": 0.010896,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "wenyan-lang",
+			"signals": {
+				"panel": 0.854167,
+				"views": 0.411458,
+				"langs": 0.822917,
+				"links": 0.677083
+			},
+			"composite": 0.771224,
+			"rank": 17,
+			"share": 0.010193,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "false",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.859375,
+				"links": 0.875
+			},
+			"composite": 0.764896,
+			"rank": 18,
+			"share": 0.009569,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "thue",
+			"signals": {
+				"panel": 0.463542,
+				"views": 0.411458,
+				"langs": 0.838542,
+				"links": 0.947917
+			},
+			"composite": 0.753776,
+			"rank": 19,
+			"share": 0.009012,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "fish",
+			"signals": {
+				"panel": 0.786458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.927083
+			},
+			"composite": 0.738229,
+			"rank": 20,
+			"share": 0.008511,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "underload",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.96875
+			},
+			"composite": 0.721016,
+			"rank": 21,
+			"share": 0.008059,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "beatnik",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.864583,
+				"langs": 0.739583,
+				"links": 0.463542
+			},
+			"composite": 0.71638,
+			"rank": 22,
+			"share": 0.00765,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "rockstar",
+			"signals": {
+				"panel": 0.895833,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.640625
+			},
+			"composite": 0.705521,
+			"rank": 23,
+			"share": 0.007277,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lazy-k",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.739583,
+				"links": 0.776042
+			},
+			"composite": 0.696927,
+			"rank": 24,
+			"share": 0.006936,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "subleq",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.890625
+			},
+			"composite": 0.683906,
+			"rank": 25,
+			"share": 0.006623,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "aheui",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.739583,
+				"links": 0.71875
+			},
+			"composite": 0.675964,
+			"rank": 26,
+			"share": 0.006335,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "arnoldc",
+			"signals": {
+				"panel": 0.90625,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.401042
+			},
+			"composite": 0.669271,
+			"rank": 27,
+			"share": 0.006069,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "binary-lambda-calculus",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.739583,
+				"links": 0.65625
+			},
+			"composite": 0.665026,
+			"rank": 28,
+			"share": 0.005823,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "chicken",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.848958
+			},
+			"composite": 0.664115,
+			"rank": 29,
+			"share": 0.005595,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bloop-and-floop",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.885417,
+				"langs": 0.791667,
+				"links": 0
+			},
+			"composite": 0.652813,
+			"rank": 30,
+			"share": 0.005382,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "boolfuck",
+			"signals": {
+				"panel": 0.463542,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.890625
+			},
+			"composite": 0.641797,
+			"rank": 31,
+			"share": 0.005184,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "slashalash",
+			"signals": {
+				"panel": 0.463542,
+				"views": 0.411458,
+				"langs": 0.739583,
+				"links": 0.703125
+			},
+			"composite": 0.63112,
+			"rank": 32,
+			"share": 0.004999,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "smallfuck",
+			"signals": {
+				"panel": 0.463542,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.864583
+			},
+			"composite": 0.629427,
+			"rank": 33,
+			"share": 0.004826,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "leet",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.854167,
+				"langs": 0.791667,
+				"links": 0.276042
+			},
+			"composite": 0.602969,
+			"rank": 34,
+			"share": 0.004663,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "funciton",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.6875
+			},
+			"composite": 0.587422,
+			"rank": 35,
+			"share": 0.00451,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "emojicode",
+			"signals": {
+				"panel": 0.807292,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.213542
+			},
+			"composite": 0.582526,
+			"rank": 36,
+			"share": 0.004366,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "snusp",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.666667
+			},
+			"composite": 0.577526,
+			"rank": 37,
+			"share": 0.00423,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gulf-of-mexico",
+			"signals": {
+				"panel": 0.828125,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.026042
+			},
+			"composite": 0.561068,
+			"rank": 38,
+			"share": 0.004102,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "spoon",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.791667,
+				"links": 0.401042
+			},
+			"composite": 0.559609,
+			"rank": 39,
+			"share": 0.003981,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jelly",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.583333
+			},
+			"composite": 0.553568,
+			"rank": 40,
+			"share": 0.003866,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "05ab1e",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.536458
+			},
+			"composite": 0.545365,
+			"rank": 41,
+			"share": 0.003757,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cow",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.5
+			},
+			"composite": 0.538984,
+			"rank": 42,
+			"share": 0.003654,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lenguage",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.5
+			},
+			"composite": 0.538984,
+			"rank": 43,
+			"share": 0.003555,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pyth",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.5
+			},
+			"composite": 0.538984,
+			"rank": 44,
+			"share": 0.003462,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "argh",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.791667,
+				"links": 0.463542
+			},
+			"composite": 0.529714,
+			"rank": 45,
+			"share": 0.003373,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cjam",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.432292
+			},
+			"composite": 0.527135,
+			"rank": 46,
+			"share": 0.003288,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hexagony",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.432292
+			},
+			"composite": 0.527135,
+			"rank": 47,
+			"share": 0.003207,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bitchanger",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.822917
+			},
+			"composite": 0.525417,
+			"rank": 48,
+			"share": 0.003129,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "whenever",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.369792
+			},
+			"composite": 0.516198,
+			"rank": 49,
+			"share": 0.003055,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "brainloller",
+			"signals": {
+				"panel": 0.416667,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.619792
+			},
+			"composite": 0.501667,
+			"rank": 50,
+			"share": 0.002984,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "labyrinth",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.276042
+			},
+			"composite": 0.499792,
+			"rank": 51,
+			"share": 0.002916,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vyxal",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.276042
+			},
+			"composite": 0.499792,
+			"rank": 52,
+			"share": 0.00285,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "omgrofl",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.213542
+			},
+			"composite": 0.488854,
+			"rank": 53,
+			"share": 0.002788,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "brachylog",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.477005,
+			"rank": 54,
+			"share": 0.002728,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "charcoal",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.477005,
+			"rank": 55,
+			"share": 0.00267,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cubix",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.477005,
+			"rank": 56,
+			"share": 0.002614,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mornington-crescent",
+			"signals": {
+				"panel": 0.635417,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.477005,
+			"rank": 57,
+			"share": 0.002561,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "emmental",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.703125
+			},
+			"composite": 0.468516,
+			"rank": 58,
+			"share": 0.002509,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "folders",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.583333
+			},
+			"composite": 0.452448,
+			"rank": 59,
+			"share": 0.002459,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pbrain",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.536458
+			},
+			"composite": 0.449323,
+			"rank": 60,
+			"share": 0.002411,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ork",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.640625
+			},
+			"composite": 0.438828,
+			"rank": 61,
+			"share": 0.002365,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "path",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.619792
+			},
+			"composite": 0.428932,
+			"rank": 62,
+			"share": 0.002321,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kipple",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.583333
+			},
+			"composite": 0.411615,
+			"rank": 63,
+			"share": 0.002277,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "smetana",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.583333
+			},
+			"composite": 0.411615,
+			"rank": 64,
+			"share": 0.002236,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "wierd",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.583333
+			},
+			"composite": 0.411615,
+			"rank": 65,
+			"share": 0.002196,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "retina",
+			"signals": {
+				"panel": 0.463542,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.276042
+			},
+			"composite": 0.40612,
+			"rank": 66,
+			"share": 0.002157,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "brainfork",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.536458
+			},
+			"composite": 0.389349,
+			"rank": 67,
+			"share": 0.002119,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "glass",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.536458
+			},
+			"composite": 0.389349,
+			"rank": 68,
+			"share": 0.002082,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "whirl",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.432292
+			},
+			"composite": 0.380703,
+			"rank": 69,
+			"share": 0.002047,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "unreadable",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.338542
+			},
+			"composite": 0.377188,
+			"rank": 70,
+			"share": 0.002013,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "grass-esolang",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.317708
+			},
+			"composite": 0.373542,
+			"rank": 71,
+			"share": 0.001979,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "prelude",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.317708
+			},
+			"composite": 0.373542,
+			"rank": 72,
+			"share": 0.001947,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "taxi",
+			"signals": {
+				"panel": 0.416667,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.213542
+			},
+			"composite": 0.369635,
+			"rank": 73,
+			"share": 0.001916,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "dis",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.369792
+			},
+			"composite": 0.363516,
+			"rank": 74,
+			"share": 0.001885,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "japt",
+			"signals": {
+				"panel": 0.463542,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.026042
+			},
+			"composite": 0.36237,
+			"rank": 75,
+			"share": 0.001856,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "binaryfuck",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.479167
+			},
+			"composite": 0.362135,
+			"rank": 76,
+			"share": 0.001827,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "var-aq",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.276042
+			},
+			"composite": 0.347109,
+			"rank": 77,
+			"share": 0.001799,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "matl",
+			"signals": {
+				"panel": 0.416667,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.078125
+			},
+			"composite": 0.345938,
+			"rank": 78,
+			"share": 0.001772,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "velato",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.432292
+			},
+			"composite": 0.33987,
+			"rank": 79,
+			"share": 0.001746,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "husk",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.078125
+			},
+			"composite": 0.331615,
+			"rank": 80,
+			"share": 0.00172,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "marbelous",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.078125
+			},
+			"composite": 0.331615,
+			"rank": 81,
+			"share": 0.001695,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "biota",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.369792
+			},
+			"composite": 0.322682,
+			"rank": 82,
+			"share": 0.001671,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fugue",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.369792
+			},
+			"composite": 0.322682,
+			"rank": 83,
+			"share": 0.001647,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pip",
+			"signals": {
+				"panel": 0.364583,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.026042
+			},
+			"composite": 0.3225,
+			"rank": 84,
+			"share": 0.001624,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "zombie",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.338542
+			},
+			"composite": 0.317214,
+			"rank": 85,
+			"share": 0.001601,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lost",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.078125
+			},
+			"composite": 0.312474,
+			"rank": 86,
+			"share": 0.001579,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "seriously",
+			"signals": {
+				"panel": 0.286458,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.078125
+			},
+			"composite": 0.312474,
+			"rank": 87,
+			"share": 0.001558,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ouroboros",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.276042
+			},
+			"composite": 0.306276,
+			"rank": 88,
+			"share": 0.001537,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cardinal",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.213542
+			},
+			"composite": 0.295339,
+			"rank": 89,
+			"share": 0.001517,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eta",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.213542
+			},
+			"composite": 0.295339,
+			"rank": 90,
+			"share": 0.001497,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "orthogonal",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.213542
+			},
+			"composite": 0.295339,
+			"rank": 91,
+			"share": 0.001478,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "alice",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.28349,
+			"rank": 92,
+			"share": 0.001459,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "stuck",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.28349,
+			"rank": 93,
+			"share": 0.00144,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wumpus",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.145833
+			},
+			"composite": 0.28349,
+			"rank": 94,
+			"share": 0.001422,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rail",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.078125
+			},
+			"composite": 0.271641,
+			"rank": 95,
+			"share": 0.001404,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fission",
+			"signals": {
+				"panel": 0.119792,
+				"views": 0.411458,
+				"langs": 0.354167,
+				"links": 0.026042
+			},
+			"composite": 0.262526,
+			"rank": 96,
+			"share": 0.001387,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

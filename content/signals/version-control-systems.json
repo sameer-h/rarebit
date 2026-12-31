@@ -1,0 +1,230 @@
+{
+	"set": "version-control-systems",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-18",
+	"entities": {
+		"git": {
+			"langs": 71,
+			"views": 452238,
+			"so": 153600
+		},
+		"subversion": {
+			"langs": 50,
+			"views": 51462,
+			"so": 26650
+		},
+		"mercurial": {
+			"langs": 32,
+			"views": 32442,
+			"so": 8257
+		},
+		"cvs": {
+			"langs": 34,
+			"views": 55326,
+			"so": 1517
+		},
+		"rcs": {
+			"langs": 20,
+			"views": 12786,
+			"so": 76
+		},
+		"sccs": {
+			"langs": 12,
+			"views": 11472,
+			"so": null
+		},
+		"bazaar": {
+			"langs": 19,
+			"views": 11346,
+			"so": 559
+		},
+		"darcs": {
+			"langs": 10,
+			"views": 6720,
+			"so": 49
+		},
+		"perforce": {
+			"langs": 10,
+			"views": 1152,
+			"so": 3357
+		},
+		"bitkeeper": {
+			"langs": 15,
+			"views": 25464,
+			"so": 7
+		},
+		"fossil": {
+			"langs": 9,
+			"views": 15162,
+			"so": 142
+		},
+		"monotone": {
+			"langs": 9,
+			"views": 3864,
+			"so": 13
+		},
+		"gnu-arch": {
+			"langs": 9,
+			"views": 3486,
+			"so": null
+		},
+		"pijul": {
+			"langs": 0,
+			"views": null,
+			"so": null
+		},
+		"jujutsu": {
+			"langs": 1,
+			"views": null,
+			"so": 7
+		},
+		"unity-version-control": {
+			"langs": 2,
+			"views": 3636,
+			"so": null
+		},
+		"clearcase": {
+			"langs": 12,
+			"views": 8028,
+			"so": 2224
+		},
+		"visual-sourcesafe": {
+			"langs": 15,
+			"views": 12852,
+			"so": 718
+		},
+		"tfvc": {
+			"langs": null,
+			"views": null,
+			"so": 21840
+		},
+		"starteam": {
+			"langs": 4,
+			"views": 3462,
+			"so": 128
+		},
+		"accurev": {
+			"langs": 4,
+			"views": 2058,
+			"so": 208
+		},
+		"pvcs": {
+			"langs": 4,
+			"views": 3858,
+			"so": 39
+		},
+		"cvsnt": {
+			"langs": 1,
+			"views": 1938,
+			"so": null
+		},
+		"code-coop": {
+			"langs": 1,
+			"views": 1032,
+			"so": null
+		},
+		"breezy": {
+			"langs": 1,
+			"views": 4800,
+			"so": null
+		},
+		"dimensions-cm": {
+			"langs": 1,
+			"views": 2100,
+			"so": null
+		},
+		"rational-synergy": {
+			"langs": 4,
+			"views": 1692,
+			"so": null
+		},
+		"surround-scm": {
+			"langs": 1,
+			"views": 1014,
+			"so": null
+		},
+		"sourcegear-vault": {
+			"langs": 3,
+			"views": 948,
+			"so": null
+		},
+		"piper": {
+			"langs": 1,
+			"views": 18204,
+			"so": null
+		},
+		"microsoft-delta": {
+			"langs": 1,
+			"views": 0,
+			"so": null
+		},
+		"panvalet": {
+			"langs": 1,
+			"views": 1086,
+			"so": null
+		},
+		"librarian": {
+			"langs": 1,
+			"views": 1584,
+			"so": null
+		},
+		"ca-harvest": {
+			"langs": 1,
+			"views": 1680,
+			"so": null
+		},
+		"cmvc": {
+			"langs": 2,
+			"views": 960,
+			"so": null
+		},
+		"teamware": {
+			"langs": 3,
+			"views": 780,
+			"so": null
+		},
+		"qvcs": {
+			"langs": 3,
+			"views": 1110,
+			"so": null
+		},
+		"dcvs": {
+			"langs": 2,
+			"views": 2838,
+			"so": null
+		},
+		"dsee": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"vesta": {
+			"langs": 1,
+			"views": 594,
+			"so": null
+		},
+		"autodesk-vault": {
+			"langs": 3,
+			"views": 4770,
+			"so": null
+		},
+		"ptc-integrity": {
+			"langs": 3,
+			"views": 3510,
+			"so": null
+		},
+		"razor": {
+			"langs": 1,
+			"views": 474,
+			"so": null
+		},
+		"cades": {
+			"langs": 1,
+			"views": 588,
+			"so": null
+		}
+	}
+}

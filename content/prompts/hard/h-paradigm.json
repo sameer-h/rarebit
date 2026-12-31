@@ -1,0 +1,213 @@
+{
+	"id": "h-paradigm",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name a programming paradigm",
+	"scope": "A named way of structuring or approaching programs that English Wikipedia's article on programming paradigms names as a paradigm, or whose own article calls it a programming paradigm; not a language, a methodology, a design pattern or a single feature.",
+	"set": "programming-paradigms",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"programming",
+		"paradigm",
+		"paradigms"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "languages",
+			"forms": [
+				"python",
+				"java",
+				"c++",
+				"javascript",
+				"haskell",
+				"lisp",
+				"prolog",
+				"rust",
+				"c#",
+				"smalltalk",
+				"sql",
+				"fortran",
+				"cobol",
+				"c",
+				"go",
+				"ruby",
+				"visual basic",
+				"swift",
+				"php",
+				"query language"
+			],
+			"reason": "A language you write programs in, not a way of structuring them; most languages support several paradigms",
+			"duringPlay": true
+		},
+		{
+			"id": "methodologies",
+			"forms": [
+				"agile",
+				"scrum",
+				"waterfall",
+				"kanban",
+				"devops",
+				"extreme programming",
+				"test driven development",
+				"tdd",
+				"pair programming"
+			],
+			"reason": "A way of organising a team's work or testing, not a way of structuring the code itself",
+			"duringPlay": true
+		},
+		{
+			"id": "design-patterns",
+			"forms": [
+				"mvc",
+				"model view controller",
+				"singleton",
+				"observer",
+				"factory",
+				"design pattern",
+				"design patterns",
+				"pub sub",
+				"publish subscribe",
+				"ecs",
+				"entity component system"
+			],
+			"reason": "A reusable design for a recurring problem in code; it works inside a paradigm and is not one",
+			"duringPlay": true
+		},
+		{
+			"id": "features",
+			"forms": [
+				"recursion",
+				"loops",
+				"inheritance",
+				"polymorphism",
+				"encapsulation",
+				"abstraction",
+				"lambda",
+				"closures",
+				"monad",
+				"goto",
+				"monads",
+				"lazy evaluation",
+				"currying",
+				"higher order",
+				"first-class functions",
+				"immutable",
+				"coroutines",
+				"async",
+				"asynchronous programming",
+				"multithreading",
+				"message passing",
+				"stateless",
+				"side effect free"
+			],
+			"reason": "A feature or technique that code in several paradigms may use; it is not a whole style of programming",
+			"duringPlay": true
+		},
+		{
+			"id": "architectures",
+			"forms": [
+				"microservices",
+				"client server",
+				"serverless",
+				"monolith"
+			],
+			"reason": "A way of dividing a system into parts and connecting them; it is not a style of writing a program",
+			"duringPlay": true
+		},
+		{
+			"id": "typing-and-running",
+			"forms": [
+				"scripting",
+				"compiled",
+				"interpreted",
+				"static typing",
+				"dynamic typing",
+				"strong typing",
+				"strongly typed"
+			],
+			"reason": "How a language checks types or is run; code in any paradigm can be either",
+			"duringPlay": true
+		},
+		{
+			"id": "language-levels",
+			"forms": [
+				"machine code",
+				"assembly",
+				"assembler",
+				"low level",
+				"high level"
+			],
+			"reason": "Instructions close to the hardware; a level of language, not a style of programming",
+			"duringPlay": true
+		},
+		{
+			"id": "multi-paradigm",
+			"forms": [
+				"multi paradigm",
+				"multiparadigm",
+				"multi-paradigm",
+				"hybrid"
+			],
+			"reason": "Describes a language that supports several paradigms; it is not a paradigm itself",
+			"duringPlay": true
+		},
+		{
+			"id": "algorithm-techniques",
+			"forms": [
+				"dynamic programming",
+				"greedy",
+				"divide and conquer",
+				"top-down",
+				"bottom-up"
+			],
+			"reason": "A way of designing an algorithm or breaking down a problem; it does not describe how a whole program is organised",
+			"duringPlay": true
+		},
+		{
+			"id": "design-approaches",
+			"forms": [
+				"ddd",
+				"domain driven design",
+				"rapid application development",
+				"low code",
+				"no code",
+				"component-based",
+				"vibe coding",
+				"design by contract",
+				"contract programming"
+			],
+			"reason": "An approach to designing, building or organising software work; it is not a style of writing the program's code",
+			"duringPlay": true
+		},
+		{
+			"id": "formal-models",
+			"forms": [
+				"lambda calculus",
+				"csp",
+				"communicating sequential processes"
+			],
+			"reason": "A mathematical model of computation; some paradigms are built on it, but it is not itself a way of writing programs",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"flow-based",
+		"automata-based"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

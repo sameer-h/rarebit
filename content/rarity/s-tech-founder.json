@@ -1,0 +1,3946 @@
+{
+	"prompt": "s-tech-founder",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "elon-musk",
+			"signals": {
+				"panel": 0.98913,
+				"views": 0.996377,
+				"langs": 0.98913
+			},
+			"composite": 0.992796,
+			"rank": 0,
+			"share": 0.259098,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "jeff-bezos",
+			"signals": {
+				"panel": 0.985507,
+				"views": 1,
+				"langs": 0.981884
+			},
+			"composite": 0.992242,
+			"rank": 1,
+			"share": 0.126729,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "steve-jobs",
+			"signals": {
+				"panel": 0.992754,
+				"views": 0.98913,
+				"langs": 0.992754
+			},
+			"composite": 0.992008,
+			"rank": 2,
+			"share": 0.079122,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "mark-zuckerberg",
+			"signals": {
+				"panel": 1,
+				"views": 0.971014,
+				"langs": 0.985507
+			},
+			"composite": 0.991645,
+			"rank": 3,
+			"share": 0.055654,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "bill-gates",
+			"signals": {
+				"panel": 0.996377,
+				"views": 0.967391,
+				"langs": 0.996377
+			},
+			"composite": 0.990409,
+			"rank": 4,
+			"share": 0.042023,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "larry-page",
+			"signals": {
+				"panel": 0.981884,
+				"views": 0.949275,
+				"langs": 0.978261
+			},
+			"composite": 0.974574,
+			"rank": 5,
+			"share": 0.033259,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sam-altman",
+			"signals": {
+				"panel": 0.971014,
+				"views": 0.981884,
+				"langs": 0.945652
+			},
+			"composite": 0.972336,
+			"rank": 6,
+			"share": 0.027221,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sergey-brin",
+			"signals": {
+				"panel": 0.974638,
+				"views": 0.952899,
+				"langs": 0.971014
+			},
+			"composite": 0.969565,
+			"rank": 7,
+			"share": 0.022846,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "steve-wozniak",
+			"signals": {
+				"panel": 0.978261,
+				"views": 0.923913,
+				"langs": 0.974638
+			},
+			"composite": 0.966475,
+			"rank": 8,
+			"share": 0.019551,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jensen-huang",
+			"signals": {
+				"panel": 0.956522,
+				"views": 0.978261,
+				"langs": 0.938406
+			},
+			"composite": 0.964535,
+			"rank": 9,
+			"share": 0.016995,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "larry-ellison",
+			"signals": {
+				"panel": 0.952899,
+				"views": 0.974638,
+				"langs": 0.942029
+			},
+			"composite": 0.962106,
+			"rank": 10,
+			"share": 0.014963,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "peter-thiel",
+			"signals": {
+				"panel": 0.943841,
+				"views": 0.992754,
+				"langs": 0.891304
+			},
+			"composite": 0.959932,
+			"rank": 11,
+			"share": 0.013314,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jimmy-wales",
+			"signals": {
+				"panel": 0.943841,
+				"views": 0.855072,
+				"langs": 1
+			},
+			"composite": 0.951662,
+			"rank": 12,
+			"share": 0.011954,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jack-ma",
+			"signals": {
+				"panel": 0.963768,
+				"views": 0.891304,
+				"langs": 0.967391
+			},
+			"composite": 0.950533,
+			"rank": 13,
+			"share": 0.010816,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "paul-allen",
+			"signals": {
+				"panel": 0.931159,
+				"views": 0.905797,
+				"langs": 0.963768
+			},
+			"composite": 0.941091,
+			"rank": 14,
+			"share": 0.009852,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "michael-dell",
+			"signals": {
+				"panel": 0.960145,
+				"views": 0.902174,
+				"langs": 0.90942
+			},
+			"composite": 0.939855,
+			"rank": 15,
+			"share": 0.009026,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jack-dorsey",
+			"signals": {
+				"panel": 0.967391,
+				"views": 0.873188,
+				"langs": 0.902174
+			},
+			"composite": 0.937255,
+			"rank": 16,
+			"share": 0.008313,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "dario-amodei",
+			"signals": {
+				"panel": 0.891304,
+				"views": 0.985507,
+				"langs": 0.875
+			},
+			"composite": 0.936275,
+			"rank": 17,
+			"share": 0.00769,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "elizabeth-holmes",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.956522,
+				"langs": 0.884058
+			},
+			"composite": 0.930264,
+			"rank": 18,
+			"share": 0.007144,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gabe-newell",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.942029,
+				"langs": 0.918478
+			},
+			"composite": 0.928602,
+			"rank": 19,
+			"share": 0.006661,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pavel-durov",
+			"signals": {
+				"panel": 0.891304,
+				"views": 0.913043,
+				"langs": 0.960145
+			},
+			"composite": 0.927771,
+			"rank": 20,
+			"share": 0.006231,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "michael-bloomberg",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.92029,
+				"langs": 0.956522
+			},
+			"composite": 0.918031,
+			"rank": 21,
+			"share": 0.005847,
+			"auto": 3,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "eduardo-saverin",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.931159,
+				"langs": 0.880435
+			},
+			"composite": 0.916837,
+			"rank": 22,
+			"share": 0.005502,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "evan-spiegel",
+			"signals": {
+				"panel": 0.949275,
+				"views": 0.898551,
+				"langs": 0.766304
+			},
+			"composite": 0.908696,
+			"rank": 23,
+			"share": 0.00519,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "markus-persson",
+			"signals": {
+				"panel": 0.891304,
+				"views": 0.876812,
+				"langs": 0.918478
+			},
+			"composite": 0.900948,
+			"rank": 24,
+			"share": 0.004907,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sam-bankman-fried",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.934783,
+				"langs": 0.766304
+			},
+			"composite": 0.899872,
+			"rank": 25,
+			"share": 0.00465,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "demis-hassabis",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.938406,
+				"langs": 0.913043
+			},
+			"composite": 0.893052,
+			"rank": 26,
+			"share": 0.004415,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sean-parker",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.894928,
+				"langs": 0.809783
+			},
+			"composite": 0.892306,
+			"rank": 27,
+			"share": 0.0042,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "reed-hastings",
+			"signals": {
+				"panel": 0.938406,
+				"views": 0.822464,
+				"langs": 0.701087
+			},
+			"composite": 0.875448,
+			"rank": 28,
+			"share": 0.004002,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "travis-kalanick",
+			"signals": {
+				"panel": 0.931159,
+				"views": 0.844203,
+				"langs": 0.701087
+			},
+			"composite": 0.875362,
+			"rank": 29,
+			"share": 0.003819,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "daniel-ek",
+			"signals": {
+				"panel": 0.931159,
+				"views": 0.786232,
+				"langs": 0.742754
+			},
+			"composite": 0.87029,
+			"rank": 30,
+			"share": 0.003651,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "marc-andreessen",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.884058,
+				"langs": 0.820652
+			},
+			"composite": 0.866454,
+			"rank": 31,
+			"share": 0.003494,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "kevin-systrom",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.73913,
+				"langs": 0.809783
+			},
+			"composite": 0.86023,
+			"rank": 32,
+			"share": 0.003349,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mukesh-ambani",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.945652,
+				"langs": 0.952899
+			},
+			"composite": 0.857119,
+			"rank": 33,
+			"share": 0.003214,
+			"auto": 3,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "palmer-luckey",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.927536,
+				"langs": 0.608696
+			},
+			"composite": 0.853538,
+			"rank": 34,
+			"share": 0.003088,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "masayoshi-son",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.811594,
+				"langs": 0.86413
+			},
+			"composite": 0.852717,
+			"rank": 35,
+			"share": 0.00297,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "alexis-ohanian",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.90942,
+				"langs": 0.608696
+			},
+			"composite": 0.844373,
+			"rank": 36,
+			"share": 0.00286,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ilya-sutskever",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.916667,
+				"langs": 0.681159
+			},
+			"composite": 0.843862,
+			"rank": 37,
+			"share": 0.002756,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "aaron-swartz",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.887681,
+				"langs": 0.949275
+			},
+			"composite": 0.8435,
+			"rank": 38,
+			"share": 0.002659,
+			"auto": 3,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "steve-chen",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.75,
+				"langs": 0.86413
+			},
+			"composite": 0.840036,
+			"rank": 39,
+			"share": 0.002568,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jan-koum",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.753623,
+				"langs": 0.798913
+			},
+			"composite": 0.829497,
+			"rank": 40,
+			"share": 0.002482,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "alex-karp",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.960145,
+				"langs": 0.726449
+			},
+			"composite": 0.824979,
+			"rank": 41,
+			"share": 0.0024,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "zhang-yiming",
+			"signals": {
+				"panel": 0.891304,
+				"views": 0.768116,
+				"langs": 0.641304
+			},
+			"composite": 0.824766,
+			"rank": 42,
+			"share": 0.002323,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gordon-moore",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.644928,
+				"langs": 0.905797
+			},
+			"composite": 0.821654,
+			"rank": 43,
+			"share": 0.002251,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "george-eastman",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.666667,
+				"langs": 0.934783
+			},
+			"composite": 0.819906,
+			"rank": 44,
+			"share": 0.002182,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "reid-hoffman",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.84058,
+				"langs": 0.742754
+			},
+			"composite": 0.815516,
+			"rank": 45,
+			"share": 0.002116,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dustin-moskovitz",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.836957,
+				"langs": 0.846014
+			},
+			"composite": 0.813715,
+			"rank": 46,
+			"share": 0.002054,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "jawed-karim",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.869565,
+				"langs": 0.891304
+			},
+			"composite": 0.81283,
+			"rank": 47,
+			"share": 0.001995,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "jerry-yang",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.612319,
+				"langs": 0.86413
+			},
+			"composite": 0.81169,
+			"rank": 48,
+			"share": 0.001939,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "brian-chesky",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.710145,
+				"langs": 0.541667
+			},
+			"composite": 0.810102,
+			"rank": 49,
+			"share": 0.001885,
+			"auto": 4,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "changpeng-zhao",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.833333,
+				"langs": 0.681159
+			},
+			"composite": 0.801705,
+			"rank": 50,
+			"share": 0.001834,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "david-baszucki",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.880435,
+				"langs": 0.827899
+			},
+			"composite": 0.801364,
+			"rank": 51,
+			"share": 0.001786,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "chad-hurley",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.797101,
+				"langs": 0.836957
+			},
+			"composite": 0.8013,
+			"rank": 52,
+			"share": 0.001739,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "greg-brockman",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.858696,
+				"langs": 0.681159
+			},
+			"composite": 0.794842,
+			"rank": 53,
+			"share": 0.001694,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pierre-omidyar",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.717391,
+				"langs": 0.788043
+			},
+			"composite": 0.789461,
+			"rank": 54,
+			"share": 0.001652,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "robert-noyce",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.597826,
+				"langs": 0.898551
+			},
+			"composite": 0.788896,
+			"rank": 55,
+			"share": 0.001611,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "chris-hughes",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.76087,
+				"langs": 0.820652
+			},
+			"composite": 0.786264,
+			"rank": 56,
+			"share": 0.001572,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "shawn-fanning",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.634058,
+				"langs": 0.681159
+			},
+			"composite": 0.785486,
+			"rank": 57,
+			"share": 0.001535,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "daniela-amodei",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.963768,
+				"langs": 0.641304
+			},
+			"composite": 0.784143,
+			"rank": 58,
+			"share": 0.001499,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "tom-anderson",
+			"signals": {
+				"panel": 0.891304,
+				"views": 0.728261,
+				"langs": 0.440217
+			},
+			"composite": 0.78344,
+			"rank": 59,
+			"share": 0.001464,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nolan-bushnell",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.67029,
+				"langs": 0.853261
+			},
+			"composite": 0.782769,
+			"rank": 60,
+			"share": 0.001431,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "akio-morita",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.525362,
+				"langs": 0.875
+			},
+			"composite": 0.782726,
+			"rank": 61,
+			"share": 0.001399,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tim-sweeney",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.789855,
+				"langs": 0.641304
+			},
+			"composite": 0.780211,
+			"rank": 62,
+			"share": 0.001368,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ronald-wayne",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.771739,
+				"langs": 0.853261
+			},
+			"composite": 0.775011,
+			"rank": 63,
+			"share": 0.001338,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lei-jun",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.619565,
+				"langs": 0.809783
+			},
+			"composite": 0.772901,
+			"rank": 64,
+			"share": 0.00131,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "marc-benioff",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.818841,
+				"langs": 0.541667
+			},
+			"composite": 0.771398,
+			"rank": 65,
+			"share": 0.001282,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "david-packard",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.554348,
+				"langs": 0.827899
+			},
+			"composite": 0.766805,
+			"rank": 66,
+			"share": 0.001256,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "whitney-wolfe-herd",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.807971,
+				"langs": 0.661232
+			},
+			"composite": 0.765899,
+			"rank": 67,
+			"share": 0.00123,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "clive-sinclair",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.550725,
+				"langs": 0.86413
+			},
+			"composite": 0.763203,
+			"rank": 68,
+			"share": 0.001206,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bill-hewlett",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.51087,
+				"langs": 0.836957
+			},
+			"composite": 0.762063,
+			"rank": 69,
+			"share": 0.001182,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "werner-von-siemens",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.503623,
+				"langs": 0.931159
+			},
+			"composite": 0.75601,
+			"rank": 70,
+			"share": 0.001159,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vinod-khosla",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.82971,
+				"langs": 0.681159
+			},
+			"composite": 0.751535,
+			"rank": 71,
+			"share": 0.001136,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "craig-newmark",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.521739,
+				"langs": 0.585145
+			},
+			"composite": 0.746547,
+			"rank": 72,
+			"share": 0.001115,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eugene-kaspersky",
+			"signals": {
+				"panel": 0.862319,
+				"views": 0.336957,
+				"langs": 0.809783
+			},
+			"composite": 0.745503,
+			"rank": 73,
+			"share": 0.001094,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "robert-bosch",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.507246,
+				"langs": 0.891304
+			},
+			"composite": 0.738235,
+			"rank": 74,
+			"share": 0.001074,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pony-ma",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.449275,
+				"langs": 0.846014
+			},
+			"composite": 0.733898,
+			"rank": 75,
+			"share": 0.001054,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lee-byung-chul",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.746377,
+				"langs": 0.836957
+			},
+			"composite": 0.733568,
+			"rank": 76,
+			"share": 0.001035,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "narayana-murthy",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.815217,
+				"langs": 0.778986
+			},
+			"composite": 0.731671,
+			"rank": 77,
+			"share": 0.001017,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "steve-huffman",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.742754,
+				"langs": 0.626812
+			},
+			"composite": 0.730499,
+			"rank": 78,
+			"share": 0.000999,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eric-yuan",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.532609,
+				"langs": 0.641304
+			},
+			"composite": 0.727249,
+			"rank": 79,
+			"share": 0.000981,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ren-zhengfei",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.536232,
+				"langs": 0.788043
+			},
+			"composite": 0.724861,
+			"rank": 80,
+			"share": 0.000965,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "konosuke-matsushita",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.351449,
+				"langs": 0.927536
+			},
+			"composite": 0.722997,
+			"rank": 81,
+			"share": 0.000948,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mustafa-suleyman",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.826087,
+				"langs": 0.518116
+			},
+			"composite": 0.722847,
+			"rank": 82,
+			"share": 0.000932,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "liang-wenfeng",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.684783,
+				"langs": 0.652174
+			},
+			"composite": 0.722741,
+			"rank": 83,
+			"share": 0.000917,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mike-lazaridis",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.862319,
+				"langs": 0.518116
+			},
+			"composite": 0.712532,
+			"rank": 84,
+			"share": 0.000902,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "biz-stone",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.376812,
+				"langs": 0.742754
+			},
+			"composite": 0.711882,
+			"rank": 85,
+			"share": 0.000888,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "paul-graham",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.735507,
+				"langs": 0.71558
+			},
+			"composite": 0.709548,
+			"rank": 86,
+			"share": 0.000873,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "terry-gou",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.561594,
+				"langs": 0.701087
+			},
+			"composite": 0.705435,
+			"rank": 87,
+			"share": 0.00086,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "robin-li",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.326087,
+				"langs": 0.766304
+			},
+			"composite": 0.705318,
+			"rank": 88,
+			"share": 0.000846,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bill-joy",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.48913,
+				"langs": 0.788043
+			},
+			"composite": 0.68652,
+			"rank": 89,
+			"share": 0.000833,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "morris-chang",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.775362,
+				"langs": 0.626812
+			},
+			"composite": 0.686445,
+			"rank": 90,
+			"share": 0.00082,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "david-filo",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.452899,
+				"langs": 0.798913
+			},
+			"composite": 0.684111,
+			"rank": 91,
+			"share": 0.000808,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "herman-hollerith",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.42029,
+				"langs": 0.923913
+			},
+			"composite": 0.683568,
+			"rank": 92,
+			"share": 0.000796,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "masaru-ibuka",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.474638,
+				"langs": 0.788043
+			},
+			"composite": 0.683536,
+			"rank": 93,
+			"share": 0.000784,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "melanie-perkins",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.731884,
+				"langs": 0.565217
+			},
+			"composite": 0.68295,
+			"rank": 94,
+			"share": 0.000773,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "brian-armstrong",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.652174,
+				"langs": 0.440217
+			},
+			"composite": 0.681117,
+			"rank": 95,
+			"share": 0.000761,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "patrick-collison",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.782609,
+				"langs": 0.394928
+			},
+			"composite": 0.680563,
+			"rank": 96,
+			"share": 0.000751,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "max-levchin",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.721014,
+				"langs": 0.541667
+			},
+			"composite": 0.673572,
+			"rank": 97,
+			"share": 0.00074,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mike-krieger",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.713768,
+				"langs": 0.71558
+			},
+			"composite": 0.67045,
+			"rank": 98,
+			"share": 0.00073,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "david-karp",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.394928,
+				"langs": 0.681159
+			},
+			"composite": 0.667839,
+			"rank": 99,
+			"share": 0.000719,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jack-tramiel",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.431159,
+				"langs": 0.766304
+			},
+			"composite": 0.664482,
+			"rank": 100,
+			"share": 0.000709,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "trip-hawkins",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.657609,
+				"langs": 0.726449
+			},
+			"composite": 0.663939,
+			"rank": 101,
+			"share": 0.0007,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "marc-randolph",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.681159,
+				"langs": 0.565217
+			},
+			"composite": 0.657289,
+			"rank": 102,
+			"share": 0.00069,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "eric-lefkofsky",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.865942,
+				"langs": 0.291667
+			},
+			"composite": 0.653794,
+			"rank": 103,
+			"share": 0.000681,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "chung-ju-yung",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.677536,
+				"langs": 0.742754
+			},
+			"composite": 0.652344,
+			"rank": 104,
+			"share": 0.000672,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nik-storonsky",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.793478,
+				"langs": 0.496377
+			},
+			"composite": 0.650853,
+			"rank": 105,
+			"share": 0.000663,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "fusajiro-yamauchi",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.601449,
+				"langs": 0.766304
+			},
+			"composite": 0.647624,
+			"rank": 106,
+			"share": 0.000655,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "brian-acton",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.648551,
+				"langs": 0.681159
+			},
+			"composite": 0.641027,
+			"rank": 107,
+			"share": 0.000646,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "evan-williams",
+			"signals": {
+				"panel": 0.813406,
+				"views": 0.005435,
+				"langs": 0.766304
+			},
+			"composite": 0.639301,
+			"rank": 108,
+			"share": 0.000638,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "drew-houston",
+			"signals": {
+				"panel": 0.753623,
+				"views": 0.318841,
+				"langs": 0.541667
+			},
+			"composite": 0.629199,
+			"rank": 109,
+			"share": 0.00063,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "garrett-camp",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.623188,
+				"langs": 0.469203
+			},
+			"composite": 0.625192,
+			"rank": 110,
+			"share": 0.000622,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "joe-gebbia",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.673913,
+				"langs": 0.367754
+			},
+			"composite": 0.6211,
+			"rank": 111,
+			"share": 0.000614,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "john-collison",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.706522,
+				"langs": 0.413043
+			},
+			"composite": 0.616411,
+			"rank": 112,
+			"share": 0.000607,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tobias-lutke",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.699275,
+				"langs": 0.251812
+			},
+			"composite": 0.614834,
+			"rank": 113,
+			"share": 0.000599,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "joe-lonsdale",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.847826,
+				"langs": 0.199275
+			},
+			"composite": 0.606735,
+			"rank": 114,
+			"share": 0.000592,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "nikolai-durov",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.695652,
+				"langs": 0.661232
+			},
+			"composite": 0.60584,
+			"rank": 115,
+			"share": 0.000585,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "john-warnock",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.40942,
+				"langs": 0.742754
+			},
+			"composite": 0.597144,
+			"rank": 116,
+			"share": 0.000578,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "robert-tappan-morris",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.514493,
+				"langs": 0.742754
+			},
+			"composite": 0.5961,
+			"rank": 117,
+			"share": 0.000571,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "stewart-butterfield",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.456522,
+				"langs": 0.496377
+			},
+			"composite": 0.595354,
+			"rank": 118,
+			"share": 0.000565,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jared-kaplan",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.804348,
+				"langs": 0.251812
+			},
+			"composite": 0.593393,
+			"rank": 119,
+			"share": 0.000558,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "andy-bechtolsheim",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.557971,
+				"langs": 0.608696
+			},
+			"composite": 0.588704,
+			"rank": 120,
+			"share": 0.000552,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "liu-qiangdong",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.463768,
+				"langs": 0.440217
+			},
+			"composite": 0.587596,
+			"rank": 121,
+			"share": 0.000545,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nandan-nilekani",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.663043,
+				"langs": 0.496377
+			},
+			"composite": 0.584868,
+			"rank": 122,
+			"share": 0.000539,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "niklas-zennstrom",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.26087,
+				"langs": 0.626812
+			},
+			"composite": 0.576556,
+			"rank": 123,
+			"share": 0.000533,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chris-olah",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.757246,
+				"langs": 0.291667
+			},
+			"composite": 0.57613,
+			"rank": 124,
+			"share": 0.000527,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "janus-friis",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.268116,
+				"langs": 0.608696
+			},
+			"composite": 0.575064,
+			"rank": 125,
+			"share": 0.000521,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ben-silbermann",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.344203,
+				"langs": 0.496377
+			},
+			"composite": 0.572229,
+			"rank": 126,
+			"share": 0.000516,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "scott-mcnealy",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.586957,
+				"langs": 0.496377
+			},
+			"composite": 0.56965,
+			"rank": 127,
+			"share": 0.00051,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "colin-huang",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.641304,
+				"langs": 0.469203
+			},
+			"composite": 0.569395,
+			"rank": 128,
+			"share": 0.000504,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "james-h-clark",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.539855,
+				"langs": 0.661232
+			},
+			"composite": 0.563438,
+			"rank": 129,
+			"share": 0.000499,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mark-pincus",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.398551,
+				"langs": 0.367754
+			},
+			"composite": 0.562234,
+			"rank": 130,
+			"share": 0.000494,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "irwin-jacobs",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.568841,
+				"langs": 0.585145
+			},
+			"composite": 0.556724,
+			"rank": 131,
+			"share": 0.000489,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "andrew-mccollum",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.724638,
+				"langs": 0.585145
+			},
+			"composite": 0.553666,
+			"rank": 132,
+			"share": 0.000483,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "justin-kan",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.576087,
+				"langs": 0.367754
+			},
+			"composite": 0.544054,
+			"rank": 133,
+			"share": 0.000478,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chester-carlson",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.231884,
+				"langs": 0.742754
+			},
+			"composite": 0.537916,
+			"rank": 134,
+			"share": 0.000473,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "arkady-volozh",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.626812,
+				"langs": 0.585145
+			},
+			"composite": 0.536999,
+			"rank": 135,
+			"share": 0.000469,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sachin-bansal",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.583333,
+				"langs": 0.440217
+			},
+			"composite": 0.535294,
+			"rank": 136,
+			"share": 0.000464,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "emmett-shear",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.492754,
+				"langs": 0.413043
+			},
+			"composite": 0.534356,
+			"rank": 137,
+			"share": 0.000459,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hiroshi-mikitani",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.373188,
+				"langs": 0.541667
+			},
+			"composite": 0.530925,
+			"rank": 138,
+			"share": 0.000455,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ken-olsen",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.246377,
+				"langs": 0.71558
+			},
+			"composite": 0.528272,
+			"rank": 139,
+			"share": 0.00045,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sean-rad",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.615942,
+				"langs": 0.150362
+			},
+			"composite": 0.527323,
+			"rank": 140,
+			"share": 0.000446,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "martin-lorentzon",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.605072,
+				"langs": 0.440217
+			},
+			"composite": 0.523615,
+			"rank": 141,
+			"share": 0.000441,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chris-malachowsky",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.800725,
+				"langs": 0.496377
+			},
+			"composite": 0.521441,
+			"rank": 142,
+			"share": 0.000437,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "adam-dangelo",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.416667,
+				"langs": 0.565217
+			},
+			"composite": 0.516134,
+			"rank": 143,
+			"share": 0.000433,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chris-dewolfe",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.347826,
+				"langs": 0.150362
+			},
+			"composite": 0.515985,
+			"rank": 144,
+			"share": 0.000429,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "andrew-mason",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.228261,
+				"langs": 0.291667
+			},
+			"composite": 0.514642,
+			"rank": 145,
+			"share": 0.000424,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mike-harrington",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.692029,
+				"langs": 0.701087
+			},
+			"composite": 0.502888,
+			"rank": 146,
+			"share": 0.00042,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "kevin-rose",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.358696,
+				"langs": 0.367754
+			},
+			"composite": 0.499297,
+			"rank": 147,
+			"share": 0.000416,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "caterina-fake",
+			"signals": {
+				"panel": 0.57971,
+				"views": 0.213768,
+				"langs": 0.496377
+			},
+			"composite": 0.490644,
+			"rank": 148,
+			"share": 0.000413,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "yves-guillemot",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.528986,
+				"langs": 0.326087
+			},
+			"composite": 0.489003,
+			"rank": 149,
+			"share": 0.000409,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bobby-murphy",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.438406,
+				"langs": 0.469203
+			},
+			"composite": 0.487948,
+			"rank": 150,
+			"share": 0.000405,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "charles-geschke",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.293478,
+				"langs": 0.71558
+			},
+			"composite": 0.483664,
+			"rank": 151,
+			"share": 0.000401,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "daniel-lewin",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.688406,
+				"langs": 0.608696
+			},
+			"composite": 0.48312,
+			"rank": 152,
+			"share": 0.000398,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "douglas-fregin",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.851449,
+				"langs": 0.106884
+			},
+			"composite": 0.48295,
+			"rank": 153,
+			"share": 0.000394,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "curtis-priem",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.764493,
+				"langs": 0.367754
+			},
+			"composite": 0.481927,
+			"rank": 154,
+			"share": 0.00039,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "luke-nosek",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.637681,
+				"langs": 0.413043
+			},
+			"composite": 0.48133,
+			"rank": 155,
+			"share": 0.000387,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "jessica-livingston",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.594203,
+				"langs": 0.326087
+			},
+			"composite": 0.477835,
+			"rank": 156,
+			"share": 0.000384,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "jason-citron",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.565217,
+				"langs": 0.251812
+			},
+			"composite": 0.472421,
+			"rank": 157,
+			"share": 0.00038,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "shane-legg",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.57971,
+				"langs": 0.326087
+			},
+			"composite": 0.470503,
+			"rank": 158,
+			"share": 0.000377,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tom-preston-werner",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.467391,
+				"langs": 0.326087
+			},
+			"composite": 0.470343,
+			"rank": 159,
+			"share": 0.000374,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hasso-plattner",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.485507,
+				"langs": 0.469203
+			},
+			"composite": 0.467903,
+			"rank": 160,
+			"share": 0.00037,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "george-kurtz",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.518116,
+				"langs": 0.367754
+			},
+			"composite": 0.46769,
+			"rank": 161,
+			"share": 0.000367,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "jerry-sanders",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.496377,
+				"langs": 0.518116
+			},
+			"composite": 0.466496,
+			"rank": 162,
+			"share": 0.000364,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mike-cannon-brookes",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.59058,
+				"langs": 0.251812
+			},
+			"composite": 0.463768,
+			"rank": 163,
+			"share": 0.000361,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "gerard-philips",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.365942,
+				"langs": 0.565217
+			},
+			"composite": 0.46153,
+			"rank": 164,
+			"share": 0.000358,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dietmar-hopp",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.478261,
+				"langs": 0.585145
+			},
+			"composite": 0.461093,
+			"rank": 165,
+			"share": 0.000355,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "liu-chuanzhi",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.297101,
+				"langs": 0.440217
+			},
+			"composite": 0.454081,
+			"rank": 166,
+			"share": 0.000352,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "stephen-cohen",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.778986,
+				"langs": 0.150362
+			},
+			"composite": 0.453453,
+			"rank": 167,
+			"share": 0.000349,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "trevor-blackwell",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.608696,
+				"langs": 0.326087
+			},
+			"composite": 0.452344,
+			"rank": 168,
+			"share": 0.000346,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "binny-bansal",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.434783,
+				"langs": 0.251812
+			},
+			"composite": 0.451396,
+			"rank": 169,
+			"share": 0.000343,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "frank-wang",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.34058,
+				"langs": 0.367754
+			},
+			"composite": 0.451098,
+			"rank": 170,
+			"share": 0.00034,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "vlad-yatsenko",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.702899,
+				"langs": 0.367754
+			},
+			"composite": 0.450767,
+			"rank": 171,
+			"share": 0.000338,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "nathan-blecharczyk",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.423913,
+				"langs": 0.251812
+			},
+			"composite": 0.449158,
+			"rank": 172,
+			"share": 0.000335,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "anthony-tan",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.657609,
+				"langs": 0.150362
+			},
+			"composite": 0.448146,
+			"rank": 173,
+			"share": 0.000332,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "yi-he",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.630435,
+				"langs": 0.019928
+			},
+			"composite": 0.445737,
+			"rank": 174,
+			"share": 0.00033,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "anton-philips",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.282609,
+				"langs": 0.518116
+			},
+			"composite": 0.443968,
+			"rank": 175,
+			"share": 0.000327,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lars-magnus-ericsson",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.163043,
+				"langs": 0.608696
+			},
+			"composite": 0.439962,
+			"rank": 176,
+			"share": 0.000324,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cher-wang",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.199275,
+				"langs": 0.469203
+			},
+			"composite": 0.438715,
+			"rank": 177,
+			"share": 0.000322,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fredrik-idestam",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.193841,
+				"langs": 0.661232
+			},
+			"composite": 0.437894,
+			"rank": 178,
+			"share": 0.000319,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "tatyana-kim",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.413043,
+				"langs": 0.641304
+			},
+			"composite": 0.417668,
+			"rank": 179,
+			"share": 0.000317,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ding-lei",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.322464,
+				"langs": 0.440217
+			},
+			"composite": 0.415974,
+			"rank": 180,
+			"share": 0.000314,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "kyle-vogt",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.286232,
+				"langs": 0.199275
+			},
+			"composite": 0.412159,
+			"rank": 181,
+			"share": 0.000312,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "bob-miner",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.543478,
+				"langs": 0.251812
+			},
+			"composite": 0.407119,
+			"rank": 182,
+			"share": 0.00031,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "ted-dabney",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.23913,
+				"langs": 0.565217
+			},
+			"composite": 0.4026,
+			"rank": 183,
+			"share": 0.000307,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "bob-parsons",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.442029,
+				"langs": 0.199275
+			},
+			"composite": 0.401449,
+			"rank": 184,
+			"share": 0.000305,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "natalya-kaspersky",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.119565,
+				"langs": 0.541667
+			},
+			"composite": 0.399861,
+			"rank": 185,
+			"share": 0.000303,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "scott-farquhar",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.471014,
+				"langs": 0.150362
+			},
+			"composite": 0.386573,
+			"rank": 186,
+			"share": 0.0003,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "andrew-viterbi",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.380435,
+				"langs": 0.585145
+			},
+			"composite": 0.384857,
+			"rank": 187,
+			"share": 0.000298,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "noah-glass",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.362319,
+				"langs": 0.469203
+			},
+			"composite": 0.383344,
+			"rank": 188,
+			"share": 0.000296,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ilya-segalovich",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.184783,
+				"langs": 0.541667
+			},
+			"composite": 0.380467,
+			"rank": 189,
+			"share": 0.000294,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "bob-young",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.242754,
+				"langs": 0.440217
+			},
+			"composite": 0.37808,
+			"rank": 190,
+			"share": 0.000292,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "duan-yongping",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.445652,
+				"langs": 0.541667
+			},
+			"composite": 0.37808,
+			"rank": 191,
+			"share": 0.00029,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ken-howery",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.572464,
+				"langs": 0.326087
+			},
+			"composite": 0.37792,
+			"rank": 192,
+			"share": 0.000288,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "john-zimmer",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.202899,
+				"langs": 0.061594
+			},
+			"composite": 0.372325,
+			"rank": 193,
+			"share": 0.000285,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "charlie-cheever",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.134058,
+				"langs": 0.469203
+			},
+			"composite": 0.369171,
+			"rank": 194,
+			"share": 0.000283,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "chris-wanstrath",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.355072,
+				"langs": 0.251812
+			},
+			"composite": 0.350607,
+			"rank": 195,
+			"share": 0.000281,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "leonard-bosack",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.307971,
+				"langs": 0.413043
+			},
+			"composite": 0.346057,
+			"rank": 196,
+			"share": 0.000279,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cliff-obrecht",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.547101,
+				"langs": 0.199275
+			},
+			"composite": 0.344203,
+			"rank": 197,
+			"share": 0.000277,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "sandy-lerner",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.402174,
+				"langs": 0.291667
+			},
+			"composite": 0.342199,
+			"rank": 198,
+			"share": 0.000275,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "he-xiangjian",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.15942,
+				"langs": 0.469203
+			},
+			"composite": 0.341571,
+			"rank": 199,
+			"share": 0.000274,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tanaka-hisashige",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.115942,
+				"langs": 0.608696
+			},
+			"composite": 0.341347,
+			"rank": 200,
+			"share": 0.000272,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "jack-clark",
+			"signals": {
+				"panel": 0.509058,
+				"views": 0.005435,
+				"langs": 0.106884
+			},
+			"composite": 0.33913,
+			"rank": 201,
+			"share": 0.00027,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "stan-shih",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.105072,
+				"langs": 0.413043
+			},
+			"composite": 0.337106,
+			"rank": 202,
+			"share": 0.000268,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fred-ehrsam",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.460145,
+				"langs": 0.061594
+			},
+			"composite": 0.333632,
+			"rank": 203,
+			"share": 0.000266,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "tan-hooi-ling",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.405797,
+				"langs": 0.019928
+			},
+			"composite": 0.332097,
+			"rank": 204,
+			"share": 0.000264,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hermann-hauser",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.221014,
+				"langs": 0.251812
+			},
+			"composite": 0.323007,
+			"rank": 205,
+			"share": 0.000262,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "reggie-brown",
+			"signals": {
+				"panel": 0.440217,
+				"views": 0.206522,
+				"langs": 0.019928
+			},
+			"composite": 0.322879,
+			"rank": 206,
+			"share": 0.000261,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "michael-seibel",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.391304,
+				"langs": 0.199275
+			},
+			"composite": 0.321483,
+			"rank": 207,
+			"share": 0.000259,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tokuji-hayakawa",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.021739,
+				"langs": 0.413043
+			},
+			"composite": 0.319949,
+			"rank": 208,
+			"share": 0.000257,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gary-wang",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.5,
+				"langs": 0.106884
+			},
+			"composite": 0.305158,
+			"rank": 209,
+			"share": 0.000256,
+			"auto": 7,
+			"flags": [
+				"pick?"
+			],
+			"level": 7
+		},
+		{
+			"id": "leo-mechelin",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.137681,
+				"langs": 0.518116
+			},
+			"composite": 0.30373,
+			"rank": 210,
+			"share": 0.000254,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cheng-wei",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.112319,
+				"langs": 0.251812
+			},
+			"composite": 0.300629,
+			"rank": 211,
+			"share": 0.000252,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "jay-s-walker",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.224638,
+				"langs": 0.106884
+			},
+			"composite": 0.299883,
+			"rank": 212,
+			"share": 0.000251,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ed-oates",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.481884,
+				"langs": 0.106884
+			},
+			"composite": 0.295993,
+			"rank": 213,
+			"share": 0.000249,
+			"auto": 7,
+			"flags": [
+				"pick?"
+			],
+			"level": 7
+		},
+		{
+			"id": "arash-ferdowsi",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.304348,
+				"langs": 0.291667
+			},
+			"composite": 0.292711,
+			"rank": 214,
+			"share": 0.000247,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lin-bin",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.315217,
+				"langs": 0.251812
+			},
+			"composite": 0.291645,
+			"rank": 215,
+			"share": 0.000246,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "koo-in-hwoi",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.387681,
+				"langs": 0.367754
+			},
+			"composite": 0.291304,
+			"rank": 216,
+			"share": 0.000244,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "erik-cassel",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.32971,
+				"langs": 0.394928
+			},
+			"composite": 0.286019,
+			"rank": 217,
+			"share": 0.000243,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "logan-green",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.188406,
+				"langs": 0.061594
+			},
+			"composite": 0.284964,
+			"rank": 218,
+			"share": 0.000241,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kris-gopalakrishnan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.384058,
+				"langs": 0.326087
+			},
+			"composite": 0.282609,
+			"rank": 219,
+			"share": 0.000239,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tony-zhang",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.25,
+				"langs": 0.413043
+			},
+			"composite": 0.278026,
+			"rank": 220,
+			"share": 0.000238,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "john-walker",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.257246,
+				"langs": 0.394928
+			},
+			"composite": 0.2711,
+			"rank": 221,
+			"share": 0.000236,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tadao-kashio",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.043478,
+				"langs": 0.367754
+			},
+			"composite": 0.270556,
+			"rank": 222,
+			"share": 0.000235,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "chris-xu",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.427536,
+				"langs": 0.106884
+			},
+			"composite": 0.2685,
+			"rank": 223,
+			"share": 0.000234,
+			"auto": 7,
+			"flags": [
+				"pick?"
+			],
+			"level": 7
+		},
+		{
+			"id": "marc-ewing",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.126812,
+				"langs": 0.326087
+			},
+			"composite": 0.26835,
+			"rank": 224,
+			"share": 0.000232,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "charles-r-flint",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.253623,
+				"langs": 0.367754
+			},
+			"composite": 0.257726,
+			"rank": 225,
+			"share": 0.000231,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "barry-lam",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.054348,
+				"langs": 0.326087
+			},
+			"composite": 0.253431,
+			"rank": 226,
+			"share": 0.000229,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kim-beom-soo",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.235507,
+				"langs": 0.150362
+			},
+			"composite": 0.246569,
+			"rank": 227,
+			"share": 0.000228,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dmitri-alperovitch",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.333333,
+				"langs": 0.251812
+			},
+			"composite": 0.244714,
+			"rank": 228,
+			"share": 0.000226,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "evan-sharp",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.181159,
+				"langs": 0.199275
+			},
+			"composite": 0.243436,
+			"rank": 229,
+			"share": 0.000225,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lee-hae-jin",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.177536,
+				"langs": 0.199275
+			},
+			"composite": 0.24269,
+			"rank": 230,
+			"share": 0.000224,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cecil-howard-green",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.032609,
+				"langs": 0.291667
+			},
+			"composite": 0.23296,
+			"rank": 231,
+			"share": 0.000222,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "patrick-e-haggerty",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.086957,
+				"langs": 0.251812
+			},
+			"composite": 0.232694,
+			"rank": 232,
+			"share": 0.000221,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "yu-pan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.369565,
+				"langs": 0.061594
+			},
+			"composite": 0.231714,
+			"rank": 233,
+			"share": 0.00022,
+			"auto": 7,
+			"flags": [
+				"pick?"
+			],
+			"level": 7
+		},
+		{
+			"id": "george-w-fairchild",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.300725,
+				"langs": 0.251812
+			},
+			"composite": 0.228218,
+			"rank": 234,
+			"share": 0.000218,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "paul-galvin",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.278986,
+				"langs": 0.291667
+			},
+			"composite": 0.22759,
+			"rank": 235,
+			"share": 0.000217,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eric-xu",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.097826,
+				"langs": 0.199275
+			},
+			"composite": 0.226279,
+			"rank": 236,
+			"share": 0.000216,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "klaus-tschira",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.17029,
+				"langs": 0.326087
+			},
+			"composite": 0.221206,
+			"rank": 237,
+			"share": 0.000215,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "robin-saxby",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.108696,
+				"langs": 0.150362
+			},
+			"composite": 0.22046,
+			"rank": 238,
+			"share": 0.000213,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "daniel-borel",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.061594,
+				"langs": 0.367754
+			},
+			"composite": 0.218191,
+			"rank": 239,
+			"share": 0.000212,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pj-hyett",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.311594,
+				"langs": 0.150362
+			},
+			"composite": 0.217008,
+			"rank": 240,
+			"share": 0.000211,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kevin-p-ryan",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.144928,
+				"langs": 0.061594
+			},
+			"composite": 0.213299,
+			"rank": 241,
+			"share": 0.00021,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "namihei-odaira",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.130435,
+				"langs": 0.326087
+			},
+			"composite": 0.213001,
+			"rank": 242,
+			"share": 0.000208,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "j-erik-jonsson",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.155797,
+				"langs": 0.291667
+			},
+			"composite": 0.202227,
+			"rank": 243,
+			"share": 0.000207,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eugene-mcdermott",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.083333,
+				"langs": 0.061594
+			},
+			"composite": 0.200618,
+			"rank": 244,
+			"share": 0.000206,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eliot-horowitz",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.076087,
+				"langs": 0.061594
+			},
+			"composite": 0.199126,
+			"rank": 245,
+			"share": 0.000205,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "s-d-shibulal",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.289855,
+				"langs": 0.106884
+			},
+			"composite": 0.198849,
+			"rank": 246,
+			"share": 0.000204,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "chris-curry",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.101449,
+				"langs": 0.019928
+			},
+			"composite": 0.197485,
+			"rank": 247,
+			"share": 0.000203,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ed-iacobucci",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.057971,
+				"langs": 0.061594
+			},
+			"composite": 0.195396,
+			"rank": 248,
+			"share": 0.000201,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tom-leighton",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.275362,
+				"langs": 0.106884
+			},
+			"composite": 0.191517,
+			"rank": 249,
+			"share": 0.0002,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kevin-lin",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.047101,
+				"langs": 0.019928
+			},
+			"composite": 0.186296,
+			"rank": 250,
+			"share": 0.000199,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eric-ly",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.271739,
+				"langs": 0.061594
+			},
+			"composite": 0.182225,
+			"rank": 251,
+			"share": 0.000198,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "david-hitz",
+			"signals": {
+				"panel": 0.275362,
+				"views": 0.014493,
+				"langs": 0.019928
+			},
+			"composite": 0.179582,
+			"rank": 252,
+			"share": 0.000197,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "chen-yidan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.210145,
+				"langs": 0.199275
+			},
+			"composite": 0.173743,
+			"rank": 253,
+			"share": 0.000196,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "randall-kaplan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.264493,
+				"langs": 0.019928
+			},
+			"composite": 0.171697,
+			"rank": 254,
+			"share": 0.000195,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "irving-gould",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.141304,
+				"langs": 0.199275
+			},
+			"composite": 0.156309,
+			"rank": 255,
+			"share": 0.000194,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "thomas-secunda",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.217391,
+				"langs": 0.061594
+			},
+			"composite": 0.154731,
+			"rank": 256,
+			"share": 0.000193,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "claus-wellenreuther",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.094203,
+				"langs": 0.199275
+			},
+			"composite": 0.146611,
+			"rank": 257,
+			"share": 0.000192,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eduard-polon",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.09058,
+				"langs": 0.199275
+			},
+			"composite": 0.145865,
+			"rank": 258,
+			"share": 0.000191,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "n-s-raghavan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.193841,
+				"langs": 0.061594
+			},
+			"composite": 0.142818,
+			"rank": 259,
+			"share": 0.00019,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "joseph-c-wilson",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.072464,
+				"langs": 0.199275
+			},
+			"composite": 0.142136,
+			"rank": 260,
+			"share": 0.000189,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "paul-sciarra",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.166667,
+				"langs": 0.106884
+			},
+			"composite": 0.13653,
+			"rank": 261,
+			"share": 0.000188,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "harlan-anderson",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.039855,
+				"langs": 0.199275
+			},
+			"composite": 0.135422,
+			"rank": 262,
+			"share": 0.000187,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "henry-a-strong",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.148551,
+				"langs": 0.150362
+			},
+			"composite": 0.13507,
+			"rank": 263,
+			"share": 0.000186,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "giacomo-marini",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.018116,
+				"langs": 0.199275
+			},
+			"composite": 0.130946,
+			"rank": 264,
+			"share": 0.000185,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "brad-keywell",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.173913,
+				"langs": 0.019928
+			},
+			"composite": 0.125874,
+			"rank": 265,
+			"share": 0.000184,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "danny-lui",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.152174,
+				"langs": 0.061594
+			},
+			"composite": 0.121739,
+			"rank": 266,
+			"share": 0.000183,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dwight-merriman",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.065217,
+				"langs": 0.150362
+			},
+			"composite": 0.117913,
+			"rank": 267,
+			"share": 0.000182,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pierluigi-zappacosta",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.050725,
+				"langs": 0.150362
+			},
+			"composite": 0.11493,
+			"rank": 268,
+			"share": 0.000181,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "charles-zegar",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.123188,
+				"langs": 0.106884
+			},
+			"composite": 0.114535,
+			"rank": 269,
+			"share": 0.00018,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gary-hendrix",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.025362,
+				"langs": 0.150362
+			},
+			"composite": 0.109708,
+			"rank": 270,
+			"share": 0.000179,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "justin-waldron",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.036232,
+				"langs": 0.106884
+			},
+			"composite": 0.091741,
+			"rank": 271,
+			"share": 0.000178,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "peter-chou",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.028986,
+				"langs": 0.106884
+			},
+			"composite": 0.090249,
+			"rank": 272,
+			"share": 0.000177,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "preetish-nijhawan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.07971,
+				"langs": 0.019928
+			},
+			"composite": 0.085827,
+			"rank": 273,
+			"share": 0.000176,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "duncan-macmillan",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.068841,
+				"langs": 0.019928
+			},
+			"composite": 0.083589,
+			"rank": 274,
+			"share": 0.000175,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nathan-gettings",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.005435,
+				"langs": 0.061594
+			},
+			"composite": 0.077398,
+			"rank": 275,
+			"share": 0.000174,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "liang-rubo",
+			"signals": {
+				"panel": 0.105072,
+				"views": 0.005435,
+				"langs": 0
+			},
+			"composite": 0.067253,
+			"rank": 276,
+			"share": 0.000174,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

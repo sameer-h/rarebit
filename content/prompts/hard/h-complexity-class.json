@@ -1,0 +1,202 @@
+{
+	"id": "h-complexity-class",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name a complexity class",
+	"scope": "A class of computational problems that English Wikipedia's list of complexity classes names, from P and NP to PSPACE, BQP and the circuit classes; NP-complete and NP-hard count, as classes of problems.",
+	"set": "complexity-classes",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"class",
+		"classes",
+		"complexity"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "big-o",
+			"forms": [
+				"big o",
+				"o(n)",
+				"o(1)",
+				"o(n log n)",
+				"o(n^2)",
+				"linear time",
+				"constant time",
+				"quadratic time",
+				"quadratic",
+				"linear",
+				"constant",
+				"logarithmic",
+				"o(log n)"
+			],
+			"reason": "A way of writing how an algorithm's running time grows with its input; it describes one algorithm, while a class groups whole problems",
+			"duringPlay": true
+		},
+		{
+			"id": "problems",
+			"forms": [
+				"sat",
+				"3sat",
+				"boolean satisfiability",
+				"traveling salesman",
+				"travelling salesman",
+				"tsp",
+				"knapsack",
+				"clique",
+				"vertex cover",
+				"halting problem",
+				"graph coloring"
+			],
+			"reason": "A single computational problem; a problem belongs to a class, but a class is the whole set of problems of one kind",
+			"duringPlay": true
+		},
+		{
+			"id": "open-question",
+			"forms": [
+				"p vs np",
+				"p versus np",
+				"p equals np"
+			],
+			"reason": "The open question of whether two well-known classes are the same; it is a question about classes, not a class",
+			"duringPlay": true
+		},
+		{
+			"id": "machines",
+			"forms": [
+				"turing machine",
+				"nondeterministic turing machine",
+				"deterministic turing machine",
+				"quantum computer",
+				"oracle machine",
+				"finite automaton"
+			],
+			"reason": "A model of computation that classes are defined with; the machine is the tool and the class is the set of problems it solves",
+			"duringPlay": true
+		},
+		{
+			"id": "hierarchies",
+			"forms": [
+				"arithmetic hierarchy",
+				"arithmetical hierarchy",
+				"analytical hierarchy",
+				"exponential hierarchy",
+				"counting hierarchy",
+				"chomsky hierarchy",
+				"hierarchy"
+			],
+			"reason": "A hierarchy is a whole ladder of classes, each inside the next; the question wants one class, not the ladder",
+			"duringPlay": true
+		},
+		{
+			"id": "properties",
+			"forms": [
+				"undecidable",
+				"tractable",
+				"intractable",
+				"computable",
+				"uncomputable",
+				"feasible"
+			],
+			"reason": "A word for how hard or solvable a problem is, not the name of a class of problems",
+			"duringPlay": true
+		},
+		{
+			"id": "zoo",
+			"forms": [
+				"complexity zoo",
+				"complexity theory",
+				"computational complexity"
+			],
+			"reason": "The catalogue of hundreds of classes, or the field they belong to; it is not itself a class",
+			"duringPlay": true
+		},
+		{
+			"id": "measures",
+			"forms": [
+				"time complexity",
+				"space complexity",
+				"big theta",
+				"big omega",
+				"big-o notation"
+			],
+			"reason": "A measure of how much time or memory an algorithm uses; classes are sets of problems sorted by such measures",
+			"duringPlay": true
+		},
+		{
+			"id": "theorems",
+			"forms": [
+				"cook levin theorem",
+				"cook-levin",
+				"savitch's theorem",
+				"ladner's theorem",
+				"time hierarchy theorem",
+				"pcp theorem",
+				"toda's theorem",
+				"karp's 21"
+			],
+			"reason": "A proven result about classes, such as how two of them relate; the result is not itself a class",
+			"duringPlay": true
+		},
+		{
+			"id": "other-hard-classes",
+			"forms": [
+				"exptime-complete",
+				"exptime complete",
+				"nexptime-complete",
+				"pspace-hard",
+				"nl-hard",
+				"co-re",
+				"subexp"
+			],
+			"reason": "A family name with complete or hard added, or a class this list leaves out; the question asks for the class itself",
+			"duringPlay": true
+		},
+		{
+			"id": "people",
+			"forms": [
+				"stephen cook",
+				"cook",
+				"richard karp",
+				"karp",
+				"leonid levin",
+				"levin",
+				"turing"
+			],
+			"reason": "A researcher who shaped the field; the question asks for a class they worked with, not the person",
+			"duringPlay": true
+		},
+		{
+			"id": "computing-terms",
+			"forms": [
+				"polynomial",
+				"exponential",
+				"nondeterminism",
+				"reduction",
+				"oracle"
+			],
+			"reason": "A concept used to define classes; it describes how the classes work and is not one of them",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"co-rp",
+		"gi"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

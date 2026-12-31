@@ -1,0 +1,1856 @@
+{
+	"prompt": "s-mobile-carrier",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "vodafone",
+			"signals": {
+				"panel": 0.975207,
+				"views": 0.983471,
+				"langs": 1,
+				"crowd": 0.975207
+			},
+			"composite": 0.986921,
+			"rank": 0,
+			"share": 0.271705,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "orange",
+			"signals": {
+				"panel": 0.958678,
+				"views": 0.892562,
+				"langs": 0.987603,
+				"crowd": 0.933884
+			},
+			"composite": 0.956288,
+			"rank": 1,
+			"share": 0.132895,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "sprint",
+			"signals": {
+				"panel": 0.966942,
+				"views": 0.942149,
+				"langs": 0.876033,
+				"crowd": 0.966942
+			},
+			"composite": 0.952102,
+			"rank": 2,
+			"share": 0.082972,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "verizon",
+			"signals": {
+				"panel": 1,
+				"views": 0.826446,
+				"langs": 0.760331,
+				"crowd": 1
+			},
+			"composite": 0.944413,
+			"rank": 3,
+			"share": 0.058362,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "jio",
+			"signals": {
+				"panel": 0.950413,
+				"views": 0.966942,
+				"langs": 0.867769,
+				"crowd": 0.921488
+			},
+			"composite": 0.942544,
+			"rank": 4,
+			"share": 0.044067,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "t-mobile",
+			"signals": {
+				"panel": 0.983471,
+				"views": 1,
+				"langs": 0.549587,
+				"crowd": 0.983471
+			},
+			"composite": 0.938124,
+			"rank": 5,
+			"share": 0.034878,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bharti-airtel",
+			"signals": {
+				"panel": 0.929752,
+				"views": 0.975207,
+				"langs": 0.834711,
+				"crowd": 0.867769
+			},
+			"composite": 0.927416,
+			"rank": 6,
+			"share": 0.028546,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "att",
+			"signals": {
+				"panel": 0.991736,
+				"views": 0.884298,
+				"langs": 0.508264,
+				"crowd": 0.991736
+			},
+			"composite": 0.916529,
+			"rank": 7,
+			"share": 0.023957,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "softbank",
+			"signals": {
+				"panel": 0.900826,
+				"views": 0.991736,
+				"langs": 0.966942,
+				"crowd": 0.615702
+			},
+			"composite": 0.897916,
+			"rank": 8,
+			"share": 0.020503,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "telstra",
+			"signals": {
+				"panel": 0.909091,
+				"views": 0.900826,
+				"langs": 0.760331,
+				"crowd": 0.867769
+			},
+			"composite": 0.882178,
+			"rank": 9,
+			"share": 0.017822,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "deutsche-telekom",
+			"signals": {
+				"panel": 0.842975,
+				"views": 0.958678,
+				"langs": 0.987603,
+				"crowd": 0.615702
+			},
+			"composite": 0.880075,
+			"rank": 10,
+			"share": 0.015691,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rogers",
+			"signals": {
+				"panel": 0.876033,
+				"views": 0.933884,
+				"langs": 0.590909,
+				"crowd": 0.921488
+			},
+			"composite": 0.875782,
+			"rank": 11,
+			"share": 0.013962,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "china-mobile",
+			"signals": {
+				"panel": 0.942149,
+				"views": 0.85124,
+				"langs": 0.958678,
+				"crowd": 0.615702
+			},
+			"composite": 0.875674,
+			"rank": 12,
+			"share": 0.012536,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ntt-docomo",
+			"signals": {
+				"panel": 0.842975,
+				"views": 0.793388,
+				"langs": 0.909091,
+				"crowd": 0.867769
+			},
+			"composite": 0.86784,
+			"rank": 13,
+			"share": 0.011343,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "telefonica",
+			"signals": {
+				"panel": 0.876033,
+				"views": 0.859504,
+				"langs": 0.975207,
+				"crowd": 0.615702
+			},
+			"composite": 0.867805,
+			"rank": 14,
+			"share": 0.010331,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bell",
+			"signals": {
+				"panel": 0.842975,
+				"views": 0.917355,
+				"langs": 0.731405,
+				"crowd": 0.867769
+			},
+			"composite": 0.867553,
+			"rank": 15,
+			"share": 0.009466,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ee",
+			"signals": {
+				"panel": 0.917355,
+				"views": 0.92562,
+				"langs": 0.123967,
+				"crowd": 0.958678
+			},
+			"composite": 0.841969,
+			"rank": 16,
+			"share": 0.008717,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "o2",
+			"signals": {
+				"panel": 0.929752,
+				"views": 0.570248,
+				"langs": 0.508264,
+				"crowd": 0.946281
+			},
+			"composite": 0.83171,
+			"rank": 17,
+			"share": 0.008065,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "telenor",
+			"signals": {
+				"panel": 0.780992,
+				"views": 0.809917,
+				"langs": 0.950413,
+				"crowd": 0.615702
+			},
+			"composite": 0.826662,
+			"rank": 18,
+			"share": 0.007492,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "movistar",
+			"signals": {
+				"panel": 0.842975,
+				"views": 0.710744,
+				"langs": 0.677686,
+				"crowd": 0.867769
+			},
+			"composite": 0.814696,
+			"rank": 19,
+			"share": 0.006985,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tim",
+			"signals": {
+				"panel": 0.780992,
+				"views": 0.561983,
+				"langs": 0.834711,
+				"crowd": 0.867769
+			},
+			"composite": 0.796083,
+			"rank": 20,
+			"share": 0.006534,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "telus",
+			"signals": {
+				"panel": 0.842975,
+				"views": 0.628099,
+				"langs": 0.623967,
+				"crowd": 0.867769
+			},
+			"composite": 0.79558,
+			"rank": 21,
+			"share": 0.006132,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "singtel",
+			"signals": {
+				"panel": 0.818182,
+				"views": 0.842975,
+				"langs": 0.834711,
+				"crowd": 0.615702
+			},
+			"composite": 0.79443,
+			"rank": 22,
+			"share": 0.005769,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mtn",
+			"signals": {
+				"panel": 0.780992,
+				"views": 0.876033,
+				"langs": 0.785124,
+				"crowd": 0.615702
+			},
+			"composite": 0.794287,
+			"rank": 23,
+			"share": 0.005442,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "three-uk",
+			"signals": {
+				"panel": 0.892562,
+				"views": 0.760331,
+				"langs": 0.020661,
+				"crowd": 0.946281
+			},
+			"composite": 0.792221,
+			"rank": 24,
+			"share": 0.005146,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "kddi",
+			"signals": {
+				"panel": 0.731405,
+				"views": 0.652893,
+				"langs": 0.677686,
+				"crowd": 0.867769
+			},
+			"composite": 0.778728,
+			"rank": 25,
+			"share": 0.004876,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sk-telecom",
+			"signals": {
+				"panel": 0.780992,
+				"views": 0.752066,
+				"langs": 0.834711,
+				"crowd": 0.615702
+			},
+			"composite": 0.769062,
+			"rank": 26,
+			"share": 0.00463,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cricket",
+			"signals": {
+				"panel": 0.876033,
+				"views": 0.768595,
+				"langs": 0.123967,
+				"crowd": 0.867769
+			},
+			"composite": 0.766619,
+			"rank": 27,
+			"share": 0.004404,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "e-and",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.867769,
+				"langs": 0.731405,
+				"crowd": 0.615702
+			},
+			"composite": 0.759863,
+			"rank": 28,
+			"share": 0.004196,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "telia",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.661157,
+				"langs": 0.942149,
+				"crowd": 0.615702
+			},
+			"composite": 0.753252,
+			"rank": 29,
+			"share": 0.004005,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "america-movil",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.785124,
+				"langs": 0.892562,
+				"crowd": 0.615702
+			},
+			"composite": 0.751204,
+			"rank": 30,
+			"share": 0.003828,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "metro-by-t-mobile",
+			"signals": {
+				"panel": 0.809917,
+				"views": 0.818182,
+				"langs": 0.045455,
+				"crowd": 0.867769
+			},
+			"composite": 0.746029,
+			"rank": 31,
+			"share": 0.003664,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "china-unicom",
+			"signals": {
+				"panel": 0.731405,
+				"views": 0.595041,
+				"langs": 0.834711,
+				"crowd": 0.615702
+			},
+			"composite": 0.733094,
+			"rank": 32,
+			"share": 0.003512,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tele2",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.545455,
+				"langs": 0.92562,
+				"crowd": 0.615702
+			},
+			"composite": 0.728674,
+			"rank": 33,
+			"share": 0.00337,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "optus",
+			"signals": {
+				"panel": 0.780992,
+				"views": 0.743802,
+				"langs": 0.590909,
+				"crowd": 0.615702
+			},
+			"composite": 0.722009,
+			"rank": 34,
+			"share": 0.003238,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "swisscom",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.578512,
+				"langs": 0.892562,
+				"crowd": 0.615702
+			},
+			"composite": 0.719763,
+			"rank": 35,
+			"share": 0.003115,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kt",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.636364,
+				"langs": 0.785124,
+				"crowd": 0.615702
+			},
+			"composite": 0.706396,
+			"rank": 36,
+			"share": 0.002999,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "iridium-communications",
+			"signals": {
+				"panel": 0.731405,
+				"views": 0.719008,
+				"langs": 0.892562,
+				"crowd": 0.202479
+			},
+			"composite": 0.700898,
+			"rank": 37,
+			"share": 0.002891,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "inmarsat",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.801653,
+				"langs": 0.92562,
+				"crowd": 0.202479
+			},
+			"composite": 0.692203,
+			"rank": 38,
+			"share": 0.002789,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kpn",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.586777,
+				"langs": 0.801653,
+				"crowd": 0.615702
+			},
+			"composite": 0.682681,
+			"rank": 39,
+			"share": 0.002693,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "us-cellular",
+			"signals": {
+				"panel": 0.731405,
+				"views": 0.77686,
+				"langs": 0.198347,
+				"crowd": 0.615702
+			},
+			"composite": 0.665936,
+			"rank": 40,
+			"share": 0.002602,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "vodacom",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.702479,
+				"langs": 0.677686,
+				"crowd": 0.615702
+			},
+			"composite": 0.655444,
+			"rank": 41,
+			"share": 0.002517,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "china-telecom",
+			"signals": {
+				"panel": 0.780992,
+				"views": 0.487603,
+				"langs": 0.322314,
+				"crowd": 0.615702
+			},
+			"composite": 0.650323,
+			"rank": 42,
+			"share": 0.002436,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bsnl",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.909091,
+				"langs": 0.623967,
+				"crowd": 0.202479
+			},
+			"composite": 0.641718,
+			"rank": 43,
+			"share": 0.00236,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "turkcell",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.363636,
+				"langs": 0.92562,
+				"crowd": 0.202479
+			},
+			"composite": 0.625548,
+			"rank": 44,
+			"share": 0.002288,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vivo",
+			"signals": {
+				"panel": 0.731405,
+				"views": 0.371901,
+				"langs": 0.417355,
+				"crowd": 0.615702
+			},
+			"composite": 0.617337,
+			"rank": 45,
+			"share": 0.002219,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "alltel",
+			"signals": {
+				"panel": 0.731405,
+				"views": 0.479339,
+				"langs": 0.256198,
+				"crowd": 0.615702
+			},
+			"composite": 0.614068,
+			"rank": 46,
+			"share": 0.002154,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "telkom-sa",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.347107,
+				"langs": 0.198347,
+				"crowd": 0.867769
+			},
+			"composite": 0.613475,
+			"rank": 47,
+			"share": 0.002092,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "globalstar",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.834711,
+				"langs": 0.623967,
+				"crowd": 0.202479
+			},
+			"composite": 0.608085,
+			"rank": 48,
+			"share": 0.002033,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "vodafone-idea",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.950413,
+				"langs": 0.123967,
+				"crowd": 0.202479
+			},
+			"composite": 0.599533,
+			"rank": 49,
+			"share": 0.001977,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "megafon",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.421488,
+				"langs": 0.834711,
+				"crowd": 0.202479
+			},
+			"composite": 0.596011,
+			"rank": 50,
+			"share": 0.001924,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "globe-telecom",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.727273,
+				"langs": 0.454545,
+				"crowd": 0.615702
+			},
+			"composite": 0.591197,
+			"rank": 51,
+			"share": 0.001872,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sfr",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.471074,
+				"langs": 0.549587,
+				"crowd": 0.615702
+			},
+			"composite": 0.578602,
+			"rank": 52,
+			"share": 0.001824,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pldt",
+			"signals": {
+				"panel": 0.301653,
+				"views": 0.677686,
+				"langs": 0.677686,
+				"crowd": 0.615702
+			},
+			"composite": 0.574811,
+			"rank": 53,
+			"share": 0.001777,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ooredoo",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.61157,
+				"langs": 0.590909,
+				"crowd": 0.202479
+			},
+			"composite": 0.57253,
+			"rank": 54,
+			"share": 0.001732,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nextel",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.68595,
+				"langs": 0.045455,
+				"crowd": 0.615702
+			},
+			"composite": 0.571003,
+			"rank": 55,
+			"share": 0.001689,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "freedom-mobile",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.735537,
+				"langs": 0.020661,
+				"crowd": 0.615702
+			},
+			"composite": 0.565253,
+			"rank": 56,
+			"share": 0.001649,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "telcel",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.438017,
+				"langs": 0.123967,
+				"crowd": 0.615702
+			},
+			"composite": 0.564732,
+			"rank": 57,
+			"share": 0.001609,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "safaricom",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.669421,
+				"langs": 0.045455,
+				"crowd": 0.615702
+			},
+			"composite": 0.563529,
+			"rank": 58,
+			"share": 0.001571,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "digicel",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.644628,
+				"langs": 0.322314,
+				"crowd": 0.615702
+			},
+			"composite": 0.56087,
+			"rank": 59,
+			"share": 0.001535,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bouygues",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.305785,
+				"langs": 0.475207,
+				"crowd": 0.615702
+			},
+			"composite": 0.544395,
+			"rank": 60,
+			"share": 0.0015,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "digi-romania",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.619835,
+				"langs": 0.731405,
+				"crowd": 0.615702
+			},
+			"composite": 0.541376,
+			"rank": 61,
+			"share": 0.001467,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mts",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.016529,
+				"langs": 0.834711,
+				"crowd": 0.202479
+			},
+			"composite": 0.534387,
+			"rank": 62,
+			"share": 0.001435,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "beeline",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.446281,
+				"langs": 0.677686,
+				"crowd": 0.202479
+			},
+			"composite": 0.533561,
+			"rank": 63,
+			"share": 0.001404,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "free-mobile",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.289256,
+				"langs": 0.045455,
+				"crowd": 0.615702
+			},
+			"composite": 0.532537,
+			"rank": 64,
+			"share": 0.001374,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "a1-telekom",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.256198,
+				"langs": 0.677686,
+				"crowd": 0.615702
+			},
+			"composite": 0.5318,
+			"rank": 65,
+			"share": 0.001345,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "maxis-telecom",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.53719,
+				"langs": 0.417355,
+				"crowd": 0.615702
+			},
+			"composite": 0.524272,
+			"rank": 66,
+			"share": 0.001317,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "elisa",
+			"signals": {
+				"panel": 0.219008,
+				"views": 0.22314,
+				"langs": 0.760331,
+				"crowd": 0.615702
+			},
+			"composite": 0.520374,
+			"rank": 67,
+			"share": 0.00129,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "veon",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.520661,
+				"langs": 0.731405,
+				"crowd": 0.202479
+			},
+			"composite": 0.519242,
+			"rank": 68,
+			"share": 0.001264,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "stc",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.603306,
+				"langs": 0.475207,
+				"crowd": 0.202479
+			},
+			"composite": 0.510492,
+			"rank": 69,
+			"share": 0.001239,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "telkomsel",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.355372,
+				"langs": 0.322314,
+				"crowd": 0.615702
+			},
+			"composite": 0.508175,
+			"rank": 70,
+			"share": 0.001215,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zain",
+			"signals": {
+				"panel": 0.483471,
+				"views": 0.504132,
+				"langs": 0.123967,
+				"crowd": 0.615702
+			},
+			"composite": 0.506665,
+			"rank": 71,
+			"share": 0.001192,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "spark",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.413223,
+				"langs": 0.256198,
+				"crowd": 0.202479
+			},
+			"composite": 0.501599,
+			"rank": 72,
+			"share": 0.001169,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "starhub",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.38843,
+				"langs": 0.371901,
+				"crowd": 0.615702
+			},
+			"composite": 0.496101,
+			"rank": 73,
+			"share": 0.001147,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "millicom",
+			"signals": {
+				"panel": 0.301653,
+				"views": 0.46281,
+				"langs": 0.371901,
+				"crowd": 0.615702
+			},
+			"composite": 0.486292,
+			"rank": 74,
+			"share": 0.001126,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "viettel",
+			"signals": {
+				"panel": 0.301653,
+				"views": 0.694215,
+				"langs": 0.508264,
+				"crowd": 0.202479
+			},
+			"composite": 0.486202,
+			"rank": 75,
+			"share": 0.001105,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "du",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.512397,
+				"langs": 0.123967,
+				"crowd": 0.615702
+			},
+			"composite": 0.484783,
+			"rank": 76,
+			"share": 0.001085,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lg-uplus",
+			"signals": {
+				"panel": 0.586777,
+				"views": 0.330579,
+				"langs": 0.508264,
+				"crowd": 0.202479
+			},
+			"composite": 0.468056,
+			"rank": 77,
+			"share": 0.001066,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "turk-telekom",
+			"signals": {
+				"panel": 0.260331,
+				"views": 0.239669,
+				"langs": 0.785124,
+				"crowd": 0.202479
+			},
+			"composite": 0.467948,
+			"rank": 78,
+			"share": 0.001047,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "indosat",
+			"signals": {
+				"panel": 0.260331,
+				"views": 0.338843,
+				"langs": 0.417355,
+				"crowd": 0.615702
+			},
+			"composite": 0.4629,
+			"rank": 79,
+			"share": 0.001029,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "proximus",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.206612,
+				"langs": 0.198347,
+				"crowd": 0.615702
+			},
+			"composite": 0.447305,
+			"rank": 80,
+			"share": 0.001012,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "thuraya",
+			"signals": {
+				"panel": 0.219008,
+				"views": 0.429752,
+				"langs": 0.677686,
+				"crowd": 0.202479
+			},
+			"composite": 0.441502,
+			"rank": 81,
+			"share": 0.000994,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "play",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.198347,
+				"langs": 0.070248,
+				"crowd": 0.615702
+			},
+			"composite": 0.430453,
+			"rank": 82,
+			"share": 0.000978,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "kyivstar",
+			"signals": {
+				"panel": 0.219008,
+				"views": 0.322314,
+				"langs": 0.677686,
+				"crowd": 0.202479
+			},
+			"composite": 0.425153,
+			"rank": 83,
+			"share": 0.000962,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "m1",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.190083,
+				"langs": 0.004132,
+				"crowd": 0.615702
+			},
+			"composite": 0.421146,
+			"rank": 84,
+			"share": 0.000946,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "glo",
+			"signals": {
+				"panel": 0.301653,
+				"views": 0.31405,
+				"langs": 0.004132,
+				"crowd": 0.615702
+			},
+			"composite": 0.418883,
+			"rank": 85,
+			"share": 0.000931,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "axiata",
+			"signals": {
+				"panel": 0.260331,
+				"views": 0.528926,
+				"langs": 0.549587,
+				"crowd": 0.202479
+			},
+			"composite": 0.41263,
+			"rank": 86,
+			"share": 0.000916,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cosmote",
+			"signals": {
+				"panel": 0.301653,
+				"views": 0.033058,
+				"langs": 0.256198,
+				"crowd": 0.615702
+			},
+			"composite": 0.406809,
+			"rank": 87,
+			"share": 0.000901,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "iliad-telecom",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.495868,
+				"langs": 0.417355,
+				"crowd": 0.202479
+			},
+			"composite": 0.406576,
+			"rank": 88,
+			"share": 0.000887,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "chunghwa",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.280992,
+				"langs": 0.549587,
+				"crowd": 0.202479
+			},
+			"composite": 0.406091,
+			"rank": 89,
+			"share": 0.000874,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "celcom",
+			"signals": {
+				"panel": 0.177686,
+				"views": 0.272727,
+				"langs": 0.198347,
+				"crowd": 0.615702
+			},
+			"composite": 0.406055,
+			"rank": 90,
+			"share": 0.00086,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "true",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.454545,
+				"langs": 0.475207,
+				"crowd": 0.202479
+			},
+			"composite": 0.401132,
+			"rank": 91,
+			"share": 0.000847,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "telekom-srbija",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.297521,
+				"langs": 0.677686,
+				"crowd": 0.202479
+			},
+			"composite": 0.394215,
+			"rank": 92,
+			"share": 0.000835,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ais",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.404959,
+				"langs": 0.475207,
+				"crowd": 0.202479
+			},
+			"composite": 0.393586,
+			"rank": 93,
+			"share": 0.000822,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "e-plus",
+			"signals": {
+				"panel": 0.219008,
+				"views": 0.024793,
+				"langs": 0.322314,
+				"crowd": 0.615702
+			},
+			"composite": 0.393478,
+			"rank": 94,
+			"share": 0.00081,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "magyar-telekom",
+			"signals": {
+				"panel": 0.177686,
+				"views": 0.264463,
+				"langs": 0.623967,
+				"crowd": 0.202479
+			},
+			"composite": 0.383633,
+			"rank": 95,
+			"share": 0.000799,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "taiwan-mobile",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.115702,
+				"langs": 0.549587,
+				"crowd": 0.202479
+			},
+			"composite": 0.380938,
+			"rank": 96,
+			"share": 0.000787,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "entel",
+			"signals": {
+				"panel": 0.219008,
+				"views": 0.07438,
+				"langs": 0.070248,
+				"crowd": 0.615702
+			},
+			"composite": 0.370338,
+			"rank": 97,
+			"share": 0.000776,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "celcomdigi",
+			"signals": {
+				"panel": 0.177686,
+				"views": 0.553719,
+				"langs": 0.322314,
+				"crowd": 0.202479
+			},
+			"composite": 0.369853,
+			"rank": 98,
+			"share": 0.000765,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "maroc-telecom",
+			"signals": {
+				"panel": 0.301653,
+				"views": 0.247934,
+				"langs": 0.417355,
+				"crowd": 0.202479
+			},
+			"composite": 0.324165,
+			"rank": 99,
+			"share": 0.000754,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "eir",
+			"signals": {
+				"panel": 0.260331,
+				"views": 0.396694,
+				"langs": 0.256198,
+				"crowd": 0.202479
+			},
+			"composite": 0.310923,
+			"rank": 100,
+			"share": 0.000744,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wind-tre",
+			"signals": {
+				"panel": 0.38843,
+				"views": 0.231405,
+				"langs": 0.198347,
+				"crowd": 0.202479
+			},
+			"composite": 0.307438,
+			"rank": 101,
+			"share": 0.000734,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "azercell",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.049587,
+				"langs": 0.590909,
+				"crowd": 0.202479
+			},
+			"composite": 0.301779,
+			"rank": 102,
+			"share": 0.000724,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cellcom-israel",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.107438,
+				"langs": 0.549587,
+				"crowd": 0.202479
+			},
+			"composite": 0.293155,
+			"rank": 103,
+			"share": 0.000714,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "oi",
+			"signals": {
+				"panel": 0.219008,
+				"views": 0.173554,
+				"langs": 0.417355,
+				"crowd": 0.202479
+			},
+			"composite": 0.292724,
+			"rank": 104,
+			"share": 0.000705,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hrvatski-telekom",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.165289,
+				"langs": 0.417355,
+				"crowd": 0.202479
+			},
+			"composite": 0.264301,
+			"rank": 105,
+			"share": 0.000696,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dialog",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.380165,
+				"langs": 0.198347,
+				"crowd": 0.202479
+			},
+			"composite": 0.259181,
+			"rank": 106,
+			"share": 0.000687,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lifecell",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.14876,
+				"langs": 0.417355,
+				"crowd": 0.202479
+			},
+			"composite": 0.243676,
+			"rank": 107,
+			"share": 0.000678,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "telecom-argentina",
+			"signals": {
+				"panel": 0.177686,
+				"views": 0.157025,
+				"langs": 0.322314,
+				"crowd": 0.202479
+			},
+			"composite": 0.240065,
+			"rank": 108,
+			"share": 0.000669,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cyta",
+			"signals": {
+				"panel": 0.152893,
+				"views": 0.082645,
+				"langs": 0.322314,
+				"crowd": 0.202479
+			},
+			"composite": 0.222709,
+			"rank": 109,
+			"share": 0.000661,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "partner",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.132231,
+				"langs": 0.322314,
+				"crowd": 0.202479
+			},
+			"composite": 0.219188,
+			"rank": 110,
+			"share": 0.000652,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "telekom-slovenije",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.066116,
+				"langs": 0.322314,
+				"crowd": 0.202479
+			},
+			"composite": 0.209127,
+			"rank": 111,
+			"share": 0.000644,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "moldcell",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.008264,
+				"langs": 0.371901,
+				"crowd": 0.202479
+			},
+			"composite": 0.203126,
+			"rank": 112,
+			"share": 0.000636,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "far-eastone",
+			"signals": {
+				"panel": 0.152893,
+				"views": 0.041322,
+				"langs": 0.256198,
+				"crowd": 0.202479
+			},
+			"composite": 0.188538,
+			"rank": 113,
+			"share": 0.000628,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "yoigo",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.057851,
+				"langs": 0.256198,
+				"crowd": 0.202479
+			},
+			"composite": 0.179986,
+			"rank": 114,
+			"share": 0.000621,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "syriatel",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.140496,
+				"langs": 0.256198,
+				"crowd": 0.202479
+			},
+			"composite": 0.174452,
+			"rank": 115,
+			"share": 0.000613,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vinaphone",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.123967,
+				"langs": 0.123967,
+				"crowd": 0.202479
+			},
+			"composite": 0.157833,
+			"rank": 116,
+			"share": 0.000606,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xlsmart",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.214876,
+				"langs": 0.123967,
+				"crowd": 0.202479
+			},
+			"composite": 0.157276,
+			"rank": 117,
+			"share": 0.000599,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mobifone",
+			"signals": {
+				"panel": 0.107438,
+				"views": 0.090909,
+				"langs": 0.123967,
+				"crowd": 0.202479
+			},
+			"composite": 0.152803,
+			"rank": 118,
+			"share": 0.000592,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vivacom",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.181818,
+				"langs": 0.123967,
+				"crowd": 0.202479
+			},
+			"composite": 0.148527,
+			"rank": 119,
+			"share": 0.000585,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pelephone",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0.099174,
+				"langs": 0.198347,
+				"crowd": 0.202479
+			},
+			"composite": 0.145005,
+			"rank": 120,
+			"share": 0.000578,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "aces",
+			"signals": {
+				"panel": 0.033058,
+				"views": 0,
+				"langs": 0.123967,
+				"crowd": 0.202479
+			},
+			"composite": 0.120859,
+			"rank": 121,
+			"share": 0.000572,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

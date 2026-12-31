@@ -1,0 +1,1128 @@
+{
+	"id": "hash-functions",
+	"title": "Cryptographic hash functions",
+	"rule": "curated",
+	"scope": "Named algorithms that English Wikipedia's own articles call a cryptographic hash function, with the family members and contest entries they name, plus the password-hashing functions (bcrypt, scrypt, Argon2 and the others its template groups as password hashing or key stretching); not message authentication codes, general key derivation functions, checksums, fast non-cryptographic hashes or ciphers.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "md2",
+			"label": "MD2",
+			"wikidata": "Q741247",
+			"aliases": [],
+			"explain": {
+				"hard": "Rivest's 1989 digest for 8-bit computers, which appends a 16-byte checksum and builds its S-table from the digits of pi"
+			},
+			"link": "https://en.wikipedia.org/wiki/MD2_(hash_function)",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "MD2 (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "md4",
+			"label": "MD4",
+			"wikidata": "Q1144542",
+			"aliases": [],
+			"explain": {
+				"hard": "Rivest's 1990 design with a 128-bit digest, whose structure later guided MD5, SHA-1 and RIPEMD"
+			},
+			"link": "https://en.wikipedia.org/wiki/MD4",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "MD4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "md5",
+			"label": "MD5",
+			"wikidata": "Q185235",
+			"aliases": [
+				"mdd5"
+			],
+			"explain": {
+				"hard": "A 128-bit digest from Rivest, set out in RFC 1321; collisions can be made in seconds, so it is unfit where security matters"
+			},
+			"link": "https://en.wikipedia.org/wiki/MD5",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "MD5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "md6",
+			"label": "MD6",
+			"wikidata": "Q2031069",
+			"aliases": [],
+			"explain": {
+				"hard": "Hashes through a tree of pieces that can run in parallel, so very long inputs spread across processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/MD6",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "MD6"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sha-0",
+			"label": "SHA-0",
+			"wikidata": "Q3459557",
+			"aliases": [],
+			"explain": {
+				"hard": "The 1993 original of the SHA family; the NSA withdrew it soon after publication and SHA-1 replaced it in 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/SHA-1#Development",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sha-1",
+			"label": "SHA-1",
+			"wikidata": "Q13414952",
+			"aliases": [
+				"Secure Hash Algorithm 1"
+			],
+			"explain": {
+				"hard": "A 160-bit digest that fell in practice in 2017, when the SHAttered attack built two distinct PDFs that hash alike"
+			},
+			"link": "https://en.wikipedia.org/wiki/SHA-1",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "SHA-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sha-2",
+			"label": "SHA-2",
+			"wikidata": "Q1968605",
+			"aliases": [
+				"SHA-256",
+				"SHA-512",
+				"SHA-224",
+				"SHA-384",
+				"Secure Hash Algorithm 2"
+			],
+			"explain": {
+				"hard": "A family from the NSA whose names give the digest size in bits, such as SHA-256, which Bitcoin uses to verify transactions"
+			},
+			"link": "https://en.wikipedia.org/wiki/SHA-2",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "SHA-2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sha-3",
+			"label": "SHA-3",
+			"wikidata": "Q1190947",
+			"aliases": [
+				"Keccak",
+				"Keccak-256",
+				"SHAKE128",
+				"SHAKE256",
+				"SHA3-256",
+				"SHA3-512",
+				"Secure Hash Algorithm 3"
+			],
+			"explain": {
+				"hard": "Taken from the Keccak design, which absorbs input into a sponge and squeezes the output out, unlike MD5-style SHA-2"
+			},
+			"link": "https://en.wikipedia.org/wiki/SHA-3",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "SHA-3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kangarootwelve",
+			"label": "KangarooTwelve",
+			"wikidata": "Q136702871",
+			"aliases": [
+				"K12"
+			],
+			"explain": {
+				"hard": "Keccak's own designers halved its 24 rounds to 12 and added a tree mode that uses several cores, for speed at 128-bit security"
+			},
+			"link": "https://en.wikipedia.org/wiki/SHA-3#KangarooTwelve",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blake",
+			"label": "BLAKE",
+			"wikidata": "Q15279482",
+			"aliases": [
+				"BLAKE-256",
+				"BLAKE-512"
+			],
+			"explain": {
+				"hard": "Borrows Daniel Bernstein's ChaCha stream cipher as its core, and was one of five finalists in the SHA-3 contest"
+			},
+			"link": "https://en.wikipedia.org/wiki/BLAKE_(hash_function)",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "BLAKE (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blake2",
+			"label": "BLAKE2",
+			"wikidata": "Q81575703",
+			"aliases": [
+				"BLAKE2b",
+				"BLAKE2s"
+			],
+			"explain": {
+				"hard": "The 2012 successor to BLAKE, built to replace MD5 and SHA-1; BLAKE2b beats them on speed on 64-bit chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/BLAKE_(hash_function)#BLAKE2",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blake3",
+			"label": "BLAKE3",
+			"wikidata": "Q81575705",
+			"aliases": [],
+			"explain": {
+				"hard": "Internally a Merkle tree, so one hash can run on many cores; it cut BLAKE2's rounds from 10 down to 7"
+			},
+			"link": "https://en.wikipedia.org/wiki/BLAKE_(hash_function)#BLAKE3",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ripemd",
+			"label": "RIPEMD",
+			"wikidata": "Q2124306",
+			"aliases": [
+				"RIPEMD-160",
+				"RIPEMD-128",
+				"RIPEMD-256",
+				"RIPEMD-320"
+			],
+			"explain": {
+				"hard": "Five related hashes, one from the EU's RIPE project and four stronger ones from Leuven in Belgium; RIPEMD-160 is the common one"
+			},
+			"link": "https://en.wikipedia.org/wiki/RIPEMD",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "RIPEMD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whirlpool",
+			"label": "Whirlpool",
+			"wikidata": "Q1893324",
+			"aliases": [],
+			"explain": {
+				"hard": "Built from a modified AES to give a 512-bit digest, and named after the Whirlpool galaxy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whirlpool_(hash_function)",
+			"facts": {
+				"year": 2000,
+				"namedAfter": "Whirlpool Galaxy"
+			},
+			"lookup": {
+				"wiki": "Whirlpool (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiger-hash",
+			"label": "Tiger",
+			"wikidata": "Q1935697",
+			"aliases": [
+				"Tiger192"
+			],
+			"explain": {
+				"hard": "Anderson and Biham aimed it at fast hashing on 64-bit machines, with a 192-bit digest and shorter truncated versions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tiger_(hash_function)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Tiger (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "haval",
+			"label": "HAVAL",
+			"wikidata": "Q675690",
+			"aliases": [],
+			"explain": {
+				"hard": "Lets the user choose both the digest length, from 128 to 256 bits, and the number of rounds; broken in 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAVAL",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "HAVAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snefru",
+			"label": "Snefru",
+			"wikidata": "Q1432392",
+			"aliases": [],
+			"explain": {
+				"hard": "Ralph Merkle's 1990 design at Xerox PARC, named after the pharaoh Sneferu like his Khufu and Khafre ciphers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snefru",
+			"facts": {
+				"year": 1990,
+				"namedAfter": "Sneferu"
+			},
+			"lookup": {
+				"wiki": "Snefru"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gost",
+			"label": "GOST hash",
+			"wikidata": "Q3756229",
+			"aliases": [
+				"GOST R 34.11-94",
+				"GOST 34.311-95"
+			],
+			"explain": {
+				"hard": "A 256-bit hash from the Russian standard of 1994, which a sister standard also adopted for other CIS states"
+			},
+			"link": "https://en.wikipedia.org/wiki/GOST_(hash_function)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "GOST (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "streebog",
+			"label": "Streebog",
+			"wikidata": "Q16635204",
+			"aliases": [
+				"GOST R 34.11-2012"
+			],
+			"explain": {
+				"hard": "Russia's replacement for the older GOST hash, set in the 2012 national standard and described in RFC 6986"
+			},
+			"link": "https://en.wikipedia.org/wiki/Streebog",
+			"facts": {
+				"year": 2012,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Streebog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sm3",
+			"label": "SM3",
+			"wikidata": "Q28410000",
+			"aliases": [
+				"ShangMi 3"
+			],
+			"explain": {
+				"hard": "China's own standard hash for commercial cryptography, issued by the state's cryptography administration"
+			},
+			"link": "https://en.wikipedia.org/wiki/SM3_(hash_function)",
+			"facts": {
+				"year": 2010,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "SM3 (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lsh",
+			"label": "LSH",
+			"wikidata": "Q96416976",
+			"aliases": [],
+			"explain": {
+				"hard": "South Korea's national standard hash, designed in 2014 for PCs and smart devices and approved under its KCMVP scheme"
+			},
+			"link": "https://en.wikipedia.org/wiki/LSH_(hash_function)",
+			"facts": {
+				"year": 2014,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "LSH (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kupyna",
+			"label": "Kupyna",
+			"wikidata": "Q21157922",
+			"aliases": [],
+			"explain": {
+				"hard": "Ukraine's national standard hash from DSTU 7564:2014, written to replace the obsolete GOST hash"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kupyna",
+			"facts": {
+				"year": 2014,
+				"country": "UA"
+			},
+			"lookup": {
+				"wiki": "Kupyna"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grostl",
+			"label": "Grøstl",
+			"wikidata": "Q1551743",
+			"aliases": [
+				"Groestl"
+			],
+			"explain": {
+				"hard": "A SHA-3 finalist that reuses the S-box of AES inside a custom construction of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Grøstl",
+			"facts": {},
+			"lookup": {
+				"wiki": "Grøstl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jh",
+			"label": "JH",
+			"wikidata": "Q4041729",
+			"aliases": [],
+			"explain": {
+				"hard": "A SHA-3 finalist by Hongjun Wu with a 1024-bit state and 42 rounds per block, beaten by Keccak in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/JH_(hash_function)",
+			"facts": {},
+			"lookup": {
+				"wiki": "JH (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "skein",
+			"label": "Skein",
+			"wikidata": "Q1142190",
+			"aliases": [],
+			"explain": {
+				"hard": "One of five SHA-3 finalists, which lost the contest to Keccak, the design that became SHA-3"
+			},
+			"link": "https://en.wikipedia.org/wiki/Skein_(hash_function)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Skein (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shabal",
+			"label": "Shabal",
+			"wikidata": "Q60791256",
+			"aliases": [],
+			"explain": {
+				"hard": "A French SHA-3 contest entry from the Saphir research project, whose partners included France Telecom and Gemalto"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shabal",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shabal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cubehash",
+			"label": "CubeHash",
+			"wikidata": "Q4036754",
+			"aliases": [],
+			"explain": {
+				"hard": "Daniel Bernstein's contest entry with a 128-byte state, later retuned to run about 16 times faster than its first version"
+			},
+			"link": "https://en.wikipedia.org/wiki/CubeHash",
+			"facts": {},
+			"lookup": {
+				"wiki": "CubeHash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fugue-hash",
+			"label": "Fugue",
+			"wikidata": "Q5507301",
+			"aliases": [],
+			"explain": {
+				"hard": "IBM's SHA-3 contest entry, with four digest sizes from 224 up to 512 bits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fugue_(hash_function)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fugue (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lane",
+			"label": "Lane",
+			"wikidata": "Q6485339",
+			"aliases": [],
+			"explain": {
+				"hard": "A SHA-3 contest entry that reuses many AES components in a custom construction, its authors claim roughly 26 cycles per byte on a Core 2 Duo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lane_(hash_function)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lane (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simd",
+			"label": "SIMD",
+			"wikidata": "Q7390391",
+			"aliases": [],
+			"explain": {
+				"hard": "Gaëtan Leurent's contest entry, one of fourteen to reach round two but left out of the final five"
+			},
+			"link": "https://en.wikipedia.org/wiki/SIMD_(hash_function)",
+			"facts": {},
+			"lookup": {
+				"wiki": "SIMD (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spectral-hash",
+			"label": "Spectral Hash",
+			"wikidata": "Q7575172",
+			"aliases": [],
+			"explain": {
+				"hard": "Leans on discrete Fourier transforms over finite fields, with claimed speeds of about 51 Gbit/s on an FPGA chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spectral_Hash",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spectral Hash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nasha",
+			"label": "NaSHA",
+			"wikidata": "Q6956354",
+			"aliases": [],
+			"explain": {
+				"hard": "Built on quasigroup string transformations; its 384 and 512-bit versions drew collision attacks that the authors disputed"
+			},
+			"link": "https://en.wikipedia.org/wiki/NaSHA",
+			"facts": {},
+			"lookup": {
+				"wiki": "NaSHA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sandstorm",
+			"label": "SANDstorm",
+			"wikidata": "Q7388655",
+			"aliases": [
+				"SANDstorm hash"
+			],
+			"explain": {
+				"hard": "A 2008 contest entry that used an 8-bit S-box and parallel cores, and did not get past the first round"
+			},
+			"link": "https://en.wikipedia.org/wiki/SANDstorm_hash",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "SANDstorm hash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ecoh",
+			"label": "ECOH",
+			"wikidata": "Q5365792",
+			"aliases": [],
+			"explain": {
+				"hard": "A SHA-3 candidate built on elliptic curves, rejected at the start once a second preimage attack was found"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elliptic_curve_only_hash",
+			"facts": {},
+			"lookup": {
+				"wiki": "Elliptic curve only hash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fsb",
+			"label": "FSB",
+			"wikidata": "Q5436992",
+			"aliases": [
+				"Fast syndrome-based hash"
+			],
+			"explain": {
+				"hard": "Hashes by solving a syndrome-decoding problem, so breaking it can be shown as hard as an NP-complete problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fast_syndrome-based_hash",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Fast syndrome-based hash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swifft",
+			"label": "SWIFFT",
+			"wikidata": "Q7395188",
+			"aliases": [],
+			"explain": {
+				"hard": "Built on the fast Fourier transform, with collisions provably as hard to find as short vectors in a lattice"
+			},
+			"link": "https://en.wikipedia.org/wiki/SWIFFT",
+			"facts": {},
+			"lookup": {
+				"wiki": "SWIFFT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vsh",
+			"label": "Very smooth hash",
+			"wikidata": "Q3553011",
+			"aliases": [
+				"VSH"
+			],
+			"explain": {
+				"hard": "Provably secure and still quick enough to use, since its collisions are as hard as a known hard maths problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Very_smooth_hash",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Very smooth hash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smash",
+			"label": "SMASH",
+			"wikidata": "Q7391081",
+			"aliases": [],
+			"explain": {
+				"hard": "Lars Knudsen's bid to match two SHA-2 sizes, broken by an attack found soon after its 2005 talk"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMASH_(hash)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "SMASH (hash)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panama",
+			"label": "Panama",
+			"wikidata": "Q3359556",
+			"aliases": [],
+			"explain": {
+				"hard": "Works as a hash or a stream cipher; its hash mode was broken, but it influenced MUGI and SHA-3"
+			},
+			"link": "https://en.wikipedia.org/wiki/Panama_(cryptography)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Panama (cryptography)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "radiogatun",
+			"label": "RadioGatún",
+			"wikidata": "Q7280578",
+			"aliases": [],
+			"explain": {
+				"hard": "Shown at a 2006 NIST workshop by the team that later reworked it into Keccak, the SHA-3 algorithm"
+			},
+			"link": "https://en.wikipedia.org/wiki/RadioGatún",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "RadioGatún"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mdc-2",
+			"label": "MDC-2",
+			"wikidata": "Q3841252",
+			"aliases": [],
+			"explain": {
+				"hard": "Turns a block cipher into a hash function, with a security proof in the ideal-cipher model"
+			},
+			"link": "https://en.wikipedia.org/wiki/MDC-2",
+			"facts": {},
+			"lookup": {
+				"wiki": "MDC-2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mash-1",
+			"label": "MASH-1",
+			"wikidata": "Q6714507",
+			"aliases": [],
+			"explain": {
+				"hard": "A modular-arithmetic hash that grew out of a long line of proposals broken and repaired, with a draft ISO standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/MASH-1",
+			"facts": {},
+			"lookup": {
+				"wiki": "MASH-1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "n-hash",
+			"label": "N-hash",
+			"wikidata": "Q2354940",
+			"aliases": [],
+			"explain": {
+				"hard": "Reuses the round function of the FEAL cipher; weaknesses were published a year after its 1990 proposal"
+			},
+			"link": "https://en.wikipedia.org/wiki/N-hash",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "N-hash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quark",
+			"label": "Quark",
+			"wikidata": "Q30678451",
+			"aliases": [],
+			"explain": {
+				"hard": "A lightweight sponge-based hash made for RFID tags, whose u-Quark instance fits in 1379 gate-equivalents"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quark_(hash_function)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Quark (hash function)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fork-256",
+			"label": "FORK-256",
+			"wikidata": "Q5426882",
+			"aliases": [],
+			"explain": {
+				"hard": "Written after the 2005 SHA-1 attack and shown at a NIST workshop, but broken by later cryptanalysis"
+			},
+			"link": "https://en.wikipedia.org/wiki/FORK-256",
+			"facts": {},
+			"lookup": {
+				"wiki": "FORK-256"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "has-160",
+			"label": "HAS-160",
+			"wikidata": "Q1051625",
+			"aliases": [],
+			"explain": {
+				"hard": "Derived from SHA-1 with changes for strength, and made for South Korea's KCDSA signature scheme"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAS-160",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "HAS-160"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "has-v",
+			"label": "HAS-V",
+			"wikidata": "Q5628959",
+			"aliases": [],
+			"explain": {
+				"hard": "A block-cipher-based hash whose output length is variable, from 16 to 40 bytes"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAS-V",
+			"facts": {},
+			"lookup": {
+				"wiki": "HAS-V"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ascon",
+			"label": "Ascon",
+			"wikidata": "Q116757386",
+			"aliases": [],
+			"explain": {
+				"hard": "A lightweight cipher family with hash modes, chosen by NIST in 2023 and standardised in 2025 for tiny devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ascon_(cipher)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ascon (cipher)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bcrypt",
+			"label": "bcrypt",
+			"wikidata": "Q286896",
+			"aliases": [],
+			"explain": {
+				"hard": "Turns Blowfish's costly key setup into a salted password hash whose cost can be raised as computers speed up"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bcrypt",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Bcrypt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scrypt",
+			"label": "scrypt",
+			"wikidata": "Q7439366",
+			"aliases": [],
+			"explain": {
+				"hard": "Colin Percival's 2009 design for the Tarsnap backup service, which demands lots of memory to make custom cracking hardware costly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scrypt",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Scrypt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "argon2",
+			"label": "Argon2",
+			"wikidata": "Q21995362",
+			"aliases": [
+				"Argon",
+				"Argon2id",
+				"Argon2i",
+				"Argon2d"
+			],
+			"explain": {
+				"hard": "Won the 2015 Password Hashing Competition; a memory-hard design from the University of Luxembourg"
+			},
+			"link": "https://en.wikipedia.org/wiki/Argon2",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Argon2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yescrypt",
+			"label": "yescrypt",
+			"wikidata": "Q110734564",
+			"aliases": [],
+			"explain": {
+				"hard": "A descendant of scrypt that stores passwords on Fedora, Debian, Ubuntu and Arch Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yescrypt",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yescrypt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lyra2",
+			"label": "Lyra2",
+			"wikidata": "Q25000684",
+			"aliases": [],
+			"explain": {
+				"hard": "A Password Hashing Competition entrant that doubles as a key derivation function and serves in the proof of work of Vertcoin and MonaCoin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lyra2",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lyra2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "balloon",
+			"label": "Balloon hashing",
+			"wikidata": "Q85745080",
+			"aliases": [
+				"Balloon"
+			],
+			"explain": {
+				"hard": "A 2016 memory-hard password hash by Boneh, Corrigan-Gibbs and Schechter, with its memory-hardness proven"
+			},
+			"link": "https://en.wikipedia.org/wiki/Balloon_hashing",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Balloon hashing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pbkdf2",
+			"label": "PBKDF2",
+			"wikidata": "Q3952834",
+			"aliases": [
+				"PBKDF1"
+			],
+			"explain": {
+				"hard": "Stretches a password by making each guess cost a configurable amount of computation, to slow brute force"
+			},
+			"link": "https://en.wikipedia.org/wiki/PBKDF2",
+			"facts": {},
+			"lookup": {
+				"wiki": "PBKDF2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

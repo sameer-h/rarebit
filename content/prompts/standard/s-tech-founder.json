@@ -1,0 +1,1281 @@
+{
+	"id": "s-tech-founder",
+	"round": "standard",
+	"track": "companies",
+	"text": "Name a founder of a well-known tech company",
+	"scope": "A person who started a company that most people have heard of and that makes technology, where English Wikipedia's article on the company lists them under Founder or Founders (even if they have no article of their own), or their own article's opening or fact box says they founded or co-founded it; a company counts as tech if the opening or fact box of its article calls it technology, software, internet, online, e-commerce, streaming, social media, social network, computer, computing, electronics, semiconductor, hardware, artificial intelligence, networking or telecommunications, or a maker of video games, a website or an app, or if one of Wikipedia's lists of the largest technology, internet or software companies names it, or its article is in a Wikipedia category of technology, software, internet, online, video game or electronics companies; it is well known if its article, or the article on the product, site or app it is known for, exists in at least 25 language editions; the founder of a group counts through the company that carries the group's name and that the group is known for, when that company passes these tests (Samsung and LG through their electronics makers, SoftBank through the mobile phone company that began as Vodafone Japan), while a group whose best-known business is not technology stays out; a person known only as a company's later chief executive, an early employee, an investor or an inventor does not count, and nor do creators of languages, systems or currencies that are not companies, products and fictional characters; but anyone the fact box or their own article names as a founder counts, whatever else they are known for.",
+	"set": "tech-founders",
+	"only": null,
+	"help": "Anyone who started a well-known tech company. A boss who only ran it does not count.",
+	"affixes": [
+		"founder",
+		"founders",
+		"cofounder",
+		"co",
+		"sir",
+		"dr",
+		"mr",
+		"mrs",
+		"ms",
+		"microsoft",
+		"apple",
+		"google",
+		"amazon",
+		"facebook",
+		"meta",
+		"twitter",
+		"youtube",
+		"netflix",
+		"instagram",
+		"whatsapp",
+		"snapchat",
+		"nintendo",
+		"yahoo",
+		"nokia",
+		"ibm",
+		"skype",
+		"spotify",
+		"spacex",
+		"openai",
+		"intel",
+		"huawei",
+		"paypal",
+		"ebay",
+		"xiaomi",
+		"reddit",
+		"linkedin",
+		"nvidia",
+		"adobe",
+		"deepseek",
+		"lenovo",
+		"panasonic",
+		"amd",
+		"motorola",
+		"valve",
+		"oracle",
+		"pinterest",
+		"toshiba",
+		"yandex",
+		"baidu",
+		"flickr",
+		"slack",
+		"alibaba",
+		"twitch",
+		"cisco",
+		"tumblr",
+		"anthropic",
+		"htc",
+		"oppo",
+		"sap",
+		"kodak",
+		"acer",
+		"tencent",
+		"casio",
+		"deepmind",
+		"qualcomm",
+		"quora",
+		"tsmc",
+		"uber",
+		"airbnb",
+		"napster",
+		"netscape",
+		"bytedance",
+		"tiktok",
+		"sony",
+		"dropbox",
+		"shopify",
+		"tinder",
+		"oculus",
+		"craigslist",
+		"digg",
+		"atari",
+		"coinbase",
+		"binance",
+		"fandom",
+		"stripe",
+		"ftx",
+		"theranos",
+		"xerox",
+		"foxconn",
+		"logitech",
+		"discord",
+		"github",
+		"salesforce",
+		"zoom",
+		"canva",
+		"atlassian",
+		"lyft",
+		"palantir",
+		"commodore",
+		"rakuten",
+		"dji",
+		"didi",
+		"netease",
+		"naver",
+		"kakao",
+		"samsung",
+		"softbank",
+		"revolut",
+		"ubisoft",
+		"hitachi",
+		"symantec",
+		"autodesk",
+		"shein",
+		"godaddy",
+		"crowdstrike",
+		"citrix",
+		"akamai",
+		"groupon",
+		"zynga",
+		"roblox",
+		"netapp",
+		"mongodb",
+		"priceline",
+		"midea",
+		"tesla",
+		"telegram",
+		"vk"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"tobias-lutke": [
+			"tobi"
+		],
+		"evan-williams": [
+			"ev"
+		],
+		"james-h-clark": [
+			"jim"
+		],
+		"jensen-huang": [
+			"huang nvidia",
+			"nvidia huang"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "tim-cook",
+			"forms": [
+				"tim cook",
+				"cook",
+				"timothy cook",
+				"timothy donald cook"
+			],
+			"reason": "Chief executive of Apple from 2011 to 2026, who joined the company in 1998; he is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "sundar-pichai",
+			"forms": [
+				"sundar pichai",
+				"pichai",
+				"sundar"
+			],
+			"reason": "Became Google's chief executive in 2015 and Alphabet's in 2019; he did not found either company",
+			"duringPlay": true
+		},
+		{
+			"id": "satya-nadella",
+			"forms": [
+				"satya nadella",
+				"nadella",
+				"satya"
+			],
+			"reason": "Became Microsoft's chief executive in 2014; he is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "steve-ballmer",
+			"forms": [
+				"steve ballmer",
+				"ballmer",
+				"steven ballmer"
+			],
+			"reason": "Chief executive of Microsoft from 2000 to 2014; he led the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "eric-schmidt",
+			"forms": [
+				"eric schmidt",
+				"schmidt"
+			],
+			"reason": "Chief executive of Google from 2001 to 2011; he ran the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "sheryl-sandberg",
+			"forms": [
+				"sheryl sandberg",
+				"sandberg"
+			],
+			"reason": "Chief operating officer of Facebook's parent company Meta from 2008 to 2022; she is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "jony-ive",
+			"forms": [
+				"jony ive",
+				"jonathan ive",
+				"ive"
+			],
+			"reason": "Designer best known for his work at Apple, where he led industrial design; he is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "andy-jassy",
+			"forms": [
+				"andy jassy",
+				"jassy"
+			],
+			"reason": "Became Amazon's chief executive in 2021; he founded its cloud arm, Amazon Web Services, not Amazon itself",
+			"duringPlay": true
+		},
+		{
+			"id": "marissa-mayer",
+			"forms": [
+				"marissa mayer",
+				"mayer"
+			],
+			"reason": "Long-time Google executive who later led Yahoo! as chief executive; she did not found either company",
+			"duringPlay": true
+		},
+		{
+			"id": "john-sculley",
+			"forms": [
+				"john sculley",
+				"sculley"
+			],
+			"reason": "Chief executive of Apple from 1983 to 1993 after running PepsiCo; he is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "lisa-su",
+			"forms": [
+				"lisa su"
+			],
+			"reason": "Became chief executive of the chip company AMD in 2014; she is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "andy-grove",
+			"forms": [
+				"andy grove",
+				"andrew grove",
+				"grove"
+			],
+			"reason": "Intel's third employee and later its third chief executive; he is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "safra-catz",
+			"forms": [
+				"safra catz",
+				"catz"
+			],
+			"reason": "Long-time Oracle executive and a former chief executive; she joined in 1999 and is not one of its founders",
+			"duringPlay": true
+		},
+		{
+			"id": "linus-torvalds",
+			"forms": [
+				"linus torvalds",
+				"torvalds",
+				"linus"
+			],
+			"reason": "Created the Linux kernel and the Git version control system; these are software projects, not companies he founded",
+			"duringPlay": true
+		},
+		{
+			"id": "tim-berners-lee",
+			"forms": [
+				"tim berners-lee",
+				"tim berners lee",
+				"berners-lee",
+				"berners lee",
+				"timbl"
+			],
+			"reason": "Inventor of the World Wide Web, HTML and HTTP; the Web is a system for sharing documents, not a company",
+			"duringPlay": true
+		},
+		{
+			"id": "warren-buffett",
+			"forms": [
+				"warren buffett",
+				"buffett"
+			],
+			"reason": "An investor who ran the holding company Berkshire Hathaway; he is not the founder of a technology company",
+			"duringPlay": true
+		},
+		{
+			"id": "fictional-founders",
+			"forms": [
+				"tony stark",
+				"iron man",
+				"bruce wayne",
+				"gavin belson",
+				"richard hendricks",
+				"batman",
+				"mickey mouse",
+				"gandalf",
+				"santa claus"
+			],
+			"reason": "A character from stories, comics, films or television, not a real person who founded a company",
+			"duringPlay": true
+		},
+		{
+			"id": "companies",
+			"forms": [
+				"apple",
+				"apple inc",
+				"microsoft",
+				"google",
+				"alphabet",
+				"amazon",
+				"facebook",
+				"meta",
+				"tesla",
+				"spacex",
+				"samsung",
+				"sony",
+				"netflix",
+				"twitter",
+				"intel",
+				"nvidia",
+				"ibm",
+				"oracle",
+				"spotify",
+				"yahoo",
+				"ebay",
+				"paypal",
+				"adobe",
+				"cisco",
+				"huawei",
+				"xiaomi",
+				"nokia",
+				"linkedin",
+				"reddit",
+				"tencent",
+				"alibaba",
+				"baidu",
+				"openai",
+				"anthropic",
+				"deepmind",
+				"hewlett packard",
+				"kodak",
+				"motorola",
+				"nintendo",
+				"valve",
+				"amd",
+				"qualcomm",
+				"tsmc",
+				"sap",
+				"snapchat",
+				"skype",
+				"deepseek",
+				"lenovo",
+				"panasonic",
+				"pinterest",
+				"toshiba",
+				"yandex",
+				"flickr",
+				"slack",
+				"twitch",
+				"tumblr",
+				"htc",
+				"oppo",
+				"acer",
+				"casio",
+				"quora",
+				"uber",
+				"airbnb",
+				"napster",
+				"netscape",
+				"bytedance",
+				"tiktok",
+				"dropbox",
+				"shopify",
+				"tinder",
+				"oculus",
+				"craigslist",
+				"digg",
+				"atari",
+				"coinbase",
+				"binance",
+				"fandom",
+				"stripe",
+				"ftx",
+				"theranos",
+				"xerox",
+				"foxconn",
+				"logitech",
+				"discord",
+				"github",
+				"salesforce",
+				"zoom",
+				"canva",
+				"atlassian",
+				"lyft",
+				"palantir",
+				"commodore",
+				"rakuten",
+				"dji",
+				"didi",
+				"netease",
+				"naver",
+				"kakao",
+				"softbank",
+				"revolut",
+				"ubisoft",
+				"hitachi",
+				"symantec",
+				"autodesk",
+				"shein",
+				"godaddy",
+				"crowdstrike",
+				"citrix",
+				"akamai",
+				"groupon",
+				"zynga",
+				"roblox",
+				"netapp",
+				"mongodb",
+				"priceline",
+				"midea",
+				"telegram",
+				"vk"
+			],
+			"reason": "The name of a company, not a person; the answer wanted is one of the people who started a company",
+			"duringPlay": true
+		},
+		{
+			"id": "products",
+			"forms": [
+				"iphone",
+				"ipad",
+				"mac",
+				"macbook",
+				"windows",
+				"android",
+				"chrome",
+				"ios",
+				"chatgpt",
+				"claude",
+				"instagram",
+				"youtube",
+				"whatsapp",
+				"linux",
+				"playstation",
+				"xbox",
+				"alexa",
+				"siri"
+			],
+			"reason": "A product or service, not a person; the answer wanted is someone who founded the company behind one",
+			"duringPlay": true
+		},
+		{
+			"id": "shared-surnames",
+			"forms": [
+				"durov",
+				"amodei",
+				"philips",
+				"chen",
+				"ma",
+				"liang",
+				"huang",
+				"zhang",
+				"collison",
+				"wang",
+				"clark",
+				"karp",
+				"kaplan",
+				"xu",
+				"kaspersky",
+				"bansal",
+				"walker",
+				"anderson",
+				"lee",
+				"liu",
+				"kim",
+				"tan",
+				"wojcicki",
+				"green"
+			],
+			"reason": "More than one well-known person shares that surname; give the first name as well",
+			"duringPlay": true
+		},
+		{
+			"id": "first-names",
+			"forms": [
+				"steve",
+				"larry",
+				"jack",
+				"evan",
+				"bill",
+				"paul",
+				"kevin",
+				"mike",
+				"marc",
+				"brian",
+				"jerry",
+				"david",
+				"george",
+				"charles",
+				"ilya",
+				"robert",
+				"peter",
+				"eric",
+				"andrew",
+				"chris",
+				"michael",
+				"bob",
+				"sean",
+				"mark",
+				"tom",
+				"daniel",
+				"sam",
+				"john",
+				"patrick",
+				"scott",
+				"joe",
+				"nathan",
+				"ken",
+				"robin",
+				"eugene",
+				"gary",
+				"ed",
+				"justin",
+				"erik",
+				"adam",
+				"andy",
+				"ben",
+				"charlie",
+				"danny",
+				"gerard",
+				"henry",
+				"hiroshi",
+				"jared",
+				"joseph",
+				"stephen",
+				"thomas",
+				"tim",
+				"tony",
+				"lawrence",
+				"christopher",
+				"william",
+				"kenneth",
+				"samuel",
+				"edward",
+				"dave",
+				"alexander",
+				"nikolay"
+			],
+			"reason": "Many people share that first name; give the surname as well",
+			"duringPlay": true
+		},
+		{
+			"id": "walt-disney",
+			"forms": [
+				"walt disney",
+				"disney"
+			],
+			"reason": "Started the Walt Disney Company, known for animated films and theme parks; a real company, but not a technology one",
+			"duringPlay": true
+		},
+		{
+			"id": "henry-ford",
+			"forms": [
+				"henry ford",
+				"ford"
+			],
+			"reason": "Started the Ford Motor Company, known for making cars; a real company, but a carmaker, not a technology company",
+			"duringPlay": true
+		},
+		{
+			"id": "richard-branson",
+			"forms": [
+				"richard branson",
+				"branson"
+			],
+			"reason": "Co-founded the Virgin Group, a British holding company with many kinds of business; real, but not a technology company",
+			"duringPlay": true
+		},
+		{
+			"id": "adam-neumann",
+			"forms": [
+				"adam neumann",
+				"neumann"
+			],
+			"reason": "Co-founded WeWork, which rents out shared office space; a real company, but not a technology one",
+			"duringPlay": true
+		},
+		{
+			"id": "soichiro-honda",
+			"forms": [
+				"soichiro honda",
+				"honda"
+			],
+			"reason": "Started Honda, known for motorcycles and cars; a real company, but a vehicle maker, not a technology company",
+			"duringPlay": true
+		},
+		{
+			"id": "denise-coates",
+			"forms": [
+				"denise coates",
+				"coates"
+			],
+			"reason": "Started the betting company bet365; a real company, but a gambling one, which this game does not count as technology",
+			"duringPlay": true
+		},
+		{
+			"id": "anne-wojcicki",
+			"forms": [
+				"anne wojcicki"
+			],
+			"reason": "Co-founded 23andMe, a DNA-testing company; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "mark-cuban",
+			"forms": [
+				"mark cuban",
+				"cuban"
+			],
+			"reason": "Helped build Broadcast.com, an early internet radio and video company; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "pete-cashmore",
+			"forms": [
+				"pete cashmore",
+				"cashmore"
+			],
+			"reason": "Started Mashable, a news and entertainment website; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "vijay-shekhar-sharma",
+			"forms": [
+				"vijay shekhar sharma"
+			],
+			"reason": "Started Paytm, an Indian mobile-payments company; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "wang-xing",
+			"forms": [
+				"wang xing"
+			],
+			"reason": "Started Meituan, a Chinese app for food delivery and local services; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "marcos-galperin",
+			"forms": [
+				"marcos galperin",
+				"galperin"
+			],
+			"reason": "Co-founded MercadoLibre, an online marketplace in Latin America; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "david-velez",
+			"forms": [
+				"david velez",
+				"david vélez",
+				"velez",
+				"vélez"
+			],
+			"reason": "Started Nubank, a Brazilian digital bank; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "shola-akinlade",
+			"forms": [
+				"shola akinlade",
+				"akinlade"
+			],
+			"reason": "Co-founded Paystack, a Nigerian online-payments company; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "katrina-lake",
+			"forms": [
+				"katrina lake"
+			],
+			"reason": "Started Stitch Fix, an online personal-styling service; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "bhavish-aggarwal",
+			"forms": [
+				"bhavish aggarwal",
+				"aggarwal"
+			],
+			"reason": "Co-founded Ola, an Indian ride-hailing company; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "programming-language-makers",
+			"forms": [
+				"dennis ritchie",
+				"ritchie",
+				"bjarne stroustrup",
+				"stroustrup",
+				"guido van rossum",
+				"van rossum"
+			],
+			"reason": "Created a programming language, which is a tool for writing software rather than a company",
+			"duringPlay": true
+		},
+		{
+			"id": "larry-sanger",
+			"forms": [
+				"larry sanger",
+				"sanger"
+			],
+			"reason": "Co-founded Wikipedia, the encyclopedia written by volunteers; a non-profit foundation runs it, not a company, so it does not count here",
+			"duringPlay": true
+		},
+		{
+			"id": "satoshi-nakamoto",
+			"forms": [
+				"satoshi nakamoto",
+				"nakamoto",
+				"satoshi"
+			],
+			"reason": "The name behind Bitcoin, the digital currency; it is software anyone can run, not a company",
+			"duringPlay": true
+		},
+		{
+			"id": "vitalik-buterin",
+			"forms": [
+				"vitalik buterin",
+				"buterin",
+				"vitalik"
+			],
+			"reason": "Co-founded Ethereum, a digital currency and software platform that anyone can run; it is not a company",
+			"duringPlay": true
+		},
+		{
+			"id": "early-computing-pioneers",
+			"forms": [
+				"charles babbage",
+				"babbage",
+				"ada lovelace",
+				"lovelace",
+				"alan turing",
+				"turing"
+			],
+			"reason": "Known for early work on what a computer is and how one could be built or programmed, long before computer companies",
+			"duringPlay": true
+		},
+		{
+			"id": "hiroshi-yamauchi",
+			"forms": [
+				"hiroshi yamauchi"
+			],
+			"reason": "Led Nintendo as its third president from 1949 to 2002; he ran the company for decades but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "satoru-iwata",
+			"forms": [
+				"satoru iwata",
+				"iwata"
+			],
+			"reason": "A video game programmer who became Nintendo's fourth president in 2002; he led the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "thomas-watson",
+			"forms": [
+				"thomas watson",
+				"thomas j watson",
+				"thomas watson sr"
+			],
+			"reason": "Chairman and chief executive of IBM from 1914 to 1956, who built its sales culture; he led the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "lou-gerstner",
+			"forms": [
+				"lou gerstner",
+				"louis gerstner",
+				"gerstner"
+			],
+			"reason": "Chairman and chief executive of IBM from 1993 to 2002, credited with turning the company around; he did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "john-chambers",
+			"forms": [
+				"john chambers",
+				"john t chambers",
+				"chambers"
+			],
+			"reason": "Led Cisco as chief executive from 1995 to 2015; he ran the company for twenty years but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "pat-gelsinger",
+			"forms": [
+				"pat gelsinger",
+				"patrick gelsinger",
+				"gelsinger"
+			],
+			"reason": "Chief executive of the chip company Intel from 2021 to 2024; he led it but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "tony-fadell",
+			"forms": [
+				"tony fadell",
+				"fadell"
+			],
+			"reason": "Started Nest Labs, a smart-thermostat maker; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "an-wang",
+			"forms": [
+				"an wang"
+			],
+			"reason": "Co-founded Wang Laboratories, maker of word processors and computers; real, but this list's rule for which companies count leaves it out",
+			"duringPlay": true
+		},
+		{
+			"id": "mike-markkula",
+			"forms": [
+				"mike markkula",
+				"markkula"
+			],
+			"reason": "An early investor in Apple and its long-time chairman; he gave it early money and guidance but is not counted as a founder",
+			"duringPlay": true
+		},
+		{
+			"id": "jack-welch",
+			"forms": [
+				"jack welch",
+				"welch"
+			],
+			"reason": "Chairman and chief executive of General Electric from 1981 to 2001; he led the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "bob-iger",
+			"forms": [
+				"bob iger",
+				"robert iger",
+				"iger"
+			],
+			"reason": "Led the Walt Disney Company as chief executive in two spells; he ran the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "susan-wojcicki",
+			"forms": [
+				"susan wojcicki"
+			],
+			"reason": "Chief executive of YouTube from 2014 to 2023; she led the company but did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "thomas-edison",
+			"forms": [
+				"thomas edison",
+				"edison"
+			],
+			"reason": "An inventor known for the incandescent light bulb, the phonograph and early motion pictures",
+			"duringPlay": true
+		},
+		{
+			"id": "alexander-graham-bell",
+			"forms": [
+				"alexander graham bell",
+				"graham bell",
+				"alexander bell"
+			],
+			"reason": "An inventor and engineer awarded the first US patent for the telephone",
+			"duringPlay": true
+		},
+		{
+			"id": "nikola-tesla",
+			"forms": [
+				"nikola tesla"
+			],
+			"reason": "An inventor and engineer known for alternating-current electricity; the carmaker Tesla is named in his honour, but he did not found it",
+			"duringPlay": true
+		},
+		{
+			"id": "mrbeast",
+			"forms": [
+				"mrbeast",
+				"mr beast",
+				"jimmy donaldson"
+			],
+			"reason": "A YouTube creator known for fast-paced videos built around challenges, not for starting a tech company",
+			"duringPlay": true
+		},
+		{
+			"id": "shopify-co-founder",
+			"forms": [
+				"daniel weinand"
+			],
+			"reason": "A real co-founder of Shopify, but the game counts only people with an article of their own, and this one has none",
+			"duringPlay": true
+		},
+		{
+			"id": "tinder-co-founders",
+			"forms": [
+				"justin mateen",
+				"jonathan badeen"
+			],
+			"reason": "Real co-founders of Tinder, but the game counts only people with an article of their own, and these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "fandom-co-founder",
+			"forms": [
+				"angela beesley starling",
+				"angela beesley"
+			],
+			"reason": "A real co-founder of the wiki-hosting company Fandom, but the game counts only people with an article of their own; she has none",
+			"duringPlay": true
+		},
+		{
+			"id": "paypal-co-founders",
+			"forms": [
+				"harris fricker",
+				"ed ho"
+			],
+			"reason": "Real co-founders of PayPal, but the game counts only people with an article of their own, and these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "motorola-co-founder",
+			"forms": [
+				"joseph galvin"
+			],
+			"reason": "A real co-founder of Motorola, but the game counts only people with an article of their own, and this one has none",
+			"duringPlay": true
+		},
+		{
+			"id": "sap-co-founder",
+			"forms": [
+				"hans-werner hector",
+				"hans werner hector"
+			],
+			"reason": "A real co-founder of the software company SAP, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "qualcomm-co-founder",
+			"forms": [
+				"franklin antonio"
+			],
+			"reason": "A real co-founder of Qualcomm, but the game counts only people with an article of their own, and this one has none",
+			"duringPlay": true
+		},
+		{
+			"id": "toshiba-co-founders",
+			"forms": [
+				"takayasu mitsui",
+				"miyoshi shōichi",
+				"fujioka ichisuke"
+			],
+			"reason": "Real co-founders of Toshiba, but the game counts only people with an article of their own, and these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "yandex-co-founder",
+			"forms": [
+				"arkady borkovsky"
+			],
+			"reason": "A real co-founder of the search company Yandex, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "asus-co-founders",
+			"forms": [
+				"m. t. liao",
+				"wayne tsiah"
+			],
+			"reason": "Real co-founders of the computer maker Asus, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "oppo-co-founders",
+			"forms": [
+				"tony chen",
+				"jin leqin",
+				"si sevong"
+			],
+			"reason": "Real co-founders of the phone maker Oppo, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "tencent-co-founders",
+			"forms": [
+				"xu chenye",
+				"zeng liqing"
+			],
+			"reason": "Real co-founders of Tencent, but the game counts only people with an article of their own, and these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "htc-co-founder",
+			"forms": [
+				"ht cho"
+			],
+			"reason": "A real co-founder of the phone maker HTC, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "anthropic-co-founder",
+			"forms": [
+				"sam mccandlish"
+			],
+			"reason": "A real co-founder of the AI company Anthropic, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "casio-co-founders",
+			"forms": [
+				"toshio kashio",
+				"kazuo kashio",
+				"yukio kashio"
+			],
+			"reason": "Real co-founders of Casio, but the game counts only people with an article of their own, and these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "github-co-founder",
+			"forms": [
+				"scott chacon"
+			],
+			"reason": "A real co-founder of GitHub, but the game counts only people with an article of their own, and this one has none",
+			"duringPlay": true
+		},
+		{
+			"id": "canon-co-founders",
+			"forms": [
+				"goro yoshida",
+				"saburo uchida",
+				"takeo maeda"
+			],
+			"reason": "Real co-founders of the camera maker Canon, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "acer-co-founders",
+			"forms": [
+				"carolyn yeh",
+				"lemuel girma"
+			],
+			"reason": "Real co-founders of the computer maker Acer, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "salesforce-co-founders",
+			"forms": [
+				"parker harris",
+				"dave moellenhoff"
+			],
+			"reason": "Real co-founders of Salesforce, but the game counts only people with an article of their own, and these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "canva-co-founder",
+			"forms": [
+				"cameron adams"
+			],
+			"reason": "A real co-founder of the design tool Canva, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "kaspersky-lab-co-founder",
+			"forms": [
+				"alexey de-monderik",
+				"alexey de monderik"
+			],
+			"reason": "A real co-founder of the antivirus company Kaspersky Lab, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "autodesk-co-founder",
+			"forms": [
+				"dan drake"
+			],
+			"reason": "A real co-founder of the design-software company Autodesk, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "crowdstrike-co-founder",
+			"forms": [
+				"gregg marston"
+			],
+			"reason": "A real co-founder of CrowdStrike, but the game counts only people with an article of their own, and he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "akamai-co-founder",
+			"forms": [
+				"jonathan seelig"
+			],
+			"reason": "A real co-founder of Akamai, but the game counts only people with an article of their own, and he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "zynga-co-founders",
+			"forms": [
+				"michael luxton",
+				"steve schoettler",
+				"eric schiermeyer"
+			],
+			"reason": "Real co-founders of the game maker Zynga, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "etsy-co-founders",
+			"forms": [
+				"robert kalin",
+				"haim schoppik",
+				"jared tarbell"
+			],
+			"reason": "Real co-founders of the online marketplace Etsy, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "zalando-co-founders",
+			"forms": [
+				"robert gentz",
+				"david schneider"
+			],
+			"reason": "Real co-founders of the online shop Zalando, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "unity-co-founders",
+			"forms": [
+				"david helgason",
+				"nicholas francis",
+				"joachim ante"
+			],
+			"reason": "Real co-founders of Unity, the game-making software company, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "supercell-co-founders",
+			"forms": [
+				"mikko kodisoja",
+				"ilkka paananen"
+			],
+			"reason": "Real co-founders of the mobile-game maker Supercell, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "sina-co-founders",
+			"forms": [
+				"wang zhidong",
+				"ben tsiang",
+				"hurst lin"
+			],
+			"reason": "Real co-founders of the Chinese internet company Sina, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "ubisoft-co-founders",
+			"forms": [
+				"christian guillemot",
+				"claude guillemot",
+				"gerard guillemot",
+				"gérard guillemot",
+				"michel guillemot"
+			],
+			"reason": "Real co-founders of the game maker Ubisoft, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "arm-co-founders",
+			"forms": [
+				"jamie urquhart",
+				"tudor brown",
+				"pete harrod",
+				"harry oldham",
+				"harry meekings",
+				"andy merritt"
+			],
+			"reason": "Real co-founders of the chip-design company Arm, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		},
+		{
+			"id": "zomato-co-founder",
+			"forms": [
+				"deepinder goyal"
+			],
+			"reason": "A real co-founder of the food-delivery company Zomato, but the game counts only people with an article of their own; he has none",
+			"duringPlay": true
+		},
+		{
+			"id": "infosys-co-founders",
+			"forms": [
+				"k. dinesh",
+				"ashok arora"
+			],
+			"reason": "Real co-founders of the Indian technology company Infosys, but the game counts only people with an article of their own; these have none",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"fusajiro-yamauchi",
+		"fredrik-idestam",
+		"tanaka-hisashige"
+	],
+	"picks": [
+		"jack-dorsey",
+		"paul-allen"
+	],
+	"overrides": [
+		{
+			"id": "bill-gates",
+			"level": 1,
+			"reason": "Typed 14 times in 300 by the simulated players, as often as Jeff Bezos on level 1 and twice as often as the next answer on level 2 (7); rated 0.996 by the panel, the second highest of all answers"
+		},
+		{
+			"id": "mukesh-ambani",
+			"level": 4,
+			"reason": "Typed 0 times in 300 by the simulated players and rated 0.67 by the panel, as for many answers on level 4, while most answers on level 3 are rated 0.86 or more; no panel run named him as a pick"
+		},
+		{
+			"id": "alex-karp",
+			"level": 4,
+			"reason": "Typed 0 times in 300 by the simulated players and rated 0.67 by the panel, as for many answers on level 4, while most answers on level 3 are rated 0.86 or more; no panel run named him as a pick"
+		},
+		{
+			"id": "aaron-swartz",
+			"level": 4,
+			"reason": "Typed once in 300 by the simulated players and rated 0.67 by the panel, as for many answers on level 4, while most answers on level 3 are rated 0.86 or more; no panel run named him as a pick"
+		},
+		{
+			"id": "brian-chesky",
+			"level": 3,
+			"reason": "Typed 4 times in 300 by the simulated players, as often as Travis Kalanick on level 3, and rated 0.91 by the panel, above most answers on level 4"
+		},
+		{
+			"id": "michael-bloomberg",
+			"level": 5,
+			"reason": "Typed 0 times in 300 by the simulated players, while 24 of the 27 answers on level 3 were typed at least once; rated 0.86 by the panel"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

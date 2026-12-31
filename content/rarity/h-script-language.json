@@ -1,0 +1,659 @@
+{
+	"prompt": "h-script-language",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "javascript",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.235408,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "typescript",
+			"signals": {
+				"panel": 0.97619,
+				"views": 0.97619,
+				"langs": 0.964286,
+				"crowd": 0.97619
+			},
+			"composite": 0.974206,
+			"rank": 1,
+			"share": 0.127527,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "actionscript",
+			"signals": {
+				"panel": 0.940476,
+				"views": 0.857143,
+				"langs": 0.928571,
+				"crowd": 0.892857
+			},
+			"composite": 0.920635,
+			"rank": 2,
+			"share": 0.085163,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "applescript",
+			"signals": {
+				"panel": 0.940476,
+				"views": 0.833333,
+				"langs": 0.857143,
+				"crowd": 0.928571
+			},
+			"composite": 0.913492,
+			"rank": 3,
+			"share": 0.062991,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "postscript",
+			"signals": {
+				"panel": 0.857143,
+				"views": 0.928571,
+				"langs": 0.964286,
+				"crowd": 0.821429
+			},
+			"composite": 0.907143,
+			"rank": 4,
+			"share": 0.04951,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "coffeescript",
+			"signals": {
+				"panel": 0.904762,
+				"views": 0.809524,
+				"langs": 0.809524,
+				"crowd": 0.952381
+			},
+			"composite": 0.903175,
+			"rank": 5,
+			"share": 0.040517,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ecmascript",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.952381,
+				"langs": 0.904762,
+				"crowd": 0.821429
+			},
+			"composite": 0.890476,
+			"rank": 6,
+			"share": 0.034124,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "vbscript",
+			"signals": {
+				"panel": 0.880952,
+				"views": 0.880952,
+				"langs": 0.880952,
+				"crowd": 0.892857
+			},
+			"composite": 0.886905,
+			"rank": 7,
+			"share": 0.029365,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jscript",
+			"signals": {
+				"panel": 0.738095,
+				"views": 0.785714,
+				"langs": 0.833333,
+				"crowd": 0.821429
+			},
+			"composite": 0.803968,
+			"rank": 8,
+			"share": 0.025696,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "google-apps-script",
+			"signals": {
+				"panel": 0.690476,
+				"views": 0.904762,
+				"langs": 0.785714,
+				"crowd": 0.690476
+			},
+			"composite": 0.792063,
+			"rank": 9,
+			"share": 0.022788,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "purescript",
+			"signals": {
+				"panel": 0.738095,
+				"views": 0.738095,
+				"langs": 0.666667,
+				"crowd": 0.690476
+			},
+			"composite": 0.716667,
+			"rank": 10,
+			"share": 0.020431,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "unrealscript",
+			"signals": {
+				"panel": 0.738095,
+				"views": 0.5,
+				"langs": 0.761905,
+				"crowd": 0.690476
+			},
+			"composite": 0.715873,
+			"rank": 11,
+			"share": 0.018486,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "livescript",
+			"signals": {
+				"panel": 0.619048,
+				"views": 0.666667,
+				"langs": 0.547619,
+				"crowd": 0.821429
+			},
+			"composite": 0.713095,
+			"rank": 12,
+			"share": 0.016855,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gdscript",
+			"signals": {
+				"panel": 0.809524,
+				"views": 0.642857,
+				"langs": 0.27381,
+				"crowd": 0.690476
+			},
+			"composite": 0.679762,
+			"rank": 13,
+			"share": 0.01547,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rescript",
+			"signals": {
+				"panel": 0.595238,
+				"views": 0.619048,
+				"langs": 0.142857,
+				"crowd": 0.690476
+			},
+			"composite": 0.569841,
+			"rank": 14,
+			"share": 0.01428,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "clojurescript",
+			"signals": {
+				"panel": 0.785714,
+				"views": 0.047619,
+				"langs": 0.142857,
+				"crowd": 0.583333
+			},
+			"composite": 0.564286,
+			"rank": 15,
+			"share": 0.013248,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "angelscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.761905,
+				"langs": 0.547619,
+				"crowd": 0.27381
+			},
+			"composite": 0.553571,
+			"rank": 16,
+			"share": 0.012345,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "vim-script",
+			"signals": {
+				"panel": 0.654762,
+				"views": 0.309524,
+				"langs": 0.619048,
+				"crowd": 0.27381
+			},
+			"composite": 0.538095,
+			"rank": 17,
+			"share": 0.011548,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lotusscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.47619,
+				"langs": 0.702381,
+				"crowd": 0.27381
+			},
+			"composite": 0.532937,
+			"rank": 18,
+			"share": 0.010841,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "maxscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.047619,
+				"langs": 0.452381,
+				"crowd": 0.690476
+			},
+			"composite": 0.528175,
+			"rank": 19,
+			"share": 0.01021,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "simscript",
+			"signals": {
+				"panel": 0.119048,
+				"views": 0.595238,
+				"langs": 0.547619,
+				"crowd": 0.690476
+			},
+			"composite": 0.52381,
+			"rank": 20,
+			"share": 0.009643,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "assemblyscript",
+			"signals": {
+				"panel": 0.654762,
+				"views": 0.714286,
+				"langs": 0.142857,
+				"crowd": 0.27381
+			},
+			"composite": 0.517063,
+			"rank": 21,
+			"share": 0.009131,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "qtscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.52381,
+				"langs": 0.619048,
+				"crowd": 0.27381
+			},
+			"composite": 0.49881,
+			"rank": 22,
+			"share": 0.008667,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "javafx-script",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.428571,
+				"langs": 0.738095,
+				"crowd": 0.27381
+			},
+			"composite": 0.492063,
+			"rank": 23,
+			"share": 0.008244,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wmlscript",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.285714,
+				"langs": 0.702381,
+				"crowd": 0.27381
+			},
+			"composite": 0.461111,
+			"rank": 24,
+			"share": 0.007857,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "telescript",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.690476,
+				"langs": 0.452381,
+				"crowd": 0.27381
+			},
+			"composite": 0.456349,
+			"rank": 25,
+			"share": 0.007503,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "newtonscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.547619,
+				"langs": 0.452381,
+				"crowd": 0.27381
+			},
+			"composite": 0.451984,
+			"rank": 26,
+			"share": 0.007177,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pascal-script",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.452381,
+				"langs": 0.452381,
+				"crowd": 0.27381
+			},
+			"composite": 0.413889,
+			"rank": 27,
+			"share": 0.006876,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cache-objectscript",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.571429,
+				"langs": 0.357143,
+				"crowd": 0.27381
+			},
+			"composite": 0.392857,
+			"rank": 28,
+			"share": 0.006597,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "extendscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.380952,
+				"langs": 0.357143,
+				"crowd": 0.27381
+			},
+			"composite": 0.387302,
+			"rank": 29,
+			"share": 0.006338,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "visual-dialogscript",
+			"signals": {
+				"panel": 0.047619,
+				"views": 0.261905,
+				"langs": 0.619048,
+				"crowd": 0.27381
+			},
+			"composite": 0.380952,
+			"rank": 30,
+			"share": 0.006098,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "transcript",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.047619,
+				"langs": 0.02381,
+				"crowd": 0.583333
+			},
+			"composite": 0.350397,
+			"rank": 31,
+			"share": 0.005873,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chatscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.357143,
+				"langs": 0.142857,
+				"crowd": 0.27381
+			},
+			"composite": 0.349206,
+			"rank": 32,
+			"share": 0.005663,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "golfscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.119048,
+				"langs": 0.27381,
+				"crowd": 0.27381
+			},
+			"composite": 0.347222,
+			"rank": 33,
+			"share": 0.005467,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cfscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.214286,
+				"langs": 0.142857,
+				"crowd": 0.27381
+			},
+			"composite": 0.334921,
+			"rank": 34,
+			"share": 0.005283,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "miva-script",
+			"signals": {
+				"panel": 0.047619,
+				"views": 0.238095,
+				"langs": 0.452381,
+				"crowd": 0.27381
+			},
+			"composite": 0.300794,
+			"rank": 35,
+			"share": 0.00511,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "brightscript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.047619,
+				"langs": 0.02381,
+				"crowd": 0.27381
+			},
+			"composite": 0.298413,
+			"rank": 36,
+			"share": 0.004946,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "torquescript",
+			"signals": {
+				"panel": 0.440476,
+				"views": 0.047619,
+				"langs": 0.02381,
+				"crowd": 0.27381
+			},
+			"composite": 0.298413,
+			"rank": 37,
+			"share": 0.004793,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cobolscript",
+			"signals": {
+				"panel": 0.047619,
+				"views": 0.404762,
+				"langs": 0.357143,
+				"crowd": 0.27381
+			},
+			"composite": 0.287302,
+			"rank": 38,
+			"share": 0.004647,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "atscript",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.333333,
+				"langs": 0.27381,
+				"crowd": 0.27381
+			},
+			"composite": 0.28373,
+			"rank": 39,
+			"share": 0.00451,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "nwscript",
+			"signals": {
+				"panel": 0.214286,
+				"views": 0.190476,
+				"langs": 0.27381,
+				"crowd": 0.27381
+			},
+			"composite": 0.251587,
+			"rank": 40,
+			"share": 0.00438,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "corbascript",
+			"signals": {
+				"panel": 0.047619,
+				"views": 0.166667,
+				"langs": 0.142857,
+				"crowd": 0.27381
+			},
+			"composite": 0.188492,
+			"rank": 41,
+			"share": 0.004257,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mexscript",
+			"signals": {
+				"panel": 0.047619,
+				"views": 0.142857,
+				"langs": 0.142857,
+				"crowd": 0.27381
+			},
+			"composite": 0.186111,
+			"rank": 42,
+			"share": 0.004139,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,259 @@
+{
+	"id": "s-online-marketplace",
+	"round": "standard",
+	"track": "web",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name an online marketplace or shopping site",
+	"scope": "A website or app where the public can buy goods, new, used or handmade, past or present, in any country, that English Wikipedia calls an online marketplace, retailer, e-commerce company, auction or classified ads site, or that its list of online marketplaces or largest Internet companies names; sites that sell services, chains of shops, app stores, tools for shops, price comparison sites and social networks do not count.",
+	"set": "online-marketplaces",
+	"only": null,
+	"help": "Any site or app for buying things online. Booking a stay or ride does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"woot",
+		"kijiji",
+		"pets-com"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"online",
+		"shop",
+		"shopping",
+		"marketplace",
+		"market",
+		"site",
+		"website",
+		"com",
+		"www",
+		"app"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "store-chains",
+			"forms": [
+				"walmart",
+				"target",
+				"best buy",
+				"bestbuy",
+				"costco",
+				"ikea",
+				"home depot",
+				"tesco",
+				"argos",
+				"kroger",
+				"john lewis",
+				"carrefour",
+				"wallmart",
+				"walmat",
+				"lowes",
+				"kohls",
+				"macys",
+				"nordstrom",
+				"sears",
+				"kmart",
+				"jcpenney",
+				"dollar general",
+				"dollar tree",
+				"five below",
+				"walgreens",
+				"cvs",
+				"rite aid",
+				"trader joes",
+				"h&m",
+				"zara",
+				"barnes and noble",
+				"barnes & noble"
+			],
+			"reason": "A chain of shops in towns, most of which also sell online; this question wants a site or app built for buying and selling online",
+			"duringPlay": true
+		},
+		{
+			"id": "service-sites",
+			"forms": [
+				"airbnb",
+				"uber",
+				"lyft",
+				"upwork",
+				"fiverr",
+				"taskrabbit",
+				"thumbtack",
+				"booking",
+				"expedia",
+				"doordash",
+				"grubhub",
+				"deliveroo",
+				"instacart",
+				"tripadvisor",
+				"vrbo",
+				"uber eats",
+				"indeed",
+				"linkedin"
+			],
+			"reason": "Brings people together with a service, such as a stay, a ride, a meal or a job, instead of selling goods",
+			"duringPlay": true
+		},
+		{
+			"id": "app-stores",
+			"forms": [
+				"google play",
+				"play store",
+				"app store",
+				"steam",
+				"microsoft store",
+				"playstation store",
+				"epic games store",
+				"itunes",
+				"apple store",
+				"epic games",
+				"xbox store"
+			],
+			"reason": "A store for apps, games and other downloads; they are software rather than goods that arrive in a parcel",
+			"duringPlay": true
+		},
+		{
+			"id": "shop-tools",
+			"forms": [
+				"paypal",
+				"shopify",
+				"stripe",
+				"square",
+				"wix",
+				"woocommerce",
+				"bigcommerce",
+				"klarna",
+				"venmo",
+				"squarespace",
+				"big cartel"
+			],
+			"reason": "Software or a payment service that shops use to take orders and money; it does not sell goods itself",
+			"duringPlay": true
+		},
+		{
+			"id": "price-comparison",
+			"forms": [
+				"google shopping",
+				"pricerunner",
+				"idealo",
+				"kayak",
+				"skyscanner",
+				"shopzilla",
+				"camelcamelcamel",
+				"pricegrabber",
+				"bing shopping"
+			],
+			"reason": "Compares prices from other sellers and sends you on to them; it does not sell anything itself",
+			"duringPlay": true
+		},
+		{
+			"id": "social-networks",
+			"forms": [
+				"instagram",
+				"tiktok",
+				"pinterest",
+				"snapchat",
+				"whatsapp",
+				"youtube",
+				"twitter",
+				"reddit"
+			],
+			"reason": "A social network for sharing posts and pictures; some have shopping features, but the network itself is not a shop",
+			"duringPlay": true
+		},
+		{
+			"id": "kind-of-answer",
+			"forms": [
+				"ecommerce",
+				"e-commerce",
+				"online store",
+				"online shop",
+				"web shop",
+				"webshop",
+				"shopping site",
+				"shopping website",
+				"shopping app",
+				"store",
+				"classifieds",
+				"auction",
+				"auction site"
+			],
+			"reason": "These words name the whole kind of answer; the answer wanted is one particular site or app",
+			"duringPlay": true
+		},
+		{
+			"id": "deals-sites",
+			"forms": [
+				"slickdeals",
+				"honey",
+				"ebates",
+				"retailmenot"
+			],
+			"reason": "Finds coupons, deals or cash back and sends you on to other shops; it does not sell anything itself",
+			"duringPlay": true
+		},
+		{
+			"id": "crowdfunding",
+			"forms": [
+				"kickstarter",
+				"indiegogo",
+				"patreon"
+			],
+			"reason": "Lets backers pay for projects or creators; it is not a shop with goods ready to buy",
+			"duringPlay": true
+		},
+		{
+			"id": "brand-makers",
+			"forms": [
+				"nike",
+				"adidas"
+			],
+			"reason": "A maker of shoes and clothes; its own site sells only its own goods, not a range from many sellers",
+			"duringPlay": true
+		},
+		{
+			"id": "property-and-reviews",
+			"forms": [
+				"zillow",
+				"redfin",
+				"realtor.com",
+				"yelp"
+			],
+			"reason": "Lists homes or reviews local businesses; it does not sell goods that arrive in a parcel",
+			"duringPlay": true
+		},
+		{
+			"id": "tv-shopping",
+			"forms": [
+				"qvc",
+				"hsn"
+			],
+			"reason": "A television channel that sells goods on air; this question wants a website or app",
+			"duringPlay": true
+		},
+		{
+			"id": "media-services",
+			"forms": [
+				"google",
+				"spotify",
+				"netflix",
+				"hulu",
+				"audible",
+				"kindle",
+				"goodreads"
+			],
+			"reason": "Search, streaming, reading or book-review service rather than a shop for goods",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

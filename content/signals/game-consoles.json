@@ -1,0 +1,1072 @@
+{
+	"set": "game-consoles",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"magnavox-odyssey": {
+			"langs": 47,
+			"views": 150360,
+			"so": null,
+			"links": null
+		},
+		"fairchild-channel-f": {
+			"langs": 26,
+			"views": 68346,
+			"so": null,
+			"links": null
+		},
+		"rca-studio-ii": {
+			"langs": 20,
+			"views": 14712,
+			"so": null,
+			"links": null
+		},
+		"bally-astrocade": {
+			"langs": 17,
+			"views": 720,
+			"so": null,
+			"links": null
+		},
+		"atari-2600": {
+			"langs": 51,
+			"views": 293232,
+			"so": null,
+			"links": null
+		},
+		"apf-mp1000": {
+			"langs": 13,
+			"views": 7608,
+			"so": null,
+			"links": null
+		},
+		"interton-vc-4000": {
+			"langs": 15,
+			"views": 5586,
+			"so": null,
+			"links": null
+		},
+		"advanced-programmable-video-system": {
+			"langs": 8,
+			"views": 7656,
+			"so": null,
+			"links": null
+		},
+		"odyssey-2": {
+			"langs": 23,
+			"views": 44988,
+			"so": null,
+			"links": null
+		},
+		"super-vision-8000": {
+			"langs": 10,
+			"views": 6558,
+			"so": null,
+			"links": null
+		},
+		"intellivision": {
+			"langs": 32,
+			"views": 111894,
+			"so": null,
+			"links": null
+		},
+		"creativision": {
+			"langs": 9,
+			"views": 10344,
+			"so": null,
+			"links": null
+		},
+		"cassette-vision": {
+			"langs": 17,
+			"views": 11154,
+			"so": null,
+			"links": null
+		},
+		"arcadia-2001": {
+			"langs": 22,
+			"views": 14430,
+			"so": null,
+			"links": null
+		},
+		"colecovision": {
+			"langs": 32,
+			"views": 99876,
+			"so": null,
+			"links": null
+		},
+		"atari-5200": {
+			"langs": 39,
+			"views": 86898,
+			"so": null,
+			"links": null
+		},
+		"vectrex": {
+			"langs": 28,
+			"views": 54642,
+			"so": null,
+			"links": null
+		},
+		"tv-boy": {
+			"langs": 6,
+			"views": 4806,
+			"so": null,
+			"links": null
+		},
+		"videopac-g7400": {
+			"langs": 6,
+			"views": 11292,
+			"so": null,
+			"links": null
+		},
+		"sg-1000": {
+			"langs": 31,
+			"views": 84924,
+			"so": null,
+			"links": null
+		},
+		"nes": {
+			"langs": 69,
+			"views": 605334,
+			"so": null,
+			"links": null
+		},
+		"pv-1000": {
+			"langs": 20,
+			"views": 10080,
+			"so": null,
+			"links": null
+		},
+		"super-cassette-vision": {
+			"langs": 11,
+			"views": 14376,
+			"so": null,
+			"links": null
+		},
+		"master-system": {
+			"langs": 47,
+			"views": 234246,
+			"so": null,
+			"links": null
+		},
+		"atari-7800": {
+			"langs": 37,
+			"views": 96996,
+			"so": null,
+			"links": null
+		},
+		"atari-xegs": {
+			"langs": 15,
+			"views": 34908,
+			"so": null,
+			"links": null
+		},
+		"action-max": {
+			"langs": 10,
+			"views": 12330,
+			"so": null,
+			"links": null
+		},
+		"vtech-socrates": {
+			"langs": 7,
+			"views": 13440,
+			"so": null,
+			"links": null
+		},
+		"gx4000": {
+			"langs": 21,
+			"views": 15162,
+			"so": null,
+			"links": null
+		},
+		"commodore-64-games-system": {
+			"langs": 19,
+			"views": 19026,
+			"so": null,
+			"links": null
+		},
+		"turbografx-16": {
+			"langs": 32,
+			"views": 194160,
+			"so": null,
+			"links": null
+		},
+		"sega-genesis": {
+			"langs": 57,
+			"views": 463788,
+			"so": null,
+			"links": null
+		},
+		"supergrafx": {
+			"langs": 12,
+			"views": 32976,
+			"so": null,
+			"links": null
+		},
+		"neo-geo": {
+			"langs": 28,
+			"views": 148314,
+			"so": null,
+			"links": null
+		},
+		"snes": {
+			"langs": 61,
+			"views": 504582,
+			"so": null,
+			"links": null
+		},
+		"cdtv": {
+			"langs": 26,
+			"views": 16920,
+			"so": null,
+			"links": null
+		},
+		"cd-i": {
+			"langs": 27,
+			"views": 94512,
+			"so": null,
+			"links": null
+		},
+		"sega-pico": {
+			"langs": 17,
+			"views": 57216,
+			"so": null,
+			"links": null
+		},
+		"advanced-pico-beena": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fm-towns-marty": {
+			"langs": 22,
+			"views": 28404,
+			"so": null,
+			"links": null
+		},
+		"laseractive": {
+			"langs": 15,
+			"views": 29928,
+			"so": null,
+			"links": null
+		},
+		"amiga-cd32": {
+			"langs": 32,
+			"views": 52542,
+			"so": null,
+			"links": null
+		},
+		"3do": {
+			"langs": 35,
+			"views": 132222,
+			"so": null,
+			"links": null
+		},
+		"atari-jaguar": {
+			"langs": 41,
+			"views": 145476,
+			"so": null,
+			"links": null
+		},
+		"neo-geo-cd": {
+			"langs": 16,
+			"views": 35034,
+			"so": null,
+			"links": null
+		},
+		"playdia": {
+			"langs": 21,
+			"views": 16848,
+			"so": null,
+			"links": null
+		},
+		"sega-saturn": {
+			"langs": 54,
+			"views": 379416,
+			"so": null,
+			"links": null
+		},
+		"playstation": {
+			"langs": 74,
+			"views": 658578,
+			"so": null,
+			"links": null
+		},
+		"pc-fx": {
+			"langs": 23,
+			"views": 47346,
+			"so": null,
+			"links": null
+		},
+		"pippin": {
+			"langs": 27,
+			"views": 83028,
+			"so": null,
+			"links": null
+		},
+		"casio-loopy": {
+			"langs": 21,
+			"views": 18516,
+			"so": null,
+			"links": null
+		},
+		"super-acan": {
+			"langs": 13,
+			"views": 12684,
+			"so": null,
+			"links": null
+		},
+		"nintendo-64": {
+			"langs": 62,
+			"views": 497106,
+			"so": null,
+			"links": null
+		},
+		"dreamcast": {
+			"langs": 53,
+			"views": 438726,
+			"so": null,
+			"links": null
+		},
+		"nuon": {
+			"langs": 8,
+			"views": 24144,
+			"so": null,
+			"links": null
+		},
+		"playstation-2": {
+			"langs": 77,
+			"views": 875460,
+			"so": null,
+			"links": null
+		},
+		"gamecube": {
+			"langs": 64,
+			"views": 488298,
+			"so": null,
+			"links": null
+		},
+		"xbox": {
+			"langs": 69,
+			"views": 407388,
+			"so": null,
+			"links": null
+		},
+		"v-smile": {
+			"langs": 9,
+			"views": 52050,
+			"so": null,
+			"links": null
+		},
+		"game-wave": {
+			"langs": 8,
+			"views": 9834,
+			"so": null,
+			"links": null
+		},
+		"xbox-360": {
+			"langs": 81,
+			"views": 641382,
+			"so": null,
+			"links": null
+		},
+		"v-flash": {
+			"langs": 9,
+			"views": 14922,
+			"so": null,
+			"links": null
+		},
+		"hyperscan": {
+			"langs": 16,
+			"views": 30198,
+			"so": null,
+			"links": null
+		},
+		"playstation-3": {
+			"langs": 79,
+			"views": 747294,
+			"so": null,
+			"links": null
+		},
+		"wii": {
+			"langs": 84,
+			"views": 597570,
+			"so": null,
+			"links": null
+		},
+		"zeebo": {
+			"langs": 23,
+			"views": 37878,
+			"so": null,
+			"links": null
+		},
+		"wii-u": {
+			"langs": 61,
+			"views": 402780,
+			"so": null,
+			"links": null
+		},
+		"playstation-4": {
+			"langs": 81,
+			"views": 829416,
+			"so": null,
+			"links": null
+		},
+		"xbox-one": {
+			"langs": 76,
+			"views": 571458,
+			"so": null,
+			"links": null
+		},
+		"nintendo-switch": {
+			"langs": 74,
+			"views": 1107018,
+			"so": null,
+			"links": null
+		},
+		"xbox-series-x-and-s": {
+			"langs": 52,
+			"views": 625134,
+			"so": null,
+			"links": null
+		},
+		"playstation-5": {
+			"langs": 70,
+			"views": 1587144,
+			"so": null,
+			"links": null
+		},
+		"evercade": {
+			"langs": 5,
+			"views": 64734,
+			"so": null,
+			"links": null
+		},
+		"nex-playground": {
+			"langs": 2,
+			"views": 79824,
+			"so": null,
+			"links": null
+		},
+		"nintendo-switch-2": {
+			"langs": 47,
+			"views": 1278114,
+			"so": null,
+			"links": null
+		},
+		"atari-vcs": {
+			"langs": 16,
+			"views": 48348,
+			"so": null,
+			"links": null
+		},
+		"steam-machine": {
+			"langs": 4,
+			"views": 277542,
+			"so": null,
+			"links": null
+		},
+		"leaptv": {
+			"langs": 2,
+			"views": 5088,
+			"so": null,
+			"links": null
+		},
+		"polymega": {
+			"langs": 1,
+			"views": 17400,
+			"so": null,
+			"links": null
+		},
+		"ouya": {
+			"langs": 28,
+			"views": 89604,
+			"so": null,
+			"links": null
+		},
+		"playstation-tv": {
+			"langs": 21,
+			"views": 53706,
+			"so": null,
+			"links": null
+		},
+		"gamestick": {
+			"langs": 12,
+			"views": 9492,
+			"so": null,
+			"links": null
+		},
+		"mojo": {
+			"langs": 5,
+			"views": 3192,
+			"so": null,
+			"links": null
+		},
+		"ique-player": {
+			"langs": 22,
+			"views": 65664,
+			"so": null,
+			"links": null
+		},
+		"microvision": {
+			"langs": 24,
+			"views": 27420,
+			"so": null,
+			"links": null
+		},
+		"entex-select-a-game": {
+			"langs": 10,
+			"views": 4554,
+			"so": null,
+			"links": null
+		},
+		"adventure-vision": {
+			"langs": 17,
+			"views": 6570,
+			"so": null,
+			"links": null
+		},
+		"palmtex": {
+			"langs": 5,
+			"views": 3582,
+			"so": null,
+			"links": null
+		},
+		"game-pocket-computer": {
+			"langs": 11,
+			"views": 6714,
+			"so": null,
+			"links": null
+		},
+		"digi-casse": {
+			"langs": 4,
+			"views": 3192,
+			"so": null,
+			"links": null
+		},
+		"game-boy": {
+			"langs": 60,
+			"views": 497910,
+			"so": null,
+			"links": null
+		},
+		"atari-lynx": {
+			"langs": 33,
+			"views": 87306,
+			"so": null,
+			"links": null
+		},
+		"game-gear": {
+			"langs": 40,
+			"views": 150300,
+			"so": null,
+			"links": null
+		},
+		"turboexpress": {
+			"langs": 14,
+			"views": 35592,
+			"so": null,
+			"links": null
+		},
+		"gamate": {
+			"langs": 9,
+			"views": 10566,
+			"so": null,
+			"links": null
+		},
+		"game-master": {
+			"langs": 5,
+			"views": 7572,
+			"so": null,
+			"links": null
+		},
+		"watara-supervision": {
+			"langs": 15,
+			"views": 16134,
+			"so": null,
+			"links": null
+		},
+		"mega-duck": {
+			"langs": 9,
+			"views": 13140,
+			"so": null,
+			"links": null
+		},
+		"sega-nomad": {
+			"langs": 27,
+			"views": 50160,
+			"so": null,
+			"links": null
+		},
+		"design-master-senshi": {
+			"langs": 4,
+			"views": 1662,
+			"so": null,
+			"links": null
+		},
+		"game-com": {
+			"langs": 15,
+			"views": 55002,
+			"so": null,
+			"links": null
+		},
+		"game-boy-color": {
+			"langs": 53,
+			"views": 289758,
+			"so": null,
+			"links": null
+		},
+		"neo-geo-pocket": {
+			"langs": 18,
+			"views": 48270,
+			"so": null,
+			"links": null
+		},
+		"wonderswan": {
+			"langs": 28,
+			"views": 108096,
+			"so": null,
+			"links": null
+		},
+		"cybiko": {
+			"langs": 6,
+			"views": 16230,
+			"so": null,
+			"links": null
+		},
+		"game-boy-advance": {
+			"langs": 54,
+			"views": 466728,
+			"so": null,
+			"links": null
+		},
+		"gp32": {
+			"langs": 16,
+			"views": 14832,
+			"so": null,
+			"links": null
+		},
+		"pece": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"n-gage": {
+			"langs": 35,
+			"views": 81540,
+			"so": null,
+			"links": null
+		},
+		"gameking": {
+			"langs": 7,
+			"views": 7524,
+			"so": null,
+			"links": null
+		},
+		"tapwave-zodiac": {
+			"langs": 15,
+			"views": 13398,
+			"so": null,
+			"links": null
+		},
+		"nintendo-ds": {
+			"langs": 67,
+			"views": 580164,
+			"so": null,
+			"links": null
+		},
+		"playstation-portable": {
+			"langs": 67,
+			"views": 599838,
+			"so": null,
+			"links": null
+		},
+		"gizmondo": {
+			"langs": 25,
+			"views": 35292,
+			"so": null,
+			"links": null
+		},
+		"gp2x": {
+			"langs": 23,
+			"views": 12780,
+			"so": null,
+			"links": null
+		},
+		"dingoo-a320": {
+			"langs": 14,
+			"views": 7182,
+			"so": null,
+			"links": null
+		},
+		"gp2x-wiz": {
+			"langs": 16,
+			"views": 6510,
+			"so": null,
+			"links": null
+		},
+		"pandora": {
+			"langs": 17,
+			"views": 10008,
+			"so": null,
+			"links": null
+		},
+		"caanoo": {
+			"langs": 9,
+			"views": 3630,
+			"so": null,
+			"links": null
+		},
+		"nintendo-3ds": {
+			"langs": 53,
+			"views": 562086,
+			"so": null,
+			"links": null
+		},
+		"playstation-vita": {
+			"langs": 60,
+			"views": 395484,
+			"so": null,
+			"links": null
+		},
+		"neo-geo-x": {
+			"langs": 9,
+			"views": 17634,
+			"so": null,
+			"links": null
+		},
+		"game-gadget": {
+			"langs": 2,
+			"views": 2928,
+			"so": null,
+			"links": null
+		},
+		"gcw-zero": {
+			"langs": 5,
+			"views": 4128,
+			"so": null,
+			"links": null
+		},
+		"nvidia-shield-portable": {
+			"langs": 16,
+			"views": 14892,
+			"so": null,
+			"links": null
+		},
+		"gpd-xd": {
+			"langs": 6,
+			"views": 6420,
+			"so": null,
+			"links": null
+		},
+		"arduboy": {
+			"langs": 5,
+			"views": 10254,
+			"so": null,
+			"links": null
+		},
+		"gpd-win": {
+			"langs": 7,
+			"views": 17226,
+			"so": null,
+			"links": null
+		},
+		"analogue-pocket": {
+			"langs": 6,
+			"views": 33720,
+			"so": null,
+			"links": null
+		},
+		"steam-deck": {
+			"langs": 28,
+			"views": 326196,
+			"so": null,
+			"links": null
+		},
+		"playdate": {
+			"langs": 12,
+			"views": 66120,
+			"so": null,
+			"links": null
+		},
+		"thumby": {
+			"langs": 2,
+			"views": 4278,
+			"so": null,
+			"links": null
+		},
+		"rog-ally": {
+			"langs": 11,
+			"views": 71286,
+			"so": null,
+			"links": null
+		},
+		"rog-xbox-ally": {
+			"langs": 8,
+			"views": 77592,
+			"so": null,
+			"links": null
+		},
+		"legion-go": {
+			"langs": 2,
+			"views": 42750,
+			"so": null,
+			"links": null
+		},
+		"msi-claw": {
+			"langs": 3,
+			"views": 16098,
+			"so": null,
+			"links": null
+		},
+		"tecno-pocket-go": {
+			"langs": 1,
+			"views": 1866,
+			"so": null,
+			"links": null
+		},
+		"virtual-boy": {
+			"langs": 34,
+			"views": 154824,
+			"so": null,
+			"links": null
+		},
+		"pokemon-mini": {
+			"langs": 24,
+			"views": 39204,
+			"so": null,
+			"links": null
+		},
+		"r-zone": {
+			"langs": 10,
+			"views": 19374,
+			"so": null,
+			"links": null
+		},
+		"leapster": {
+			"langs": 4,
+			"views": 38790,
+			"so": null,
+			"links": null
+		},
+		"leapfrog-didj": {
+			"langs": 4,
+			"views": 11184,
+			"so": null,
+			"links": null
+		},
+		"pocketstation": {
+			"langs": 24,
+			"views": 59706,
+			"so": null,
+			"links": null
+		},
+		"video-information-system": {
+			"langs": 3,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"terebikko": {
+			"langs": 5,
+			"views": 8838,
+			"so": null,
+			"links": null
+		},
+		"video-challenger": {
+			"langs": 3,
+			"views": 3948,
+			"so": null,
+			"links": null
+		},
+		"view-master-interactive-vision": {
+			"langs": 4,
+			"views": 6984,
+			"so": null,
+			"links": null
+		},
+		"cps-changer": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"playstation-classic": {
+			"langs": 21,
+			"views": 79212,
+			"so": null,
+			"links": null
+		},
+		"nes-classic-edition": {
+			"langs": 23,
+			"views": 75144,
+			"so": null,
+			"links": null
+		},
+		"snes-classic-edition": {
+			"langs": 23,
+			"views": 102060,
+			"so": null,
+			"links": null
+		},
+		"genesis-mini": {
+			"langs": 16,
+			"views": 69612,
+			"so": null,
+			"links": null
+		},
+		"atari-flashback": {
+			"langs": 11,
+			"views": 25170,
+			"so": null,
+			"links": null
+		},
+		"atari-2600-plus": {
+			"langs": 1,
+			"views": 25908,
+			"so": null,
+			"links": null
+		},
+		"coleco-telstar": {
+			"langs": 22,
+			"views": 22026,
+			"so": null,
+			"links": null
+		},
+		"color-tv-game": {
+			"langs": 30,
+			"views": 81126,
+			"so": null,
+			"links": null
+		},
+		"apple-tv": {
+			"langs": 49,
+			"views": 312546,
+			"so": null,
+			"links": null
+		},
+		"nvidia-shield-tv": {
+			"langs": 15,
+			"views": 94854,
+			"so": null,
+			"links": null
+		},
+		"amazon-fire-tv": {
+			"langs": 23,
+			"views": 170802,
+			"so": null,
+			"links": null
+		},
+		"nexus-player": {
+			"langs": 14,
+			"views": 8484,
+			"so": null,
+			"links": null
+		},
+		"ayaneo-2": {
+			"langs": 1,
+			"views": 3576,
+			"so": null,
+			"links": null
+		},
+		"logitech-g-cloud": {
+			"langs": 1,
+			"views": 8844,
+			"so": null,
+			"links": null
+		},
+		"ayn-odin": {
+			"langs": 2,
+			"views": 16962,
+			"so": null,
+			"links": null
+		},
+		"retroid-pocket-2": {
+			"langs": 2,
+			"views": 11568,
+			"so": null,
+			"links": null
+		},
+		"anbernic-rg351": {
+			"langs": 3,
+			"views": 5808,
+			"so": null,
+			"links": null
+		},
+		"anbernic-rg552": {
+			"langs": 3,
+			"views": 2640,
+			"so": null,
+			"links": null
+		},
+		"anbernic-rg35xxsp": {
+			"langs": 1,
+			"views": 5754,
+			"so": null,
+			"links": null
+		},
+		"dendy": {
+			"langs": 20,
+			"views": 43194,
+			"so": null,
+			"links": null
+		},
+		"pegasus": {
+			"langs": 3,
+			"views": 22020,
+			"so": null,
+			"links": null
+		},
+		"home-pong": {
+			"langs": 7,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"rdi-halcyon": {
+			"langs": 11,
+			"views": 10380,
+			"so": null,
+			"links": null
+		},
+		"game-and-watch": {
+			"langs": 42,
+			"views": 158886,
+			"so": null,
+			"links": null
+		},
+		"neo-geo-mini": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"thec64": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"chromecast-ultra": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"onlive-game-system": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"xperia-play": {
+			"langs": 21,
+			"views": 53034,
+			"so": null,
+			"links": null
+		}
+	}
+}

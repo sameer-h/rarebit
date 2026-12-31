@@ -1,0 +1,908 @@
+{
+	"prompt": "s-computer-type",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "laptop",
+			"signals": {
+				"panel": 1,
+				"views": 0.898305,
+				"langs": 0.983051,
+				"crowd": 1
+			},
+			"composite": 0.982461,
+			"rank": 0,
+			"share": 0.288009,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "smartphone",
+			"signals": {
+				"panel": 0.966102,
+				"views": 0.983051,
+				"langs": 1,
+				"crowd": 0.957627
+			},
+			"composite": 0.98143,
+			"rank": 1,
+			"share": 0.14087,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "personal-computer",
+			"signals": {
+				"panel": 0.932203,
+				"views": 0.966102,
+				"langs": 0.966102,
+				"crowd": 0.957627
+			},
+			"composite": 0.956301,
+			"rank": 2,
+			"share": 0.087951,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "desktop-computer",
+			"signals": {
+				"panel": 0.983051,
+				"views": 0.864407,
+				"langs": 0.822034,
+				"crowd": 0.983051
+			},
+			"composite": 0.945394,
+			"rank": 3,
+			"share": 0.061864,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tablet",
+			"signals": {
+				"panel": 0.949153,
+				"views": 0.847458,
+				"langs": 0.940678,
+				"crowd": 0.915254
+			},
+			"composite": 0.926455,
+			"rank": 4,
+			"share": 0.046712,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "supercomputer",
+			"signals": {
+				"panel": 0.915254,
+				"views": 0.932203,
+				"langs": 0.90678,
+				"crowd": 0.898305
+			},
+			"composite": 0.918791,
+			"rank": 5,
+			"share": 0.036971,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "server",
+			"signals": {
+				"panel": 0.881356,
+				"views": 0.881356,
+				"langs": 0.940678,
+				"crowd": 0.932203
+			},
+			"composite": 0.91566,
+			"rank": 6,
+			"share": 0.030259,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "quantum-computer",
+			"signals": {
+				"panel": 0.864407,
+				"views": 1,
+				"langs": 0.644068,
+				"crowd": 0.864407
+			},
+			"composite": 0.898895,
+			"rank": 7,
+			"share": 0.025395,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "mainframe",
+			"signals": {
+				"panel": 0.898305,
+				"views": 0.813559,
+				"langs": 0.822034,
+				"crowd": 0.881356
+			},
+			"composite": 0.873029,
+			"rank": 8,
+			"share": 0.021733,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "video-game-console",
+			"signals": {
+				"panel": 0.847458,
+				"views": 0.949153,
+				"langs": 0.90678,
+				"crowd": 0.686441
+			},
+			"composite": 0.87126,
+			"rank": 9,
+			"share": 0.018892,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "smartwatch",
+			"signals": {
+				"panel": 0.830508,
+				"views": 0.694915,
+				"langs": 0.79661,
+				"crowd": 0.79661
+			},
+			"composite": 0.799558,
+			"rank": 10,
+			"share": 0.016633,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "chromebook",
+			"signals": {
+				"panel": 0.813559,
+				"views": 0.779661,
+				"langs": 0.627119,
+				"crowd": 0.838983
+			},
+			"composite": 0.797973,
+			"rank": 11,
+			"share": 0.0148,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "workstation",
+			"signals": {
+				"panel": 0.762712,
+				"views": 0.59322,
+				"langs": 0.728814,
+				"crowd": 0.838983
+			},
+			"composite": 0.769602,
+			"rank": 12,
+			"share": 0.013288,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pda",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.79661,
+				"langs": 0.847458,
+				"crowd": 0.59322
+			},
+			"composite": 0.745836,
+			"rank": 13,
+			"share": 0.012023,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gaming-computer",
+			"signals": {
+				"panel": 0.79661,
+				"views": 0.627119,
+				"langs": 0.372881,
+				"crowd": 0.813559
+			},
+			"composite": 0.727413,
+			"rank": 14,
+			"share": 0.010951,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "analog-computer",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.745763,
+				"langs": 0.771186,
+				"crowd": 0.686441
+			},
+			"composite": 0.722955,
+			"rank": 15,
+			"share": 0.010034,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "embedded-computer",
+			"signals": {
+				"panel": 0.525424,
+				"views": 0.830508,
+				"langs": 0.728814,
+				"crowd": 0.686441
+			},
+			"composite": 0.717539,
+			"rank": 16,
+			"share": 0.00924,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "netbook",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.559322,
+				"langs": 0.771186,
+				"crowd": 0.762712
+			},
+			"composite": 0.708511,
+			"rank": 17,
+			"share": 0.008549,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "microcontroller",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.728814,
+				"langs": 0.864407,
+				"crowd": 0.59322
+			},
+			"composite": 0.691083,
+			"rank": 18,
+			"share": 0.007941,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "web-server",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.711864,
+				"langs": 0.881356,
+				"crowd": 0.271186
+			},
+			"composite": 0.68843,
+			"rank": 19,
+			"share": 0.007404,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "minicomputer",
+			"signals": {
+				"panel": 0.483051,
+				"views": 0.677966,
+				"langs": 0.677966,
+				"crowd": 0.762712
+			},
+			"composite": 0.671408,
+			"rank": 20,
+			"share": 0.006927,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "handheld-game-console",
+			"signals": {
+				"panel": 0.779661,
+				"views": 0.762712,
+				"langs": 0.610169,
+				"crowd": 0.271186
+			},
+			"composite": 0.663596,
+			"rank": 21,
+			"share": 0.006499,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "microcomputer",
+			"signals": {
+				"panel": 0.525424,
+				"views": 0.610169,
+				"langs": 0.728814,
+				"crowd": 0.686441
+			},
+			"composite": 0.6535,
+			"rank": 22,
+			"share": 0.006116,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "all-in-one",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.457627,
+				"langs": 0.288136,
+				"crowd": 0.762712
+			},
+			"composite": 0.631688,
+			"rank": 23,
+			"share": 0.005769,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "single-board-computer",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.576271,
+				"langs": 0.59322,
+				"crowd": 0.59322
+			},
+			"composite": 0.622881,
+			"rank": 24,
+			"share": 0.005455,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "plc",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.915254,
+				"langs": 0.677966,
+				"crowd": 0.271186
+			},
+			"composite": 0.618128,
+			"rank": 25,
+			"share": 0.005169,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "home-computer",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.644068,
+				"langs": 0.677966,
+				"crowd": 0.271186
+			},
+			"composite": 0.592336,
+			"rank": 26,
+			"share": 0.004908,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mini-pc",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.338983,
+				"langs": 0.491525,
+				"crowd": 0.59322
+			},
+			"composite": 0.574392,
+			"rank": 27,
+			"share": 0.004668,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "smartglasses",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.661017,
+				"langs": 0.449153,
+				"crowd": 0.271186
+			},
+			"composite": 0.561975,
+			"rank": 28,
+			"share": 0.004448,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "handheld-pc",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.508475,
+				"langs": 0.313559,
+				"crowd": 0.686441
+			},
+			"composite": 0.554127,
+			"rank": 29,
+			"share": 0.004245,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wearable-computer",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.423729,
+				"langs": 0.525424,
+				"crowd": 0.271186
+			},
+			"composite": 0.532609,
+			"rank": 30,
+			"share": 0.004058,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "portable-computer",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.440678,
+				"langs": 0.491525,
+				"crowd": 0.271186
+			},
+			"composite": 0.531061,
+			"rank": 31,
+			"share": 0.003884,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ultrabook",
+			"signals": {
+				"panel": 0.652542,
+				"views": 0.372881,
+				"langs": 0.559322,
+				"crowd": 0.271186
+			},
+			"composite": 0.528998,
+			"rank": 32,
+			"share": 0.003723,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hybrid-computer",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.254237,
+				"langs": 0.398305,
+				"crowd": 0.686441
+			},
+			"composite": 0.490678,
+			"rank": 33,
+			"share": 0.003573,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "file-server",
+			"signals": {
+				"panel": 0.483051,
+				"views": 0.322034,
+				"langs": 0.559322,
+				"crowd": 0.271186
+			},
+			"composite": 0.452027,
+			"rank": 34,
+			"share": 0.003433,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pocket-pc",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.525424,
+				"langs": 0.559322,
+				"crowd": 0.271186
+			},
+			"composite": 0.437583,
+			"rank": 35,
+			"share": 0.003302,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "thin-client",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.542373,
+				"langs": 0.491525,
+				"crowd": 0.271186
+			},
+			"composite": 0.426824,
+			"rank": 36,
+			"share": 0.003179,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "programmable-calculator",
+			"signals": {
+				"panel": 0.525424,
+				"views": 0.305085,
+				"langs": 0.211864,
+				"crowd": 0.271186
+			},
+			"composite": 0.407296,
+			"rank": 37,
+			"share": 0.003064,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "blade-server",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.491525,
+				"langs": 0.449153,
+				"crowd": 0.271186
+			},
+			"composite": 0.398674,
+			"rank": 38,
+			"share": 0.002956,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "palmtop-pc",
+			"signals": {
+				"panel": 0.161017,
+				"views": 0.355932,
+				"langs": 0.050847,
+				"crowd": 0.59322
+			},
+			"composite": 0.385851,
+			"rank": 39,
+			"share": 0.002854,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "subnotebook",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.474576,
+				"langs": 0.347458,
+				"crowd": 0.271186
+			},
+			"composite": 0.378629,
+			"rank": 40,
+			"share": 0.002758,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "home-theater-pc",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.40678,
+				"langs": 0.423729,
+				"crowd": 0.271186
+			},
+			"composite": 0.362343,
+			"rank": 41,
+			"share": 0.002668,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "database-server",
+			"signals": {
+				"panel": 0.440678,
+				"views": 0.20339,
+				"langs": 0.313559,
+				"crowd": 0.271186
+			},
+			"composite": 0.358143,
+			"rank": 42,
+			"share": 0.002583,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ultra-mobile-pc",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.389831,
+				"langs": 0.398305,
+				"crowd": 0.271186
+			},
+			"composite": 0.349042,
+			"rank": 43,
+			"share": 0.002502,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rugged-computer",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.288136,
+				"langs": 0.245763,
+				"crowd": 0.271186
+			},
+			"composite": 0.284488,
+			"rank": 44,
+			"share": 0.002425,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "stick-pc",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.271186,
+				"langs": 0.245763,
+				"crowd": 0.271186
+			},
+			"composite": 0.281909,
+			"rank": 45,
+			"share": 0.002352,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "industrial-pc",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.186441,
+				"langs": 0.271186,
+				"crowd": 0.271186
+			},
+			"composite": 0.272108,
+			"rank": 46,
+			"share": 0.002283,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pocket-computer",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.220339,
+				"langs": 0.135593,
+				"crowd": 0.271186
+			},
+			"composite": 0.260759,
+			"rank": 47,
+			"share": 0.002218,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "smartbook",
+			"signals": {
+				"panel": 0.084746,
+				"views": 0.152542,
+				"langs": 0.347458,
+				"crowd": 0.271186
+			},
+			"composite": 0.239904,
+			"rank": 48,
+			"share": 0.002155,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "public-computer",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0.050847,
+				"langs": 0.084746,
+				"crowd": 0.271186
+			},
+			"composite": 0.228777,
+			"rank": 49,
+			"share": 0.002096,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "terminal-server",
+			"signals": {
+				"panel": 0.127119,
+				"views": 0.169492,
+				"langs": 0.211864,
+				"crowd": 0.271186
+			},
+			"composite": 0.213412,
+			"rank": 50,
+			"share": 0.002039,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "multimedia-computer",
+			"signals": {
+				"panel": 0.29661,
+				"views": 0,
+				"langs": 0,
+				"crowd": 0.271186
+			},
+			"composite": 0.210722,
+			"rank": 51,
+			"share": 0.001985,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "carputer",
+			"signals": {
+				"panel": 0.161017,
+				"views": 0.101695,
+				"langs": 0.169492,
+				"crowd": 0.271186
+			},
+			"composite": 0.20619,
+			"rank": 52,
+			"share": 0.001933,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "keyboard-computer",
+			"signals": {
+				"panel": 0.050847,
+				"views": 0.237288,
+				"langs": 0.033898,
+				"crowd": 0.271186
+			},
+			"composite": 0.183493,
+			"rank": 53,
+			"share": 0.001884,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "plug-computer",
+			"signals": {
+				"panel": 0.016949,
+				"views": 0.135593,
+				"langs": 0.169492,
+				"crowd": 0.271186
+			},
+			"composite": 0.176271,
+			"rank": 54,
+			"share": 0.001836,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "information-appliance",
+			"signals": {
+				"panel": 0.084746,
+				"views": 0.067797,
+				"langs": 0.110169,
+				"crowd": 0.271186
+			},
+			"composite": 0.175239,
+			"rank": 55,
+			"share": 0.001791,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "superminicomputer",
+			"signals": {
+				"panel": 0.016949,
+				"views": 0.118644,
+				"langs": 0.169492,
+				"crowd": 0.271186
+			},
+			"composite": 0.173692,
+			"rank": 56,
+			"share": 0.001747,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "internet-appliance",
+			"signals": {
+				"panel": 0.084746,
+				"views": 0.084746,
+				"langs": 0.067797,
+				"crowd": 0.271186
+			},
+			"composite": 0.17266,
+			"rank": 57,
+			"share": 0.001706,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "panel-pc",
+			"signals": {
+				"panel": 0.127119,
+				"views": 0.033898,
+				"langs": 0.016949,
+				"crowd": 0.271186
+			},
+			"composite": 0.169049,
+			"rank": 58,
+			"share": 0.001666,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "minisupercomputer",
+			"signals": {
+				"panel": 0.016949,
+				"views": 0.016949,
+				"langs": 0.110169,
+				"crowd": 0.271186
+			},
+			"composite": 0.150995,
+			"rank": 59,
+			"share": 0.001627,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

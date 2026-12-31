@@ -1,0 +1,20 @@
+[
+	["html", "accept html"],
+	["HTML5", "accept html"],
+	["HTML markup language", "accept html"],
+	["xml", "accept xml"],
+	["MARKDOWN", "accept markdown"],
+	["latex", "accept latex"],
+	["la tex", "accept latex"],
+	["TeX", "accept tex"],
+	["yaml", "accept yaml-language"],
+	["yml", "accept yaml-language"],
+	["svg", "accept svg"],
+	["rst", "accept restructuredtext"],
+	["wiki markup", "accept wikitext"],
+	["markdwn", "ask markdown"],
+	["css", "wrong"],
+	["json", "wrong"],
+	["python", "wrong"],
+	["idk", "no"]
+]

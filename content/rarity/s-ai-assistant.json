@@ -1,0 +1,997 @@
+{
+	"prompt": "s-ai-assistant",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "chatgpt",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.285834,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "gemini",
+			"signals": {
+				"panel": 0.9375,
+				"views": 0.984375,
+				"langs": 0.984375,
+				"crowd": 0.96875
+			},
+			"composite": 0.970109,
+			"rank": 1,
+			"share": 0.139806,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "siri",
+			"signals": {
+				"panel": 0.984375,
+				"views": 0.875,
+				"langs": 0.9375,
+				"crowd": 0.984375
+			},
+			"composite": 0.962024,
+			"rank": 2,
+			"share": 0.087286,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "claude",
+			"signals": {
+				"panel": 0.90625,
+				"views": 0.890625,
+				"langs": 0.96875,
+				"crowd": 0.929688
+			},
+			"composite": 0.934511,
+			"rank": 3,
+			"share": 0.061397,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "alexa",
+			"signals": {
+				"panel": 0.96875,
+				"views": 0.828125,
+				"langs": 0.859375,
+				"crowd": 0.953125
+			},
+			"composite": 0.931182,
+			"rank": 4,
+			"share": 0.046359,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "microsoft-copilot",
+			"signals": {
+				"panel": 0.921875,
+				"views": 0.9375,
+				"langs": 0.921875,
+				"crowd": 0.929688
+			},
+			"composite": 0.930367,
+			"rank": 5,
+			"share": 0.036691,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "grok",
+			"signals": {
+				"panel": 0.875,
+				"views": 0.953125,
+				"langs": 0.953125,
+				"crowd": 0.890625
+			},
+			"composite": 0.92269,
+			"rank": 6,
+			"share": 0.03003,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "google-assistant",
+			"signals": {
+				"panel": 0.953125,
+				"views": 0.8125,
+				"langs": 0.890625,
+				"crowd": 0.90625
+			},
+			"composite": 0.915557,
+			"rank": 7,
+			"share": 0.025203,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "perplexity",
+			"signals": {
+				"panel": 0.78125,
+				"views": 0.96875,
+				"langs": 0.90625,
+				"crowd": 0.820313
+			},
+			"composite": 0.888383,
+			"rank": 8,
+			"share": 0.021569,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cortana",
+			"signals": {
+				"panel": 0.890625,
+				"views": 0.796875,
+				"langs": 0.875,
+				"crowd": 0.875
+			},
+			"composite": 0.871603,
+			"rank": 9,
+			"share": 0.018749,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "meta-ai",
+			"signals": {
+				"panel": 0.84375,
+				"views": 0.84375,
+				"langs": 0.796875,
+				"crowd": 0.820313
+			},
+			"composite": 0.833764,
+			"rank": 10,
+			"share": 0.016507,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bixby",
+			"signals": {
+				"panel": 0.828125,
+				"views": 0.703125,
+				"langs": 0.78125,
+				"crowd": 0.851563
+			},
+			"composite": 0.814708,
+			"rank": 11,
+			"share": 0.014688,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eliza",
+			"signals": {
+				"panel": 0.804688,
+				"views": 0.859375,
+				"langs": 0.8125,
+				"crowd": 0.6875
+			},
+			"composite": 0.808967,
+			"rank": 12,
+			"share": 0.013188,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "character-ai",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.90625,
+				"langs": 0.757813,
+				"crowd": 0.6875
+			},
+			"composite": 0.806386,
+			"rank": 13,
+			"share": 0.011932,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "google-now",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.609375,
+				"langs": 0.828125,
+				"crowd": 0.6875
+			},
+			"composite": 0.746332,
+			"rank": 14,
+			"share": 0.010869,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "qwen",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.921875,
+				"langs": 0.84375,
+				"crowd": 0.53125
+			},
+			"composite": 0.745924,
+			"rank": 15,
+			"share": 0.009958,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "replika",
+			"signals": {
+				"panel": 0.804688,
+				"views": 0.734375,
+				"langs": 0.390625,
+				"crowd": 0.6875
+			},
+			"composite": 0.722181,
+			"rank": 16,
+			"share": 0.00917,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tay",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.78125,
+				"langs": 0.726563,
+				"crowd": 0.53125
+			},
+			"composite": 0.717527,
+			"rank": 17,
+			"share": 0.008484,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "deepseek",
+			"signals": {
+				"panel": 0.859375,
+				"views": 0.09375,
+				"langs": 0.625,
+				"crowd": 0.851563
+			},
+			"composite": 0.712908,
+			"rank": 18,
+			"share": 0.007881,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cleverbot",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.6875,
+				"langs": 0.679688,
+				"crowd": 0.6875
+			},
+			"composite": 0.712024,
+			"rank": 19,
+			"share": 0.007348,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "alice-yandex",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.65625,
+				"langs": 0.757813,
+				"crowd": 0.789063
+			},
+			"composite": 0.702276,
+			"rank": 20,
+			"share": 0.006874,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "you-com",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.671875,
+				"langs": 0.679688,
+				"crowd": 0.53125
+			},
+			"composite": 0.615251,
+			"rank": 21,
+			"share": 0.00645,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "smarterchild",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.59375,
+				"langs": 0.179688,
+				"crowd": 0.6875
+			},
+			"composite": 0.611413,
+			"rank": 22,
+			"share": 0.006069,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "doubao",
+			"signals": {
+				"panel": 0.335938,
+				"views": 0.765625,
+				"langs": 0.59375,
+				"crowd": 0.53125
+			},
+			"composite": 0.597283,
+			"rank": 23,
+			"share": 0.005725,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "alice-bot",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.5,
+				"langs": 0.640625,
+				"crowd": 0.53125
+			},
+			"composite": 0.572622,
+			"rank": 24,
+			"share": 0.005414,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ernie-bot",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.039063,
+				"langs": 0.703125,
+				"crowd": 0.6875
+			},
+			"composite": 0.557371,
+			"rank": 25,
+			"share": 0.00513,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kimi",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.039063,
+				"langs": 0.726563,
+				"crowd": 0.53125
+			},
+			"composite": 0.538723,
+			"rank": 26,
+			"share": 0.004871,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "s-voice",
+			"signals": {
+				"panel": 0.671875,
+				"views": 0.328125,
+				"langs": 0.65625,
+				"crowd": 0.226563
+			},
+			"composite": 0.536345,
+			"rank": 27,
+			"share": 0.004633,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "chai",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.71875,
+				"langs": 0.3125,
+				"crowd": 0.226563
+			},
+			"composite": 0.533764,
+			"rank": 28,
+			"share": 0.004415,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "mistral-vibe",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.515625,
+				"langs": 0.390625,
+				"crowd": 0.789063
+			},
+			"composite": 0.531556,
+			"rank": 29,
+			"share": 0.004213,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "my-ai",
+			"signals": {
+				"panel": 0.734375,
+				"views": 0.039063,
+				"langs": 0.007813,
+				"crowd": 0.6875
+			},
+			"composite": 0.531556,
+			"rank": 30,
+			"share": 0.004027,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mycroft",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.484375,
+				"langs": 0.460938,
+				"crowd": 0.53125
+			},
+			"composite": 0.515557,
+			"rank": 31,
+			"share": 0.003855,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kuki",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.34375,
+				"langs": 0.3125,
+				"crowd": 0.6875
+			},
+			"composite": 0.513451,
+			"rank": 32,
+			"share": 0.003695,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "celia",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.359375,
+				"langs": 0.507813,
+				"crowd": 0.6875
+			},
+			"composite": 0.512976,
+			"rank": 33,
+			"share": 0.003546,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eugene-goostman",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.546875,
+				"langs": 0.59375,
+				"crowd": 0.226563
+			},
+			"composite": 0.504348,
+			"rank": 34,
+			"share": 0.003407,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "brave-leo",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.5625,
+				"langs": 0.460938,
+				"crowd": 0.226563
+			},
+			"composite": 0.481182,
+			"rank": 35,
+			"share": 0.003277,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "simsimi",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.46875,
+				"langs": 0.5625,
+				"crowd": 0.226563
+			},
+			"composite": 0.47928,
+			"rank": 36,
+			"share": 0.003155,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "pi-chatbot",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.039063,
+				"langs": 0.007813,
+				"crowd": 0.6875
+			},
+			"composite": 0.468037,
+			"rank": 37,
+			"share": 0.003041,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "xiaoice",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.40625,
+				"langs": 0.546875,
+				"crowd": 0.226563
+			},
+			"composite": 0.463179,
+			"rank": 38,
+			"share": 0.002934,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "dr-sbaitso",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.578125,
+				"langs": 0.179688,
+				"crowd": 0.226563
+			},
+			"composite": 0.454008,
+			"rank": 39,
+			"share": 0.002833,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 8
+		},
+		{
+			"id": "lumo",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.75,
+				"langs": 0.390625,
+				"crowd": 0.226563
+			},
+			"composite": 0.452785,
+			"rank": 40,
+			"share": 0.002738,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "amazon-q",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.53125,
+				"langs": 0.25,
+				"crowd": 0.226563
+			},
+			"composite": 0.441372,
+			"rank": 41,
+			"share": 0.002648,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gigachat",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.625,
+				"langs": 0.59375,
+				"crowd": 0.226563
+			},
+			"composite": 0.420992,
+			"rank": 42,
+			"share": 0.002563,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "chatglm",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.640625,
+				"langs": 0.507813,
+				"crowd": 0.226563
+			},
+			"composite": 0.417595,
+			"rank": 43,
+			"share": 0.002483,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "facebook-m",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.203125,
+				"langs": 0.390625,
+				"crowd": 0.226563
+			},
+			"composite": 0.40856,
+			"rank": 44,
+			"share": 0.002407,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "aligenie",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.296875,
+				"langs": 0.34375,
+				"crowd": 0.53125
+			},
+			"composite": 0.408084,
+			"rank": 45,
+			"share": 0.002335,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jabberwacky",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.453125,
+				"langs": 0.390625,
+				"crowd": 0.226563
+			},
+			"composite": 0.385122,
+			"rank": 46,
+			"share": 0.002266,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "viv",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.265625,
+				"langs": 0.109375,
+				"crowd": 0.226563
+			},
+			"composite": 0.383832,
+			"rank": 47,
+			"share": 0.002201,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "parry",
+			"signals": {
+				"panel": 0.335938,
+				"views": 0.421875,
+				"langs": 0.460938,
+				"crowd": 0.226563
+			},
+			"composite": 0.38176,
+			"rank": 48,
+			"share": 0.002139,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "clova",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.3125,
+				"langs": 0.53125,
+				"crowd": 0.226563
+			},
+			"composite": 0.377649,
+			"rank": 49,
+			"share": 0.00208,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tencent-yuanbao",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.039063,
+				"langs": 0.109375,
+				"crowd": 0.53125
+			},
+			"composite": 0.340319,
+			"rank": 50,
+			"share": 0.002024,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mark-v-shaney",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.4375,
+				"langs": 0.046875,
+				"crowd": 0.226563
+			},
+			"composite": 0.309579,
+			"rank": 51,
+			"share": 0.00197,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "zo",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.15625,
+				"langs": 0.460938,
+				"crowd": 0.226563
+			},
+			"composite": 0.284273,
+			"rank": 52,
+			"share": 0.001918,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "racter",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.375,
+				"langs": 0.3125,
+				"crowd": 0.226563
+			},
+			"composite": 0.273709,
+			"rank": 53,
+			"share": 0.001869,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hkchat",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.390625,
+				"langs": 0.25,
+				"crowd": 0.226563
+			},
+			"composite": 0.273166,
+			"rank": 54,
+			"share": 0.001822,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lenny-chatbot",
+			"signals": {
+				"panel": 0.375,
+				"views": 0.140625,
+				"langs": 0.046875,
+				"crowd": 0.226563
+			},
+			"composite": 0.272283,
+			"rank": 55,
+			"share": 0.001777,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "braina",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.28125,
+				"langs": 0.25,
+				"crowd": 0.226563
+			},
+			"composite": 0.263655,
+			"rank": 56,
+			"share": 0.001734,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sparrow-chatbot",
+			"signals": {
+				"panel": 0.265625,
+				"views": 0.1875,
+				"langs": 0.25,
+				"crowd": 0.226563
+			},
+			"composite": 0.244701,
+			"rank": 57,
+			"share": 0.001693,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "silvia",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.25,
+				"langs": 0.109375,
+				"crowd": 0.226563
+			},
+			"composite": 0.192459,
+			"rank": 58,
+			"share": 0.001653,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xiaowei",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.21875,
+				"langs": 0.179688,
+				"crowd": 0.226563
+			},
+			"composite": 0.189232,
+			"rank": 59,
+			"share": 0.001615,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "voice-mate",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.109375,
+				"langs": 0.25,
+				"crowd": 0.226563
+			},
+			"composite": 0.188179,
+			"rank": 60,
+			"share": 0.001578,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "albert-one",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.171875,
+				"langs": 0.179688,
+				"crowd": 0.226563
+			},
+			"composite": 0.182099,
+			"rank": 61,
+			"share": 0.001543,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "megahal",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.234375,
+				"langs": 0.046875,
+				"crowd": 0.226563
+			},
+			"composite": 0.177785,
+			"rank": 62,
+			"share": 0.001509,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ultra-hal",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.125,
+				"langs": 0.109375,
+				"crowd": 0.226563
+			},
+			"composite": 0.166406,
+			"rank": 63,
+			"share": 0.001477,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fountain-of-wisdom",
+			"signals": {
+				"panel": 0.101563,
+				"views": 0.039063,
+				"langs": 0.109375,
+				"crowd": 0.226563
+			},
+			"composite": 0.153329,
+			"rank": 64,
+			"share": 0.001445,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

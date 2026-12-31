@@ -1,0 +1,236 @@
+{
+	"id": "h-package-manager",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a package manager",
+	"scope": "Software that finds, installs and updates other software, where English Wikipedia's article calls it a package manager or its list of software package management systems names it, including the app stores that list names under an operating system and game stores it names, but not repository servers, container engines, package file formats, or stores that list does not name.",
+	"set": "package-managers",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"package",
+		"packages",
+		"manager"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"pip-package-manager": [
+			"pip3",
+			"pip install",
+			"pipp"
+		],
+		"rpm-package-manager": [
+			"rpm",
+			"rpm package"
+		],
+		"homebrew": [
+			"brewe",
+			"brew install"
+		],
+		"apt-tool": [
+			"sudo apt install",
+			"apt install"
+		]
+	},
+	"shown": {
+		"pip-package-manager": {
+			"line": "Fetches Python packages from the Python Package Index and has come bundled with Python since 2.7.9 and 3.4"
+		},
+		"homebrew": {
+			"line": "A beer-themed macOS manager that in 2013 had the most contributors and closed issues of any project on GitHub"
+		},
+		"pear": {
+			"line": "PHP's code repository founded by Stig Bakken in 1999, whose package manager comes with PHP"
+		},
+		"rpm-package-manager": {
+			"line": "Names both a file format and its program; the Linux Standard Base chose the format as its baseline for packages"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "containers",
+			"forms": [
+				"docker",
+				"podman",
+				"containerd",
+				"kubernetes"
+			],
+			"reason": "Runs software in containers built from images; it ships whole environments rather than managing individual packages",
+			"duringPlay": true
+		},
+		{
+			"id": "repository-servers",
+			"forms": [
+				"nexus",
+				"sonatype nexus",
+				"artifactory",
+				"jfrog artifactory",
+				"proget",
+				"cloudsmith",
+				"github packages"
+			],
+			"reason": "A server that hosts and caches packages for a team; it stores what clients download and installs nothing itself",
+			"duringPlay": true
+		},
+		{
+			"id": "package-formats",
+			"forms": [
+				"deb",
+				".deb",
+				"tarball",
+				"msi",
+				"wheel",
+				"dmg",
+				"jar"
+			],
+			"reason": "A file format that bundles an app's files; the manager is the tool that fetches and unpacks such files",
+			"duringPlay": true
+		},
+		{
+			"id": "registries",
+			"forms": [
+				"pypi",
+				"python package index",
+				"maven central"
+			],
+			"reason": "An online catalogue of libraries that other tools download from; it stores them and installs nothing",
+			"duringPlay": true
+		},
+		{
+			"id": "build-tools",
+			"forms": [
+				"make",
+				"cmake",
+				"ant",
+				"webpack",
+				"bazel",
+				"msbuild",
+				"ninja"
+			],
+			"reason": "Compiles or bundles code you already have; it does not fetch and install ready-made packages",
+			"duringPlay": true
+		},
+		{
+			"id": "version-control",
+			"forms": [
+				"git",
+				"github",
+				"gitlab",
+				"svn",
+				"mercurial"
+			],
+			"reason": "Tracks the history of code files; some tools fetch dependencies from its repositories, but it installs no packages",
+			"duringPlay": true
+		},
+		{
+			"id": "other-stores",
+			"forms": [
+				"epic games store",
+				"gog",
+				"itch.io",
+				"nintendo eshop",
+				"playstation store",
+				"chrome web store"
+			],
+			"reason": "A shop for games or add-ons that this list does not count; only the stores in the encyclopedia's package manager list do",
+			"duringPlay": true
+		},
+		{
+			"id": "installers",
+			"forms": [
+				"windows installer",
+				"installshield",
+				"inno setup",
+				"setup.exe"
+			],
+			"reason": "Installs one product at a time; it does not track versions or dependencies across many packages",
+			"duringPlay": true
+		},
+		{
+			"id": "runtime-switchers",
+			"forms": [
+				"nvm",
+				"pyenv",
+				"rbenv",
+				"sdkman",
+				"asdf"
+			],
+			"reason": "Switches between installed versions of one language runtime; it does not resolve and install a library's dependencies",
+			"duringPlay": true
+		},
+		{
+			"id": "update-services",
+			"forms": [
+				"windows update",
+				"software update",
+				"unattended upgrades"
+			],
+			"reason": "Delivers a vendor's own patches to the system itself; it does not manage a catalogue of other software",
+			"duringPlay": true
+		},
+		{
+			"id": "unlisted-language-tools",
+			"forms": [
+				"poetry",
+				"pipenv",
+				"uv",
+				"bundler",
+				"bower",
+				"conan",
+				"go modules",
+				"go mod",
+				"swift package manager",
+				"spm",
+				"pub",
+				"hex",
+				"mix",
+				"pipx",
+				"npx",
+				"jspm",
+				"cabal",
+				"stack",
+				"opam",
+				"julia pkg"
+			],
+			"reason": "A real tool for fetching libraries, but not one the encyclopedia's list of package managers names, which this list follows",
+			"duringPlay": true
+		},
+		{
+			"id": "aur-helpers",
+			"forms": [
+				"yay",
+				"paru",
+				"yaourt"
+			],
+			"reason": "A helper that builds Arch Linux user recipes and hands them to the system installer; it does not manage packages itself",
+			"duringPlay": true
+		},
+		{
+			"id": "typed-commands",
+			"forms": [
+				"npm install"
+			],
+			"reason": "A command line, not a program's name; name the tool that runs it",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"pear",
+		"ctan",
+		"packagekit"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

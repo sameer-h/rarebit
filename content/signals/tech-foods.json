@@ -1,0 +1,430 @@
+{
+	"set": "tech-foods",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"cookie": {
+			"langs": 63,
+			"views": 2992512,
+			"so": null,
+			"links": null
+		},
+		"spam": {
+			"langs": 20,
+			"views": 66516,
+			"so": null,
+			"links": null
+		},
+		"java": {
+			"langs": 124,
+			"views": 466320,
+			"so": null,
+			"links": null
+		},
+		"raspberry-pi-computer": {
+			"langs": 67,
+			"views": 462894,
+			"so": null,
+			"links": null
+		},
+		"blackberry": {
+			"langs": 59,
+			"views": 693402,
+			"so": null,
+			"links": null
+		},
+		"pickle": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hash-function": {
+			"langs": 56,
+			"views": 206058,
+			"so": null,
+			"links": null
+		},
+		"spaghetti-code": {
+			"langs": 31,
+			"views": 42270,
+			"so": null,
+			"links": null
+		},
+		"cocoa": {
+			"langs": 22,
+			"views": 28908,
+			"so": null,
+			"links": null
+		},
+		"mocha-framework": {
+			"langs": 5,
+			"views": 3426,
+			"so": null,
+			"links": null
+		},
+		"tea": {
+			"langs": 14,
+			"views": 10188,
+			"so": null,
+			"links": null
+		},
+		"homebrew": {
+			"langs": 16,
+			"views": 57996,
+			"so": null,
+			"links": null
+		},
+		"tomato": {
+			"langs": 7,
+			"views": 14622,
+			"so": null,
+			"links": null
+		},
+		"cucumber": {
+			"langs": 5,
+			"views": 38988,
+			"so": null,
+			"links": null
+		},
+		"celery": {
+			"langs": 5,
+			"views": 10938,
+			"so": null,
+			"links": null
+		},
+		"cinnamon": {
+			"langs": 39,
+			"views": 114564,
+			"so": null,
+			"links": null
+		},
+		"sugar": {
+			"langs": 14,
+			"views": 8946,
+			"so": null,
+			"links": null
+		},
+		"salt": {
+			"langs": 24,
+			"views": 92388,
+			"so": null,
+			"links": null
+		},
+		"pepper-cryptography": {
+			"langs": 4,
+			"views": 24180,
+			"so": null,
+			"links": null
+		},
+		"pepper-robot": {
+			"langs": 14,
+			"views": 20358,
+			"so": null,
+			"links": null
+		},
+		"honeypot": {
+			"langs": 31,
+			"views": 78762,
+			"so": null,
+			"links": null
+		},
+		"pie-chart": {
+			"langs": 44,
+			"views": 61884,
+			"so": null,
+			"links": null
+		},
+		"cheese": {
+			"langs": 21,
+			"views": 6720,
+			"so": null,
+			"links": null
+		},
+		"breadcrumb": {
+			"langs": 26,
+			"views": 30810,
+			"so": null,
+			"links": null
+		},
+		"banana-pi": {
+			"langs": 16,
+			"views": 17244,
+			"so": null,
+			"links": null
+		},
+		"orange-pi": {
+			"langs": 8,
+			"views": 22254,
+			"so": null,
+			"links": null
+		},
+		"clementine": {
+			"langs": 20,
+			"views": 10314,
+			"so": null,
+			"links": null
+		},
+		"apricot": {
+			"langs": 5,
+			"views": 10272,
+			"so": null,
+			"links": null
+		},
+		"pear": {
+			"langs": 22,
+			"views": 3516,
+			"so": null,
+			"links": null
+		},
+		"bento": {
+			"langs": 4,
+			"views": 4086,
+			"so": null,
+			"links": null
+		},
+		"onion-routing": {
+			"langs": 26,
+			"views": 65220,
+			"so": null,
+			"links": null
+		},
+		"beautiful-soup": {
+			"langs": 12,
+			"views": 20658,
+			"so": null,
+			"links": null
+		},
+		"cobbler": {
+			"langs": 4,
+			"views": 2046,
+			"so": null,
+			"links": null
+		},
+		"easter-egg": {
+			"langs": 44,
+			"views": 168528,
+			"so": null,
+			"links": null
+		},
+		"port": {
+			"langs": 37,
+			"views": 74940,
+			"so": null,
+			"links": null
+		},
+		"kebab-case": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"marmalade": {
+			"langs": 6,
+			"views": 4512,
+			"so": null,
+			"links": null
+		},
+		"strawberry-perl": {
+			"langs": 2,
+			"views": 4818,
+			"so": null,
+			"links": null
+		},
+		"pizza-box": {
+			"langs": 7,
+			"views": 5706,
+			"so": null,
+			"links": null
+		},
+		"mango": {
+			"langs": 3,
+			"views": 1086,
+			"so": null,
+			"links": null
+		},
+		"toast": {
+			"langs": 4,
+			"views": 3450,
+			"so": null,
+			"links": null
+		},
+		"sagemath": {
+			"langs": 24,
+			"views": 24474,
+			"so": null,
+			"links": null
+		},
+		"apple": {
+			"langs": 159,
+			"views": 2039688,
+			"so": null,
+			"links": null
+		},
+		"wine-compatibility-layer": {
+			"langs": 47,
+			"views": 149832,
+			"so": 611,
+			"links": null
+		},
+		"potato": {
+			"langs": 2,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"coffeescript": {
+			"langs": 25,
+			"views": 22134,
+			"so": null,
+			"links": null
+		},
+		"cupcake": {
+			"langs": 28,
+			"views": 25560,
+			"so": null,
+			"links": null
+		},
+		"donut": {
+			"langs": 23,
+			"views": 24630,
+			"so": null,
+			"links": null
+		},
+		"eclair": {
+			"langs": 25,
+			"views": 29082,
+			"so": null,
+			"links": null
+		},
+		"froyo": {
+			"langs": 23,
+			"views": 31326,
+			"so": null,
+			"links": null
+		},
+		"gingerbread": {
+			"langs": 27,
+			"views": 43872,
+			"so": null,
+			"links": null
+		},
+		"honeycomb": {
+			"langs": 26,
+			"views": 31554,
+			"so": null,
+			"links": null
+		},
+		"ice-cream-sandwich": {
+			"langs": 31,
+			"views": 59874,
+			"so": null,
+			"links": null
+		},
+		"jelly-bean": {
+			"langs": 31,
+			"views": 60498,
+			"so": null,
+			"links": null
+		},
+		"kitkat": {
+			"langs": 32,
+			"views": 66942,
+			"so": null,
+			"links": null
+		},
+		"lollipop": {
+			"langs": 39,
+			"views": 89166,
+			"so": null,
+			"links": null
+		},
+		"marshmallow": {
+			"langs": 40,
+			"views": 84960,
+			"so": null,
+			"links": null
+		},
+		"nougat": {
+			"langs": 42,
+			"views": 79044,
+			"so": null,
+			"links": null
+		},
+		"oreo": {
+			"langs": 40,
+			"views": 80058,
+			"so": null,
+			"links": null
+		},
+		"pie": {
+			"langs": 33,
+			"views": 64734,
+			"so": null,
+			"links": null
+		},
+		"quince-tart": {
+			"langs": 31,
+			"views": 97614,
+			"so": null,
+			"links": null
+		},
+		"red-velvet-cake": {
+			"langs": 32,
+			"views": 87126,
+			"so": null,
+			"links": null
+		},
+		"snow-cone": {
+			"langs": 38,
+			"views": 93768,
+			"so": null,
+			"links": null
+		},
+		"tiramisu": {
+			"langs": 35,
+			"views": 123876,
+			"so": null,
+			"links": null
+		},
+		"upside-down-cake": {
+			"langs": 33,
+			"views": 131244,
+			"so": null,
+			"links": null
+		},
+		"vanilla-ice-cream": {
+			"langs": 28,
+			"views": 147882,
+			"so": null,
+			"links": null
+		},
+		"baklava": {
+			"langs": 29,
+			"views": 371334,
+			"so": null,
+			"links": null
+		},
+		"cinnamon-bun": {
+			"langs": 23,
+			"views": 394416,
+			"so": null,
+			"links": null
+		},
+		"linux-mint": {
+			"langs": 75,
+			"views": 307680,
+			"so": 1575,
+			"links": null
+		},
+		"peppermint-os": {
+			"langs": 18,
+			"views": 16446,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,275 @@
+{
+	"id": "h-unix-signal",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a POSIX signal",
+	"scope": "The signals the English Wikipedia article \"Signal (IPC)\" gives as POSIX signals as of 2026-12-18, in its table (27, SIGABRT to SIGWINCH) or in its text of the POSIX signals (SIGPOLL, SIGPROF and the real-time range SIGRTMIN to SIGRTMAX, counted as one answer), and no signal it lists as not specified by POSIX.",
+	"set": "posix-signals",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"signal",
+		"signals",
+		"sig",
+		"posix",
+		"unix",
+		"linux"
+	],
+	"typos": true,
+	"exact": [
+		"sigint",
+		"sigabrt"
+	],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "not-in-posix",
+			"forms": [
+				"siginfo",
+				"info",
+				"sigemt",
+				"sigpwr",
+				"power failure",
+				"sigstkflt",
+				"siglost",
+				"sigunused",
+				"kill -info",
+				"kill -siginfo",
+				"kill -s info",
+				"kill -s siginfo",
+				"kill -emt",
+				"kill -sigemt",
+				"kill -s emt",
+				"kill -s sigemt",
+				"kill -pwr",
+				"kill -sigpwr",
+				"kill -s pwr",
+				"kill -s sigpwr",
+				"kill -stkflt",
+				"kill -sigstkflt",
+				"kill -s stkflt",
+				"kill -s sigstkflt",
+				"kill -lost",
+				"kill -siglost",
+				"kill -s lost",
+				"kill -s siglost",
+				"kill -unused",
+				"kill -sigunused",
+				"kill -s unused",
+				"kill -s sigunused"
+			],
+			"reason": "A signal some systems send that the POSIX standard does not specify, so it is outside the portable set",
+			"duringPlay": true
+		},
+		{
+			"id": "key-presses",
+			"forms": [
+				"ctrl c",
+				"ctrl z",
+				"ctrl \\",
+				"ctrl break",
+				"control c",
+				"control z",
+				"ctrl+c",
+				"ctrl+z",
+				"^c",
+				"^z",
+				"ctrl-c",
+				"ctrl-z",
+				"ctrl-\\",
+				"ctrl+\\",
+				"control \\",
+				"control+\\",
+				"ctrl+break",
+				"control+c",
+				"control+z"
+			],
+			"reason": "A key combination, not a signal: the terminal turns some key presses into signals, but the keys themselves are input",
+			"duringPlay": true
+		},
+		{
+			"id": "ctrl-d",
+			"forms": [
+				"ctrl d",
+				"ctrl+d",
+				"^d",
+				"control d",
+				"ctrl-d",
+				"eof",
+				"end of file",
+				"control+d"
+			],
+			"reason": "Ends the input stream at a terminal; it makes the terminal send no signal at all",
+			"duringPlay": true
+		},
+		{
+			"id": "commands-and-calls",
+			"forms": [
+				"killall",
+				"pkill",
+				"kill -l",
+				"raise",
+				"sigaction",
+				"sigprocmask",
+				"signal handler",
+				"sigwait",
+				"nohup",
+				"sigsuspend",
+				"sigqueue"
+			],
+			"reason": "A command, function or routine for sending, catching, waiting for or handling signals; a tool for working with them, not one of them",
+			"duringPlay": true
+		},
+		{
+			"id": "handler-settings",
+			"forms": [
+				"sig ign",
+				"sig dfl",
+				"sigign",
+				"sigdfl"
+			],
+			"reason": "A way a process can respond to a signal: ignore it or take its standard action; it is a response, not a signal",
+			"duringPlay": true
+		},
+		{
+			"id": "exit-status",
+			"forms": [
+				"exit code",
+				"exit status",
+				"137",
+				"130",
+				"143",
+				"139",
+				"134"
+			],
+			"reason": "A number reporting how a process finished; it describes the result of a run, it is not a signal",
+			"duringPlay": true
+		},
+		{
+			"id": "hardware-interrupts",
+			"forms": [
+				"irq",
+				"interrupt request",
+				"hardware interrupt",
+				"exception",
+				"cpu exception",
+				"page fault"
+			],
+			"reason": "Events the CPU raises for the kernel to handle; for some, the kernel then sends the offending process a signal, and that is what counts",
+			"duringPlay": true
+		},
+		{
+			"id": "not-a-listed-signal",
+			"forms": [
+				"sigdanger",
+				"sigmsg",
+				"sigsound",
+				"sigwaiting",
+				"siglwp",
+				"sigfreeze",
+				"sigthaw",
+				"sigcancel",
+				"sigbreak",
+				"sigstksz",
+				"sigdead",
+				"sigzombie",
+				"sigfork",
+				"sigexec",
+				"sigopen",
+				"sigwrite",
+				"sigread",
+				"sigtime",
+				"sigclock",
+				"sigeof",
+				"sigenter",
+				"sigesc",
+				"sigstart",
+				"sigexit",
+				"sigcrash",
+				"sigthread",
+				"sigmem",
+				"sigoom",
+				"sig0",
+				"signull"
+			],
+			"reason": "Not a portable signal name: a few systems define private signals of their own, and names built from an event are mostly no signal at all",
+			"duringPlay": true
+		},
+		{
+			"id": "error-numbers",
+			"forms": [
+				"enoent",
+				"eperm",
+				"esrch",
+				"eintr"
+			],
+			"reason": "An error code a failed system call returns to the program; it reports a failure and is not a signal",
+			"duringPlay": true
+		},
+		{
+			"id": "kill-unfixed-numbers",
+			"forms": [
+				"kill -0",
+				"kill -s 0",
+				"kill -7",
+				"kill -s 7",
+				"kill -10",
+				"kill -s 10",
+				"kill -12",
+				"kill -s 12",
+				"kill -16",
+				"kill -s 16",
+				"kill -17",
+				"kill -s 17",
+				"kill -18",
+				"kill -s 18",
+				"kill -19",
+				"kill -s 19",
+				"kill -20",
+				"kill -s 20",
+				"kill -21",
+				"kill -s 21",
+				"kill -22",
+				"kill -s 22",
+				"kill -23",
+				"kill -s 23",
+				"kill -24",
+				"kill -s 24",
+				"kill -25",
+				"kill -s 25",
+				"kill -26",
+				"kill -s 26",
+				"kill -27",
+				"kill -s 27",
+				"kill -28",
+				"kill -s 28",
+				"kill -29",
+				"kill -s 29",
+				"kill -30",
+				"kill -s 30",
+				"kill -31",
+				"kill -s 31"
+			],
+			"reason": "Only twelve signals have a number that is the same on every system, and this is not one of them; ask for the signal by name",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"sigurg",
+		"sigxfsz",
+		"sigrtmin"
+	],
+	"picks": [
+		"sigchld",
+		"sigusr1"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"langs"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

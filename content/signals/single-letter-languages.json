@@ -1,0 +1,106 @@
+{
+	"set": "single-letter-languages",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"d-language": {
+			"langs": 44,
+			"views": 74604,
+			"so": null,
+			"links": null
+		},
+		"e-language": {
+			"langs": 10,
+			"views": 12768,
+			"so": null,
+			"links": null
+		},
+		"e-verification-language": {
+			"langs": 3,
+			"views": 2184,
+			"so": null,
+			"links": null
+		},
+		"f-language": {
+			"langs": 3,
+			"views": 13602,
+			"so": null,
+			"links": null
+		},
+		"j-language": {
+			"langs": 17,
+			"views": 34524,
+			"so": 441,
+			"links": null
+		},
+		"k-language": {
+			"langs": 6,
+			"views": 20406,
+			"so": 80,
+			"links": null
+		},
+		"p-language": {
+			"langs": 2,
+			"views": 5730,
+			"so": null,
+			"links": null
+		},
+		"q-language": {
+			"langs": 3,
+			"views": 15960,
+			"so": 1381,
+			"links": null
+		},
+		"s-language": {
+			"langs": 18,
+			"views": 37812,
+			"so": null,
+			"links": null
+		},
+		"t-language": {
+			"langs": 4,
+			"views": 4644,
+			"so": null,
+			"links": null
+		},
+		"v-language": {
+			"langs": 8,
+			"views": 34092,
+			"so": 60,
+			"links": null
+		},
+		"b": {
+			"langs": 39,
+			"views": 115410,
+			"so": null,
+			"links": null
+		},
+		"c": {
+			"langs": 129,
+			"views": 1561764,
+			"so": 408007,
+			"links": null
+		},
+		"mumps": {
+			"langs": 14,
+			"views": 40398,
+			"so": 90,
+			"links": null
+		},
+		"r-language": {
+			"langs": 61,
+			"views": 531534,
+			"so": 510375,
+			"links": null
+		},
+		"language-h": {
+			"langs": 2,
+			"views": 1548,
+			"so": null,
+			"links": null
+		}
+	}
+}

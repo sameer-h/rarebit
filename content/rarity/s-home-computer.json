@@ -1,0 +1,1229 @@
+{
+	"prompt": "s-home-computer",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "commodore-64",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 0.9875,
+				"crowd": 1
+			},
+			"composite": 0.998478,
+			"rank": 0,
+			"share": 0.280334,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "zx-spectrum",
+			"signals": {
+				"panel": 0.95,
+				"views": 0.9625,
+				"langs": 1,
+				"crowd": 0.9875
+			},
+			"composite": 0.979837,
+			"rank": 1,
+			"share": 0.137116,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "apple-ii",
+			"signals": {
+				"panel": 0.9625,
+				"views": 0.9875,
+				"langs": 0.9375,
+				"crowd": 0.975
+			},
+			"composite": 0.973043,
+			"rank": 2,
+			"share": 0.085607,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "macintosh",
+			"signals": {
+				"panel": 0.9875,
+				"views": 0.9375,
+				"langs": 0.86875,
+				"crowd": 0.95
+			},
+			"composite": 0.958587,
+			"rank": 3,
+			"share": 0.060215,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "amiga",
+			"signals": {
+				"panel": 0.9375,
+				"views": 0.975,
+				"langs": 0.95,
+				"crowd": 0.8375
+			},
+			"composite": 0.937717,
+			"rank": 4,
+			"share": 0.045467,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ibm-pc",
+			"signals": {
+				"panel": 0.975,
+				"views": 0.925,
+				"langs": 0.975,
+				"crowd": 0.78125
+			},
+			"composite": 0.932011,
+			"rank": 5,
+			"share": 0.035985,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "apple-i",
+			"signals": {
+				"panel": 0.925,
+				"views": 0.95,
+				"langs": 0.9625,
+				"crowd": 0.78125
+			},
+			"composite": 0.91837,
+			"rank": 6,
+			"share": 0.029452,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "atari-st",
+			"signals": {
+				"panel": 0.875,
+				"views": 0.9125,
+				"langs": 0.925,
+				"crowd": 0.90625
+			},
+			"composite": 0.9075,
+			"rank": 7,
+			"share": 0.024718,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bbc-micro",
+			"signals": {
+				"panel": 0.9,
+				"views": 0.8875,
+				"langs": 0.79375,
+				"crowd": 0.9375
+			},
+			"composite": 0.903261,
+			"rank": 8,
+			"share": 0.021154,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "atari-8-bit",
+			"signals": {
+				"panel": 0.8375,
+				"views": 0.85,
+				"langs": 0.84375,
+				"crowd": 0.9625
+			},
+			"composite": 0.900489,
+			"rank": 9,
+			"share": 0.018388,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "vic-20",
+			"signals": {
+				"panel": 0.9125,
+				"views": 0.8375,
+				"langs": 0.86875,
+				"crowd": 0.90625
+			},
+			"composite": 0.89462,
+			"rank": 10,
+			"share": 0.016189,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "amstrad-cpc",
+			"signals": {
+				"panel": 0.85,
+				"views": 0.825,
+				"langs": 0.9125,
+				"crowd": 0.90625
+			},
+			"composite": 0.882826,
+			"rank": 11,
+			"share": 0.014406,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "trs-80",
+			"signals": {
+				"panel": 0.8875,
+				"views": 0.8625,
+				"langs": 0.75,
+				"crowd": 0.90625
+			},
+			"composite": 0.876005,
+			"rank": 12,
+			"share": 0.012934,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "msx",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.9,
+				"langs": 0.89375,
+				"crowd": 0.78125
+			},
+			"composite": 0.84712,
+			"rank": 13,
+			"share": 0.011703,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "amiga-500",
+			"signals": {
+				"panel": 0.8625,
+				"views": 0.8125,
+				"langs": 0.75,
+				"crowd": 0.8375
+			},
+			"composite": 0.83663,
+			"rank": 14,
+			"share": 0.01066,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zx81",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.75,
+				"langs": 0.84375,
+				"crowd": 0.86875
+			},
+			"composite": 0.82481,
+			"rank": 15,
+			"share": 0.009766,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ti-99-4a",
+			"signals": {
+				"panel": 0.825,
+				"views": 0.7375,
+				"langs": 0.65625,
+				"crowd": 0.8375
+			},
+			"composite": 0.797174,
+			"rank": 16,
+			"share": 0.008994,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "commodore-pet",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.8,
+				"langs": 0.89375,
+				"crowd": 0.54375
+			},
+			"composite": 0.786658,
+			"rank": 17,
+			"share": 0.008321,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "apple-iie",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.7875,
+				"langs": 0.40625,
+				"crowd": 0.86875
+			},
+			"composite": 0.777255,
+			"rank": 18,
+			"share": 0.00773,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "commodore-128",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.725,
+				"langs": 0.79375,
+				"crowd": 0.54375
+			},
+			"composite": 0.733071,
+			"rank": 19,
+			"share": 0.007207,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "apple-iigs",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.775,
+				"langs": 0.68125,
+				"crowd": 0.54375
+			},
+			"composite": 0.721359,
+			"rank": 20,
+			"share": 0.006742,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "amiga-1000",
+			"signals": {
+				"panel": 0.71875,
+				"views": 0.65,
+				"langs": 0.825,
+				"crowd": 0.54375
+			},
+			"composite": 0.721141,
+			"rank": 21,
+			"share": 0.006326,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "zx80",
+			"signals": {
+				"panel": 0.71875,
+				"views": 0.575,
+				"langs": 0.79375,
+				"crowd": 0.54375
+			},
+			"composite": 0.696549,
+			"rank": 22,
+			"share": 0.005953,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "apple-iic",
+			"signals": {
+				"panel": 0.775,
+				"views": 0.675,
+				"langs": 0.53125,
+				"crowd": 0.54375
+			},
+			"composite": 0.68788,
+			"rank": 23,
+			"share": 0.005615,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "acorn-archimedes",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.7125,
+				"langs": 0.725,
+				"crowd": 0.54375
+			},
+			"composite": 0.68087,
+			"rank": 24,
+			"share": 0.005309,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "apple-ii-plus",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.625,
+				"langs": 0.53125,
+				"crowd": 0.78125
+			},
+			"composite": 0.673777,
+			"rank": 25,
+			"share": 0.005031,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dragon-32-64",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.55,
+				"langs": 0.53125,
+				"crowd": 0.78125
+			},
+			"composite": 0.662364,
+			"rank": 26,
+			"share": 0.004777,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pc-9800",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.875,
+				"langs": 0.79375,
+				"crowd": 0.16875
+			},
+			"composite": 0.660054,
+			"rank": 27,
+			"share": 0.004544,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "ibm-pcjr",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.6,
+				"langs": 0.7,
+				"crowd": 0.54375
+			},
+			"composite": 0.653207,
+			"rank": 28,
+			"share": 0.00433,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "commodore-16",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.5375,
+				"langs": 0.75,
+				"crowd": 0.54375
+			},
+			"composite": 0.634348,
+			"rank": 29,
+			"share": 0.004132,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sinclair-ql",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.6375,
+				"langs": 0.7125,
+				"crowd": 0.54375
+			},
+			"composite": 0.63375,
+			"rank": 30,
+			"share": 0.00395,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "x68000",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.7625,
+				"langs": 0.68125,
+				"crowd": 0.16875
+			},
+			"composite": 0.595489,
+			"rank": 31,
+			"share": 0.003781,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "trs-80-color-computer",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.6625,
+				"langs": 0.475,
+				"crowd": 0.54375
+			},
+			"composite": 0.593641,
+			"rank": 32,
+			"share": 0.003624,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "oric",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.4,
+				"langs": 0.14375,
+				"crowd": 0.78125
+			},
+			"composite": 0.592364,
+			"rank": 33,
+			"share": 0.003477,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tandy-1000",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.7,
+				"langs": 0.275,
+				"crowd": 0.54375
+			},
+			"composite": 0.58625,
+			"rank": 34,
+			"share": 0.003341,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "acorn-electron",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.5625,
+				"langs": 0.5875,
+				"crowd": 0.54375
+			},
+			"composite": 0.56962,
+			"rank": 35,
+			"share": 0.003214,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "plus-4",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.45,
+				"langs": 0.625,
+				"crowd": 0.54375
+			},
+			"composite": 0.568315,
+			"rank": 36,
+			"share": 0.003094,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pc-8800",
+			"signals": {
+				"panel": 0.3625,
+				"views": 0.6125,
+				"langs": 0.65625,
+				"crowd": 0.54375
+			},
+			"composite": 0.557527,
+			"rank": 37,
+			"share": 0.002982,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "coleco-adam",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.5875,
+				"langs": 0.44375,
+				"crowd": 0.54375
+			},
+			"composite": 0.555924,
+			"rank": 38,
+			"share": 0.002877,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fm-towns",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.6875,
+				"langs": 0.625,
+				"crowd": 0.16875
+			},
+			"composite": 0.554728,
+			"rank": 39,
+			"share": 0.002778,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "timex-sinclair-1000",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.525,
+				"langs": 0.53125,
+				"crowd": 0.54375
+			},
+			"composite": 0.549565,
+			"rank": 40,
+			"share": 0.002685,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "amstrad-pcw",
+			"signals": {
+				"panel": 0.44375,
+				"views": 0.5,
+				"langs": 0.5875,
+				"crowd": 0.54375
+			},
+			"composite": 0.531196,
+			"rank": 41,
+			"share": 0.002597,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "commodore-sx-64",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.3625,
+				"langs": 0.53125,
+				"crowd": 0.54375
+			},
+			"composite": 0.524837,
+			"rank": 42,
+			"share": 0.002514,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bbc-master",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.35,
+				"langs": 0.35625,
+				"crowd": 0.54375
+			},
+			"composite": 0.50163,
+			"rank": 43,
+			"share": 0.002435,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mattel-aquarius",
+			"signals": {
+				"panel": 0.4125,
+				"views": 0.4125,
+				"langs": 0.35625,
+				"crowd": 0.54375
+			},
+			"composite": 0.468995,
+			"rank": 44,
+			"share": 0.00236,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sharp-x1",
+			"signals": {
+				"panel": 0.3625,
+				"views": 0.475,
+				"langs": 0.625,
+				"crowd": 0.16875
+			},
+			"composite": 0.454946,
+			"rank": 45,
+			"share": 0.00229,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "acorn-atom",
+			"signals": {
+				"panel": 0.4125,
+				"views": 0.33125,
+				"langs": 0.275,
+				"crowd": 0.54375
+			},
+			"composite": 0.446739,
+			"rank": 46,
+			"share": 0.002222,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "amstrad-pc1512",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.33125,
+				"langs": 0.44375,
+				"crowd": 0.16875
+			},
+			"composite": 0.440951,
+			"rank": 47,
+			"share": 0.002159,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sharp-mz",
+			"signals": {
+				"panel": 0.29375,
+				"views": 0.4375,
+				"langs": 0.275,
+				"crowd": 0.54375
+			},
+			"composite": 0.433995,
+			"rank": 48,
+			"share": 0.002098,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fm-7",
+			"signals": {
+				"panel": 0.3625,
+				"views": 0.4625,
+				"langs": 0.53125,
+				"crowd": 0.16875
+			},
+			"composite": 0.413505,
+			"rank": 49,
+			"share": 0.00204,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jupiter-ace",
+			"signals": {
+				"panel": 0.29375,
+				"views": 0.275,
+				"langs": 0.275,
+				"crowd": 0.54375
+			},
+			"composite": 0.409266,
+			"rank": 50,
+			"share": 0.001985,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "honeywell-kitchen-computer",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.00625,
+				"langs": 0,
+				"crowd": 0.16875
+			},
+			"composite": 0.405408,
+			"rank": 51,
+			"share": 0.001932,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "enterprise",
+			"signals": {
+				"panel": 0.29375,
+				"views": 0.2875,
+				"langs": 0.2,
+				"crowd": 0.54375
+			},
+			"composite": 0.402038,
+			"rank": 52,
+			"share": 0.001882,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bally-astrocade",
+			"signals": {
+				"panel": 0.4125,
+				"views": 0.025,
+				"langs": 0.5875,
+				"crowd": 0.16875
+			},
+			"composite": 0.382826,
+			"rank": 53,
+			"share": 0.001833,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "vtech-laser-200",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.2625,
+				"langs": 0.275,
+				"crowd": 0.54375
+			},
+			"composite": 0.366277,
+			"rank": 54,
+			"share": 0.001787,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sord-m5",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.1625,
+				"langs": 0.35625,
+				"crowd": 0.54375
+			},
+			"composite": 0.360951,
+			"rank": 55,
+			"share": 0.001743,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "memotech-mtx",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.2,
+				"langs": 0.275,
+				"crowd": 0.54375
+			},
+			"composite": 0.356766,
+			"rank": 56,
+			"share": 0.001701,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "apple-iic-plus",
+			"signals": {
+				"panel": 0.29375,
+				"views": 0.4875,
+				"langs": 0.2,
+				"crowd": 0.16875
+			},
+			"composite": 0.34712,
+			"rank": 57,
+			"share": 0.00166,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "tatung-einstein",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.1875,
+				"langs": 0.14375,
+				"crowd": 0.54375
+			},
+			"composite": 0.338886,
+			"rank": 58,
+			"share": 0.001621,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sol-20",
+			"signals": {
+				"panel": 0.44375,
+				"views": 0.3875,
+				"langs": 0.01875,
+				"crowd": 0.16875
+			},
+			"composite": 0.333234,
+			"rank": 59,
+			"share": 0.001584,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "camputers-lynx",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.15,
+				"langs": 0.14375,
+				"crowd": 0.54375
+			},
+			"composite": 0.333179,
+			"rank": 60,
+			"share": 0.001548,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "thomson-to7",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.1125,
+				"langs": 0.14375,
+				"crowd": 0.54375
+			},
+			"composite": 0.327473,
+			"rank": 61,
+			"share": 0.001513,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "spectravideo-sv-318",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.0875,
+				"langs": 0.14375,
+				"crowd": 0.54375
+			},
+			"composite": 0.323668,
+			"rank": 62,
+			"share": 0.00148,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "exidy-sorcerer",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.5125,
+				"langs": 0.2,
+				"crowd": 0.16875
+			},
+			"composite": 0.317337,
+			"rank": 63,
+			"share": 0.001448,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "timex-sinclair-2068",
+			"signals": {
+				"panel": 0.3625,
+				"views": 0.3,
+				"langs": 0.35625,
+				"crowd": 0.16875
+			},
+			"composite": 0.316848,
+			"rank": 64,
+			"share": 0.001417,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "electronika-bk",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.3125,
+				"langs": 0.475,
+				"crowd": 0.16875
+			},
+			"composite": 0.30913,
+			"rank": 65,
+			"share": 0.001388,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sam-coupe",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.425,
+				"langs": 0.40625,
+				"crowd": 0.16875
+			},
+			"composite": 0.30288,
+			"rank": 66,
+			"share": 0.001359,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sega-sc-3000",
+			"signals": {
+				"panel": 0.3625,
+				"views": 0.00625,
+				"langs": 0.40625,
+				"crowd": 0.16875
+			},
+			"composite": 0.291359,
+			"rank": 67,
+			"share": 0.001331,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pc-6000",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.175,
+				"langs": 0.475,
+				"crowd": 0.16875
+			},
+			"composite": 0.288207,
+			"rank": 68,
+			"share": 0.001304,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pc-8000",
+			"signals": {
+				"panel": 0.29375,
+				"views": 0.375,
+				"langs": 0.075,
+				"crowd": 0.16875
+			},
+			"composite": 0.281033,
+			"rank": 69,
+			"share": 0.001279,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "abc-80",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.1375,
+				"langs": 0.40625,
+				"crowd": 0.16875
+			},
+			"composite": 0.253505,
+			"rank": 70,
+			"share": 0.001254,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "thomson-mo5",
+			"signals": {
+				"panel": 0.29375,
+				"views": 0.25,
+				"langs": 0.075,
+				"crowd": 0.16875
+			},
+			"composite": 0.237636,
+			"rank": 71,
+			"share": 0.00123,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "trs-80-mc-10",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.2375,
+				"langs": 0.275,
+				"crowd": 0.16875
+			},
+			"composite": 0.21337,
+			"rank": 72,
+			"share": 0.001206,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "galaksija",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.225,
+				"langs": 0.275,
+				"crowd": 0.16875
+			},
+			"composite": 0.211467,
+			"rank": 73,
+			"share": 0.001184,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "pmd-85",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.1,
+				"langs": 0.275,
+				"crowd": 0.16875
+			},
+			"composite": 0.192446,
+			"rank": 74,
+			"share": 0.001162,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "microbee",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.2125,
+				"langs": 0.075,
+				"crowd": 0.16875
+			},
+			"composite": 0.166467,
+			"rank": 75,
+			"share": 0.00114,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "colour-genie",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.075,
+				"langs": 0.1,
+				"crowd": 0.16875
+			},
+			"composite": 0.135462,
+			"rank": 76,
+			"share": 0.00112,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "philips-p2000",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.125,
+				"langs": 0.0375,
+				"crowd": 0.16875
+			},
+			"composite": 0.135462,
+			"rank": 77,
+			"share": 0.0011,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tiki-100",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.0375,
+				"langs": 0.14375,
+				"crowd": 0.16875
+			},
+			"composite": 0.135082,
+			"rank": 78,
+			"share": 0.001081,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "philips-vg5000",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.0625,
+				"langs": 0.05,
+				"crowd": 0.16875
+			},
+			"composite": 0.127473,
+			"rank": 79,
+			"share": 0.001062,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pravetz-82",
+			"signals": {
+				"panel": 0.125,
+				"views": 0.05,
+				"langs": 0.01875,
+				"crowd": 0.16875
+			},
+			"composite": 0.121766,
+			"rank": 80,
+			"share": 0.001044,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

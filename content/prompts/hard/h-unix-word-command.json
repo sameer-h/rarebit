@@ -1,0 +1,155 @@
+{
+	"id": "h-unix-word-command",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a Unix command that is also an ordinary English word",
+	"scope": "A command that English Wikipedia's list of POSIX commands or its list of GNU Core Utilities commands names, whose name is a word an ordinary English dictionary has, plus less, the pager its own article describes; a shell is not a command.",
+	"set": "unix-word-commands",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"command",
+		"commands",
+		"cmd",
+		"utility",
+		"unix",
+		"linux"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "shells",
+			"forms": [
+				"bash",
+				"zsh",
+				"ksh",
+				"csh",
+				"tcsh",
+				"dash",
+				"fish",
+				"shell",
+				"powershell"
+			],
+			"reason": "A shell is the program that reads and runs your commands; it is what you type into, not one of the commands",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-systems",
+			"forms": [
+				"ubuntu",
+				"debian",
+				"windows",
+				"macos",
+				"android"
+			],
+			"reason": "An operating system is the whole environment commands run in, not a command",
+			"duringPlay": true
+		},
+		{
+			"id": "not-on-lists",
+			"forms": [
+				"top",
+				"which",
+				"mount",
+				"tar",
+				"ping",
+				"sudo",
+				"clear",
+				"look",
+				"watch",
+				"wall",
+				"history",
+				"reset",
+				"lock",
+				"finger",
+				"units",
+				"mail",
+				"halt",
+				"zip",
+				"screen",
+				"rename",
+				"rev"
+			],
+			"reason": "A real command on most systems, but neither the POSIX list nor the GNU Core Utilities list names it",
+			"duringPlay": true
+		},
+		{
+			"id": "abbreviated-commands",
+			"forms": [
+				"grep",
+				"sed",
+				"awk",
+				"chmod",
+				"chown",
+				"ls",
+				"cd",
+				"rm",
+				"cp",
+				"mv",
+				"mkdir",
+				"pwd",
+				"ps",
+				"ssh",
+				"cal",
+				"env",
+				"comm",
+				"uniq",
+				"tac",
+				"bc",
+				"cron",
+				"nl",
+				"ed",
+				"fsck"
+			],
+			"reason": "A real Unix command, but its name is an abbreviation or coinage, not an ordinary English word, so it falls outside this prompt",
+			"duringPlay": true
+		},
+		{
+			"id": "editors",
+			"forms": [
+				"vim",
+				"emacs",
+				"nano"
+			],
+			"reason": "A text editor you install and run, not an entry in the POSIX or GNU command lists",
+			"duringPlay": true
+		},
+		{
+			"id": "shell-syntax",
+			"forms": [
+				"exit",
+				"export",
+				"set",
+				"unset",
+				"while",
+				"source"
+			],
+			"reason": "Part of the shell language itself, run by the shell rather than as a separate command from the POSIX or GNU lists",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"cmd-fold",
+		"cmd-unlink",
+		"cmd-install"
+	],
+	"picks": [
+		"cmd-touch",
+		"cmd-sleep"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [
+		"plain-names"
+	],
+	"revision": 1,
+	"status": "ready"
+}

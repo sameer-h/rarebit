@@ -1,0 +1,730 @@
+{
+	"id": "h-language-named-person",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a programming language named after a person",
+	"scope": "A programming language whose name honours one particular real person, or a figure of legend said to have lived, or is built from its makers' names, as its Wikipedia article or Wikidata states; not a language named for a character, a god, a place, a moon, a thing, a group, a work or something that itself honours a person, or one whose name was chosen with no one in mind.",
+	"set": "languages-named-after-people",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"language",
+		"programming",
+		"lang"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"shakespeare": [
+			"William Shakespeare"
+		],
+		"pascal": [
+			"Blaise Pascal"
+		],
+		"euler": [
+			"Leonhard Euler"
+		],
+		"piet": [
+			"Piet Mondrian",
+			"Mondrian"
+		],
+		"jovial": [
+			"Jules Schwartz"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "python",
+			"forms": [
+				"python",
+				"python 3",
+				"cpython",
+				"monty python"
+			],
+			"reason": "Named after the British comedy troupe Monty Python and its TV series, not after one person; its creator enjoyed the show",
+			"duringPlay": true
+		},
+		{
+			"id": "julia",
+			"forms": [
+				"julia"
+			],
+			"reason": "Its makers say the name has no good reason behind it and simply seemed pretty, so no particular person lies behind it",
+			"duringPlay": true
+		},
+		{
+			"id": "kotlin",
+			"forms": [
+				"kotlin"
+			],
+			"reason": "Named for Kotlin Island in the Gulf of Finland, copying the way another language took its name from an island",
+			"duringPlay": true
+		},
+		{
+			"id": "java",
+			"forms": [
+				"java"
+			],
+			"reason": "Called Oak, for an oak tree outside its creator's office, until renamed after Java coffee, a type of coffee from Indonesia",
+			"duringPlay": true
+		},
+		{
+			"id": "malbolge",
+			"forms": [
+				"malbolge",
+				"malebolge"
+			],
+			"reason": "Takes its name from Malebolge, the eighth circle of hell in Dante's Inferno, a place and not a person",
+			"duringPlay": true
+		},
+		{
+			"id": "lua",
+			"forms": [
+				"lua"
+			],
+			"reason": "Portuguese for moon, a play on its predecessor's data-description syntax SOL, which means sun; no person is honoured",
+			"duringPlay": true
+		},
+		{
+			"id": "nineteen-eighty-four",
+			"forms": [
+				"newspeak",
+				"orwell",
+				"george orwell"
+			],
+			"reason": "One language takes its name from the shrinking Newspeak of a novel, another is a tribute to the book; the name points to the novel",
+			"duringPlay": true
+		},
+		{
+			"id": "sather",
+			"forms": [
+				"sather"
+			],
+			"reason": "Its name nods to a landmark tower at Berkeley, which is named for a university donor's widow; no programmer is honoured",
+			"duringPlay": true
+		},
+		{
+			"id": "toml",
+			"forms": [
+				"toml"
+			],
+			"reason": "A file format for configuration, not a language that runs programs",
+			"duringPlay": true
+		},
+		{
+			"id": "latex",
+			"forms": [
+				"latex",
+				"latex2e"
+			],
+			"reason": "A typesetting system built on TeX; its markup language lays out documents, so it is not counted as a language to program in",
+			"duringPlay": true
+		},
+		{
+			"id": "bash",
+			"forms": [
+				"bash",
+				"bourne again shell"
+			],
+			"reason": "A Unix shell Brian Fox created in 1989 for the GNU Project as a free alternative to older shells; its name is short for a phrase",
+			"duringPlay": true
+		},
+		{
+			"id": "newtonscript",
+			"forms": [
+				"newtonscript",
+				"newton script",
+				"newton"
+			],
+			"reason": "Made to write programs for the Newton platform of mobile devices, and named for that platform, not a person",
+			"duringPlay": true
+		},
+		{
+			"id": "idris-dragon",
+			"forms": [
+				"idris",
+				"idris 2"
+			],
+			"reason": "Named for a singing dragon in a children's television programme, a character and not a real person",
+			"duringPlay": true
+		},
+		{
+			"id": "janus-god",
+			"forms": [
+				"janus"
+			],
+			"reason": "Named for the Roman god with two faces, a figure of myth and not a real person, because each logical variable has two faces",
+			"duringPlay": true
+		},
+		{
+			"id": "oberon-king",
+			"forms": [
+				"oberon",
+				"oberon 2"
+			],
+			"reason": "Named for a moon of Uranus and for the king of the elves, a figure of legend, so no real person is honoured",
+			"duringPlay": true
+		},
+		{
+			"id": "frink",
+			"forms": [
+				"frink",
+				"professor frink"
+			],
+			"reason": "Named after Professor Frink, a recurring character in an animated television series, not a real person",
+			"duringPlay": true
+		},
+		{
+			"id": "miranda",
+			"forms": [
+				"miranda"
+			],
+			"reason": "Its name comes from the Latin verb for to be admired, so it honours no person",
+			"duringPlay": true
+		},
+		{
+			"id": "ruby",
+			"forms": [
+				"ruby"
+			],
+			"reason": "Chosen partly because a colleague's birthstone was ruby, so it honours a gemstone and no person",
+			"duringPlay": true
+		},
+		{
+			"id": "agda",
+			"forms": [
+				"agda"
+			],
+			"reason": "Named after a Swedish song about a hen called Agda, an animal character and not a real person",
+			"duringPlay": true
+		},
+		{
+			"id": "scratch",
+			"forms": [
+				"scratch"
+			],
+			"reason": "Takes its name from the disc jockey technique of scratching records, not from a person",
+			"duringPlay": true
+		},
+		{
+			"id": "perl",
+			"forms": [
+				"perl",
+				"pearl"
+			],
+			"reason": "Originally spelled Pearl, a short name with positive connotations, and cut by a letter after a clash with an existing language",
+			"duringPlay": true
+		},
+		{
+			"id": "logo",
+			"forms": [
+				"logo"
+			],
+			"reason": "Its name comes from the Greek logos, meaning word or thought, so it honours no person",
+			"duringPlay": true
+		},
+		{
+			"id": "abbreviation-names",
+			"forms": [
+				"cobol",
+				"basic",
+				"php",
+				"fortran",
+				"algol",
+				"matlab",
+				"tcl",
+				"sed",
+				"ml",
+				"prolog",
+				"scala",
+				"simula"
+			],
+			"reason": "Its name abbreviates or blends words that describe it, such as formula, matrix or scalable, so no person lies behind it",
+			"duringPlay": true
+		},
+		{
+			"id": "c",
+			"forms": [
+				"c",
+				"c language"
+			],
+			"reason": "Developed at Bell Labs as the successor to B in 1972; its name follows its predecessor's letter and honours no person",
+			"duringPlay": true
+		},
+		{
+			"id": "cpp",
+			"forms": [
+				"c++",
+				"c plus plus",
+				"cpp"
+			],
+			"reason": "Its name refers to C's ++ increment operator, as the successor to C, so no person is honoured",
+			"duringPlay": true
+		},
+		{
+			"id": "rust",
+			"forms": [
+				"rust"
+			],
+			"reason": "Its creator Graydon Hoare named it after a group of fungi that are built to survive, not after a person",
+			"duringPlay": true
+		},
+		{
+			"id": "clojure",
+			"forms": [
+				"clojure"
+			],
+			"reason": "Pronounced like closure, it is a dialect of Lisp on the Java platform and takes no person's name",
+			"duringPlay": true
+		},
+		{
+			"id": "go",
+			"forms": [
+				"go",
+				"golang"
+			],
+			"reason": "A compiled, statically typed language designed at Google from 2007 by Griesemer, Pike and Thompson",
+			"duringPlay": true
+		},
+		{
+			"id": "swift",
+			"forms": [
+				"swift"
+			],
+			"reason": "Created by Chris Lattner in 2010 for Apple and compiled to machine code",
+			"duringPlay": true
+		},
+		{
+			"id": "dart",
+			"forms": [
+				"dart"
+			],
+			"reason": "Designed by Lars Bak and Kasper Lund at Google for web, mobile, server and desktop apps",
+			"duringPlay": true
+		},
+		{
+			"id": "elixir",
+			"forms": [
+				"elixir"
+			],
+			"reason": "A functional, concurrent language that runs on the BEAM virtual machine",
+			"duringPlay": true
+		},
+		{
+			"id": "mercury",
+			"forms": [
+				"mercury"
+			],
+			"reason": "A functional logic language developed at the University of Melbourne and released in 1995",
+			"duringPlay": true
+		},
+		{
+			"id": "smalltalk",
+			"forms": [
+				"smalltalk"
+			],
+			"reason": "A purely object-oriented language created at Xerox PARC in the 1970s for educational use",
+			"duringPlay": true
+		},
+		{
+			"id": "lisp",
+			"forms": [
+				"lisp"
+			],
+			"reason": "A family of languages with fully parenthesized prefix notation, first specified in the late 1950s",
+			"duringPlay": true
+		},
+		{
+			"id": "maple",
+			"forms": [
+				"maple"
+			],
+			"reason": "A symbolic and numeric computing environment that is also a multi-paradigm language",
+			"duringPlay": true
+		},
+		{
+			"id": "raku",
+			"forms": [
+				"raku"
+			],
+			"reason": "A member of the Perl family, renamed from its earlier numbered name in 2019",
+			"duringPlay": true
+		},
+		{
+			"id": "zig",
+			"forms": [
+				"zig"
+			],
+			"reason": "A general-purpose systems language that stresses performance, simplicity and metaprogramming",
+			"duringPlay": true
+		},
+		{
+			"id": "crystal",
+			"forms": [
+				"crystal"
+			],
+			"reason": "A general-purpose object-oriented language with a syntax inspired by another dynamic language",
+			"duringPlay": true
+		},
+		{
+			"id": "pony",
+			"forms": [
+				"pony"
+			],
+			"reason": "An object-oriented, actor-model language whose reference capabilities let mutable data pass safely",
+			"duringPlay": true
+		},
+		{
+			"id": "boo",
+			"forms": [
+				"boo"
+			],
+			"reason": "An object-oriented, statically typed language for the Common Language Infrastructure with a Python-like syntax",
+			"duringPlay": true
+		},
+		{
+			"id": "emerald",
+			"forms": [
+				"emerald"
+			],
+			"reason": "A distributed, object-oriented language developed at the University of Washington in the 1980s",
+			"duringPlay": true
+		},
+		{
+			"id": "io",
+			"forms": [
+				"io"
+			],
+			"reason": "A pure object-oriented language with a prototype-based object model, inspired by Smalltalk and Self",
+			"duringPlay": true
+		},
+		{
+			"id": "pike",
+			"forms": [
+				"pike"
+			],
+			"reason": "A general-purpose dynamic language with C-like syntax, renamed in 1996 from an earlier micro-LPC name",
+			"duringPlay": true
+		},
+		{
+			"id": "lean",
+			"forms": [
+				"lean"
+			],
+			"reason": "A proof assistant whose name reflects a clean, lightweight, minimal design, not a person",
+			"duringPlay": true
+		},
+		{
+			"id": "church",
+			"forms": [
+				"church"
+			],
+			"reason": "A family of Lisp-like probabilistic programming languages for generative models",
+			"duringPlay": true
+		},
+		{
+			"id": "gauss",
+			"forms": [
+				"gauss"
+			],
+			"reason": "A matrix programming language for statistics and mathematics from Aptech Systems, first published in 1984",
+			"duringPlay": true
+		},
+		{
+			"id": "esoteric-names",
+			"forms": [
+				"brainfuck",
+				"whitespace",
+				"lolcode",
+				"chef"
+			],
+			"reason": "An esoteric language whose name comes from slang or from what it uses or imitates, such as blank characters, lolcat speech or recipes",
+			"duringPlay": true
+		},
+		{
+			"id": "people-not-languages",
+			"forms": [
+				"dijkstra",
+				"grace hopper",
+				"cobol grace hopper",
+				"dennis ritchie",
+				"ritchie c",
+				"bjarne",
+				"stroustrup",
+				"guido",
+				"guido lang",
+				"larry",
+				"linus",
+				"wirth",
+				"niklaus wirth",
+				"knuth",
+				"backus",
+				"hoare",
+				"kay",
+				"alan kay",
+				"lisp mccarthy",
+				"guido van rossum",
+				"van rossum",
+				"larry wall",
+				"john backus",
+				"james gosling",
+				"gosling",
+				"brendan eich",
+				"eich",
+				"linus torvalds",
+				"torvalds",
+				"matz",
+				"yukihiro matsumoto",
+				"matsumoto",
+				"ritchie",
+				"ken thompson",
+				"rob pike",
+				"anders hejlsberg",
+				"hejlsberg",
+				"rasmus lerdorf",
+				"lerdorf",
+				"graydon hoare",
+				"chris lattner",
+				"lattner",
+				"martin odersky",
+				"odersky",
+				"john mccarthy",
+				"mccarthy",
+				"alonzo church",
+				"tony hoare",
+				"edsger dijkstra",
+				"donald knuth",
+				"bjarne stroustrup",
+				"rich hickey",
+				"guy steele",
+				"john von neumann",
+				"bill gates",
+				"tim berners-lee",
+				"simon peyton jones",
+				"roberto ierusalimschy",
+				"bob",
+				"john",
+				"jane"
+			],
+			"reason": "The name of a person, not a language; the question asks for a language that carries a person's name",
+			"duringPlay": true
+		},
+		{
+			"id": "backus-naur",
+			"forms": [
+				"bnf",
+				"backus naur",
+				"backus naur form"
+			],
+			"reason": "A notation for defining the syntax of languages, developed by two people; it describes languages and is not one to program in",
+			"duringPlay": true
+		},
+		{
+			"id": "lambda-calculus",
+			"forms": [
+				"lambda calculus"
+			],
+			"reason": "A formal system for expressing computation through function application, not a programming language",
+			"duringPlay": true
+		},
+		{
+			"id": "linux",
+			"forms": [
+				"linux"
+			],
+			"reason": "A family of Unix-like operating systems built on a kernel first released in 1991",
+			"duringPlay": true
+		},
+		{
+			"id": "shell",
+			"forms": [
+				"shell",
+				"unix shell"
+			],
+			"reason": "A program giving a command line for a Unix-like system; the question asks for a language with a person's name",
+			"duringPlay": true
+		},
+		{
+			"id": "mix",
+			"forms": [
+				"mix"
+			],
+			"reason": "A hypothetical computer in Donald Knuth's books, whose model number combines those of several real machines",
+			"duringPlay": true
+		},
+		{
+			"id": "adacore",
+			"forms": [
+				"adacore"
+			],
+			"reason": "A company that makes tools for building high-integrity software systems",
+			"duringPlay": true
+		},
+		{
+			"id": "ocaml",
+			"forms": [
+				"ocaml",
+				"objective caml"
+			],
+			"reason": "A multi-paradigm language that adds object-oriented features to a dialect of ML; formerly called Objective Caml",
+			"duringPlay": true
+		},
+		{
+			"id": "modula-2",
+			"forms": [
+				"modula-2",
+				"modula 2",
+				"modula"
+			],
+			"reason": "A structured language Niklaus Wirth developed from 1977 as the language of the Lilith workstation",
+			"duringPlay": true
+		},
+		{
+			"id": "delphi",
+			"forms": [
+				"delphi"
+			],
+			"reason": "A language and development product built on a dialect of Object Pascal, maintained by Embarcadero",
+			"duringPlay": true
+		},
+		{
+			"id": "joy",
+			"forms": [
+				"joy"
+			],
+			"reason": "A purely functional language by Manfred von Thun of La Trobe University, built on composing functions",
+			"duringPlay": true
+		},
+		{
+			"id": "lovelace-surname",
+			"forms": [
+				"lovelace"
+			],
+			"reason": "More than one language on this list honours someone of that name; type the name of the language itself",
+			"duringPlay": true
+		},
+		{
+			"id": "ksh",
+			"forms": [
+				"ksh",
+				"ksh93",
+				"korn shell",
+				"kornshell",
+				"korn"
+			],
+			"reason": "A Unix shell developed at Bell Labs in the early 1980s and backward-compatible with an older Unix shell",
+			"duringPlay": true
+		},
+		{
+			"id": "dylan",
+			"forms": [
+				"dylan"
+			],
+			"reason": "A multi-paradigm language, both functional and object-oriented, created in the early 1990s by a group led by Apple",
+			"duringPlay": true
+		},
+		{
+			"id": "hy",
+			"forms": [
+				"hy",
+				"hylang"
+			],
+			"reason": "A Lisp dialect that translates its code into Python's syntax tree, introduced at PyCon in 2013",
+			"duringPlay": true
+		},
+		{
+			"id": "mojo",
+			"forms": [
+				"mojo"
+			],
+			"reason": "A systems language with Rust-like static typing and a borrow checker, but Python-based syntax",
+			"duringPlay": true
+		},
+		{
+			"id": "groovy",
+			"forms": [
+				"groovy",
+				"apache groovy"
+			],
+			"reason": "An object-oriented language for the Java platform that is both static and dynamic and compiles to Java bytecode",
+			"duringPlay": true
+		},
+		{
+			"id": "scheme",
+			"forms": [
+				"scheme"
+			],
+			"reason": "A Lisp dialect from MIT in the 1970s, the first Lisp to use lexical scope",
+			"duringPlay": true
+		},
+		{
+			"id": "racket",
+			"forms": [
+				"racket"
+			],
+			"reason": "A Lisp dialect descended from a teaching-oriented Scheme environment, built as a platform for designing languages",
+			"duringPlay": true
+		},
+		{
+			"id": "javascript",
+			"forms": [
+				"javascript",
+				"js",
+				"ecmascript"
+			],
+			"reason": "The core scripting language of the Web, created by Brendan Eich in 1995 and standardized as ECMAScript",
+			"duringPlay": true
+		},
+		{
+			"id": "csharp",
+			"forms": [
+				"c#",
+				"c sharp",
+				"csharp"
+			],
+			"reason": "A statically typed, object-oriented language of the .NET platform, begun in 1999 under Anders Hejlsberg",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"franz-lisp",
+		"babbage-language"
+	],
+	"picks": [
+		"erlang-language",
+		"eiffel-language",
+		"wolfram-language"
+	],
+	"overrides": [
+		{
+			"id": "r-language",
+			"level": 3,
+			"reason": "The simulated players never typed it in 300 inputs and the panel's crowd named it for 3 of its 500 players, behind Eiffel, Turing and Erlang; its page views and Stack Overflow count measure use as a tool, and nobody asked for a language named after a person thinks of it"
+		},
+		{
+			"id": "turing-language",
+			"level": 2,
+			"reason": "The panel's crowd named it for 18 of 500 players, as many as Eiffel (17) and close to Erlang (22), and the simulated players typed it twice; its low page views reflect that the name is the man's more than the language"
+		},
+		{
+			"id": "zsh",
+			"level": 3,
+			"reason": "The simulated players never typed it in 300 inputs and the panel's crowd named it for none of its 500 players; its place comes from use as a terminal shell, not from players thinking of a person"
+		},
+		{
+			"id": "gnu-octave",
+			"level": 3,
+			"reason": "The simulated players never typed it in 300 inputs and the panel's crowd named it for none of its 500 players; its place comes from use as a numerical tool, and few know the person behind the name"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,2053 @@
+{
+	"id": "home-computers",
+	"title": "Home computers before 1990",
+	"rule": "curated",
+	"scope": "A named home computer, or a family sold under one name, whose first model came out in 1989 or earlier, and which English Wikipedia calls a home computer in its own article, or names in the main table of its List of home computers or in the timeline of notable home computers in its Home computer article (which brings in the Apple I, Sol-20, IBM PC, Macintosh and PC-9800). Games consoles, kits and trainers, models released in 1990 or later, chips, software, parts and makers are not answers.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "acorn-atom",
+			"label": "Acorn Atom",
+			"wikidata": "Q2043357",
+			"aliases": [
+				"Atom"
+			],
+			"explain": {
+				"standard": "Could be bought as a kit to solder at home or ready-built, and was the forerunner of the BBC Micro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acorn_Atom",
+			"facts": {
+				"year": 1980,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Acorn Atom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bbc-micro",
+			"label": "BBC Micro",
+			"wikidata": "Q749976",
+			"aliases": [
+				"BBC Microcomputer",
+				"BBC Model B",
+				"BBC B",
+				"Acorn BBC Micro",
+				"Beeb"
+			],
+			"explain": {
+				"standard": "Made for a BBC computer-literacy project and shown off in its TV programmes; over 1.5 million were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/BBC_Micro",
+			"facts": {
+				"year": 1981,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "BBC Micro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acorn-electron",
+			"label": "Acorn Electron",
+			"wikidata": "Q342163",
+			"aliases": [
+				"Electron",
+				"BBC Electron"
+			],
+			"explain": {
+				"standard": "A cheaper, cut-down sibling of the BBC Micro, priced to compete with the ZX Spectrum"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acorn_Electron",
+			"facts": {
+				"year": 1983,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Acorn Electron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bbc-master",
+			"label": "BBC Master",
+			"wikidata": "Q795555",
+			"aliases": [
+				"BBC Master 128",
+				"Master 128",
+				"Acorn Master"
+			],
+			"explain": {
+				"standard": "Replaced the BBC Micro in 1986, and its Master 128 version was still being made in 1993"
+			},
+			"link": "https://en.wikipedia.org/wiki/BBC_Master",
+			"facts": {
+				"year": 1986,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "BBC Master"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acorn-archimedes",
+			"label": "Acorn Archimedes",
+			"wikidata": "Q41357",
+			"aliases": [
+				"Archimedes",
+				"Acorn A3000",
+				"BBC Archimedes",
+				"Acorn A310"
+			],
+			"explain": {
+				"standard": "Its first models in 1987 used a processor Acorn designed itself, the ARM, and ran an operating system called Arthur"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acorn_Archimedes",
+			"facts": {
+				"year": 1987,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Acorn Archimedes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amstrad-cpc",
+			"label": "Amstrad CPC",
+			"wikidata": "Q478829",
+			"aliases": [
+				"CPC",
+				"CPC 464",
+				"Amstrad CPC 464",
+				"Amstrad 464",
+				"CPC 6128",
+				"Amstrad CPC 6128",
+				"Amstrad 6128",
+				"CPC 664",
+				"Amstrad CPC 664",
+				"Schneider CPC"
+			],
+			"explain": {
+				"standard": "Built to take on the Commodore 64 and ZX Spectrum, and especially successful in Britain, France and Spain"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amstrad_CPC",
+			"facts": {
+				"year": 1984,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Amstrad CPC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amstrad-pcw",
+			"label": "Amstrad PCW",
+			"wikidata": "Q478833",
+			"aliases": [
+				"Joyce",
+				"Schneider Joyce",
+				"PCW 8256"
+			],
+			"explain": {
+				"standard": "Sold as a word processor for the home office, and as the Joyce in Germany; around 8 million were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amstrad_PCW",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Amstrad PCW"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amstrad-pc1512",
+			"label": "Amstrad PC1512",
+			"wikidata": "Q1315930",
+			"aliases": [
+				"PC1512",
+				"Amstrad 1512",
+				"Amstrad PC1640",
+				"PC1640"
+			],
+			"explain": {
+				"standard": "Mostly compatible with the IBM PC and launched in 1986 from £399 plus VAT; a later version also carried the Sinclair name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amstrad_PC1512",
+			"facts": {
+				"year": 1986,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Amstrad PC1512"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-i",
+			"label": "Apple I",
+			"wikidata": "Q18981",
+			"aliases": [
+				"Apple 1",
+				"Apple Computer 1"
+			],
+			"explain": {
+				"standard": "Designed by Steve Wozniak and sold as a bare motherboard with no case, power supply or keyboard; the first thing Apple ever sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_I",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple I"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-ii",
+			"label": "Apple II",
+			"wikidata": "Q201652",
+			"aliases": [
+				"Apple 2",
+				"Apple Two",
+				"Apple II Original"
+			],
+			"explain": {
+				"standard": "Sold from 1977 to 1993 in many versions; its eight expansion slots let owners plug in extra cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_II",
+			"facts": {
+				"year": 1977,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-ii-plus",
+			"label": "Apple II Plus",
+			"wikidata": "Q621254",
+			"aliases": [
+				"Apple 2 Plus",
+				"Apple II Europlus"
+			],
+			"explain": {
+				"standard": "The second Apple II model, sold from 1979 until the IIe replaced it in 1983; about 380,000 were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_II_Plus",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple II Plus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-iie",
+			"label": "Apple IIe",
+			"wikidata": "Q1761667",
+			"aliases": [
+				"Apple 2e"
+			],
+			"explain": {
+				"standard": "The e means enhanced: lowercase letters, 80-column text and 64 KB of memory came as standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_IIe",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple IIe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-iic",
+			"label": "Apple IIc",
+			"wikidata": "Q420782",
+			"aliases": [
+				"Apple 2c"
+			],
+			"explain": {
+				"standard": "A portable Apple II with a built-in floppy drive and a carrying handle, but no expansion slots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_IIc",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple IIc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-iic-plus",
+			"label": "Apple IIc Plus",
+			"wikidata": "Q3321571",
+			"aliases": [
+				"Apple 2c Plus"
+			],
+			"explain": {
+				"standard": "The sixth and last Apple II: a faster 4 MHz chip and a built-in 3.5-inch disk drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_IIc_Plus",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple IIc Plus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-iigs",
+			"label": "Apple IIGS",
+			"wikidata": "Q1282269",
+			"aliases": [
+				"Apple 2GS",
+				"IIgs"
+			],
+			"explain": {
+				"standard": "GS stands for Graphics and Sound; the fifth and most powerful Apple II, with a 16-bit processor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_IIGS",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple IIGS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macintosh",
+			"label": "Macintosh 128K",
+			"wikidata": "Q1137478",
+			"aliases": [
+				"Macintosh",
+				"Apple Macintosh",
+				"Original Macintosh",
+				"Mac 128K",
+				"Macintosh 128",
+				"Apple Mac",
+				"Mac"
+			],
+			"explain": {
+				"standard": "The first successful mass-market computer with a mouse and a graphical screen, all built into one case with a 9-inch display"
+			},
+			"link": "https://en.wikipedia.org/wiki/Macintosh_128K",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Macintosh 128K"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sol-20",
+			"label": "Sol-20",
+			"wikidata": "Q3964167",
+			"aliases": [
+				"Processor Technology Sol-20",
+				"Processor Technology SOL"
+			],
+			"explain": {
+				"standard": "Among the first ready-built computers with a keyboard and a TV connection, sold by Processor Technology"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sol-20",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sol-20"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-8-bit",
+			"label": "Atari 8-bit computers",
+			"wikidata": "Q249075",
+			"aliases": [
+				"Atari 8-bit",
+				"Atari 400",
+				"Atari 800",
+				"Atari 800XL",
+				"Atari 130XE",
+				"Atari XL",
+				"Atari XE",
+				"Atari 65XE",
+				"Atari 600XL",
+				"Atari 400/800",
+				"Atari Home Computer System",
+				"Atari 1200XL",
+				"Atari XEGS"
+			],
+			"explain": {
+				"standard": "Launched as the 400 and 800, with custom chips for sprites, smooth scrolling and four channels of sound"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Atari 8-bit computers"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-st",
+			"label": "Atari ST",
+			"wikidata": "Q627302",
+			"aliases": [
+				"Atari 520ST",
+				"Atari 1040ST",
+				"520ST",
+				"1040ST",
+				"Atari STE",
+				"Atari ST family"
+			],
+			"explain": {
+				"standard": "Had a colour graphical desktop called GEM and built-in MIDI ports, which made it popular for music; the Amiga was its main rival"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_ST",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Atari ST"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-pet",
+			"label": "Commodore PET",
+			"wikidata": "Q946661",
+			"aliases": [
+				"PET",
+				"CBM PET",
+				"PET 2001",
+				"Commodore PET 2001"
+			],
+			"explain": {
+				"standard": "Keyboard, screen and cassette player were all built into one metal case, from 1977"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_PET",
+			"facts": {
+				"year": 1977,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Commodore PET"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vic-20",
+			"label": "VIC-20",
+			"wikidata": "Q918232",
+			"aliases": [
+				"Commodore VIC-20",
+				"VIC-1001",
+				"Commodore VIC"
+			],
+			"explain": {
+				"standard": "The first computer of any kind to sell a million units; Commodore proposed a retail price of $299.95"
+			},
+			"link": "https://en.wikipedia.org/wiki/VIC-20",
+			"facts": {
+				"year": 1980,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "VIC-20"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-64",
+			"label": "Commodore 64",
+			"wikidata": "Q99775",
+			"aliases": [
+				"C64",
+				"CBM 64",
+				"Commodore C64",
+				"C64C",
+				"Commodore 64C",
+				"Breadbin"
+			],
+			"explain": {
+				"standard": "Guinness World Records lists it as the top-selling single desktop computer model ever, with up to 17 million sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_64",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Commodore 64"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-sx-64",
+			"label": "Commodore SX-64",
+			"wikidata": "Q959185",
+			"aliases": [
+				"SX-64",
+				"Executive 64",
+				"VIP-64",
+				"Commodore Executive 64"
+			],
+			"explain": {
+				"standard": "A suitcase-sized C64 with a built-in colour screen and disk drive, billed as the first colour portable computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_SX-64",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Commodore SX-64"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-16",
+			"label": "Commodore 16",
+			"wikidata": "Q1115913",
+			"aliases": [
+				"C16",
+				"Commodore 116",
+				"C116"
+			],
+			"explain": {
+				"standard": "An entry-level machine meant as the VIC-20's replacement; a cheaper twin, the 116, was sold mostly in Europe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_16",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Commodore 16"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plus-4",
+			"label": "Commodore Plus/4",
+			"wikidata": "Q868568",
+			"aliases": [
+				"Plus 4",
+				"C+4",
+				"Commodore 264"
+			],
+			"explain": {
+				"standard": "Sold as the productivity computer, with office programs for writing, sums, records and charts built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plus/4",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Plus/4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-128",
+			"label": "Commodore 128",
+			"wikidata": "Q1115919",
+			"aliases": [
+				"C128",
+				"Commodore 128D",
+				"C128D",
+				"Commodore C128"
+			],
+			"explain": {
+				"standard": "Commodore's last 8-bit home computer; it could run C64 programs and also the CP/M business system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_128",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Commodore 128"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amiga",
+			"label": "Amiga",
+			"wikidata": "Q100047",
+			"aliases": [
+				"Commodore Amiga",
+				"Amiga 2000"
+			],
+			"explain": {
+				"standard": "Brought out in 1985 with custom chips for graphics and sound and a system that ran several programs at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amiga",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Amiga"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amiga-500",
+			"label": "Amiga 500",
+			"wikidata": "Q384656",
+			"aliases": [
+				"A500",
+				"Commodore Amiga 500",
+				"Amiga 500 Plus"
+			],
+			"explain": {
+				"standard": "The first popular Amiga, with keyboard and computer in one shell; it sold in the same shops as the C64 and was Commodore's best seller"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amiga_500",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Amiga 500"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amiga-1000",
+			"label": "Amiga 1000",
+			"wikidata": "Q471089",
+			"aliases": [
+				"A1000",
+				"Commodore Amiga 1000"
+			],
+			"explain": {
+				"standard": "The first Amiga, launched in 1985 with a processor that was powerful for its day and a system that ran several programs at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amiga_1000",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Amiga 1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coleco-adam",
+			"label": "Coleco Adam",
+			"wikidata": "Q1108054",
+			"aliases": [
+				"Adam"
+			],
+			"explain": {
+				"standard": "Came with its own tape drive and a printer in the box, and could also be bought as an add-on that turned a ColecoVision console into an Adam"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coleco_Adam",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Coleco Adam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dragon-32-64",
+			"label": "Dragon 32/64",
+			"wikidata": "Q1238768",
+			"aliases": [
+				"Dragon 32",
+				"Dragon 64",
+				"Dragon",
+				"Dragon Data Dragon 32"
+			],
+			"explain": {
+				"standard": "Almost a twin of the TRS-80 Color Computer, built in Wales; for a short time Britain's best-selling micro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dragon_32/64",
+			"facts": {
+				"year": 1982,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Dragon 32/64"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "camputers-lynx",
+			"label": "Camputers Lynx",
+			"wikidata": "Q3108233",
+			"aliases": [
+				"Lynx 48K",
+				"Camputers Lynx 128"
+			],
+			"explain": {
+				"standard": "A British machine sold in 48, 96 and 128 KB versions; about 30,000 were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Camputers_Lynx",
+			"facts": {
+				"year": 1983,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Camputers Lynx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "memotech-mtx",
+			"label": "Memotech MTX",
+			"wikidata": "Q746047",
+			"aliases": [
+				"MTX500",
+				"MTX512",
+				"Memotech MTX512",
+				"Memotech MTX500",
+				"MTX"
+			],
+			"explain": {
+				"standard": "Made by a firm that began by selling memory add-ons for Sinclair computers, and expandable to an unusually large 512 KB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Memotech_MTX",
+			"facts": {
+				"year": 1983,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Memotech MTX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "enterprise",
+			"label": "Enterprise",
+			"wikidata": "Q989875",
+			"aliases": [
+				"Enterprise 64",
+				"Enterprise 128",
+				"Enterprise Computers Enterprise"
+			],
+			"explain": {
+				"standard": "Announced in 1983 but delayed until 1985; about 80,000 were shipped"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enterprise_(computer)",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Enterprise (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jupiter-ace",
+			"label": "Jupiter Ace",
+			"wikidata": "Q1713750",
+			"aliases": [
+				"Jupiter Cantab Ace"
+			],
+			"explain": {
+				"standard": "Ran Forth instead of the usual BASIC; only around 5,000 were sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jupiter_Ace",
+			"facts": {
+				"year": 1982,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Jupiter Ace"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oric",
+			"label": "Oric",
+			"wikidata": "Q17042679",
+			"aliases": [
+				"Oric-1",
+				"Oric Atmos",
+				"Atmos",
+				"Oric Telestrat",
+				"Tangerine Oric"
+			],
+			"explain": {
+				"standard": "The Oric-1 and Atmos had a full-travel keyboard and an extended Microsoft BASIC built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oric_(computer)",
+			"facts": {
+				"year": 1982,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Oric (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zx80",
+			"label": "ZX80",
+			"wikidata": "Q602406",
+			"aliases": [
+				"Sinclair ZX80"
+			],
+			"explain": {
+				"standard": "One of the first computers in Britain under £100; the kit cost £79.95 and the built version £99.95"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZX80",
+			"facts": {
+				"year": 1980,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "ZX80"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zx81",
+			"label": "ZX81",
+			"wikidata": "Q263250",
+			"aliases": [
+				"Sinclair ZX81"
+			],
+			"explain": {
+				"standard": "Launched in 1981 at £49.95 as a kit, with over 1.5 million sold; Timex sold it in the US as the Timex Sinclair 1000"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZX81",
+			"facts": {
+				"year": 1981,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "ZX81"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zx-spectrum",
+			"label": "ZX Spectrum",
+			"wikidata": "Q23882",
+			"aliases": [
+				"Speccy",
+				"Sinclair ZX Spectrum",
+				"Sinclair Spectrum",
+				"Spectrum",
+				"ZX Spectrum 48K",
+				"Spectrum 48K",
+				"ZX Spectrum+",
+				"ZX Spectrum 128",
+				"Spectrum 128K",
+				"The Spectrum",
+				"ZX 48K"
+			],
+			"explain": {
+				"standard": "One of Britain's all-time bestselling computers with over five million sold; clone makers sprang up across the Soviet Union"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZX_Spectrum",
+			"facts": {
+				"year": 1982,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "ZX Spectrum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sinclair-ql",
+			"label": "Sinclair QL",
+			"wikidata": "Q602253",
+			"aliases": [
+				"QL",
+				"Sinclair Quantum Leap"
+			],
+			"explain": {
+				"standard": "Launched in 1984 as the upper-end partner to the Spectrum, storing programs on Microdrive tape"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sinclair_QL",
+			"facts": {
+				"year": 1984,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Sinclair QL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "timex-sinclair-1000",
+			"label": "Timex Sinclair 1000",
+			"wikidata": "Q2573331",
+			"aliases": [
+				"TS1000",
+				"Timex Sinclair 1500",
+				"Timex 1000"
+			],
+			"explain": {
+				"standard": "Launched in the US in 1982 and advertised as the first computer you could buy for less than $100"
+			},
+			"link": "https://en.wikipedia.org/wiki/Timex_Sinclair_1000",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Timex Sinclair 1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "timex-sinclair-2068",
+			"label": "Timex Sinclair 2068",
+			"wikidata": "Q926446",
+			"aliases": [
+				"Timex Computer 2068",
+				"TS2068",
+				"Timex 2068",
+				"Timex Computer 2048"
+			],
+			"explain": {
+				"standard": "Timex's third and final home computer for the American market; Portugal and Poland got it as the Timex Computer 2068"
+			},
+			"link": "https://en.wikipedia.org/wiki/Timex_Sinclair_2068",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Timex Sinclair 2068"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ti-99-4a",
+			"label": "TI-99/4A",
+			"wikidata": "Q454390",
+			"aliases": [
+				"TI-99",
+				"TI-99/4",
+				"Texas Instruments TI-99/4A",
+				"Texas Instruments 99/4A",
+				"Texas TI 99"
+			],
+			"explain": {
+				"standard": "Built around a chip from TI's own minicomputers; the earlier 99/4 was the first home computer with a 16-bit processor"
+			},
+			"link": "https://en.wikipedia.org/wiki/TI-99/4A",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TI-99/4A"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trs-80",
+			"label": "TRS-80",
+			"wikidata": "Q610305",
+			"aliases": [
+				"Tandy TRS-80",
+				"Radio Shack TRS-80",
+				"TRS-80 Model I",
+				"TRS-80 Model 1",
+				"TRS-80 Model III",
+				"TRS-80 Model 4",
+				"Trash-80"
+			],
+			"explain": {
+				"standard": "Sold in Radio Shack shops from 1977; its name comes from Tandy Radio Shack plus its Z80 chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRS-80",
+			"facts": {
+				"year": 1977,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TRS-80"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trs-80-color-computer",
+			"label": "TRS-80 Color Computer",
+			"wikidata": "Q1411846",
+			"aliases": [
+				"CoCo",
+				"Tandy Color Computer",
+				"Tandy CoCo",
+				"TRS-80 CoCo",
+				"CoCo 2",
+				"CoCo 3",
+				"Color Computer",
+				"Radio Shack Color Computer",
+				"TRS-80 Color Computer 3",
+				"Tandy Coco 3"
+			],
+			"explain": {
+				"standard": "Despite the name, a completely different design from the TRS-80, built on a Motorola 6809 chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRS-80_Color_Computer",
+			"facts": {
+				"year": 1980,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TRS-80 Color Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tandy-1000",
+			"label": "Tandy 1000",
+			"wikidata": "Q2299497",
+			"aliases": [
+				"Radio Shack Tandy 1000",
+				"Tandy 1000 TX",
+				"Tandy 1000 EX"
+			],
+			"explain": {
+				"standard": "Tandy's cheaper answer to the IBM PCjr, an IBM-compatible sold through Radio Shack stores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tandy_1000",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tandy 1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trs-80-mc-10",
+			"label": "TRS-80 MC-10",
+			"wikidata": "Q168425",
+			"aliases": [
+				"MC-10",
+				"Tandy MC-10",
+				"Radio Shack MC-10"
+			],
+			"explain": {
+				"standard": "A cheap, little-known TRS-80 made to compete with the VIC-20 and ZX81"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRS-80_MC-10",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TRS-80 MC-10"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-pc",
+			"label": "IBM PC",
+			"wikidata": "Q202712",
+			"aliases": [
+				"IBM Personal Computer",
+				"IBM 5150",
+				"IBM PC 5150",
+				"IBM PC XT",
+				"IBM XT"
+			],
+			"explain": {
+				"standard": "The first model of the IBM PC line, whose design became the standard that later PC compatibles copied"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Personal_Computer",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM Personal Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-pcjr",
+			"label": "IBM PCjr",
+			"wikidata": "Q1155069",
+			"aliases": [
+				"PCjr",
+				"IBM PC Junior",
+				"IBM Junior"
+			],
+			"explain": {
+				"standard": "IBM's 1984 attempt at a home machine, bought mostly by businesses wanting a cheap IBM-compatible"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_PCjr",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM PCjr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "msx",
+			"label": "MSX",
+			"wikidata": "Q853547",
+			"aliases": [
+				"MSX2",
+				"MSX2+",
+				"MSX1"
+			],
+			"explain": {
+				"standard": "A standard from ASCII and Microsoft that many firms built machines to, most popular in Japan; what the name stands for is still debated"
+			},
+			"link": "https://en.wikipedia.org/wiki/MSX",
+			"facts": {
+				"year": 1983,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "MSX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sharp-x1",
+			"label": "Sharp X1",
+			"wikidata": "Q2710884",
+			"aliases": [
+				"X1 Turbo",
+				"Sharp X1 Turbo",
+				"Sharp CZ-800C",
+				"CZ-800C"
+			],
+			"explain": {
+				"standard": "Its screen could be overlaid on a TV picture, and it had no BASIC built in but loaded it from tape"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sharp_X1",
+			"facts": {
+				"year": 1982,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sharp X1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "x68000",
+			"label": "X68000",
+			"wikidata": "Q1758277",
+			"aliases": [
+				"Sharp X68000",
+				"X68k",
+				"Sharp X68k"
+			],
+			"explain": {
+				"standard": "Sold only in Japan from 1987, with graphics hardware like an arcade game's, so games were a major use"
+			},
+			"link": "https://en.wikipedia.org/wiki/X68000",
+			"facts": {
+				"year": 1987,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "X68000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sharp-mz",
+			"label": "Sharp MZ",
+			"wikidata": "Q1854071",
+			"aliases": [
+				"MZ-80K",
+				"Sharp MZ-80K",
+				"MZ-700",
+				"Sharp MZ-700",
+				"Sharp MZ-80",
+				"MZ-80"
+			],
+			"explain": {
+				"standard": "Shipped with no language or operating system built in, so outside firms wrote many of them for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sharp_MZ",
+			"facts": {
+				"year": 1978,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sharp MZ"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-8000",
+			"label": "PC-8000 series",
+			"wikidata": "Q3869483",
+			"aliases": [
+				"NEC PC-8000",
+				"PC-8001",
+				"NEC PC-8001",
+				"PC-8001A",
+				"NEC PC-8001A"
+			],
+			"explain": {
+				"standard": "The fully assembled PC-8001 of 1979 was a rarity when most computers came as kits to put together"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC-8000_series",
+			"facts": {
+				"year": 1979,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PC-8000 series"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-8800",
+			"label": "PC-8800 series",
+			"wikidata": "Q1338888",
+			"aliases": [
+				"PC-88",
+				"NEC PC-88",
+				"PC-8801",
+				"NEC PC-8801",
+				"PC-8800",
+				"NEC PC-8800"
+			],
+			"explain": {
+				"standard": "One of Japan's four major home computers of the 1980s, alongside the FM-7, X1 and MSX; many games were made for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC-8800_series",
+			"facts": {
+				"year": 1981,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PC-8800 series"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-6000",
+			"label": "PC-6000 series",
+			"wikidata": "Q2440971",
+			"aliases": [
+				"PC-6001",
+				"NEC PC-6001",
+				"PC-6000",
+				"NEC PC-6000",
+				"NEC TREK"
+			],
+			"explain": {
+				"standard": "A low-cost NEC line from 1981 with cartridge slots for games; sold in the US as the NEC TREK"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC-6000_series",
+			"facts": {
+				"year": 1981,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PC-6000 series"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-9800",
+			"label": "PC-9800 series",
+			"wikidata": "Q183505",
+			"aliases": [
+				"PC-98",
+				"NEC PC-98",
+				"PC-9801",
+				"NEC PC-9801",
+				"PC-9800",
+				"NEC PC-9800"
+			],
+			"explain": {
+				"standard": "NEC's 16-bit line that took over Japan, with over 18 million sold by 1999 and more than 60% of the market by 1991"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC-98",
+			"facts": {
+				"year": 1982,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PC-98"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fm-7",
+			"label": "FM-7",
+			"wikidata": "Q2379925",
+			"aliases": [
+				"Fujitsu FM-7",
+				"Fujitsu Micro 7",
+				"FM-8 Jr"
+			],
+			"explain": {
+				"standard": "A stripped-down FM-8 whose 6809 chip was also found in the Dragon and the TRS-80 Color Computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/FM-7",
+			"facts": {
+				"year": 1982,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "FM-7"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fm-towns",
+			"label": "FM Towns",
+			"wikidata": "Q531896",
+			"aliases": [
+				"Fujitsu FM Towns",
+				"FM Towns Marty"
+			],
+			"explain": {
+				"standard": "Fujitsu code-named its machines after Nobel Prize winners, and this one after Charles Townes"
+			},
+			"link": "https://en.wikipedia.org/wiki/FM_Towns",
+			"facts": {
+				"year": 1989,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "FM Towns"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sord-m5",
+			"label": "Sord M5",
+			"wikidata": "Q506908",
+			"aliases": [
+				"CGL M5",
+				"Sord M5 Creative Computer"
+			],
+			"explain": {
+				"standard": "Britain got it as the CGL M5; in Czechoslovakia it was one of the first computers the public could afford"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sord_M5",
+			"facts": {
+				"year": 1982,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sord M5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spectravideo-sv-318",
+			"label": "Spectravideo SV-318",
+			"wikidata": "Q2271641",
+			"aliases": [
+				"SV-318",
+				"SV-328",
+				"Spectravideo SV-328"
+			],
+			"explain": {
+				"standard": "Had a built-in joystick that doubled as a cursor pad, but its rubber-style keys were hard to type on"
+			},
+			"link": "https://en.wikipedia.org/wiki/SV-318",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SV-318"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tatung-einstein",
+			"label": "Tatung Einstein",
+			"wikidata": "Q1759524",
+			"aliases": [
+				"Einstein",
+				"Tatung Einstein TC-01",
+				"Einstein TC-01",
+				"Tatung Einstein 256"
+			],
+			"explain": {
+				"standard": "Designed in Bradford, England, by a Taiwanese firm; programmers liked it for developing software, but it sold poorly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tatung_Einstein",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Tatung Einstein"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mattel-aquarius",
+			"label": "Mattel Aquarius",
+			"wikidata": "Q968545",
+			"aliases": [
+				"Aquarius",
+				"Mattel Aquarius II"
+			],
+			"explain": {
+				"standard": "Made for the toy firm Mattel by Radofin; production stopped four months after its 1983 launch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mattel_Aquarius",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mattel Aquarius"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "philips-p2000",
+			"label": "Philips P2000",
+			"wikidata": "Q1569020",
+			"aliases": [
+				"P2000",
+				"P2000T",
+				"Philips P2000T",
+				"Philips P2000M"
+			],
+			"explain": {
+				"standard": "Used a teletext chip to draw its screen and a mini cassette for storage; popular in the Netherlands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Philips_P2000",
+			"facts": {
+				"year": 1980,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Philips P2000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "philips-vg5000",
+			"label": "Philips VG5000",
+			"wikidata": "Q3381050",
+			"aliases": [
+				"VG5000",
+				"Radiola VG5000"
+			],
+			"explain": {
+				"standard": "Aimed at schools, it was made in Le Mans and sold with Philips, Radiola and Schneider badges"
+			},
+			"link": "https://en.wikipedia.org/wiki/Philips_VG5000",
+			"facts": {
+				"year": 1984,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Philips VG5000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thomson-to7",
+			"label": "Thomson TO7",
+			"wikidata": "Q1887775",
+			"aliases": [
+				"TO7",
+				"Thomson 9000",
+				"Thomson TO7/70",
+				"TO7/70"
+			],
+			"explain": {
+				"standard": "Took input from a light pen and plugged into a TV by a SCART lead; about 40,000 were made by 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thomson_TO7",
+			"facts": {
+				"year": 1982,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Thomson TO7"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thomson-mo5",
+			"label": "Thomson MO5",
+			"wikidata": "Q2396081",
+			"aliases": [
+				"MO5",
+				"Thomson MO6"
+			],
+			"explain": {
+				"standard": "Used in French schools under a government plan called Computing for All"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thomson_MO5",
+			"facts": {
+				"year": 1984,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Thomson MO5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiki-100",
+			"label": "Tiki-100",
+			"wikidata": "Q1646275",
+			"aliases": [
+				"Kontiki-100",
+				"Tiki Data Tiki-100"
+			],
+			"explain": {
+				"standard": "Designed to bring order to Norwegian schools, which in 1982 were using 75 different models of computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tiki-100",
+			"facts": {
+				"year": 1984,
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Tiki-100"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "galaksija",
+			"label": "Galaksija",
+			"wikidata": "Q2508544",
+			"aliases": [
+				"Galaxy"
+			],
+			"explain": {
+				"standard": "Designed by Voja Antonić, it could be built from ordinary parts; a Yugoslav magazine published its plans in late 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/Galaksija_(computer)",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Galaksija (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "electronika-bk",
+			"label": "Electronika BK",
+			"wikidata": "Q978980",
+			"aliases": [
+				"BK-0010",
+				"BK-0011",
+				"Elektronika BK",
+				"Elektronika BK-0010",
+				"Electronika BK-0010"
+			],
+			"explain": {
+				"standard": "A Soviet home computer that cost about four times a month's average wage, yet became very popular"
+			},
+			"link": "https://en.wikipedia.org/wiki/Electronika_BK",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "Electronika BK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microbee",
+			"label": "MicroBee",
+			"wikidata": "Q724174",
+			"aliases": [
+				"Microbee 32"
+			],
+			"explain": {
+				"standard": "Designed in Australia; its screen could be set up to imitate those of other computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/MicroBee",
+			"facts": {
+				"year": 1982,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "MicroBee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "abc-80",
+			"label": "ABC 80",
+			"wikidata": "Q287115",
+			"aliases": [
+				"Luxor ABC 80"
+			],
+			"explain": {
+				"standard": "A Swedish computer from 1978 with an unusually quick BASIC, used in schools and offices across Scandinavia"
+			},
+			"link": "https://en.wikipedia.org/wiki/ABC_80",
+			"facts": {
+				"year": 1978,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "ABC 80"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exidy-sorcerer",
+			"label": "Exidy Sorcerer",
+			"wikidata": "Q2175706",
+			"aliases": [
+				"Sorcerer",
+				"Smart-ALEC"
+			],
+			"explain": {
+				"standard": "Made by an arcade-game firm that did not want venture capital, so it was sold through overseas distributors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Exidy_Sorcerer",
+			"facts": {
+				"year": 1978,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Exidy Sorcerer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sam-coupe",
+			"label": "SAM Coupé",
+			"wikidata": "Q1188778",
+			"aliases": [
+				"MGT SAM Coupe",
+				"SAM Coupe 256K"
+			],
+			"explain": {
+				"standard": "Designed as an upgrade from the ZX Spectrum, but its 8-bit design arrived as 16-bit machines were taking over"
+			},
+			"link": "https://en.wikipedia.org/wiki/SAM_Coupé",
+			"facts": {
+				"year": 1989,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "SAM Coupé"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vtech-laser-200",
+			"label": "VTech Laser 200",
+			"wikidata": "Q2553468",
+			"aliases": [
+				"Laser 200",
+				"VZ200",
+				"Dick Smith VZ200",
+				"Laser 210",
+				"VTech Laser 210",
+				"Salora Fellow",
+				"Texet TX8000"
+			],
+			"explain": {
+				"standard": "Sold under many names around the world, including Salora Fellow, Texet TX8000 and Dick Smith VZ 200"
+			},
+			"link": "https://en.wikipedia.org/wiki/VTech_Laser_200",
+			"facts": {
+				"year": 1983,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "VTech Laser 200"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colour-genie",
+			"label": "Colour Genie",
+			"wikidata": "Q1111889",
+			"aliases": [
+				"EACA Colour Genie",
+				"Color Genie",
+				"Colour Genie EG2000",
+				"EG2000",
+				"EACA EG2000"
+			],
+			"explain": {
+				"standard": "Built in Hong Kong by EACA, it could load programs written for the TRS-80 Model I"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colour_Genie",
+			"facts": {
+				"year": 1982,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Colour Genie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pmd-85",
+			"label": "PMD 85",
+			"wikidata": "Q1066773",
+			"aliases": [
+				"Tesla PMD 85"
+			],
+			"explain": {
+				"standard": "Made in Czechoslovakia partly because the country lacked the money to import Western computers; used in Slovak schools"
+			},
+			"link": "https://en.wikipedia.org/wiki/PMD_85",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "PMD 85"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pravetz-82",
+			"label": "Pravetz 82",
+			"wikidata": "Q12291176",
+			"aliases": [
+				"Pravetz",
+				"IMKO-2",
+				"Pravetz 8"
+			],
+			"explain": {
+				"standard": "Bulgaria's first serially made personal computer, built as a clone of the Apple II Plus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pravetz_82",
+			"facts": {
+				"year": 1983,
+				"country": "BG"
+			},
+			"lookup": {
+				"wiki": "Pravetz 82"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "honeywell-kitchen-computer",
+			"label": "Honeywell Kitchen Computer",
+			"wikidata": null,
+			"aliases": [
+				"Kitchen Computer",
+				"Honeywell H316 Kitchen Computer",
+				"Neiman Marcus Kitchen Computer"
+			],
+			"explain": {
+				"standard": "A 1969 Neiman Marcus gift idea at $10,000, advertised for storing recipes; the catalogue offered a two-week programming course with it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Honeywell_316#Kitchen_Computer",
+			"facts": {
+				"year": 1969,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sega-sc-3000",
+			"label": "Sega SC-3000",
+			"wikidata": "Q1322287",
+			"aliases": [
+				"SC-3000",
+				"SC-3000H"
+			],
+			"explain": {
+				"standard": "Developed before the SG-1000 console that grew out of it, a Sega computer with a typewriter keyboard, sold from 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/SG-1000#History",
+			"facts": {
+				"year": 1983,
+				"country": "JP"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"bally-astrocade"
+	]
+}

@@ -1,0 +1,28 @@
+{
+	"set": "top-supercomputers",
+	"date": "2026-12-19",
+	"checked": {
+		"cm-5": "315a338d3278",
+		"numerical-wind-tunnel": "0efb9276e19a",
+		"paragon-xp-s-140": "a02a970192b1",
+		"hitachi-sr2201": "549eecaab9d7",
+		"cp-pacs": "029eae01bd73",
+		"asci-red": "04b2eac87f4b",
+		"asci-white": "4a6607e93f6f",
+		"earth-simulator": "4dbdd15a5efc",
+		"blue-gene-l": "20ccbd00b656",
+		"jaguar-supercomputer": "fb5153cffc90",
+		"tianhe-1a": "28f7af30152d",
+		"k-computer": "19560aee9ccd",
+		"sequoia": "2c2fd3f8317e",
+		"titan": "60ced4f10347",
+		"tianhe-2": "cda194af264f",
+		"sunway-taihulight": "7b8db6fbfa73",
+		"summit": "2e2036ffa9c8",
+		"fugaku": "4eda54d3bf33",
+		"frontier": "9d755e902c3e",
+		"el-capitan": "9bff3d5eeb71",
+		"lineshine": "8d0117218ce6",
+		"roadrunner": "d50838b0612e"
+	}
+}

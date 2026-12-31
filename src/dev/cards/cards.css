@@ -1,0 +1,67 @@
+.cards-page {
+	box-sizing: border-box;
+	width: min(calc(var(--px) * 300), 100%);
+	margin: 0 auto;
+	padding: calc(var(--px) * 6);
+	color: var(--fg);
+}
+
+.cards-h1,
+.cards-h2,
+.cards-h3,
+.cards-h4 {
+	margin: 0;
+	font: inherit;
+}
+
+.cards-h1 {
+	color: var(--dim);
+	margin-bottom: calc(var(--px) * 6);
+}
+
+.cards-h2 {
+	margin: calc(var(--px) * 6) 0;
+	color: var(--accent);
+}
+
+.cards-h3 {
+	color: var(--level-7);
+	margin-bottom: calc(var(--px) * 2);
+	overflow-wrap: anywhere;
+}
+
+.cards-h4 {
+	color: var(--dim);
+}
+
+.cards-round .px-panel {
+	margin-bottom: calc(var(--px) * 6);
+}
+
+.cards-line {
+	margin: 0 0 calc(var(--px) * 2);
+	overflow-wrap: anywhere;
+}
+
+.cards-block {
+	margin: calc(var(--px) * 4) 0;
+}
+
+.cards-list {
+	margin: 0;
+	padding-left: calc(var(--px) * 12);
+	overflow-wrap: anywhere;
+}
+
+.cards-list:is(ol) {
+	padding-left: calc(var(--px) * 33);
+}
+
+.cards-problems {
+	margin-top: calc(var(--px) * 4);
+	color: var(--a2);
+}
+
+.cards-more {
+	margin-top: calc(var(--px) * 4);
+}

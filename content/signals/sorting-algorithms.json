@@ -1,0 +1,315 @@
+{
+	"set": "sorting-algorithms",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-18",
+	"entities": {
+		"bubble-sort": {
+			"langs": 51,
+			"views": 120312,
+			"so": 1851
+		},
+		"insertion-sort": {
+			"langs": 41,
+			"views": 101628,
+			"so": 1076
+		},
+		"selection-sort": {
+			"langs": 43,
+			"views": 42330,
+			"so": 621
+		},
+		"merge-sort": {
+			"langs": 49,
+			"views": 137910,
+			"so": 2784
+		},
+		"quicksort": {
+			"langs": 50,
+			"views": 189480,
+			"so": 3249
+		},
+		"heapsort": {
+			"langs": 38,
+			"views": 65010,
+			"so": 545
+		},
+		"shellsort": {
+			"langs": 32,
+			"views": 29220,
+			"so": 115
+		},
+		"counting-sort": {
+			"langs": 25,
+			"views": 28182,
+			"so": 135
+		},
+		"radix-sort": {
+			"langs": 28,
+			"views": 77922,
+			"so": 345
+		},
+		"bucket-sort": {
+			"langs": 22,
+			"views": 30354,
+			"so": 104
+		},
+		"timsort": {
+			"langs": 13,
+			"views": 70308,
+			"so": 87
+		},
+		"introsort": {
+			"langs": 14,
+			"views": 23190,
+			"so": 13
+		},
+		"comb-sort": {
+			"langs": 22,
+			"views": 9174,
+			"so": null
+		},
+		"cocktail-shaker-sort": {
+			"langs": 24,
+			"views": 12834,
+			"so": null
+		},
+		"gnome-sort": {
+			"langs": 18,
+			"views": 15318,
+			"so": null
+		},
+		"odd-even-sort": {
+			"langs": 16,
+			"views": 7182,
+			"so": null
+		},
+		"cycle-sort": {
+			"langs": 6,
+			"views": 8634,
+			"so": 11
+		},
+		"smoothsort": {
+			"langs": 10,
+			"views": 7422,
+			"so": 3
+		},
+		"patience-sorting": {
+			"langs": 9,
+			"views": 8322,
+			"so": null
+		},
+		"library-sort": {
+			"langs": 10,
+			"views": 3492,
+			"so": null
+		},
+		"tree-sort": {
+			"langs": 9,
+			"views": 6882,
+			"so": null
+		},
+		"bogosort": {
+			"langs": 30,
+			"views": 74172,
+			"so": null
+		},
+		"sleep-sort": {
+			"langs": 3,
+			"views": null,
+			"so": null
+		},
+		"stooge-sort": {
+			"langs": 14,
+			"views": 11814,
+			"so": null
+		},
+		"slowsort": {
+			"langs": 6,
+			"views": 12354,
+			"so": null
+		},
+		"bead-sort": {
+			"langs": 9,
+			"views": 5844,
+			"so": null
+		},
+		"pancake-sorting": {
+			"langs": 15,
+			"views": 22710,
+			"so": null
+		},
+		"pigeonhole-sort": {
+			"langs": 13,
+			"views": 6426,
+			"so": null
+		},
+		"strand-sort": {
+			"langs": 8,
+			"views": 1536,
+			"so": null
+		},
+		"spaghetti-sort": {
+			"langs": 7,
+			"views": 4986,
+			"so": null
+		},
+		"bitonic-sort": {
+			"langs": 10,
+			"views": 24768,
+			"so": null
+		},
+		"batcher-odd-even-mergesort": {
+			"langs": 5,
+			"views": 6510,
+			"so": null
+		},
+		"flashsort": {
+			"langs": 4,
+			"views": 2874,
+			"so": null
+		},
+		"american-flag-sort": {
+			"langs": 3,
+			"views": 4458,
+			"so": null
+		},
+		"burstsort": {
+			"langs": 5,
+			"views": 1866,
+			"so": null
+		},
+		"spreadsort": {
+			"langs": 3,
+			"views": 1284,
+			"so": null
+		},
+		"proxmap-sort": {
+			"langs": 3,
+			"views": 1206,
+			"so": null
+		},
+		"samplesort": {
+			"langs": 3,
+			"views": 4236,
+			"so": null
+		},
+		"tournament-sort": {
+			"langs": 4,
+			"views": 4524,
+			"so": null
+		},
+		"cubesort": {
+			"langs": 2,
+			"views": 2574,
+			"so": null
+		},
+		"block-sort": {
+			"langs": 2,
+			"views": 15648,
+			"so": null
+		},
+		"merge-insertion-sort": {
+			"langs": 4,
+			"views": 14202,
+			"so": null
+		},
+		"polyphase-merge-sort": {
+			"langs": 4,
+			"views": 1488,
+			"so": null
+		},
+		"cascade-merge-sort": {
+			"langs": 4,
+			"views": 564,
+			"so": null
+		},
+		"oscillating-merge-sort": {
+			"langs": 3,
+			"views": 432,
+			"so": null
+		},
+		"powersort": {
+			"langs": 1,
+			"views": 26310,
+			"so": null
+		},
+		"stalin-sort": {
+			"langs": 0,
+			"views": null,
+			"so": null
+		},
+		"interpolation-sort": {
+			"langs": 2,
+			"views": 960,
+			"so": null
+		},
+		"splaysort": {
+			"langs": 2,
+			"views": 948,
+			"so": null
+		},
+		"multi-key-quicksort": {
+			"langs": 2,
+			"views": 870,
+			"so": null
+		},
+		"funnelsort": {
+			"langs": 1,
+			"views": 1212,
+			"so": null
+		},
+		"cache-oblivious-distribution-sort": {
+			"langs": 1,
+			"views": 612,
+			"so": null
+		},
+		"kirkpatrick-reisch-sort": {
+			"langs": 1,
+			"views": 984,
+			"so": null
+		},
+		"proportion-extend-sort": {
+			"langs": 1,
+			"views": 768,
+			"so": null
+		},
+		"dual-pivot-quicksort": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"pdqsort": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bozosort": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bogobogosort": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"adaptive-heap-sort": {
+			"langs": 4,
+			"views": 594,
+			"so": null
+		},
+		"natural-merge-sort": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bottom-up-heapsort": {
+			"langs": null,
+			"views": null,
+			"so": null
+		}
+	}
+}

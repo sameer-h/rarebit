@@ -1,0 +1,1430 @@
+{
+	"prompt": "h-complexity-class",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "np-class",
+			"signals": {
+				"panel": 1,
+				"views": 0.977011,
+				"langs": 0.994253,
+				"so": 0.5,
+				"crowd": 1
+			},
+			"composite": 0.930062,
+			"rank": 0,
+			"share": 0.210553,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "np-complete",
+			"signals": {
+				"panel": 0.977011,
+				"views": 0.988506,
+				"langs": 0.994253,
+				"so": 0.5,
+				"crowd": 0.977011
+			},
+			"composite": 0.92122,
+			"rank": 1,
+			"share": 0.114063,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "p",
+			"signals": {
+				"panel": 0.988506,
+				"views": 0.954023,
+				"langs": 0.977011,
+				"so": 0.5,
+				"crowd": 0.988506
+			},
+			"composite": 0.918413,
+			"rank": 2,
+			"share": 0.076171,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "np-hard",
+			"signals": {
+				"panel": 0.965517,
+				"views": 1,
+				"langs": 0.965517,
+				"so": 0.5,
+				"crowd": 0.942529
+			},
+			"composite": 0.912268,
+			"rank": 3,
+			"share": 0.05634,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "pspace",
+			"signals": {
+				"panel": 0.954023,
+				"views": 0.965517,
+				"langs": 0.954023,
+				"so": 0.5,
+				"crowd": 0.965517
+			},
+			"composite": 0.899138,
+			"rank": 4,
+			"share": 0.044283,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "exptime",
+			"signals": {
+				"panel": 0.936782,
+				"views": 0.896552,
+				"langs": 0.908046,
+				"so": 0.5,
+				"crowd": 0.954023
+			},
+			"composite": 0.878824,
+			"rank": 5,
+			"share": 0.036239,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bpp",
+			"signals": {
+				"panel": 0.936782,
+				"views": 0.91954,
+				"langs": 0.908046,
+				"so": 0.5,
+				"crowd": 0.925287
+			},
+			"composite": 0.870866,
+			"rank": 6,
+			"share": 0.030521,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "co-np",
+			"signals": {
+				"panel": 0.908046,
+				"views": 0.908046,
+				"langs": 0.931034,
+				"so": 0.5,
+				"crowd": 0.925287
+			},
+			"composite": 0.865893,
+			"rank": 7,
+			"share": 0.026264,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bqp",
+			"signals": {
+				"panel": 0.91954,
+				"views": 0.942529,
+				"langs": 0.821839,
+				"so": 0.5,
+				"crowd": 0.902299
+			},
+			"composite": 0.85588,
+			"rank": 8,
+			"share": 0.022983,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nl",
+			"signals": {
+				"panel": 0.885057,
+				"views": 0.850575,
+				"langs": 0.942529,
+				"so": 0.5,
+				"crowd": 0.885057
+			},
+			"composite": 0.855416,
+			"rank": 9,
+			"share": 0.020382,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "l",
+			"signals": {
+				"panel": 0.896552,
+				"views": 0.83908,
+				"langs": 0.908046,
+				"so": 0.5,
+				"crowd": 0.902299
+			},
+			"composite": 0.844452,
+			"rank": 10,
+			"share": 0.018274,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ph",
+			"signals": {
+				"panel": 0.873563,
+				"views": 0.873563,
+				"langs": 0.87931,
+				"so": 0.5,
+				"crowd": 0.862069
+			},
+			"composite": 0.823917,
+			"rank": 11,
+			"share": 0.016534,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nc",
+			"signals": {
+				"panel": 0.816092,
+				"views": 0.862069,
+				"langs": 0.862069,
+				"so": 0.5,
+				"crowd": 0.862069
+			},
+			"composite": 0.804664,
+			"rank": 12,
+			"share": 0.015075,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sharp-p",
+			"signals": {
+				"panel": 0.850575,
+				"views": 0.804598,
+				"langs": 0.821839,
+				"so": 0.5,
+				"crowd": 0.862069
+			},
+			"composite": 0.801105,
+			"rank": 13,
+			"share": 0.013837,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rp",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.747126,
+				"langs": 0.87931,
+				"so": 0.5,
+				"crowd": 0.821839
+			},
+			"composite": 0.786627,
+			"rank": 14,
+			"share": 0.012772,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "zpp",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.678161,
+				"langs": 0.821839,
+				"so": 0.5,
+				"crowd": 0.770115
+			},
+			"composite": 0.747723,
+			"rank": 15,
+			"share": 0.011849,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "re",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.689655,
+				"langs": 0.724138,
+				"so": 0.5,
+				"crowd": 0.718391
+			},
+			"composite": 0.74359,
+			"rank": 16,
+			"share": 0.011041,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "expspace",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.701149,
+				"langs": 0.781609,
+				"so": 0.5,
+				"crowd": 0.821839
+			},
+			"composite": 0.73519,
+			"rank": 17,
+			"share": 0.010329,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "pp",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.931034,
+				"langs": 0.821839,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.732206,
+			"rank": 18,
+			"share": 0.009697,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "nexptime",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.609195,
+				"langs": 0.758621,
+				"so": 0.5,
+				"crowd": 0.770115
+			},
+			"composite": 0.718126,
+			"rank": 19,
+			"share": 0.009132,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ac0",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.632184,
+				"langs": 0.683908,
+				"so": 0.5,
+				"crowd": 0.770115
+			},
+			"composite": 0.709925,
+			"rank": 20,
+			"share": 0.008625,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pspace-complete",
+			"signals": {
+				"panel": 0.862069,
+				"views": 0.885057,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.70294,
+			"rank": 21,
+			"share": 0.008167,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "ip",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.655172,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.770115
+			},
+			"composite": 0.689346,
+			"rank": 22,
+			"share": 0.007752,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "r",
+			"signals": {
+				"panel": 0.597701,
+				"views": 0.436782,
+				"langs": 0.683908,
+				"so": 0.5,
+				"crowd": 0.821839
+			},
+			"composite": 0.686605,
+			"rank": 23,
+			"share": 0.007373,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "p-poly",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.712644,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.770115
+			},
+			"composite": 0.676658,
+			"rank": 24,
+			"share": 0.007028,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ptas",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.770115,
+				"langs": 0.821839,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.66912,
+			"rank": 25,
+			"share": 0.006711,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "qma",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.827586,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.645314,
+			"rank": 26,
+			"share": 0.006419,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "co-np-complete",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.735632,
+				"langs": 0.758621,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.638859,
+			"rank": 27,
+			"share": 0.00615,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "p-complete",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.758621,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.638108,
+			"rank": 28,
+			"share": 0.0059,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "np-intermediate",
+			"signals": {
+				"panel": 0.764368,
+				"views": 0.781609,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.634306,
+			"rank": 29,
+			"share": 0.005669,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "apx",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.793103,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.632184,
+			"rank": 30,
+			"share": 0.005454,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "dtime",
+			"signals": {
+				"panel": 0.534483,
+				"views": 0.574713,
+				"langs": 0.821839,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.627343,
+			"rank": 31,
+			"share": 0.005253,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sharp-p-complete",
+			"signals": {
+				"panel": 0.597701,
+				"views": 0.816092,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.626857,
+			"rank": 32,
+			"share": 0.005065,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "am",
+			"signals": {
+				"panel": 0.465517,
+				"views": 0.724138,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.718391
+			},
+			"composite": 0.616446,
+			"rank": 33,
+			"share": 0.00489,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tc0",
+			"signals": {
+				"panel": 0.597701,
+				"views": 0.643678,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.718391
+			},
+			"composite": 0.613793,
+			"rank": 34,
+			"share": 0.004725,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ntime",
+			"signals": {
+				"panel": 0.534483,
+				"views": 0.471264,
+				"langs": 0.758621,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.591512,
+			"rank": 35,
+			"share": 0.00457,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pcp",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.666667,
+				"langs": 0.649425,
+				"so": 0.5,
+				"crowd": 0.718391
+			},
+			"composite": 0.591048,
+			"rank": 36,
+			"share": 0.004424,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dspace",
+			"signals": {
+				"panel": 0.534483,
+				"views": 0.494253,
+				"langs": 0.724138,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.578382,
+			"rank": 37,
+			"share": 0.004287,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "fp",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.54023,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.575553,
+			"rank": 38,
+			"share": 0.004157,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nspace",
+			"signals": {
+				"panel": 0.534483,
+				"views": 0.390805,
+				"langs": 0.724138,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.570027,
+			"rank": 39,
+			"share": 0.004034,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "2-exptime",
+			"signals": {
+				"panel": 0.672414,
+				"views": 0.528736,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.563793,
+			"rank": 40,
+			"share": 0.003918,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fpt",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.068966,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.549558,
+			"rank": 41,
+			"share": 0.003807,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "e",
+			"signals": {
+				"panel": 0.534483,
+				"views": 0.310345,
+				"langs": 0.683908,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.546043,
+			"rank": 42,
+			"share": 0.003702,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "up",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.402299,
+				"langs": 0.683908,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.523143,
+			"rank": 43,
+			"share": 0.003603,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ppad",
+			"signals": {
+				"panel": 0.597701,
+				"views": 0.62069,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.522281,
+			"rank": 44,
+			"share": 0.003508,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ac",
+			"signals": {
+				"panel": 0.465517,
+				"views": 0.45977,
+				"langs": 0.597701,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.507648,
+			"rank": 45,
+			"share": 0.003418,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nl-complete",
+			"signals": {
+				"panel": 0.597701,
+				"views": 0.448276,
+				"langs": 0.293103,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.490628,
+			"rank": 46,
+			"share": 0.003331,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "p-np-oracle",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.028736,
+				"langs": 0.028736,
+				"so": 0.5,
+				"crowd": 0.821839
+			},
+			"composite": 0.486384,
+			"rank": 47,
+			"share": 0.003249,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sl",
+			"signals": {
+				"panel": 0.465517,
+				"views": 0.517241,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.477321,
+			"rank": 48,
+			"share": 0.003171,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tfnp",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.563218,
+				"langs": 0.448276,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.468214,
+			"rank": 49,
+			"share": 0.003095,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rl",
+			"signals": {
+				"panel": 0.465517,
+				"views": 0.350575,
+				"langs": 0.448276,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.449403,
+			"rank": 50,
+			"share": 0.003023,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fnp",
+			"signals": {
+				"panel": 0.465517,
+				"views": 0.505747,
+				"langs": 0.293103,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.442772,
+			"rank": 51,
+			"share": 0.002954,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sc",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.264368,
+				"langs": 0.517241,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.439567,
+			"rank": 52,
+			"share": 0.002888,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pr",
+			"signals": {
+				"panel": 0.022989,
+				"views": 0.367816,
+				"langs": 0.649425,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.439302,
+			"rank": 53,
+			"share": 0.002825,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "acc0",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.413793,
+				"langs": 0.448276,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.437179,
+			"rank": 54,
+			"share": 0.002764,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "elementary",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.551724,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.43057,
+			"rank": 55,
+			"share": 0.002705,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tc",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.425287,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.42805,
+			"rank": 56,
+			"share": 0.002649,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "parity-p",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.586207,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.424204,
+			"rank": 57,
+			"share": 0.002595,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "pls",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.597701,
+				"langs": 0.293103,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.42363,
+			"rank": 58,
+			"share": 0.002542,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "np-easy",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.298851,
+				"langs": 0.448276,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.4084,
+			"rank": 59,
+			"share": 0.002492,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "postbqp",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.482759,
+				"langs": 0.293103,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.402365,
+			"rank": 60,
+			"share": 0.002444,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "qip",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.333333,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.397414,
+			"rank": 61,
+			"share": 0.002397,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "np-equivalent",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.252874,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.394629,
+			"rank": 62,
+			"share": 0.002351,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "co-rp",
+			"signals": {
+				"panel": 0.534483,
+				"views": 0.028736,
+				"langs": 0.028736,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.390274,
+			"rank": 63,
+			"share": 0.002308,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "ne",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.16092,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.387202,
+			"rank": 64,
+			"share": 0.002266,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "l-poly",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.109195,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.37931,
+			"rank": 65,
+			"share": 0.002225,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "polyl",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.195402,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.372657,
+			"rank": 66,
+			"share": 0.002185,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pl",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.229885,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.369562,
+			"rank": 67,
+			"share": 0.002147,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ppa",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.275862,
+				"langs": 0.293103,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.368324,
+			"rank": 68,
+			"share": 0.00211,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ma",
+			"signals": {
+				"panel": 0.465517,
+				"views": 0.028736,
+				"langs": 0.028736,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.366932,
+			"rank": 69,
+			"share": 0.002074,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bpl",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.241379,
+				"langs": 0.293103,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.365539,
+			"rank": 70,
+			"share": 0.002039,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gi",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.091954,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.364766,
+			"rank": 71,
+			"share": 0.002006,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "xp",
+			"signals": {
+				"panel": 0.373563,
+				"views": 0.08046,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.363837,
+			"rank": 72,
+			"share": 0.001973,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "nonelementary",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.350575,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.361981,
+			"rank": 73,
+			"share": 0.001941,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cc",
+			"signals": {
+				"panel": 0.08046,
+				"views": 0.287356,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.361671,
+			"rank": 74,
+			"share": 0.00191,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "logcfl",
+			"signals": {
+				"panel": 0.08046,
+				"views": 0.149425,
+				"langs": 0.448276,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.360588,
+			"rank": 75,
+			"share": 0.001881,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ppp",
+			"signals": {
+				"panel": 0.12069,
+				"views": 0.37931,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.35347,
+			"rank": 76,
+			"share": 0.001851,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "np-poly",
+			"signals": {
+				"panel": 0.270115,
+				"views": 0.183908,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.352697,
+			"rank": 77,
+			"share": 0.001823,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "espace",
+			"signals": {
+				"panel": 0.08046,
+				"views": 0.137931,
+				"langs": 0.373563,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.349602,
+			"rank": 78,
+			"share": 0.001796,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "s2p",
+			"signals": {
+				"panel": 0.12069,
+				"views": 0.321839,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.348828,
+			"rank": 79,
+			"share": 0.001769,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lh",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.109195,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.342485,
+			"rank": 80,
+			"share": 0.001743,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fl",
+			"signals": {
+				"panel": 0.178161,
+				"views": 0.126437,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.330725,
+			"rank": 81,
+			"share": 0.001718,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "awpp",
+			"signals": {
+				"panel": 0.08046,
+				"views": 0.172414,
+				"langs": 0.201149,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.329178,
+			"rank": 82,
+			"share": 0.001693,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dlin",
+			"signals": {
+				"panel": 0.022989,
+				"views": 0.218391,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.308908,
+			"rank": 83,
+			"share": 0.001669,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nlin",
+			"signals": {
+				"panel": 0.022989,
+				"views": 0.206897,
+				"langs": 0.103448,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.30798,
+			"rank": 84,
+			"share": 0.001646,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gapl",
+			"signals": {
+				"panel": 0.08046,
+				"views": 0.028736,
+				"langs": 0.028736,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.294363,
+			"rank": 85,
+			"share": 0.001623,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "nespace",
+			"signals": {
+				"panel": 0.022989,
+				"views": 0.028736,
+				"langs": 0.028736,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.283532,
+			"rank": 86,
+			"share": 0.001601,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "zpl",
+			"signals": {
+				"panel": 0.022989,
+				"views": 0.028736,
+				"langs": 0.028736,
+				"so": 0.5,
+				"crowd": 0.344828
+			},
+			"composite": 0.283532,
+			"rank": 87,
+			"share": 0.001579,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

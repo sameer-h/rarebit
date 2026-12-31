@@ -1,0 +1,180 @@
+{
+	"id": "s-email-service",
+	"round": "standard",
+	"track": "web",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name an email service or email program",
+	"scope": "A webmail or mail provider, or a program for reading and sending email, past or present, in any country, which its own English Wikipedia article calls an email service, a webmail service or an email client, or which Wikipedia's comparisons of webmail providers or of email clients name; not mail servers, mailing-list tools, bulk-mailing services, chat apps, or browsers and office suites that only include a mail feature.",
+	"set": "email-services",
+	"only": null,
+	"help": "A mail service or a program for reading mail, old or new. Chat does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"squirrelmail",
+		"foxmail",
+		"netscape-mail"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"email",
+		"e-mail",
+		"mail",
+		"web",
+		"webmail",
+		"client",
+		"program",
+		"app",
+		"service",
+		"software",
+		"com"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "browsers",
+			"forms": [
+				"chrome",
+				"google chrome",
+				"firefox",
+				"safari",
+				"microsoft edge",
+				"internet explorer",
+				"brave"
+			],
+			"reason": "A web browser opens websites, including webmail pages, but it is not itself an email service or an email program",
+			"duringPlay": true
+		},
+		{
+			"id": "bulk-mail",
+			"forms": [
+				"mailchimp",
+				"sendgrid",
+				"constant contact",
+				"mailgun",
+				"sendinblue",
+				"klaviyo",
+				"campaign monitor"
+			],
+			"reason": "Sends bulk email to subscriber lists for businesses; it is not a place where you read your own mail",
+			"duringPlay": true
+		},
+		{
+			"id": "mail-servers",
+			"forms": [
+				"exchange server",
+				"microsoft exchange server",
+				"exchange online",
+				"sendmail",
+				"postfix",
+				"exim",
+				"dovecot",
+				"qmail"
+			],
+			"reason": "Runs on a server to carry or store email for others; people read their mail through a service or program instead",
+			"duringPlay": true
+		},
+		{
+			"id": "chat-apps",
+			"forms": [
+				"whatsapp",
+				"telegram",
+				"slack",
+				"discord",
+				"facebook messenger",
+				"signal",
+				"microsoft teams",
+				"skype",
+				"messenger",
+				"wechat"
+			],
+			"reason": "A chat or messaging service that sends short messages between people; it is not an email service or program",
+			"duringPlay": true
+		},
+		{
+			"id": "office-suites",
+			"forms": [
+				"microsoft 365",
+				"office 365",
+				"g suite",
+				"google workspace",
+				"google drive",
+				"google docs",
+				"google calendar",
+				"microsoft office"
+			],
+			"reason": "A bundle of office tools that includes email among much else, or one of its other parts; not an email service on its own",
+			"duringPlay": true
+		},
+		{
+			"id": "protocols",
+			"forms": [
+				"imap",
+				"pop3",
+				"pop",
+				"smtp",
+				"mime",
+				"mapi"
+			],
+			"reason": "A technical standard for sending, fetching or formatting email; it is not itself a service or a program",
+			"duringPlay": true
+		},
+		{
+			"id": "mailing-lists",
+			"forms": [
+				"listserv",
+				"mailman",
+				"google groups",
+				"yahoo groups",
+				"majordomo"
+			],
+			"reason": "Sends one message to many subscribers or runs a discussion group; it is not a place to read your own mail",
+			"duringPlay": true
+		},
+		{
+			"id": "other-proton",
+			"forms": [
+				"proton drive",
+				"proton vpn",
+				"proton calendar"
+			],
+			"reason": "Another product from a company that also runs an email service; it stores files, a calendar or a private connection, not mail",
+			"duringPlay": true
+		},
+		{
+			"id": "addresses",
+			"forms": [
+				"email",
+				"e-mail",
+				"email address",
+				"spam",
+				"attachment"
+			],
+			"reason": "The thing that email is made of, not a particular service or program; type the name of one",
+			"duringPlay": true
+		}
+	],
+	"flags": [],
+	"shown": {
+		"pine-email-client": {
+			"line": "A text-mode mail program from the University of Washington, begun in 1989, whose trademarked name led others to fork it under new names"
+		},
+		"rediff": {
+			"label": "Rediffmail",
+			"line": "The email side of Rediff.com, an Indian news and shopping site founded in 1996"
+		},
+		"bat": {
+			"label": "The Bat!",
+			"line": "A Windows mail program sold as shareware by Ritlabs of Moldova, with a portable version that runs without installing"
+		}
+	}
+}

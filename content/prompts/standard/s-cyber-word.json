@@ -1,0 +1,219 @@
+{
+	"id": "s-cyber-word",
+	"round": "standard",
+	"track": "words",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a word that starts with cyber",
+	"scope": "One word that starts with cyber and is the title of an English Wikipedia article, or a name that the opening of an article gives for its subject; products, companies and games are decided the same way. Names of two or more words and the bare prefix do not count.",
+	"set": "cyber-words",
+	"only": null,
+	"help": "One whole word that begins with cyber. The bare prefix does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"cyberfeminism",
+		"cyberpsychology",
+		"cyberlocker"
+	],
+	"picks": [
+		"cybercafe"
+	],
+	"overrides": [],
+	"panelOnly": [
+		{
+			"id": "cybersecurity",
+			"reason": "Its article is titled Computer security: the page counts measure that field, not the word cybersecurity"
+		},
+		{
+			"id": "cybercafe",
+			"reason": "Its article is titled Internet café: the page counts measure that kind of shop, not the word cybercafe"
+		},
+		{
+			"id": "cyberlocker",
+			"reason": "Its article is titled File-hosting service: the page counts measure that kind of service, not the word cyberlocker"
+		},
+		{
+			"id": "cyberlaw",
+			"reason": "Its article is titled Information technology law: the page counts measure that area of law, not the word cyberlaw"
+		},
+		{
+			"id": "cyberlibertarianism",
+			"reason": "Its article is titled Technolibertarianism: the page counts measure that outlook, not the word cyberlibertarianism"
+		}
+	],
+	"affixes": [
+		"word",
+		"term",
+		"name"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"shown": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "bare-prefix",
+			"forms": [
+				"cyber",
+				"cyber-",
+				"cyber word"
+			],
+			"reason": "Only the opening letters that every answer shares; the answer wanted is a whole word that starts with them",
+			"duringPlay": true
+		},
+		{
+			"id": "two-word-names",
+			"forms": [
+				"cyber monday",
+				"cyber sunday",
+				"cyberpunk 2077",
+				"cyber espionage",
+				"cyber partisans",
+				"cyber physical system",
+				"cyber-physical system",
+				"cyber force",
+				"cyber command",
+				"cyber resilience act",
+				"cyber threat",
+				"cyber hygiene",
+				"cyber sickness",
+				"cyber insurance",
+				"cyber moday",
+				"cyber safety",
+				"cyber defense",
+				"cyber defence",
+				"cyber forensics",
+				"cyber range",
+				"cyber fraud",
+				"cyber scam",
+				"cyber hacking",
+				"cyber virus",
+				"cyber spy",
+				"cyber intelligence",
+				"cyber army",
+				"cyber police",
+				"cyber city",
+				"cyber school",
+				"cyber world",
+				"cyber web",
+				"cyber sale",
+				"cyber friday",
+				"cyber tuesday",
+				"cyber girl",
+				"cyber boy",
+				"cyber woman",
+				"cyber bird",
+				"cyber brain",
+				"cyber heart",
+				"cyber body",
+				"cyber soul",
+				"cyber love",
+				"cyber dating",
+				"cyber friend",
+				"cyber gaming",
+				"cyber esports",
+				"cyber cup",
+				"cyber league",
+				"cyber ninja",
+				"cyber samurai",
+				"cyber robot",
+				"cyber android",
+				"cyber armor",
+				"cyber sword",
+				"cyber music",
+				"cyber film",
+				"cyber movie",
+				"cyber book",
+				"cyber novel",
+				"cyber song",
+				"cyber money",
+				"cyber crypto",
+				"cyber bitcoin",
+				"cyber trade",
+				"cyber market",
+				"cyber store",
+				"cyber learn",
+				"cyber teach",
+				"cyber study",
+				"cyber exam",
+				"cyber puzzle",
+				"cyber lock",
+				"cyber key",
+				"cyber cloud",
+				"cyber server",
+				"cyber chip",
+				"cyber wifi",
+				"cyber phone",
+				"cyber app",
+				"cyber ai",
+				"cyber blog",
+				"cyber vlog",
+				"cyber monday deals"
+			],
+			"reason": "A name of two or more words, or a word with a number after it; this game wants one word that starts with cyber",
+			"duringPlay": true
+		},
+		{
+			"id": "cyborg",
+			"forms": [
+				"cyborg",
+				"cyborgs",
+				"cybot"
+			],
+			"reason": "A word that starts with cyb but not with cyber",
+			"duringPlay": true
+		},
+		{
+			"id": "no-article",
+			"forms": [
+				"cyberghost",
+				"cyberoam",
+				"cyberpatrol",
+				"cybersitter",
+				"cyberdemon",
+				"cybertron"
+			],
+			"reason": "A real name, but the encyclopedia this game checks its answers against has no article of its own on it",
+			"duringPlay": true
+		},
+		{
+			"id": "same-world",
+			"forms": [
+				"internet",
+				"online",
+				"hacker",
+				"hacking",
+				"metaverse",
+				"virtual reality",
+				"firewall",
+				"cryptography",
+				"blockchain",
+				"artificial intelligence"
+			],
+			"reason": "A word from the same world of computers and networks, but it does not start with cyber",
+			"duringPlay": true
+		},
+		{
+			"id": "other-prefix",
+			"forms": [
+				"techno",
+				"e-commerce",
+				"ecommerce",
+				"digital",
+				"nano",
+				"robo",
+				"cypher",
+				"cypherpunk"
+			],
+			"reason": "A word that is made with a different opening or only sounds like it; this game wants a word that starts with cyber",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

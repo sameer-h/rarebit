@@ -1,0 +1,776 @@
+{
+	"id": "h-early-computer",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a computer built before 1960",
+	"scope": "A named machine that its article calls a computer, of any kind, and that was completed, first run, announced or introduced in 1959 or earlier; calculators and devices its article does not call computers, hand calculators, cipher machines, designs never built, people, makers and kinds of machine in general are not answers.",
+	"set": "early-computers",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"computer",
+		"machine",
+		"calculator",
+		"mainframe"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [
+		"harvard mark v",
+		"harvard mark 5",
+		"edsac 3",
+		"edsac iii",
+		"univac 1004",
+		"model i",
+		"model ii",
+		"model iii",
+		"model iv",
+		"model vi",
+		"bell model ii",
+		"bell model iii",
+		"bell model iv",
+		"bell model vi"
+	],
+	"invalid": [
+		{
+			"id": "analytical-engine",
+			"forms": [
+				"analytical engine",
+				"babbage analytical engine",
+				"babbages analytical engine",
+				"charles babbage analytical engine"
+			],
+			"reason": "Babbage's 1837 design for a general-purpose mechanical computer was never completed, so no working machine of it existed in his day",
+			"duringPlay": true
+		},
+		{
+			"id": "difference-engine",
+			"forms": [
+				"difference engine",
+				"babbage difference engine",
+				"babbages difference engine",
+				"difference engine no 1",
+				"difference engine no 2",
+				"difference engine 2",
+				"difference engine number 2",
+				"babbage engine",
+				"babbages engine"
+			],
+			"reason": "Its article calls it a calculator that tabulates polynomials; Babbage never finished his, and No. 2 was first built in 1991",
+			"duringPlay": true
+		},
+		{
+			"id": "scheutz-engine",
+			"forms": [
+				"scheutz",
+				"scheutz difference engine",
+				"scheutzs difference engine",
+				"scheutz engine",
+				"scheutzian calculation engine",
+				"scheutz calculating engine",
+				"swedish difference engine"
+			],
+			"reason": "A printing difference engine that Sweden's Scheutz and his son finished in 1853; it tabulated polynomials as a calculator",
+			"duringPlay": true
+		},
+		{
+			"id": "pascaline",
+			"forms": [
+				"pascaline",
+				"pascals calculator",
+				"pascal's calculator",
+				"blaise pascal calculator"
+			],
+			"reason": "A gear-and-dial calculator Pascal invented in 1642; it added and subtracted one entry at a time with a stylus and ran no program",
+			"duringPlay": true
+		},
+		{
+			"id": "arithmometer",
+			"forms": [
+				"arithmometer",
+				"thomas arithmometer",
+				"thomas de colmar arithmometer"
+			],
+			"reason": "A hand-cranked desk calculator that went into production in 1851 and did one sum at a time under the operator",
+			"duringPlay": true
+		},
+		{
+			"id": "curta",
+			"forms": [
+				"curta",
+				"curta calculator"
+			],
+			"reason": "A hand-held mechanical calculator introduced in 1948; the operator turns its crank for every step, so it runs nothing by itself",
+			"duringPlay": true
+		},
+		{
+			"id": "comptometer",
+			"forms": [
+				"comptometer"
+			],
+			"reason": "A key-driven mechanical calculator patented in 1887; the operator presses keys for each number and it keeps no program",
+			"duringPlay": true
+		},
+		{
+			"id": "stepped-reckoner",
+			"forms": [
+				"stepped reckoner",
+				"leibniz calculator",
+				"leibniz stepped reckoner",
+				"leibniz wheel"
+			],
+			"reason": "Leibniz conceived this hand-operated multiplying calculator in 1672 and finished it in 1694; the operator drove every step of it",
+			"duringPlay": true
+		},
+		{
+			"id": "adding-machine",
+			"forms": [
+				"adding machine",
+				"mechanical calculator",
+				"desk calculator",
+				"pocket calculator"
+			],
+			"reason": "A hand-operated calculator does one arithmetic step at a time at the operator's command and runs no sequence of steps by itself",
+			"duringPlay": true
+		},
+		{
+			"id": "abacus",
+			"forms": [
+				"abacus",
+				"soroban",
+				"suanpan"
+			],
+			"reason": "A counting frame of beads in use since ancient times; the person does the calculating, not the device",
+			"duringPlay": true
+		},
+		{
+			"id": "slide-rule",
+			"forms": [
+				"slide rule",
+				"slide ruler",
+				"slipstick"
+			],
+			"reason": "Sliding logarithm scales developed around 1622 that a person moves by hand; it computes nothing without its operator",
+			"duringPlay": true
+		},
+		{
+			"id": "napiers-bones",
+			"forms": [
+				"napiers bones",
+				"napier's bones",
+				"napier bones",
+				"napiers rods"
+			],
+			"reason": "Numbered rods Napier described in 1617 to help with multiplication; the user still does the arithmetic by reading them",
+			"duringPlay": true
+		},
+		{
+			"id": "enigma",
+			"forms": [
+				"enigma",
+				"enigma machine",
+				"german enigma"
+			],
+			"reason": "A German cipher machine marketed from 1923; it scrambled letters for secrecy and did no calculation",
+			"duringPlay": true
+		},
+		{
+			"id": "lorenz",
+			"forms": [
+				"lorenz",
+				"lorenz cipher",
+				"lorenz machine",
+				"lorenz sz40",
+				"lorenz sz42",
+				"tunny"
+			],
+			"reason": "A German teleprinter cipher machine of World War II; it scrambled messages, and computers were built to break its traffic",
+			"duringPlay": true
+		},
+		{
+			"id": "turing-machine",
+			"forms": [
+				"turing machine",
+				"universal turing machine"
+			],
+			"reason": "Alan Turing's 1936 paper described this abstract model of computation; it is a mathematical idea, not a machine anyone built",
+			"duringPlay": true
+		},
+		{
+			"id": "pioneers",
+			"forms": [
+				"turing",
+				"alan turing",
+				"babbage",
+				"charles babbage",
+				"zuse",
+				"konrad zuse",
+				"von neumann",
+				"john von neumann",
+				"eckert",
+				"presper eckert",
+				"mauchly",
+				"eckert mauchly",
+				"mauchly eckert",
+				"john mauchly",
+				"aiken",
+				"howard aiken",
+				"ada lovelace",
+				"lovelace",
+				"grace hopper",
+				"tommy flowers",
+				"maurice wilkes",
+				"wilkes",
+				"kilburn",
+				"tom kilburn",
+				"stibitz",
+				"george stibitz",
+				"shannon",
+				"claude shannon"
+			],
+			"reason": "Someone who worked on early computing: the name alone, or with the word computer, fits no single machine, so give one machine by its name",
+			"duringPlay": true
+		},
+		{
+			"id": "kinds",
+			"forms": [
+				"computer",
+				"mainframe",
+				"supercomputer",
+				"minicomputer",
+				"microcomputer",
+				"personal computer",
+				"analog computer",
+				"analogue computer",
+				"digital computer",
+				"vacuum tube computer",
+				"electronic computer",
+				"relay computer",
+				"mechanical computer",
+				"tabulating machine",
+				"tabulator",
+				"punched card machine",
+				"hollerith tabulator",
+				"hollerith tabulating machine",
+				"hollerith machine",
+				"calculating machine",
+				"early computer",
+				"first computer"
+			],
+			"reason": "A kind of machine rather than one particular named machine; the prompt asks for a specific computer that was built",
+			"duringPlay": true
+		},
+		{
+			"id": "makers",
+			"forms": [
+				"ibm",
+				"ferranti",
+				"english electric",
+				"elliott",
+				"elliott brothers",
+				"remington rand",
+				"sperry",
+				"burroughs",
+				"bull",
+				"olivetti",
+				"harvard",
+				"manchester",
+				"cambridge",
+				"bletchley park",
+				"princeton",
+				"mit",
+				"bell labs",
+				"bletchley",
+				"los alamos",
+				"university of pennsylvania",
+				"honeywell",
+				"rca",
+				"philco"
+			],
+			"reason": "A company, university or laboratory behind early machines: its name alone, or with the word computer, fits no one machine, so add the model",
+			"duringPlay": true
+		},
+		{
+			"id": "mark-one",
+			"forms": [
+				"mark 1",
+				"mark i",
+				"mark one",
+				"mark 2",
+				"mark ii",
+				"mark two",
+				"mk 1",
+				"mk i",
+				"mk 2",
+				"mk ii"
+			],
+			"reason": "Machines in several countries were called Mark 1 or Mark 2 in the 1940s and 1950s; add the maker, place or machine name it belongs with",
+			"duringPlay": true
+		},
+		{
+			"id": "fiction",
+			"forms": [
+				"hal 9000",
+				"hal",
+				"skynet",
+				"multivac",
+				"wopr",
+				"the matrix"
+			],
+			"reason": "A computer from fiction, never built; the prompt asks for a real machine",
+			"duringPlay": true
+		},
+		{
+			"id": "illiac-later",
+			"forms": [
+				"illiac ii",
+				"illiac 2",
+				"illiac iii",
+				"illiac 3",
+				"illiac iv",
+				"illiac 4"
+			],
+			"reason": "Later machines of the Illinois series: the second became operational in 1962, the third was built in 1966, the fourth was massively parallel",
+			"duringPlay": true
+		},
+		{
+			"id": "besm-6",
+			"forms": [
+				"besm 6",
+				"besm-6",
+				"besm6"
+			],
+			"reason": "The best-known model of the Soviet series; its design was completed in 1965 and production began in 1968",
+			"duringPlay": true
+		},
+		{
+			"id": "ibm-7094",
+			"forms": [
+				"ibm 7094",
+				"7094"
+			],
+			"reason": "An upgraded transistorized IBM mainframe, first installed in September 1962, after the machines this question covers",
+			"duringPlay": true
+		},
+		{
+			"id": "atlas",
+			"forms": [
+				"atlas",
+				"ferranti atlas",
+				"manchester atlas",
+				"atlas 1"
+			],
+			"reason": "The Manchester and Ferranti Atlas supercomputer was in use from 1962; an older machine also carried the name, so say which",
+			"duringPlay": true
+		},
+		{
+			"id": "cdc-1604",
+			"forms": [
+				"cdc 1604",
+				"1604",
+				"control data 1604"
+			],
+			"reason": "Seymour Cray's transistorized 48-bit machine at Control Data was released in 1960",
+			"duringPlay": true
+		},
+		{
+			"id": "cdc-6600",
+			"forms": [
+				"cdc 6600",
+				"6600",
+				"control data 6600"
+			],
+			"reason": "Control Data's supercomputer was released in September 1964 and was the world's fastest computer until 1969",
+			"duringPlay": true
+		},
+		{
+			"id": "ibm-7030",
+			"forms": [
+				"ibm 7030",
+				"ibm 7030 stretch",
+				"ibm stretch",
+				"stretch",
+				"7030"
+			],
+			"reason": "IBM's first transistorized supercomputer was released in May 1961",
+			"duringPlay": true
+		},
+		{
+			"id": "z23",
+			"forms": [
+				"z23",
+				"zuse z23"
+			],
+			"reason": "Zuse's transistorized computer was first delivered in 1961",
+			"duringPlay": true
+		},
+		{
+			"id": "system-360",
+			"forms": [
+				"ibm 360",
+				"system 360",
+				"system/360",
+				"ibm system 360",
+				"ibm system/360",
+				"360"
+			],
+			"reason": "IBM's System/360 family of computers was announced in April 1964",
+			"duringPlay": true
+		},
+		{
+			"id": "pdp-8",
+			"forms": [
+				"pdp-8",
+				"pdp 8",
+				"pdp8"
+			],
+			"reason": "Digital Equipment's 12-bit minicomputer was launched in 1965",
+			"duringPlay": true
+		},
+		{
+			"id": "apple-computers",
+			"forms": [
+				"apple i",
+				"apple 1",
+				"apple-1",
+				"apple ii",
+				"apple 2",
+				"apple computer"
+			],
+			"reason": "Apple's first computer was introduced in 1976, and its successors came after that",
+			"duringPlay": true
+		},
+		{
+			"id": "altair",
+			"forms": [
+				"altair 8800",
+				"altair",
+				"altair 8800 computer"
+			],
+			"reason": "MITS's microcomputer built on the Intel 8080 was introduced in December 1974",
+			"duringPlay": true
+		},
+		{
+			"id": "ibm-pc",
+			"forms": [
+				"ibm pc",
+				"ibm personal computer",
+				"ibm 5150",
+				"pc"
+			],
+			"reason": "The IBM Personal Computer was released on August 12, 1981",
+			"duringPlay": true
+		},
+		{
+			"id": "cray-1",
+			"forms": [
+				"cray-1",
+				"cray 1",
+				"cray"
+			],
+			"reason": "The Cray-1 supercomputer was announced in 1975, and the first system was installed in 1976",
+			"duringPlay": true
+		},
+		{
+			"id": "kenbak-1",
+			"forms": [
+				"kenbak-1",
+				"kenbak 1",
+				"kenbak"
+			],
+			"reason": "The Kenbak-1 personal computer was released in early 1971",
+			"duringPlay": true
+		},
+		{
+			"id": "memex",
+			"forms": [
+				"memex"
+			],
+			"reason": "Vannevar Bush described this hypothetical device in a 1945 article, and it was never built",
+			"duringPlay": true
+		},
+		{
+			"id": "ludgate",
+			"forms": [
+				"ludgate analytical machine",
+				"percy ludgate",
+				"ludgate machine",
+				"ludgates analytical engine",
+				"ludgate analytical engine"
+			],
+			"reason": "Percy Ludgate published this design for a mechanical analytical engine in 1909, and it remained on paper",
+			"duringPlay": true
+		},
+		{
+			"id": "jacquard",
+			"forms": [
+				"jacquard loom",
+				"jacquard machine",
+				"jacquard"
+			],
+			"reason": "A loom attachment patented in 1804 that wove patterns from punched cards; it steered a loom and calculated nothing",
+			"duringPlay": true
+		},
+		{
+			"id": "commodore-64",
+			"forms": [
+				"commodore 64",
+				"c64",
+				"commodore c64"
+			],
+			"reason": "A home computer released in August 1982, more than twenty years after the last machines this question covers",
+			"duringPlay": true
+		},
+		{
+			"id": "zx-spectrum",
+			"forms": [
+				"zx spectrum",
+				"sinclair zx spectrum",
+				"sinclair spectrum"
+			],
+			"reason": "Sinclair's home computer went on sale in the UK in April 1982, more than twenty years after the machines this question covers",
+			"duringPlay": true
+		},
+		{
+			"id": "deep-blue",
+			"forms": [
+				"deep blue",
+				"ibm deep blue"
+			],
+			"reason": "IBM's chess-playing computer, built in the 1990s, decades after the machines this question covers",
+			"duringPlay": true
+		},
+		{
+			"id": "mechanical-turk",
+			"forms": [
+				"mechanical turk",
+				"the mechanical turk"
+			],
+			"reason": "A chess-playing automaton shown from 1770 whose moves were made by a chess master hidden inside; it calculated nothing",
+			"duringPlay": true
+		},
+		{
+			"id": "ibm-series",
+			"forms": [
+				"ibm 700",
+				"ibm 700 series",
+				"ibm 7000",
+				"ibm 7000 series"
+			],
+			"reason": "A whole series of IBM machines rather than one of them; add the model number to name a single machine",
+			"duringPlay": true
+		},
+		{
+			"id": "z-series",
+			"forms": [
+				"z",
+				"zuse z",
+				"z series"
+			],
+			"reason": "Several machines were named with this letter and a number, so the letter alone fits none of them; add the number",
+			"duringPlay": true
+		},
+		{
+			"id": "stanhope",
+			"forms": [
+				"stanhope demonstrator",
+				"stanhope square demonstrator",
+				"stanhope logic machine"
+			],
+			"reason": "Earl Stanhope's brass frame with sliding panels for syllogisms, first built in 1775; its article calls it a machine, not a computer",
+			"duringPlay": true
+		},
+		{
+			"id": "codebreakers",
+			"forms": [
+				"bombe",
+				"british bombe",
+				"turing bombe",
+				"turing welchman bombe",
+				"bomba",
+				"bomba kryptologiczna",
+				"polish bomba",
+				"heath robinson",
+				"heath robinson machine",
+				"bomb"
+			],
+			"reason": "Machines built to break German ciphers in the 1930s and 1940s; their articles call them devices or machines, not computers",
+			"duringPlay": true
+		},
+		{
+			"id": "plugboard-calculators",
+			"forms": [
+				"ibm 603",
+				"603",
+				"ibm 603 electronic multiplier",
+				"ibm 604",
+				"604",
+				"ibm 604 electronic calculating punch"
+			],
+			"reason": "IBM's vacuum-tube calculators of 1946 and 1948: one multiplied and added, the other did arithmetic on punched cards by plugboard wiring",
+			"duringPlay": true
+		},
+		{
+			"id": "erma",
+			"forms": [
+				"erma",
+				"electronic recording machine accounting"
+			],
+			"reason": "A bank bookkeeping and check-processing system revealed in 1955; its article calls it a computer technology, not one named computer",
+			"duringPlay": true
+		},
+		{
+			"id": "nimatron",
+			"forms": [
+				"nimatron"
+			],
+			"reason": "A relay machine that played Nim against visitors at the 1939-40 World's Fair; its article calls it a machine, not a computer",
+			"duringPlay": true
+		},
+		{
+			"id": "datar",
+			"forms": [
+				"datar"
+			],
+			"reason": "A naval information system that pooled the sensor data of a whole task force; its article calls it a computerized system, not a computer",
+			"duringPlay": true
+		},
+		{
+			"id": "larc",
+			"forms": [
+				"univac larc",
+				"larc",
+				"livermore advanced research computer"
+			],
+			"reason": "A supercomputer built for Livermore's hydrodynamic simulations; the first one was delivered in June 1960",
+			"duringPlay": true
+		},
+		{
+			"id": "ibm-7080",
+			"forms": [
+				"ibm 7080",
+				"7080"
+			],
+			"reason": "A transistorized business machine of IBM's 700/7000 series, introduced in August 1961",
+			"duringPlay": true
+		},
+		{
+			"id": "ict-1301",
+			"forms": [
+				"ict 1301",
+				"1301",
+				"ict 1300"
+			],
+			"reason": "A decimal British business computer announced in May 1960; the first customer delivery came in 1962",
+			"duringPlay": true
+		},
+		{
+			"id": "kdf9",
+			"forms": [
+				"kdf9",
+				"english electric kdf9"
+			],
+			"reason": "English Electric's transistor-and-diode computer was released in 1964",
+			"duringPlay": true
+		},
+		{
+			"id": "machine-parts",
+			"forms": [
+				"williams tube",
+				"williams kilburn tube",
+				"delay line",
+				"mercury delay line",
+				"core memory",
+				"magnetic core memory",
+				"punch card",
+				"punched card"
+			],
+			"reason": "A part or storage method used inside early machines: alone, or with the word computer, it names no one machine, so give a machine by name",
+			"duringPlay": true
+		},
+		{
+			"id": "languages",
+			"forms": [
+				"fortran",
+				"cobol",
+				"lisp",
+				"algol",
+				"assembly language"
+			],
+			"reason": "A programming language, which is software that runs on a machine rather than a machine itself",
+			"duringPlay": true
+		},
+		{
+			"id": "univac-1100-series",
+			"forms": [
+				"univac 1107",
+				"univac 1108",
+				"1107",
+				"1108"
+			],
+			"reason": "Solid-state 36-bit machines of Sperry Rand's 1100 series: the 1107 came in 1962 and the 1108 in 1964",
+			"duringPlay": true
+		},
+		{
+			"id": "univac-iii",
+			"forms": [
+				"univac iii",
+				"univac 3"
+			],
+			"reason": "A transistorized UNIVAC announced in spring 1960 whose first shipment came in June 1962",
+			"duringPlay": true
+		},
+		{
+			"id": "maniac-iii",
+			"forms": [
+				"maniac iii",
+				"maniac 3"
+			],
+			"reason": "A transistorized machine designed by Nicholas Metropolis and built in 1961 at the University of Chicago",
+			"duringPlay": true
+		},
+		{
+			"id": "leo-iii",
+			"forms": [
+				"leo iii",
+				"leo 3"
+			],
+			"reason": "A solid-state business machine of the Lyons computer line, first completed in 1961",
+			"duringPlay": true
+		},
+		{
+			"id": "norden",
+			"forms": [
+				"norden bombsight",
+				"norden",
+				"norden bomb sight"
+			],
+			"reason": "A bombsight with a mechanical computer built into it; its article calls it a bombsight, not a computer",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"maddida",
+		"sapo",
+		"fujic"
+	],
+	"picks": [
+		"ibm-701"
+	],
+	"overrides": [
+		{
+			"id": "antikythera-mechanism",
+			"level": 2,
+			"reason": "The simulated players typed it once in 300 and the panel put 0, 3, 3, 4 and 5 of 100 players on it, about as many as EDSAC, so its level 1 rests on its article being among the most viewed and translated here, not on players naming it"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

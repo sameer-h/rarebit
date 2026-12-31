@@ -1,0 +1,183 @@
+{
+	"id": "h-markup-language",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name a markup language",
+	"scope": "A named, published markup language, as English Wikipedia's lists of markup languages name them or as its own article calls it one.",
+	"set": "markup-languages",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"markup",
+		"language",
+		"lang"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "style-sheets",
+			"forms": [
+				"css",
+				"cascading style sheets",
+				"sass",
+				"scss",
+				"less",
+				"style sheet"
+			],
+			"reason": "A style sheet language that sets colours, fonts and layout; it describes how a document looks and does not mark up its content",
+			"duringPlay": true
+		},
+		{
+			"id": "xslt",
+			"forms": [
+				"xslt",
+				"xsl",
+				"xpath",
+				"xquery"
+			],
+			"reason": "Languages for transforming or querying XML documents; they work on markup that already exists rather than being a notation for writing it",
+			"duringPlay": true
+		},
+		{
+			"id": "programming-languages",
+			"forms": [
+				"python",
+				"javascript",
+				"java",
+				"php",
+				"c",
+				"c++",
+				"sql",
+				"ruby",
+				"typescript",
+				"cfml",
+				"coldfusion",
+				"js"
+			],
+			"reason": "A programming language: it gives a computer instructions to carry out, and does not annotate text or data with tags",
+			"duringPlay": true
+		},
+		{
+			"id": "data-formats",
+			"forms": [
+				"json",
+				"csv",
+				"toml",
+				"ini"
+			],
+			"reason": "A plain text format for storing data records or settings; it has no tags or marks that annotate a document",
+			"duringPlay": true
+		},
+		{
+			"id": "file-formats",
+			"forms": [
+				"rtf",
+				"rich text format",
+				"pdf",
+				"docx",
+				"odt",
+				"opendocument",
+				"office open xml",
+				"ooxml",
+				"postscript",
+				"epub",
+				"ePub"
+			],
+			"reason": "A file format for stored documents, written and read by programs; it is not counted as a markup language here",
+			"duringPlay": true
+		},
+		{
+			"id": "template-languages",
+			"forms": [
+				"haml",
+				"pug",
+				"jinja",
+				"mustache",
+				"handlebars",
+				"jsx"
+			],
+			"reason": "A template language: it generates pages from templates with embedded code rather than being a markup language of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "schema-languages",
+			"forms": [
+				"dtd",
+				"xsd",
+				"xml schema",
+				"document type definition",
+				"relax ng"
+			],
+			"reason": "Describe which elements an XML document may contain, so they check markup rather than mark up content",
+			"duringPlay": true
+		},
+		{
+			"id": "plain-text",
+			"forms": [
+				"plain text",
+				"text",
+				"txt",
+				"ascii"
+			],
+			"reason": "Plain text carries characters and nothing else: it has no tags or marks that say what any of the text means or how it looks",
+			"duringPlay": true
+		},
+		{
+			"id": "wiki-software",
+			"forms": [
+				"wordpress",
+				"mediawiki",
+				"wikipedia",
+				"wiki"
+			],
+			"reason": "A website or a publishing system: software that stores and shows pages, not a notation that people write in",
+			"duringPlay": true
+		},
+		{
+			"id": "semantic-web",
+			"forms": [
+				"rdf",
+				"owl"
+			],
+			"reason": "A Semantic Web standard for describing things and how they relate; it models facts and does not mark up the text of a document",
+			"duringPlay": true
+		},
+		{
+			"id": "http",
+			"forms": [
+				"http",
+				"https"
+			],
+			"reason": "The protocol a browser uses to ask a server for a page; it carries documents and does not mark them up",
+			"duringPlay": true
+		},
+		{
+			"id": "web-libraries",
+			"forms": [
+				"react",
+				"ejs"
+			],
+			"reason": "A JavaScript tool for building web pages: a library or template system that works in code rather than a markup language of its own",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"context",
+		"cml"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

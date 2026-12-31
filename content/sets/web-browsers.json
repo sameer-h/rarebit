@@ -1,0 +1,2150 @@
+{
+	"id": "web-browsers",
+	"title": "Web browsers",
+	"rule": "curated",
+	"scope": "An app whose main job is browsing the web, past or present, on any kind of device, including text-only, phone and game-console browsers and spin-offs of other browsers, but not rendering engines, search engines, extensions, operating systems or websites.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "chrome",
+			"label": "Chrome",
+			"wikidata": "Q777",
+			"aliases": [
+				"Chrome for Android",
+				"Chrome for iOS",
+				"Gooogle Chrome",
+				"Chrome Canary"
+			],
+			"explain": {
+				"standard": "Google's browser, launched in 2008; more people use it than any other, and it is the default on Android phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Chrome",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Google Chrome"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firefox",
+			"label": "Firefox",
+			"wikidata": "Q698",
+			"aliases": [
+				"Firefox for Android",
+				"Firefox Quantum",
+				"Firefox Developer Edition"
+			],
+			"explain": {
+				"standard": "A free, open-source browser from Mozilla that draws web pages with its own engine, called Gecko"
+			},
+			"link": "https://en.wikipedia.org/wiki/Firefox",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Firefox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "safari",
+			"label": "Safari",
+			"wikidata": "Q35773",
+			"aliases": [
+				"Mobile Safari",
+				"Safari for Windows",
+				"Safari Technology Preview",
+				"Saphari"
+			],
+			"explain": {
+				"standard": "Apple's own browser, built into iPhones, iPads and Macs; only Chrome has more users worldwide"
+			},
+			"link": "https://en.wikipedia.org/wiki/Safari_(web_browser)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Safari (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edge",
+			"label": "Edge",
+			"wikidata": "Q133247080",
+			"aliases": [
+				"MS Edge",
+				"Chromium Edge",
+				"Egde",
+				"Microsft Edge",
+				"Edge Legacy",
+				"Project Spartan",
+				"Spartan",
+				"Edge Chromium"
+			],
+			"explain": {
+				"standard": "Microsoft's current browser; it runs on Chromium, the open-source code behind Chrome, and replaced the older Edge Legacy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Edge",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft Edge"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "internet-explorer",
+			"label": "Internet Explorer",
+			"wikidata": "Q1575",
+			"aliases": [
+				"IE",
+				"MSIE",
+				"Explorer",
+				"Windows Internet Explorer",
+				"Explorer 11",
+				"Internet Explorer 1",
+				"IE 1",
+				"Internet Explorer 2",
+				"IE 2",
+				"Internet Explorer 3",
+				"IE 3",
+				"Internet Explorer 4",
+				"IE 4",
+				"Internet Explorer 5",
+				"IE 5",
+				"Internet Explorer 6",
+				"IE 6",
+				"Internet Explorer 7",
+				"IE 7",
+				"Internet Explorer 8",
+				"IE 8",
+				"Internet Explorer 9",
+				"IE 9",
+				"Internet Explorer 10",
+				"IE 10",
+				"Internet Explorer 11",
+				"IE 11"
+			],
+			"explain": {
+				"standard": "Microsoft's browser that came with Windows for years; it first appeared in 1995 and has since been retired"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Explorer",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Internet Explorer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opera",
+			"label": "Opera",
+			"wikidata": "Q41242",
+			"aliases": [
+				"Opera GX",
+				"Opera One"
+			],
+			"explain": {
+				"standard": "Started in 1994 by two people working at the Norwegian telecom company Telenor; still updated today, it now runs on Chromium, as Chrome does"
+			},
+			"link": "https://en.wikipedia.org/wiki/Opera_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Opera (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brave",
+			"label": "Brave",
+			"wikidata": "Q22906900",
+			"aliases": [],
+			"explain": {
+				"standard": "Co-founded by Brendan Eich, the creator of JavaScript; first released in 2016, it keeps ads and trackers out of pages unless you allow them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brave_(web_browser)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Brave (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vivaldi",
+			"label": "Vivaldi",
+			"wikidata": "Q18913176",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser with an email program inside, first released in 2015 by a company founded by an Opera co-founder"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vivaldi_(web_browser)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Vivaldi (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samsung-internet",
+			"label": "Samsung Internet",
+			"wikidata": "Q30589050",
+			"aliases": [
+				"Samsung Browser"
+			],
+			"explain": {
+				"standard": "Samsung's browser, made for its Galaxy phones, later put on its smart TVs and, in 2026, on Windows computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samsung_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Samsung Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "uc-browser",
+			"label": "UC Browser",
+			"wikidata": "Q2474765",
+			"aliases": [
+				"UCWeb"
+			],
+			"explain": {
+				"standard": "A browser from UCWeb, part of Alibaba, that for a time led phone browsing in India, Indonesia and Mali"
+			},
+			"link": "https://en.wikipedia.org/wiki/UC_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "UC Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netscape",
+			"label": "Netscape Navigator",
+			"wikidata": "Q235419",
+			"aliases": [
+				"Netscape",
+				"Netscape Communicator",
+				"Netscape Browser"
+			],
+			"explain": {
+				"standard": "A 1990s browser from Netscape Communications, first sold in 1994; the name was briefly revived in 2007 under AOL"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netscape_Navigator",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Netscape Navigator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mosaic",
+			"label": "Mosaic",
+			"wikidata": "Q381047",
+			"aliases": [
+				"NCSA Mosaic"
+			],
+			"explain": {
+				"standard": "The 1990s browser that put pictures right inside web pages, next to the text, which helped make the web popular"
+			},
+			"link": "https://en.wikipedia.org/wiki/NCSA_Mosaic",
+			"facts": {},
+			"lookup": {
+				"wiki": "NCSA Mosaic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "worldwideweb",
+			"label": "WorldWideWeb",
+			"wikidata": "Q590890",
+			"aliases": [
+				"Nexus Browser"
+			],
+			"explain": {
+				"standard": "The first web browser, written by Tim Berners-Lee in 1990; the name was later changed to Nexus so it would not clash with the web itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/WorldWideWeb",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "WorldWideWeb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lynx",
+			"label": "Lynx",
+			"wikidata": "Q207872",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser that shows only text, inside a terminal window; it began in 1992 and is the oldest still being maintained"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lynx_(web_browser)",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Lynx (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tor-browser",
+			"label": "Tor Browser",
+			"wikidata": "Q15397253",
+			"aliases": [
+				"The Onion Router"
+			],
+			"explain": {
+				"standard": "A privacy browser based on Firefox that sends your traffic through volunteer-run relays so it is hard to trace to you"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tor_(network)#Tor_Browser",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duckduckgo",
+			"label": "DuckDuckGo",
+			"wikidata": "Q125101985",
+			"aliases": [
+				"DDG"
+			],
+			"explain": {
+				"standard": "A privacy-focused browser from DuckDuckGo, first released on phones in 2018; the company is better known for its search engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/DuckDuckGo#DuckDuckGo_Private_Browser",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opera-mini",
+			"label": "Opera Mini",
+			"wikidata": "Q819079",
+			"aliases": [],
+			"explain": {
+				"standard": "A light phone browser from Opera that began on basic Java phones; by 2026 only its Android version was still being developed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Opera_Mini",
+			"facts": {},
+			"lookup": {
+				"wiki": "Opera Mini"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yandex-browser",
+			"label": "Yandex Browser",
+			"wikidata": "Q1662015",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser from the Russian search company Yandex that checks downloaded files with the Kaspersky antivirus program"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yandex_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yandex Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qq-browser",
+			"label": "QQ Browser",
+			"wikidata": "Q6862273",
+			"aliases": [
+				"QQ"
+			],
+			"explain": {
+				"standard": "Made by Tencent, which earlier built Tencent Explorer, one of the first browsers in mainland China, bundled with its QQ chat program in 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/QQ_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "QQ Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "360-secure-browser",
+			"label": "360 Secure Browser",
+			"wikidata": "Q4635647",
+			"aliases": [
+				"360 Safe Browser",
+				"360 Browser",
+				"Qihoo Browser"
+			],
+			"explain": {
+				"standard": "A free browser from Qihoo, a company in Beijing; version 1.0 came out in July 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/360_Secure_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "360 Secure Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "baidu-browser",
+			"label": "Baidu Browser",
+			"wikidata": "Q22773828",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser from the Chinese company Baidu for computers and phones, whose Windows version could reach some blocked sites"
+			},
+			"link": "https://en.wikipedia.org/wiki/Baidu_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Baidu Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maxthon",
+			"label": "Maxthon",
+			"wikidata": "Q491674",
+			"aliases": [],
+			"explain": {
+				"standard": "A free browser created in Singapore by Jeff Chen; since version 6 it has been built on Chromium"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maxthon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Maxthon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coc-coc",
+			"label": "Cốc Cốc",
+			"wikidata": "Q14822068",
+			"aliases": [],
+			"explain": {
+				"standard": "A Vietnamese browser whose name means knock knock; it adds the missing tone marks when you type Vietnamese text"
+			},
+			"link": "https://en.wikipedia.org/wiki/C%E1%BB%91c_C%E1%BB%91c",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cốc Cốc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "naver-whale",
+			"label": "Naver Whale",
+			"wikidata": "Q28699041",
+			"aliases": [
+				"Whale"
+			],
+			"explain": {
+				"standard": "A browser from South Korea's Naver that can translate pages with Naver's Papago service and hold video meetings of up to 500 people"
+			},
+			"link": "https://en.wikipedia.org/wiki/Naver_Whale",
+			"facts": {},
+			"lookup": {
+				"wiki": "Naver Whale"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arc",
+			"label": "Arc",
+			"wikidata": "Q120176610",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser from The Browser Company, first released in 2023, which later stopped adding new features"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arc_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arc (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-silk",
+			"label": "Silk",
+			"wikidata": "Q431171",
+			"aliases": [
+				"Amazon Silk",
+				"Amazon browser"
+			],
+			"explain": {
+				"standard": "Amazon's browser, launched in November 2011 for its Fire tablets and later added to Fire TV and Echo Show"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Silk",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Amazon Silk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "konqueror",
+			"label": "Konqueror",
+			"wikidata": "Q178565",
+			"aliases": [],
+			"explain": {
+				"standard": "A free browser that doubles as a file manager, and one of the main pieces of the KDE desktop software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Konqueror",
+			"facts": {},
+			"lookup": {
+				"wiki": "Konqueror"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seamonkey",
+			"label": "SeaMonkey",
+			"wikidata": "Q156197",
+			"aliases": [],
+			"explain": {
+				"standard": "An all-in-one internet program with a browser, carrying on the old Mozilla suite that grew out of Netscape"
+			},
+			"link": "https://en.wikipedia.org/wiki/SeaMonkey",
+			"facts": {},
+			"lookup": {
+				"wiki": "SeaMonkey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mozilla-application-suite",
+			"label": "Mozilla Application Suite",
+			"wikidata": "Q538588",
+			"aliases": [
+				"Mozilla Suite"
+			],
+			"explain": {
+				"standard": "An old all-in-one internet program, started by Netscape and later led by the Mozilla Foundation, which included a browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mozilla_Application_Suite",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mozilla Application Suite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "camino",
+			"label": "Camino",
+			"wikidata": "Q727089",
+			"aliases": [
+				"Chimera"
+			],
+			"explain": {
+				"standard": "A Mac-only browser that used Firefox's engine with a native Mac look; its developers stopped work on it in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Camino_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Camino (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "galeon",
+			"label": "Galeon",
+			"wikidata": "Q174613",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser made for the GNOME desktop that was popular in the early 2000s for its speed and flexible settings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Galeon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Galeon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "k-meleon",
+			"label": "K-Meleon",
+			"wikidata": "Q734038",
+			"aliases": [],
+			"explain": {
+				"standard": "A small, light browser for Windows that began with Firefox's page engine and uses the system's own buttons and menus"
+			},
+			"link": "https://en.wikipedia.org/wiki/K-Meleon",
+			"facts": {},
+			"lookup": {
+				"wiki": "K-Meleon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pale-moon",
+			"label": "Pale Moon",
+			"wikidata": "Q4046338",
+			"aliases": [],
+			"explain": {
+				"standard": "A spin-off of Firefox that stresses customization, with versions for Windows, Linux, macOS and FreeBSD"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pale_Moon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pale Moon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "waterfox",
+			"label": "Waterfox",
+			"wikidata": "Q10834367",
+			"aliases": [],
+			"explain": {
+				"standard": "A spin-off of Firefox made to give 64-bit computers a proper version when Firefox only came in 32-bit versions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Waterfox",
+			"facts": {},
+			"lookup": {
+				"wiki": "Waterfox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "midori",
+			"label": "Midori",
+			"wikidata": "Q285512",
+			"aliases": [],
+			"explain": {
+				"standard": "A small open-source browser; the Astian Foundation took it over in 2019 and rebuilt it on top of Firefox"
+			},
+			"link": "https://en.wikipedia.org/wiki/Midori_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Midori (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnome-web",
+			"label": "GNOME Web",
+			"wikidata": "Q167784",
+			"aliases": [
+				"Epiphany"
+			],
+			"explain": {
+				"standard": "The built-in browser of the GNOME desktop on Linux, called Epiphany until 2012, that uses the same engine as Safari"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNOME_Web",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNOME Web"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "falkon",
+			"label": "Falkon",
+			"wikidata": "Q404293",
+			"aliases": [],
+			"explain": {
+				"standard": "Began as QupZilla; in 2017 its developer made it a KDE project, and after version 2.2 it was renamed Falkon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Falkon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Falkon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dolphin-browser",
+			"label": "Dolphin",
+			"wikidata": "Q1236423",
+			"aliases": [
+				"Dolphin Browser"
+			],
+			"explain": {
+				"standard": "A phone browser for Android and iOS that was one of the first on Android to understand gestures made with several fingers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dolphin_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dolphin Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "puffin",
+			"label": "Puffin",
+			"wikidata": "Q29096941",
+			"aliases": [
+				"Puffin Browser"
+			],
+			"explain": {
+				"standard": "A phone browser from CloudMosa that loads pages on cloud servers and sends you the result, released in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Puffin_Browser",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Puffin Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flock",
+			"label": "Flock",
+			"wikidata": "Q488886",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued browser built for social networking, with Facebook, Twitter and blogging tools inside the window"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flock_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flock (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lunascape",
+			"label": "Lunascape",
+			"wikidata": "Q1049180",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese browser holding three page-drawing engines, those of Firefox, Safari and Internet Explorer, that you can switch between"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lunascape",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lunascape"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sleipnir",
+			"label": "Sleipnir",
+			"wikidata": "Q1196833",
+			"aliases": [],
+			"explain": {
+				"standard": "A tabbed browser from Fenrir Inc., first made in Japanese, known for letting users customize it and for using several page engines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sleipnir_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sleipnir (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "omniweb",
+			"label": "OmniWeb",
+			"wikidata": "Q1061519",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser made only for Apple Macs by The Omni Group, still free to download though no longer kept up to date"
+			},
+			"link": "https://en.wikipedia.org/wiki/OmniWeb",
+			"facts": {},
+			"lookup": {
+				"wiki": "OmniWeb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icab",
+			"label": "iCab",
+			"wikidata": "Q284497",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser for Apple Macs that was still being updated for the old classic Mac OS until 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/ICab",
+			"facts": {},
+			"lookup": {
+				"wiki": "ICab"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netfront",
+			"label": "NetFront",
+			"wikidata": "Q595374",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser for phones and other devices from the Japanese company Access, whose first version shipped in 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetFront",
+			"facts": {},
+			"lookup": {
+				"wiki": "NetFront"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-ds-browser",
+			"label": "Nintendo DS Browser",
+			"wikidata": "Q1071410",
+			"aliases": [
+				"DS Browser"
+			],
+			"explain": {
+				"standard": "A version of Opera sold on a game cartridge so a Nintendo DS could browse the web"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_DS_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nintendo DS Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "internet-channel",
+			"label": "Internet Channel",
+			"wikidata": "Q1208345",
+			"aliases": [
+				"Wii Internet Channel",
+				"Wii Browser",
+				"Nintendo Wii Browser"
+			],
+			"explain": {
+				"standard": "The Wii's browser, a version of Opera that cost 500 Wii Points from mid-2007; you steered it by pointing the Wii Remote like a mouse"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wii_system_software#Internet_Channel",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "internet-explorer-mobile",
+			"label": "Internet Explorer Mobile",
+			"wikidata": "Q1140503",
+			"aliases": [
+				"IE Mobile",
+				"Pocket Internet Explorer",
+				"Pocket IE"
+			],
+			"explain": {
+				"standard": "The phone and handheld version of Internet Explorer, found on Microsoft's Windows Phone and older Windows Mobile devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Explorer_Mobile",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Explorer Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opera-mobile",
+			"label": "Opera Mobile",
+			"wikidata": "Q868865",
+			"aliases": [],
+			"explain": {
+				"standard": "Opera's browser for smartphones, tablets and pocket computers, a bigger sibling of its Mini version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Opera_Mobile",
+			"facts": {},
+			"lookup": {
+				"wiki": "Opera Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opera-coast",
+			"label": "Opera Coast",
+			"wikidata": "Q17051048",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued iPhone browser from Opera with gestures in place of the usual buttons, tabs and bookmarks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Opera_Coast",
+			"facts": {},
+			"lookup": {
+				"wiki": "Opera Coast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firefox-focus",
+			"label": "Firefox Focus",
+			"wikidata": "Q31020870",
+			"aliases": [],
+			"explain": {
+				"standard": "A minimal phone browser from Mozilla that blocks trackers; it began in 2015 as a blocker for Safari on iPhone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Firefox_Focus",
+			"facts": {},
+			"lookup": {
+				"wiki": "Firefox Focus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chatgpt-atlas",
+			"label": "ChatGPT Atlas",
+			"wikidata": "Q136549314",
+			"aliases": [
+				"Atlas",
+				"ChatGPT browser",
+				"OpenAI browser"
+			],
+			"explain": {
+				"standard": "An AI browser from OpenAI, for Macs only, with a ChatGPT side panel that could summarize the page you were reading; it shut down in 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChatGPT_Atlas",
+			"facts": {},
+			"lookup": {
+				"wiki": "ChatGPT Atlas"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "comet",
+			"label": "Comet",
+			"wikidata": "Q135264718",
+			"aliases": [
+				"Perplexity Comet",
+				"Perplexity browser"
+			],
+			"explain": {
+				"standard": "Perplexity's AI browser, released in July 2025, with an assistant that can summarize articles, send emails or buy products for you"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comet_(browser)",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "Comet (browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zen-browser",
+			"label": "Zen Browser",
+			"wikidata": "Q130541359",
+			"aliases": [
+				"Zen"
+			],
+			"explain": {
+				"standard": "A free spin-off of Firefox that appeared in 2024, built around privacy and a customizable look"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zen_Browser",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Zen Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "librewolf",
+			"label": "LibreWolf",
+			"wikidata": "Q105623664",
+			"aliases": [],
+			"explain": {
+				"standard": "A free spin-off of Firefox that focuses on privacy and security"
+			},
+			"link": "https://en.wikipedia.org/wiki/LibreWolf",
+			"facts": {},
+			"lookup": {
+				"wiki": "LibreWolf"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "floorp",
+			"label": "Floorp",
+			"wikidata": "Q111893936",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese spin-off of Firefox that lets you change much of how the window looks and works"
+			},
+			"link": "https://en.wikipedia.org/wiki/Floorp",
+			"facts": {},
+			"lookup": {
+				"wiki": "Floorp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ladybird",
+			"label": "Ladybird",
+			"wikidata": "Q114127561",
+			"aliases": [],
+			"explain": {
+				"standard": "A nonprofit browser funded by donations, with its own page-drawing engine instead of one borrowed from Chrome, Firefox or Safari"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ladybird_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ladybird (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dillo",
+			"label": "Dillo",
+			"wikidata": "Q754064",
+			"aliases": [],
+			"explain": {
+				"standard": "A tiny browser for old or slow computers; it shows plain pages and pictures and ignores scripts entirely"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dillo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dillo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netsurf",
+			"label": "NetSurf",
+			"wikidata": "Q1185648",
+			"aliases": [],
+			"explain": {
+				"standard": "A light open-source browser with its own page-drawing engine, started in 2002 because users of the RISC OS system lacked a good browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetSurf",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "NetSurf"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "links",
+			"label": "Links",
+			"wikidata": "Q608910",
+			"aliases": [],
+			"explain": {
+				"standard": "A free browser that runs in text or graphics mode and has pull-down menus, even in a terminal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Links_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Links (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elinks",
+			"label": "ELinks",
+			"wikidata": "Q1151159",
+			"aliases": [],
+			"explain": {
+				"standard": "A text-based browser that runs in a terminal on DOS, Linux and Windows, and is free and open source"
+			},
+			"link": "https://en.wikipedia.org/wiki/ELinks",
+			"facts": {},
+			"lookup": {
+				"wiki": "ELinks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "w3m",
+			"label": "w3m",
+			"wikidata": "Q306669",
+			"aliases": [],
+			"explain": {
+				"standard": "A free text-only browser that, unlike other early ones, can show tables and frames and sometimes images"
+			},
+			"link": "https://en.wikipedia.org/wiki/W3m",
+			"facts": {},
+			"lookup": {
+				"wiki": "W3m"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amaya",
+			"label": "Amaya",
+			"wikidata": "Q455973",
+			"aliases": [],
+			"explain": {
+				"standard": "A free tool for writing web pages that could also browse them; the web standards body W3C used it to try out new ideas"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amaya_(web_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Amaya (web editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arachne",
+			"label": "Arachne",
+			"wikidata": "Q624553",
+			"aliases": [],
+			"explain": {
+				"standard": "A package with a graphical browser, email program and dial-up tool, first written in C for DOS computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arachne_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arachne (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cello",
+			"label": "Cello",
+			"wikidata": "Q1053074",
+			"aliases": [],
+			"explain": {
+				"standard": "The first browser for Windows, released in 1993 by Cornell Law School because lawyers wanted web access and used Windows, not Unix"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cello_(web_browser)",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Cello (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "erwise",
+			"label": "Erwise",
+			"wikidata": "Q4354781",
+			"aliases": [],
+			"explain": {
+				"standard": "An early graphical browser for Unix computers, released in 1992 as a master's project by four Finnish students"
+			},
+			"link": "https://en.wikipedia.org/wiki/Erwise",
+			"facts": {},
+			"lookup": {
+				"wiki": "Erwise"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "violawww",
+			"label": "ViolaWWW",
+			"wikidata": "Q3267753",
+			"aliases": [],
+			"explain": {
+				"standard": "An early Unix browser, first released in 1991 or 1992, that was recommended at CERN until Mosaic overtook it as the most used"
+			},
+			"link": "https://en.wikipedia.org/wiki/ViolaWWW",
+			"facts": {},
+			"lookup": {
+				"wiki": "ViolaWWW"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "line-mode-browser",
+			"label": "Line Mode Browser",
+			"wikidata": "Q1826369",
+			"aliases": [
+				"Line Mode"
+			],
+			"explain": {
+				"standard": "The second web browser ever; CERN had a math student intern, Nicola Pellow, write one that ran from a command line on many computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Line_Mode_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Line Mode Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hotjava",
+			"label": "HotJava",
+			"wikidata": "Q1358512",
+			"aliases": [],
+			"explain": {
+				"standard": "Sun's browser, written in Java to showcase what was then a new technology; it was the first to run applets, small programs inside web pages"
+			},
+			"link": "https://en.wikipedia.org/wiki/HotJava",
+			"facts": {},
+			"lookup": {
+				"wiki": "HotJava"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "epic",
+			"label": "Epic",
+			"wikidata": "Q3519958",
+			"aliases": [
+				"Epic Privacy Browser"
+			],
+			"explain": {
+				"standard": "An Indian privacy browser that is always in private mode and wipes its data when closed; it switched from Firefox code to Chromium in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Epic_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Epic (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "torch",
+			"label": "Torch",
+			"wikidata": "Q7825557",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued browser with a built-in torrent downloader and Facebook and Twitter sharing; it passed ten million active users in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Torch_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Torch (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "comodo-dragon",
+			"label": "Comodo Dragon",
+			"wikidata": "Q2312793",
+			"aliases": [
+				"Dragon"
+			],
+			"explain": {
+				"standard": "A discontinued Chrome look-alike from the security company Comodo that left out some of Chrome's tracking"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comodo_Dragon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Comodo Dragon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avast-secure-browser",
+			"label": "Avast Secure Browser",
+			"wikidata": "Q25408530",
+			"aliases": [],
+			"explain": {
+				"standard": "Formerly SafeZone, which switched on by itself on financial and shopping sites; Avast has bundled it with its antivirus since 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Avast_Secure_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Avast Secure Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "srware-iron",
+			"label": "SRWare Iron",
+			"wikidata": "Q1050182",
+			"aliases": [
+				"Iron"
+			],
+			"explain": {
+				"standard": "A German browser first released in beta in September 2008, just 16 days after Chrome, with Chrome's tracking taken out"
+			},
+			"link": "https://en.wikipedia.org/wiki/SRWare_Iron",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "SRWare Iron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chromium",
+			"label": "Chromium",
+			"wikidata": "Q48524",
+			"aliases": [],
+			"explain": {
+				"standard": "The free, open-source project, mainly run by Google, whose code Chrome is made from and which Edge, Opera and many others also build on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chromium_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chromium (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ungoogled-chromium",
+			"label": "Ungoogled Chromium",
+			"wikidata": "Q91530829",
+			"aliases": [],
+			"explain": {
+				"standard": "A version of Chromium with the parts that talk to Google services taken out"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ungoogled_Chromium",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ungoogled Chromium"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockmelt",
+			"label": "Rockmelt",
+			"wikidata": "Q2002768",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued browser with Facebook chat and Twitter alerts built in, backed by Netscape's founder; Yahoo bought it in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockmelt",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rockmelt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "otter",
+			"label": "Otter Browser",
+			"wikidata": "Q24589743",
+			"aliases": [
+				"Otter"
+			],
+			"explain": {
+				"standard": "A browser that tries to bring back the look and features of the old Opera 12; it is released as free software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Otter_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Otter Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orion",
+			"label": "Orion",
+			"wikidata": "Q112200564",
+			"aliases": [
+				"Orion Browser",
+				"Kagi browser"
+			],
+			"explain": {
+				"standard": "Kagi's browser for iPhone, iPad and Mac; it uses Safari's engine but can run Chrome and Firefox extensions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orion_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Orion Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnu-icecat",
+			"label": "GNU IceCat",
+			"wikidata": "Q2009630",
+			"aliases": [
+				"IceCat",
+				"IceWeasel",
+				"GNU IceWeasel"
+			],
+			"explain": {
+				"standard": "The GNU Project's version of Firefox, which includes only free software; it was first named IceWeasel"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_IceCat",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU IceCat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "basilisk",
+			"label": "Basilisk",
+			"wikidata": "Q45130783",
+			"aliases": [],
+			"explain": {
+				"standard": "A fork of Firefox made to keep the look and feel of versions from before the big change in version 57"
+			},
+			"link": "https://en.wikipedia.org/wiki/Basilisk_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Basilisk (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beaker",
+			"label": "Beaker",
+			"wikidata": "Q54392719",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued browser that let users publish websites straight from the browser, without setting up a web server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Beaker_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Beaker (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bolt",
+			"label": "BOLT Browser",
+			"wikidata": "Q2558647",
+			"aliases": [
+				"Bolt"
+			],
+			"explain": {
+				"standard": "A browser for basic phones where servers shrank each page before sending it, so it loaded faster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bolt_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bolt (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "salamweb",
+			"label": "SalamWeb",
+			"wikidata": "Q61194756",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued browser from Malaysia for Muslim users, which filtered out content its makers judged offensive; it closed in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/SalamWeb",
+			"facts": {},
+			"lookup": {
+				"wiki": "SalamWeb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nokia-browser",
+			"label": "Nokia Browser for Symbian",
+			"wikidata": "Q1046944",
+			"aliases": [
+				"Nokia Browser",
+				"Symbian Browser"
+			],
+			"explain": {
+				"standard": "The default browser on Nokia's Symbian phones, built on the same page-drawing code as Apple's Safari"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nokia_Browser_for_Symbian",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nokia Browser for Symbian"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aol-explorer",
+			"label": "AOL Explorer",
+			"wikidata": "Q2819312",
+			"aliases": [],
+			"explain": {
+				"standard": "A free browser from AOL, released in 2005, that used the same page-drawing engine as Internet Explorer"
+			},
+			"link": "https://en.wikipedia.org/wiki/AOL_Explorer",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "AOL Explorer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shiira",
+			"label": "Shiira",
+			"wikidata": "Q1149857",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued Mac browser; its lead developer said he wanted something better than Safari"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shiira",
+			"facts": {},
+			"lookup": {
+				"wiki": "Shiira"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arora",
+			"label": "Arora",
+			"wikidata": "Q1061800",
+			"aliases": [],
+			"explain": {
+				"standard": "A discontinued open-source browser by Benjamin Meyer that ran on Linux, Mac, Windows and many other systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arora_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arora (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "conkeror",
+			"label": "Conkeror",
+			"wikidata": "Q2364900",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser built on Mozilla code that you steer mainly by keyboard, with a design borrowed from the Emacs editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Conkeror",
+			"facts": {},
+			"lookup": {
+				"wiki": "Conkeror"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "browsh",
+			"label": "Browsh",
+			"wikidata": "Q55449289",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser you run inside a terminal window that turns web pages into text, even over a remote connection"
+			},
+			"link": "https://en.wikipedia.org/wiki/Browsh",
+			"facts": {},
+			"lookup": {
+				"wiki": "Browsh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qutebrowser",
+			"label": "qutebrowser",
+			"wikidata": "Q28405851",
+			"aliases": [],
+			"explain": {
+				"standard": "A keyboard-driven browser with a minimal look and shortcuts borrowed from the vim text editor, for Linux, Windows and macOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qutebrowser",
+			"facts": {},
+			"lookup": {
+				"wiki": "Qutebrowser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "uzbl",
+			"label": "Uzbl",
+			"wikidata": "Q1185067",
+			"aliases": [],
+			"explain": {
+				"standard": "A bare-bones browser built from small parts that each do one job; its development began in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Uzbl",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Uzbl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ghostzilla",
+			"label": "Ghostzilla",
+			"wikidata": "Q1977468",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser that hid inside another program, so the page looked like part of an email while you read it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ghostzilla",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ghostzilla"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gazelle",
+			"label": "Gazelle",
+			"wikidata": "Q1496637",
+			"aliases": [],
+			"explain": {
+				"standard": "A Microsoft Research project from 2009 that built a browser the way an operating system is built"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gazelle_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gazelle (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cm-browser",
+			"label": "CM Browser",
+			"wikidata": "Q15904677",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser from Cheetah Mobile that filtered video ads; in 2014 its developer was ordered to pay the video site Youku for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/CM_Browser",
+			"facts": {},
+			"lookup": {
+				"wiki": "CM Browser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "naenara",
+			"label": "Naenara",
+			"wikidata": "Q22907158",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser from North Korea's Korea Computer Center, made for the country's closed national network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Naenara_(web_browser)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Naenara (web browser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mullvad-browser",
+			"label": "Mullvad Browser",
+			"wikidata": "Q125401073",
+			"aliases": [],
+			"explain": {
+				"standard": "A privacy browser built by the Tor Project's team and distributed by Mullvad; unlike Tor Browser it does not use the Tor network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mullvad#Browser",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dia",
+			"label": "Dia",
+			"wikidata": "Q136558642",
+			"aliases": [
+				"Dia Browser"
+			],
+			"explain": {
+				"standard": "The AI browser from The Browser Company, the maker of Arc, which turned its focus to Dia after Arc"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arc_(web_browser)#Future",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aloha-browser",
+			"label": "Aloha Browser",
+			"wikidata": "Q71339540",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser from Cyprus, started in 2016, available on Android, iPhone and Windows"
+			},
+			"link": null,
+			"facts": {
+				"year": 2016,
+				"country": "CY"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "huawei-browser",
+			"label": "Huawei Browser",
+			"wikidata": "Q109976298",
+			"aliases": [],
+			"explain": {
+				"standard": "Huawei's own browser, made for its phone software and services; launched in 2020 and offered in over 170 countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Huawei#Huawei_Browser",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avant-browser",
+			"label": "Avant Browser",
+			"wikidata": "Q790181",
+			"aliases": [],
+			"explain": {
+				"standard": "One of the lesser-known browsers that Microsoft offered European Windows users on its browser choice screen in 2010"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "android-browser",
+			"label": "Android Browser",
+			"wikidata": "Q112161600",
+			"aliases": [
+				"Stock Android Browser",
+				"Android Stock Browser",
+				"Stock Browser",
+				"Android Web Browser"
+			],
+			"explain": {
+				"standard": "The standard browser that came with Android phones; it was open-source software, and Chrome later replaced it as the default"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-3ds-browser",
+			"label": "Nintendo 3DS Browser",
+			"wikidata": "Q3337268",
+			"aliases": [
+				"3DS Browser",
+				"Nintendo 3DS Internet Browser"
+			],
+			"explain": {
+				"standard": "The 3DS's built-in browser, added by an update in June 2011; it handled web pages but not Flash, video or music"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_3DS#Internet_browser",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-browser",
+			"label": "PlayStation Browser",
+			"wikidata": null,
+			"aliases": [
+				"PS3 Browser",
+				"PS4 Browser",
+				"PlayStation 3 Browser",
+				"PlayStation 4 Browser",
+				"PSP Browser",
+				"PSP Internet Browser",
+				"PlayStation Portable Browser"
+			],
+			"explain": {
+				"standard": "The browser built into PlayStation consoles; the PS3's began on NetFront, and the PS4's uses the same engine as Apple's Safari"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_4_system_software#Internet",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slimbrowser",
+			"label": "SlimBrowser",
+			"wikidata": "Q1156978",
+			"aliases": [],
+			"explain": {
+				"standard": "A tabbed browser from FlashPeak of Texas, and one of the browsers Microsoft offered European Windows users in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/SlimBrowser",
+			"facts": {},
+			"lookup": {
+				"wiki": "SlimBrowser"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slimjet",
+			"label": "Slimjet",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A Chromium-based browser from FlashPeak, the Texas company that also makes SlimBrowser"
+			},
+			"link": "https://en.wikipedia.org/wiki/SlimBrowser#Other_browsers",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sogou-browser",
+			"label": "Sogou Browser",
+			"wikidata": "Q11078345",
+			"aliases": [
+				"Sogou Explorer"
+			],
+			"explain": {
+				"standard": "A Chinese browser launched in 2008 by the tech company Sogou, which draws pages with both Chrome's and Internet Explorer's engines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sogou#Sogou_Browser",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iridium",
+			"label": "Iridium",
+			"wikidata": "Q21806435",
+			"aliases": [
+				"Iridium Browser"
+			],
+			"explain": {
+				"standard": "A free-software spin-off of Chromium, offered for Windows, macOS and Fedora Linux among other systems"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rekonq",
+			"label": "rekonq",
+			"wikidata": "Q284972",
+			"aliases": [],
+			"explain": {
+				"standard": "A free browser written in the C++ language, with its website and code hosted by the KDE project"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

@@ -1,0 +1,817 @@
+{
+	"id": "image-formats",
+	"title": "Picture file formats",
+	"rule": "curated",
+	"scope": "A file format for storing a still picture (a photograph or a drawing, as pixels or as shapes) that English Wikipedia's article on image file formats names among its raster formats, its vector formats or its metafile formats, or that its category of raster graphics file formats holds; a format for video, sound, text documents, 3D models or animation is not a member, and neither is a program or a kind of picture.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "jpeg",
+			"label": "JPEG",
+			"wikidata": "Q2195",
+			"aliases": [
+				"JPG",
+				"JPE",
+				"JGP",
+				"JPGE",
+				"JEPG",
+				"Joint Photographic Experts Group"
+			],
+			"explain": {
+				"standard": "Shrinks photos by discarding fine detail the eye is least sensitive to, and you choose how much to give up for a smaller file"
+			},
+			"link": "https://en.wikipedia.org/wiki/JPEG",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "JPEG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gif",
+			"label": "GIF",
+			"wikidata": "Q2192",
+			"aliases": [
+				"Graphics Interchange Format",
+				"animated gif",
+				"GFI"
+			],
+			"explain": {
+				"standard": "Limited to 256 colours per image, it caught on because its compression let pictures download over slow modems"
+			},
+			"link": "https://en.wikipedia.org/wiki/GIF",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "GIF"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apng",
+			"label": "APNG",
+			"wikidata": "Q433224",
+			"aliases": [
+				"Animated PNG",
+				"Animated Portable Network Graphics"
+			],
+			"explain": {
+				"standard": "Adds animation to PNG with full colour and smooth transparency, and still opens as an ordinary still PNG in programs that lack support"
+			},
+			"link": "https://en.wikipedia.org/wiki/APNG",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "APNG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jpeg-2000",
+			"label": "JPEG 2000",
+			"wikidata": "Q931783",
+			"aliases": [
+				"JP2",
+				"J2K"
+			],
+			"explain": {
+				"standard": "Compresses with wavelets instead of the method JPEG uses; in 2004 it was chosen as the way digital cinema stores video"
+			},
+			"link": "https://en.wikipedia.org/wiki/JPEG_2000",
+			"facts": {},
+			"lookup": {
+				"wiki": "JPEG 2000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webp",
+			"label": "WebP",
+			"wikidata": "Q62617958",
+			"aliases": [],
+			"explain": {
+				"standard": "Google's format from 2010, meant to replace JPEG, PNG and GIF on the web with smaller files that can also animate"
+			},
+			"link": "https://en.wikipedia.org/wiki/WebP",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "WebP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heif",
+			"label": "HEIF",
+			"wikidata": "Q24907733",
+			"aliases": [
+				"HEIC",
+				"High Efficiency Image File Format",
+				"High Efficiency Image Format"
+			],
+			"explain": {
+				"standard": "A container that can hold one picture or a whole burst of them, with the pictures squeezed the way video frames are"
+			},
+			"link": "https://en.wikipedia.org/wiki/High_Efficiency_Image_File_Format",
+			"facts": {},
+			"lookup": {
+				"wiki": "High Efficiency Image File Format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avif",
+			"label": "AVIF",
+			"wikidata": "Q59913607",
+			"aliases": [
+				"AV1 Image File Format"
+			],
+			"explain": {
+				"standard": "An open, royalty-free format that compresses pictures with the AV1 video method, made by the group behind AV1"
+			},
+			"link": "https://en.wikipedia.org/wiki/AVIF",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "AVIF"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jpeg-xl",
+			"label": "JPEG XL",
+			"wikidata": "Q72885392",
+			"aliases": [
+				"JXL"
+			],
+			"explain": {
+				"standard": "Can repack an existing JPEG into a smaller file and turn it back into the identical original, and also handles HDR pictures"
+			},
+			"link": "https://en.wikipedia.org/wiki/JPEG_XL",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "JPEG XL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jpeg-xr",
+			"label": "JPEG XR",
+			"wikidata": "Q1064039",
+			"aliases": [
+				"JXR",
+				"HD Photo",
+				"Windows Media Photo",
+				"WDP"
+			],
+			"explain": {
+				"standard": "Microsoft's HD Photo, turned into a JPEG standard; it became the preferred picture format for XPS documents"
+			},
+			"link": "https://en.wikipedia.org/wiki/JPEG_XR",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "JPEG XR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jfif",
+			"label": "JFIF",
+			"wikidata": "Q26329975",
+			"aliases": [
+				"JPEG File Interchange Format"
+			],
+			"explain": {
+				"standard": "One of the two wrappers JPEG data usually sits in, fixing details such as colour space and pixel shape"
+			},
+			"link": "https://en.wikipedia.org/wiki/JPEG_File_Interchange_Format",
+			"facts": {},
+			"lookup": {
+				"wiki": "JPEG File Interchange Format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiff",
+			"label": "TIFF",
+			"wikidata": "Q215106",
+			"aliases": [
+				"TIF",
+				"Tagged Image File Format",
+				"Tag Image File Format"
+			],
+			"explain": {
+				"standard": "Programs each support a different slice of its many options, hence the joke that TIFF means Thousands of Incompatible File Formats"
+			},
+			"link": "https://en.wikipedia.org/wiki/TIFF",
+			"facts": {},
+			"lookup": {
+				"wiki": "TIFF"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bmp",
+			"label": "BMP",
+			"wikidata": "Q192869",
+			"aliases": [
+				"Bitmap",
+				"Windows Bitmap",
+				"DIB"
+			],
+			"explain": {
+				"standard": "Usually stores every pixel uncompressed, so files run large, but its simplicity got it read on many operating systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/BMP_file_format",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "BMP file format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netpbm",
+			"label": "Netpbm",
+			"wikidata": "Q1890836",
+			"aliases": [
+				"PPM",
+				"PGM",
+				"PBM",
+				"PNM",
+				"PAM",
+				"Portable Pixmap",
+				"Portable Graymap",
+				"Portable Bitmap",
+				"Portable Anymap"
+			],
+			"explain": {
+				"standard": "A family of simple picture files; the first was made so a black-and-white bitmap could survive an email as plain text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netpbm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Netpbm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "psd",
+			"label": "PSD",
+			"wikidata": "Q2141903",
+			"aliases": [
+				"PSB",
+				"Photoshop Document",
+				"Photoshop file",
+				"Photoshop format"
+			],
+			"explain": {
+				"standard": "Photoshop's own format keeps every layer, mask and editable text; a PSD tops out at 30,000 pixels and 2 GB, and PSB lifts those limits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adobe_Photoshop#File_format",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xcf",
+			"label": "XCF",
+			"wikidata": "Q261907",
+			"aliases": [
+				"eXperimental Computing Facility",
+				"GIMP image",
+				"GIMP file"
+			],
+			"explain": {
+				"standard": "The GIMP editor's own format, saving every layer, selection, path and guide so a project reopens exactly as it was left"
+			},
+			"link": "https://en.wikipedia.org/wiki/XCF_(file_format)",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "XCF (file format)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bpg",
+			"label": "BPG",
+			"wikidata": "Q18640977",
+			"aliases": [
+				"Better Portable Graphics"
+			],
+			"explain": {
+				"standard": "Made in 2014 by programmer Fabrice Bellard as a JPEG replacement, built on the still-picture part of the HEVC video codec"
+			},
+			"link": "https://en.wikipedia.org/wiki/Better_Portable_Graphics",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Better Portable Graphics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fits",
+			"label": "FITS",
+			"wikidata": "Q1428303",
+			"aliases": [
+				"Flexible Image Transport System"
+			],
+			"explain": {
+				"standard": "The astronomers' format: it carries calibration details and where an image came from alongside the pixels, and dates from 1981"
+			},
+			"link": "https://en.wikipedia.org/wiki/FITS",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "FITS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flif",
+			"label": "FLIF",
+			"wikidata": "Q21104579",
+			"aliases": [
+				"Free Lossless Image Format"
+			],
+			"explain": {
+				"standard": "A lossless format that claimed to beat PNG and lossless WebP on file size, and whose ideas fed into JPEG XL"
+			},
+			"link": "https://en.wikipedia.org/wiki/Free_Lossless_Image_Format",
+			"facts": {},
+			"lookup": {
+				"wiki": "Free Lossless Image Format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ico",
+			"label": "ICO",
+			"wikidata": "Q729366",
+			"aliases": [
+				"Windows icon",
+				"icon file"
+			],
+			"explain": {
+				"standard": "Packs the same icon at several sizes and colour depths into one file, so Windows can pick the best fit for each use"
+			},
+			"link": "https://en.wikipedia.org/wiki/ICO_(file_format)",
+			"facts": {},
+			"lookup": {
+				"wiki": "ICO (file format)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icns",
+			"label": "ICNS",
+			"wikidata": "Q2858737",
+			"aliases": [
+				"Apple Icon Image",
+				"Apple icon"
+			],
+			"explain": {
+				"standard": "The Mac's icon format: one file holds an icon at sizes from 16 up to 512 points, plus doubled versions for sharp screens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Icon_Image_format",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apple Icon Image format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ilbm",
+			"label": "ILBM",
+			"wikidata": "Q2389386",
+			"aliases": [
+				"Interleaved Bitmap",
+				"IFF picture",
+				"Amiga IFF"
+			],
+			"explain": {
+				"standard": "Born on the Amiga computer, so its pictures are found in games ported from Amigas or drawn on one, from the late 80s and early 90s"
+			},
+			"link": "https://en.wikipedia.org/wiki/ILBM",
+			"facts": {},
+			"lookup": {
+				"wiki": "ILBM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pcx",
+			"label": "PCX",
+			"wikidata": "Q535473",
+			"aliases": [
+				"PiCture eXchange",
+				"PC Paintbrush"
+			],
+			"explain": {
+				"standard": "The native format of the DOS painting program PC Paintbrush, until BMP, JPEG and PNG overtook it as everyday standards"
+			},
+			"link": "https://en.wikipedia.org/wiki/PCX",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "PCX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pgf",
+			"label": "PGF",
+			"wikidata": "Q1374976",
+			"aliases": [
+				"Progressive Graphics File"
+			],
+			"explain": {
+				"standard": "Wavelet-based format built to replace JPEG, designed alongside JPEG 2000 but favouring speed over the smallest size"
+			},
+			"link": "https://en.wikipedia.org/wiki/Progressive_Graphics_File",
+			"facts": {},
+			"lookup": {
+				"wiki": "Progressive Graphics File"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tga",
+			"label": "TGA",
+			"wikidata": "Q1063976",
+			"aliases": [
+				"TARGA",
+				"Truevision TGA",
+				"Truevision TARGA"
+			],
+			"explain": {
+				"standard": "Created for the first PC graphics cards that could show true colour, which were aimed at professional computer image making"
+			},
+			"link": "https://en.wikipedia.org/wiki/Truevision_TGA",
+			"facts": {},
+			"lookup": {
+				"wiki": "Truevision TGA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qoi",
+			"label": "QOI",
+			"wikidata": "Q111843814",
+			"aliases": [
+				"Quite OK Image",
+				"Quite OK Image Format"
+			],
+			"explain": {
+				"standard": "A deliberately simple lossless format announced in November 2021 by Dominic Szablewski, and used by the GameMaker engine for textures"
+			},
+			"link": "https://en.wikipedia.org/wiki/QOI_(image_format)",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "QOI (image format)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "openexr",
+			"label": "OpenEXR",
+			"wikidata": "Q1341482",
+			"aliases": [
+				"EXR"
+			],
+			"explain": {
+				"standard": "Opened up by the film effects company Industrial Light & Magic: a high-dynamic-range format with many data channels per pixel"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenEXR",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenEXR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raw",
+			"label": "RAW",
+			"wikidata": "Q654383",
+			"aliases": [
+				"camera raw",
+				"CR2",
+				"CR3",
+				"NEF",
+				"ARW",
+				"ProRAW",
+				"Apple ProRAW",
+				"Apple RAW",
+				"raw image",
+				"raw photo"
+			],
+			"explain": {
+				"standard": "Holds a camera's unprocessed sensor data, so a photo is developed from it later; dozens of makers use their own versions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raw_image_format",
+			"facts": {},
+			"lookup": {
+				"wiki": "Raw image format"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "svg",
+			"label": "SVG",
+			"wikidata": "Q2078",
+			"aliases": [
+				"SVGZ",
+				"Scalable Vector Graphics"
+			],
+			"explain": {
+				"standard": "Draws pictures as shapes written in text, so they stay sharp at any size, can be gzip-compressed and can be scripted by web pages"
+			},
+			"link": "https://en.wikipedia.org/wiki/SVG",
+			"facts": {},
+			"lookup": {
+				"wiki": "SVG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ai",
+			"label": "AI",
+			"wikidata": "Q215016",
+			"aliases": [
+				"Adobe Illustrator",
+				"Adobe Illustrator Artwork",
+				"Illustrator file"
+			],
+			"explain": {
+				"standard": "Adobe's proprietary format for Illustrator drawings, which hold shapes instead of pixels"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adobe_Illustrator_Artwork",
+			"facts": {},
+			"lookup": {
+				"wiki": "Adobe Illustrator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cdr",
+			"label": "CDR",
+			"wikidata": null,
+			"aliases": [
+				"CorelDRAW file",
+				"CorelDRAW"
+			],
+			"explain": {
+				"standard": "The proprietary save format of the CorelDRAW drawing program, where each picture is kept as shapes and lines"
+			},
+			"link": "https://en.wikipedia.org/wiki/CorelDRAW",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cgm",
+			"label": "CGM",
+			"wikidata": "Q1122267",
+			"aliases": [
+				"Computer Graphics Metafile"
+			],
+			"explain": {
+				"standard": "An ISO standard that can mix vector drawings, pixels and text; taken up in technical illustration, then largely superseded by SVG and DXF"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_Graphics_Metafile",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer Graphics Metafile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wmf",
+			"label": "WMF",
+			"wikidata": "Q1072083",
+			"aliases": [
+				"Windows Metafile",
+				"EMF",
+				"Enhanced Metafile"
+			],
+			"explain": {
+				"standard": "A list of drawing commands that can hold vector shapes and bitmaps, introduced with Windows 3.0 and later replaced by the 32-bit EMF"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Metafile",
+			"facts": {},
+			"lookup": {
+				"wiki": "Windows Metafile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vml",
+			"label": "VML",
+			"wikidata": "Q1888930",
+			"aliases": [
+				"Vector Markup Language"
+			],
+			"explain": {
+				"standard": "An obsolete XML-based vector format used widely in Office 2007 documents; Microsoft expects sites to move to SVG instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vector_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vector Markup Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dng",
+			"label": "DNG",
+			"wikidata": "Q1224796",
+			"aliases": [
+				"Digital Negative",
+				"Adobe DNG"
+			],
+			"explain": {
+				"standard": "Adobe's open answer to the clutter of camera makers' private raw formats, launched in 2004 with a free converter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_Negative",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Digital Negative"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eps",
+			"label": "EPS",
+			"wikidata": "Q1047541",
+			"aliases": [
+				"Encapsulated PostScript"
+			],
+			"explain": {
+				"standard": "A PostScript page description that doubles as a graphics file, and the basis of the early Adobe Illustrator format"
+			},
+			"link": "https://en.wikipedia.org/wiki/Encapsulated_PostScript",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Encapsulated PostScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pict",
+			"label": "PICT",
+			"wikidata": "Q2044200",
+			"aliases": [
+				"Apple PICT",
+				"QuickDraw picture"
+			],
+			"explain": {
+				"standard": "The original Macintosh's standard metafile for passing graphics between programs, and the native format of QuickDraw"
+			},
+			"link": "https://en.wikipedia.org/wiki/PICT",
+			"facts": {},
+			"lookup": {
+				"wiki": "PICT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"png-format"
+	]
+}

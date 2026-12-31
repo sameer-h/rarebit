@@ -1,0 +1,4068 @@
+{
+	"id": "tech-animals",
+	"title": "Tech terms that are also animals",
+	"rule": "curated",
+	"scope": "An animal's name is an answer when a piece of technology goes by that word or has it as one of its words, as Snow Leopard, Camel case and Gorilla Glass do, and English Wikipedia describes it in an article or a section of one. A word for an animal's sex, age or breed counts (ram, poodle), and a plural is the same answer. A name that only hides an animal inside another word, a creature of legend, an extinct animal, a mascot that is only a drawing and a company do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "mouse",
+			"label": "Mouse",
+			"wikidata": "Q7987",
+			"aliases": [
+				"Mice",
+				"Mouses",
+				"Computer mouse",
+				"Mouse pointer"
+			],
+			"explain": {
+				"standard": "Hand-held pointer first called a mouse in a 1965 paper, probably because its cord looked like a tail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_mouse",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer mouse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bug",
+			"label": "Bug",
+			"wikidata": "Q179550",
+			"aliases": [
+				"Bugs",
+				"Computer bug",
+				"Software bug"
+			],
+			"explain": {
+				"standard": "A fault in a program; Grace Hopper popularised a tale of a moth stuck in a Harvard computer's relay in about 1947"
+			},
+			"link": "https://en.wikipedia.org/wiki/Software_bug",
+			"facts": {},
+			"lookup": {
+				"wiki": "Software bug"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spider",
+			"label": "Spider",
+			"wikidata": "Q45842",
+			"aliases": [
+				"Spiders",
+				"Web spider",
+				"Spiderbot"
+			],
+			"explain": {
+				"standard": "A program that follows links from page to page so a search engine can index the web"
+			},
+			"link": "https://en.wikipedia.org/wiki/Web_crawler",
+			"facts": {},
+			"lookup": {
+				"wiki": "Web crawler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "python",
+			"label": "Python",
+			"wikidata": "Q28865",
+			"aliases": [
+				"Python language",
+				"Python 3",
+				"Phyton",
+				"Python snake",
+				"pythons"
+			],
+			"explain": {
+				"standard": "Named after the comedy troupe Monty Python, not the snake; its examples use spam and eggs as a nod to a sketch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+			"facts": {
+				"namedAfter": "Monty Python"
+			},
+			"lookup": {
+				"wiki": "Python (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cat",
+			"label": "Cat",
+			"wikidata": "Q300918",
+			"aliases": [
+				"Cat command",
+				"Unix cat",
+				"Cats"
+			],
+			"explain": {
+				"standard": "Command that prints a file's contents to the screen; its name is short for catenate, a form of concatenate"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cat_(Unix)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cat (Unix)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fish-shell",
+			"label": "Fish",
+			"wikidata": "Q307263",
+			"aliases": [
+				"Fish shell",
+				"Friendly interactive shell",
+				"fishes"
+			],
+			"explain": {
+				"standard": "A friendlier way to type commands to your computer; its name means friendly interactive shell, and it suggests commands as you type"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fish_(Unix_shell)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fish (Unix shell)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slug",
+			"label": "Slug",
+			"wikidata": "Q99601940",
+			"aliases": [
+				"URL slug",
+				"Slugs"
+			],
+			"explain": {
+				"standard": "The readable last part of a web address; the word comes from newsrooms, where a slug is a short label for a story"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clean_URL#Slug",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fox",
+			"label": "Fox",
+			"wikidata": "Q863984",
+			"aliases": [
+				"FOX toolkit",
+				"Foxes"
+			],
+			"explain": {
+				"standard": "A toolkit of buttons and windows for building programs; the letters are short for Free Objects for X"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fox_toolkit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fox toolkit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turtle",
+			"label": "Turtle",
+			"wikidata": "Q1501371",
+			"aliases": [
+				"Turtle graphics",
+				"Logo turtle",
+				"turtles"
+			],
+			"explain": {
+				"standard": "The little drawing pointer of the Logo language, modelled on a floor robot that drew lines with a pen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Turtle_graphics",
+			"facts": {},
+			"lookup": {
+				"wiki": "Turtle graphics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "canary",
+			"label": "Canary",
+			"wikidata": null,
+			"aliases": [
+				"Stack canary",
+				"Canary value",
+				"Canary word",
+				"Canaries"
+			],
+			"explain": {
+				"standard": "A hidden marker value that raises the alarm if a program's memory has been overwritten, named for coal-mine canaries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Buffer_overflow_protection#Canaries",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swift",
+			"label": "Swift",
+			"wikidata": "Q17118377",
+			"aliases": [
+				"Swift language",
+				"Apple Swift",
+				"swifts"
+			],
+			"explain": {
+				"standard": "Apple's language for building iPhone and Mac apps, first released in June 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swift_(programming_language)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Swift (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pike",
+			"label": "Pike",
+			"wikidata": "Q1572341",
+			"aliases": [
+				"Pike language",
+				"pikes"
+			],
+			"explain": {
+				"standard": "A programming language renamed in 1996, now at the heart of the servers behind the Opera Mini phone browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pike_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pike (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "squirrel",
+			"label": "Squirrel",
+			"wikidata": "Q1200182",
+			"aliases": [
+				"Squirrel language",
+				"squirrels"
+			],
+			"explain": {
+				"standard": "A small scripting language made for video games; Portal 2 and Left 4 Dead 2 use it to script events"
+			},
+			"link": "https://en.wikipedia.org/wiki/Squirrel_(programming_language)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Squirrel (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cobra",
+			"label": "Cobra",
+			"wikidata": "Q608565",
+			"aliases": [
+				"Cobra language",
+				"cobras"
+			],
+			"explain": {
+				"standard": "A discontinued programming language that borrowed ideas from Python and C#; it was opened up as free software in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cobra_(programming_language)",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Cobra (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chicken-scheme",
+			"label": "Chicken",
+			"wikidata": "Q283456",
+			"aliases": [
+				"Chicken Scheme",
+				"chickens"
+			],
+			"explain": {
+				"standard": "A translator for Scheme, an old programming language, that first converts programs into the widely used language C"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chicken_(Scheme_implementation)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chicken (Scheme implementation)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ox",
+			"label": "Ox",
+			"wikidata": "Q16976264",
+			"aliases": [
+				"Ox language",
+				"Oxen"
+			],
+			"explain": {
+				"standard": "A matrix-based language built for economists' number-crunching, written by Jurgen Doornik"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ox_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ox (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gopher",
+			"label": "Gopher",
+			"wikidata": "Q322654",
+			"aliases": [
+				"Gopher protocol",
+				"gophers"
+			],
+			"explain": {
+				"standard": "A menu-based way to browse documents before the web; its name puns on the University of Minnesota's gopher mascot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gopher_(protocol)",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Gopher (protocol)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anaconda",
+			"label": "Anaconda",
+			"wikidata": "Q18209310",
+			"aliases": [
+				"Anaconda Python",
+				"Anaconda distribution",
+				"anacondas"
+			],
+			"explain": {
+				"standard": "A ready-made bundle of Python and data-science tools from a company founded in 2012 that reports about 50 million users"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anaconda_(software_company)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Anaconda (software company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mamba",
+			"label": "Mamba",
+			"wikidata": "Q124362453",
+			"aliases": [
+				"Mamba model",
+				"Mamba architecture",
+				"mambas"
+			],
+			"explain": {
+				"standard": "An AI design from Carnegie Mellon and Princeton researchers for very long inputs, an alternative to the design most chatbots use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mamba_(deep_learning_architecture)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mamba (deep learning architecture)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "llama",
+			"label": "Llama",
+			"wikidata": "Q116894231",
+			"aliases": [
+				"Llama model",
+				"Meta Llama",
+				"llamas",
+				"Lamma"
+			],
+			"explain": {
+				"standard": "Meta's family of text-writing AI models since 2023; the name was later spelled out as Large Language Model Meta AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Llama_(language_model)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Llama (language model)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alpaca",
+			"label": "Alpaca",
+			"wikidata": "Q141457112",
+			"aliases": [
+				"Stanford Alpaca",
+				"alpacas"
+			],
+			"explain": {
+				"standard": "Stanford's 2023 chatbot, made by retraining a small Llama model on example conversations for under 500 dollars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stanford_Alpaca",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Stanford Alpaca"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vicuna",
+			"label": "Vicuna",
+			"wikidata": "Q123739038",
+			"aliases": [
+				"Vicuna LLM",
+				"Vicuna model",
+				"vicunas"
+			],
+			"explain": {
+				"standard": "A chatbot trained by the LMSYS group starting from Meta's model, with a free online demo for non-commercial use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vicuna_LLM",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vicuna LLM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chinchilla",
+			"label": "Chinchilla",
+			"wikidata": "Q116470626",
+			"aliases": [
+				"Chinchilla model",
+				"DeepMind Chinchilla",
+				"chinchillas"
+			],
+			"explain": {
+				"standard": "DeepMind's 2022 text AI, trained on four times as much text as the earlier Gopher and scoring better on a broad test"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chinchilla_(language_model)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Chinchilla (language model)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "owl",
+			"label": "OWL",
+			"wikidata": "Q826165",
+			"aliases": [
+				"Web Ontology Language",
+				"Owls"
+			],
+			"explain": {
+				"standard": "A language for describing how things relate to each other; the acronym was picked because it is easy to say and suggests wisdom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Web_Ontology_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Web Ontology Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "penguin",
+			"label": "Penguin",
+			"wikidata": "Q1537688",
+			"aliases": [
+				"Google Penguin",
+				"Penguin update",
+				"penguins"
+			],
+			"explain": {
+				"standard": "A 2012 crackdown by Google on websites that had climbed its results using artificially built links"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Penguin",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Google Penguin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panda",
+			"label": "Panda",
+			"wikidata": "Q15967387",
+			"aliases": [
+				"Pandas",
+				"Google Panda",
+				"Python pandas",
+				"Pandas library"
+			],
+			"explain": {
+				"standard": "The Python library for working with spreadsheet-like tables, named from panel data; Google also had a Panda update in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pandas_(software)",
+			"facts": {
+				"namedAfter": "panel data"
+			},
+			"lookup": {
+				"wiki": "Pandas (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hummingbird",
+			"label": "Hummingbird",
+			"wikidata": "Q15070207",
+			"aliases": [
+				"Google Hummingbird",
+				"hummingbirds"
+			],
+			"explain": {
+				"standard": "Google's 2013 rewrite of how search understands a whole question, named for the bird's speed and precision"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Hummingbird",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Google Hummingbird"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pigeon",
+			"label": "Pigeon",
+			"wikidata": "Q18125186",
+			"aliases": [
+				"Google Pigeon",
+				"pigeons"
+			],
+			"explain": {
+				"standard": "In July 2014 Google began weighing how near you stand to a business much more heavily in local results"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Pigeon",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Google Pigeon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "possum",
+			"label": "Possum",
+			"wikidata": null,
+			"aliases": [
+				"Google Possum",
+				"Possum update",
+				"possums"
+			],
+			"explain": {
+				"standard": "Since 2016, when several businesses share an address and category, Google's local search shows only one of them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Local_search_engine_optimisation#Possum_update",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cheetah",
+			"label": "Cheetah",
+			"wikidata": "Q912481",
+			"aliases": [
+				"Mac OS X Cheetah",
+				"Mac OS X 10.0",
+				"cheetahs"
+			],
+			"explain": {
+				"standard": "The first Mac OS X, from March 2001 and the first of Apple's cat-named releases; it shipped without CD burning or DVD playback"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_10.0",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Mac OS X 10.0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "puma",
+			"label": "Puma",
+			"wikidata": "Q478451",
+			"aliases": [
+				"Mac OS X Puma",
+				"Mac OS X 10.1",
+				"Puma web server",
+				"pumas",
+				"Pumma"
+			],
+			"explain": {
+				"standard": "Apple's free September 2001 follow-up to the first Mac OS X, whose team called it one fast cat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_10.1",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Mac OS X 10.1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panther",
+			"label": "Panther",
+			"wikidata": "Q747434",
+			"aliases": [
+				"Mac OS X 10.3",
+				"panthers"
+			],
+			"explain": {
+				"standard": "The 2003 Mac release that swapped Internet Explorer for Safari and brought Exposé, a way to spread out every open window"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Panther",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Mac OS X Panther"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiger",
+			"label": "Tiger",
+			"wikidata": "Q693478",
+			"aliases": [
+				"Mac OS X 10.4",
+				"tigers"
+			],
+			"explain": {
+				"standard": "The April 2005 Mac release with Spotlight search, and the first Apple system able to run on Intel-based Macs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Tiger",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Mac OS X Tiger"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leopard",
+			"label": "Leopard",
+			"wikidata": "Q222996",
+			"aliases": [
+				"Mac OS X 10.5",
+				"leopards",
+				"Lepord",
+				"Leapord"
+			],
+			"explain": {
+				"standard": "Time Machine backups and Spaces, virtual desktops you flip between, arrived with this 2007 Mac release"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Leopard",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Mac OS X Leopard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lion",
+			"label": "Lion",
+			"wikidata": "Q476915",
+			"aliases": [
+				"Mac OS X Lion",
+				"Mac OS X 10.7",
+				"lions",
+				"Lyon"
+			],
+			"explain": {
+				"standard": "The Mac release that brought full-screen apps and Launchpad, an iPhone-style grid of apps, and first went on sale as a download"
+			},
+			"link": "https://en.wikipedia.org/wiki/OS_X_Lion",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "OS X Lion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bobcat",
+			"label": "Bobcat",
+			"wikidata": "Q1195569",
+			"aliases": [
+				"AMD Bobcat",
+				"bobcats"
+			],
+			"explain": {
+				"standard": "AMD's low-power processor design for netbooks and cheap laptops, followed by the Jaguar and Puma designs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bobcat_(microarchitecture)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bobcat (microarchitecture)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dolphin",
+			"label": "Dolphin",
+			"wikidata": "Q1236429",
+			"aliases": [
+				"Dolphin emulator",
+				"Dolphin emu",
+				"Dolphin file manager",
+				"dolphins",
+				"Dolfin"
+			],
+			"explain": {
+				"standard": "A free program for playing GameCube and Wii games on a computer, named after the GameCube's development codename"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dolphin_(emulator)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Dolphin (emulator)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orca",
+			"label": "Orca",
+			"wikidata": "Q1486012",
+			"aliases": [
+				"Orca screen reader",
+				"orcas",
+				"Orka"
+			],
+			"explain": {
+				"standard": "A screen reader that speaks the screen aloud for blind users; its name follows a habit of naming them after sea creatures"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orca_(assistive_technology)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Orca (assistive technology)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "squid",
+			"label": "Squid",
+			"wikidata": "Q841783",
+			"aliases": [
+				"Squid proxy",
+				"squids"
+			],
+			"explain": {
+				"standard": "A caching proxy that remembers web pages and files so a group of people can fetch them faster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Squid_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Squid (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gecko",
+			"label": "Gecko",
+			"wikidata": "Q487834",
+			"aliases": [
+				"Gecko engine",
+				"geckos"
+			],
+			"explain": {
+				"standard": "The engine that draws web pages in Firefox; it was first unveiled under the name Raptor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gecko_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gecko (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rhino",
+			"label": "Rhino",
+			"wikidata": "Q585603",
+			"aliases": [
+				"Rhino JavaScript",
+				"Rhino JS",
+				"rhinos"
+			],
+			"explain": {
+				"standard": "A JavaScript engine written in Java, started at Netscape back in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rhino_(JavaScript_engine)",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Rhino (JavaScript engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "camel",
+			"label": "Camel",
+			"wikidata": "Q616626",
+			"aliases": [
+				"Apache Camel",
+				"Camel case",
+				"camels"
+			],
+			"explain": {
+				"standard": "A Java toolkit that links applications together, with over 350 ready-made connectors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Camel",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Camel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pig",
+			"label": "Pig",
+			"wikidata": "Q7193204",
+			"aliases": [
+				"Apache Pig",
+				"Pigs"
+			],
+			"explain": {
+				"standard": "A tool for big-data jobs on Hadoop; a researcher blurted out the name Pig, and its language became Pig Latin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Pig",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Pig"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ant",
+			"label": "Ant",
+			"wikidata": "Q385970",
+			"aliases": [
+				"Apache Ant",
+				"Ants"
+			],
+			"explain": {
+				"standard": "A Java build tool whose name stands for Another Neat Tool; it was created to build Tomcat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Ant",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Apache Ant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "impala",
+			"label": "Impala",
+			"wikidata": "Q16043862",
+			"aliases": [
+				"Apache Impala",
+				"impalas"
+			],
+			"explain": {
+				"standard": "A fast SQL engine for Hadoop data, described as the open-source answer to Google's F1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Impala",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Impala"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "capybara",
+			"label": "Capybara",
+			"wikidata": "Q22907042",
+			"aliases": [
+				"Capybara library",
+				"capybaras"
+			],
+			"explain": {
+				"standard": "A Ruby library that tests websites by acting out what a real user would do"
+			},
+			"link": "https://en.wikipedia.org/wiki/Capybara_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Capybara (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moose",
+			"label": "Moose",
+			"wikidata": "Q6908549",
+			"aliases": [
+				"Moose Perl"
+			],
+			"explain": {
+				"standard": "An add-on for the Perl language that adds modern ways of structuring programs and makes them less tedious to write"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moose_(Perl)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Moose (Perl)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "armadillo",
+			"label": "Armadillo",
+			"wikidata": "Q4792536",
+			"aliases": [
+				"Armadillo library",
+				"armadillos"
+			],
+			"explain": {
+				"standard": "A C++ library for matrix maths, aimed at scientists and engineers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Armadillo_(C++_library)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Armadillo (C++ library)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bison",
+			"label": "Bison",
+			"wikidata": "Q1071969",
+			"aliases": [
+				"GNU Bison",
+				"bisons"
+			],
+			"explain": {
+				"standard": "A GNU tool that turns a description of a language's grammar into a program that reads it, first written in 1985"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Bison",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "GNU Bison"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gentoo",
+			"label": "Gentoo",
+			"wikidata": "Q170378",
+			"aliases": [
+				"Gentoo Linux",
+				"gentoos"
+			],
+			"explain": {
+				"standard": "A Linux system named after the fastest-swimming penguin, to hint that it can be tuned for speed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gentoo_Linux",
+			"facts": {
+				"namedAfter": "gentoo penguin"
+			},
+			"lookup": {
+				"wiki": "Gentoo Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parrot",
+			"label": "Parrot",
+			"wikidata": "Q1354914",
+			"aliases": [
+				"Parrot VM",
+				"Parrot OS",
+				"parrots"
+			],
+			"explain": {
+				"standard": "A discontinued project to build one engine that could run many scripting languages quickly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parrot_virtual_machine",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parrot virtual machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eagle",
+			"label": "Eagle",
+			"wikidata": "Q954781",
+			"aliases": [
+				"Autodesk Eagle",
+				"CadSoft Eagle",
+				"Eagle CAD",
+				"eagles"
+			],
+			"explain": {
+				"standard": "Software for laying out circuit boards, with a name that spells out Easily Applicable Graphical Layout Editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/EAGLE_(program)",
+			"facts": {},
+			"lookup": {
+				"wiki": "EAGLE (program)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "osprey",
+			"label": "Osprey",
+			"wikidata": "Q124250083",
+			"aliases": [
+				"IBM Osprey",
+				"ospreys"
+			],
+			"explain": {
+				"standard": "A quantum computer chip with 433 qubits, the units that hold its data, shown by IBM in November 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Osprey",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "IBM Osprey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heron",
+			"label": "Heron",
+			"wikidata": "Q124016821",
+			"aliases": [
+				"IBM Heron",
+				"Hardy Heron",
+				"herons"
+			],
+			"explain": {
+				"standard": "IBM's 156-qubit quantum computer chip of December 2023; Ubuntu 8.04, Hardy Heron, of April 2008 shares the name"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Heron",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "IBM Heron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "condor",
+			"label": "Condor",
+			"wikidata": "Q124250093",
+			"aliases": [
+				"IBM Condor",
+				"condors"
+			],
+			"explain": {
+				"standard": "IBM's 1,121-qubit quantum computer chip, shown in December 2023, with over a mile of cryogenic wiring"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Condor",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "IBM Condor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sparrow",
+			"label": "Sparrow",
+			"wikidata": "Q7573755",
+			"aliases": [
+				"Sparrow mail",
+				"sparrows"
+			],
+			"explain": {
+				"standard": "A popular Mac and iPhone email app that Google bought in 2012 and then stopped developing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sparrow_(email_client)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sparrow (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "toad",
+			"label": "Toad",
+			"wikidata": "Q1755829",
+			"aliases": [
+				"Toad for Oracle",
+				"toads"
+			],
+			"explain": {
+				"standard": "A database tool whose name began as TOAD, short for Tool for Oracle Application Developers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Toad_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Toad (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meerkat",
+			"label": "Meerkat",
+			"wikidata": "Q19599483",
+			"aliases": [
+				"Meerkat live",
+				"Maverick Meerkat",
+				"meerkats"
+			],
+			"explain": {
+				"standard": "A live-video app Twitter cut off weeks after launch; Ubuntu 10.10 was also Maverick Meerkat, in October 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meerkat_(app)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Meerkat (app)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marlin",
+			"label": "Marlin",
+			"wikidata": "Q56290151",
+			"aliases": [
+				"Marlin firmware",
+				"marlins"
+			],
+			"explain": {
+				"standard": "Open-source firmware behind many 3D printers; it dates from 2011, when it was made for RepRap and Ultimaker machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marlin_(firmware)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Marlin (firmware)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stingray",
+			"label": "Stingray",
+			"wikidata": "Q7617439",
+			"aliases": [
+				"Stingray phone tracker",
+				"Stonking Stingray",
+				"stingrays"
+			],
+			"explain": {
+				"standard": "A device posing as a phone mast so phones connect to it; Stonking Stingray is also the Ubuntu 26.10 of October 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stingray_phone_tracker",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stingray phone tracker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mantis",
+			"label": "Mantis",
+			"wikidata": "Q1421571",
+			"aliases": [
+				"MantisBT",
+				"Mantis Bug Tracker",
+				"mantises"
+			],
+			"explain": {
+				"standard": "A free bug-tracking website, written mostly in PHP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mantis_Bug_Tracker",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mantis Bug Tracker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "barracuda",
+			"label": "Barracuda",
+			"wikidata": "Q4049217",
+			"aliases": [
+				"Seagate Barracuda",
+				"barracudas"
+			],
+			"explain": {
+				"standard": "A Seagate hard-drive line from 1993 whose first drive was the first with a 7,200 rpm spindle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seagate_Barracuda",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Seagate Barracuda"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnu-zebra",
+			"label": "Zebra",
+			"wikidata": "Q2633122",
+			"aliases": [
+				"GNU Zebra",
+				"zebras"
+			],
+			"explain": {
+				"standard": "Discontinued software that made an ordinary computer act as a network router, steering internet traffic"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Zebra",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU Zebra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weka",
+			"label": "Weka",
+			"wikidata": "Q115494",
+			"aliases": [
+				"Weka software",
+				"wekas"
+			],
+			"explain": {
+				"standard": "A machine-learning toolkit built at New Zealand's University of Waikato; its logo is a weka, a native bird"
+			},
+			"link": "https://en.wikipedia.org/wiki/Weka_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Weka (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cassowary",
+			"label": "Cassowary",
+			"wikidata": "Q5049513",
+			"aliases": [
+				"Cassowary solver",
+				"cassowaries"
+			],
+			"explain": {
+				"standard": "A toolkit that solves sets of layout-style rules, treating some as must-haves and others as preferences"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cassowary_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cassowary (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kea",
+			"label": "Kea",
+			"wikidata": "Q28452593",
+			"aliases": [
+				"Kea DHCP",
+				"Keas"
+			],
+			"explain": {
+				"standard": "A free program that hands out network addresses to devices joining a network, made by the group behind the older ISC DHCP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kea_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kea (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "boa",
+			"label": "Boa",
+			"wikidata": "Q887466",
+			"aliases": [
+				"Boa web server",
+				"Boas"
+			],
+			"explain": {
+				"standard": "A tiny web server for embedded gadgets, unmaintained since 2005 yet still found in devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Boa_(web_server)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Boa (web server)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bear",
+			"label": "Bear",
+			"wikidata": "Q114833828",
+			"aliases": [
+				"Bear notes",
+				"bears"
+			],
+			"explain": {
+				"standard": "A note-taking app for Apple devices whose notes are written in Markdown"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bear_(app)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bear (app)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wombat",
+			"label": "Wombat",
+			"wikidata": "Q8030786",
+			"aliases": [
+				"Wombat OS",
+				"wombats"
+			],
+			"explain": {
+				"standard": "A version of Linux made for small embedded gadgets, running on top of a separate base layer called L4"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wombat_(operating_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wombat (operating system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seahorse",
+			"label": "Seahorse",
+			"wikidata": "Q2314628",
+			"aliases": [
+				"Passwords and Secrets",
+				"seahorses"
+			],
+			"explain": {
+				"standard": "A GNOME app for managing passwords and encryption keys, now branded Passwords and Secrets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seahorse_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Seahorse (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "newt",
+			"label": "Newt",
+			"wikidata": "Q7019929",
+			"aliases": [
+				"Newt library",
+				"newts"
+			],
+			"explain": {
+				"standard": "A library for drawing windows and buttons in a text terminal, first built for Red Hat Linux's installer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Newt_(programming_library)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Newt (programming library)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mule",
+			"label": "Mule",
+			"wikidata": "Q935976",
+			"aliases": [
+				"Mule ESB",
+				"mules"
+			],
+			"explain": {
+				"standard": "A Java platform from MuleSoft that connects different programs and services to each other"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mule_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mule (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hare",
+			"label": "Hare",
+			"wikidata": "Q5656691",
+			"aliases": [
+				"Hare virus",
+				"hares"
+			],
+			"explain": {
+				"standard": "A 1996 virus that infected DOS and Windows 95 files and wiped the hard disk on two set dates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hare_(computer_virus)",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Hare (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rabbit",
+			"label": "Rabbit",
+			"wikidata": "Q524059",
+			"aliases": [
+				"Rabbit virus",
+				"rabbits"
+			],
+			"explain": {
+				"standard": "Another name for a fork bomb, a program that keeps copying itself until the computer runs out of resources"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fork_bomb",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fork bomb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bonobo",
+			"label": "Bonobo",
+			"wikidata": "Q892845",
+			"aliases": [
+				"bonobos"
+			],
+			"explain": {
+				"standard": "An old GNOME toolkit for building programs from reusable parts, such as a spreadsheet embedded in a text document"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bonobo_(GNOME)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bonobo (GNOME)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lark",
+			"label": "Lark",
+			"wikidata": "Q104845845",
+			"aliases": [
+				"Lark Suite",
+				"larks"
+			],
+			"explain": {
+				"standard": "An office chat and document suite from ByteDance that opened to the public in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lark_(software)",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Lark (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "finch",
+			"label": "Finch",
+			"wikidata": "Q16927775",
+			"aliases": [
+				"Finch chat",
+				"finches"
+			],
+			"explain": {
+				"standard": "A chat client that runs in a text terminal and talks to many messaging services at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Finch_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Finch (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nightingale",
+			"label": "Nightingale",
+			"wikidata": "Q2519197",
+			"aliases": [
+				"Nightingale player",
+				"nightingales"
+			],
+			"explain": {
+				"standard": "A free music player for Linux, Windows and Mac that grew out of the Songbird player's code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nightingale_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nightingale (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lemur",
+			"label": "Lemur",
+			"wikidata": "Q6521596",
+			"aliases": [
+				"JazzMutant Lemur",
+				"lemurs"
+			],
+			"explain": {
+				"standard": "A touchscreen controller for music gear from the French firm JazzMutant, discontinued in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lemur_(input_device)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lemur (input device)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "salmon",
+			"label": "Salmon",
+			"wikidata": "Q7405485",
+			"aliases": [
+				"Salmon protocol",
+				"salmons"
+			],
+			"explain": {
+				"standard": "A protocol meant to let comments on a blog post travel between the site and the feed readers following it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Salmon_(protocol)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Salmon (protocol)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chipmunk",
+			"label": "Chipmunk",
+			"wikidata": "Q2963864",
+			"aliases": [
+				"Chipmunk2D",
+				"Chipmunk physics",
+				"chipmunks"
+			],
+			"explain": {
+				"standard": "A 2D physics engine for games, written in C and designed to be light and fast"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chipmunk_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chipmunk (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnat",
+			"label": "GNAT",
+			"wikidata": "Q180760",
+			"aliases": [
+				"GNU NYU Ada Translator",
+				"gnats"
+			],
+			"explain": {
+				"standard": "A free compiler for the Ada language, part of the GCC family; it began with a US Air Force contract in 1992"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNAT",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "GNAT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firefly",
+			"label": "Firefly",
+			"wikidata": "Q120487902",
+			"aliases": [
+				"Adobe Firefly",
+				"fireflies"
+			],
+			"explain": {
+				"standard": "Adobe's AI tool for making images and video; a public beta began in March 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adobe_Firefly",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Adobe Firefly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wildcat",
+			"label": "Wildcat",
+			"wikidata": "Q8000988",
+			"aliases": [
+				"Wildcat BBS",
+				"wildcats"
+			],
+			"explain": {
+				"standard": "In the dial-up era this bulletin-board software had more than 35,000 deployments by late 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wildcat!_BBS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wildcat! BBS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mongoose",
+			"label": "Mongoose",
+			"wikidata": "Q107481233",
+			"aliases": [
+				"Mongoose JS",
+				"Mongoose ODM",
+				"mongooses"
+			],
+			"explain": {
+				"standard": "A JavaScript code library that connects web programs to a MongoDB database and checks that stored data has the right shape"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mongoose_(MongoDB)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mongoose (MongoDB)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "falcon",
+			"label": "Falcon",
+			"wikidata": "Q753619",
+			"aliases": [
+				"Atari Falcon",
+				"Falcon030",
+				"falcons"
+			],
+			"explain": {
+				"standard": "Atari's last personal computer, the Falcon030 of 1992, built around a Motorola 68030 chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_Falcon",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Atari Falcon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hydra",
+			"label": "Hydra",
+			"wikidata": "Q1454352",
+			"aliases": [
+				"THC Hydra",
+				"hydras"
+			],
+			"explain": {
+				"standard": "A security testers' tool that fires off huge numbers of username and password guesses at a login to show how weak it is"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hydra_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hydra (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snake",
+			"label": "Snake",
+			"wikidata": "Q124517854",
+			"aliases": [
+				"Snake game",
+				"Nokia Snake",
+				"Snakes",
+				"Snake case"
+			],
+			"explain": {
+				"standard": "The game that came on the 1998 Nokia 6110: steer a growing snake around the screen; Nokia counts 350 million copies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snake_(1998_video_game)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Snake (1998 video game)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ostrich",
+			"label": "Ostrich",
+			"wikidata": "Q1472662",
+			"aliases": [
+				"Ostriches"
+			],
+			"explain": {
+				"standard": "Named for the bird said to bury its head in the sand: ignore a rare problem, as Unix and Windows do with some freezes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ostrich_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ostrich algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pony",
+			"label": "Pony",
+			"wikidata": "Q51160093",
+			"aliases": [
+				"Ponies"
+			],
+			"explain": {
+				"standard": "A programming language built from independent actors that message each other, designed so programs cannot trip over shared data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pony_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pony (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "poodle",
+			"label": "POODLE",
+			"wikidata": "Q18274255",
+			"aliases": [
+				"Poodle attack",
+				"Poodle vulnerability",
+				"poodles"
+			],
+			"explain": {
+				"standard": "A 2014 flaw, found by Google researchers, in an old form of web encryption that could expose data meant to stay hidden"
+			},
+			"link": "https://en.wikipedia.org/wiki/POODLE",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "POODLE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ram",
+			"label": "RAM",
+			"wikidata": "Q5295",
+			"aliases": [
+				"Random access memory",
+				"Rams",
+				"RAM memory",
+				"DRAM"
+			],
+			"explain": {
+				"standard": "Your computer's short-term working memory; whatever is held in it is lost when the power goes off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Random-access_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Random-access memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aardvark",
+			"label": "Aardvark",
+			"wikidata": "Q3631285",
+			"aliases": [
+				"Artful Aardvark",
+				"aardvarks"
+			],
+			"explain": {
+				"standard": "A service that sent your question to someone who could answer it, bought by Google in 2010; Ubuntu 17.10 was Artful Aardvark"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aardvark_(search_engine)",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Aardvark (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crab",
+			"label": "Crab",
+			"wikidata": "Q3696410",
+			"aliases": [
+				"Crab cipher",
+				"Crabs"
+			],
+			"explain": {
+				"standard": "A 1993 cipher made to show that tricks from hash functions can scramble data fast; it was never meant for real use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crab_(cipher)",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Crab (cipher)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "octopus",
+			"label": "Octopus",
+			"wikidata": "Q7077081",
+			"aliases": [
+				"Octopuses",
+				"Octopi"
+			],
+			"explain": {
+				"standard": "Free scientific software that uses quantum mechanics to calculate how molecules and solids behave"
+			},
+			"link": "https://en.wikipedia.org/wiki/Octopus_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Octopus (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shark",
+			"label": "Shark",
+			"wikidata": null,
+			"aliases": [
+				"Sharks"
+			],
+			"explain": {
+				"standard": "Apple's old tool for finding what makes a program slow, by sampling it as it runs; Instruments replaced it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Developer_Tools#Shark",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kiwi",
+			"label": "KIWI",
+			"wikidata": "Q6331221",
+			"aliases": [
+				"Kiwi openSUSE",
+				"Kiwis"
+			],
+			"explain": {
+				"standard": "A tool that builds ready-to-boot Linux system images for real machines and virtual ones; SUSE, IBM and Dell use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/KIWI_(openSUSE)",
+			"facts": {},
+			"lookup": {
+				"wiki": "KIWI (openSUSE)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kudu",
+			"label": "Kudu",
+			"wikidata": "Q28915356",
+			"aliases": [
+				"Kudus",
+				"Kinetic Kudu"
+			],
+			"explain": {
+				"standard": "A storage system for fast analysis of huge data tables, 1.0 in 2016; Ubuntu 22.10 was Kinetic Kudu, in October 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Kudu",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Apache Kudu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snow-leopard",
+			"label": "Snow Leopard",
+			"wikidata": "Q381215",
+			"aliases": [
+				"Mac OS X 10.6",
+				"Snow Leopards"
+			],
+			"explain": {
+				"standard": "Marketed as having zero new features, this 2009 Mac release rewrote much of the system to be leaner and cost just US$29"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Snow_Leopard",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Mac OS X Snow Leopard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mountain-lion",
+			"label": "Mountain Lion",
+			"wikidata": "Q63734",
+			"aliases": [
+				"Mac OS X 10.8",
+				"Mountain Lions"
+			],
+			"explain": {
+				"standard": "The 2012 Mac release that copied Notification Center from the iPhone and began Apple's habit of a new version every year"
+			},
+			"link": "https://en.wikipedia.org/wiki/OS_X_Mountain_Lion",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "OS X Mountain Lion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "copy-on-write",
+			"label": "COW",
+			"wikidata": "Q1131607",
+			"aliases": [
+				"Cows",
+				"Copy on write"
+			],
+			"explain": {
+				"standard": "Short for copy-on-write: programs share one copy of data until one of them changes it, and only then is a private copy made"
+			},
+			"link": "https://en.wikipedia.org/wiki/Copy-on-write",
+			"facts": {},
+			"lookup": {
+				"wiki": "Copy-on-write"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asp",
+			"label": "ASP",
+			"wikidata": "Q344266",
+			"aliases": [
+				"Asps",
+				"Active Server Pages",
+				"Classic ASP"
+			],
+			"explain": {
+				"standard": "Microsoft's first language and engine for building web pages on the server, released in December 1996 and replaced by ASP.NET"
+			},
+			"link": "https://en.wikipedia.org/wiki/Active_Server_Pages",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Active Server Pages"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blowfish",
+			"label": "Blowfish",
+			"wikidata": "Q815853",
+			"aliases": [
+				"Blowfish cipher",
+				"blowfishes"
+			],
+			"explain": {
+				"standard": "An encryption method Bruce Schneier designed in 1993 that is fast in software; for files over 4 GB his Twofish is preferred"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blowfish_(cipher)",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Blowfish (cipher)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "axolotl",
+			"label": "Axolotl",
+			"wikidata": "Q22079944",
+			"aliases": [
+				"Axolotl Ratchet",
+				"axolotls"
+			],
+			"explain": {
+				"standard": "The first name of the scheme that keeps renewing the secret keys in Signal chats, after a salamander that can heal itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Double_Ratchet_Algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Double Ratchet Algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "carp",
+			"label": "CARP",
+			"wikidata": "Q868562",
+			"aliases": [
+				"Carps",
+				"Common Address Redundancy Protocol"
+			],
+			"explain": {
+				"standard": "A 2003 OpenBSD feature that lets a spare machine take over when another fails, made because a Cisco patent blocked the alternative"
+			},
+			"link": "https://en.wikipedia.org/wiki/Common_Address_Redundancy_Protocol",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Common Address Redundancy Protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mutt",
+			"label": "Mutt",
+			"wikidata": "Q1457398",
+			"aliases": [
+				"Mutts"
+			],
+			"explain": {
+				"standard": "A text-only email program for Unix-like systems that Michael Elkins first wrote in 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mutt_(email_client)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Mutt (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "buck",
+			"label": "Buck",
+			"wikidata": "Q25206333",
+			"aliases": [
+				"Bucks"
+			],
+			"explain": {
+				"standard": "A tool from Meta that builds software made of many small pieces, for phones and servers alike"
+			},
+			"link": "https://en.wikipedia.org/wiki/Buck_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Buck (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "husky",
+			"label": "Husky",
+			"wikidata": "Q5949371",
+			"aliases": [
+				"Huskies"
+			],
+			"explain": {
+				"standard": "A line of rugged handheld computers from a Coventry firm, the first of which came out in Europe in December 1981"
+			},
+			"link": "https://en.wikipedia.org/wiki/Husky_(computer)",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "Husky (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "warthog",
+			"label": "Warthog",
+			"wikidata": null,
+			"aliases": [
+				"Warty Warthog",
+				"Ubuntu Warthog",
+				"warthogs"
+			],
+			"explain": {
+				"standard": "Warty Warthog, October 2004, was the first Ubuntu and was built on Debian, with a new version planned every six months"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_4.10_(Warty_Warthog)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hedgehog",
+			"label": "Hedgehog",
+			"wikidata": null,
+			"aliases": [
+				"Hoary Hedgehog",
+				"hedgehogs"
+			],
+			"explain": {
+				"standard": "Hoary Hedgehog, Ubuntu 5.04 of April 2005, made UTF-8, one text format that covers every language, the default"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_5.04_(Hoary_Hedgehog)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "badger",
+			"label": "Badger",
+			"wikidata": null,
+			"aliases": [
+				"Breezy Badger",
+				"badgers"
+			],
+			"explain": {
+				"standard": "Breezy Badger, Ubuntu 5.10 of October 2005, added a graphical start-up screen and an Add/Remove tool for installing programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_5.10_(Breezy_Badger)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "drake",
+			"label": "Drake",
+			"wikidata": null,
+			"aliases": [
+				"Dapper Drake",
+				"drakes"
+			],
+			"explain": {
+				"standard": "Dapper Drake, Ubuntu's first long-term-support release, slipped to June 2006, so LTS was joked to mean Late To Ship"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_6.06 LTS_(Dapper_Drake)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eft",
+			"label": "Eft",
+			"wikidata": null,
+			"aliases": [
+				"Edgy Eft",
+				"efts"
+			],
+			"explain": {
+				"standard": "Edgy Eft, October 2006, added automatic crash reports and the Tomboy note-taking app to Ubuntu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_6.10_(Edgy_Eft)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fawn",
+			"label": "Fawn",
+			"wikidata": null,
+			"aliases": [
+				"Feisty Fawn",
+				"fawns"
+			],
+			"explain": {
+				"standard": "Feisty Fawn, April 2007, came with a migration assistant to help people switching over to Ubuntu from Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_7.04_(Feisty_Fawn)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gibbon",
+			"label": "Gibbon",
+			"wikidata": null,
+			"aliases": [
+				"Gutsy Gibbon",
+				"gibbons"
+			],
+			"explain": {
+				"standard": "Gutsy Gibbon, Ubuntu 7.10 of October 2007, turned desktop effects on by default and could read and write Windows disks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_7.10_(Gutsy_Gibbon)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibex",
+			"label": "Ibex",
+			"wikidata": null,
+			"aliases": [
+				"Intrepid Ibex",
+				"ibexes"
+			],
+			"explain": {
+				"standard": "Intrepid Ibex, Ubuntu 8.10 of October 2008, added a guest account for lending out the computer, wiped on logout"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_8.10_(Intrepid_Ibex)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "koala",
+			"label": "Koala",
+			"wikidata": null,
+			"aliases": [
+				"Karmic Koala",
+				"Koala bear",
+				"koalas"
+			],
+			"explain": {
+				"standard": "Karmic Koala, Ubuntu 9.10 of October 2009, replaced Pidgin with Empathy as its chat program and made ext4 the default file system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_9.10_(Karmic_Koala)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "narwhal",
+			"label": "Narwhal",
+			"wikidata": null,
+			"aliases": [
+				"Natty Narwhal",
+				"narwhals"
+			],
+			"explain": {
+				"standard": "Natty Narwhal, April 2011, switched Ubuntu to the Unity desktop, a change some GNOME developers feared would split their community"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_11.04_(Natty_Narwhal)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ocelot",
+			"label": "Ocelot",
+			"wikidata": null,
+			"aliases": [
+				"Oneiric Ocelot",
+				"ocelots"
+			],
+			"explain": {
+				"standard": "Oneiric Ocelot, Ubuntu 11.10 of October 2011 (Oneiric means dreamy), dropped the classic desktop as a fallback for Unity"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_11.10_(Oneiric_Ocelot)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pangolin",
+			"label": "Pangolin",
+			"wikidata": null,
+			"aliases": [
+				"Precise Pangolin",
+				"pangolins"
+			],
+			"explain": {
+				"standard": "Precise Pangolin, named for the scaly anteater, stretched Ubuntu's desktop support from three years to five in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_12.04 LTS_(Precise_Pangolin)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quetzal",
+			"label": "Quetzal",
+			"wikidata": null,
+			"aliases": [
+				"Quantal Quetzal",
+				"quetzals"
+			],
+			"explain": {
+				"standard": "Quantal Quetzal, named for a Central American bird, caused a privacy row in 2012 by adding Amazon to Ubuntu's desktop search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_12.10_(Quantal_Quetzal)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ringtail",
+			"label": "Ringtail",
+			"wikidata": null,
+			"aliases": [
+				"Raring Ringtail",
+				"ringtails"
+			],
+			"explain": {
+				"standard": "Raring Ringtail, April 2013, aimed at battery life and memory use, and dropped Ubuntu's Wubi installer for Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_13.04_(Raring_Ringtail)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "salamander",
+			"label": "Salamander",
+			"wikidata": null,
+			"aliases": [
+				"Saucy Salamander",
+				"salamanders"
+			],
+			"explain": {
+				"standard": "Saucy Salamander, Ubuntu 13.10, weighed swapping Firefox for Chromium as its browser, but kept Firefox after update problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_13.10_(Saucy_Salamander)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tahr",
+			"label": "Tahr",
+			"wikidata": null,
+			"aliases": [
+				"Trusty Tahr",
+				"tahrs"
+			],
+			"explain": {
+				"standard": "Trusty Tahr, Ubuntu 14.04, promised conservative choices and brought back the option of menus inside each window"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_14.04 LTS_(Trusty_Tahr)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vervet",
+			"label": "Vervet",
+			"wikidata": null,
+			"aliases": [
+				"Vivid Vervet",
+				"vervets"
+			],
+			"explain": {
+				"standard": "Vivid Vervet, Ubuntu 15.04, swapped the program that starts everything when the computer boots, for one called systemd"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_15.04_(Vivid_Vervet)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xerus",
+			"label": "Xerus",
+			"wikidata": null,
+			"aliases": [
+				"Xenial Xerus",
+				"xeruses"
+			],
+			"explain": {
+				"standard": "Xenial Xerus, Ubuntu 16.04 LTS, added Snap, a new way of packaging apps, and stopped showing online results in desktop search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_16.04 LTS_(Xenial_Xerus)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yak",
+			"label": "Yak",
+			"wikidata": null,
+			"aliases": [
+				"Yakkety Yak",
+				"Yak shaving",
+				"yaks"
+			],
+			"explain": {
+				"standard": "Yakkety Yak, Ubuntu 16.10, added paid apps, fonts and media codecs to its software store"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_16.10_(Yakkety_Yak)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beaver",
+			"label": "Beaver",
+			"wikidata": null,
+			"aliases": [
+				"Bionic Beaver",
+				"beavers"
+			],
+			"explain": {
+				"standard": "Bionic Beaver, Ubuntu 18.04, brought colour emoji and went back to its older window system for stability"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_18.04 LTS_(Bionic_Beaver)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cuttlefish",
+			"label": "Cuttlefish",
+			"wikidata": null,
+			"aliases": [
+				"Cosmic Cuttlefish",
+				"cuttlefishes"
+			],
+			"explain": {
+				"standard": "Cosmic Cuttlefish, Ubuntu 18.10 of October 2018, brought faster installs thanks to Zstandard compression, and the Yaru look"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_18.10_(Cosmic_Cuttlefish)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dingo",
+			"label": "Dingo",
+			"wikidata": null,
+			"aliases": [
+				"Disco Dingo",
+				"dingos",
+				"Dingoes"
+			],
+			"explain": {
+				"standard": "Disco Dingo, April 2019, shipped Linux 5.0 inside Ubuntu, with support for Raspberry Pi touchscreens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_19.04_(Disco_Dingo)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ermine",
+			"label": "Ermine",
+			"wikidata": null,
+			"aliases": [
+				"Eoan Ermine",
+				"ermines"
+			],
+			"explain": {
+				"standard": "Eoan Ermine, October 2019, put Nvidia's own graphics drivers on Ubuntu's installer and offered the ZFS disk format as an experiment"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_19.10_(Eoan_Ermine)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fossa",
+			"label": "Fossa",
+			"wikidata": null,
+			"aliases": [
+				"Focal Fossa",
+				"fossas"
+			],
+			"explain": {
+				"standard": "Focal Fossa, the April 2020 Ubuntu, ended all 32-bit support and made its software centre install only Snap packages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_20.04 LTS_(Focal_Fossa)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hippo",
+			"label": "Hippo",
+			"wikidata": null,
+			"aliases": [
+				"Hirsute Hippo",
+				"Hippopotamus",
+				"hippos"
+			],
+			"explain": {
+				"standard": "Hirsute Hippo, April 2021, made Wayland, the newer way of drawing windows, Ubuntu's default except on Nvidia graphics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_21.04_(Hirsute_Hippo)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "indri",
+			"label": "Indri",
+			"wikidata": null,
+			"aliases": [
+				"Impish Indri",
+				"indris"
+			],
+			"explain": {
+				"standard": "Impish Indri, Ubuntu 21.10, moved to GNOME 40, which lines the virtual desktops up side by side"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_21.10_(Impish_Indri)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jellyfish",
+			"label": "Jellyfish",
+			"wikidata": null,
+			"aliases": [
+				"Jammy Jellyfish",
+				"jellyfishes"
+			],
+			"explain": {
+				"standard": "Jammy Jellyfish, the April 2022 Ubuntu, drew dislike from 70% of voters in a DistroWatch poll for Snap-only packages such as Firefox"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_22.04 LTS_(Jammy_Jellyfish)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lobster",
+			"label": "Lobster",
+			"wikidata": null,
+			"aliases": [
+				"Lunar Lobster",
+				"lobsters"
+			],
+			"explain": {
+				"standard": "Lunar Lobster, April 2023, brought a brand-new Ubuntu installer, built with the Flutter toolkit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_23.04_(Lunar_Lobster)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "numbat",
+			"label": "Numbat",
+			"wikidata": null,
+			"aliases": [
+				"Noble Numbat",
+				"numbats"
+			],
+			"explain": {
+				"standard": "Noble Numbat, April 2024, fixed the year 2038 clock bug, when 32-bit clocks run out, on 32-bit ARM chips in Ubuntu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_24.04 LTS_(Noble_Numbat)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oriole",
+			"label": "Oriole",
+			"wikidata": null,
+			"aliases": [
+				"Oracular Oriole",
+				"orioles"
+			],
+			"explain": {
+				"standard": "Oracular Oriole, October 2024, marked Ubuntu's 20th birthday with a retro theme and start-up sound"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_24.10_(Oracular_Oriole)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quokka",
+			"label": "Quokka",
+			"wikidata": null,
+			"aliases": [
+				"Questing Quokka",
+				"quokkas"
+			],
+			"explain": {
+				"standard": "Questing Quokka, October 2025, replaced Ubuntu's basic text-command tools, sudo included, with new ones written in Rust"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_25.10_(Questing_Quokka)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raccoon",
+			"label": "Raccoon",
+			"wikidata": null,
+			"aliases": [
+				"Resolute Raccoon",
+				"raccoons"
+			],
+			"explain": {
+				"standard": "Resolute Raccoon, Ubuntu 26.04, removed support for the old X11 window system and recommends 6 GB of memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_26.04 LTS_(Resolute_Raccoon)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kestrel",
+			"label": "Kestrel",
+			"wikidata": null,
+			"aliases": [
+				"Codename Kestrel",
+				"Java Kestrel",
+				"kestrels"
+			],
+			"explain": {
+				"standard": "Java 1.3, codenamed Kestrel, came out in 2000 and bundled the HotSpot engine for running Java programs fast"
+			},
+			"link": "https://en.wikipedia.org/wiki/Java_(software_platform)#Version_history",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "merlin",
+			"label": "Merlin",
+			"wikidata": null,
+			"aliases": [
+				"Codename Merlin",
+				"Java Merlin",
+				"merlins"
+			],
+			"explain": {
+				"standard": "Java 1.4, codenamed Merlin, came out in 2002, the first Java made under the community process, with built-in regular expressions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Java_(software_platform)#Version_history",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mustang",
+			"label": "Mustang",
+			"wikidata": null,
+			"aliases": [
+				"Codename Mustang",
+				"Java Mustang",
+				"mustangs"
+			],
+			"explain": {
+				"standard": "Java 6, codenamed Mustang, came out in 2006, the release where Sun renamed J2SE to Java SE and shortened the version number"
+			},
+			"link": "https://en.wikipedia.org/wiki/Java_(software_platform)#Version_history",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tomcat",
+			"label": "Tomcat",
+			"wikidata": "Q507430",
+			"aliases": [
+				"Apache Tomcat",
+				"tomcats"
+			],
+			"explain": {
+				"standard": "A free server that runs Java code behind websites, first released by Apache in 1999; a tomcat is a male cat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Tomcat",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Apache Tomcat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "puppy",
+			"label": "Puppy",
+			"wikidata": "Q240116",
+			"aliases": [
+				"Puppy Linux",
+				"Puppies"
+			],
+			"explain": {
+				"standard": "A Linux system light enough to run entirely from memory, so you can pull out the boot stick; a puppy is a young dog"
+			},
+			"link": "https://en.wikipedia.org/wiki/Puppy_Linux",
+			"facts": {},
+			"lookup": {
+				"wiki": "Puppy Linux"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adder",
+			"label": "Adder",
+			"wikidata": "Q376953",
+			"aliases": [
+				"Adder circuit",
+				"Full adder",
+				"Half adder",
+				"Adders"
+			],
+			"explain": {
+				"standard": "A circuit that adds numbers, a building block inside many processors; an adder is also a snake"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adder_(electronics)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Adder (electronics)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nautilus",
+			"label": "Nautilus",
+			"wikidata": "Q240298",
+			"aliases": [
+				"nautiluses"
+			],
+			"explain": {
+				"standard": "The old name of the GNOME desktop's file manager, now called Files; a nautilus is a sea creature with a coiled shell"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNOME_Files",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNOME Files"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "roadrunner",
+			"label": "Roadrunner",
+			"wikidata": "Q818756",
+			"aliases": [
+				"IBM Roadrunner",
+				"roadrunners"
+			],
+			"explain": {
+				"standard": "The IBM supercomputer that in May 2008 became the first to sustain a thousand trillion calculations a second"
+			},
+			"link": "https://en.wikipedia.org/wiki/Roadrunner_(supercomputer)",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Roadrunner (supercomputer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "krait",
+			"label": "Krait",
+			"wikidata": "Q3813277",
+			"aliases": [
+				"Qualcomm Krait",
+				"kraits"
+			],
+			"explain": {
+				"standard": "Qualcomm's own phone-processor core from 2012, the successor to its Scorpion design"
+			},
+			"link": "https://en.wikipedia.org/wiki/Krait_(processor)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Krait (processor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sidewinder",
+			"label": "Sidewinder",
+			"wikidata": "Q3312395",
+			"aliases": [
+				"Microsoft SideWinder",
+				"sidewinders"
+			],
+			"explain": {
+				"standard": "Microsoft's gaming brand: joysticks and game pads from 1995, gaming mice and keyboards later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_SideWinder",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft SideWinder"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grasshopper",
+			"label": "Grasshopper",
+			"wikidata": "Q5597529",
+			"aliases": [
+				"Grasshopper 3D",
+				"grasshoppers"
+			],
+			"explain": {
+				"standard": "A drag-and-drop way to program, built into the Rhino 3D design software by David Rutten; a grasshopper is a leaping insect"
+			},
+			"link": "https://en.wikipedia.org/wiki/Grasshopper_3D",
+			"facts": {},
+			"lookup": {
+				"wiki": "Grasshopper 3D"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dragonfly",
+			"label": "Dragonfly",
+			"wikidata": "Q751067",
+			"aliases": [
+				"DragonFly BSD",
+				"dragonflies"
+			],
+			"explain": {
+				"standard": "A Unix-like system that Matthew Dillon split off from FreeBSD in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/DragonFly_BSD",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "DragonFly BSD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cuckoo",
+			"label": "Cuckoo",
+			"wikidata": "Q1584911",
+			"aliases": [
+				"Cuckoo hashing",
+				"cuckoos"
+			],
+			"explain": {
+				"standard": "A lookup table where a new item shoves an old one into a different slot, like a cuckoo chick pushing eggs out of the nest"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cuckoo_hashing",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Cuckoo hashing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pointer",
+			"label": "Pointer",
+			"wikidata": "Q118155",
+			"aliases": [
+				"Pointers"
+			],
+			"explain": {
+				"standard": "A value that stores where another value lives in memory, like a street address; pointer is also a dog breed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pointer_(computer_programming)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pointer (computer programming)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bat",
+			"label": "Bat",
+			"wikidata": "Q1634279",
+			"aliases": [
+				"The Bat",
+				"bats"
+			],
+			"explain": {
+				"standard": "A Windows email program from the Moldovan firm Ritlabs, sold as shareware"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Bat!",
+			"facts": {},
+			"lookup": {
+				"wiki": "The Bat!"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "monkey",
+			"label": "Monkey",
+			"wikidata": "Q3321008",
+			"aliases": [
+				"Monkey patch",
+				"Monkey patching",
+				"Chaos Monkey",
+				"Monkeys"
+			],
+			"explain": {
+				"standard": "Changing a running program on the fly; the term grew out of guerrilla patch, which sounds like gorilla"
+			},
+			"link": "https://en.wikipedia.org/wiki/Monkey_patch",
+			"facts": {},
+			"lookup": {
+				"wiki": "Monkey patch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duck",
+			"label": "Duck",
+			"wikidata": "Q374282",
+			"aliases": [
+				"Duck typing",
+				"Rubber duck",
+				"Rubber duck debugging",
+				"Ducks"
+			],
+			"explain": {
+				"standard": "Judging an object by what it can do, not by what it is declared to be: if it quacks like a duck, treat it as one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Duck_typing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Duck typing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gorilla",
+			"label": "Gorilla",
+			"wikidata": "Q268706",
+			"aliases": [
+				"Gorilla Glass",
+				"Gorillas"
+			],
+			"explain": {
+				"standard": "Corning's toughened glass for phone screens, first used commercially on the original iPhone in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gorilla_Glass",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Gorilla Glass"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "walrus",
+			"label": "Walrus",
+			"wikidata": null,
+			"aliases": [
+				"Walrus operator",
+				"Walruses"
+			],
+			"explain": {
+				"standard": "Python's := symbol, which assigns a value inside a condition on purpose, where a stray = would be a classic mistake"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gotcha_(programming)#Example",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ape",
+			"label": "Ape",
+			"wikidata": "Q110904215",
+			"aliases": [
+				"Bored Ape",
+				"Bored Apes",
+				"Bored Ape Yacht Club",
+				"Apes"
+			],
+			"explain": {
+				"standard": "A set of 10,000 algorithm-made cartoon apes, each a token on the Ethereum blockchain that records who owns that picture"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bored_Ape",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bored Ape"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jaguar",
+			"label": "Jaguar",
+			"wikidata": "Q570216",
+			"aliases": [
+				"Jag",
+				"Mac OS X 10.2",
+				"Jaguars"
+			],
+			"explain": {
+				"standard": "Apple's 2002 Mac OS X 10.2, Atari's 1993 console sold as 64-bit and an AMD chip design all took this name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Jaguar",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Mac OS X Jaguar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "frog",
+			"label": "FROG",
+			"wikidata": "Q3063412",
+			"aliases": [
+				"Frogs",
+				"FROG cipher"
+			],
+			"explain": {
+				"standard": "A data-scrambling cipher entered in 1998 in the contest to pick the AES encryption standard; weak keys were found and it missed the final"
+			},
+			"link": "https://en.wikipedia.org/wiki/FROG",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "FROG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mosquito",
+			"label": "MOSQUITO",
+			"wikidata": "Q4044560",
+			"aliases": [
+				"Mosquitoes",
+				"MOSQUITO cipher"
+			],
+			"explain": {
+				"standard": "Joan Daemen and Paris Kitsos designed this stream cipher, which scrambles data as it flows past, for the eSTREAM project, in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOSQUITO",
+			"facts": {},
+			"lookup": {
+				"wiki": "MOSQUITO"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "butterfly",
+			"label": "Butterfly",
+			"wikidata": "Q3631728",
+			"aliases": [
+				"BBN Butterfly",
+				"Butterflies"
+			],
+			"explain": {
+				"standard": "A 1980s parallel computer from BBN with up to 512 processors, named for the butterfly-shaped switching network that linked them"
+			},
+			"link": "https://en.wikipedia.org/wiki/BBN_Butterfly",
+			"facts": {},
+			"lookup": {
+				"wiki": "BBN Butterfly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seal",
+			"label": "Seal",
+			"wikidata": "Q474401",
+			"aliases": [
+				"SEAL cipher",
+				"Microsoft SEAL",
+				"Seals"
+			],
+			"explain": {
+				"standard": "A fast cipher from 1994, well suited to encrypting hard drives; Microsoft SEAL is a separate library for computing on still-encrypted data"
+			},
+			"link": "https://en.wikipedia.org/wiki/SEAL_(cipher)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "SEAL (cipher)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hamster",
+			"label": "Hamster",
+			"wikidata": "Q126393690",
+			"aliases": [
+				"Hamster Kombat",
+				"Hamsters"
+			],
+			"explain": {
+				"standard": "Hamster Kombat, a tapping game inside Telegram where you run a pretend crypto exchange; its token began trading in September 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hamster_Kombat",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Hamster Kombat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weasel",
+			"label": "Weasel",
+			"wikidata": "Q4810835",
+			"aliases": [
+				"Weasel program",
+				"Dawkins' weasel",
+				"Weasels"
+			],
+			"explain": {
+				"standard": "Richard Dawkins's program, named for its target sentence about a weasel, showing that random changes plus selection beat pure chance"
+			},
+			"link": "https://en.wikipedia.org/wiki/Weasel_program",
+			"facts": {},
+			"lookup": {
+				"wiki": "Weasel program"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dove",
+			"label": "DOVE",
+			"wikidata": "Q17088427",
+			"aliases": [
+				"Doves",
+				"Distributed Overlay Virtual Ethernet"
+			],
+			"explain": {
+				"standard": "IBM's way to run many separate virtual networks over one real one; the letters of its full name spell dove"
+			},
+			"link": "https://en.wikipedia.org/wiki/Distributed_Overlay_Virtual_Ethernet",
+			"facts": {},
+			"lookup": {
+				"wiki": "Distributed Overlay Virtual Ethernet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scorpion",
+			"label": "Scorpion",
+			"wikidata": "Q7435388",
+			"aliases": [
+				"Qualcomm Scorpion",
+				"Scorpions"
+			],
+			"explain": {
+				"standard": "Qualcomm's own phone-processor core of 2008, made in-house for its Snapdragon chips, much like ARM's Cortex-A8 and A9 cores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scorpion_(processor)",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Scorpion (processor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chameleon",
+			"label": "Chameleon",
+			"wikidata": "Q5069747",
+			"aliases": [
+				"Chameleons",
+				"Chameleon workstation"
+			],
+			"explain": {
+				"standard": "A workstation computer from ETH Zurich running the Oberon system; an early-1980s luggable of the same name ran MS-DOS and CP/M"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chameleon_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chameleon (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pug",
+			"label": "Pug",
+			"wikidata": "Q914561",
+			"aliases": [
+				"Pugs",
+				"Pugs compiler"
+			],
+			"explain": {
+				"standard": "Pugs, a 2005 compiler for Raku, then called Perl 6, by Audrey Tang; a pug is a small dog and its version numbers creep toward 2 pi"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pugs_(compiler)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Pugs (compiler)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zapus",
+			"label": "Zapus",
+			"wikidata": null,
+			"aliases": [
+				"Zesty Zapus"
+			],
+			"explain": {
+				"standard": "Zesty Zapus, April 2017, was seen as the last Ubuntu to ship the Unity desktop by default; Zapus is a genus of jumping mice"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubuntu_version_history#Ubuntu_17.04_(Zesty_Zapus)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jackrabbit",
+			"label": "Jackrabbit",
+			"wikidata": "Q616893",
+			"aliases": [
+				"Apache Jackrabbit",
+				"Jackrabbits"
+			],
+			"explain": {
+				"standard": "Apache's free content store for Java programs, begun in 2004; it served as the reference version of a Java standard for such stores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Jackrabbit",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Apache Jackrabbit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mongrel",
+			"label": "Mongrel",
+			"wikidata": "Q1737219",
+			"aliases": [
+				"Mongrel server",
+				"Mongrels"
+			],
+			"explain": {
+				"standard": "Zed Shaw's Ruby web server, which could run Rails sites by itself; a mongrel is a dog of mixed breed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mongrel_(web_server)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mongrel (web server)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shiba-inu",
+			"label": "Shiba Inu",
+			"wikidata": "Q106853490",
+			"aliases": [
+				"Shiba",
+				"Shiba Inu coin",
+				"Shiba Inu token",
+				"Shibas",
+				"Shiba Inus"
+			],
+			"explain": {
+				"standard": "A meme cryptocurrency launched in 2020 under the pseudonym Ryoshi, named for the Japanese dog breed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shiba_Inu_(cryptocurrency)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Shiba Inu (cryptocurrency)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tamarin",
+			"label": "Tamarin",
+			"wikidata": "Q1502873",
+			"aliases": [
+				"Tamarin virtual machine",
+				"Tamarins"
+			],
+			"explain": {
+				"standard": "A discontinued engine for running scripting languages fast, given to Mozilla by Adobe in 2006; a tamarin is a small monkey"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tamarin_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tamarin (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tetra",
+			"label": "TETRA",
+			"wikidata": "Q1060363",
+			"aliases": [
+				"Terrestrial Trunked Radio",
+				"Tetras"
+			],
+			"explain": {
+				"standard": "The European standard for two-way radios used by emergency services, first published in 1995; a tetra is a small fish"
+			},
+			"link": "https://en.wikipedia.org/wiki/TETRA",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "TETRA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "urchin",
+			"label": "Urchin",
+			"wikidata": "Q1914164",
+			"aliases": [
+				"Urchin analytics",
+				"Urchins"
+			],
+			"explain": {
+				"standard": "A web statistics program that Google bought in 2005 and turned into Google Analytics; an urchin is a spiny sea creature"
+			},
+			"link": "https://en.wikipedia.org/wiki/Urchin_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Urchin (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oyster",
+			"label": "Oyster",
+			"wikidata": "Q249400",
+			"aliases": [
+				"Oyster card",
+				"Oysters"
+			],
+			"explain": {
+				"standard": "London's contactless travel card for buses, trains and the Underground, in use since June 2003; an oyster is a shellfish"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oyster_card",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Oyster card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "drone",
+			"label": "Drone",
+			"wikidata": "Q484000",
+			"aliases": [
+				"Aerial drone",
+				"Drones"
+			],
+			"explain": {
+				"standard": "An aircraft with no pilot on board, flown by remote control or on its own; a drone is also a male bee"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unmanned_aerial_vehicle",
+			"facts": {},
+			"lookup": {
+				"wiki": "Unmanned aerial vehicle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beagle",
+			"label": "Beagle",
+			"wikidata": null,
+			"aliases": [
+				"Beagles"
+			],
+			"explain": {
+				"standard": "Novell's code name for a desktop search and metadata technology for Linux; a beagle is a small hunting dog"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_computer_technology_code_names#B",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sunbird",
+			"label": "Sunbird",
+			"wikidata": "Q387313",
+			"aliases": [
+				"Mozilla Sunbird",
+				"Sunbirds"
+			],
+			"explain": {
+				"standard": "A Mozilla calendar program, the stand-alone version of the Lightning add-on, whose development ended with a beta in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mozilla_Sunbird",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mozilla Sunbird"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fennec",
+			"label": "Fennec",
+			"wikidata": null,
+			"aliases": [
+				"Firefox Fennec",
+				"Fennecs"
+			],
+			"explain": {
+				"standard": "Codename of Firefox's first phone version, named for the fennec, a small desert fox, because it was a small Firefox"
+			},
+			"link": "https://en.wikipedia.org/wiki/Firefox_for_Android#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terrapin",
+			"label": "Terrapin",
+			"wikidata": "Q123938059",
+			"aliases": [
+				"Terrapin attack",
+				"Terrapins"
+			],
+			"explain": {
+				"standard": "A 2023 flaw in SSH, the remote-login protocol, that lets someone in the middle delete early messages and weaken the connection's protection"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terrapin_attack",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Terrapin attack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "suricata",
+			"label": "Suricata",
+			"wikidata": "Q1095830",
+			"aliases": [
+				"Suricata IDS",
+				"Suricatas"
+			],
+			"explain": {
+				"standard": "Free software that watches a network for attacks and can block them, first released in 2010; Suricata is the meerkat's genus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Suricata_(software)",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Suricata (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peacock",
+			"label": "Peacock",
+			"wikidata": "Q67765302",
+			"aliases": [
+				"Peacock TV",
+				"Peacocks"
+			],
+			"explain": {
+				"standard": "NBCUniversal's streaming service, launched in July 2020 with NBC shows, films and live sports; a peacock is a male peafowl"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peacock_(streaming_service)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Peacock (streaming service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "starling",
+			"label": "Starling",
+			"wikidata": "Q16927910",
+			"aliases": [
+				"Starling Framework",
+				"Starlings"
+			],
+			"explain": {
+				"standard": "A free toolkit for 2D games begun at Adobe in 2011 that recreates how Flash arranges things on screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Starling_Framework",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Starling Framework"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colt",
+			"label": "Colt",
+			"wikidata": "Q5149384",
+			"aliases": [
+				"Colt library",
+				"Colt libraries",
+				"Colts"
+			],
+			"explain": {
+				"standard": "Open-source Java libraries for scientific number-crunching, built at CERN and last updated in 2004; a colt is a young male horse"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colt_(libraries)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Colt (libraries)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "monitor",
+			"label": "Monitor",
+			"wikidata": "Q5290",
+			"aliases": [
+				"Computer monitor",
+				"Monitors"
+			],
+			"explain": {
+				"standard": "The screen that shows what a computer is doing; a monitor is also a kind of lizard, short for monitor lizard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_monitor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer monitor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"lynx",
+		"puffin",
+		"otter",
+		"naver-whale",
+		"worm",
+		"gazelle",
+		"gnu-project",
+		"ladybird",
+		"basilisk",
+		"trojan-horse",
+		"remote-access-trojan",
+		"firefox"
+	]
+}

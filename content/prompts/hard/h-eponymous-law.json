@@ -1,0 +1,279 @@
+{
+	"id": "h-eponymous-law",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a law or principle of computing named after a person",
+	"scope": "A law, rule, principle or thesis of computing (hardware, software, networks, security, computer-human interaction or the Internet) whose name honours one or two particular people, as its English Wikipedia article states; not a proven theorem, a design principle named for what it says, or a general adage whose article puts it outside computing.",
+	"set": "computing-laws",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"law",
+		"laws",
+		"principle",
+		"rule",
+		"thesis",
+		"theory"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "murphys-law",
+			"forms": [
+				"murphy's law",
+				"murphys law",
+				"murphy",
+				"murhpy's law",
+				"murhpys law"
+			],
+			"reason": "An adage that anything that can go wrong will; it speaks of mishaps in general and was not made for computing",
+			"duringPlay": true
+		},
+		{
+			"id": "parkinsons-law",
+			"forms": [
+				"parkinson's law",
+				"parkinsons law",
+				"parkinson"
+			],
+			"reason": "Says work expands to fill the time available; it came from a satirical essay on bureaucracy, not from computing",
+			"duringPlay": true
+		},
+		{
+			"id": "pareto-principle",
+			"forms": [
+				"pareto principle",
+				"pareto",
+				"80/20",
+				"80 20",
+				"80/20 rule"
+			],
+			"reason": "The observation that about 80% of effects come from 20% of causes; a rule of thumb for many fields, not one made for computing",
+			"duringPlay": true
+		},
+		{
+			"id": "razors",
+			"forms": [
+				"occam's razor",
+				"occams razor",
+				"occam",
+				"ockham's razor",
+				"hanlon's razor",
+				"hanlons razor",
+				"hanlon"
+			],
+			"reason": "A razor is a rule of thumb for reasoning in general, from philosophy or folk wisdom, not a law made for computing",
+			"duringPlay": true
+		},
+		{
+			"id": "goodharts-law",
+			"forms": [
+				"goodhart's law",
+				"goodharts law",
+				"goodhart"
+			],
+			"reason": "An observation by an economist that a measure stops being useful once it becomes a target; it comes from economics",
+			"duringPlay": true
+		},
+		{
+			"id": "hofstadters-law",
+			"forms": [
+				"hofstadter's law",
+				"hofstadters law",
+				"hofstadter"
+			],
+			"reason": "A self-referential joke about estimating how long tasks take, from a 1979 book on minds and patterns; it is about planning in general",
+			"duringPlay": true
+		},
+		{
+			"id": "peter-principle",
+			"forms": [
+				"peter principle",
+				"peter",
+				"dilbert principle"
+			],
+			"reason": "A management idea that people rise in a hierarchy to their level of incompetence; it describes workplaces, not computers",
+			"duringPlay": true
+		},
+		{
+			"id": "physics-laws",
+			"forms": [
+				"ohm's law",
+				"ohms law",
+				"newton's law",
+				"newtons laws",
+				"newton's laws",
+				"kepler's laws",
+				"boyle's law",
+				"faraday's law",
+				"kirchhoff's law",
+				"kirchhoffs laws"
+			],
+			"reason": "A law of physics describes nature; circuits obey it, but it was not stated about computing itself",
+			"duringPlay": true
+		},
+		{
+			"id": "zipfs-law",
+			"forms": [
+				"zipf's law",
+				"zipfs law",
+				"zipf",
+				"benford's law",
+				"benfords law",
+				"benford"
+			],
+			"reason": "A statistical pattern in how often items such as words or leading digits occur in data; it is not specific to computing",
+			"duringPlay": true
+		},
+		{
+			"id": "theorems",
+			"forms": [
+				"shannon's theorem",
+				"shannon theorem",
+				"shannon hartley",
+				"bayes theorem",
+				"bayes' theorem",
+				"godel's incompleteness theorem",
+				"incompleteness theorem",
+				"cap theorem",
+				"nyquist theorem",
+				"pythagorean theorem",
+				"pythagoras theorem",
+				"no free lunch",
+				"rice's theorem",
+				"rices theorem",
+				"cook-levin theorem",
+				"cook levin theorem"
+			],
+			"reason": "A theorem is proved from assumptions, while this prompt wants a law, rule, principle or thesis stated as an observation or claim",
+			"duringPlay": true
+		},
+		{
+			"id": "named-designs",
+			"forms": [
+				"dry",
+				"kiss",
+				"yagni",
+				"solid",
+				"law of demeter",
+				"demeter",
+				"open closed",
+				"open-closed",
+				"single responsibility",
+				"least privilege",
+				"least astonishment",
+				"separation of concerns"
+			],
+			"reason": "A design guideline named for what it says or for a project rather than after a person, so it does not fit a prompt about eponyms",
+			"duringPlay": true
+		},
+		{
+			"id": "models-and-tests",
+			"forms": [
+				"turing test",
+				"turing machine",
+				"turing complete",
+				"halting problem",
+				"dijkstra's algorithm",
+				"dijkstra",
+				"knuth",
+				"von neumann architecture",
+				"kolmogorov complexity"
+			],
+			"reason": "A test, a model, an algorithm or a person's name; none of them is a law, rule or principle",
+			"duringPlay": true
+		},
+		{
+			"id": "clarkes-laws",
+			"forms": [
+				"clarke's laws",
+				"clarke's three laws",
+				"clarkes law",
+				"clarke's law",
+				"arthur c clarke"
+			],
+			"reason": "Three sayings by a science-fiction writer about advanced technology; they are about technology and not about computing",
+			"duringPlay": true
+		},
+		{
+			"id": "betteridges-law",
+			"forms": [
+				"betteridge's law",
+				"betteridges law",
+				"betteridge"
+			],
+			"reason": "An adage about news headlines that end in a question mark; it concerns journalism, not computing",
+			"duringPlay": true
+		},
+		{
+			"id": "adages-outside",
+			"forms": [
+				"cunningham's law",
+				"cunninghams law",
+				"sturgeon's law",
+				"sturgeons law",
+				"dunning-kruger",
+				"dunning kruger",
+				"muphry's law",
+				"muphrys law"
+			],
+			"reason": "A saying on online answers, quality or self-assessment, or a joke on Murphy's law; each is about people, not a rule of computers",
+			"duringPlay": true
+		},
+		{
+			"id": "littles-law",
+			"forms": [
+				"little's law",
+				"littles law",
+				"little"
+			],
+			"reason": "A proven result of queueing theory about waiting lines, used in operations research; it is a theorem rather than a law of computing",
+			"duringPlay": true
+		},
+		{
+			"id": "quotations",
+			"forms": [
+				"premature optimization is the root of all evil",
+				"premature optimization",
+				"knuth's optimization law",
+				"knuth's law",
+				"dijkstra's law"
+			],
+			"reason": "A quotation or a saying, not a law named after a person",
+			"duringPlay": true
+		},
+		{
+			"id": "hicks-law",
+			"forms": [
+				"hick's law",
+				"hicks law",
+				"hick",
+				"hick-hyman law",
+				"hick hyman law"
+			],
+			"reason": "A psychologists' law on how decision time grows with the number of choices; it describes people, though interface designers cite it",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"reeds-law",
+		"andy-and-bills-law"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [
+		"country"
+	],
+	"revision": 1,
+	"status": "ready"
+}

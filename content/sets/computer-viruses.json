@@ -1,0 +1,1816 @@
+{
+	"id": "computer-viruses",
+	"title": "Computer viruses and worms",
+	"rule": "curated",
+	"scope": "A named malicious program with an article of its own on English Wikipedia that the encyclopedia's timeline of notable computer viruses and worms names: a virus, a worm, or a Trojan or ransomware program people call a virus; a kind of malware, an attack or incident, a hacker group or person, a spyware product, an antivirus program and anything with no article of its own do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "creeper",
+			"label": "Creeper",
+			"wikidata": "Q1139499",
+			"aliases": [
+				"Creeper worm",
+				"Creeper and Reaper"
+			],
+			"explain": {
+				"standard": "Hopped between ARPANET computers leaving a taunting message about being caught; a second program, Reaper, was written to chase it down"
+			},
+			"link": "https://en.wikipedia.org/wiki/Creeper_and_Reaper",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "Creeper and Reaper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elk-cloner",
+			"label": "Elk Cloner",
+			"wikidata": "Q1331418",
+			"aliases": [],
+			"explain": {
+				"standard": "Travelled between Apple II floppy disks and showed a short poem on every 50th run; a high school student wrote it as a joke"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elk_Cloner",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Elk Cloner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brain",
+			"label": "Brain",
+			"wikidata": "Q158593",
+			"aliases": [],
+			"explain": {
+				"standard": "Hid in the start-up area of floppy disks and is considered the first virus for IBM PCs and compatibles; it appeared in January 1986"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brain_(computer_virus)",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Brain (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ping-pong",
+			"label": "Ping-Pong",
+			"wikidata": "Q3905195",
+			"aliases": [
+				"Bouncing Ball",
+				"Bouncing Dot"
+			],
+			"explain": {
+				"standard": "Found at a university in Turin in March 1988; for a time it probably outnumbered every other start-up-area virus, until one overtook it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ping-Pong_(computer_virus)",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Ping-Pong (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stoned",
+			"label": "Stoned",
+			"wikidata": "Q523220",
+			"aliases": [],
+			"explain": {
+				"standard": "A start-up-area virus from New Zealand that had spread widely there and in Australia by 1989, with variants common worldwide soon after"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stoned_(computer_virus)",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Stoned (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cascade",
+			"label": "Cascade",
+			"wikidata": "Q1246473",
+			"aliases": [],
+			"explain": {
+				"standard": "Made the letters on a DOS screen fall and pile up in a heap at the bottom, and stayed widespread from the 1980s into the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cascade_(computer_virus)",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Cascade (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jerusalem",
+			"label": "Jerusalem",
+			"wikidata": "Q1687955",
+			"aliases": [
+				"BlackBox",
+				"Friday the 13th",
+				"Friday13th"
+			],
+			"explain": {
+				"standard": "A logic bomb first caught at Hebrew University that deleted every program run on Friday the 13th, and drew a black box on screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jerusalem_(computer_virus)",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Jerusalem (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "christmas-tree-exec",
+			"label": "Christmas Tree EXEC",
+			"wikidata": "Q1964170",
+			"aliases": [
+				"Christmas Tree",
+				"Xmas Tree"
+			],
+			"explain": {
+				"standard": "Drew a Christmas tree and mailed itself to each contact, paralysing networks in December 1987; called the first widely disruptive worm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Christmas_Tree_EXEC",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Christmas Tree EXEC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "morris-worm",
+			"label": "Morris worm",
+			"wikidata": "Q831351",
+			"aliases": [
+				"Internet worm"
+			],
+			"explain": {
+				"standard": "Hit Unix computers on 2 November 1988 and drew wide press attention; it led to the first US felony conviction under a 1986 law"
+			},
+			"link": "https://en.wikipedia.org/wiki/Morris_worm",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Morris worm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "father-christmas",
+			"label": "Father Christmas",
+			"wikidata": "Q5437580",
+			"aliases": [
+				"HI.COM"
+			],
+			"explain": {
+				"standard": "Its only aim was to greet users with a Christmas message, which it did across a research network of VAX computers in 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Father_Christmas_(computer_worm)",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Father Christmas (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aids-trojan",
+			"label": "AIDS Trojan",
+			"wikidata": "Q4353528",
+			"aliases": [
+				"AIDS",
+				"PC Cyborg",
+				"Aids Info Drive"
+			],
+			"explain": {
+				"standard": "Spread on a mailed floppy disk in 1989, then hid folders, scrambled file names and demanded a fee; the first documented ransomware"
+			},
+			"link": "https://en.wikipedia.org/wiki/AIDS_(Trojan_horse)",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "AIDS (Trojan horse)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "form",
+			"label": "Form",
+			"wikidata": "Q1437357",
+			"aliases": [],
+			"explain": {
+				"standard": "Made the keyboard click when you typed on the 18th of each month; arguably the world's commonest virus for a time in the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Form_(computer_virus)",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Form (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "michelangelo",
+			"label": "Michelangelo",
+			"wikidata": "Q607338",
+			"aliases": [],
+			"explain": {
+				"standard": "Lay dormant until 6 March each year; in 1992 experts warned of millions of infected PCs, yet reports of lost data numbered far fewer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Michelangelo_(computer_virus)",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Michelangelo (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "concept",
+			"label": "Concept",
+			"wikidata": "Q5158404",
+			"aliases": [
+				"WM/Concept"
+			],
+			"explain": {
+				"standard": "Spread inside Microsoft Word documents in 1995 as an early macro virus, one that lives in a document's own scripts, and became widely known"
+			},
+			"link": "https://en.wikipedia.org/wiki/Concept_virus",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Concept virus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "staog",
+			"label": "Staog",
+			"wikidata": "Q127101",
+			"aliases": [],
+			"explain": {
+				"standard": "Went after Linux in 1996 and was the first virus written for it, though the weaknesses it used were soon fixed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Staog",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Staog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "esperanto",
+			"label": "Esperanto",
+			"wikidata": "Q15734339",
+			"aliases": [],
+			"explain": {
+				"standard": "Named after the invented language because it could work on DOS, Windows and Macintosh alike, and it struck every 26 July, Esperanto Day"
+			},
+			"link": "https://en.wikipedia.org/wiki/Esperanto_(computer_virus)",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Esperanto (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cih",
+			"label": "CIH",
+			"wikidata": "Q1023724",
+			"aliases": [
+				"Chernobyl virus",
+				"Chernobyl"
+			],
+			"explain": {
+				"standard": "Overwrote the hard drive and could corrupt the BIOS chip on some motherboards, leaving the computer dead; it hit hard on 26 April 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/CIH_(computer_virus)",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "CIH (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "happy99",
+			"label": "Happy99",
+			"wikidata": "Q3504297",
+			"aliases": [],
+			"explain": {
+				"standard": "Showed fireworks and a New Year wish while quietly attaching itself to outgoing emails; generally considered the first email virus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Happy99",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Happy99"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sub7",
+			"label": "Sub7",
+			"wikidata": "Q1050751",
+			"aliases": [
+				"SubSeven"
+			],
+			"explain": {
+				"standard": "A Trojan horse released in 1999 that gave someone else remote control of the infected Windows computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sub7",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Sub7"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "melissa",
+			"label": "Melissa",
+			"wikidata": "Q590243",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread through Word documents and mailed itself to the first 50 names in the victim's Outlook address book, in March 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Melissa_(computer_virus)",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Melissa (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "explorezip",
+			"label": "ExploreZip",
+			"wikidata": "Q3504702",
+			"aliases": [],
+			"explain": {
+				"standard": "Replied to unread emails with itself attached, and destroyed Microsoft Office documents on the computers it reached"
+			},
+			"link": "https://en.wikipedia.org/wiki/ExploreZip",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "ExploreZip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kak",
+			"label": "Kak",
+			"wikidata": "Q6349088",
+			"aliases": [],
+			"explain": {
+				"standard": "A 1999 JavaScript worm that spread by using a bug in Outlook Express"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kak_worm",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Kak worm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iloveyou",
+			"label": "ILOVEYOU",
+			"wikidata": "Q856096",
+			"aliases": [
+				"Love Bug",
+				"Loveletter",
+				"I Love U"
+			],
+			"explain": {
+				"standard": "Mailed itself to everyone in a victim's address book from May 2000 and reached tens of millions of PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/ILOVEYOU",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "ILOVEYOU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pikachu-virus",
+			"label": "Pikachu virus",
+			"wikidata": "Q3904937",
+			"aliases": [
+				"Pokey",
+				"Pokemon virus"
+			],
+			"explain": {
+				"standard": "Put the Pokemon mascot on screen and is thought to be the earliest malware aimed at children; it spread slower than the Love Bug"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pikachu_virus",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Pikachu virus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anna-kournikova",
+			"label": "Anna Kournikova",
+			"wikidata": "Q3496143",
+			"aliases": [],
+			"explain": {
+				"standard": "Posed as a photo of the tennis player and mailed itself to everyone in the victim's address book; its maker used a ready-made toolkit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anna_Kournikova_(computer_virus)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Anna Kournikova (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "magistr",
+			"label": "Magistr",
+			"wikidata": "Q139679243",
+			"aliases": [
+				"Disembowler",
+				"Magistr.A"
+			],
+			"explain": {
+				"standard": "Searched files for legal words to go after law offices, then lay quiet for months before erasing the settings a computer needs to boot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disembowler",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Disembowler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sadmind",
+			"label": "Sadmind",
+			"wikidata": "Q7398010",
+			"aliases": [],
+			"explain": {
+				"standard": "Went after both Sun Solaris servers and Microsoft web servers, the latter through a hole whose patch had been out for seven months"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sadmind",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Sadmind"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sircam",
+			"label": "Sircam",
+			"wikidata": "Q7530055",
+			"aliases": [],
+			"explain": {
+				"standard": "Attached a file from the victim's own computer to its emails, with a friendly opening line asking for the reader's advice on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sircam",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Sircam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "code-red",
+			"label": "Code Red",
+			"wikidata": "Q1105649",
+			"aliases": [],
+			"explain": {
+				"standard": "Targeted Microsoft's IIS web server software from July 2001 and hit company networks on a large scale"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_Red_(computer_worm)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Code Red (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "code-red-ii",
+			"label": "Code Red II",
+			"wikidata": "Q5140049",
+			"aliases": [
+				"Code Red 2"
+			],
+			"explain": {
+				"standard": "A new worm rather than a variant of the first, released two weeks later; it left a backdoor in place instead of launching an attack"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_Red_II",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Code Red II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nimda",
+			"label": "Nimda",
+			"wikidata": "Q1048338",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread by several routes at once, including backdoors that two earlier worms had left on machines, from September 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nimda",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Nimda"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "klez",
+			"label": "Klez",
+			"wikidata": "Q1635613",
+			"aliases": [],
+			"explain": {
+				"standard": "Mailed itself around from October 2001 through a flaw in Internet Explorer and Outlook, and came in many variants"
+			},
+			"link": "https://en.wikipedia.org/wiki/Klez",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Klez"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simile",
+			"label": "Simile",
+			"wikidata": "Q7517814",
+			"aliases": [],
+			"explain": {
+				"standard": "Rebuilt itself before infecting each file, a step that made up about 90% of its code, and showed messages on set dates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simile_(computer_virus)",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Simile (computer virus)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mylife",
+			"label": "MyLife",
+			"wikidata": "Q6947728",
+			"aliases": [],
+			"explain": {
+				"standard": "Mailed itself to Outlook contacts and showed a picture of a girl with a flower while it tried to delete files"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mylife_(computer_worm)",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Mylife (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sql-slammer",
+			"label": "SQL Slammer",
+			"wikidata": "Q1322529",
+			"aliases": [
+				"Slammer"
+			],
+			"explain": {
+				"standard": "Infected the bulk of its 75,000 victims in about ten minutes in January 2003 and slowed internet traffic around the world"
+			},
+			"link": "https://en.wikipedia.org/wiki/SQL_Slammer",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "SQL Slammer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blaster",
+			"label": "Blaster",
+			"wikidata": "Q647710",
+			"aliases": [
+				"Lovesan",
+				"Lovsan",
+				"MSBlast"
+			],
+			"explain": {
+				"standard": "Spread rapidly through Windows XP and 2000 machines in August 2003 by using a flaw in a built-in Windows service"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blaster_(computer_worm)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Blaster (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "welchia",
+			"label": "Welchia",
+			"wikidata": "Q9304228",
+			"aliases": [
+				"Nachi"
+			],
+			"explain": {
+				"standard": "A \"helpful\" worm that deleted another worm and then tried to install Microsoft's patch, though it did not always manage it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Welchia",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Welchia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sobig",
+			"label": "Sobig",
+			"wikidata": "Q340002",
+			"aliases": [],
+			"explain": {
+				"standard": "Posed as replies such as \"Re: Thank you!\" and infected millions of Windows computers in August 2003; both a worm and a Trojan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sobig",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Sobig"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swen",
+			"label": "Swen",
+			"wikidata": "Q98398434",
+			"aliases": [],
+			"explain": {
+				"standard": "Came by email dressed up as a Microsoft Windows update, also spread on file-sharing networks, and switched off firewalls and antivirus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swen_(computer_worm)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Swen (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sober",
+			"label": "Sober",
+			"wikidata": "Q3487336",
+			"aliases": [],
+			"explain": {
+				"standard": "A family of email worms that appeared in October 2003 and kept returning with new variants until 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sober_(computer_worm)",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Sober (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "agobot",
+			"label": "Agobot",
+			"wikidata": "Q3504854",
+			"aliases": [
+				"Gaobot"
+			],
+			"explain": {
+				"standard": "A worm family whose own source code called it a modular IRC bot, letting its operator command infected machines from a chat server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Agobot",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Agobot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bagle",
+			"label": "Bagle",
+			"wikidata": "Q799930",
+			"aliases": [],
+			"explain": {
+				"standard": "A mass-mailing worm whose first strain hardly spread, while the second one was far more contagious"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bagle_(computer_worm)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Bagle (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mydoom",
+			"label": "Mydoom",
+			"wikidata": "Q1070443",
+			"aliases": [],
+			"explain": {
+				"standard": "Became the fastest-spreading email worm ever recorded from January 2004, and it flooded the website of the SCO Group"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mydoom",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Mydoom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netsky",
+			"label": "Netsky",
+			"wikidata": "Q241411",
+			"aliases": [],
+			"explain": {
+				"standard": "A prolific family of email worms from February 2004 whose code insulted the makers of two rival worm families, in a media-dubbed \"war\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Netsky_(computer_worm)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Netsky (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "witty",
+			"label": "Witty",
+			"wikidata": "Q203081",
+			"aliases": [],
+			"explain": {
+				"standard": "Went after the very security products meant to protect computers and carried a destructive payload; named for a joke message inside it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Witty_(computer_worm)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Witty (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sasser",
+			"label": "Sasser",
+			"wikidata": "Q1454900",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread with no help from users through a hole in Windows XP and 2000; a firewall or the Windows update would stop it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sasser_(computer_worm)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Sasser (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cabir",
+			"label": "Cabir",
+			"wikidata": "Q2626364",
+			"aliases": [
+				"Caribe"
+			],
+			"explain": {
+				"standard": "Believed to be the first worm for mobile phones: it hopped between Symbian phones over Bluetooth and showed \"Caribe\" on screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cabir_(computer_worm)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Cabir (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vundo",
+			"label": "Vundo",
+			"wikidata": "Q646029",
+			"aliases": [
+				"Virtumonde"
+			],
+			"explain": {
+				"standard": "Flooded infected computers with pop-ups advertising fake anti-spyware programs, and could also deliver other malware"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vundo",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Vundo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "santy",
+			"label": "Santy",
+			"wikidata": "Q901705",
+			"aliases": [],
+			"explain": {
+				"standard": "Used Google searches to find sites running a weak phpBB forum and defaced up to 40,000 of them within a day of its December 2004 release"
+			},
+			"link": "https://en.wikipedia.org/wiki/Santy",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Santy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zotob",
+			"label": "Zotob",
+			"wikidata": "Q837942",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread in 2005 through a plug-and-play weakness in Windows 2000, using network port 445"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zotob",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Zotob"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samy",
+			"label": "Samy",
+			"wikidata": "Q7413163",
+			"aliases": [
+				"Samy worm",
+				"MySpace worm"
+			],
+			"explain": {
+				"standard": "A MySpace worm whose code ran for over a million users within 20 hours of its release in October 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samy_(computer_worm)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Samy (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zlob",
+			"label": "Zlob",
+			"wikidata": "Q8073056",
+			"aliases": [
+				"Zlob Trojan"
+			],
+			"explain": {
+				"standard": "Posed as a video codec needed to play a clip, then showed fake spyware warnings that led to a bogus anti-spyware program"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zlob_trojan",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Zlob trojan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kama-sutra",
+			"label": "Kama Sutra",
+			"wikidata": "Q4923654",
+			"aliases": [
+				"Blackworm",
+				"Nyxem",
+				"MyWife"
+			],
+			"explain": {
+				"standard": "A 2006 mass-mailing worm whose payload struck on the third of each month, trying to destroy Office files and switch off security software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kama_Sutra_(computer_worm)",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Kama Sutra (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leap",
+			"label": "Leap",
+			"wikidata": "Q6509902",
+			"aliases": [
+				"Oompa-Loompa",
+				"OSX/Leap-A"
+			],
+			"explain": {
+				"standard": "A Mac OS X worm sent over iChat as a file disguised as a picture; it could only spread across a local network, not the internet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leap_(computer_worm)",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Leap (computer worm)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brontok",
+			"label": "Brontok",
+			"wikidata": "Q3434387",
+			"aliases": [],
+			"explain": {
+				"standard": "A mass-mailing worm that came out of Indonesia and appeared in many variants"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brontok",
+			"facts": {},
+			"lookup": {
+				"wiki": "Brontok"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stration",
+			"label": "Stration",
+			"wikidata": "Q7622212",
+			"aliases": [
+				"Warezov"
+			],
+			"explain": {
+				"standard": "Its makers released new variants as often as every 30 minutes at the peak, so antivirus firms struggled to keep up"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stration",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Stration"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "storm-worm",
+			"label": "Storm Worm",
+			"wikidata": "Q3068129",
+			"aliases": [
+				"Zhelatin",
+				"Peacomm",
+				"Nuwar"
+			],
+			"explain": {
+				"standard": "Spread through emails about a deadly European storm, which gave it its name, and built the Storm botnet in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Storm_Worm",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Storm Worm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zeus",
+			"label": "Zeus",
+			"wikidata": "Q3915260",
+			"aliases": [
+				"Zeus Trojan"
+			],
+			"explain": {
+				"standard": "A banking Trojan that logged keystrokes and grabbed web-form data to steal logins; first spotted in July 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zeus_(malware)",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Zeus (malware)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "torpig",
+			"label": "Torpig",
+			"wikidata": "Q1355237",
+			"aliases": [
+				"Sinowal",
+				"Mebroot",
+				"Anserin"
+			],
+			"explain": {
+				"standard": "Evaded antivirus programs with rootkit tricks and quietly collected bank and credit card details from infected Windows computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Torpig",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Torpig"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "koobface",
+			"label": "Koobface",
+			"wikidata": "Q2332722",
+			"aliases": [],
+			"explain": {
+				"standard": "Went after users of Facebook, MySpace and Twitter, spreading through messages on the social sites themselves"
+			},
+			"link": "https://en.wikipedia.org/wiki/Koobface",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Koobface"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "conficker",
+			"label": "Conficker",
+			"wikidata": "Q474330",
+			"aliases": [
+				"Downadup",
+				"Downup",
+				"Kido"
+			],
+			"explain": {
+				"standard": "Infected millions of computers in over 190 countries from November 2008, the largest worm infection since Slammer in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Conficker",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Conficker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "psyb0t",
+			"label": "Psyb0t",
+			"wikidata": "Q3410013",
+			"aliases": [
+				"Network Bluepill"
+			],
+			"explain": {
+				"standard": "Thought to be unique because it could infect home routers and high-speed modems, not just PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Psyb0t",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Psyb0t"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mocmex",
+			"label": "Mocmex",
+			"wikidata": "Q17104052",
+			"aliases": [],
+			"explain": {
+				"standard": "A Trojan that turned up in digital photo frames in 2008, the first serious virus on such a device, traced to a group in China"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mocmex",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Mocmex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ikee",
+			"label": "Ikee",
+			"wikidata": "Q24895173",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread between jailbroken iPhones over SSH in 2009 and swapped their wallpaper for a photo of Rick Astley"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ikee",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Ikee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kenzero",
+			"label": "Kenzero",
+			"wikidata": "Q256995",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread through peer-to-peer file sharing, then posted its victims' browsing history on a public website to blackmail them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kenzero",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Kenzero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "daprosy",
+			"label": "Daprosy",
+			"wikidata": "Q5221809",
+			"aliases": [
+				"Daprosy Worm"
+			],
+			"explain": {
+				"standard": "Aimed at internet cafes, it recorded keystrokes to steal online-game passwords and sent them to its author"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daprosy_Worm",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Daprosy Worm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stuxnet",
+			"label": "Stuxnet",
+			"wikidata": "Q53479",
+			"aliases": [],
+			"explain": {
+				"standard": "Went after industrial control systems and is believed to have caused substantial damage to Iran's nuclear programme at the Natanz plant"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stuxnet",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Stuxnet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "here-you-have",
+			"label": "Here you have",
+			"wikidata": "Q3133994",
+			"aliases": [],
+			"explain": {
+				"standard": "Arrived with the subject \"Here you have\" and a link disguised as a PDF, then mailed copies to all the contacts on the computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Here_you_have",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Here you have"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duqu",
+			"label": "Duqu",
+			"wikidata": "Q911654",
+			"aliases": [],
+			"explain": {
+				"standard": "Took its name from the \"~DQ\" prefix it gave to files; Hungarian researchers found it in 2011 and Kaspersky thought it related to Stuxnet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Duqu",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Duqu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flame",
+			"label": "Flame",
+			"wikidata": "Q1066619",
+			"aliases": [
+				"Flamer",
+				"sKyWIper"
+			],
+			"explain": {
+				"standard": "A large modular spying program found on Windows computers in Middle Eastern countries in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flame_(malware)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Flame (malware)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shamoon",
+			"label": "Shamoon",
+			"wikidata": "Q7487621",
+			"aliases": [
+				"Disttrack"
+			],
+			"explain": {
+				"standard": "Uploaded a list of files to its attacker, erased them, then overwrote the computer's start-up record so it could not boot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shamoon",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Shamoon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cryptolocker",
+			"label": "CryptoLocker",
+			"wikidata": "Q15122248",
+			"aliases": [],
+			"explain": {
+				"standard": "Locked files with strong encryption and offered the key for a payment before a deadline, threatening to delete it afterwards"
+			},
+			"link": "https://en.wikipedia.org/wiki/CryptoLocker",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "CryptoLocker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linux-darlloz",
+			"label": "Linux.Darlloz",
+			"wikidata": "Q27942637",
+			"aliases": [
+				"Darlloz"
+			],
+			"explain": {
+				"standard": "A worm for small Linux gadgets such as routers, cameras and set-top boxes, spreading through a PHP flaw; first found in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linux.Darlloz",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Linux.Darlloz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gameover-zeus",
+			"label": "Gameover ZeuS",
+			"wikidata": "Q18204794",
+			"aliases": [
+				"GOZ"
+			],
+			"explain": {
+				"standard": "A banking Trojan that linked its infected computers into a peer-to-peer network and carried the CryptoLocker ransomware to victims"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gameover_ZeuS",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Gameover ZeuS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "regin",
+			"label": "Regin",
+			"wikidata": "Q18572753",
+			"aliases": [],
+			"explain": {
+				"standard": "A modular spying program that loaded only the features that fit each target; first publicly revealed in November 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Regin_(malware)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Regin (malware)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bashlite",
+			"label": "BASHLITE",
+			"wikidata": "Q28135507",
+			"aliases": [
+				"Bashdoor"
+			],
+			"explain": {
+				"standard": "Infected Linux devices to launch denial-of-service floods of up to 400 Gbps; its code leaked in 2015 and many new variants followed"
+			},
+			"link": "https://en.wikipedia.org/wiki/BASHLITE",
+			"facts": {},
+			"lookup": {
+				"wiki": "BASHLITE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linux-wifatch",
+			"label": "Linux.Wifatch",
+			"wikidata": "Q22937461",
+			"aliases": [
+				"Wifatch"
+			],
+			"explain": {
+				"standard": "Open-source malware that did no harm and instead tried to protect the devices it entered from other malware"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linux.Wifatch",
+			"facts": {},
+			"lookup": {
+				"wiki": "Linux.Wifatch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mirai",
+			"label": "Mirai",
+			"wikidata": "Q27517815",
+			"aliases": [
+				"Mirai botnet"
+			],
+			"explain": {
+				"standard": "Took over cameras and other internet-connected devices to launch the floods in 2016 that knocked out Dyn and many popular websites"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mirai_(malware)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Mirai (malware)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "locky",
+			"label": "Locky",
+			"wikidata": "Q22920668",
+			"aliases": [],
+			"explain": {
+				"standard": "Came in emails as a Word document asking you to \"enable macro\", then encrypted files and renamed them as random letters and numbers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Locky",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Locky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiny-banker",
+			"label": "Tiny Banker",
+			"wikidata": "Q23680041",
+			"aliases": [
+				"Tinba"
+			],
+			"explain": {
+				"standard": "A banking Trojan only about 20 KB in size and based on Zeus; after its source code leaked, many tweaked versions appeared"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tiny_Banker",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Tiny Banker"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "memz",
+			"label": "MEMZ",
+			"wikidata": "Q60764510",
+			"aliases": [],
+			"explain": {
+				"standard": "A joke Trojan that reversed text, ran comic searches about getting rid of a virus and replaced the boot record with a Nyan Cat animation"
+			},
+			"link": "https://en.wikipedia.org/wiki/MEMZ",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "MEMZ"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "petya",
+			"label": "Petya",
+			"wikidata": "Q23670513",
+			"aliases": [
+				"NotPetya"
+			],
+			"explain": {
+				"standard": "Overwrote a computer's start-up record and showed a fake disk check before demanding a bitcoin ransom; a 2017 version spread worldwide"
+			},
+			"link": "https://en.wikipedia.org/wiki/Petya_(malware_family)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Petya (malware family)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wannacry",
+			"label": "WannaCry",
+			"wikidata": "Q29957041",
+			"aliases": [
+				"WannaCrypt"
+			],
+			"explain": {
+				"standard": "Locked files on Windows computers worldwide in May 2017, spreading with a leaked exploit; a kill switch stopped it within hours"
+			},
+			"link": "https://en.wikipedia.org/wiki/WannaCry_ransomware_attack",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "WannaCry ransomware attack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xafecopy",
+			"label": "Xafecopy",
+			"wikidata": "Q40888611",
+			"aliases": [],
+			"explain": {
+				"standard": "An Android Trojan that quietly clicked through mobile payment pages to take money, hitting about 47 countries in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xafecopy",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Xafecopy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "emotet",
+			"label": "Emotet",
+			"wikidata": "Q30688185",
+			"aliases": [],
+			"explain": {
+				"standard": "First seen in 2014 and called one of the most widespread threats of its decade; police took over its servers in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Emotet",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Emotet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

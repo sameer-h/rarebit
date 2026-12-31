@@ -1,0 +1,400 @@
+{
+	"set": "ai-assistants",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"chatgpt": {
+			"langs": 137,
+			"views": 28620756,
+			"so": null,
+			"links": null
+		},
+		"gemini": {
+			"langs": 76,
+			"views": 1060248,
+			"so": null,
+			"links": null
+		},
+		"claude": {
+			"langs": 62,
+			"views": 296694,
+			"so": null,
+			"links": null
+		},
+		"microsoft-copilot": {
+			"langs": 55,
+			"views": 617634,
+			"so": null,
+			"links": null
+		},
+		"grok": {
+			"langs": 60,
+			"views": 727056,
+			"so": null,
+			"links": null
+		},
+		"meta-ai": {
+			"langs": 26,
+			"views": 230808,
+			"so": null,
+			"links": null
+		},
+		"deepseek": {
+			"langs": 14,
+			"views": 42,
+			"so": null,
+			"links": null
+		},
+		"mistral-vibe": {
+			"langs": 7,
+			"views": 15678,
+			"so": null,
+			"links": null
+		},
+		"doubao": {
+			"langs": 13,
+			"views": 82944,
+			"so": null,
+			"links": null
+		},
+		"ernie-bot": {
+			"langs": 20,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kimi": {
+			"langs": 21,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"qwen": {
+			"langs": 34,
+			"views": 406776,
+			"so": null,
+			"links": null
+		},
+		"chatglm": {
+			"langs": 9,
+			"views": 27270,
+			"so": null,
+			"links": null
+		},
+		"gigachat": {
+			"langs": 13,
+			"views": 24000,
+			"so": null,
+			"links": null
+		},
+		"character-ai": {
+			"langs": 22,
+			"views": 375408,
+			"so": null,
+			"links": null
+		},
+		"replika": {
+			"langs": 7,
+			"views": 59016,
+			"so": null,
+			"links": null
+		},
+		"tencent-yuanbao": {
+			"langs": 2,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"lumo": {
+			"langs": 7,
+			"views": 70596,
+			"so": null,
+			"links": null
+		},
+		"brave-leo": {
+			"langs": 8,
+			"views": 20820,
+			"so": null,
+			"links": null
+		},
+		"amazon-q": {
+			"langs": 4,
+			"views": 16368,
+			"so": null,
+			"links": null
+		},
+		"hkchat": {
+			"langs": 4,
+			"views": 6096,
+			"so": null,
+			"links": null
+		},
+		"fountain-of-wisdom": {
+			"langs": 2,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"chai": {
+			"langs": 5,
+			"views": 57270,
+			"so": null,
+			"links": null
+		},
+		"siri": {
+			"langs": 57,
+			"views": 290916,
+			"so": null,
+			"links": null
+		},
+		"alexa": {
+			"langs": 38,
+			"views": 175350,
+			"so": null,
+			"links": null
+		},
+		"google-assistant": {
+			"langs": 45,
+			"views": 106482,
+			"so": null,
+			"links": null
+		},
+		"cortana": {
+			"langs": 43,
+			"views": 105834,
+			"so": null,
+			"links": null
+		},
+		"bixby": {
+			"langs": 25,
+			"views": 55290,
+			"so": null,
+			"links": null
+		},
+		"google-now": {
+			"langs": 31,
+			"views": 23208,
+			"so": null,
+			"links": null
+		},
+		"s-voice": {
+			"langs": 18,
+			"views": 4740,
+			"so": null,
+			"links": null
+		},
+		"voice-mate": {
+			"langs": 4,
+			"views": 606,
+			"so": null,
+			"links": null
+		},
+		"viv": {
+			"langs": 2,
+			"views": 3360,
+			"so": null,
+			"links": null
+		},
+		"mycroft": {
+			"langs": 8,
+			"views": 13542,
+			"so": null,
+			"links": null
+		},
+		"braina": {
+			"langs": 4,
+			"views": 3672,
+			"so": null,
+			"links": null
+		},
+		"silvia": {
+			"langs": 2,
+			"views": 2988,
+			"so": null,
+			"links": null
+		},
+		"celia": {
+			"langs": 9,
+			"views": 5430,
+			"so": null,
+			"links": null
+		},
+		"xiaowei": {
+			"langs": 3,
+			"views": 2136,
+			"so": null,
+			"links": null
+		},
+		"alice-yandex": {
+			"langs": 22,
+			"views": 33198,
+			"so": null,
+			"links": null
+		},
+		"aligenie": {
+			"langs": 6,
+			"views": 3756,
+			"so": null,
+			"links": null
+		},
+		"clova": {
+			"langs": 10,
+			"views": 4068,
+			"so": null,
+			"links": null
+		},
+		"facebook-m": {
+			"langs": 7,
+			"views": 2088,
+			"so": null,
+			"links": null
+		},
+		"eliza": {
+			"langs": 30,
+			"views": 253848,
+			"so": null,
+			"links": null
+		},
+		"parry": {
+			"langs": 8,
+			"views": 9834,
+			"so": null,
+			"links": null
+		},
+		"racter": {
+			"langs": 5,
+			"views": 5766,
+			"so": null,
+			"links": null
+		},
+		"dr-sbaitso": {
+			"langs": 3,
+			"views": 23046,
+			"so": null,
+			"links": null
+		},
+		"alice-bot": {
+			"langs": 15,
+			"views": 15504,
+			"so": null,
+			"links": null
+		},
+		"smarterchild": {
+			"langs": 3,
+			"views": 23190,
+			"so": null,
+			"links": null
+		},
+		"tay": {
+			"langs": 21,
+			"views": 103614,
+			"so": null,
+			"links": null
+		},
+		"zo": {
+			"langs": 8,
+			"views": 1584,
+			"so": null,
+			"links": null
+		},
+		"xiaoice": {
+			"langs": 11,
+			"views": 8670,
+			"so": null,
+			"links": null
+		},
+		"simsimi": {
+			"langs": 12,
+			"views": 12390,
+			"so": null,
+			"links": null
+		},
+		"megahal": {
+			"langs": 1,
+			"views": 2718,
+			"so": null,
+			"links": null
+		},
+		"ultra-hal": {
+			"langs": 2,
+			"views": 1140,
+			"so": null,
+			"links": null
+		},
+		"mark-v-shaney": {
+			"langs": 1,
+			"views": 10560,
+			"so": null,
+			"links": null
+		},
+		"eugene-goostman": {
+			"langs": 13,
+			"views": 19146,
+			"so": null,
+			"links": null
+		},
+		"lenny-chatbot": {
+			"langs": 1,
+			"views": 1482,
+			"so": null,
+			"links": null
+		},
+		"sparrow-chatbot": {
+			"langs": 4,
+			"views": 1896,
+			"so": null,
+			"links": null
+		},
+		"albert-one": {
+			"langs": 3,
+			"views": 1590,
+			"so": null,
+			"links": null
+		},
+		"cleverbot": {
+			"langs": 19,
+			"views": 47502,
+			"so": null,
+			"links": null
+		},
+		"jabberwacky": {
+			"langs": 7,
+			"views": 10932,
+			"so": null,
+			"links": null
+		},
+		"kuki": {
+			"langs": 5,
+			"views": 4950,
+			"so": null,
+			"links": null
+		},
+		"my-ai": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pi-chatbot": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"perplexity": {
+			"langs": 48,
+			"views": 1058472,
+			"so": null,
+			"links": null
+		},
+		"you-com": {
+			"langs": 19,
+			"views": 36354,
+			"so": null,
+			"links": null
+		}
+	}
+}

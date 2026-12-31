@@ -1,0 +1,2420 @@
+{
+	"id": "graph-algorithms",
+	"title": "Graph algorithms",
+	"rule": "curated",
+	"scope": "Named, published algorithms that work on a graph of nodes and edges: traversals and searches, shortest paths, spanning trees, flows and cuts, matchings, colouring, connectivity, node orderings, cliques, community detection, planarity and drawing, but not the problems they solve, theorems, data structures or general techniques.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "breadth-first-search",
+			"label": "Breadth-first search",
+			"wikidata": "Q325904",
+			"aliases": [
+				"BFS",
+				"Breadth-first traversal",
+				"Level-order traversal",
+				"Level-order search"
+			],
+			"explain": {
+				"hard": "Explores in rings of equal edge count using a queue, so on an unweighted graph the first visit to a node is along a shortest path"
+			},
+			"link": "https://en.wikipedia.org/wiki/Breadth-first_search",
+			"facts": {
+				"year": 1945
+			},
+			"lookup": {
+				"wiki": "Breadth-first search",
+				"so": "breadth-first-search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "depth-first-search",
+			"label": "Depth-first search",
+			"wikidata": "Q816319",
+			"aliases": [
+				"DFS",
+				"Depth-first traversal"
+			],
+			"explain": {
+				"hard": "Follows one branch to its end before backtracking, with a stack or recursion; reverse postorder gives a topological sort"
+			},
+			"link": "https://en.wikipedia.org/wiki/Depth-first_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Depth-first search",
+				"so": "depth-first-search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "iterative-deepening-dfs",
+			"label": "Iterative deepening depth-first search",
+			"wikidata": "Q1675274",
+			"aliases": [
+				"IDDFS",
+				"Iterative deepening",
+				"Iterative deepening search",
+				"Depth-first iterative deepening",
+				"Iterative deepening DFS"
+			],
+			"explain": {
+				"hard": "Reruns depth-limited depth-first search with a growing limit, finding the shallowest goal with much less memory than breadth-first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iterative_deepening_depth-first_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Iterative deepening depth-first search",
+				"so": "iterative-deepening"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bidirectional-search",
+			"label": "Bidirectional search",
+			"wikidata": "Q59750",
+			"aliases": [
+				"Bidirectional BFS",
+				"Bidirectional Dijkstra",
+				"Bidirectional A*"
+			],
+			"explain": {
+				"hard": "Searches from both ends at once, start outward and goal backward, halting where the two frontiers meet; each covers far less ground"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bidirectional_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bidirectional search",
+				"so": "bidirectional-search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "best-first-search",
+			"label": "Best-first search",
+			"wikidata": "Q830527",
+			"aliases": [
+				"Greedy best-first search"
+			],
+			"explain": {
+				"hard": "Always expands the node judged most promising by a chosen rule, tracked with a priority queue; heuristic searches like A* build on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Best-first_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Best-first search",
+				"so": "best-first-search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "uniform-cost-search",
+			"label": "Uniform-cost search",
+			"wikidata": "Q10787701",
+			"aliases": [
+				"UCS",
+				"Lowest-cost-first search"
+			],
+			"explain": {
+				"hard": "Dijkstra's algorithm from one start node, queueing nodes only as they are found, so it can search infinite graphs; the name used in AI texts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dijkstra's_algorithm#Practical_optimizations_and_infinite_graphs",
+			"facts": {},
+			"lookup": {
+				"so": "uniform-cost-search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "beam-search",
+			"label": "Beam search",
+			"wikidata": "Q2835852",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps only the best few partial solutions at each level, trading optimality for memory; used in machine translation decoding"
+			},
+			"link": "https://en.wikipedia.org/wiki/Beam_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Beam search",
+				"so": "beam-search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lexicographic-bfs",
+			"label": "Lexicographic breadth-first search",
+			"wikidata": "Q6504471",
+			"aliases": [
+				"Lex-BFS"
+			],
+			"explain": {
+				"hard": "A breadth-first variant that breaks ties using neighbours' earlier labels; run backwards, it gives a quick test for chordal graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lexicographic_breadth-first_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lexicographic breadth-first search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flood-fill",
+			"label": "Flood fill",
+			"wikidata": "Q1196156",
+			"aliases": [
+				"Seed fill",
+				"Boundary fill"
+			],
+			"explain": {
+				"hard": "Spreads from a starting cell through every connected cell with a matching attribute; the bucket tool of paint programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flood_fill",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flood fill",
+				"so": "flood-fill"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "a-star",
+			"label": "A*",
+			"wikidata": "Q277680",
+			"aliases": [
+				"A* search"
+			],
+			"explain": {
+				"hard": "Ranks nodes by cost so far plus a heuristic guess of the cost left; born in the Shakey robot project, optimal if the guess never overshoots"
+			},
+			"link": "https://en.wikipedia.org/wiki/A*_search_algorithm",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "A* search algorithm",
+				"so": "a-star"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ida-star",
+			"label": "Iterative deepening A*",
+			"wikidata": "Q5477480",
+			"aliases": [
+				"IDA*"
+			],
+			"explain": {
+				"hard": "Iterative deepening whose cutoff is an A*-style cost estimate rather than a depth, so its memory stays below that of A*"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iterative_deepening_A*",
+			"facts": {},
+			"lookup": {
+				"wiki": "Iterative deepening A*"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "d-star",
+			"label": "D*",
+			"wikidata": "Q1151231",
+			"aliases": [
+				"D* Lite",
+				"Dynamic A*",
+				"Focused D*"
+			],
+			"explain": {
+				"hard": "Incremental pathfinder that repairs a route as a robot meets new obstacles; a prototype built on it was tested on the Mars rovers"
+			},
+			"link": "https://en.wikipedia.org/wiki/D*",
+			"facts": {},
+			"lookup": {
+				"wiki": "D*",
+				"so": "d-star"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lpa-star",
+			"label": "Lifelong Planning A*",
+			"wikidata": "Q55080259",
+			"aliases": [
+				"LPA*"
+			],
+			"explain": {
+				"hard": "Reuses the work of earlier A* runs to fix a shortest path after edge costs change; Koenig and Likhachev, 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lifelong_Planning_A*",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Lifelong Planning A*"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sma-star",
+			"label": "SMA*",
+			"wikidata": "Q493743",
+			"aliases": [
+				"Simplified Memory-Bounded A*"
+			],
+			"explain": {
+				"hard": "A* held inside a fixed memory limit: when full it prunes the highest-cost node and remembers its value in the parent"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMA*",
+			"facts": {},
+			"lookup": {
+				"wiki": "SMA*"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "theta-star",
+			"label": "Theta*",
+			"wikidata": "Q28455134",
+			"aliases": [],
+			"explain": {
+				"hard": "Any-angle variant of A* that links a node straight to a distant ancestor when they have line of sight, giving straighter paths"
+			},
+			"link": "https://en.wikipedia.org/wiki/Theta*",
+			"facts": {},
+			"lookup": {
+				"wiki": "Theta*"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fringe-search",
+			"label": "Fringe search",
+			"wikidata": "Q5504599",
+			"aliases": [],
+			"explain": {
+				"hard": "Sits between A* and iterative deepening A*, using two plain lists of frontier nodes instead of a sorted priority queue"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fringe_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fringe search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jump-point-search",
+			"label": "Jump point search",
+			"wikidata": "Q17037441",
+			"aliases": [
+				"JPS"
+			],
+			"explain": {
+				"hard": "Speeds up A* on uniform grids by leaping along rows, columns and diagonals and skipping symmetric paths"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jump_point_search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Jump point search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "b-star",
+			"label": "B*",
+			"wikidata": "Q4833637",
+			"aliases": [],
+			"explain": {
+				"hard": "Berliner's 1979 best-first search that gives nodes value intervals and stops once one move's interval clearly beats the rest"
+			},
+			"link": "https://en.wikipedia.org/wiki/B*",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "B*"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anytime-a-star",
+			"label": "Anytime A*",
+			"wikidata": "Q28456560",
+			"aliases": [],
+			"explain": {
+				"hard": "Family of A* variants that return a quick, non-optimal path straight away, then refine it for as long as time allows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anytime_A*",
+			"facts": {},
+			"lookup": {
+				"wiki": "Anytime A*"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dijkstra",
+			"label": "Dijkstra's algorithm",
+			"wikidata": "Q8548",
+			"aliases": [
+				"Dijkstra's shortest path",
+				"Dijkstra's shortest path algorithm",
+				"Shortest path first"
+			],
+			"explain": {
+				"hard": "Repeatedly settles the nearest unsettled node and relaxes its edges; conceived in 1956 and wrong when an edge weight is negative"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dijkstra's_algorithm",
+			"facts": {
+				"year": 1956,
+				"namedAfter": "Edsger W. Dijkstra"
+			},
+			"lookup": {
+				"wiki": "Dijkstra's algorithm",
+				"so": "dijkstra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bellman-ford",
+			"label": "Bellman–Ford algorithm",
+			"wikidata": "Q816022",
+			"aliases": [
+				"Bellman–Ford–Moore algorithm",
+				"Bellman–Ford–Moore",
+				"Bellman"
+			],
+			"explain": {
+				"hard": "Relaxes every edge up to V−1 times, so it copes with negative weights and reports a negative cycle if one is reachable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bellman–Ford_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bellman–Ford algorithm",
+				"so": "bellman-ford"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "floyd-warshall",
+			"label": "Floyd–Warshall algorithm",
+			"wikidata": "Q1047576",
+			"aliases": [
+				"Floyd's algorithm",
+				"Warshall's algorithm",
+				"Roy–Floyd algorithm",
+				"Roy–Warshall algorithm"
+			],
+			"explain": {
+				"hard": "Dynamic programming over allowed intermediate nodes that fills in the shortest distance between every pair in cubic time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Floyd–Warshall_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Floyd–Warshall algorithm",
+				"so": "floyd-warshall"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "johnson",
+			"label": "Johnson's algorithm",
+			"wikidata": "Q2345824",
+			"aliases": [],
+			"explain": {
+				"hard": "Reweights edges with Bellman–Ford so negative weights vanish, then runs Dijkstra from every node; good on sparse graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Johnson's_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Johnson's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seidel",
+			"label": "Seidel's algorithm",
+			"wikidata": "Q39486959",
+			"aliases": [],
+			"explain": {
+				"hard": "All-pairs shortest paths on unweighted undirected graphs through fast matrix multiplication rather than a search from each node"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seidel's_algorithm",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Seidel's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yen",
+			"label": "Yen's algorithm",
+			"wikidata": "Q8052172",
+			"aliases": [
+				"Yen's k-shortest paths",
+				"K shortest path routing"
+			],
+			"explain": {
+				"hard": "Lists the K shortest loopless paths between two nodes by forcing deviations from the best path found so far"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yen's_algorithm",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "Yen's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "suurballe",
+			"label": "Suurballe's algorithm",
+			"wikidata": "Q7650417",
+			"aliases": [],
+			"explain": {
+				"hard": "Finds two disjoint paths between the same pair of nodes with the least total length, using Dijkstra and a reweighting step"
+			},
+			"link": "https://en.wikipedia.org/wiki/Suurballe's_algorithm",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "Suurballe's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "contraction-hierarchies",
+			"label": "Contraction hierarchies",
+			"wikidata": "Q5165688",
+			"aliases": [
+				"Contraction hierarchy",
+				"CH"
+			],
+			"explain": {
+				"hard": "A speed-up for route planning on road networks with tens of millions of junctions, where plain Dijkstra searching is too slow"
+			},
+			"link": "https://en.wikipedia.org/wiki/Contraction_hierarchies",
+			"facts": {},
+			"lookup": {
+				"wiki": "Contraction hierarchies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "transit-node-routing",
+			"label": "Transit node routing",
+			"wikidata": "Q85810474",
+			"aliases": [
+				"TNR"
+			],
+			"explain": {
+				"hard": "Speeds up long-distance routing by precomputing connections between a small set of access nodes of a sub-network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transit_node_routing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Transit node routing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hub-labels",
+			"label": "Hub labels",
+			"wikidata": "Q39498739",
+			"aliases": [
+				"Hub labeling",
+				"Hub-labelling algorithm",
+				"Hub labelling"
+			],
+			"explain": {
+				"hard": "Stores at each node a label of distances to a few hubs, so a shortest distance comes from comparing the labels at both ends"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hub_labels",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hub labels"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kruskal",
+			"label": "Kruskal's algorithm",
+			"wikidata": "Q797860",
+			"aliases": [
+				"Kruskal's minimum spanning tree"
+			],
+			"explain": {
+				"hard": "Sorts the edges and adds each one that does not close a cycle, checking with union-find; published in 1956"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kruskal's_algorithm",
+			"facts": {
+				"year": 1956,
+				"namedAfter": "Joseph Kruskal"
+			},
+			"lookup": {
+				"wiki": "Kruskal's algorithm",
+				"so": "kruskals-algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "prim",
+			"label": "Prim's algorithm",
+			"wikidata": "Q470813",
+			"aliases": [
+				"Jarník's algorithm",
+				"Prim–Jarník algorithm",
+				"Prim–Dijkstra algorithm",
+				"DJP algorithm"
+			],
+			"explain": {
+				"hard": "Grows a single tree outward, always adding the cheapest edge that leaves it; Jarník had found it in 1930"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prim's_algorithm",
+			"facts": {
+				"year": 1930
+			},
+			"lookup": {
+				"wiki": "Prim's algorithm",
+				"so": "prims-algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "boruvka",
+			"label": "Borůvka's algorithm",
+			"wikidata": "Q1468211",
+			"aliases": [
+				"Sollin's algorithm"
+			],
+			"explain": {
+				"hard": "Every component grabs its cheapest outgoing edge at once, so components at least halve each round; devised in 1926 for an electric grid"
+			},
+			"link": "https://en.wikipedia.org/wiki/Borůvka's_algorithm",
+			"facts": {
+				"year": 1926,
+				"namedAfter": "Otakar Borůvka"
+			},
+			"lookup": {
+				"wiki": "Borůvka's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reverse-delete",
+			"label": "Reverse-delete algorithm",
+			"wikidata": "Q4925151",
+			"aliases": [
+				"Reverse delete"
+			],
+			"explain": {
+				"hard": "Starts from all edges and deletes the heaviest one whose removal keeps the graph connected; it first appeared in Kruskal's 1956 paper"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reverse-delete_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reverse-delete algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chu-liu-edmonds",
+			"label": "Chu–Liu/Edmonds algorithm",
+			"wikidata": "Q1752324",
+			"aliases": [
+				"Edmonds' algorithm",
+				"Chu–Liu algorithm",
+				"Edmonds' branching algorithm",
+				"Optimum branching algorithm"
+			],
+			"explain": {
+				"hard": "Finds the cheapest spanning arborescence of a directed graph, the directed counterpart of a minimum spanning tree"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edmonds'_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Edmonds' algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "karger-klein-tarjan",
+			"label": "Karger–Klein–Tarjan algorithm",
+			"wikidata": "Q5420845",
+			"aliases": [
+				"Expected linear time MST algorithm",
+				"Randomized MST algorithm"
+			],
+			"explain": {
+				"hard": "Randomized minimum spanning tree algorithm that mixes Borůvka steps with edge sampling to run in expected linear time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Expected_linear_time_MST_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Expected linear time MST algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ford-fulkerson",
+			"label": "Ford–Fulkerson algorithm",
+			"wikidata": "Q284695",
+			"aliases": [
+				"Ford–Fulkerson method"
+			],
+			"explain": {
+				"hard": "Pushes flow along augmenting paths in the residual graph until none is left; a method, since it leaves the path choice open"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ford–Fulkerson_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ford–Fulkerson algorithm",
+				"so": "ford-fulkerson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "edmonds-karp",
+			"label": "Edmonds–Karp algorithm",
+			"wikidata": "Q1302658",
+			"aliases": [
+				"Dinitz–Edmonds–Karp algorithm"
+			],
+			"explain": {
+				"hard": "Ford–Fulkerson that always augments along a shortest path found by BFS, which bounds the running time at O(VE²)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edmonds–Karp_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Edmonds–Karp algorithm",
+				"so": "edmonds-karp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dinic",
+			"label": "Dinic's algorithm",
+			"wikidata": "Q730933",
+			"aliases": [
+				"Dinitz's algorithm",
+				"Dinitz algorithm"
+			],
+			"explain": {
+				"hard": "Builds a BFS level graph and saturates it with a blocking flow each phase, reaching O(V²E); Dinitz published it in 1970"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dinic's_algorithm",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "Dinic's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "push-relabel",
+			"label": "Push–relabel algorithm",
+			"wikidata": "Q583889",
+			"aliases": [
+				"Preflow–push algorithm",
+				"Goldberg–Tarjan algorithm",
+				"Push–relabel maximum flow algorithm"
+			],
+			"explain": {
+				"hard": "Floods excess flow toward the sink with local push and relabel moves instead of hunting for whole augmenting paths"
+			},
+			"link": "https://en.wikipedia.org/wiki/Push–relabel_maximum_flow_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Push–relabel maximum flow algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "network-simplex",
+			"label": "Network simplex algorithm",
+			"wikidata": "Q1978970",
+			"aliases": [
+				"Network simplex method"
+			],
+			"explain": {
+				"hard": "Simplex specialised to minimum-cost flow, pivoting between spanning trees; typically a few hundred times quicker than plain simplex"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_simplex_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Network simplex algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "out-of-kilter",
+			"label": "Out-of-kilter algorithm",
+			"wikidata": "Q16893660",
+			"aliases": [
+				"Out of kilter method"
+			],
+			"explain": {
+				"hard": "Fulkerson's 1961 minimum-cost flow method that repairs arcs violating the optimality conditions until every arc is in kilter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Out-of-kilter_algorithm",
+			"facts": {
+				"year": 1961
+			},
+			"lookup": {
+				"wiki": "Out-of-kilter algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stoer-wagner",
+			"label": "Stoer–Wagner algorithm",
+			"wikidata": "Q23808439",
+			"aliases": [
+				"Stoer"
+			],
+			"explain": {
+				"hard": "Finds a global minimum cut of an undirected weighted graph by repeatedly merging the two most strongly linked nodes; 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stoer–Wagner_algorithm",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Stoer–Wagner algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "karger",
+			"label": "Karger's algorithm",
+			"wikidata": "Q4924414",
+			"aliases": [
+				"Karger's contraction algorithm",
+				"Karger's min-cut algorithm"
+			],
+			"explain": {
+				"hard": "Contracts randomly chosen edges until two nodes remain, and repeats to find a minimum cut with high probability"
+			},
+			"link": "https://en.wikipedia.org/wiki/Karger's_algorithm",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Karger's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "karger-stein",
+			"label": "Karger–Stein algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Karger–Stein"
+			],
+			"explain": {
+				"hard": "Recursive random contraction by Karger and Stein, whose running time comes within logarithmic factors of n² on dense graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Karger's_algorithm#Karger–Stein_algorithm",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hungarian",
+			"label": "Hungarian algorithm",
+			"wikidata": "Q281922",
+			"aliases": [
+				"Kuhn–Munkres algorithm",
+				"Munkres algorithm",
+				"Hungarian method",
+				"Kuhn–Munkres",
+				"Kuhn"
+			],
+			"explain": {
+				"hard": "Optimally assigns workers to jobs in polynomial time; Kuhn named it after the Hungarian mathematicians whose work it builds on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hungarian_algorithm",
+			"facts": {
+				"year": 1955
+			},
+			"lookup": {
+				"wiki": "Hungarian algorithm",
+				"so": "hungarian-algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "hopcroft-karp",
+			"label": "Hopcroft–Karp algorithm",
+			"wikidata": "Q1516988",
+			"aliases": [
+				"Hopcroft–Karp–Karzanov algorithm",
+				"Hopcroft"
+			],
+			"explain": {
+				"hard": "Finds a maximum matching in a bipartite graph; each phase is one breadth-first and one depth-first search over shortest augmenting paths"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hopcroft–Karp_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hopcroft–Karp algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blossom",
+			"label": "Blossom algorithm",
+			"wikidata": "Q1030529",
+			"aliases": [
+				"Edmonds' blossom algorithm",
+				"Edmonds' matching algorithm",
+				"Edmonds blossom"
+			],
+			"explain": {
+				"hard": "Edmonds' method for maximum matching in general graphs, shrinking odd cycles called blossoms into single nodes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blossom_algorithm",
+			"facts": {
+				"year": 1961
+			},
+			"lookup": {
+				"wiki": "Blossom algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gale-shapley",
+			"label": "Gale–Shapley algorithm",
+			"wikidata": "Q65123731",
+			"aliases": [
+				"Deferred acceptance algorithm",
+				"Stable marriage algorithm",
+				"Propose-and-reject algorithm",
+				"Boston Pool algorithm",
+				"Gale"
+			],
+			"explain": {
+				"hard": "Finds a stable matching by letting one side propose in order of preference; much the same method matched US medical residents from the 1950s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gale–Shapley_algorithm",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "Gale–Shapley algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "greedy-coloring",
+			"label": "Greedy coloring",
+			"wikidata": "Q5601715",
+			"aliases": [
+				"Greedy colouring",
+				"Sequential coloring",
+				"Sequential colouring"
+			],
+			"explain": {
+				"hard": "Takes nodes in some order and gives each the first colour no neighbour has; the order decides how many colours it uses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Greedy_coloring",
+			"facts": {},
+			"lookup": {
+				"wiki": "Greedy coloring"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "welsh-powell",
+			"label": "Welsh–Powell algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Welsh–Powell"
+			],
+			"explain": {
+				"hard": "Greedy colouring with nodes taken in order of degree, so it never needs more than one colour above the maximum degree"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graph_coloring#Greedy_coloring",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dsatur",
+			"label": "DSatur",
+			"wikidata": "Q65117050",
+			"aliases": [
+				"Brélaz's algorithm",
+				"Brélaz heuristic",
+				"Degree of saturation"
+			],
+			"explain": {
+				"hard": "Colours next the node whose neighbours already show the most distinct colours, a dynamic ordering that usually beats fixed greedy"
+			},
+			"link": "https://en.wikipedia.org/wiki/DSatur",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "DSatur"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rlf",
+			"label": "Recursive largest first algorithm",
+			"wikidata": "Q110443043",
+			"aliases": [
+				"RLF",
+				"RLF algorithm",
+				"Recursive largest first"
+			],
+			"explain": {
+				"hard": "Builds the colouring one class at a time, each a large independent set; proposed by Leighton in 1979"
+			},
+			"link": "https://en.wikipedia.org/wiki/Recursive_largest_first_algorithm",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "Recursive largest first algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "misra-gries",
+			"label": "Misra & Gries edge-coloring algorithm",
+			"wikidata": "Q18808226",
+			"aliases": [
+				"Misra and Gries edge colouring",
+				"Misra–Gries edge coloring"
+			],
+			"explain": {
+				"hard": "Edge-colours any simple graph in polynomial time with at most one colour more than its maximum degree, matching Vizing's bound"
+			},
+			"link": "https://en.wikipedia.org/wiki/Misra_&_Gries_edge-coloring_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Misra & Gries edge-coloring algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chaitin",
+			"label": "Chaitin's algorithm",
+			"wikidata": "Q5068133",
+			"aliases": [
+				"Chaitin's graph coloring register allocator",
+				"Chaitin register allocation"
+			],
+			"explain": {
+				"hard": "The first register allocator to colour an interference graph, using cost divided by degree to choose which values to spill"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chaitin's_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chaitin's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tarjan-scc",
+			"label": "Tarjan's strongly connected components algorithm",
+			"wikidata": "Q1972285",
+			"aliases": [
+				"Tarjan's algorithm",
+				"Tarjan's SCC algorithm",
+				"Tarjan's SCC",
+				"Tarjan",
+				"Tarjan's strongly connected components"
+			],
+			"explain": {
+				"hard": "Finds strongly connected components of a directed graph in one depth-first pass, tracking low-link values on a stack"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tarjan's_strongly_connected_components_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tarjan's strongly connected components algorithm",
+				"so": "tarjans-algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kosaraju",
+			"label": "Kosaraju's algorithm",
+			"wikidata": "Q2655281",
+			"aliases": [
+				"Kosaraju–Sharir algorithm",
+				"Kosaraju",
+				"Sharir's algorithm"
+			],
+			"explain": {
+				"hard": "Finds strongly connected components with two depth-first passes, the second over the reversed graph in finishing order"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kosaraju's_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kosaraju's algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "path-based-scc",
+			"label": "Path-based strong component algorithm",
+			"wikidata": "Q7144620",
+			"aliases": [
+				"Gabow's algorithm",
+				"Cheriyan–Mehlhorn–Gabow algorithm",
+				"Gabow's path-based algorithm"
+			],
+			"explain": {
+				"hard": "One depth-first pass that finds strongly connected components using two stacks instead of low-link numbers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Path-based_strong_component_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Path-based strong component algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tarjan-lca",
+			"label": "Tarjan's offline LCA algorithm",
+			"wikidata": "Q4919359",
+			"aliases": [
+				"Tarjan's off-line lowest common ancestors algorithm",
+				"Tarjan's LCA"
+			],
+			"explain": {
+				"hard": "Answers a batch of lowest-common-ancestor queries, known in advance, as it traverses the tree, merging sets with union-find; Tarjan, 1979"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tarjan's_off-line_lowest_common_ancestors_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tarjan's off-line lowest common ancestors algorithm",
+				"so": "lowest-common-ancestor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tarjan-bridges",
+			"label": "Tarjan's bridge-finding algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Tarjan's bridges algorithm",
+				"Bridge-finding algorithm",
+				"Tarjan's algorithm for bridges"
+			],
+			"explain": {
+				"hard": "Finds every bridge, an edge whose removal disconnects the graph, in linear time; the first linear-time method, described by Tarjan in 1974"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bridge_(graph_theory)#Tarjan's_bridge-finding_algorithm",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lengauer-tarjan",
+			"label": "Lengauer–Tarjan algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Lengauer–Tarjan dominators algorithm",
+				"Lengauer Tarjan"
+			],
+			"explain": {
+				"hard": "Computes the dominators of a control-flow graph in almost linear time, in practice as fast as any other method, bar a few artificial graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dominator_(graph_theory)#Algorithms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rocha-thatte",
+			"label": "Rocha–Thatte cycle detection algorithm",
+			"wikidata": "Q25303922",
+			"aliases": [
+				"Rocha–Thatte algorithm",
+				"Rocha–Thatte"
+			],
+			"explain": {
+				"hard": "Detects cycles in huge directed graphs by passing messages along edges in synchronised rounds across many machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rocha–Thatte_cycle_detection_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rocha–Thatte cycle detection algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "boyer-myrvold",
+			"label": "Boyer–Myrvold planarity test",
+			"wikidata": null,
+			"aliases": [
+				"Boyer–Myrvold algorithm",
+				"Boyer–Myrvold"
+			],
+			"explain": {
+				"hard": "Linear-time planarity test from 2004 that adds edges one at a time, returning an embedding or a Kuratowski subdivision"
+			},
+			"link": "https://en.wikipedia.org/wiki/Planarity_testing#Edge_addition_method",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hopcroft-tarjan-planarity",
+			"label": "Hopcroft–Tarjan planarity test",
+			"wikidata": null,
+			"aliases": [
+				"Hopcroft–Tarjan planarity algorithm",
+				"Path addition method"
+			],
+			"explain": {
+				"hard": "The first published linear-time test for whether a graph can be drawn without crossings, from 1974"
+			},
+			"link": "https://en.wikipedia.org/wiki/Planarity_testing#Path_addition_method",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "topological-sorting",
+			"label": "Topological sorting",
+			"wikidata": "Q753127",
+			"aliases": [
+				"Topological sort",
+				"Topological ordering",
+				"Toposort",
+				"Topological"
+			],
+			"explain": {
+				"hard": "Lines up a directed acyclic graph's nodes so every edge points forward; it schedules tasks by their dependencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Topological_sorting",
+			"facts": {},
+			"lookup": {
+				"wiki": "Topological sorting",
+				"so": "topological-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kahn",
+			"label": "Kahn's algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Kahn's topological sort",
+				"Kahn's topological sorting"
+			],
+			"explain": {
+				"hard": "Topological sorting by repeatedly removing a node with no incoming edges; if edges remain when none is left, there is a cycle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Topological_sorting#Kahn's_algorithm",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cuthill-mckee",
+			"label": "Cuthill–McKee algorithm",
+			"wikidata": "Q1146458",
+			"aliases": [
+				"Reverse Cuthill–McKee algorithm",
+				"Reverse Cuthill–McKee",
+				"Cuthill McKee"
+			],
+			"explain": {
+				"hard": "Renumbers nodes in breadth-first order to squeeze a sparse matrix into a narrow band; reversing it usually leaves less fill-in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cuthill–McKee_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cuthill–McKee algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "havel-hakimi",
+			"label": "Havel–Hakimi algorithm",
+			"wikidata": "Q18207665",
+			"aliases": [
+				"Havel–Hakimi"
+			],
+			"explain": {
+				"hard": "Tests whether a list of degrees fits a simple graph by removing the largest and lowering that many of the next degrees by one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Havel–Hakimi_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Havel–Hakimi algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kleitman-wang",
+			"label": "Kleitman–Wang algorithms",
+			"wikidata": "Q18343454",
+			"aliases": [
+				"Kleitman–Wang algorithm",
+				"Kleitman–Wang"
+			],
+			"explain": {
+				"hard": "Two procedures that test whether pairs of in- and out-degrees fit a simple directed graph, building one when it exists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kleitman–Wang_algorithms",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kleitman–Wang algorithms"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "prufer",
+			"label": "Prüfer coding",
+			"wikidata": "Q1087829",
+			"aliases": [
+				"Prüfer sequence",
+				"Prüfer code",
+				"Prüfer encoding",
+				"Prüfer"
+			],
+			"explain": {
+				"hard": "Encodes a labelled tree on n nodes as n−2 numbers by repeatedly removing the smallest leaf, so trees map to sequences"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prüfer_sequence",
+			"facts": {},
+			"lookup": {
+				"wiki": "Prüfer sequence"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "heavy-light",
+			"label": "Heavy-light decomposition",
+			"wikidata": "Q17022001",
+			"aliases": [
+				"HLD",
+				"Heavy path decomposition"
+			],
+			"explain": {
+				"hard": "Splits a rooted tree into paths by always following the edge to the child with the most descendants"
+			},
+			"link": "https://en.wikipedia.org/wiki/Heavy-light_decomposition",
+			"facts": {},
+			"lookup": {
+				"wiki": "Heavy-light decomposition"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hierholzer",
+			"label": "Hierholzer's algorithm",
+			"wikidata": "Q2646581",
+			"aliases": [
+				"Hierholzer",
+				"Hierholzer's Euler circuit algorithm"
+			],
+			"explain": {
+				"hard": "Builds an Euler circuit by following unused edges until back at the start, then splicing in loops; from Hierholzer's 1873 paper"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eulerian_path#Hierholzer's_algorithm",
+			"facts": {
+				"year": 1873
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fleury",
+			"label": "Fleury's algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Fleury"
+			],
+			"explain": {
+				"hard": "Walks an Euler trail one edge at a time, crossing a bridge only when forced; rerunning bridge detection each step makes it O(E²)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eulerian_path#Fleury's_algorithm",
+			"facts": {
+				"year": 1883
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bron-kerbosch",
+			"label": "Bron–Kerbosch algorithm",
+			"wikidata": "Q2031707",
+			"aliases": [
+				"Bron–Kerbosch"
+			],
+			"explain": {
+				"hard": "Lists every maximal clique of an undirected graph by recursive backtracking; published by Bron and Kerbosch in 1973"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bron–Kerbosch_algorithm",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "Bron–Kerbosch algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maxcliquedyn",
+			"label": "MaxCliqueDyn algorithm",
+			"wikidata": "Q28446854",
+			"aliases": [
+				"MaxCliqueDyn"
+			],
+			"explain": {
+				"hard": "A branch-and-bound maximum-clique search from 2007 whose colouring bounds are tightened as it goes"
+			},
+			"link": "https://en.wikipedia.org/wiki/MaxCliqueDyn_algorithm",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "MaxCliqueDyn algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weisfeiler-leman",
+			"label": "Weisfeiler Leman graph isomorphism test",
+			"wikidata": "Q113844288",
+			"aliases": [
+				"Weisfeiler–Leman test",
+				"Weisfeiler–Lehman test",
+				"WL test",
+				"Weisfeiler–Lehman algorithm"
+			],
+			"explain": {
+				"hard": "Refines node colours by their neighbours' colours to tell graphs apart; it also bounds what message-passing graph networks can learn"
+			},
+			"link": "https://en.wikipedia.org/wiki/Weisfeiler_Leman_graph_isomorphism_test",
+			"facts": {},
+			"lookup": {
+				"wiki": "Weisfeiler Leman graph isomorphism test"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colour-refinement",
+			"label": "Colour refinement algorithm",
+			"wikidata": "Q114243341",
+			"aliases": [
+				"Color refinement algorithm",
+				"Color refinement",
+				"Naive vertex classification"
+			],
+			"explain": {
+				"hard": "Recolours each node by the multiset of its neighbours' colours until stable, a quick filter in graph-isomorphism testing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colour_refinement_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Colour refinement algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kernighan-lin",
+			"label": "Kernighan–Lin algorithm",
+			"wikidata": "Q2802593",
+			"aliases": [
+				"Kernighan–Lin partitioning",
+				"Kernighan Lin"
+			],
+			"explain": {
+				"hard": "Splits a graph in two by pairing nodes across the split and swapping the best pairs to cut fewer edges; used in chip layout"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kernighan–Lin_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kernighan–Lin algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simpath",
+			"label": "Knuth's Simpath algorithm",
+			"wikidata": "Q18208270",
+			"aliases": [
+				"Simpath"
+			],
+			"explain": {
+				"hard": "Donald Knuth's method that stores every simple path between two nodes as a compact zero-suppressed decision diagram"
+			},
+			"link": "https://en.wikipedia.org/wiki/Knuth's_Simpath_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Knuth's Simpath algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "force-directed",
+			"label": "Force-directed graph drawing",
+			"wikidata": "Q3076841",
+			"aliases": [
+				"Force-directed layout",
+				"Spring embedder",
+				"Force-based algorithm",
+				"Spring layout"
+			],
+			"explain": {
+				"hard": "Treats edges as springs and nodes as repelling charges and lets the picture settle into a low-energy layout"
+			},
+			"link": "https://en.wikipedia.org/wiki/Force-directed_graph_drawing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Force-directed graph drawing",
+				"so": "force-directed-graph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fruchterman-reingold",
+			"label": "Fruchterman–Reingold algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Fruchterman–Reingold",
+				"Fruchterman Reingold layout"
+			],
+			"explain": {
+				"hard": "Force-directed layout where adjacent nodes attract and every pair repels; pioneering work from 1991, after Eades' 1984 version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Force-directed_graph_drawing#History",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kamada-kawai",
+			"label": "Kamada–Kawai algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Kamada–Kawai",
+				"Kamada Kawai layout"
+			],
+			"explain": {
+				"hard": "Force-directed layout with springs between all node pairs whose ideal lengths equal graph distance; from 1989"
+			},
+			"link": "https://en.wikipedia.org/wiki/Force-directed_graph_drawing#History",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "layered-drawing",
+			"label": "Layered graph drawing",
+			"wikidata": "Q6505531",
+			"aliases": [
+				"Sugiyama method",
+				"Sugiyama algorithm",
+				"Sugiyama-style graph drawing",
+				"Hierarchical graph drawing",
+				"Sugiyama framework"
+			],
+			"explain": {
+				"hard": "Places a directed graph's nodes in horizontal layers, reorders each layer to cut crossings and draws edges downward"
+			},
+			"link": "https://en.wikipedia.org/wiki/Layered_graph_drawing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Layered graph drawing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spectral-layout",
+			"label": "Spectral layout",
+			"wikidata": "Q7575197",
+			"aliases": [
+				"Spectral graph drawing"
+			],
+			"explain": {
+				"hard": "Positions each node using the entries of a few eigenvectors of the graph's Laplacian matrix as its coordinates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spectral_layout",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spectral layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tutte-embedding",
+			"label": "Tutte embedding",
+			"wikidata": "Q17090559",
+			"aliases": [
+				"Barycentric embedding",
+				"Tutte's spring theorem"
+			],
+			"explain": {
+				"hard": "Fixes the outer face of a 3-connected planar graph as a convex polygon and places inner nodes at the average of their neighbours"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tutte_embedding",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tutte embedding"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stress-majorization",
+			"label": "Stress majorization",
+			"wikidata": "Q7623444",
+			"aliases": [
+				"SMACOF",
+				"Stress minimization"
+			],
+			"explain": {
+				"hard": "Places nodes so on-screen distances match graph distances, iteratively minimising a stress function (SMACOF algorithm)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stress_majorization",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stress majorization"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coffman-graham",
+			"label": "Coffman–Graham algorithm",
+			"wikidata": "Q5141033",
+			"aliases": [
+				"Coffman–Graham"
+			],
+			"explain": {
+				"hard": "Arranges a partial order into levels of bounded width; used for two-processor scheduling and for layered graph drawing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coffman–Graham_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Coffman–Graham algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pagerank",
+			"label": "PageRank",
+			"wikidata": "Q184316",
+			"aliases": [],
+			"explain": {
+				"hard": "Scores pages by the chance a random surfer, following links with occasional jumps, lands there; developed at Stanford in 1996"
+			},
+			"link": "https://en.wikipedia.org/wiki/PageRank",
+			"facts": {
+				"year": 1996,
+				"namedAfter": "Larry Page"
+			},
+			"lookup": {
+				"wiki": "PageRank",
+				"so": "pagerank"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "hits",
+			"label": "HITS algorithm",
+			"wikidata": "Q1031957",
+			"aliases": [
+				"Hyperlink-Induced Topic Search",
+				"Hubs and authorities",
+				"Kleinberg's algorithm"
+			],
+			"explain": {
+				"hard": "Rates each web page as a hub and as an authority by iterating over links; developed by Jon Kleinberg"
+			},
+			"link": "https://en.wikipedia.org/wiki/HITS_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "HITS algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "girvan-newman",
+			"label": "Girvan–Newman algorithm",
+			"wikidata": "Q5564851",
+			"aliases": [
+				"Girvan–Newman"
+			],
+			"explain": {
+				"hard": "Finds communities by repeatedly deleting the edge with the highest betweenness until the network splits apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/Girvan–Newman_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Girvan–Newman algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "louvain",
+			"label": "Louvain method",
+			"wikidata": "Q25303721",
+			"aliases": [
+				"Louvain algorithm",
+				"Louvain community detection"
+			],
+			"explain": {
+				"hard": "Moves nodes between communities to raise modularity, then collapses each community into one node and repeats"
+			},
+			"link": "https://en.wikipedia.org/wiki/Louvain_method",
+			"facts": {},
+			"lookup": {
+				"wiki": "Louvain method"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leiden",
+			"label": "Leiden algorithm",
+			"wikidata": "Q124759181",
+			"aliases": [],
+			"explain": {
+				"hard": "Fixes Louvain's poorly connected communities and its resolution limit by splitting communities in a refinement phase"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leiden_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Leiden algorithm",
+				"so": "leiden"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "brandes",
+			"label": "Brandes' algorithm",
+			"wikidata": "Q126095064",
+			"aliases": [],
+			"explain": {
+				"hard": "Computes betweenness centrality for every node with a breadth-first search from each source then a backward pass; published 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brandes'_algorithm",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Brandes' algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "christofides",
+			"label": "Christofides algorithm",
+			"wikidata": "Q498144",
+			"aliases": [
+				"Christofides–Serdyukov algorithm",
+				"Christofides heuristic"
+			],
+			"explain": {
+				"hard": "Travelling-salesman approximation that joins a spanning tree and a matching; tours are within 3/2 of optimal on metric inputs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Christofides_algorithm",
+			"facts": {
+				"year": 1976
+			},
+			"lookup": {
+				"wiki": "Christofides algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nearest-neighbour",
+			"label": "Nearest neighbour algorithm",
+			"wikidata": "Q1374523",
+			"aliases": [
+				"Nearest neighbor algorithm",
+				"Nearest neighbour heuristic",
+				"Nearest neighbor heuristic"
+			],
+			"explain": {
+				"hard": "Travelling-salesman heuristic that always hops to the closest unvisited city; quick, but its tour is usually not the optimal one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nearest_neighbour_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nearest neighbour algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "held-karp",
+			"label": "Held–Karp algorithm",
+			"wikidata": "Q20203442",
+			"aliases": [
+				"Bellman–Held–Karp algorithm",
+				"Held Karp"
+			],
+			"explain": {
+				"hard": "Dynamic programming over subsets of cities that solves the travelling salesman problem exactly, building up from small subsets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Held–Karp_algorithm",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "Held–Karp algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "two-opt",
+			"label": "2-opt",
+			"wikidata": "Q291440",
+			"aliases": [
+				"Two-opt",
+				"2-opt algorithm"
+			],
+			"explain": {
+				"hard": "Local search that removes two edges of a tour and reconnects it the other way to undo a crossing; Croes, 1958"
+			},
+			"link": "https://en.wikipedia.org/wiki/2-opt",
+			"facts": {
+				"year": 1958
+			},
+			"lookup": {
+				"wiki": "2-opt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lin-kernighan",
+			"label": "Lin–Kernighan heuristic",
+			"wikidata": "Q2835802",
+			"aliases": [
+				"Lin–Kernighan"
+			],
+			"explain": {
+				"hard": "TSP local search that chains edge exchanges to a limited depth; among the best heuristics for the symmetric travelling salesman problem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lin–Kernighan_heuristic",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lin–Kernighan heuristic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "warnsdorff",
+			"label": "Warnsdorff's rule",
+			"wikidata": null,
+			"aliases": [
+				"Warnsdorff's algorithm",
+				"Warnsdorff rule"
+			],
+			"explain": {
+				"hard": "Always moves the knight to the square with the fewest onward moves; a heuristic described in 1823 that often finds a tour in linear time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Knight's_tour#Warnsdorff's_rule",
+			"facts": {
+				"year": 1823
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bipartiteness-test",
+			"label": "Bipartiteness test",
+			"wikidata": null,
+			"aliases": [
+				"Bipartite check",
+				"Bipartite checking",
+				"Bipartiteness check",
+				"Bipartite test",
+				"Bipartite testing"
+			],
+			"explain": {
+				"hard": "Two-colours a graph while walking it depth-first; a clean run proves it bipartite, and a clash exposes an odd cycle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bipartite_graph#Testing_bipartiteness",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "node2vec",
+			"label": "Node2vec",
+			"wikidata": "Q96396069",
+			"aliases": [
+				"node2vec algorithm"
+			],
+			"explain": {
+				"hard": "Learns a vector for each node from random walks over the graph, treating each walk like a sentence fed to a skip-gram model"
+			},
+			"link": "https://en.wikipedia.org/wiki/Node2vec",
+			"facts": {},
+			"lookup": {
+				"wiki": "Node2vec"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "depth-limited-search",
+			"label": "Depth-limited search",
+			"wikidata": "Q829647",
+			"aliases": [
+				"DLS",
+				"Depth-limited DFS"
+			],
+			"explain": {
+				"hard": "Depth-first search cut off at a fixed depth; iterative deepening runs it again and again with a larger limit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iterative_deepening_depth-first_search#Algorithm_for_directed_graphs",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spfa",
+			"label": "Shortest path faster algorithm",
+			"wikidata": "Q7502159",
+			"aliases": [
+				"SPFA"
+			],
+			"explain": {
+				"hard": "Bellman–Ford that relaxes only the edges out of nodes whose distance just changed; Duan rediscovered it in 1994 and popularised it in China"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bellman–Ford_algorithm#Improvements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ullmann",
+			"label": "Ullmann's algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Ullmann",
+				"Ullmann subgraph isomorphism algorithm"
+			],
+			"explain": {
+				"hard": "Recursive backtracking search for a copy of one graph inside another, from 1976; polynomial time for any fixed pattern"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subgraph_isomorphism_problem#Algorithms",
+			"facts": {
+				"year": 1976
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vf2",
+			"label": "VF2 algorithm",
+			"wikidata": null,
+			"aliases": [
+				"VF2"
+			],
+			"explain": {
+				"hard": "Subgraph-isomorphism search from 2004, built on Ullmann's with better refinement heuristics and much less memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subgraph_isomorphism_problem#Algorithms",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "label-propagation",
+			"label": "Label propagation algorithm",
+			"wikidata": "Q25111428",
+			"aliases": [
+				"Label propagation"
+			],
+			"explain": {
+				"hard": "Gives every node its own label, then each adopts its neighbours' commonest one until dense groups agree; results vary run to run"
+			},
+			"link": "https://en.wikipedia.org/wiki/Label_propagation_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Label propagation algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lee",
+			"label": "Lee algorithm",
+			"wikidata": "Q4060677",
+			"aliases": [
+				"Lee's algorithm"
+			],
+			"explain": {
+				"hard": "Maze-router built on breadth-first search; guaranteed optimal whenever a route exists, paid for in speed and memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lee_algorithm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lee algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gomory-hu",
+			"label": "Gomory–Hu tree",
+			"wikidata": "Q5581241",
+			"aliases": [
+				"Gomory–Hu algorithm",
+				"Gomory Hu"
+			],
+			"explain": {
+				"hard": "Holds the minimum cut between every pair of nodes of a capacitated graph in one weighted tree, built from only |V|−1 maximum flows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gomory–Hu_tree",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gomory–Hu tree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dial",
+			"label": "Dial's algorithm",
+			"wikidata": null,
+			"aliases": [
+				"Dial's shortest path algorithm"
+			],
+			"explain": {
+				"hard": "Dijkstra for small whole-number edge weights, swapping the priority queue for buckets to run in O(E + VC)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dijkstra's_algorithm#Specialized_variants",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "k-core",
+			"label": "k-core decomposition",
+			"wikidata": null,
+			"aliases": [
+				"k-core algorithm",
+				"Core decomposition"
+			],
+			"explain": {
+				"hard": "Repeatedly strips minimum-degree nodes in linear time; the k-cores are what survive, and the largest k is the graph's degeneracy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pre-order",
+			"label": "Pre-order traversal",
+			"wikidata": "Q4014804",
+			"aliases": [
+				"Pre-order",
+				"NLR traversal"
+			],
+			"explain": {
+				"hard": "Visits a node before its subtrees (node, left, right); parents always come first, so the order is a valid topological one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tree_traversal#Pre-order,_NLR",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "in-order",
+			"label": "In-order traversal",
+			"wikidata": "Q3797062",
+			"aliases": [
+				"In-order",
+				"LNR traversal"
+			],
+			"explain": {
+				"hard": "Left subtree, then the node, then the right subtree; on a binary search tree it reads the keys out in ascending order"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tree_traversal#In-order,_LNR",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "post-order",
+			"label": "Post-order traversal",
+			"wikidata": "Q4014805",
+			"aliases": [
+				"Post-order",
+				"LRN traversal"
+			],
+			"explain": {
+				"hard": "Both subtrees before the node itself (left, right, node); useful for getting the postfix form of an expression tree"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tree_traversal#Post-order,_LRN",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

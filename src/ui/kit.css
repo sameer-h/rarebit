@@ -1,0 +1,188 @@
+/* Every length is calc(var(--px) * N); --px is set from script (px.ts). */
+html {
+	font-family: "Departure Mono", ui-monospace, monospace;
+	font-synthesis: none;
+	font-size: calc(var(--px) * 11);
+	line-height: calc(var(--px) * 14);
+	background: var(--bg);
+	color: var(--fg);
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+	color: var(--fg);
+	-webkit-font-smoothing: none;
+}
+
+.px-sheet {
+	position: absolute;
+	width: 0;
+	height: 0;
+	overflow: hidden;
+}
+
+.px-sprite {
+	display: inline-block;
+	image-rendering: pixelated;
+}
+
+.px-panel {
+	position: relative;
+	padding: calc(var(--px) * 8);
+	background: var(--panel);
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+	clip-path: polygon(
+		calc(var(--px) * 2) 0,
+		calc(100% - var(--px) * 2) 0,
+		100% calc(var(--px) * 2),
+		100% calc(100% - var(--px) * 2),
+		calc(100% - var(--px) * 2) 100%,
+		calc(var(--px) * 2) 100%,
+		0 calc(100% - var(--px) * 2),
+		0 calc(var(--px) * 2)
+	);
+}
+
+.px-panel--double {
+	box-shadow:
+		inset 0 0 0 calc(var(--px) * 1) var(--line),
+		inset 0 0 0 calc(var(--px) * 3) var(--panel),
+		inset 0 0 0 calc(var(--px) * 4) var(--line);
+}
+
+.px-panel__title {
+	margin: 0 0 calc(var(--px) * 7);
+	font: inherit;
+	color: var(--dim);
+}
+
+.px-btn {
+	box-sizing: border-box;
+	height: calc(var(--px) * 30);
+	padding: 0 calc(var(--px) * 12);
+	font: inherit;
+	color: var(--fg);
+	background: var(--panel);
+	border: 0;
+	cursor: pointer;
+	position: relative;
+	box-shadow:
+		inset 0 calc(var(--px) * -2) 0 var(--line),
+		inset 0 calc(var(--px) * 1) 0 var(--soft);
+	transition: transform 0.1s steps(1);
+}
+
+.px-btn:focus-visible {
+	outline: calc(var(--px) * 1) solid var(--accent);
+	outline-offset: calc(var(--px) * 2);
+}
+
+.px-btn:disabled {
+	color: var(--dim);
+	cursor: default;
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+}
+
+.px-btn:active:not(:disabled) {
+	transform: translateY(calc(var(--px) * 1));
+	box-shadow:
+		inset 0 calc(var(--px) * -1) 0 var(--line),
+		inset 0 calc(var(--px) * 1) 0 var(--soft);
+}
+
+.px-input {
+	display: flex;
+	align-items: stretch;
+	background: var(--bg);
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--accent);
+}
+
+.px-input:focus-within {
+	outline: calc(var(--px) * 1) solid var(--accent);
+}
+
+.px-input__glyph {
+	padding: calc(var(--px) * 4) calc(var(--px) * 5);
+	background: var(--accent);
+	color: var(--bg);
+}
+
+.px-input__field {
+	flex: 1;
+	min-width: 0;
+	padding: calc(var(--px) * 4) calc(var(--px) * 6);
+	font: inherit;
+	font-size: calc(var(--px) * 11);
+	color: var(--accent);
+	background: transparent;
+	border: 0;
+	outline: none;
+	caret-color: var(--accent);
+	caret-shape: block;
+}
+
+.px-lights {
+	display: flex;
+	gap: calc(var(--px) * 3);
+}
+
+.px-light {
+	box-sizing: border-box;
+	width: calc(var(--px) * 12);
+	height: calc(var(--px) * 12);
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+}
+
+.px-light--1 {
+	background: var(--level-1);
+	box-shadow: none;
+}
+.px-light--2 {
+	background: var(--level-2);
+	box-shadow: none;
+}
+.px-light--3 {
+	background: var(--level-3);
+	box-shadow: none;
+}
+.px-light--4 {
+	background: var(--level-4);
+	box-shadow: none;
+}
+.px-light--5 {
+	background: var(--level-5);
+	box-shadow: none;
+}
+.px-light--6 {
+	background: var(--level-6);
+	box-shadow: none;
+}
+.px-light--7 {
+	background: var(--level-7);
+	box-shadow: none;
+}
+.px-light--8 {
+	background: var(--level-8);
+	box-shadow: none;
+}
+
+.px-timer {
+	display: flex;
+	gap: calc(var(--px) * 1);
+}
+
+.px-timer__seg {
+	width: calc(var(--px) * 3);
+	height: calc(var(--px) * 6);
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+}
+
+.px-timer__seg--on {
+	background: var(--accent);
+	box-shadow: none;
+}
+
+.px-timer__seg--on.px-timer__seg--last {
+	background: var(--bad);
+}

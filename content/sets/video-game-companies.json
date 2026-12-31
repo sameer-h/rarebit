@@ -1,0 +1,2263 @@
+{
+	"id": "video-game-companies",
+	"title": "Video game companies",
+	"rule": "curated",
+	"scope": "A company is an answer if it is named in English Wikipedia's list of the largest video game companies by revenue, or if it is named in that encyclopedia's list of video game publishers or list of video game developers, its own article calls it a video game developer or publisher, and that article exists in at least 26 language editions; names of games, characters, consoles, stores and engines, makers of phones, computers or consoles that are not named in those lists as game companies, and toy, film and technology firms do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "tencent-games",
+			"label": "Tencent Games",
+			"wikidata": "Q39057776",
+			"aliases": [
+				"Level Infinite"
+			],
+			"explain": {
+				"standard": "Runs five in-house studio groups, TiMi among them, and publishes abroad under the Level Infinite name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tencent_Games",
+			"facts": {
+				"year": 2003,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Tencent Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sony-interactive-entertainment",
+			"label": "Sony Interactive Entertainment",
+			"wikidata": "Q18594",
+			"aliases": [
+				"SIE",
+				"Sony Computer Entertainment",
+				"PlayStation Studios"
+			],
+			"explain": {
+				"standard": "Makes the PlayStation consoles and runs first-party studios such as Naughty Dog and Insomniac"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sony_Interactive_Entertainment",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sony Interactive Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xbox-game-studios",
+			"label": "Xbox Game Studios",
+			"wikidata": "Q73801",
+			"aliases": [
+				"Microsoft"
+			],
+			"explain": {
+				"standard": "Microsoft's in-house games division; buying Bungie in 2000 made Halo a launch game for the first Xbox"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xbox_Game_Studios",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Xbox Game Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo",
+			"label": "Nintendo",
+			"wikidata": "Q8093",
+			"aliases": [
+				"Nintendo EPD",
+				"Nintendo of America"
+			],
+			"explain": {
+				"standard": "Started in 1889 making playing cards; today it makes the Switch and games starring Mario and Zelda"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo",
+			"facts": {
+				"year": 1889,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Nintendo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netease",
+			"label": "NetEase",
+			"wikidata": "Q196259",
+			"aliases": [],
+			"explain": {
+				"standard": "Chinese online-games firm that ran Blizzard's games in China for 14 years; its own hit was Fantasy Westward Journey"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetEase",
+			"facts": {
+				"year": 1997,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "NetEase"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "electronic-arts",
+			"label": "Electronic Arts",
+			"wikidata": "Q173941",
+			"aliases": [
+				"EA",
+				"EA Sports"
+			],
+			"explain": {
+				"standard": "Makes The Sims and the yearly Madden NFL games, a series that began with a contract signed with coach John Madden"
+			},
+			"link": "https://en.wikipedia.org/wiki/Electronic_Arts",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Electronic Arts"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "take-two-interactive",
+			"label": "Take-Two Interactive",
+			"wikidata": "Q94933",
+			"aliases": [
+				"Take 2"
+			],
+			"explain": {
+				"standard": "Runs the publishing labels Rockstar Games and 2K, and its portfolio includes BioShock and Borderlands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Take-Two_Interactive",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Take-Two Interactive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "valve",
+			"label": "Valve",
+			"wikidata": "Q193559",
+			"aliases": [],
+			"explain": {
+				"standard": "Made Half-Life, Counter-Strike, Portal and Dota 2"
+			},
+			"link": "https://en.wikipedia.org/wiki/Valve_Corporation",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Valve Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "epic-games",
+			"label": "Epic Games",
+			"wikidata": "Q739711",
+			"aliases": [],
+			"explain": {
+				"standard": "Known as Epic MegaGames until 1999, and later the maker of Fortnite"
+			},
+			"link": "https://en.wikipedia.org/wiki/Epic_Games",
+			"facts": {
+				"year": 1991,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Epic Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "roblox-corporation",
+			"label": "Roblox Corporation",
+			"wikidata": "Q67186598",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2004 in Menlo Park, California; its best-known product is the game platform Roblox"
+			},
+			"link": "https://en.wikipedia.org/wiki/Roblox_Corporation",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Roblox Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mihoyo",
+			"label": "miHoYo",
+			"wikidata": "Q28686397",
+			"aliases": [
+				"HoYoverse"
+			],
+			"explain": {
+				"standard": "Shanghai studio behind Genshin Impact, one of the top-earning mobile games of 2021, and the Honkai series"
+			},
+			"link": "https://en.wikipedia.org/wiki/MiHoYo",
+			"facts": {
+				"year": 2012,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "MiHoYo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bandai-namco-entertainment",
+			"label": "Bandai Namco Entertainment",
+			"wikidata": "Q1194689",
+			"aliases": [
+				"Namco Bandai"
+			],
+			"explain": {
+				"standard": "Formed when Bandai's video game business joined Namco's; it owns Pac-Man and publishes Tekken"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bandai_Namco_Entertainment",
+			"facts": {
+				"year": 2006,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Bandai Namco Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scopely",
+			"label": "Scopely",
+			"wikidata": "Q17108073",
+			"aliases": [],
+			"explain": {
+				"standard": "Phone-game publisher in Culver City, California, behind Star Trek Fleet Command"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scopely",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Scopely"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexon",
+			"label": "Nexon",
+			"wikidata": "Q562078",
+			"aliases": [],
+			"explain": {
+				"standard": "Online-game company that began in Seoul in 1994; its best-known game is MapleStory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nexon",
+			"facts": {
+				"year": 1994,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Nexon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sega",
+			"label": "Sega",
+			"wikidata": "Q122741",
+			"aliases": [
+				"Sega Sammy",
+				"Seaga"
+			],
+			"explain": {
+				"standard": "Maker of Sonic the Hedgehog, Phantasy Star and Virtua Fighter that also built its own consoles from 1983 until 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sega",
+			"facts": {
+				"year": 1960,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sega"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "garena",
+			"label": "Garena",
+			"wikidata": "Q2994389",
+			"aliases": [
+				"Sea Limited"
+			],
+			"explain": {
+				"standard": "Singapore publisher of free online games; its name was once also the name of the parent company, now Sea Ltd"
+			},
+			"link": "https://en.wikipedia.org/wiki/Garena",
+			"facts": {
+				"year": 2009,
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Garena"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playtika",
+			"label": "Playtika",
+			"wikidata": "Q96145483",
+			"aliases": [],
+			"explain": {
+				"standard": "Israeli maker of free phone casino games such as Slotomania"
+			},
+			"link": "https://en.wikipedia.org/wiki/Playtika",
+			"facts": {
+				"year": 2010,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Playtika"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aristocrat",
+			"label": "Aristocrat",
+			"wikidata": "Q2861391",
+			"aliases": [
+				"Aristocrat Leisure"
+			],
+			"explain": {
+				"standard": "Australian maker of electronic gambling machines for casinos; it bought the mobile game developer Plarium in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aristocrat_Leisure",
+			"facts": {
+				"year": 1953,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Aristocrat Leisure"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "37games",
+			"label": "37Games",
+			"wikidata": "Q18651096",
+			"aliases": [
+				"Sanqi Interactive Entertainment"
+			],
+			"explain": {
+				"standard": "Shanghai-registered developer and publisher of browser and phone games, officially called Sanqi Interactive Entertainment"
+			},
+			"link": "https://en.wikipedia.org/wiki/37Games",
+			"facts": {
+				"year": 2011,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "37Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "krafton",
+			"label": "Krafton",
+			"wikidata": "Q4035237",
+			"aliases": [
+				"Bluehole"
+			],
+			"explain": {
+				"standard": "Seoul publisher behind PUBG: Battlegrounds"
+			},
+			"link": "https://en.wikipedia.org/wiki/Krafton",
+			"facts": {
+				"year": 2018,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Krafton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "konami",
+			"label": "Konami",
+			"wikidata": "Q45700",
+			"aliases": [
+				"Konami Digital Entertainment"
+			],
+			"explain": {
+				"standard": "Behind Castlevania, Metal Gear, Contra and Silent Hill"
+			},
+			"link": "https://en.wikipedia.org/wiki/Konami",
+			"facts": {
+				"year": 1969,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Konami"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dream-games",
+			"label": "Dream Games",
+			"wikidata": "Q112131968",
+			"aliases": [],
+			"explain": {
+				"standard": "Istanbul studio behind the phone puzzle game Royal Match"
+			},
+			"link": "https://en.wikipedia.org/wiki/Royal_Match#Developer",
+			"facts": {
+				"year": 2019,
+				"country": "TR"
+			},
+			"lookup": {
+				"wiki": "Royal Match"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playrix",
+			"label": "Playrix",
+			"wikidata": "Q4047081",
+			"aliases": [],
+			"explain": {
+				"standard": "Maker of the phone puzzle games Gardenscapes and Homescapes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Playrix",
+			"facts": {
+				"year": 2004,
+				"country": "IE"
+			},
+			"lookup": {
+				"wiki": "Playrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netmarble",
+			"label": "Netmarble",
+			"wikidata": "Q625647",
+			"aliases": [],
+			"explain": {
+				"standard": "Seoul phone-game company whose hits include Lineage 2: Revolution"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netmarble",
+			"facts": {
+				"year": 2000,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Netmarble"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ncsoft",
+			"label": "NCSoft",
+			"wikidata": "Q483036",
+			"aliases": [
+				"NC"
+			],
+			"explain": {
+				"standard": "Korean maker of the online role-playing games Lineage and Guild Wars"
+			},
+			"link": "https://en.wikipedia.org/wiki/NC_(company)",
+			"facts": {
+				"year": 1997,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "NC (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "square-enix",
+			"label": "Square Enix",
+			"wikidata": "Q207784",
+			"aliases": [],
+			"explain": {
+				"standard": "Home of Final Fantasy and Dragon Quest, formed in 2003 when Square merged with Enix, the surviving company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Square_Enix",
+			"facts": {
+				"year": 2003,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Square Enix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moon-active",
+			"label": "Moon Active",
+			"wikidata": "Q117359481",
+			"aliases": [],
+			"explain": {
+				"standard": "Israeli studio behind the phone game Coin Master"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moon_Active",
+			"facts": {
+				"year": 2011,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Moon Active"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ubisoft",
+			"label": "Ubisoft",
+			"wikidata": "Q188273",
+			"aliases": [],
+			"explain": {
+				"standard": "French publisher, once styled Ubi Soft, behind Just Dance, Rayman and Assassin's Creed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubisoft",
+			"facts": {
+				"year": 1986,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Ubisoft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "embracer-group",
+			"label": "Embracer Group",
+			"wikidata": "Q65083539",
+			"aliases": [
+				"THQ Nordic AB"
+			],
+			"explain": {
+				"standard": "Swedish holding company that grew fast through acquisitions until 2023, and was named THQ Nordic from 2016 to 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Embracer_Group",
+			"facts": {
+				"year": 2011,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Embracer Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cygames",
+			"label": "Cygames",
+			"wikidata": "Q11195116",
+			"aliases": [],
+			"explain": {
+				"standard": "Tokyo studio behind the phone games Granblue Fantasy and Uma Musume"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cygames",
+			"facts": {
+				"year": 2011,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Cygames"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "capcom",
+			"label": "Capcom",
+			"wikidata": "Q14428",
+			"aliases": [],
+			"explain": {
+				"standard": "Created Mega Man, Street Fighter, Resident Evil and Devil May Cry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Capcom",
+			"facts": {
+				"year": 1983,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Capcom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netdragon",
+			"label": "NetDragon",
+			"wikidata": "Q11325442",
+			"aliases": [
+				"NetDragon Websoft"
+			],
+			"explain": {
+				"standard": "Chinese online-game firm that bought the US learning-software company JumpStart Games in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetDragon_Websoft",
+			"facts": {
+				"year": 1999,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "NetDragon Websoft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wizards-of-the-coast",
+			"label": "Wizards of the Coast",
+			"wikidata": "Q1135204",
+			"aliases": [
+				"WotC",
+				"Wizards"
+			],
+			"explain": {
+				"standard": "Publisher of Magic: The Gathering, and of D&D after buying its old publisher TSR in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wizards_of_the_Coast",
+			"facts": {
+				"year": 1990,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Wizards of the Coast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smilegate",
+			"label": "Smilegate",
+			"wikidata": "Q12603595",
+			"aliases": [],
+			"explain": {
+				"standard": "Korean publisher of CrossFire and Lost Ark"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smilegate",
+			"facts": {
+				"year": 2002,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Smilegate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "perfect-world",
+			"label": "Perfect World",
+			"wikidata": "Q7168080",
+			"aliases": [],
+			"explain": {
+				"standard": "Beijing company with a games publisher and a film arm; it bought Cryptic Studios in 2011 and sold it in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Perfect_World_(company)",
+			"facts": {
+				"year": 2004,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Perfect World (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "keywords-studios",
+			"label": "Keywords Studios",
+			"wikidata": "Q64141679",
+			"aliases": [],
+			"explain": {
+				"standard": "Irish firm that does art, audio and testing for other studios' games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keywords_Studios",
+			"facts": {
+				"year": 1998,
+				"country": "IE"
+			},
+			"lookup": {
+				"wiki": "Keywords Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "voodoo",
+			"label": "Voodoo",
+			"wikidata": "Q64814857",
+			"aliases": [],
+			"explain": {
+				"standard": "Paris firm that makes and publishes phone apps and games, and helped popularize hyper-casual free-to-play titles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Voodoo_(company)",
+			"facts": {
+				"year": 2013,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Voodoo (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kakao-games",
+			"label": "Kakao Games",
+			"wikidata": "Q47488519",
+			"aliases": [],
+			"explain": {
+				"standard": "Korean publisher, once called Daum Games, that uses the KakaoTalk social network to connect players within its games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kakao_Games",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Kakao Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "funplus",
+			"label": "FunPlus",
+			"wikidata": "Q25796063",
+			"aliases": [],
+			"explain": {
+				"standard": "Swiss-headquartered maker of phone strategy games such as State of Survival and King of Avalon"
+			},
+			"link": "https://en.wikipedia.org/wiki/FunPlus",
+			"facts": {
+				"year": 2010,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "FunPlus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kingsoft",
+			"label": "Kingsoft",
+			"wikidata": "Q1439934",
+			"aliases": [],
+			"explain": {
+				"standard": "Beijing software firm whose games arm is Seasun; its Office unit makes WPS Office"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kingsoft",
+			"facts": {
+				"year": 1988,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Kingsoft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "koei-tecmo",
+			"label": "Koei Tecmo",
+			"wikidata": "Q1576915",
+			"aliases": [],
+			"explain": {
+				"standard": "Formed when Koei and Tecmo merged; its brands include Dynasty Warriors and Ninja Gaiden"
+			},
+			"link": "https://en.wikipedia.org/wiki/Koei_Tecmo",
+			"facts": {
+				"year": 2009,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Koei Tecmo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "com2us",
+			"label": "Com2uS",
+			"wikidata": "Q5150442",
+			"aliases": [],
+			"explain": {
+				"standard": "Korean phone-game maker behind Summoners War"
+			},
+			"link": "https://en.wikipedia.org/wiki/Com2uS",
+			"facts": {
+				"year": 1998,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Com2uS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wemade",
+			"label": "Wemade",
+			"wikidata": "Q488510",
+			"aliases": [],
+			"explain": {
+				"standard": "Korean company that made the online role-playing game The Legend of Mir 2"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wemade_Entertainment",
+			"facts": {
+				"year": 2000,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Wemade Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "larian-studios",
+			"label": "Larian Studios",
+			"wikidata": "Q4042609",
+			"aliases": [],
+			"explain": {
+				"standard": "Ghent studio that earlier made educational and casino games; best known for Divinity and Baldur's Gate 3"
+			},
+			"link": "https://en.wikipedia.org/wiki/Larian_Studios",
+			"facts": {
+				"year": 1996,
+				"country": "BE"
+			},
+			"lookup": {
+				"wiki": "Larian Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gameloft",
+			"label": "Gameloft",
+			"wikidata": "Q689093",
+			"aliases": [],
+			"explain": {
+				"standard": "Paris maker of phone games, from the Asphalt series to Disney Dreamlight Valley"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gameloft",
+			"facts": {
+				"year": 1999,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Gameloft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "activision",
+			"label": "Activision",
+			"wikidata": "Q200491",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1979, and the home of Call of Duty, Guitar Hero and Spyro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Activision",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Activision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blizzard-entertainment",
+			"label": "Blizzard Entertainment",
+			"wikidata": "Q178824",
+			"aliases": [],
+			"explain": {
+				"standard": "Made Warcraft, Diablo and StarCraft, and started life under the name Silicon & Synapse"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blizzard_Entertainment",
+			"facts": {
+				"year": 1991,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Blizzard Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "activision-blizzard",
+			"label": "Activision Blizzard",
+			"wikidata": "Q344341",
+			"aliases": [],
+			"explain": {
+				"standard": "Holding company formed in 2008 by merging Activision with Vivendi Games, which owned Blizzard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Activision_Blizzard",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Activision Blizzard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockstar-games",
+			"label": "Rockstar Games",
+			"wikidata": "Q94912",
+			"aliases": [
+				"Rockstar North",
+				"Rockstar San Diego"
+			],
+			"explain": {
+				"standard": "Creator of Grand Theft Auto and Red Dead Redemption, and a publishing label of Take-Two"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockstar_Games",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rockstar Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bethesda-softworks",
+			"label": "Bethesda Softworks",
+			"wikidata": "Q684425",
+			"aliases": [],
+			"explain": {
+				"standard": "Rockville, Maryland publisher of The Elder Scrolls and Fallout, and of the 2016 Doom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bethesda_Softworks",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bethesda Softworks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bungie",
+			"label": "Bungie",
+			"wikidata": "Q735267",
+			"aliases": [],
+			"explain": {
+				"standard": "Made Halo, then the shared-world shooter Destiny; it began with the Marathon games in the 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bungie",
+			"facts": {
+				"year": 1991,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bungie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "riot-games",
+			"label": "Riot Games",
+			"wikidata": "Q1060165",
+			"aliases": [],
+			"explain": {
+				"standard": "Makes League of Legends, and from 2019 to 2024 published spin-off games by others under Riot Forge"
+			},
+			"link": "https://en.wikipedia.org/wiki/Riot_Games",
+			"facts": {
+				"year": 2006,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Riot Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cd-projekt",
+			"label": "CD Projekt",
+			"wikidata": "Q7098994",
+			"aliases": [
+				"CD Projekt Red",
+				"CDPR",
+				"CD Project Red"
+			],
+			"explain": {
+				"standard": "Warsaw company behind The Witcher games and Cyberpunk 2077"
+			},
+			"link": "https://en.wikipedia.org/wiki/CD_Projekt_Red",
+			"facts": {
+				"year": 1994,
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "CD Projekt Red"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mojang-studios",
+			"label": "Mojang Studios",
+			"wikidata": "Q1129295",
+			"aliases": [
+				"Mojang AB"
+			],
+			"explain": {
+				"standard": "Stockholm studio that made Minecraft and the card game Scrolls"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mojang_Studios",
+			"facts": {
+				"year": 2009,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Mojang Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari",
+			"label": "Atari",
+			"wikidata": "Q207922",
+			"aliases": [
+				"Atari SA"
+			],
+			"explain": {
+				"standard": "Its first hit was the arcade game Pong; its Atari 2600 console later helped define home video gaming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari",
+			"facts": {
+				"year": 1972,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Atari"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "midway-games",
+			"label": "Midway Games",
+			"wikidata": "Q149947",
+			"aliases": [],
+			"explain": {
+				"standard": "Chicago maker of Mortal Kombat; Warner Bros. and THQ later took over its assets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Midway_Games",
+			"facts": {
+				"year": 1958,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Midway Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sierra-entertainment",
+			"label": "Sierra Entertainment",
+			"wikidata": "Q494614",
+			"aliases": [
+				"Sierra On-Line"
+			],
+			"explain": {
+				"standard": "Pioneered picture-based adventure games with Mystery House (1980), then King's Quest and Leisure Suit Larry; folded into Activision in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sierra_Entertainment",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sierra Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rare",
+			"label": "Rare",
+			"wikidata": "Q642707",
+			"aliases": [
+				"Rareware"
+			],
+			"explain": {
+				"standard": "Twycross studio behind Banjo-Kazooie, Jet Force Gemini and Sea of Thieves"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rare_(company)",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Rare (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "naughty-dog",
+			"label": "Naughty Dog",
+			"wikidata": "Q720871",
+			"aliases": [],
+			"explain": {
+				"standard": "Santa Monica studio that began as JAM Software in 1984; its games run from Crash Bandicoot to The Last of Us"
+			},
+			"link": "https://en.wikipedia.org/wiki/Naughty_Dog",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Naughty Dog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "id-software",
+			"label": "id Software",
+			"wikidata": "Q204474",
+			"aliases": [],
+			"explain": {
+				"standard": "Made the shooting games Wolfenstein, Doom and Quake"
+			},
+			"link": "https://en.wikipedia.org/wiki/Id_Software",
+			"facts": {
+				"year": 1991,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Id Software"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bioware",
+			"label": "BioWare",
+			"wikidata": "Q219758",
+			"aliases": [],
+			"explain": {
+				"standard": "Edmonton studio behind Baldur's Gate, Mass Effect and Dragon Age"
+			},
+			"link": "https://en.wikipedia.org/wiki/BioWare",
+			"facts": {
+				"year": 1995,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "BioWare"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "infinity-ward",
+			"label": "Infinity Ward",
+			"wikidata": "Q731482",
+			"aliases": [],
+			"explain": {
+				"standard": "Studio behind the Call of Duty games; Activision bought it in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Infinity_Ward",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Infinity Ward"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "treyarch",
+			"label": "Treyarch",
+			"wikidata": "Q382543",
+			"aliases": [],
+			"explain": {
+				"standard": "Los Angeles studio that Activision bought in 2001; it makes Call of Duty games alongside Infinity Ward and Raven"
+			},
+			"link": "https://en.wikipedia.org/wiki/Treyarch",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Treyarch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "insomniac-games",
+			"label": "Insomniac Games",
+			"wikidata": "Q1141245",
+			"aliases": [],
+			"explain": {
+				"standard": "Made Spyro the Dragon, Ratchet & Clank, Sunset Overdrive and Marvel's Spider-Man"
+			},
+			"link": "https://en.wikipedia.org/wiki/Insomniac_Games",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Insomniac Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-freak",
+			"label": "Game Freak",
+			"wikidata": "Q782028",
+			"aliases": [],
+			"explain": {
+				"standard": "Tokyo studio that makes the Pokémon games and, with Nintendo and Creatures, set up The Pokémon Company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Freak",
+			"facts": {
+				"year": 1989,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Game Freak"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fromsoftware",
+			"label": "FromSoftware",
+			"wikidata": "Q2414469",
+			"aliases": [
+				"From Soft"
+			],
+			"explain": {
+				"standard": "Tokyo studio behind the Dark Souls series"
+			},
+			"link": "https://en.wikipedia.org/wiki/FromSoftware",
+			"facts": {
+				"year": 1986,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "FromSoftware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "taito",
+			"label": "Taito",
+			"wikidata": "Q1054844",
+			"aliases": [],
+			"explain": {
+				"standard": "Made the arcade games Space Invaders and Bubble Bobble"
+			},
+			"link": "https://en.wikipedia.org/wiki/Taito",
+			"facts": {
+				"year": 1953,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Taito"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "namco",
+			"label": "Namco",
+			"wikidata": "Q309996",
+			"aliases": [],
+			"explain": {
+				"standard": "Made Pac-Man, Tekken, Ridge Racer and Time Crisis, before joining with Bandai's games arm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Namco",
+			"facts": {
+				"year": 1955,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Namco"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "square",
+			"label": "Square",
+			"wikidata": "Q739552",
+			"aliases": [
+				"Squaresoft"
+			],
+			"explain": {
+				"standard": "Made Final Fantasy, before it merged with its rival Enix"
+			},
+			"link": "https://en.wikipedia.org/wiki/Square_(video_game_company)",
+			"facts": {
+				"year": 1986,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Square (video game company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paradox-interactive",
+			"label": "Paradox Interactive",
+			"wikidata": "Q217493",
+			"aliases": [],
+			"explain": {
+				"standard": "Stockholm publisher of deep strategy games such as Crusader Kings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paradox_Interactive",
+			"facts": {
+				"year": 1999,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Paradox Interactive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maxis",
+			"label": "Maxis",
+			"wikidata": "Q220317",
+			"aliases": [],
+			"explain": {
+				"standard": "Made the city-building game SimCity, then The Sims and Spore"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maxis",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Maxis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "interplay-entertainment",
+			"label": "Interplay Entertainment",
+			"wikidata": "Q628249",
+			"aliases": [
+				"Interplay Productions"
+			],
+			"explain": {
+				"standard": "Made the Fallout series, published Baldur's Gate and Descent, and began in 1983 as Interplay Productions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interplay_Entertainment",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Interplay Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "obsidian-entertainment",
+			"label": "Obsidian Entertainment",
+			"wikidata": "Q629821",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2003 by ex-Black Isle developers; it crowdfunded Pillars of Eternity and made Fallout: New Vegas"
+			},
+			"link": "https://en.wikipedia.org/wiki/Obsidian_Entertainment",
+			"facts": {
+				"year": 2003,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Obsidian Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ensemble-studios",
+			"label": "Ensemble Studios",
+			"wikidata": "Q308913",
+			"aliases": [],
+			"explain": {
+				"standard": "Dallas real-time strategy studio that Microsoft bought in 2001 and shut in 2009; it made Age of Empires"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ensemble_Studios",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ensemble Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "supercell",
+			"label": "Supercell",
+			"wikidata": "Q1438774",
+			"aliases": [],
+			"explain": {
+				"standard": "Helsinki studio whose Hay Day (2012) was its first game released worldwide, followed by Clash of Clans and Clash Royale"
+			},
+			"link": "https://en.wikipedia.org/wiki/Supercell_(company)",
+			"facts": {
+				"year": 2010,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Supercell (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rovio-entertainment",
+			"label": "Rovio Entertainment",
+			"wikidata": "Q870095",
+			"aliases": [],
+			"explain": {
+				"standard": "Finnish maker of Angry Birds, which also publishes other firms' games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rovio_Entertainment",
+			"facts": {
+				"year": 2003,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Rovio Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thq",
+			"label": "THQ",
+			"wikidata": "Q580866",
+			"aliases": [
+				"Toy Headquarters"
+			],
+			"explain": {
+				"standard": "Made Saints Row and Red Faction; its trademark went to Nordic Games in 2014, which became THQ Nordic in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/THQ",
+			"facts": {
+				"year": 1990,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "THQ"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "codemasters",
+			"label": "Codemasters",
+			"wikidata": "Q23901",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in 1986 by the brothers Richard and David Darling; it made Micro Machines, Colin McRae Rally and Dirt"
+			},
+			"link": "https://en.wikipedia.org/wiki/Codemasters",
+			"facts": {
+				"year": 1986,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Codemasters"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crytek",
+			"label": "Crytek",
+			"wikidata": "Q164716",
+			"aliases": [],
+			"explain": {
+				"standard": "Frankfurt studio behind Far Cry, Crysis and Ryse: Son of Rome"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crytek",
+			"facts": {
+				"year": 1999,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Crytek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "black-isle-studios",
+			"label": "Black Isle Studios",
+			"wikidata": "Q743712",
+			"aliases": [],
+			"explain": {
+				"standard": "Interplay's role-playing studio, behind Fallout 2, Planescape: Torment and Icewind Dale"
+			},
+			"link": "https://en.wikipedia.org/wiki/Black_Isle_Studios",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Black Isle Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zenimax-media",
+			"label": "ZeniMax Media",
+			"wikidata": "Q189557",
+			"aliases": [
+				"ZeniMax"
+			],
+			"explain": {
+				"standard": "Maryland company that took in id Software in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZeniMax_Media",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ZeniMax Media"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pokemon-company",
+			"label": "The Pokémon Company",
+			"wikidata": "Q1156046",
+			"aliases": [
+				"Pokemon Company",
+				"Pokémon Co"
+			],
+			"explain": {
+				"standard": "Owned by Nintendo, Creatures and Game Freak; it alone publishes and licenses the Pokémon games made for phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Pokémon_Company",
+			"facts": {
+				"year": 1998,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "The Pokémon Company"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "2k",
+			"label": "2K",
+			"wikidata": "Q94937",
+			"aliases": [
+				"2K Sports"
+			],
+			"explain": {
+				"standard": "Take-Two's publishing label behind NBA 2K and WWE 2K"
+			},
+			"link": "https://en.wikipedia.org/wiki/2K_(company)",
+			"facts": {
+				"year": 2005,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "2K (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "king",
+			"label": "King",
+			"wikidata": "Q2680856",
+			"aliases": [
+				"King.com"
+			],
+			"explain": {
+				"standard": "Swedish maker of Candy Crush Saga (2012), counted among the most financially successful games that are free to start"
+			},
+			"link": "https://en.wikipedia.org/wiki/King_(company)",
+			"facts": {
+				"year": 2003,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "King (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zynga",
+			"label": "Zynga",
+			"wikidata": "Q245772",
+			"aliases": [
+				"Zynga Inc"
+			],
+			"explain": {
+				"standard": "Its FarmVille reached ten million daily players within six weeks of launching on Facebook in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zynga",
+			"facts": {
+				"year": 2007,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zynga"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snk",
+			"label": "SNK",
+			"wikidata": "Q1044563",
+			"aliases": [
+				"SNK Playmore",
+				"Shin Nihon Kikaku"
+			],
+			"explain": {
+				"standard": "Japanese arcade maker whose Neo Geo system was home to Metal Slug, Art of Fighting and Fatal Fury"
+			},
+			"link": "https://en.wikipedia.org/wiki/SNK",
+			"facts": {
+				"year": 1978,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "SNK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hal-laboratory",
+			"label": "HAL Laboratory",
+			"wikidata": "Q1068734",
+			"aliases": [
+				"HAL",
+				"HALKEN"
+			],
+			"explain": {
+				"standard": "Kirby's studio: Nintendo offered to rescue it from heavy debt if Satoru Iwata became its president"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAL_Laboratory",
+			"facts": {
+				"year": 1980,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "HAL Laboratory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hudson-soft",
+			"label": "Hudson Soft",
+			"wikidata": "Q1049502",
+			"aliases": [
+				"Hudson"
+			],
+			"explain": {
+				"standard": "Started as an amateur radio shop in Sapporo, then made Bomberman and built the TurboGrafx-16 console with NEC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hudson_Soft",
+			"facts": {
+				"year": 1973,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hudson Soft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "popcap-games",
+			"label": "PopCap Games",
+			"wikidata": "Q1064703",
+			"aliases": [
+				"PopCap"
+			],
+			"explain": {
+				"standard": "Seattle studio started in 2000 that made Bejeweled, Peggle and Plants vs. Zombies; Electronic Arts bought it in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/PopCap_Games",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "PopCap Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telltale-games",
+			"label": "Telltale Games",
+			"wikidata": "Q1383563",
+			"aliases": [
+				"Telltale"
+			],
+			"explain": {
+				"standard": "Released licensed adventure games in episodes, among them Batman and Game of Thrones, until it closed in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telltale_Games",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Telltale Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gearbox-software",
+			"label": "Gearbox Software",
+			"wikidata": "Q1046593",
+			"aliases": [
+				"Gearbox"
+			],
+			"explain": {
+				"standard": "Started by making expansions for Valve's Half-Life, then created Brothers in Arms and Borderlands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gearbox_Software",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gearbox Software"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eidos-interactive",
+			"label": "Eidos Interactive",
+			"wikidata": "Q679933",
+			"aliases": [
+				"Eidos"
+			],
+			"explain": {
+				"standard": "Published Tomb Raider, Hitman, Deus Ex and Thief, and bought the developer Crystal Dynamics in 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eidos_Interactive",
+			"facts": {
+				"year": 1984,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Eidos Interactive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "remedy-entertainment",
+			"label": "Remedy Entertainment",
+			"wikidata": "Q830947",
+			"aliases": [
+				"Remedy"
+			],
+			"explain": {
+				"standard": "The Finnish studio behind Max Payne, Alan Wake and Control"
+			},
+			"link": "https://en.wikipedia.org/wiki/Remedy_Entertainment",
+			"facts": {
+				"year": 1995,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Remedy Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "respawn-entertainment",
+			"label": "Respawn Entertainment",
+			"wikidata": "Q7884447",
+			"aliases": [
+				"Respawn"
+			],
+			"explain": {
+				"standard": "Started in 2010 by two Infinity Ward co-founders, Jason West and Vince Zampella; its Apex Legends came out in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Respawn_Entertainment",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Respawn Entertainment"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crystal-dynamics",
+			"label": "Crystal Dynamics",
+			"wikidata": "Q928122",
+			"aliases": [],
+			"explain": {
+				"standard": "Studio that began in 1992 as a branch of The 3DO Company; its games include Tomb Raider, Gex and Legacy of Kain"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crystal_Dynamics",
+			"facts": {
+				"year": 1992,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Crystal Dynamics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microprose",
+			"label": "MicroProse",
+			"wikidata": "Q652421",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 1982 under Bill Stealey and Sid Meier; it started the Civilization and X-COM games and also made vehicle simulators"
+			},
+			"link": "https://en.wikipedia.org/wiki/MicroProse",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MicroProse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "westwood-studios",
+			"label": "Westwood Studios",
+			"wikidata": "Q267949",
+			"aliases": [
+				"Westwood"
+			],
+			"explain": {
+				"standard": "The Las Vegas studio behind Command & Conquer, bought by Electronic Arts in 1998 and closed in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Westwood_Studios",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Westwood Studios"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "santa-monica-studio",
+			"label": "Santa Monica Studio",
+			"wikidata": "Q656710",
+			"aliases": [],
+			"explain": {
+				"standard": "Sony's studio in Los Angeles, best known for the God of War series"
+			},
+			"link": "https://en.wikipedia.org/wiki/Santa_Monica_Studio",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Santa Monica Studio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "guerrilla-games",
+			"label": "Guerrilla Games",
+			"wikidata": "Q337910",
+			"aliases": [
+				"Guerrilla"
+			],
+			"explain": {
+				"standard": "Dutch studio that began as Lost Boys Games and is known for Killzone and Horizon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Guerrilla_Games",
+			"facts": {
+				"year": 2000,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Guerrilla Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raven-software",
+			"label": "Raven Software",
+			"wikidata": "Q1062986",
+			"aliases": [
+				"Raven"
+			],
+			"explain": {
+				"standard": "Known for Heretic and Hexen, and working on Call of Duty games since 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raven_Software",
+			"facts": {
+				"year": 1990,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Raven Software"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "warner-bros-games",
+			"label": "Warner Bros. Games",
+			"wikidata": "Q2319420",
+			"aliases": [
+				"WB Games",
+				"Warner Bros Interactive"
+			],
+			"explain": {
+				"standard": "The games publisher of Warner Bros. since 2004, running studios such as Rocksteady and NetherRealm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Warner_Bros._Games",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Warner Bros. Games"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wargaming",
+			"label": "Wargaming",
+			"wikidata": "Q372471",
+			"aliases": [
+				"Wargaming.net"
+			],
+			"explain": {
+				"standard": "Company best known for World of Tanks, a free online game; its headquarters are in Nicosia, Cyprus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wargaming_(company)",
+			"facts": {
+				"year": 1998,
+				"country": "CY"
+			},
+			"lookup": {
+				"wiki": "Wargaming (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

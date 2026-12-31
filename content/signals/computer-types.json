@@ -1,0 +1,370 @@
+{
+	"set": "computer-types",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"supercomputer": {
+			"langs": 81,
+			"views": 215586,
+			"so": null,
+			"links": null
+		},
+		"mainframe": {
+			"langs": 62,
+			"views": 139038,
+			"so": null,
+			"links": null
+		},
+		"minicomputer": {
+			"langs": 47,
+			"views": 67176,
+			"so": null,
+			"links": null
+		},
+		"superminicomputer": {
+			"langs": 10,
+			"views": 4908,
+			"so": null,
+			"links": null
+		},
+		"server": {
+			"langs": 96,
+			"views": 178092,
+			"so": null,
+			"links": null
+		},
+		"web-server": {
+			"langs": 71,
+			"views": 95712,
+			"so": null,
+			"links": null
+		},
+		"file-server": {
+			"langs": 29,
+			"views": 12234,
+			"so": null,
+			"links": null
+		},
+		"database-server": {
+			"langs": 16,
+			"views": 8196,
+			"so": null,
+			"links": null
+		},
+		"terminal-server": {
+			"langs": 11,
+			"views": 6120,
+			"so": null,
+			"links": null
+		},
+		"blade-server": {
+			"langs": 24,
+			"views": 26214,
+			"so": null,
+			"links": null
+		},
+		"personal-computer": {
+			"langs": 105,
+			"views": 266820,
+			"so": null,
+			"links": null
+		},
+		"workstation": {
+			"langs": 52,
+			"views": 57408,
+			"so": null,
+			"links": null
+		},
+		"microcomputer": {
+			"langs": 52,
+			"views": 59862,
+			"so": null,
+			"links": null
+		},
+		"home-computer": {
+			"langs": 47,
+			"views": 63204,
+			"so": null,
+			"links": null
+		},
+		"desktop-computer": {
+			"langs": 62,
+			"views": 167208,
+			"so": null,
+			"links": null
+		},
+		"all-in-one": {
+			"langs": 15,
+			"views": 22548,
+			"so": null,
+			"links": null
+		},
+		"mini-pc": {
+			"langs": 25,
+			"views": 14652,
+			"so": null,
+			"links": null
+		},
+		"home-theater-pc": {
+			"langs": 23,
+			"views": 18684,
+			"so": null,
+			"links": null
+		},
+		"keyboard-computer": {
+			"langs": 4,
+			"views": 8586,
+			"so": null,
+			"links": null
+		},
+		"gaming-computer": {
+			"langs": 20,
+			"views": 60018,
+			"so": null,
+			"links": null
+		},
+		"multimedia-computer": {
+			"langs": 2,
+			"views": 1704,
+			"so": null,
+			"links": null
+		},
+		"portable-computer": {
+			"langs": 25,
+			"views": 22152,
+			"so": null,
+			"links": null
+		},
+		"thin-client": {
+			"langs": 25,
+			"views": 42660,
+			"so": null,
+			"links": null
+		},
+		"internet-appliance": {
+			"langs": 6,
+			"views": 3978,
+			"so": null,
+			"links": null
+		},
+		"laptop": {
+			"langs": 107,
+			"views": 191880,
+			"so": null,
+			"links": null
+		},
+		"rugged-computer": {
+			"langs": 13,
+			"views": 11046,
+			"so": null,
+			"links": null
+		},
+		"ultrabook": {
+			"langs": 29,
+			"views": 16800,
+			"so": null,
+			"links": null
+		},
+		"chromebook": {
+			"langs": 40,
+			"views": 122298,
+			"so": null,
+			"links": null
+		},
+		"subnotebook": {
+			"langs": 19,
+			"views": 23880,
+			"so": null,
+			"links": null
+		},
+		"smartbook": {
+			"langs": 19,
+			"views": 6006,
+			"so": null,
+			"links": null
+		},
+		"netbook": {
+			"langs": 53,
+			"views": 44976,
+			"so": null,
+			"links": null
+		},
+		"tablet": {
+			"langs": 96,
+			"views": 155736,
+			"so": null,
+			"links": null
+		},
+		"smartphone": {
+			"langs": 123,
+			"views": 432630,
+			"so": null,
+			"links": null
+		},
+		"ultra-mobile-pc": {
+			"langs": 21,
+			"views": 18570,
+			"so": null,
+			"links": null
+		},
+		"pocket-pc": {
+			"langs": 29,
+			"views": 33756,
+			"so": null,
+			"links": null
+		},
+		"handheld-pc": {
+			"langs": 16,
+			"views": 29784,
+			"so": null,
+			"links": null
+		},
+		"pocket-computer": {
+			"langs": 9,
+			"views": 8352,
+			"so": null,
+			"links": null
+		},
+		"palmtop-pc": {
+			"langs": 5,
+			"views": 16752,
+			"so": null,
+			"links": null
+		},
+		"pda": {
+			"langs": 63,
+			"views": 122562,
+			"so": null,
+			"links": null
+		},
+		"wearable-computer": {
+			"langs": 27,
+			"views": 21342,
+			"so": null,
+			"links": null
+		},
+		"smartwatch": {
+			"langs": 58,
+			"views": 80358,
+			"so": null,
+			"links": null
+		},
+		"smartglasses": {
+			"langs": 24,
+			"views": 63726,
+			"so": null,
+			"links": null
+		},
+		"single-board-computer": {
+			"langs": 34,
+			"views": 45060,
+			"so": null,
+			"links": null
+		},
+		"plug-computer": {
+			"langs": 10,
+			"views": 5064,
+			"so": null,
+			"links": null
+		},
+		"stick-pc": {
+			"langs": 13,
+			"views": 9744,
+			"so": null,
+			"links": null
+		},
+		"plc": {
+			"langs": 47,
+			"views": 199386,
+			"so": null,
+			"links": null
+		},
+		"microcontroller": {
+			"langs": 64,
+			"views": 108168,
+			"so": null,
+			"links": null
+		},
+		"embedded-computer": {
+			"langs": 52,
+			"views": 145488,
+			"so": null,
+			"links": null
+		},
+		"information-appliance": {
+			"langs": 8,
+			"views": 2964,
+			"so": null,
+			"links": null
+		},
+		"video-game-console": {
+			"langs": 81,
+			"views": 233178,
+			"so": null,
+			"links": null
+		},
+		"handheld-game-console": {
+			"langs": 37,
+			"views": 118494,
+			"so": null,
+			"links": null
+		},
+		"programmable-calculator": {
+			"langs": 11,
+			"views": 11400,
+			"so": null,
+			"links": null
+		},
+		"carputer": {
+			"langs": 10,
+			"views": 4602,
+			"so": null,
+			"links": null
+		},
+		"analog-computer": {
+			"langs": 53,
+			"views": 113526,
+			"so": null,
+			"links": null
+		},
+		"hybrid-computer": {
+			"langs": 21,
+			"views": 9690,
+			"so": null,
+			"links": null
+		},
+		"quantum-computer": {
+			"langs": 46,
+			"views": 672534,
+			"so": null,
+			"links": null
+		},
+		"public-computer": {
+			"langs": 7,
+			"views": 2412,
+			"so": null,
+			"links": null
+		},
+		"panel-pc": {
+			"langs": 3,
+			"views": 2142,
+			"so": null,
+			"links": null
+		},
+		"industrial-pc": {
+			"langs": 14,
+			"views": 7938,
+			"so": null,
+			"links": null
+		},
+		"minisupercomputer": {
+			"langs": 8,
+			"views": 2040,
+			"so": null,
+			"links": null
+		}
+	}
+}

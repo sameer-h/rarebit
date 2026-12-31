@@ -1,0 +1,496 @@
+{
+	"set": "package-managers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"dpkg": {
+			"langs": 31,
+			"views": 19266,
+			"so": 539,
+			"links": null
+		},
+		"apt-tool": {
+			"langs": 43,
+			"views": 95340,
+			"so": 1492,
+			"links": null
+		},
+		"aptitude": {
+			"langs": 18,
+			"views": 6066,
+			"so": 74,
+			"links": null
+		},
+		"synaptic": {
+			"langs": 34,
+			"views": 9072,
+			"so": null,
+			"links": null
+		},
+		"flatpak": {
+			"langs": 30,
+			"views": 74520,
+			"so": 164,
+			"links": null
+		},
+		"snap": {
+			"langs": 22,
+			"views": 44850,
+			"so": null,
+			"links": null
+		},
+		"nix": {
+			"langs": 12,
+			"views": 54396,
+			"so": 914,
+			"links": null
+		},
+		"guix": {
+			"langs": 16,
+			"views": 50778,
+			"so": 26,
+			"links": null
+		},
+		"pacman": {
+			"langs": 22,
+			"views": 5142,
+			"so": 227,
+			"links": null
+		},
+		"pamac": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"portage": {
+			"langs": 24,
+			"views": 15012,
+			"so": null,
+			"links": null
+		},
+		"zypp": {
+			"langs": 14,
+			"views": 5742,
+			"so": 68,
+			"links": null
+		},
+		"dnf": {
+			"langs": 20,
+			"views": 36072,
+			"so": 143,
+			"links": null
+		},
+		"yum": {
+			"langs": 23,
+			"views": 20592,
+			"so": 1822,
+			"links": null
+		},
+		"slackpkg": {
+			"langs": 7,
+			"views": 1602,
+			"so": null,
+			"links": null
+		},
+		"slapt-get": {
+			"langs": 8,
+			"views": 1830,
+			"so": null,
+			"links": null
+		},
+		"openpkg": {
+			"langs": 2,
+			"views": 600,
+			"so": null,
+			"links": null
+		},
+		"urpmi": {
+			"langs": 10,
+			"views": 1722,
+			"so": null,
+			"links": null
+		},
+		"xbps": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"apk": {
+			"langs": 1,
+			"views": 216,
+			"so": null,
+			"links": null
+		},
+		"abs": {
+			"langs": 2,
+			"views": 678,
+			"so": null,
+			"links": null
+		},
+		"sorcery": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pkgsrc": {
+			"langs": 14,
+			"views": 21216,
+			"so": 7,
+			"links": null
+		},
+		"freebsd-ports": {
+			"langs": 8,
+			"views": 5964,
+			"so": null,
+			"links": null
+		},
+		"ports-collection": {
+			"langs": 14,
+			"views": 5604,
+			"so": null,
+			"links": null
+		},
+		"fink": {
+			"langs": 14,
+			"views": 2664,
+			"so": 42,
+			"links": null
+		},
+		"macports": {
+			"langs": 11,
+			"views": 10410,
+			"so": 1096,
+			"links": null
+		},
+		"munki": {
+			"langs": 1,
+			"views": 1494,
+			"so": null,
+			"links": null
+		},
+		"image-packaging-system": {
+			"langs": 4,
+			"views": 1980,
+			"so": null,
+			"links": null
+		},
+		"opencsw": {
+			"langs": 3,
+			"views": 954,
+			"so": null,
+			"links": null
+		},
+		"app-store": {
+			"langs": 61,
+			"views": 485562,
+			"so": null,
+			"links": null
+		},
+		"mac-app-store": {
+			"langs": 33,
+			"views": 34014,
+			"so": null,
+			"links": null
+		},
+		"cydia": {
+			"langs": 27,
+			"views": 52872,
+			"so": null,
+			"links": null
+		},
+		"microsoft-store": {
+			"langs": 42,
+			"views": 93972,
+			"so": null,
+			"links": null
+		},
+		"winget": {
+			"langs": 14,
+			"views": 37758,
+			"so": 71,
+			"links": null
+		},
+		"scoop": {
+			"langs": 1,
+			"views": 8370,
+			"so": 0,
+			"links": null
+		},
+		"chocolatey": {
+			"langs": 10,
+			"views": 21138,
+			"so": 683,
+			"links": null
+		},
+		"cygwin": {
+			"langs": 37,
+			"views": 38160,
+			"so": 7887,
+			"links": null
+		},
+		"ninite": {
+			"langs": 6,
+			"views": 26502,
+			"so": null,
+			"links": null
+		},
+		"nuget": {
+			"langs": 19,
+			"views": 18426,
+			"so": 12014,
+			"links": null
+		},
+		"allmyapps": {
+			"langs": 4,
+			"views": 696,
+			"so": null,
+			"links": null
+		},
+		"smpe": {
+			"langs": 3,
+			"views": 1920,
+			"so": null,
+			"links": null
+		},
+		"appimage": {
+			"langs": 22,
+			"views": 37452,
+			"so": 89,
+			"links": null
+		},
+		"autopackage": {
+			"langs": 11,
+			"views": 1956,
+			"so": null,
+			"links": null
+		},
+		"packagekit": {
+			"langs": 18,
+			"views": 10158,
+			"so": null,
+			"links": null
+		},
+		"steam": {
+			"langs": 78,
+			"views": 669312,
+			"so": 1168,
+			"links": null
+		},
+		"ubisoft-connect": {
+			"langs": 23,
+			"views": 21480,
+			"so": null,
+			"links": null
+		},
+		"bitnami": {
+			"langs": 8,
+			"views": 8562,
+			"so": null,
+			"links": null
+		},
+		"cargo": {
+			"langs": 4,
+			"views": 1254,
+			"so": 183,
+			"links": null
+		},
+		"cocoapods": {
+			"langs": 4,
+			"views": 3342,
+			"so": 9619,
+			"links": null
+		},
+		"composer": {
+			"langs": 20,
+			"views": 7392,
+			"so": 11116,
+			"links": null
+		},
+		"conda": {
+			"langs": 6,
+			"views": 17094,
+			"so": 8299,
+			"links": null
+		},
+		"cpan": {
+			"langs": 24,
+			"views": 5340,
+			"so": 1209,
+			"links": null
+		},
+		"cran": {
+			"langs": 6,
+			"views": null,
+			"so": 872,
+			"links": null
+		},
+		"ctan": {
+			"langs": 16,
+			"views": 2232,
+			"so": null,
+			"links": null
+		},
+		"deno": {
+			"langs": 23,
+			"views": 41160,
+			"so": 1107,
+			"links": null
+		},
+		"enthought-canopy": {
+			"langs": 1,
+			"views": 2148,
+			"so": null,
+			"links": null
+		},
+		"gradle": {
+			"langs": 24,
+			"views": 27990,
+			"so": 52777,
+			"links": null
+		},
+		"ivy": {
+			"langs": 6,
+			"views": 1734,
+			"so": 1590,
+			"links": null
+		},
+		"leiningen": {
+			"langs": 1,
+			"views": 1026,
+			"so": 1295,
+			"links": null
+		},
+		"luarocks": {
+			"langs": 1,
+			"views": 2052,
+			"so": 225,
+			"links": null
+		},
+		"maven": {
+			"langs": 28,
+			"views": 34284,
+			"so": 88918,
+			"links": null
+		},
+		"npm": {
+			"langs": 27,
+			"views": 93786,
+			"so": 49763,
+			"links": null
+		},
+		"rubygems": {
+			"langs": 13,
+			"views": 13302,
+			"so": 17015,
+			"links": null
+		},
+		"sbt": {
+			"langs": 6,
+			"views": 3168,
+			"so": 10007,
+			"links": null
+		},
+		"vcpkg": {
+			"langs": 4,
+			"views": 4692,
+			"so": 730,
+			"links": null
+		},
+		"yarn": {
+			"langs": 11,
+			"views": 11136,
+			"so": 4240,
+			"links": null
+		},
+		"pnpm": {
+			"langs": 1,
+			"views": 15522,
+			"so": 559,
+			"links": null
+		},
+		"bun": {
+			"langs": 13,
+			"views": 89712,
+			"so": 268,
+			"links": null
+		},
+		"helm": {
+			"langs": 4,
+			"views": 7266,
+			"so": null,
+			"links": null
+		},
+		"google-play": {
+			"langs": 89,
+			"views": 1207242,
+			"so": null,
+			"links": null
+		},
+		"huawei-appgallery": {
+			"langs": 21,
+			"views": 24348,
+			"so": null,
+			"links": null
+		},
+		"amazon-appstore": {
+			"langs": 17,
+			"views": 21630,
+			"so": null,
+			"links": null
+		},
+		"aptoide": {
+			"langs": 14,
+			"views": 50196,
+			"so": null,
+			"links": null
+		},
+		"f-droid": {
+			"langs": 33,
+			"views": 141102,
+			"so": null,
+			"links": null
+		},
+		"galaxy-store": {
+			"langs": 21,
+			"views": 30804,
+			"so": null,
+			"links": null
+		},
+		"getjar": {
+			"langs": 4,
+			"views": 5184,
+			"so": null,
+			"links": null
+		},
+		"pip-package-manager": {
+			"langs": 23,
+			"views": 42162,
+			"so": 24270,
+			"links": null
+		},
+		"rpm-package-manager": {
+			"langs": 35,
+			"views": 61134,
+			"so": 2353,
+			"links": null
+		},
+		"homebrew": {
+			"langs": 16,
+			"views": 57996,
+			"so": null,
+			"links": null
+		},
+		"pear": {
+			"langs": 22,
+			"views": 3516,
+			"so": null,
+			"links": null
+		}
+	}
+}

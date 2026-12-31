@@ -1,0 +1,1108 @@
+{
+	"prompt": "h-default-port",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "port-80",
+			"signals": {
+				"panel": 1,
+				"views": 0.96,
+				"crowd": 1
+			},
+			"composite": 0.99475,
+			"rank": 0,
+			"share": 0.214962,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "port-443",
+			"signals": {
+				"panel": 0.986667,
+				"views": 0.986667,
+				"crowd": 0.98
+			},
+			"composite": 0.984917,
+			"rank": 1,
+			"share": 0.116451,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "port-3306",
+			"signals": {
+				"panel": 0.96,
+				"views": 0.92,
+				"crowd": 0.953333
+			},
+			"composite": 0.953,
+			"rank": 2,
+			"share": 0.077766,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "port-5432",
+			"signals": {
+				"panel": 0.88,
+				"views": 0.933333,
+				"crowd": 0.953333
+			},
+			"composite": 0.92825,
+			"rank": 3,
+			"share": 0.05752,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "port-53",
+			"signals": {
+				"panel": 0.926667,
+				"views": 0.946667,
+				"crowd": 0.886667
+			},
+			"composite": 0.924792,
+			"rank": 4,
+			"share": 0.04521,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "port-21",
+			"signals": {
+				"panel": 0.946667,
+				"views": 0.88,
+				"crowd": 0.866667
+			},
+			"composite": 0.916917,
+			"rank": 5,
+			"share": 0.036998,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-25",
+			"signals": {
+				"panel": 0.926667,
+				"views": 0.853333,
+				"crowd": 0.886667
+			},
+			"composite": 0.906542,
+			"rank": 6,
+			"share": 0.03116,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-6379",
+			"signals": {
+				"panel": 0.853333,
+				"views": 0.866667,
+				"crowd": 0.933333
+			},
+			"composite": 0.900083,
+			"rank": 7,
+			"share": 0.026814,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-22",
+			"signals": {
+				"panel": 0.973333,
+				"views": 0.24,
+				"crowd": 0.98
+			},
+			"composite": 0.880833,
+			"rank": 8,
+			"share": 0.023464,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "port-3389",
+			"signals": {
+				"panel": 0.866667,
+				"views": 0.626667,
+				"crowd": 0.906667
+			},
+			"composite": 0.857667,
+			"rank": 9,
+			"share": 0.020809,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-23",
+			"signals": {
+				"panel": 0.893333,
+				"views": 0.706667,
+				"crowd": 0.793333
+			},
+			"composite": 0.842583,
+			"rank": 10,
+			"share": 0.018657,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-123",
+			"signals": {
+				"panel": 0.766667,
+				"views": 1,
+				"crowd": 0.646667
+			},
+			"composite": 0.835792,
+			"rank": 11,
+			"share": 0.01688,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "port-1433",
+			"signals": {
+				"panel": 0.793333,
+				"views": 0.666667,
+				"crowd": 0.853333
+			},
+			"composite": 0.810458,
+			"rank": 12,
+			"share": 0.015391,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-8080",
+			"signals": {
+				"panel": 0.906667,
+				"views": 0.08,
+				"crowd": 0.92
+			},
+			"composite": 0.805667,
+			"rank": 13,
+			"share": 0.014126,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-445",
+			"signals": {
+				"panel": 0.82,
+				"views": 0.76,
+				"crowd": 0.793333
+			},
+			"composite": 0.805125,
+			"rank": 14,
+			"share": 0.01304,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-389",
+			"signals": {
+				"panel": 0.793333,
+				"views": 0.746667,
+				"crowd": 0.793333
+			},
+			"composite": 0.787208,
+			"rank": 15,
+			"share": 0.012097,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-143",
+			"signals": {
+				"panel": 0.82,
+				"views": 0.586667,
+				"crowd": 0.793333
+			},
+			"composite": 0.782375,
+			"rank": 16,
+			"share": 0.011273,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "port-110",
+			"signals": {
+				"panel": 0.84,
+				"views": 0.48,
+				"crowd": 0.793333
+			},
+			"composite": 0.7805,
+			"rank": 17,
+			"share": 0.010545,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-5900",
+			"signals": {
+				"panel": 0.766667,
+				"views": 0.506667,
+				"crowd": 0.793333
+			},
+			"composite": 0.747542,
+			"rank": 18,
+			"share": 0.0099,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-67",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.906667,
+				"crowd": 0.646667
+			},
+			"composite": 0.73225,
+			"rank": 19,
+			"share": 0.009323,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-9418",
+			"signals": {
+				"panel": 0.72,
+				"views": 0.973333,
+				"crowd": 0.273333
+			},
+			"composite": 0.712,
+			"rank": 20,
+			"share": 0.008805,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-161",
+			"signals": {
+				"panel": 0.72,
+				"views": 0.733333,
+				"crowd": 0.646667
+			},
+			"composite": 0.7065,
+			"rank": 21,
+			"share": 0.008338,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-5672",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.466667,
+				"crowd": 0.793333
+			},
+			"composite": 0.679,
+			"rank": 22,
+			"share": 0.007914,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-69",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.453333,
+				"crowd": 0.793333
+			},
+			"composite": 0.67725,
+			"rank": 23,
+			"share": 0.007528,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-1194",
+			"signals": {
+				"panel": 0.72,
+				"views": 0.786667,
+				"crowd": 0.273333
+			},
+			"composite": 0.6315,
+			"rank": 24,
+			"share": 0.007175,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-6667",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.893333,
+				"crowd": 0.273333
+			},
+			"composite": 0.6285,
+			"rank": 25,
+			"share": 0.006851,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-2049",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.64,
+				"crowd": 0.646667
+			},
+			"composite": 0.61925,
+			"rank": 26,
+			"share": 0.006553,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-514",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.573333,
+				"crowd": 0.646667
+			},
+			"composite": 0.6105,
+			"rank": 27,
+			"share": 0.006279,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-1883",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.826667,
+				"crowd": 0.273333
+			},
+			"composite": 0.59975,
+			"rank": 28,
+			"share": 0.006024,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-179",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.813333,
+				"crowd": 0.273333
+			},
+			"composite": 0.594,
+			"rank": 29,
+			"share": 0.005788,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-139",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.44,
+				"crowd": 0.646667
+			},
+			"composite": 0.593,
+			"rank": 30,
+			"share": 0.005568,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-88",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.8,
+				"crowd": 0.273333
+			},
+			"composite": 0.58825,
+			"rank": 31,
+			"share": 0.005363,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-5060",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.72,
+				"crowd": 0.273333
+			},
+			"composite": 0.55375,
+			"rank": 32,
+			"share": 0.005172,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "port-465",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.54575,
+			"rank": 33,
+			"share": 0.004992,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-587",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.54575,
+			"rank": 34,
+			"share": 0.004824,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-636",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.54575,
+			"rank": 35,
+			"share": 0.004666,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-68",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.54575,
+			"rank": 36,
+			"share": 0.004517,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-993",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.54575,
+			"rank": 37,
+			"share": 0.004376,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-995",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.54575,
+			"rank": 38,
+			"share": 0.004244,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "port-1080",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.693333,
+				"crowd": 0.273333
+			},
+			"composite": 0.54225,
+			"rank": 39,
+			"share": 0.004118,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "port-20",
+			"signals": {
+				"panel": 0.746667,
+				"views": 0.08,
+				"crowd": 0.273333
+			},
+			"composite": 0.534917,
+			"rank": 40,
+			"share": 0.004,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port-500",
+			"signals": {
+				"panel": 0.36,
+				"views": 0.4,
+				"crowd": 0.646667
+			},
+			"composite": 0.5265,
+			"rank": 41,
+			"share": 0.003887,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port-137",
+			"signals": {
+				"panel": 0.36,
+				"views": 0.08,
+				"crowd": 0.646667
+			},
+			"composite": 0.4845,
+			"rank": 42,
+			"share": 0.00378,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port-43",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.533333,
+				"crowd": 0.273333
+			},
+			"composite": 0.48125,
+			"rank": 43,
+			"share": 0.003678,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port-502",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.84,
+				"crowd": 0.273333
+			},
+			"composite": 0.480958,
+			"rank": 44,
+			"share": 0.003581,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "port-873",
+			"signals": {
+				"panel": 0.36,
+				"views": 0.653333,
+				"crowd": 0.273333
+			},
+			"composite": 0.46375,
+			"rank": 45,
+			"share": 0.003489,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "port-5353",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.68,
+				"crowd": 0.273333
+			},
+			"composite": 0.456875,
+			"rank": 46,
+			"share": 0.003401,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "port-1723",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.333333,
+				"crowd": 0.273333
+			},
+			"composite": 0.455,
+			"rank": 47,
+			"share": 0.003317,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port-70",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.773333,
+				"crowd": 0.273333
+			},
+			"composite": 0.452208,
+			"rank": 48,
+			"share": 0.003237,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "port-119",
+			"signals": {
+				"panel": 0.56,
+				"views": 0.306667,
+				"crowd": 0.273333
+			},
+			"composite": 0.4515,
+			"rank": 49,
+			"share": 0.00316,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "port-5222",
+			"signals": {
+				"panel": 0.36,
+				"views": 0.6,
+				"crowd": 0.273333
+			},
+			"composite": 0.44075,
+			"rank": 50,
+			"share": 0.003087,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "port-3690",
+			"signals": {
+				"panel": 0.36,
+				"views": 0.52,
+				"crowd": 0.273333
+			},
+			"composite": 0.40625,
+			"rank": 51,
+			"share": 0.003016,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-1812",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.546667,
+				"crowd": 0.273333
+			},
+			"composite": 0.399375,
+			"rank": 52,
+			"share": 0.002949,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "port-853",
+			"signals": {
+				"panel": 0.24,
+				"views": 0.56,
+				"crowd": 0.273333
+			},
+			"composite": 0.38675,
+			"rank": 53,
+			"share": 0.002884,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "port-3478",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.613333,
+				"crowd": 0.273333
+			},
+			"composite": 0.383208,
+			"rank": 54,
+			"share": 0.002822,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "port-631",
+			"signals": {
+				"panel": 0.406667,
+				"views": 0.386667,
+				"crowd": 0.273333
+			},
+			"composite": 0.369042,
+			"rank": 55,
+			"share": 0.002762,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-554",
+			"signals": {
+				"panel": 0.24,
+				"views": 0.493333,
+				"crowd": 0.273333
+			},
+			"composite": 0.358,
+			"rank": 56,
+			"share": 0.002704,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-111",
+			"signals": {
+				"panel": 0.406667,
+				"views": 0.213333,
+				"crowd": 0.273333
+			},
+			"composite": 0.346292,
+			"rank": 57,
+			"share": 0.002649,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-1900",
+			"signals": {
+				"panel": 0.24,
+				"views": 0.426667,
+				"crowd": 0.273333
+			},
+			"composite": 0.32925,
+			"rank": 58,
+			"share": 0.002596,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-79",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.346667,
+				"crowd": 0.273333
+			},
+			"composite": 0.313125,
+			"rank": 59,
+			"share": 0.002544,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-7",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.253333,
+				"crowd": 0.273333
+			},
+			"composite": 0.286875,
+			"rank": 60,
+			"share": 0.002495,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-990",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.36,
+				"crowd": 0.273333
+			},
+			"composite": 0.273958,
+			"rank": 61,
+			"share": 0.002447,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-520",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.413333,
+				"crowd": 0.273333
+			},
+			"composite": 0.266333,
+			"rank": 62,
+			"share": 0.002401,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "port-5984",
+			"signals": {
+				"panel": 0.24,
+				"views": 0.28,
+				"crowd": 0.273333
+			},
+			"composite": 0.266,
+			"rank": 63,
+			"share": 0.002356,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "port-5683",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.373333,
+				"crowd": 0.273333
+			},
+			"composite": 0.249083,
+			"rank": 64,
+			"share": 0.002313,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "port-162",
+			"signals": {
+				"panel": 0.24,
+				"views": 0.08,
+				"crowd": 0.273333
+			},
+			"composite": 0.23775,
+			"rank": 65,
+			"share": 0.002271,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "port-9",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.226667,
+				"crowd": 0.273333
+			},
+			"composite": 0.230458,
+			"rank": 66,
+			"share": 0.002231,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "port-37",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.2,
+				"crowd": 0.273333
+			},
+			"composite": 0.226958,
+			"rank": 67,
+			"share": 0.002192,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "port-1414",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.32,
+				"crowd": 0.273333
+			},
+			"composite": 0.226083,
+			"rank": 68,
+			"share": 0.002154,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "port-13",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.186667,
+				"crowd": 0.273333
+			},
+			"composite": 0.225208,
+			"rank": 69,
+			"share": 0.002118,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "port-19",
+			"signals": {
+				"panel": 0.153333,
+				"views": 0.173333,
+				"crowd": 0.273333
+			},
+			"composite": 0.223458,
+			"rank": 70,
+			"share": 0.002082,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "port-17",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.293333,
+				"crowd": 0.273333
+			},
+			"composite": 0.214583,
+			"rank": 71,
+			"share": 0.002048,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "port-515",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.266667,
+				"crowd": 0.273333
+			},
+			"composite": 0.205083,
+			"rank": 72,
+			"share": 0.002014,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "port-138",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.08,
+				"crowd": 0.273333
+			},
+			"composite": 0.180583,
+			"rank": 73,
+			"share": 0.001982,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "port-194",
+			"signals": {
+				"panel": 0.053333,
+				"views": 0.08,
+				"crowd": 0.273333
+			},
+			"composite": 0.180583,
+			"rank": 74,
+			"share": 0.00195,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "port-989",
+			"signals": {
+				"panel": 0,
+				"views": 0.08,
+				"crowd": 0.273333
+			},
+			"composite": 0.16425,
+			"rank": 75,
+			"share": 0.00192,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

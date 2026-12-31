@@ -1,0 +1,586 @@
+{
+	"id": "h-turing-laureate",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a Turing Award laureate",
+	"scope": "A person listed as a recipient of the ACM A. M. Turing Award, for any year from 1966 to the 2025 award.",
+	"set": "turing-laureates",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"award",
+		"laureate",
+		"winner",
+		"prof",
+		"professor",
+		"dr",
+		"sir",
+		"dr."
+	],
+	"typos": true,
+	"exact": [
+		"william-kahan"
+	],
+	"extra": {
+		"dennis-ritchie": [
+			"ritchie and kernighan",
+			"kernighan and ritchie",
+			"ritchie kernighan",
+			"kernighan ritchie",
+			"k&r",
+			"dennis ritchie and brian kernighan",
+			"brian kernighan and dennis ritchie",
+			"dennis ritchie brian kernighan",
+			"brian kernighan dennis ritchie",
+			"dennis ritchie & brian kernighan",
+			"brian kernighan & dennis ritchie",
+			"ritchie & kernighan",
+			"kernighan & ritchie"
+		]
+	},
+	"blocked": [],
+	"eggs": [
+		"william-kahan",
+		"pat-hanrahan",
+		"charles-thacker"
+	],
+	"picks": [
+		"vint-cerf",
+		"alan-kay",
+		"ron-rivest"
+	],
+	"overrides": [],
+	"invalid": [
+		{
+			"id": "alan-turing",
+			"forms": [
+				"turing",
+				"alan turing",
+				"alan mathison turing",
+				"a m turing",
+				"alan m turing",
+				"allan turing",
+				"alan touring",
+				"turing himself"
+			],
+			"reason": "The award's namesake, known for the Turing machine model of computation; it was first given in 1966, after his death in 1954",
+			"duringPlay": true
+		},
+		{
+			"id": "john-von-neumann",
+			"forms": [
+				"von neumann",
+				"john von neumann",
+				"neumann",
+				"jon von neumann"
+			],
+			"reason": "Hungarian-American mathematician whose name the common stored-program computer architecture bears; he died in 1957, before the award began",
+			"duringPlay": true
+		},
+		{
+			"id": "claude-shannon",
+			"forms": [
+				"shannon",
+				"claude shannon",
+				"claude e shannon"
+			],
+			"reason": "Founded information theory and introduced the term bit; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "grace-hopper",
+			"forms": [
+				"hopper",
+				"grace hopper",
+				"grace murray hopper",
+				"amazing grace"
+			],
+			"reason": "Developed FLOW-MATIC, a major influence on COBOL, and is credited with writing an early computer manual; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "brian-kernighan",
+			"forms": [
+				"kernighan",
+				"brian kernighan",
+				"brian w kernighan"
+			],
+			"reason": "Co-wrote the first book on the C language and worked on Unix at Bell Labs; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "linus-torvalds",
+			"forms": [
+				"torvalds",
+				"linus torvalds",
+				"linus"
+			],
+			"reason": "Created the Linux kernel and the Git version control system; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "bjarne-stroustrup",
+			"forms": [
+				"stroustrup",
+				"bjarne stroustrup",
+				"bjarne"
+			],
+			"reason": "Known for developing C++ and for leading a research group at Bell Labs; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "bill-gates",
+			"forms": [
+				"gates",
+				"bill gates",
+				"william gates",
+				"william h gates"
+			],
+			"reason": "Co-founded Microsoft in 1975 and was a pioneer of the microcomputer revolution; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "steve-jobs",
+			"forms": [
+				"jobs",
+				"steve jobs",
+				"steven jobs"
+			],
+			"reason": "Co-founded Apple and returned as its chief executive in 1997, closely involved in its products; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "ralph-merkle",
+			"forms": [
+				"merkle",
+				"ralph merkle",
+				"ralph c merkle"
+			],
+			"reason": "Devised Merkle's Puzzles, an early form of public-key cryptography, and invented Merkle trees; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "charles-babbage",
+			"forms": [
+				"babbage",
+				"charles babbage",
+				"ada lovelace",
+				"lovelace",
+				"ada king",
+				"augusta ada king"
+			],
+			"reason": "Babbage designed the analytical engine, a mechanical computer, and Lovelace wrote notes on using it; both lived long before the award",
+			"duringPlay": true
+		},
+		{
+			"id": "konrad-zuse",
+			"forms": [
+				"zuse",
+				"konrad zuse"
+			],
+			"reason": "Built the Z3, an early programmable computer, in 1941; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "guido-van-rossum",
+			"forms": [
+				"van rossum",
+				"guido van rossum",
+				"guido",
+				"rossum"
+			],
+			"reason": "Created the Python language and led it for many years; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "demis-hassabis",
+			"forms": [
+				"hassabis",
+				"demis hassabis",
+				"demis"
+			],
+			"reason": "Co-founded DeepMind and shared the 2024 Nobel Prize in Chemistry for protein structure prediction; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "rob-pike",
+			"forms": [
+				"pike",
+				"rob pike",
+				"robert pike"
+			],
+			"reason": "Worked on Plan 9 and the Go language at Bell Labs and Google; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "larry-page",
+			"forms": [
+				"larry page",
+				"lawrence page",
+				"page",
+				"sergey brin",
+				"brin"
+			],
+			"reason": "Co-founded Google after building a web search engine and its PageRank algorithm at Stanford; neither is among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "margaret-hamilton",
+			"forms": [
+				"hamilton",
+				"margaret hamilton",
+				"margaret elaine hamilton"
+			],
+			"reason": "Led the on-board flight software for the Apollo Guidance Computer at MIT; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "richard-stallman",
+			"forms": [
+				"stallman",
+				"richard stallman",
+				"rms"
+			],
+			"reason": "Launched the GNU Project and developed GNU Emacs and the GNU C Compiler; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "andrew-ng",
+			"forms": [
+				"andrew ng",
+				"ng"
+			],
+			"reason": "Co-founded Google Brain and was chief scientist at Baidu, working on machine learning; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "peter-norvig",
+			"forms": [
+				"norvig",
+				"peter norvig"
+			],
+			"reason": "Co-wrote Artificial Intelligence: A Modern Approach, a widely used AI textbook; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "james-gosling",
+			"forms": [
+				"gosling",
+				"james gosling",
+				"james arthur gosling"
+			],
+			"reason": "Founder and lead designer of the Java language; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "peter-shor",
+			"forms": [
+				"shor",
+				"peter shor"
+			],
+			"reason": "Devised Shor's algorithm, a quantum method for factoring numbers quickly; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "alonzo-church",
+			"forms": [
+				"church",
+				"alonzo church"
+			],
+			"reason": "Developed the lambda calculus and the Church-Turing thesis, and supervised Turing's doctorate; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "kurt-godel",
+			"forms": [
+				"godel",
+				"kurt godel",
+				"kurt friedrich godel"
+			],
+			"reason": "Proved the incompleteness theorems, which show limits of formal axiomatic systems; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "jeff-dean",
+			"forms": [
+				"jeff dean",
+				"jeffrey dean"
+			],
+			"reason": "Software engineer known for his work at Google, where he led Google AI; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "fei-fei-li",
+			"forms": [
+				"fei fei li",
+				"fei-fei li"
+			],
+			"reason": "Established ImageNet, the dataset that drove advances in computer vision; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "bill-joy",
+			"forms": [
+				"bill joy",
+				"william joy",
+				"joy"
+			],
+			"reason": "Co-founded Sun Microsystems and served as its chief scientist; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "ilya-sutskever",
+			"forms": [
+				"sutskever",
+				"ilya sutskever"
+			],
+			"reason": "Deep-learning researcher with work on sequence-to-sequence learning and GPT models; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "stuart-russell",
+			"forms": [
+				"russell",
+				"stuart russell",
+				"stuart j russell"
+			],
+			"reason": "Co-wrote the widely used textbook Artificial Intelligence: A Modern Approach, and works on AI safety; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "sam-altman",
+			"forms": [
+				"sam altman",
+				"altman",
+				"samuel altman"
+			],
+			"reason": "An entrepreneur who became chief executive of the AI company OpenAI in 2019; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "ian-goodfellow",
+			"forms": [
+				"goodfellow",
+				"ian goodfellow"
+			],
+			"reason": "Invented the generative adversarial network, a deep-learning method; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "bertrand-meyer",
+			"forms": [
+				"meyer",
+				"bertrand meyer"
+			],
+			"reason": "Created the Eiffel language and the idea of design by contract; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "john-tukey",
+			"forms": [
+				"tukey",
+				"john tukey",
+				"john w tukey"
+			],
+			"reason": "Developed the fast Fourier transform and is credited with coining the word bit; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "tim-cook",
+			"forms": [
+				"tim cook",
+				"timothy cook",
+				"timothy d cook"
+			],
+			"reason": "Served as Apple's chief executive from 2011 to 2026, known as a business executive; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "rsa",
+			"forms": [
+				"rsa",
+				"rsa cryptosystem",
+				"rsa encryption"
+			],
+			"reason": "A public-key encryption method named for the initials of its three inventors; it is a method, not a person",
+			"duringPlay": true
+		},
+		{
+			"id": "steve-wozniak",
+			"forms": [
+				"wozniak",
+				"steve wozniak",
+				"steven wozniak",
+				"woz"
+			],
+			"reason": "Co-founded Apple and was the primary designer of the Apple II microcomputer; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "jurgen-schmidhuber",
+			"forms": [
+				"schmidhuber",
+				"jurgen schmidhuber",
+				"juergen schmidhuber",
+				"jurgen"
+			],
+			"reason": "Known for his work on long short-term memory (LSTM) neural networks; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "leonard-kleinrock",
+			"forms": [
+				"kleinrock",
+				"leonard kleinrock"
+			],
+			"reason": "Applied queueing theory to packet networks and played a part in developing the ARPANET; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "seymour-papert",
+			"forms": [
+				"papert",
+				"seymour papert"
+			],
+			"reason": "Co-wrote the book Perceptrons on early neural networks and co-invented the Logo language; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "anders-hejlsberg",
+			"forms": [
+				"hejlsberg",
+				"anders hejlsberg"
+			],
+			"reason": "Original author of Turbo Pascal, chief architect of Delphi and lead architect of C#; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "brendan-eich",
+			"forms": [
+				"eich",
+				"brendan eich"
+			],
+			"reason": "Created the JavaScript language and co-founded the Mozilla project; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "larry-wall",
+			"forms": [
+				"larry wall",
+				"larry arnold wall"
+			],
+			"reason": "Created the Perl language and the patch tool; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "larry-ellison",
+			"forms": [
+				"ellison",
+				"larry ellison",
+				"lawrence ellison"
+			],
+			"reason": "Co-founded Oracle and was its chief executive from 1977 to 2014; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "mark-zuckerberg",
+			"forms": [
+				"zuckerberg",
+				"mark zuckerberg"
+			],
+			"reason": "Co-founded the social media service Facebook, whose parent company is Meta Platforms; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "satya-nadella",
+			"forms": [
+				"nadella",
+				"satya nadella"
+			],
+			"reason": "Became Microsoft's chief executive in 2014, known as a business executive; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "gordon-moore",
+			"forms": [
+				"gordon moore",
+				"moore"
+			],
+			"reason": "Proposed Moore's law about transistor counts and co-founded Intel; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "ray-kurzweil",
+			"forms": [
+				"kurzweil",
+				"ray kurzweil",
+				"raymond kurzweil"
+			],
+			"reason": "Worked on optical character recognition, text-to-speech and speech recognition; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "david-huffman",
+			"forms": [
+				"huffman",
+				"david huffman",
+				"david a huffman"
+			],
+			"reason": "Developed Huffman coding, an optimal prefix code for lossless data compression; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "john-carmack",
+			"forms": [
+				"carmack",
+				"john carmack"
+			],
+			"reason": "Lead programmer of Doom and Quake and co-founder of id Software; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "paul-allen",
+			"forms": [
+				"paul allen",
+				"paul g allen"
+			],
+			"reason": "Co-founded Microsoft in 1975 and worked as a programmer; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "rodney-brooks",
+			"forms": [
+				"rodney brooks"
+			],
+			"reason": "Roboticist who popularised the actionist approach to robotics at MIT; not among the award's recipients",
+			"duringPlay": true
+		},
+		{
+			"id": "turing-test",
+			"forms": [
+				"turing test",
+				"the turing test"
+			],
+			"reason": "A test of whether a machine can pass for a human in conversation, designed by Alan Turing; it is a test, not a person",
+			"duringPlay": true
+		},
+		{
+			"id": "turing-machine",
+			"forms": [
+				"turing machine",
+				"the turing machine"
+			],
+			"reason": "A mathematical model of computation, a machine that reads and writes symbols on a tape by rules; it is a model, not a person",
+			"duringPlay": true
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

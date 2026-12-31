@@ -1,0 +1,550 @@
+{
+	"set": "data-structures",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"array-data-structure": {
+			"langs": 56,
+			"views": 47796,
+			"so": null,
+			"links": null
+		},
+		"associative-array": {
+			"langs": 30,
+			"views": 33888,
+			"so": 86199,
+			"links": null
+		},
+		"bit-array": {
+			"langs": 19,
+			"views": 17328,
+			"so": null,
+			"links": null
+		},
+		"circular-buffer": {
+			"langs": 21,
+			"views": 80064,
+			"so": 418,
+			"links": null
+		},
+		"dynamic-array": {
+			"langs": 17,
+			"views": 17058,
+			"so": 1876,
+			"links": null
+		},
+		"gap-buffer": {
+			"langs": 5,
+			"views": 11868,
+			"so": null,
+			"links": null
+		},
+		"lookup-table": {
+			"langs": 24,
+			"views": 47076,
+			"so": null,
+			"links": null
+		},
+		"bitboard": {
+			"langs": 10,
+			"views": 13638,
+			"so": 92,
+			"links": null
+		},
+		"sparse-matrix": {
+			"langs": 29,
+			"views": 60216,
+			"so": 4332,
+			"links": null
+		},
+		"matrix": {
+			"langs": 97,
+			"views": 325842,
+			"so": 41194,
+			"links": null
+		},
+		"parallel-array": {
+			"langs": 8,
+			"views": 4338,
+			"so": null,
+			"links": null
+		},
+		"list": {
+			"langs": 29,
+			"views": 12024,
+			"so": null,
+			"links": null
+		},
+		"linked-list": {
+			"langs": 47,
+			"views": 65184,
+			"so": 19915,
+			"links": null
+		},
+		"doubly-linked-list": {
+			"langs": 12,
+			"views": 25434,
+			"so": 1840,
+			"links": null
+		},
+		"skip-list": {
+			"langs": 21,
+			"views": 51840,
+			"so": null,
+			"links": null
+		},
+		"unrolled-linked-list": {
+			"langs": 6,
+			"views": 4698,
+			"so": null,
+			"links": null
+		},
+		"xor-linked-list": {
+			"langs": 12,
+			"views": 10488,
+			"so": null,
+			"links": null
+		},
+		"association-list": {
+			"langs": 3,
+			"views": 2598,
+			"so": null,
+			"links": null
+		},
+		"self-organizing-list": {
+			"langs": 5,
+			"views": 1716,
+			"so": null,
+			"links": null
+		},
+		"zipper": {
+			"langs": 4,
+			"views": 8232,
+			"so": null,
+			"links": null
+		},
+		"rope": {
+			"langs": 8,
+			"views": 29436,
+			"so": 63,
+			"links": null
+		},
+		"piece-table": {
+			"langs": 3,
+			"views": 15882,
+			"so": null,
+			"links": null
+		},
+		"difference-list": {
+			"langs": 4,
+			"views": 1560,
+			"so": null,
+			"links": null
+		},
+		"stack": {
+			"langs": 57,
+			"views": 74112,
+			"so": 11070,
+			"links": null
+		},
+		"call-stack": {
+			"langs": 26,
+			"views": 48186,
+			"so": null,
+			"links": null
+		},
+		"queue": {
+			"langs": 48,
+			"views": 36960,
+			"so": 11218,
+			"links": null
+		},
+		"deque": {
+			"langs": 21,
+			"views": 23562,
+			"so": 1004,
+			"links": null
+		},
+		"priority-queue": {
+			"langs": 26,
+			"views": 50136,
+			"so": 2631,
+			"links": null
+		},
+		"set": {
+			"langs": 26,
+			"views": 11118,
+			"so": 12130,
+			"links": null
+		},
+		"multiset": {
+			"langs": 28,
+			"views": 44028,
+			"so": 348,
+			"links": null
+		},
+		"tuple": {
+			"langs": 42,
+			"views": 84954,
+			"so": 12124,
+			"links": null
+		},
+		"record": {
+			"langs": 25,
+			"views": 20532,
+			"so": 30745,
+			"links": null
+		},
+		"string": {
+			"langs": 46,
+			"views": 79992,
+			"so": 184741,
+			"links": null
+		},
+		"tagged-union": {
+			"langs": 8,
+			"views": 36348,
+			"so": null,
+			"links": null
+		},
+		"union-type": {
+			"langs": 11,
+			"views": 12426,
+			"so": null,
+			"links": null
+		},
+		"graph": {
+			"langs": 27,
+			"views": 25926,
+			"so": 28310,
+			"links": null
+		},
+		"tree": {
+			"langs": 47,
+			"views": 39606,
+			"so": 16761,
+			"links": null
+		},
+		"binary-tree": {
+			"langs": 43,
+			"views": 86742,
+			"so": 6827,
+			"links": null
+		},
+		"binary-search-tree": {
+			"langs": 39,
+			"views": 73776,
+			"so": 6389,
+			"links": null
+		},
+		"avl-tree": {
+			"langs": 34,
+			"views": 76710,
+			"so": 936,
+			"links": null
+		},
+		"red-black-tree": {
+			"langs": 36,
+			"views": 153270,
+			"so": 595,
+			"links": null
+		},
+		"b-tree": {
+			"langs": 36,
+			"views": 144048,
+			"so": 768,
+			"links": null
+		},
+		"b-plus-tree": {
+			"langs": 19,
+			"views": 47448,
+			"so": 29,
+			"links": null
+		},
+		"two-three-tree": {
+			"langs": 17,
+			"views": 8550,
+			"so": null,
+			"links": null
+		},
+		"two-three-four-tree": {
+			"langs": 14,
+			"views": 7878,
+			"so": null,
+			"links": null
+		},
+		"splay-tree": {
+			"langs": 23,
+			"views": 24684,
+			"so": 70,
+			"links": null
+		},
+		"treap": {
+			"langs": 17,
+			"views": 16242,
+			"so": 33,
+			"links": null
+		},
+		"scapegoat-tree": {
+			"langs": 11,
+			"views": 5490,
+			"so": null,
+			"links": null
+		},
+		"aa-tree": {
+			"langs": 11,
+			"views": 7104,
+			"so": null,
+			"links": null
+		},
+		"cartesian-tree": {
+			"langs": 10,
+			"views": 11400,
+			"so": null,
+			"links": null
+		},
+		"fenwick-tree": {
+			"langs": 11,
+			"views": 36600,
+			"so": 76,
+			"links": null
+		},
+		"segment-tree": {
+			"langs": 15,
+			"views": 25164,
+			"so": 275,
+			"links": null
+		},
+		"interval-tree": {
+			"langs": 8,
+			"views": 20358,
+			"so": 77,
+			"links": null
+		},
+		"range-tree": {
+			"langs": 5,
+			"views": 5922,
+			"so": 23,
+			"links": null
+		},
+		"k-d-tree": {
+			"langs": 16,
+			"views": 79026,
+			"so": 470,
+			"links": null
+		},
+		"quadtree": {
+			"langs": 15,
+			"views": 64110,
+			"so": 375,
+			"links": null
+		},
+		"octree": {
+			"langs": 19,
+			"views": 39162,
+			"so": 154,
+			"links": null
+		},
+		"r-tree": {
+			"langs": 18,
+			"views": 48102,
+			"so": 266,
+			"links": null
+		},
+		"trie": {
+			"langs": 26,
+			"views": 141450,
+			"so": 1111,
+			"links": null
+		},
+		"radix-tree": {
+			"langs": 15,
+			"views": 60840,
+			"so": 46,
+			"links": null
+		},
+		"suffix-tree": {
+			"langs": 19,
+			"views": 18612,
+			"so": 225,
+			"links": null
+		},
+		"suffix-array": {
+			"langs": 14,
+			"views": 12186,
+			"so": 154,
+			"links": null
+		},
+		"ternary-search-tree": {
+			"langs": 11,
+			"views": 3774,
+			"so": 35,
+			"links": null
+		},
+		"merkle-tree": {
+			"langs": 29,
+			"views": 214344,
+			"so": 65,
+			"links": null
+		},
+		"van-emde-boas-tree": {
+			"langs": 11,
+			"views": 13422,
+			"so": null,
+			"links": null
+		},
+		"heap": {
+			"langs": 43,
+			"views": 137910,
+			"so": 1886,
+			"links": null
+		},
+		"binary-heap": {
+			"langs": 23,
+			"views": 49236,
+			"so": 228,
+			"links": null
+		},
+		"binomial-heap": {
+			"langs": 19,
+			"views": 8466,
+			"so": 36,
+			"links": null
+		},
+		"fibonacci-heap": {
+			"langs": 18,
+			"views": 35076,
+			"so": 76,
+			"links": null
+		},
+		"pairing-heap": {
+			"langs": 6,
+			"views": 5394,
+			"so": null,
+			"links": null
+		},
+		"leftist-tree": {
+			"langs": 6,
+			"views": 5196,
+			"so": null,
+			"links": null
+		},
+		"skew-heap": {
+			"langs": 7,
+			"views": 3084,
+			"so": null,
+			"links": null
+		},
+		"disjoint-set": {
+			"langs": 23,
+			"views": 68766,
+			"so": 192,
+			"links": null
+		},
+		"abstract-syntax-tree": {
+			"langs": 22,
+			"views": 166452,
+			"so": 3038,
+			"links": null
+		},
+		"parse-tree": {
+			"langs": 25,
+			"views": 34296,
+			"so": 187,
+			"links": null
+		},
+		"decision-tree": {
+			"langs": 34,
+			"views": 93888,
+			"so": 2505,
+			"links": null
+		},
+		"finger-tree": {
+			"langs": 4,
+			"views": 6222,
+			"so": null,
+			"links": null
+		},
+		"log-structured-merge-tree": {
+			"langs": 6,
+			"views": 49998,
+			"so": 19,
+			"links": null
+		},
+		"hash-table": {
+			"langs": 47,
+			"views": 143616,
+			"so": 5511,
+			"links": null
+		},
+		"bloom-filter": {
+			"langs": 21,
+			"views": 180114,
+			"so": 294,
+			"links": null
+		},
+		"count-min-sketch": {
+			"langs": 2,
+			"views": 16110,
+			"so": null,
+			"links": null
+		},
+		"cuckoo-filter": {
+			"langs": 5,
+			"views": 10872,
+			"so": null,
+			"links": null
+		},
+		"hash-array-mapped-trie": {
+			"langs": 2,
+			"views": 13776,
+			"so": null,
+			"links": null
+		},
+		"distributed-hash-table": {
+			"langs": 24,
+			"views": 43938,
+			"so": null,
+			"links": null
+		},
+		"adjacency-list": {
+			"langs": 18,
+			"views": 23472,
+			"so": 662,
+			"links": null
+		},
+		"adjacency-matrix": {
+			"langs": 34,
+			"views": 61338,
+			"so": 913,
+			"links": null
+		},
+		"directed-acyclic-graph": {
+			"langs": 28,
+			"views": 211710,
+			"so": null,
+			"links": null
+		},
+		"binary-decision-diagram": {
+			"langs": 18,
+			"views": 20514,
+			"so": 85,
+			"links": null
+		},
+		"scene-graph": {
+			"langs": 9,
+			"views": 19428,
+			"so": 186,
+			"links": null
+		},
+		"symbol-table": {
+			"langs": 15,
+			"views": 11490,
+			"so": 210,
+			"links": null
+		}
+	}
+}

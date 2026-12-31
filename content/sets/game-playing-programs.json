@@ -1,0 +1,1000 @@
+{
+	"id": "game-playing-programs",
+	"title": "Game-playing programs",
+	"rule": "curated",
+	"scope": "A named program, or the dedicated machine built to run one, whose own English Wikipedia article says it plays a game (chess, Go, checkers, poker, a quiz show, a video game), but not a search method, a person, a website or the game itself.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "deep-blue",
+			"label": "Deep Blue",
+			"wikidata": "Q187899",
+			"aliases": [],
+			"explain": {
+				"hard": "IBM's chess supercomputer lost a six-game match to Garry Kasparov in 1996, then beat him in a 1997 rematch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deep_Blue_(chess_computer)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Deep Blue (chess computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deep-thought",
+			"label": "Deep Thought",
+			"wikidata": "Q962876",
+			"aliases": [],
+			"explain": {
+				"hard": "Beat grandmaster Bent Larsen in a 1988 tournament game, then lost both games of a 1989 match to Kasparov"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deep_Thought_(chess_computer)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Deep Thought (chess computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chiptest",
+			"label": "ChipTest",
+			"wikidata": "Q2963827",
+			"aliases": [],
+			"explain": {
+				"hard": "The 1985 Carnegie Mellon chess machine that Deep Thought grew out of, which makes it the ancestor of Deep Blue"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChipTest",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "ChipTest"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hitech",
+			"label": "HiTech",
+			"wikidata": "Q44060890",
+			"aliases": [],
+			"explain": {
+				"hard": "Carnegie Mellon machine built under correspondence chess champion Hans Berliner; in 1988 it beat a grandmaster"
+			},
+			"link": "https://en.wikipedia.org/wiki/HiTech",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "HiTech"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "belle",
+			"label": "Belle",
+			"wikidata": "Q2746807",
+			"aliases": [],
+			"explain": {
+				"hard": "Ken Thompson and Joe Condon's Bell Labs machine used custom chess hardware to reach master level by 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/Belle_(chess_machine)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Belle (chess machine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hydra-chess",
+			"label": "Hydra",
+			"wikidata": "Q1355108",
+			"aliases": [],
+			"explain": {
+				"hard": "A cluster of computers each paired with a programmable chip as chess coprocessor, searching about 150 million positions a second"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hydra_(chess)",
+			"facts": {
+				"country": "AE"
+			},
+			"lookup": {
+				"wiki": "Hydra (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cray-blitz",
+			"label": "Cray Blitz",
+			"wikidata": "Q937297",
+			"aliases": [],
+			"explain": {
+				"hard": "Ran on Cray supercomputers and won the World Computer Chess Championships of 1983 and 1986; Crafty descends from it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cray_Blitz",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cray Blitz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stockfish",
+			"label": "Stockfish",
+			"wikidata": "Q1775686",
+			"aliases": [],
+			"explain": {
+				"hard": "Forked from Glaurung and nicknamed for its Norwegian and Italian origins; it has won the Top Chess Engine Championship many times"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stockfish_(chess)",
+			"facts": {
+				"year": 2008,
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Stockfish (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphazero",
+			"label": "AlphaZero",
+			"wikidata": "Q44860007",
+			"aliases": [],
+			"explain": {
+				"hard": "Learned chess, shogi and Go from self-play alone, with no opening books, and out-played Stockfish 8 after nine hours' training"
+			},
+			"link": "https://en.wikipedia.org/wiki/AlphaZero",
+			"facts": {
+				"year": 2017,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "AlphaZero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "komodo",
+			"label": "Komodo",
+			"wikidata": "Q6428455",
+			"aliases": [
+				"Komodo Dragon",
+				"Dragon",
+				"Komodo Chess"
+			],
+			"explain": {
+				"hard": "Written by Don Dailey and Grandmaster Larry Kaufman; the engine is free to use outside business, while its Dragon sibling is sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Komodo_(chess)",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Komodo (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "houdini",
+			"label": "Houdini",
+			"wikidata": "Q1631299",
+			"aliases": [],
+			"explain": {
+				"hard": "Robert Houdart's engine, derived from IPPOLIT/RobboLito, Stockfish and Crafty; free up to version 1.5a, commercial from 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/Houdini_(chess)",
+			"facts": {
+				"year": 2010,
+				"country": "BE"
+			},
+			"lookup": {
+				"wiki": "Houdini (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fritz",
+			"label": "Fritz",
+			"wikidata": "Q901348",
+			"aliases": [
+				"Deep Fritz"
+			],
+			"explain": {
+				"hard": "ChessBase's program, whose engine passed from Frans Morsch to several authors, taking in Rybka's engine for Fritz 15"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fritz_(chess)",
+			"facts": {
+				"year": 1991,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Fritz (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shredder",
+			"label": "Shredder",
+			"wikidata": "Q742279",
+			"aliases": [],
+			"explain": {
+				"hard": "Stefan Meyer-Kahlen's engine and interface, world computer chess champion in 1999 and again in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shredder_(software)",
+			"facts": {
+				"year": 1993,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Shredder (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crafty",
+			"label": "Crafty",
+			"wikidata": "Q1138485",
+			"aliases": [],
+			"explain": {
+				"hard": "Robert Hyatt's chess program, the successor to Cray Blitz; it pioneered rotated bitboards and was an early user of several processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crafty",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Crafty"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnu-chess",
+			"label": "GNU Chess",
+			"wikidata": "Q494713",
+			"aliases": [],
+			"explain": {
+				"hard": "The GNU Project's free chess engine, written to give researchers a base to build on and often used with the XBoard front end"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Chess",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "GNU Chess"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "junior",
+			"label": "Junior",
+			"wikidata": "Q1713543",
+			"aliases": [
+				"Deep Junior"
+			],
+			"explain": {
+				"hard": "Israeli engine by Amir Ban and Shai Bushinsky that enters tournaments as Deep Junior when it has several processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Junior_(chess_program)",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Junior (chess program)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mac-hack",
+			"label": "Mac Hack",
+			"wikidata": "Q1882423",
+			"aliases": [
+				"Mac Hac",
+				"Greenblatt Chess Program"
+			],
+			"explain": {
+				"hard": "Richard Greenblatt's MIT program, whose sixth version was the first to play in a human tournament and beat a person there"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_Hack",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mac Hack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turochamp",
+			"label": "Turochamp",
+			"wikidata": "Q18592284",
+			"aliases": [],
+			"explain": {
+				"hard": "Alan Turing and David Champernowne's 1948 design, able to play a whole game at a low level by weighing moves and replies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Turochamp",
+			"facts": {
+				"year": 1948,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Turochamp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kaissa",
+			"label": "Kaissa",
+			"wikidata": "Q1721797",
+			"aliases": [],
+			"explain": {
+				"hard": "Soviet program named for Caissa, goddess of chess, which took the first world computer chess title at Stockholm in 1974"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kaissa",
+			"facts": {
+				"country": "SU"
+			},
+			"lookup": {
+				"wiki": "Kaissa"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chess-4-7",
+			"label": "Chess 4.7",
+			"wikidata": "Q2962835",
+			"aliases": [
+				"Northwestern Chess"
+			],
+			"explain": {
+				"hard": "Northwestern students' program for Control Data supercomputers; version 4.7 won a game against David Levy in 1978"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chess_(Northwestern_University)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chess (Northwestern University)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rebel",
+			"label": "REBEL",
+			"wikidata": "Q1344276",
+			"aliases": [],
+			"explain": {
+				"hard": "Ed Schröder began it in 1980 on a TRS80 home computer and later ran it inside dedicated Mephisto chess computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/REBEL_(chess)",
+			"facts": {
+				"year": 1980,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "REBEL (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zappa",
+			"label": "Zappa",
+			"wikidata": "Q147428",
+			"aliases": [
+				"Zap!Chess"
+			],
+			"explain": {
+				"hard": "Illinois graduate student Anthony Cozzie's engine, built around a sound search and heavy use of multiple processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zappa_(chess)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zappa (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mittens",
+			"label": "Mittens",
+			"wikidata": "Q116482178",
+			"aliases": [],
+			"explain": {
+				"hard": "One of five cat-named engines Chess.com released in 2023; streamers and a social media campaign made it a viral hit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mittens_(chess)",
+			"facts": {
+				"year": 2023,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mittens (chess)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphago",
+			"label": "AlphaGo",
+			"wikidata": "Q22329209",
+			"aliases": [],
+			"explain": {
+				"hard": "Beat Lee Sedol four games to one in 2016, the first win by a Go program over a 9-dan professional without a handicap"
+			},
+			"link": "https://en.wikipedia.org/wiki/AlphaGo",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "AlphaGo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphago-zero",
+			"label": "AlphaGo Zero",
+			"wikidata": "Q42259287",
+			"aliases": [],
+			"explain": {
+				"hard": "Learned Go with no human games at all, and within three days beat the version that played Lee Sedol, 100 games to 0"
+			},
+			"link": "https://en.wikipedia.org/wiki/AlphaGo_Zero",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "AlphaGo Zero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphago-master",
+			"label": "AlphaGo Master",
+			"wikidata": "Q29550830",
+			"aliases": [
+				"Master"
+			],
+			"explain": {
+				"hard": "The AlphaGo version that played online as Master, winning 60 straight games against professionals around New Year 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Master_(software)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Master (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "katago",
+			"label": "KataGo",
+			"wikidata": "Q85872985",
+			"aliases": [],
+			"explain": {
+				"hard": "Free Go program by David Wu, who also wrote the Arimaa bot that won the 2015 AI Challenge; its training later became a volunteer effort"
+			},
+			"link": "https://en.wikipedia.org/wiki/KataGo",
+			"facts": {
+				"year": 2019,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "KataGo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leela-zero",
+			"label": "Leela Zero",
+			"wikidata": "Q48938060",
+			"aliases": [],
+			"explain": {
+				"hard": "Free Go program by Gian-Carlo Pascutto, built from DeepMind's 2017 AlphaGo Zero paper; Leela Chess Zero branched from its code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leela_Zero",
+			"facts": {
+				"year": 2017,
+				"country": "BE"
+			},
+			"lookup": {
+				"wiki": "Leela Zero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zen",
+			"label": "Zen",
+			"wikidata": "Q17218591",
+			"aliases": [
+				"Tencho no Igo"
+			],
+			"explain": {
+				"hard": "Closed-source Go engine by Yoji Ojima, sold in Japan as Tencho no Igo; it took the Computer Go UEC Cup three times by 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zen_(software)",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Zen (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "crazy-stone",
+			"label": "Crazy Stone",
+			"wikidata": "Q5183250",
+			"aliases": [],
+			"explain": {
+				"hard": "Rémi Coulom's Go engine, among the first to use Monte Carlo tree search; it was rated 6 dan on KGS by March 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crazy_Stone_(software)",
+			"facts": {
+				"year": 2005,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Crazy Stone (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnu-go",
+			"label": "GNU Go",
+			"wikidata": "Q1404540",
+			"aliases": [],
+			"explain": {
+				"hard": "The Free Software Foundation's Go player, portable enough to compile on Linux, Windows and macOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Go",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "GNU Go"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fine-art",
+			"label": "Fine Art",
+			"wikidata": "Q28689952",
+			"aliases": [
+				"Jue Yi"
+			],
+			"explain": {
+				"hard": "Tencent's Go program, which won the 2017 UEC Cup and then beat professional Ichiriki Ryo in an exhibition game"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fine_Art_(software)",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Fine Art (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "darkforest",
+			"label": "Darkforest",
+			"wikidata": "Q22907639",
+			"aliases": [
+				"Darkfores2"
+			],
+			"explain": {
+				"hard": "Meta's Go program built on convolutional neural networks, later joined to Monte Carlo tree search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Darkforest",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Darkforest"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chinook",
+			"label": "Chinook",
+			"wikidata": "Q537261",
+			"aliases": [],
+			"explain": {
+				"hard": "Alberta's checkers program, named Man-Machine World Champion in 1994 after Marion Tinsley withdrew from their match"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chinook_(computer_program)",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Chinook (computer program)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "libratus",
+			"label": "Libratus",
+			"wikidata": "Q28325022",
+			"aliases": [],
+			"explain": {
+				"hard": "Carnegie Mellon's player for two-person no-limit Texas hold 'em, which its creators hoped could be used beyond poker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Libratus",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Libratus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pluribus",
+			"label": "Pluribus",
+			"wikidata": "Q85793705",
+			"aliases": [],
+			"explain": {
+				"hard": "Facebook and Carnegie Mellon's no-limit hold 'em bot that played several human opponents at once and came out ahead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pluribus_(poker_bot)",
+			"facts": {
+				"year": 2019,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Pluribus (poker bot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cepheus",
+			"label": "Cepheus",
+			"wikidata": "Q22907136",
+			"aliases": [],
+			"explain": {
+				"hard": "University of Alberta's program that essentially weakly solved limit Texas hold 'em for two players, a game with hidden cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cepheus_(poker_bot)",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Cepheus (poker bot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "claudico",
+			"label": "Claudico",
+			"wikidata": "Q19865004",
+			"aliases": [],
+			"explain": {
+				"hard": "Carnegie Mellon's no-limit hold 'em bot, named Latin for 'I limp' after its habit of limping into hands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Claudico",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Claudico"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "polaris",
+			"label": "Polaris",
+			"wikidata": "Q3394046",
+			"aliases": [],
+			"explain": {
+				"hard": "Alberta's limit hold 'em player, a bundle of several bots that ran on a laptop and faced two professionals in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polaris_(poker_bot)",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Polaris (poker bot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "watson",
+			"label": "IBM Watson",
+			"wikidata": "Q12253",
+			"aliases": [
+				"Watson"
+			],
+			"explain": {
+				"hard": "Question-answering system that took the $1 million Jeopardy! prize in 2011, playing against Brad Rutter and Ken Jennings"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Watson",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM Watson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphastar",
+			"label": "AlphaStar",
+			"wikidata": "Q86749460",
+			"aliases": [],
+			"explain": {
+				"hard": "DeepMind's StarCraft II player, which reached Grandmaster rank on the online ladder in August 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/AlphaStar_(software)",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "AlphaStar (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "openai-five",
+			"label": "OpenAI Five",
+			"wikidata": "Q60748043",
+			"aliases": [],
+			"explain": {
+				"hard": "Dota 2 bots that grew from a 2017 one-on-one win over the pro Dendi into a full team of five by June 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenAI_Five",
+			"facts": {
+				"year": 2017,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "OpenAI Five"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rog-o-matic",
+			"label": "Rog-O-Matic",
+			"wikidata": "Q7357636",
+			"aliases": [],
+			"explain": {
+				"hard": "A 1981 Carnegie Mellon bot that beat fifteen top Rogue players on median score in 1983 and once carried the Amulet of Yendor out"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rog-O-Matic",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rog-O-Matic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "td-gammon",
+			"label": "TD-Gammon",
+			"wikidata": "Q7669824",
+			"aliases": [],
+			"explain": {
+				"hard": "Gerald Tesauro's 1990s backgammon neural net, trained by temporal-difference learning, found strategies humans had not tried"
+			},
+			"link": "https://en.wikipedia.org/wiki/TD-Gammon",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TD-Gammon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elmo",
+			"label": "Elmo",
+			"wikidata": "Q30932015",
+			"aliases": [],
+			"explain": {
+				"hard": "A shogi evaluation function and opening book by Makoto Takizawa, made to plug into another program's search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elmo_(shogi_engine)",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Elmo (shogi engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yaneuraou",
+			"label": "YaneuraOu",
+			"wikidata": "Q24898393",
+			"aliases": [],
+			"explain": {
+				"hard": "Open-source shogi engine that won the 2019 world championship, one of the first to adopt an efficiently updatable neural network"
+			},
+			"link": "https://en.wikipedia.org/wiki/YaneuraOu",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "YaneuraOu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samuels-checkers",
+			"label": "Samuel's checkers program",
+			"wikidata": null,
+			"aliases": [
+				"Samuel Checkers",
+				"Samuel's checkers",
+				"Samuel Checkers-playing Program",
+				"Arthur Samuel's checkers program"
+			],
+			"explain": {
+				"hard": "Arthur Samuel's IBM 701 checkers program, an early self-learner whose demonstration sent IBM's stock up 15 points overnight"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arthur_Samuel_(computer_scientist)#Computer_checkers_(draughts)_development",
+			"facts": {
+				"year": 1952,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

@@ -1,0 +1,1346 @@
+{
+	"id": "http-status-codes",
+	"title": "HTTP status codes",
+	"rule": "list",
+	"scope": "A three-digit HTTP response status code defined by an IETF standard and listed in the English Wikipedia list of HTTP status codes under Standard codes, including 306, which is retired, and the April Fools code 418, but not codes that only one server, service or vendor sends.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "http-100",
+			"label": "100 Continue",
+			"wikidata": "Q64728415",
+			"aliases": [
+				"100",
+				"Continue"
+			],
+			"explain": {
+				"hard": "Tells a client that sent the headers of a large request that it may go ahead and send the body"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#100",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-100"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-101",
+			"label": "101 Switching Protocols",
+			"wikidata": "Q64728425",
+			"aliases": [
+				"101",
+				"Switching Protocols"
+			],
+			"explain": {
+				"hard": "Sent when the server agrees to the client's request to switch to a different protocol"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#101",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-102",
+			"label": "102 Processing",
+			"wikidata": "Q97445959",
+			"aliases": [
+				"102",
+				"Processing"
+			],
+			"explain": {
+				"hard": "WebDAV reply saying a request with many sub-requests is still being worked on, so the client does not time out; now deprecated"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#102",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-103",
+			"label": "103 Early Hints",
+			"wikidata": "Q97446006",
+			"aliases": [
+				"103",
+				"Early Hints"
+			],
+			"explain": {
+				"hard": "An informational 1xx reply (RFC 8297) that returns some response headers, with no body, while the client still waits for the final response"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#103",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-200",
+			"label": "200 OK",
+			"wikidata": "Q64728450",
+			"aliases": [
+				"200",
+				"OK"
+			],
+			"explain": {
+				"hard": "The ordinary success reply; what the body holds depends on the method, such as the resource itself for a GET"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#200",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-200"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-201",
+			"label": "201 Created",
+			"wikidata": "Q64728471",
+			"aliases": [
+				"201",
+				"Created"
+			],
+			"explain": {
+				"hard": "Reports that the request succeeded and brought a new resource into existence"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#201",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-202",
+			"label": "202 Accepted",
+			"wikidata": "Q64728474",
+			"aliases": [
+				"202",
+				"Accepted"
+			],
+			"explain": {
+				"hard": "Acknowledges a request for work to be done later: taken in, but not finished and possibly never acted upon"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#202",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-203",
+			"label": "203 Non-Authoritative Information",
+			"wikidata": "Q64728476",
+			"aliases": [
+				"203",
+				"Non-Authoritative Information"
+			],
+			"explain": {
+				"hard": "Success reply from a transforming proxy, such as a web accelerator, that got 200 OK from the origin but passes on a modified version"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#203",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-204",
+			"label": "204 No Content",
+			"wikidata": "Q64728477",
+			"aliases": [
+				"204",
+				"No Content"
+			],
+			"explain": {
+				"hard": "Success with nothing to send back: the work was done and the response carries no body"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#204",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-204"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-205",
+			"label": "205 Reset Content",
+			"wikidata": "Q64728479",
+			"aliases": [
+				"205",
+				"Reset Content"
+			],
+			"explain": {
+				"hard": "Success reply that asks the client to reset its document view, and carries no body"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#205",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-206",
+			"label": "206 Partial Content",
+			"wikidata": "Q97441421",
+			"aliases": [
+				"206",
+				"Partial Content"
+			],
+			"explain": {
+				"hard": "Delivers only the byte range the client asked for, which is how interrupted downloads resume or split into parallel streams"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#206",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-207",
+			"label": "207 Multi-Status",
+			"wikidata": "Q97445960",
+			"aliases": [
+				"207",
+				"Multi-Status"
+			],
+			"explain": {
+				"hard": "WebDAV reply whose XML body can hold a separate result for each of several sub-requests"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#207",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-208",
+			"label": "208 Already Reported",
+			"wikidata": "Q97446013",
+			"aliases": [
+				"208",
+				"Already Reported"
+			],
+			"explain": {
+				"hard": "WebDAV reply saying the members of a binding were already listed earlier in the response, so they are not repeated"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#208",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-226",
+			"label": "226 IM Used",
+			"wikidata": "Q97446030",
+			"aliases": [
+				"226",
+				"IM Used"
+			],
+			"explain": {
+				"hard": "Fulfils a resource request with a representation produced by applying one or more instance manipulations to the current instance (RFC 3229)"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#226",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-300",
+			"label": "300 Multiple Choices",
+			"wikidata": "Q64728481",
+			"aliases": [
+				"300",
+				"Multiple Choices"
+			],
+			"explain": {
+				"hard": "Offers several representations of the resource for the client to choose from, such as different video formats"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#300",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-301",
+			"label": "301 Moved Permanently",
+			"wikidata": "Q4119183",
+			"aliases": [
+				"301",
+				"Moved Permanently",
+				"301 redirect"
+			],
+			"explain": {
+				"hard": "Permanent redirect: tells clients to update links or records to the new address, and the reply may be cached"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP_301",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTP 301",
+				"so": "http-status-code-301"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-302",
+			"label": "302 Found",
+			"wikidata": "Q3302249",
+			"aliases": [
+				"302",
+				"Found",
+				"Moved Temporarily",
+				"302 Moved Temporarily",
+				"302 redirect"
+			],
+			"explain": {
+				"hard": "Points to another URL; browsers turned the repeated request into a GET, which is why 303 and 307 were added in HTTP/1.1"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#302",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-302"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-303",
+			"label": "303 See Other",
+			"wikidata": "Q5636137",
+			"aliases": [
+				"303",
+				"See Other"
+			],
+			"explain": {
+				"hard": "Tells the client to fetch the result with a GET at the given location, even after a POST"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#303",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-303"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-304",
+			"label": "304 Not Modified",
+			"wikidata": "Q97442308",
+			"aliases": [
+				"304",
+				"Not Modified"
+			],
+			"explain": {
+				"hard": "Tells a client its cached copy is still current, so the server skips resending the body"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#304",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-304"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-305",
+			"label": "305 Use Proxy",
+			"wikidata": "Q97442316",
+			"aliases": [
+				"305",
+				"Use Proxy"
+			],
+			"explain": {
+				"hard": "Said the resource must be reached through a proxy named in the reply; many clients ignore it for security reasons"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#305",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-306",
+			"label": "306 Switch Proxy",
+			"wikidata": "Q121898394",
+			"aliases": [
+				"306",
+				"Switch Proxy"
+			],
+			"explain": {
+				"hard": "No longer used; it was meant to tell the client that later requests should use a specified proxy"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#306",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-307",
+			"label": "307 Temporary Redirect",
+			"wikidata": "Q42397345",
+			"aliases": [
+				"307",
+				"Temporary Redirect"
+			],
+			"explain": {
+				"hard": "Temporary redirect that, unlike how 302 was historically used, forbids changing the request method on the repeat"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#307",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-307"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-308",
+			"label": "308 Permanent Redirect",
+			"wikidata": "Q97446063",
+			"aliases": [
+				"308",
+				"Permanent Redirect"
+			],
+			"explain": {
+				"hard": "Permanent redirect that behaves like 301 but keeps the HTTP method, so a form POST survives the move"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#308",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-308"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-400",
+			"label": "400 Bad Request",
+			"wikidata": "Q64728482",
+			"aliases": [
+				"400",
+				"Bad Request"
+			],
+			"explain": {
+				"hard": "A request the server refuses to handle because it looks like the client's fault, such as malformed syntax or being too large"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#400",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-400"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-401",
+			"label": "401 Unauthorized",
+			"wikidata": "Q97442595",
+			"aliases": [
+				"401",
+				"Unauthorized",
+				"Unauthorised",
+				"401 Unauthorised",
+				"Unauthenticated"
+			],
+			"explain": {
+				"hard": "Asks for authentication that is missing or failed; despite its name it means unauthenticated, not unauthorized"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#401",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-401"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-402",
+			"label": "402 Payment Required",
+			"wikidata": "Q64728484",
+			"aliases": [
+				"402",
+				"Payment Required"
+			],
+			"explain": {
+				"hard": "Set aside for a digital cash or micropayment scheme, but that has not happened and the code is not widely used"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#402",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-403",
+			"label": "403 Forbidden",
+			"wikidata": "Q1138586",
+			"aliases": [
+				"403",
+				"Forbidden"
+			],
+			"explain": {
+				"hard": "Understands the request yet refuses it; unlike 401, the client may be authenticated and still lack permission"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP_403",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTP 403",
+				"so": "http-status-code-403"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-404",
+			"label": "404 Not Found",
+			"wikidata": "Q404",
+			"aliases": [
+				"404",
+				"Not Found",
+				"Page Not Found",
+				"Four oh four"
+			],
+			"explain": {
+				"hard": "The server was reached but could not find the resource; it may appear later, so the client may ask again"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP_404",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTP 404",
+				"so": "http-status-code-404"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-405",
+			"label": "405 Method Not Allowed",
+			"wikidata": "Q64728485",
+			"aliases": [
+				"405",
+				"Method Not Allowed"
+			],
+			"explain": {
+				"hard": "The resource does not support the request's method, such as a GET to a form that needs POST or a PUT to a read-only resource"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#405",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-405"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-406",
+			"label": "406 Not Acceptable",
+			"wikidata": "Q64728486",
+			"aliases": [
+				"406",
+				"Not Acceptable"
+			],
+			"explain": {
+				"hard": "Reports that the resource can only produce content that the request's Accept headers rule out"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#406",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-406"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-407",
+			"label": "407 Proxy Authentication Required",
+			"wikidata": "Q97443688",
+			"aliases": [
+				"407",
+				"Proxy Authentication Required"
+			],
+			"explain": {
+				"hard": "Like 401, but the credentials demanded are for the proxy in the middle, not the final server"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#407",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-407"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-408",
+			"label": "408 Request Timeout",
+			"wikidata": "Q64728488",
+			"aliases": [
+				"408",
+				"Request Timeout"
+			],
+			"explain": {
+				"hard": "The server gave up waiting for the client to finish its request; the client may repeat it unchanged"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#408",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-408"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-409",
+			"label": "409 Conflict",
+			"wikidata": "Q64728489",
+			"aliases": [
+				"409",
+				"Conflict"
+			],
+			"explain": {
+				"hard": "The request clashes with where the resource now stands, for example when two people edit at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#409",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-409"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-410",
+			"label": "410 Gone",
+			"wikidata": "Q17630833",
+			"aliases": [
+				"410",
+				"Gone"
+			],
+			"explain": {
+				"hard": "The resource existed but was deliberately and permanently removed, so clients should stop asking for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#410",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-410"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-411",
+			"label": "411 Length Required",
+			"wikidata": "Q64728490",
+			"aliases": [
+				"411",
+				"Length Required"
+			],
+			"explain": {
+				"hard": "The server insists on a stated content length, and the request did not give one"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#411",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-411"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-412",
+			"label": "412 Precondition Failed",
+			"wikidata": "Q97444468",
+			"aliases": [
+				"412",
+				"Precondition Failed"
+			],
+			"explain": {
+				"hard": "A condition set in the request headers was not met by the server, so it refuses to go ahead"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#412",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-412"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-413",
+			"label": "413 Content Too Large",
+			"wikidata": "Q64728492",
+			"aliases": [
+				"413",
+				"Content Too Large",
+				"Payload Too Large",
+				"Request Entity Too Large",
+				"413 Payload Too Large",
+				"413 Request Entity Too Large"
+			],
+			"explain": {
+				"hard": "The request body is bigger than the server will accept; it has also gone by Payload Too Large and by Request Entity Too Large"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#413",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-413"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-414",
+			"label": "414 URI Too Long",
+			"wikidata": "Q64728493",
+			"aliases": [
+				"414",
+				"URI Too Long",
+				"Request-URI Too Long",
+				"414 Request-URI Too Long"
+			],
+			"explain": {
+				"hard": "The address, often swollen by a long query string on a GET, is longer than the server will process"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#414",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-414"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-415",
+			"label": "415 Unsupported Media Type",
+			"wikidata": "Q64728494",
+			"aliases": [
+				"415",
+				"Unsupported Media Type"
+			],
+			"explain": {
+				"hard": "The body is in a media type the server cannot handle for this resource, such as the wrong image format"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#415",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-415"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-416",
+			"label": "416 Range Not Satisfiable",
+			"wikidata": "Q97445428",
+			"aliases": [
+				"416",
+				"Range Not Satisfiable",
+				"Requested Range Not Satisfiable",
+				"416 Requested Range Not Satisfiable"
+			],
+			"explain": {
+				"hard": "The client asked for a byte range that cannot be supplied, for example one past the end of the file"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#416",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-417",
+			"label": "417 Expectation Failed",
+			"wikidata": "Q64728496",
+			"aliases": [
+				"417",
+				"Expectation Failed"
+			],
+			"explain": {
+				"hard": "The server cannot meet the conditions that the request's Expect header field asked for"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#417",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-418",
+			"label": "418 I'm a Teapot",
+			"wikidata": "Q64736869",
+			"aliases": [
+				"418",
+				"I'm a Teapot",
+				"Teapot",
+				"I am a teapot",
+				"418 I am a teapot",
+				"teapot 418",
+				"418 teapot"
+			],
+			"explain": {
+				"hard": "From a 1998 April Fools' RFC about coffee pots: a teapot asked to brew coffee answers with it, and some sites use it as a joke"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#418",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-421",
+			"label": "421 Misdirected Request",
+			"wikidata": "Q97446075",
+			"aliases": [
+				"421",
+				"Misdirected Request"
+			],
+			"explain": {
+				"hard": "The request was aimed at a server that cannot produce a response for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#421",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-421"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-422",
+			"label": "422 Unprocessable Content",
+			"wikidata": "Q97445972",
+			"aliases": [
+				"422",
+				"Unprocessable Content",
+				"Unprocessable Entity",
+				"422 Unprocessable Entity"
+			],
+			"explain": {
+				"hard": "The request was syntactically correct, but its content could not be processed"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#422",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-422"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-423",
+			"label": "423 Locked",
+			"wikidata": "Q97445982",
+			"aliases": [
+				"423",
+				"Locked"
+			],
+			"explain": {
+				"hard": "WebDAV reply saying the resource the request wants to use is locked"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#423",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-424",
+			"label": "424 Failed Dependency",
+			"wikidata": "Q97445994",
+			"aliases": [
+				"424",
+				"Failed Dependency"
+			],
+			"explain": {
+				"hard": "WebDAV reply: this request could not succeed because it hinged on another request that failed first"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#424",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-425",
+			"label": "425 Too Early",
+			"wikidata": "Q97446125",
+			"aliases": [
+				"425",
+				"Too Early"
+			],
+			"explain": {
+				"hard": "Declines a request that could be a replay, because the server is not willing to take the risk of handling it (RFC 8470)"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#425",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-426",
+			"label": "426 Upgrade Required",
+			"wikidata": "Q64728497",
+			"aliases": [
+				"426",
+				"Upgrade Required"
+			],
+			"explain": {
+				"hard": "The server wants the client to switch protocols, such as to TLS 1.3, and names the choices in an Upgrade header"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#426",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-428",
+			"label": "428 Precondition Required",
+			"wikidata": "Q97446080",
+			"aliases": [
+				"428",
+				"Precondition Required"
+			],
+			"explain": {
+				"hard": "The server insists on a conditional request, so a stale client cannot silently overwrite someone else's newer change"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#428",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-429",
+			"label": "429 Too Many Requests",
+			"wikidata": "Q97446087",
+			"aliases": [
+				"429",
+				"Too Many Requests",
+				"Rate limit",
+				"Rate limited"
+			],
+			"explain": {
+				"hard": "Rate-limit reply: the client has made more requests than allowed within a set period"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#429",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-429"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-431",
+			"label": "431 Request Header Fields Too Large",
+			"wikidata": "Q97446090",
+			"aliases": [
+				"431",
+				"Request Header Fields Too Large",
+				"Request Header Too Large"
+			],
+			"explain": {
+				"hard": "The server refuses because one header field, or all of them together, are too large"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#431",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-451",
+			"label": "451 Unavailable For Legal Reasons",
+			"wikidata": "Q17055519",
+			"aliases": [
+				"451",
+				"Unavailable For Legal Reasons"
+			],
+			"explain": {
+				"hard": "Access withheld because the operator received a legal demand; the number nods to a Ray Bradbury novel"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP_451",
+			"facts": {
+				"namedAfter": "Fahrenheit 451"
+			},
+			"lookup": {
+				"wiki": "HTTP 451"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-500",
+			"label": "500 Internal Server Error",
+			"wikidata": "Q64728498",
+			"aliases": [
+				"500",
+				"Internal Server Error",
+				"Five hundred"
+			],
+			"explain": {
+				"hard": "Generic failure for an unexpected condition when no more specific 5xx code fits"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#500",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-500"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-501",
+			"label": "501 Not Implemented",
+			"wikidata": "Q64728500",
+			"aliases": [
+				"501",
+				"Not Implemented"
+			],
+			"explain": {
+				"hard": "The server does not recognise the request method or cannot do what it asks, which usually implies it may in future"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#501",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-502",
+			"label": "502 Bad Gateway",
+			"wikidata": "Q97445863",
+			"aliases": [
+				"502",
+				"Bad Gateway"
+			],
+			"explain": {
+				"hard": "A gateway or proxy got a bad answer from the upstream server it passed the request to"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#502",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-502"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-503",
+			"label": "503 Service Unavailable",
+			"wikidata": "Q17538709",
+			"aliases": [
+				"503",
+				"Service Unavailable"
+			],
+			"explain": {
+				"hard": "The server cannot handle requests, typically from overload or maintenance, and is generally expected to recover"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#503",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-503"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-504",
+			"label": "504 Gateway Timeout",
+			"wikidata": "Q64728503",
+			"aliases": [
+				"504",
+				"Gateway Timeout"
+			],
+			"explain": {
+				"hard": "A gateway or proxy waited on the upstream server and never got a timely response"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#504",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-504"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-505",
+			"label": "505 HTTP Version Not Supported",
+			"wikidata": "Q64728505",
+			"aliases": [
+				"505",
+				"HTTP Version Not Supported"
+			],
+			"explain": {
+				"hard": "Refuses because the server cannot speak the HTTP version the request was written in"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#505",
+			"facts": {},
+			"lookup": {
+				"so": "http-status-code-505"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "http-506",
+			"label": "506 Variant Also Negotiates",
+			"wikidata": "Q97446105",
+			"aliases": [
+				"506",
+				"Variant Also Negotiates"
+			],
+			"explain": {
+				"hard": "The server's content negotiation for the request went round in a circle, a reference back to itself (RFC 2295)"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#506",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-507",
+			"label": "507 Insufficient Storage",
+			"wikidata": "Q97445999",
+			"aliases": [
+				"507",
+				"Insufficient Storage"
+			],
+			"explain": {
+				"hard": "WebDAV reply: the server has no room left to store what the request needs to complete"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#507",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-508",
+			"label": "508 Loop Detected",
+			"wikidata": "Q97446019",
+			"aliases": [
+				"508",
+				"Loop Detected"
+			],
+			"explain": {
+				"hard": "WebDAV reply (RFC 5842) for an infinite loop found while processing a request, sent in place of 208 Already Reported"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#508",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-510",
+			"label": "510 Not Extended",
+			"wikidata": "Q97446112",
+			"aliases": [
+				"510",
+				"Not Extended"
+			],
+			"explain": {
+				"hard": "Says the request needs further extensions before the server will fulfil it (RFC 2774)"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#510",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "http-511",
+			"label": "511 Network Authentication Required",
+			"wikidata": "Q97446094",
+			"aliases": [
+				"511",
+				"Network Authentication Required"
+			],
+			"explain": {
+				"hard": "Sent by an intercepting proxy: the client must authenticate for network access, as at a Wi-Fi captive portal"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#511",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

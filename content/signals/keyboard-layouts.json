@@ -1,0 +1,484 @@
+{
+	"set": "keyboard-layouts",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"qwerty": {
+			"langs": 63,
+			"views": 328716,
+			"so": null,
+			"links": null
+		},
+		"azerty": {
+			"langs": 29,
+			"views": 111816,
+			"so": null,
+			"links": null
+		},
+		"qwertz": {
+			"langs": 24,
+			"views": 53418,
+			"so": null,
+			"links": null
+		},
+		"qzerty": {
+			"langs": 2,
+			"views": 1398,
+			"so": null,
+			"links": null
+		},
+		"dvorak": {
+			"langs": 38,
+			"views": 177762,
+			"so": null,
+			"links": null
+		},
+		"colemak": {
+			"langs": 18,
+			"views": 41502,
+			"so": null,
+			"links": null
+		},
+		"colemak-dh": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"workman": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"norman": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"minimak": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"qwpr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"asset": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"beakl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"engram": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"mtgap": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"arensito": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"semimak": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"canary-layout": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"miryoku": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"neo": {
+			"langs": 2,
+			"views": 8268,
+			"so": null,
+			"links": null
+		},
+		"bepo": {
+			"langs": 7,
+			"views": 9186,
+			"so": null,
+			"links": null
+		},
+		"dvorak-fr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"maltron": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"plum": {
+			"langs": 1,
+			"views": 1350,
+			"so": null,
+			"links": null
+		},
+		"sholes-second": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"blickensderfer": {
+			"langs": 6,
+			"views": 7878,
+			"so": null,
+			"links": null
+		},
+		"alphabetical": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fitaly": {
+			"langs": 3,
+			"views": 1182,
+			"so": null,
+			"links": null
+		},
+		"messagease": {
+			"langs": 3,
+			"views": 2922,
+			"so": null,
+			"links": null
+		},
+		"kalq": {
+			"langs": 3,
+			"views": 1350,
+			"so": null,
+			"links": null
+		},
+		"asetniop": {
+			"langs": 1,
+			"views": 42,
+			"so": null,
+			"links": null
+		},
+		"atomik": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gkos": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"typewise-honeycomb": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sky": {
+			"langs": 2,
+			"views": 618,
+			"so": null,
+			"links": null
+		},
+		"eurkey": {
+			"langs": 3,
+			"views": 8214,
+			"so": null,
+			"links": null
+		},
+		"jcuken": {
+			"langs": 19,
+			"views": 25938,
+			"so": null,
+			"links": null
+		},
+		"russian-phonetic": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ukrainian": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"bulgarian-bds": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"serbian-cyrillic": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"greek": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"armenian": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"georgian": {
+			"langs": 4,
+			"views": 2436,
+			"so": null,
+			"links": null
+		},
+		"hebrew": {
+			"langs": 4,
+			"views": 15420,
+			"so": null,
+			"links": null
+		},
+		"arabic": {
+			"langs": 11,
+			"views": 12180,
+			"so": null,
+			"links": null
+		},
+		"intellark": {
+			"langs": 1,
+			"views": 960,
+			"so": null,
+			"links": null
+		},
+		"urdu": {
+			"langs": 5,
+			"views": 14472,
+			"so": null,
+			"links": null
+		},
+		"jawi": {
+			"langs": 1,
+			"views": 1686,
+			"so": null,
+			"links": null
+		},
+		"tifinagh": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"inscript": {
+			"langs": 11,
+			"views": 11844,
+			"so": null,
+			"links": null
+		},
+		"tamil-99": {
+			"langs": 2,
+			"views": 4146,
+			"so": null,
+			"links": null
+		},
+		"sinhala": {
+			"langs": 2,
+			"views": 1164,
+			"so": null,
+			"links": null
+		},
+		"khmer": {
+			"langs": 1,
+			"views": 4122,
+			"so": null,
+			"links": null
+		},
+		"dzongkha": {
+			"langs": 3,
+			"views": 1848,
+			"so": null,
+			"links": null
+		},
+		"thai-kedmanee": {
+			"langs": 3,
+			"views": 5580,
+			"so": null,
+			"links": null
+		},
+		"thai-pattachote": {
+			"langs": 3,
+			"views": 4020,
+			"so": null,
+			"links": null
+		},
+		"dubeolsik": {
+			"langs": 4,
+			"views": 1476,
+			"so": null,
+			"links": null
+		},
+		"sebeolsik-390": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sebeolsik-final": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"thumb-shift": {
+			"langs": 2,
+			"views": 5226,
+			"so": null,
+			"links": null
+		},
+		"jis": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ansi": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"iso": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"us-uk": {
+			"langs": 1,
+			"views": 127392,
+			"so": null,
+			"links": null
+		},
+		"csa": {
+			"langs": 2,
+			"views": 14436,
+			"so": null,
+			"links": null
+		},
+		"german": {
+			"langs": 2,
+			"views": 82860,
+			"so": null,
+			"links": null
+		},
+		"german-extended": {
+			"langs": 2,
+			"views": 8298,
+			"so": null,
+			"links": null
+		},
+		"icelandic": {
+			"langs": 1,
+			"views": 5664,
+			"so": null,
+			"links": null
+		},
+		"romanian": {
+			"langs": 4,
+			"views": 6120,
+			"so": null,
+			"links": null
+		},
+		"tastiera-shqip": {
+			"langs": 1,
+			"views": 168,
+			"so": null,
+			"links": null
+		},
+		"hcesar": {
+			"langs": 7,
+			"views": 4452,
+			"so": null,
+			"links": null
+		},
+		"turkish-f": {
+			"langs": 2,
+			"views": 6492,
+			"so": null,
+			"links": null
+		},
+		"ugjrmv": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"awerty": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"azerty-lithuanian": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"azerbaijani-querty": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pusud": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sami-extended": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

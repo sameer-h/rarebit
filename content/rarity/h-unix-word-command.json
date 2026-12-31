@@ -1,0 +1,744 @@
+{
+	"prompt": "h-unix-word-command",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "cat",
+			"signals": {
+				"panel": 1,
+				"views": 0.957447,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 0.995745,
+			"rank": 0,
+			"share": 0.230989,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cmd-kill",
+			"signals": {
+				"panel": 0.978723,
+				"views": 0.744681,
+				"langs": 0.904255,
+				"crowd": 0.978723
+			},
+			"composite": 0.942908,
+			"rank": 1,
+			"share": 0.125133,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cmd-find",
+			"signals": {
+				"panel": 0.957447,
+				"views": 0.723404,
+				"langs": 0.904255,
+				"crowd": 0.957447
+			},
+			"composite": 0.925177,
+			"rank": 2,
+			"share": 0.083564,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cmd-head",
+			"signals": {
+				"panel": 0.914894,
+				"views": 0.851064,
+				"langs": 0.819149,
+				"crowd": 0.925532
+			},
+			"composite": 0.897872,
+			"rank": 3,
+			"share": 0.061808,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "cmd-make",
+			"signals": {
+				"panel": 0.765957,
+				"views": 0.978723,
+				"langs": 0.978723,
+				"crowd": 0.776596
+			},
+			"composite": 0.888652,
+			"rank": 4,
+			"share": 0.048581,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-touch",
+			"signals": {
+				"panel": 0.87234,
+				"views": 0.808511,
+				"langs": 0.819149,
+				"crowd": 0.925532
+			},
+			"composite": 0.883688,
+			"rank": 5,
+			"share": 0.039756,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-tail",
+			"signals": {
+				"panel": 0.851064,
+				"views": 0.510638,
+				"langs": 0.946809,
+				"crowd": 0.87234
+			},
+			"composite": 0.865957,
+			"rank": 6,
+			"share": 0.033483,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-echo",
+			"signals": {
+				"panel": 0.893617,
+				"views": 0.787234,
+				"langs": 0.946809,
+				"crowd": 0.670213
+			},
+			"composite": 0.863121,
+			"rank": 7,
+			"share": 0.028814,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-less",
+			"signals": {
+				"panel": 0.829787,
+				"views": 0.829787,
+				"langs": 0.819149,
+				"crowd": 0.893617
+			},
+			"composite": 0.859929,
+			"rank": 8,
+			"share": 0.025213,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-sort",
+			"signals": {
+				"panel": 0.93617,
+				"views": 0.617021,
+				"langs": 0.659574,
+				"crowd": 0.840426
+			},
+			"composite": 0.839007,
+			"rank": 9,
+			"share": 0.02236,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-more",
+			"signals": {
+				"panel": 0.808511,
+				"views": 0.595745,
+				"langs": 0.755319,
+				"crowd": 0.808511
+			},
+			"composite": 0.778369,
+			"rank": 10,
+			"share": 0.020048,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-man",
+			"signals": {
+				"panel": 0.787234,
+				"views": 1,
+				"langs": 0.414894,
+				"crowd": 0.531915
+			},
+			"composite": 0.75922,
+			"rank": 11,
+			"share": 0.018139,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "cmd-sleep",
+			"signals": {
+				"panel": 0.723404,
+				"views": 0.404255,
+				"langs": 0.702128,
+				"crowd": 0.840426
+			},
+			"composite": 0.746454,
+			"rank": 12,
+			"share": 0.016539,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "cmd-file",
+			"signals": {
+				"panel": 0.638298,
+				"views": 0.765957,
+				"langs": 0.755319,
+				"crowd": 0.670213
+			},
+			"composite": 0.715248,
+			"rank": 13,
+			"share": 0.01518,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-cut",
+			"signals": {
+				"panel": 0.691489,
+				"views": 0.574468,
+				"langs": 0.553191,
+				"crowd": 0.776596
+			},
+			"composite": 0.699291,
+			"rank": 14,
+			"share": 0.014012,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-yes",
+			"signals": {
+				"panel": 0.574468,
+				"views": 0.702128,
+				"langs": 0.702128,
+				"crowd": 0.744681
+			},
+			"composite": 0.693617,
+			"rank": 15,
+			"share": 0.012999,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-patch",
+			"signals": {
+				"panel": 0.510638,
+				"views": 0.893617,
+				"langs": 0.62766,
+				"crowd": 0.37234
+			},
+			"composite": 0.655674,
+			"rank": 16,
+			"share": 0.012113,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cmd-time",
+			"signals": {
+				"panel": 0.617021,
+				"views": 0.489362,
+				"langs": 0.702128,
+				"crowd": 0.531915
+			},
+			"composite": 0.62695,
+			"rank": 17,
+			"share": 0.011332,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-who",
+			"signals": {
+				"panel": 0.691489,
+				"views": 0.234043,
+				"langs": 0.553191,
+				"crowd": 0.670213
+			},
+			"composite": 0.61844,
+			"rank": 18,
+			"share": 0.010638,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-tee",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.93617,
+				"langs": 0.62766,
+				"crowd": 0.212766
+			},
+			"composite": 0.610993,
+			"rank": 19,
+			"share": 0.010018,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cmd-split",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.255319,
+				"langs": 0.819149,
+				"crowd": 0.531915
+			},
+			"composite": 0.603546,
+			"rank": 20,
+			"share": 0.009462,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-nice",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.914894,
+				"langs": 0.553191,
+				"crowd": 0.212766
+			},
+			"composite": 0.590071,
+			"rank": 21,
+			"share": 0.008959,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cmd-test",
+			"signals": {
+				"panel": 0.659574,
+				"views": 0.531915,
+				"langs": 0.297872,
+				"crowd": 0.531915
+			},
+			"composite": 0.560993,
+			"rank": 22,
+			"share": 0.008504,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cmd-at",
+			"signals": {
+				"panel": 0.170213,
+				"views": 0.680851,
+				"langs": 0.87234,
+				"crowd": 0.212766
+			},
+			"composite": 0.557447,
+			"rank": 23,
+			"share": 0.008089,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cmd-alias",
+			"signals": {
+				"panel": 0.510638,
+				"views": 0.638298,
+				"langs": 0.553191,
+				"crowd": 0.37234
+			},
+			"composite": 0.541135,
+			"rank": 24,
+			"share": 0.00771,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-date",
+			"signals": {
+				"panel": 0.744681,
+				"views": 0.021277,
+				"langs": 0.021277,
+				"crowd": 0.670213
+			},
+			"composite": 0.536879,
+			"rank": 25,
+			"share": 0.007362,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-join",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.340426,
+				"langs": 0.446809,
+				"crowd": 0.670213
+			},
+			"composite": 0.532979,
+			"rank": 26,
+			"share": 0.007042,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-paste",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.361702,
+				"langs": 0.361702,
+				"crowd": 0.670213
+			},
+			"composite": 0.520922,
+			"rank": 27,
+			"share": 0.006747,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-true",
+			"signals": {
+				"panel": 0.553191,
+				"views": 0.287234,
+				"langs": 0.297872,
+				"crowd": 0.531915
+			},
+			"composite": 0.479787,
+			"rank": 28,
+			"share": 0.006473,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-wait",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0.191489,
+				"langs": 0.489362,
+				"crowd": 0.531915
+			},
+			"composite": 0.456028,
+			"rank": 29,
+			"share": 0.006219,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-false",
+			"signals": {
+				"panel": 0.468085,
+				"views": 0.287234,
+				"langs": 0.297872,
+				"crowd": 0.531915
+			},
+			"composite": 0.453546,
+			"rank": 30,
+			"share": 0.005983,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-read",
+			"signals": {
+				"panel": 0.595745,
+				"views": 0.382979,
+				"langs": 0.12766,
+				"crowd": 0.37234
+			},
+			"composite": 0.451773,
+			"rank": 31,
+			"share": 0.005763,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-shred",
+			"signals": {
+				"panel": 0.265957,
+				"views": 0.659574,
+				"langs": 0.170213,
+				"crowd": 0.37234
+			},
+			"composite": 0.428723,
+			"rank": 32,
+			"share": 0.005557,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "cmd-strings",
+			"signals": {
+				"panel": 0.297872,
+				"views": 0.446809,
+				"langs": 0.553191,
+				"crowd": 0.212766
+			},
+			"composite": 0.414894,
+			"rank": 33,
+			"share": 0.005364,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cmd-pax",
+			"signals": {
+				"panel": 0,
+				"views": 0.87234,
+				"langs": 0.297872,
+				"crowd": 0.06383
+			},
+			"composite": 0.411348,
+			"rank": 34,
+			"share": 0.005184,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "cmd-install",
+			"signals": {
+				"panel": 0.510638,
+				"views": 0.319149,
+				"langs": 0.148936,
+				"crowd": 0.37234
+			},
+			"composite": 0.403546,
+			"rank": 35,
+			"share": 0.005014,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cmd-talk",
+			"signals": {
+				"panel": 0.074468,
+				"views": 0.553191,
+				"langs": 0.468085,
+				"crowd": 0.212766
+			},
+			"composite": 0.35922,
+			"rank": 36,
+			"share": 0.004854,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "cmd-type",
+			"signals": {
+				"panel": 0.382979,
+				"views": 0,
+				"langs": 0.382979,
+				"crowd": 0.37234
+			},
+			"composite": 0.342553,
+			"rank": 37,
+			"share": 0.004703,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cmd-write",
+			"signals": {
+				"panel": 0.223404,
+				"views": 0.148936,
+				"langs": 0.414894,
+				"crowd": 0.37234
+			},
+			"composite": 0.335106,
+			"rank": 38,
+			"share": 0.00456,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cmd-compress",
+			"signals": {
+				"panel": 0.265957,
+				"views": 0.425532,
+				"langs": 0.297872,
+				"crowd": 0.06383
+			},
+			"composite": 0.294681,
+			"rank": 39,
+			"share": 0.004425,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cmd-strip",
+			"signals": {
+				"panel": 0.170213,
+				"views": 0.468085,
+				"langs": 0.202128,
+				"crowd": 0.06383
+			},
+			"composite": 0.273404,
+			"rank": 40,
+			"share": 0.004298,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "cmd-link",
+			"signals": {
+				"panel": 0.074468,
+				"views": 0.042553,
+				"langs": 0.021277,
+				"crowd": 0.37234
+			},
+			"composite": 0.211348,
+			"rank": 41,
+			"share": 0.004177,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cmd-fold",
+			"signals": {
+				"panel": 0.074468,
+				"views": 0.170213,
+				"langs": 0.234043,
+				"crowd": 0.212766
+			},
+			"composite": 0.18617,
+			"rank": 42,
+			"share": 0.004062,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cmd-hash",
+			"signals": {
+				"panel": 0.223404,
+				"views": 0.106383,
+				"langs": 0.095745,
+				"crowd": 0.06383
+			},
+			"composite": 0.158511,
+			"rank": 43,
+			"share": 0.003952,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cmd-command",
+			"signals": {
+				"panel": 0.170213,
+				"views": 0.212766,
+				"langs": 0.06383,
+				"crowd": 0.06383
+			},
+			"composite": 0.148227,
+			"rank": 44,
+			"share": 0.003848,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cmd-unlink",
+			"signals": {
+				"panel": 0.074468,
+				"views": 0.12766,
+				"langs": 0.202128,
+				"crowd": 0.06383
+			},
+			"composite": 0.137234,
+			"rank": 45,
+			"share": 0.003749,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "cmd-factor",
+			"signals": {
+				"panel": 0.074468,
+				"views": 0.085106,
+				"langs": 0.021277,
+				"crowd": 0.212766
+			},
+			"composite": 0.135816,
+			"rank": 46,
+			"share": 0.003655,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cmd-expand",
+			"signals": {
+				"panel": 0.074468,
+				"views": 0.06383,
+				"langs": 0.095745,
+				"crowd": 0.06383
+			},
+			"composite": 0.081206,
+			"rank": 47,
+			"share": 0.003565,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

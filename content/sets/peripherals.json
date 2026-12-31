@@ -1,0 +1,949 @@
+{
+	"id": "peripherals",
+	"title": "Devices you plug into or pair with a computer",
+	"rule": "curated",
+	"scope": "A kind of device that sits outside a computer's case and connects to it by a cable, a port or a wireless link, counted when English Wikipedia's articles on peripherals, input devices and output devices name it as an example, or its own article describes it as a computer peripheral or an accessory that connects to a computer; not a brand or model, a part fitted inside the case, a computer or phone in its own right, a cable or a connection standard, and not a bare sensor.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "keyboard",
+			"label": "Keyboard",
+			"wikidata": "Q250",
+			"aliases": [
+				"Mechanical keyboard",
+				"Keyboards"
+			],
+			"explain": {
+				"standard": "Modelled on the typewriter's keys, and the main way people have typed text into computers since the 1970s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "touchpad",
+			"label": "Touchpad",
+			"wikidata": "Q20137",
+			"aliases": [
+				"Trackpad",
+				"Touchpads"
+			],
+			"explain": {
+				"standard": "The flat panel under a laptop's keys that follows your fingertips; also sold as a detached pad for desks short on space"
+			},
+			"link": "https://en.wikipedia.org/wiki/Touchpad",
+			"facts": {},
+			"lookup": {
+				"wiki": "Touchpad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trackball",
+			"label": "Trackball",
+			"wikidata": "Q20140",
+			"aliases": [
+				"Trackballs"
+			],
+			"explain": {
+				"standard": "Works like an upside-down mouse: the body stays put while you roll an exposed ball with your thumb or fingers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trackball",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trackball"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joystick",
+			"label": "Joystick",
+			"wikidata": "Q178805",
+			"aliases": [
+				"Flight stick",
+				"Joysticks"
+			],
+			"explain": {
+				"standard": "A stick on a base that reports which way it is tilted; it is also the main flight control in many aircraft cockpits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joystick",
+			"facts": {},
+			"lookup": {
+				"wiki": "Joystick"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gamepad",
+			"label": "Gamepad",
+			"wikidata": "Q273140",
+			"aliases": [
+				"Game controller",
+				"Controller",
+				"Joypad",
+				"Gamepads",
+				"Console controller"
+			],
+			"explain": {
+				"standard": "Held in both hands, with buttons and thumb-sticks; it is the usual way to play on a game console"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gamepad",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gamepad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "racing-wheel",
+			"label": "Racing wheel",
+			"wikidata": "Q2492573",
+			"aliases": [
+				"Steering wheel",
+				"Sim racing wheel",
+				"Driving wheel",
+				"Game steering wheel",
+				"Racing steering wheel",
+				"Wheel and pedals"
+			],
+			"explain": {
+				"standard": "A steering wheel for driving games that usually comes with pedals for the accelerator and brake, and often a clutch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sim_racing_wheel",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sim racing wheel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graphics-tablet",
+			"label": "Graphics tablet",
+			"wikidata": "Q189414",
+			"aliases": [
+				"Drawing tablet",
+				"Graphic tablet",
+				"Pen tablet",
+				"Digitizer",
+				"Digitiser",
+				"Drawing pad"
+			],
+			"explain": {
+				"standard": "The RAND Tablet of 1964 found the pen from a grid of wires under its surface, an early ancestor of today's drawing pads"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graphics_tablet",
+			"facts": {},
+			"lookup": {
+				"wiki": "Graphics tablet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stylus",
+			"label": "Stylus",
+			"wikidata": "Q1227035",
+			"aliases": [
+				"Stylus pen",
+				"Touch pen"
+			],
+			"explain": {
+				"standard": "A pen-shaped tool for tapping and drawing on a screen, giving finer control than a fingertip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stylus_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stylus (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "light-pen",
+			"label": "Light pen",
+			"wikidata": "Q20139",
+			"aliases": [],
+			"explain": {
+				"standard": "A light-sensitive wand held to an old tube screen to pick things on it; the first came from MIT's Whirlwind I project in the 1950s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Light_pen",
+			"facts": {},
+			"lookup": {
+				"wiki": "Light pen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "touchscreen",
+			"label": "Touchscreen",
+			"wikidata": "Q165970",
+			"aliases": [
+				"Touch panel",
+				"Touch display"
+			],
+			"explain": {
+				"standard": "A screen that is also an input device, because a layer on top senses where fingers touch it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Touchscreen",
+			"facts": {},
+			"lookup": {
+				"wiki": "Touchscreen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scanner",
+			"label": "Scanner",
+			"wikidata": "Q82744",
+			"aliases": [
+				"Image scanner",
+				"Flatbed scanner",
+				"Document scanner",
+				"Photo scanner",
+				"Handheld scanner"
+			],
+			"explain": {
+				"standard": "Copies a page or object into a digital image; the first scanner to save images on a computer was built in 1957 in the USA"
+			},
+			"link": "https://en.wikipedia.org/wiki/Image_scanner",
+			"facts": {},
+			"lookup": {
+				"wiki": "Image scanner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "barcode-reader",
+			"label": "Barcode reader",
+			"wikidata": "Q807980",
+			"aliases": [
+				"Barcode scanner",
+				"QR code scanner"
+			],
+			"explain": {
+				"standard": "Lights up a printed barcode, senses the pattern with a light sensor and sends the code on to a computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Barcode_reader",
+			"facts": {},
+			"lookup": {
+				"wiki": "Barcode reader"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3d-scanner",
+			"label": "3D scanner",
+			"wikidata": "Q1618071",
+			"aliases": [
+				"Three-dimensional scanner",
+				"3D scanning"
+			],
+			"explain": {
+				"standard": "Measures the shape of a real object or place so that a computer can build a 3D model of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/3D_scanning#Functionality",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fingerprint-scanner",
+			"label": "Fingerprint scanner",
+			"wikidata": "Q12504428",
+			"aliases": [
+				"Fingerprint reader",
+				"Fingerprint sensor"
+			],
+			"explain": {
+				"standard": "Recognises a person by their fingerprints, and turns up in places as different as police stations and phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fingerprint_scanner",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fingerprint scanner"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webcam",
+			"label": "Webcam",
+			"wikidata": "Q29576",
+			"aliases": [
+				"Web camera"
+			],
+			"explain": {
+				"standard": "A camera made to stream video to a computer; the first, in 1991, was pointed at a coffee pot in a Cambridge University lab"
+			},
+			"link": "https://en.wikipedia.org/wiki/Webcam",
+			"facts": {},
+			"lookup": {
+				"wiki": "Webcam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microphone",
+			"label": "Microphone",
+			"wikidata": "Q46384",
+			"aliases": [
+				"Mic",
+				"Mike",
+				"USB microphone",
+				"USB mic",
+				"Studio microphone"
+			],
+			"explain": {
+				"standard": "Turns sound into an electrical signal, which is how telephones, hearing aids and recording equipment hear a voice"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microphone",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microphone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digital-camera",
+			"label": "Digital camera",
+			"wikidata": "Q62927",
+			"aliases": [
+				"Digicam",
+				"DSLR",
+				"Digital still camera"
+			],
+			"explain": {
+				"standard": "Keeps photos as digital files instead of on film, and has made up most of the cameras built since the early 2000s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_camera",
+			"facts": {},
+			"lookup": {
+				"wiki": "Digital camera"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eye-tracker",
+			"label": "Eye tracker",
+			"wikidata": "Q970687",
+			"aliases": [
+				"Eye tracking",
+				"Eye-tracking device",
+				"Gaze tracker"
+			],
+			"explain": {
+				"standard": "Measures where you are looking; used in vision research and marketing, and as an input device so a computer can respond to your gaze"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eye_tracking",
+			"facts": {},
+			"lookup": {
+				"wiki": "Eye tracking"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "midi-controller",
+			"label": "MIDI controller",
+			"wikidata": "Q669610",
+			"aliases": [
+				"MIDI keyboard",
+				"MIDI pad",
+				"Drum pad"
+			],
+			"explain": {
+				"standard": "A keyboard or set of pads that typically sends note information rather than sound, leaving a computer or synthesizer to make the noise"
+			},
+			"link": "https://en.wikipedia.org/wiki/MIDI_controller",
+			"facts": {},
+			"lookup": {
+				"wiki": "MIDI controller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "numeric-keypad",
+			"label": "Numeric keypad",
+			"wikidata": "Q199306",
+			"aliases": [
+				"Numpad",
+				"Number pad",
+				"Keypad",
+				"Ten key",
+				"Numeric pad"
+			],
+			"explain": {
+				"standard": "A block of ten digit keys laid out like a calculator, made for typing numbers fast with one hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Numeric_keypad",
+			"facts": {},
+			"lookup": {
+				"wiki": "Numeric keypad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "card-reader",
+			"label": "Card reader",
+			"wikidata": "Q912405",
+			"aliases": [
+				"Smart card reader",
+				"Memory card reader",
+				"SD card reader",
+				"Credit card reader",
+				"Magnetic stripe reader"
+			],
+			"explain": {
+				"standard": "Reads data from a card, such as one with a magnetic stripe or a chip, and passes it to a computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Card_reader",
+			"facts": {},
+			"lookup": {
+				"wiki": "Card reader"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vr-headset",
+			"label": "VR headset",
+			"wikidata": "Q19600329",
+			"aliases": [
+				"Virtual reality headset",
+				"Virtual reality glasses",
+				"VR glasses",
+				"VR goggles",
+				"Virtual reality goggles"
+			],
+			"explain": {
+				"standard": "Goggles with a screen for each eye and sensors that track your head, so the scene turns when you do"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virtual_reality_headset",
+			"facts": {},
+			"lookup": {
+				"wiki": "Virtual reality headset"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "printer",
+			"label": "Printer",
+			"wikidata": "Q82",
+			"aliases": [
+				"Printers",
+				"Photo printer",
+				"Colour printer",
+				"Color printer",
+				"Home printer",
+				"Office printer"
+			],
+			"explain": {
+				"standard": "Puts text or pictures on paper, and some kinds print barcodes rather than documents"
+			},
+			"link": "https://en.wikipedia.org/wiki/Printer_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Printer (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3d-printer",
+			"label": "3D printer",
+			"wikidata": "Q3834994",
+			"aliases": [
+				"Three-dimensional printer"
+			],
+			"explain": {
+				"standard": "Builds an object layer by layer from a digital model, adding material instead of carving it away"
+			},
+			"link": "https://en.wikipedia.org/wiki/3D_printing#General_principles",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plotter",
+			"label": "Plotter",
+			"wikidata": "Q193255",
+			"aliases": [
+				"Pen plotter",
+				"Cutting plotter",
+				"Vinyl cutter"
+			],
+			"explain": {
+				"standard": "Draws lines with a pen, or cuts shapes with a knife, to make drawings from vectors rather than dots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plotter",
+			"facts": {},
+			"lookup": {
+				"wiki": "Plotter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inkjet-printer",
+			"label": "Inkjet printer",
+			"wikidata": "Q108766",
+			"aliases": [
+				"Inkjet"
+			],
+			"explain": {
+				"standard": "Fires very small drops of ink through nozzles at the paper to build up the picture"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inkjet_printing#Methods",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "laser-printer",
+			"label": "Laser printer",
+			"wikidata": "Q199769",
+			"aliases": [
+				"Laser",
+				"Laser printers"
+			],
+			"explain": {
+				"standard": "Uses a laser to draw the page on a drum that picks up powdered toner, then heats the toner onto the paper"
+			},
+			"link": "https://en.wikipedia.org/wiki/Laser_printing#Printing_process",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dot-matrix-printer",
+			"label": "Dot matrix printer",
+			"wikidata": "Q584101",
+			"aliases": [
+				"Dot matrix",
+				"Impact printer"
+			],
+			"explain": {
+				"standard": "Hammers pins against an inked ribbon to make dots, so it can print any pattern rather than only fixed letters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dot_matrix_printing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dot matrix printing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thermal-printer",
+			"label": "Thermal printer",
+			"wikidata": "Q25582988",
+			"aliases": [
+				"Thermal",
+				"Thermo-transfer printer",
+				"Thermal-transfer printer"
+			],
+			"explain": {
+				"standard": "Passes coated paper over tiny heated elements that turn it black where heated; shop checkouts and filling-station pumps use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thermal_printing#Design",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "label-printer",
+			"label": "Label printer",
+			"wikidata": "Q4346060",
+			"aliases": [
+				"Label maker",
+				"Label printers"
+			],
+			"explain": {
+				"standard": "Prints on rolls of sticky labels or tags; a version with its own keyboard and screen is called a label maker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Label_printer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Label printer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "multifunction-printer",
+			"label": "Multifunction printer",
+			"wikidata": "Q279433",
+			"aliases": [
+				"All-in-one printer",
+				"MFP",
+				"AIO printer",
+				"Multifunction device"
+			],
+			"explain": {
+				"standard": "Combines some mix of printer, scanner, photocopier and fax in one office machine, so a home or small business needs less space"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multi-function_printer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multi-function printer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "speakers",
+			"label": "Speakers",
+			"wikidata": "Q1209975",
+			"aliases": [
+				"Speaker",
+				"Loudspeakers",
+				"Multimedia speakers",
+				"Desktop speakers",
+				"Soundbar",
+				"Subwoofer"
+			],
+			"explain": {
+				"standard": "Sound makers sold for computers; most have their own amplifier, so they need power from the wall, batteries or a USB port"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_speakers",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer speakers"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "headphones",
+			"label": "Headphones",
+			"wikidata": "Q186819",
+			"aliases": [
+				"Headphone",
+				"Earphones",
+				"Earphone",
+				"Earbuds",
+				"Earbud",
+				"Cans",
+				"Over-ear headphones",
+				"In-ear headphones"
+			],
+			"explain": {
+				"standard": "Tiny speakers held at your ears by a headband or inside the ear canal, so that only you hear the sound"
+			},
+			"link": "https://en.wikipedia.org/wiki/Headphones",
+			"facts": {},
+			"lookup": {
+				"wiki": "Headphones"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "headset",
+			"label": "Headset",
+			"wikidata": "Q1193170",
+			"aliases": [
+				"Headsets",
+				"Audio headset",
+				"Headset with mic"
+			],
+			"explain": {
+				"standard": "Headphones with a microphone attached, so a gamer or call-centre worker can talk and listen hands-free"
+			},
+			"link": "https://en.wikipedia.org/wiki/Audio_headset",
+			"facts": {},
+			"lookup": {
+				"wiki": "Audio headset"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "projector",
+			"label": "Projector",
+			"wikidata": "Q275568",
+			"aliases": [
+				"Video projector",
+				"Data projector",
+				"Digital projector",
+				"Beamer"
+			],
+			"explain": {
+				"standard": "Throws a computer's picture onto a wall or screen through a lens, lit by a very bright lamp or lasers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Video_projector",
+			"facts": {},
+			"lookup": {
+				"wiki": "Video projector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "external-hard-drive",
+			"label": "External hard drive",
+			"wikidata": "Q1154458",
+			"aliases": [
+				"External HDD",
+				"External drive",
+				"Portable hard drive",
+				"Portable drive",
+				"External SSD",
+				"Portable SSD"
+			],
+			"explain": {
+				"standard": "A hard drive in its own case; small portable ones run on power from the USB cable, desktop-sized ones need a power brick"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hard_disk_drive#External_and_portable_HDDs",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "modem",
+			"label": "Modem",
+			"wikidata": "Q5607",
+			"aliases": [
+				"Modems",
+				"Cable modem",
+				"DSL modem",
+				"Dial-up modem",
+				"Broadband modem"
+			],
+			"explain": {
+				"standard": "Turns digital data into signals a phone line or radio can carry and back again; the name joins modulator and demodulator"
+			},
+			"link": "https://en.wikipedia.org/wiki/Modem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Modem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "router",
+			"label": "Router",
+			"wikidata": "Q5318",
+			"aliases": [
+				"Routers",
+				"Wi-Fi router",
+				"Network router",
+				"Broadband router",
+				"Home router"
+			],
+			"explain": {
+				"standard": "Passes data packets between networks, which is how a home network is joined to the wider internet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Router_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Router (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "usb-hub",
+			"label": "USB hub",
+			"wikidata": "Q850053",
+			"aliases": [
+				"USB-C hub",
+				"USB splitter",
+				"Port hub",
+				"Hub"
+			],
+			"explain": {
+				"standard": "Turns one USB port into several, a bit like a power strip, though every device on it shares the same bandwidth"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB_hub",
+			"facts": {},
+			"lookup": {
+				"wiki": "USB hub"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "docking-station",
+			"label": "Docking station",
+			"wikidata": "Q1233773",
+			"aliases": [
+				"Dock",
+				"Laptop dock",
+				"Port replicator",
+				"USB-C dock",
+				"Thunderbolt dock"
+			],
+			"explain": {
+				"standard": "Lets a laptop plug into screens, keyboards and other gear with one connection; docks are often made for one kind of device"
+			},
+			"link": "https://en.wikipedia.org/wiki/Docking_station",
+			"facts": {},
+			"lookup": {
+				"wiki": "Docking station"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kvm-switch",
+			"label": "KVM switch",
+			"wikidata": "Q828426",
+			"aliases": [
+				"KVM",
+				"KVM switcher"
+			],
+			"explain": {
+				"standard": "Lets one keyboard, screen and mouse control several computers; the letters stand for keyboard, video and mouse"
+			},
+			"link": "https://en.wikipedia.org/wiki/KVM_switch",
+			"facts": {},
+			"lookup": {
+				"wiki": "KVM switch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digital-pen",
+			"label": "Digital pen",
+			"wikidata": "Q1225075",
+			"aliases": [
+				"Smart pen",
+				"Digital note taking pen"
+			],
+			"explain": {
+				"standard": "Records your handwriting as you write and turns it into digital data, working with a tablet or a digital notebook"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_pen",
+			"facts": {},
+			"lookup": {
+				"wiki": "Digital pen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"mouse",
+		"monitor",
+		"usb-flash-drive",
+		"memory-card",
+		"sd-card"
+	]
+}

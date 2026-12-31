@@ -1,0 +1,610 @@
+{
+	"set": "text-editors",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"vi": {
+			"langs": 42,
+			"views": 82662,
+			"so": 2075,
+			"links": null
+		},
+		"vim": {
+			"langs": 60,
+			"views": 136314,
+			"so": 28218,
+			"links": null
+		},
+		"neovim": {
+			"langs": 5,
+			"views": 52308,
+			"so": 2464,
+			"links": null
+		},
+		"xemacs": {
+			"langs": 13,
+			"views": 7956,
+			"so": 62,
+			"links": null
+		},
+		"nano": {
+			"langs": 29,
+			"views": 24114,
+			"so": 293,
+			"links": null
+		},
+		"pico": {
+			"langs": 15,
+			"views": 13578,
+			"so": null,
+			"links": null
+		},
+		"notepad": {
+			"langs": 47,
+			"views": 87114,
+			"so": 782,
+			"links": null
+		},
+		"notepad-plus-plus": {
+			"langs": 49,
+			"views": 246726,
+			"so": 7195,
+			"links": null
+		},
+		"sublime-text": {
+			"langs": 31,
+			"views": 54234,
+			"so": 3444,
+			"links": null
+		},
+		"atom-editor": {
+			"langs": 32,
+			"views": 48474,
+			"so": 3582,
+			"links": null
+		},
+		"zed": {
+			"langs": 6,
+			"views": 59004,
+			"so": 15,
+			"links": null
+		},
+		"brackets": {
+			"langs": 24,
+			"views": 12204,
+			"so": 1035,
+			"links": null
+		},
+		"textmate": {
+			"langs": 12,
+			"views": 9732,
+			"so": 1129,
+			"links": null
+		},
+		"bbedit": {
+			"langs": 4,
+			"views": 10368,
+			"so": 162,
+			"links": null
+		},
+		"textedit": {
+			"langs": 19,
+			"views": 38148,
+			"so": 232,
+			"links": null
+		},
+		"gedit": {
+			"langs": 41,
+			"views": 11088,
+			"so": 404,
+			"links": null
+		},
+		"gnome-text-editor": {
+			"langs": 1,
+			"views": 8844,
+			"so": null,
+			"links": null
+		},
+		"kate": {
+			"langs": 30,
+			"views": 19842,
+			"so": 96,
+			"links": null
+		},
+		"kwrite": {
+			"langs": 22,
+			"views": 4104,
+			"so": null,
+			"links": null
+		},
+		"geany": {
+			"langs": 28,
+			"views": 14016,
+			"so": 427,
+			"links": null
+		},
+		"bluefish": {
+			"langs": 23,
+			"views": 7824,
+			"so": null,
+			"links": null
+		},
+		"jedit": {
+			"langs": 20,
+			"views": 3708,
+			"so": 127,
+			"links": null
+		},
+		"scite": {
+			"langs": 21,
+			"views": 5898,
+			"so": 118,
+			"links": null
+		},
+		"leafpad": {
+			"langs": 20,
+			"views": 6192,
+			"so": null,
+			"links": null
+		},
+		"mousepad": {
+			"langs": 6,
+			"views": 5910,
+			"so": null,
+			"links": null
+		},
+		"pluma": {
+			"langs": 5,
+			"views": 4512,
+			"so": null,
+			"links": null
+		},
+		"xed": {
+			"langs": 1,
+			"views": 7470,
+			"so": null,
+			"links": null
+		},
+		"featherpad": {
+			"langs": 2,
+			"views": 4638,
+			"so": null,
+			"links": null
+		},
+		"textadept": {
+			"langs": 4,
+			"views": 2748,
+			"so": null,
+			"links": null
+		},
+		"kakoune": {
+			"langs": 1,
+			"views": 5814,
+			"so": null,
+			"links": null
+		},
+		"ed": {
+			"langs": 25,
+			"views": 39750,
+			"so": null,
+			"links": null
+		},
+		"ex": {
+			"langs": 18,
+			"views": 25758,
+			"so": null,
+			"links": null
+		},
+		"edlin": {
+			"langs": 14,
+			"views": 8550,
+			"so": null,
+			"links": null
+		},
+		"ms-dos-editor": {
+			"langs": 9,
+			"views": 18054,
+			"so": null,
+			"links": null
+		},
+		"qed": {
+			"langs": 7,
+			"views": 7356,
+			"so": null,
+			"links": null
+		},
+		"nvi": {
+			"langs": 8,
+			"views": 8388,
+			"so": null,
+			"links": null
+		},
+		"elvis": {
+			"langs": 9,
+			"views": 4914,
+			"so": null,
+			"links": null
+		},
+		"vile": {
+			"langs": 5,
+			"views": 3378,
+			"so": null,
+			"links": null
+		},
+		"stevie": {
+			"langs": 2,
+			"views": 6228,
+			"so": null,
+			"links": null
+		},
+		"jed": {
+			"langs": 5,
+			"views": 3372,
+			"so": null,
+			"links": null
+		},
+		"jove": {
+			"langs": 3,
+			"views": 2814,
+			"so": null,
+			"links": null
+		},
+		"microemacs": {
+			"langs": 4,
+			"views": 13392,
+			"so": null,
+			"links": null
+		},
+		"mined": {
+			"langs": 2,
+			"views": 930,
+			"so": null,
+			"links": null
+		},
+		"ne-editor": {
+			"langs": 2,
+			"views": 3594,
+			"so": null,
+			"links": null
+		},
+		"le": {
+			"langs": 2,
+			"views": 960,
+			"so": null,
+			"links": null
+		},
+		"setedit": {
+			"langs": 2,
+			"views": 936,
+			"so": null,
+			"links": null
+		},
+		"epsilon": {
+			"langs": 1,
+			"views": 1824,
+			"so": null,
+			"links": null
+		},
+		"acme": {
+			"langs": 12,
+			"views": 20142,
+			"so": null,
+			"links": null
+		},
+		"sam": {
+			"langs": 3,
+			"views": 11442,
+			"so": null,
+			"links": null
+		},
+		"nedit": {
+			"langs": 6,
+			"views": 4782,
+			"so": null,
+			"links": null
+		},
+		"ultraedit": {
+			"langs": 10,
+			"views": 7776,
+			"so": 105,
+			"links": null
+		},
+		"textpad": {
+			"langs": 8,
+			"views": 4680,
+			"so": 147,
+			"links": null
+		},
+		"emeditor": {
+			"langs": 7,
+			"views": 4044,
+			"so": 179,
+			"links": null
+		},
+		"pspad": {
+			"langs": 19,
+			"views": 2280,
+			"so": 11,
+			"links": null
+		},
+		"crimson-editor": {
+			"langs": 10,
+			"views": 1932,
+			"so": null,
+			"links": null
+		},
+		"editra": {
+			"langs": 1,
+			"views": 1032,
+			"so": null,
+			"links": null
+		},
+		"komodo-edit": {
+			"langs": 10,
+			"views": 4914,
+			"so": null,
+			"links": null
+		},
+		"slickedit": {
+			"langs": 2,
+			"views": 3978,
+			"so": null,
+			"links": null
+		},
+		"codewright": {
+			"langs": 1,
+			"views": 1770,
+			"so": null,
+			"links": null
+		},
+		"multi-edit": {
+			"langs": 3,
+			"views": 2256,
+			"so": null,
+			"links": null
+		},
+		"vedit": {
+			"langs": 2,
+			"views": 1224,
+			"so": null,
+			"links": null
+		},
+		"semware": {
+			"langs": 1,
+			"views": 2856,
+			"so": null,
+			"links": null
+		},
+		"brief": {
+			"langs": 1,
+			"views": 3510,
+			"so": null,
+			"links": null
+		},
+		"xedit-vm": {
+			"langs": 6,
+			"views": 4062,
+			"so": null,
+			"links": null
+		},
+		"winedit": {
+			"langs": 8,
+			"views": 1824,
+			"so": null,
+			"links": null
+		},
+		"texshop": {
+			"langs": 9,
+			"views": 5472,
+			"so": null,
+			"links": null
+		},
+		"kile": {
+			"langs": 17,
+			"views": 3948,
+			"so": null,
+			"links": null
+		},
+		"leo": {
+			"langs": 1,
+			"views": 2922,
+			"so": null,
+			"links": null
+		},
+		"ulysses": {
+			"langs": 3,
+			"views": 3264,
+			"so": null,
+			"links": null
+		},
+		"hxd": {
+			"langs": 8,
+			"views": 23124,
+			"so": null,
+			"links": null
+		},
+		"smultron": {
+			"langs": 8,
+			"views": 2604,
+			"so": null,
+			"links": null
+		},
+		"subethaedit": {
+			"langs": 4,
+			"views": 1374,
+			"so": null,
+			"links": null
+		},
+		"simpletext": {
+			"langs": 6,
+			"views": 3774,
+			"so": null,
+			"links": null
+		},
+		"teachtext": {
+			"langs": 2,
+			"views": 1404,
+			"so": null,
+			"links": null
+		},
+		"tex-edit-plus": {
+			"langs": 1,
+			"views": 426,
+			"so": null,
+			"links": null
+		},
+		"cygnused": {
+			"langs": 5,
+			"views": 1170,
+			"so": null,
+			"links": null
+		},
+		"metapad": {
+			"langs": 3,
+			"views": 2574,
+			"so": null,
+			"links": null
+		},
+		"ted-notepad": {
+			"langs": 7,
+			"views": 1932,
+			"so": null,
+			"links": null
+		},
+		"rj-texted": {
+			"langs": 5,
+			"views": 1110,
+			"so": null,
+			"links": null
+		},
+		"pfe": {
+			"langs": 2,
+			"views": 1404,
+			"so": null,
+			"links": null
+		},
+		"polyedit": {
+			"langs": 2,
+			"views": 1002,
+			"so": null,
+			"links": null
+		},
+		"alphatk": {
+			"langs": 4,
+			"views": 714,
+			"so": null,
+			"links": null
+		},
+		"yudit": {
+			"langs": 3,
+			"views": 654,
+			"so": null,
+			"links": null
+		},
+		"lapis": {
+			"langs": 1,
+			"views": 1074,
+			"so": null,
+			"links": null
+		},
+		"pe": {
+			"langs": 2,
+			"views": 1080,
+			"so": null,
+			"links": null
+		},
+		"lse": {
+			"langs": 3,
+			"views": 816,
+			"so": null,
+			"links": null
+		},
+		"ecce": {
+			"langs": 1,
+			"views": 498,
+			"so": null,
+			"links": null
+		},
+		"e-pc-dos": {
+			"langs": 4,
+			"views": 2148,
+			"so": null,
+			"links": null
+		},
+		"edt": {
+			"langs": 2,
+			"views": 1014,
+			"so": null,
+			"links": null
+		},
+		"red": {
+			"langs": 1,
+			"views": 666,
+			"so": null,
+			"links": null
+		},
+		"se": {
+			"langs": 1,
+			"views": 330,
+			"so": null,
+			"links": null
+		},
+		"dec-sed": {
+			"langs": 2,
+			"views": 120,
+			"so": null,
+			"links": null
+		},
+		"spmol": {
+			"langs": 1,
+			"views": 420,
+			"so": null,
+			"links": null
+		},
+		"stet": {
+			"langs": 2,
+			"views": 582,
+			"so": null,
+			"links": null
+		},
+		"o26": {
+			"langs": 2,
+			"views": 426,
+			"so": null,
+			"links": null
+		},
+		"colossal-typewriter": {
+			"langs": 2,
+			"views": 972,
+			"so": null,
+			"links": null
+		},
+		"emacs": {
+			"langs": 43,
+			"views": 147456,
+			"so": 17800,
+			"links": null
+		},
+		"teco": {
+			"langs": 17,
+			"views": 11142,
+			"so": 1,
+			"links": null
+		},
+		"joe-editor": {
+			"langs": 12,
+			"views": 6474,
+			"so": null,
+			"links": null
+		},
+		"ia-writer": {
+			"langs": 3,
+			"views": 5808,
+			"so": null,
+			"links": null
+		}
+	}
+}

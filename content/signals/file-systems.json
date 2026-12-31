@@ -1,0 +1,514 @@
+{
+	"set": "file-systems",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"apfs": {
+			"langs": 17,
+			"views": 44862,
+			"so": null,
+			"links": null
+		},
+		"btrfs": {
+			"langs": 24,
+			"views": 116676,
+			"so": null,
+			"links": null
+		},
+		"zfs": {
+			"langs": 26,
+			"views": 110946,
+			"so": null,
+			"links": null
+		},
+		"ntfs": {
+			"langs": 46,
+			"views": 95454,
+			"so": null,
+			"links": null
+		},
+		"refs": {
+			"langs": 17,
+			"views": 38970,
+			"so": null,
+			"links": null
+		},
+		"exfat": {
+			"langs": 24,
+			"views": 78276,
+			"so": null,
+			"links": null
+		},
+		"fat": {
+			"langs": 45,
+			"views": 94680,
+			"so": null,
+			"links": null
+		},
+		"fat32": {
+			"langs": 13,
+			"views": 9006,
+			"so": null,
+			"links": null
+		},
+		"ext": {
+			"langs": 22,
+			"views": 11922,
+			"so": null,
+			"links": null
+		},
+		"ext2": {
+			"langs": 29,
+			"views": 17070,
+			"so": null,
+			"links": null
+		},
+		"ext3": {
+			"langs": 28,
+			"views": 15678,
+			"so": null,
+			"links": null
+		},
+		"ext4": {
+			"langs": 30,
+			"views": 77706,
+			"so": null,
+			"links": null
+		},
+		"hfs": {
+			"langs": 19,
+			"views": 9846,
+			"so": null,
+			"links": null
+		},
+		"hfs-plus": {
+			"langs": 17,
+			"views": 25806,
+			"so": null,
+			"links": null
+		},
+		"mfs": {
+			"langs": 7,
+			"views": 4362,
+			"so": null,
+			"links": null
+		},
+		"xfs": {
+			"langs": 25,
+			"views": 48300,
+			"so": null,
+			"links": null
+		},
+		"jfs": {
+			"langs": 19,
+			"views": 8028,
+			"so": null,
+			"links": null
+		},
+		"reiserfs": {
+			"langs": 24,
+			"views": 32436,
+			"so": null,
+			"links": null
+		},
+		"reiser4": {
+			"langs": 13,
+			"views": 7836,
+			"so": null,
+			"links": null
+		},
+		"f2fs": {
+			"langs": 14,
+			"views": 20754,
+			"so": null,
+			"links": null
+		},
+		"ufs": {
+			"langs": 21,
+			"views": 14646,
+			"so": null,
+			"links": null
+		},
+		"iso-9660": {
+			"langs": 30,
+			"views": 40728,
+			"so": null,
+			"links": null
+		},
+		"udf": {
+			"langs": 24,
+			"views": 27006,
+			"so": null,
+			"links": null
+		},
+		"hpfs": {
+			"langs": 21,
+			"views": 7140,
+			"so": null,
+			"links": null
+		},
+		"befs": {
+			"langs": 13,
+			"views": 5496,
+			"so": null,
+			"links": null
+		},
+		"adfs": {
+			"langs": 4,
+			"views": 2040,
+			"so": null,
+			"links": null
+		},
+		"amiga-ffs": {
+			"langs": 6,
+			"views": 3102,
+			"so": null,
+			"links": null
+		},
+		"amiga-ofs": {
+			"langs": 3,
+			"views": 1758,
+			"so": null,
+			"links": null
+		},
+		"sfs": {
+			"langs": 6,
+			"views": 1350,
+			"so": null,
+			"links": null
+		},
+		"files-11": {
+			"langs": 6,
+			"views": 3450,
+			"so": null,
+			"links": null
+		},
+		"minix-fs": {
+			"langs": 11,
+			"views": 4860,
+			"so": null,
+			"links": null
+		},
+		"nss": {
+			"langs": 6,
+			"views": 1200,
+			"so": null,
+			"links": null
+		},
+		"onefs": {
+			"langs": 1,
+			"views": 3912,
+			"so": null,
+			"links": null
+		},
+		"wafl": {
+			"langs": 6,
+			"views": 5322,
+			"so": null,
+			"links": null
+		},
+		"lustre": {
+			"langs": 13,
+			"views": 21972,
+			"so": null,
+			"links": null
+		},
+		"hammer": {
+			"langs": 11,
+			"views": 5766,
+			"so": null,
+			"links": null
+		},
+		"hammer2": {
+			"langs": 2,
+			"views": 6594,
+			"so": null,
+			"links": null
+		},
+		"bcachefs": {
+			"langs": 10,
+			"views": 28884,
+			"so": null,
+			"links": null
+		},
+		"nilfs": {
+			"langs": 7,
+			"views": 4422,
+			"so": null,
+			"links": null
+		},
+		"logfs": {
+			"langs": 7,
+			"views": 1542,
+			"so": null,
+			"links": null
+		},
+		"jffs": {
+			"langs": 5,
+			"views": 1356,
+			"so": null,
+			"links": null
+		},
+		"jffs2": {
+			"langs": 11,
+			"views": 6540,
+			"so": null,
+			"links": null
+		},
+		"yaffs": {
+			"langs": 10,
+			"views": 5700,
+			"so": null,
+			"links": null
+		},
+		"ubifs": {
+			"langs": 8,
+			"views": 7812,
+			"so": null,
+			"links": null
+		},
+		"squashfs": {
+			"langs": 16,
+			"views": 22710,
+			"so": null,
+			"links": null
+		},
+		"cramfs": {
+			"langs": 10,
+			"views": 3306,
+			"so": null,
+			"links": null
+		},
+		"tmpfs": {
+			"langs": 14,
+			"views": 14484,
+			"so": null,
+			"links": null
+		},
+		"procfs": {
+			"langs": 13,
+			"views": 11826,
+			"so": null,
+			"links": null
+		},
+		"sysfs": {
+			"langs": 11,
+			"views": 8394,
+			"so": null,
+			"links": null
+		},
+		"overlayfs": {
+			"langs": 7,
+			"views": 22860,
+			"so": null,
+			"links": null
+		},
+		"unionfs": {
+			"langs": 13,
+			"views": 8628,
+			"so": null,
+			"links": null
+		},
+		"aufs": {
+			"langs": 8,
+			"views": 6192,
+			"so": null,
+			"links": null
+		},
+		"nfs": {
+			"langs": 35,
+			"views": 81678,
+			"so": null,
+			"links": null
+		},
+		"smb": {
+			"langs": 27,
+			"views": 115122,
+			"so": null,
+			"links": null
+		},
+		"afs": {
+			"langs": 15,
+			"views": 12960,
+			"so": null,
+			"links": null
+		},
+		"coda": {
+			"langs": 13,
+			"views": 2304,
+			"so": null,
+			"links": null
+		},
+		"fossil-plan-9": {
+			"langs": 4,
+			"views": 3384,
+			"so": null,
+			"links": null
+		},
+		"vxfs": {
+			"langs": 8,
+			"views": 3564,
+			"so": null,
+			"links": null
+		},
+		"gpfs": {
+			"langs": 7,
+			"views": 10806,
+			"so": null,
+			"links": null
+		},
+		"gfs2": {
+			"langs": 8,
+			"views": 8010,
+			"so": null,
+			"links": null
+		},
+		"ocfs2": {
+			"langs": 8,
+			"views": 3162,
+			"so": null,
+			"links": null
+		},
+		"vmfs": {
+			"langs": 3,
+			"views": 4008,
+			"so": null,
+			"links": null
+		},
+		"beegfs": {
+			"langs": 2,
+			"views": 7548,
+			"so": null,
+			"links": null
+		},
+		"ipfs": {
+			"langs": 23,
+			"views": 68484,
+			"so": null,
+			"links": null
+		},
+		"tahoe-lafs": {
+			"langs": 1,
+			"views": 6654,
+			"so": null,
+			"links": null
+		},
+		"moosefs": {
+			"langs": 4,
+			"views": 2862,
+			"so": null,
+			"links": null
+		},
+		"winfs": {
+			"langs": 20,
+			"views": 17040,
+			"so": null,
+			"links": null
+		},
+		"efs": {
+			"langs": 18,
+			"views": 11550,
+			"so": null,
+			"links": null
+		},
+		"ecryptfs": {
+			"langs": 6,
+			"views": 3996,
+			"so": null,
+			"links": null
+		},
+		"encfs": {
+			"langs": 10,
+			"views": 5670,
+			"so": null,
+			"links": null
+		},
+		"ltfs": {
+			"langs": 2,
+			"views": 10170,
+			"so": null,
+			"links": null
+		},
+		"gfs-google": {
+			"langs": 17,
+			"views": 15384,
+			"so": null,
+			"links": null
+		},
+		"next3": {
+			"langs": 4,
+			"views": 1074,
+			"so": null,
+			"links": null
+		},
+		"tux3": {
+			"langs": 2,
+			"views": 720,
+			"so": null,
+			"links": null
+		},
+		"xsan": {
+			"langs": 8,
+			"views": 3810,
+			"so": null,
+			"links": null
+		},
+		"stornext": {
+			"langs": 2,
+			"views": 2118,
+			"so": null,
+			"links": null
+		},
+		"xiafs": {
+			"langs": 7,
+			"views": 1392,
+			"so": null,
+			"links": null
+		},
+		"orangefs": {
+			"langs": 3,
+			"views": 1782,
+			"so": null,
+			"links": null
+		},
+		"pvfs": {
+			"langs": 2,
+			"views": 1758,
+			"so": null,
+			"links": null
+		},
+		"xtreemfs": {
+			"langs": 2,
+			"views": 1278,
+			"so": null,
+			"links": null
+		},
+		"hdfs": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"qfs": {
+			"langs": 5,
+			"views": 3882,
+			"so": null,
+			"links": null
+		},
+		"romfs": {
+			"langs": 2,
+			"views": 1320,
+			"so": null,
+			"links": null
+		},
+		"glusterfs": {
+			"langs": 11,
+			"views": 4662,
+			"so": null,
+			"links": null
+		}
+	}
+}

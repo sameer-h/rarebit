@@ -1,0 +1,154 @@
+{
+	"id": "h-dns-record",
+	"round": "hard",
+	"track": "networks",
+	"text": "Name a DNS record type",
+	"scope": "A resource record type, current or obsolete, that a row of English Wikipedia's List of DNS record types names and describes, including its pseudo-records OPT and ALIAS.",
+	"set": "dns-record-types",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"record",
+		"records",
+		"type",
+		"dns",
+		"resource",
+		"rr"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "query-codes",
+			"forms": [
+				"any",
+				"axfr",
+				"ixfr",
+				"maila",
+				"mailb"
+			],
+			"reason": "A code used in a query rather than a record stored in a zone: it asks the server for several records or for a transfer of zone data",
+			"duringPlay": true
+		},
+		{
+			"id": "email-auth",
+			"forms": [
+				"dkim",
+				"dmarc",
+				"bimi",
+				"mta-sts",
+				"email authentication"
+			],
+			"reason": "An email-authentication scheme; its settings are published in DNS, but it is a scheme and not a record type of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "dnssec",
+			"forms": [
+				"dnssec",
+				"dns security"
+			],
+			"reason": "A set of extensions that signs DNS data; it is a security system, and its signatures and keys sit in record types of their own",
+			"duringPlay": true
+		},
+		{
+			"id": "glue-record",
+			"forms": [
+				"glue",
+				"glue record",
+				"wildcard",
+				"wildcard record",
+				"zone file",
+				"zone"
+			],
+			"reason": "A term for how records are arranged or used, not a record type: glue is an address record placed where a lookup needs it",
+			"duringPlay": true
+		},
+		{
+			"id": "dns-tools",
+			"forms": [
+				"nslookup",
+				"dig",
+				"whois",
+				"ping",
+				"traceroute",
+				"bind",
+				"dhcp"
+			],
+			"reason": "A tool or service that works with DNS; it is not a record type stored in a zone",
+			"duringPlay": true
+		},
+		{
+			"id": "protocols",
+			"forms": [
+				"smtp",
+				"ssl",
+				"tls",
+				"port"
+			],
+			"reason": "A protocol or a network setting that uses DNS names; it is not a record type stored in a zone",
+			"duringPlay": true
+		},
+		{
+			"id": "redirects",
+			"forms": [
+				"url",
+				"url redirect",
+				"url forwarding",
+				"forwarding",
+				"redirect",
+				"web forwarding"
+			],
+			"reason": "Some DNS hosts offer a redirect setting, but it is a web feature of the host, not a record type of the DNS standard",
+			"duringPlay": true
+		},
+		{
+			"id": "names-and-parties",
+			"forms": [
+				"localhost",
+				"registrar",
+				"registry"
+			],
+			"reason": "A reserved name or a party in the domain system, not a record type",
+			"duringPlay": true
+		},
+		{
+			"id": "ttl",
+			"forms": [
+				"ttl",
+				"time to live",
+				"serial",
+				"refresh",
+				"fqdn",
+				"hostname",
+				"domain name",
+				"ip address",
+				"tld"
+			],
+			"reason": "A field, name or value found in or around DNS records, but not a type of record itself",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"dns-gpos",
+		"dns-eui48",
+		"dns-px"
+	],
+	"picks": [
+		"dns-ptr",
+		"dns-soa"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

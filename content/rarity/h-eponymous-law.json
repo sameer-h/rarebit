@@ -1,0 +1,508 @@
+{
+	"prompt": "h-eponymous-law",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "moores-law",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 0.5,
+				"crowd": 1
+			},
+			"composite": 0.932692,
+			"rank": 0,
+			"share": 0.250186,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "amdahls-law",
+			"signals": {
+				"panel": 0.966667,
+				"views": 0.866667,
+				"langs": 0.833333,
+				"so": 0.5,
+				"crowd": 0.966667
+			},
+			"composite": 0.877821,
+			"rank": 1,
+			"share": 0.135533,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "conways-law",
+			"signals": {
+				"panel": 0.933333,
+				"views": 0.966667,
+				"langs": 0.6,
+				"so": 0.5,
+				"crowd": 0.933333
+			},
+			"composite": 0.842821,
+			"rank": 2,
+			"share": 0.090509,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "godwins-law",
+			"signals": {
+				"panel": 0.816667,
+				"views": 0.9,
+				"langs": 0.933333,
+				"so": 0.5,
+				"crowd": 0.766667
+			},
+			"composite": 0.823397,
+			"rank": 3,
+			"share": 0.066945,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "brooks-law",
+			"signals": {
+				"panel": 0.9,
+				"views": 0.8,
+				"langs": 0.533333,
+				"so": 0.5,
+				"crowd": 0.9
+			},
+			"composite": 0.788718,
+			"rank": 4,
+			"share": 0.052618,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "church-turing-thesis",
+			"signals": {
+				"panel": 0.766667,
+				"views": 0.733333,
+				"langs": 0.9,
+				"so": 0.5,
+				"crowd": 0.666667
+			},
+			"composite": 0.769872,
+			"rank": 5,
+			"share": 0.04306,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "metcalfes-law",
+			"signals": {
+				"panel": 0.733333,
+				"views": 0.533333,
+				"langs": 0.866667,
+				"so": 0.5,
+				"crowd": 0.866667
+			},
+			"composite": 0.765256,
+			"rank": 6,
+			"share": 0.036266,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "de-morgans-laws",
+			"signals": {
+				"panel": 0.866667,
+				"views": 0.933333,
+				"langs": 0.966667,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.742308,
+			"rank": 7,
+			"share": 0.031208,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "liskov-substitution-principle",
+			"signals": {
+				"panel": 0.816667,
+				"views": 0.833333,
+				"langs": 0.7,
+				"so": 0.5,
+				"crowd": 0.666667
+			},
+			"composite": 0.740449,
+			"rank": 8,
+			"share": 0.027309,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "linuss-law",
+			"signals": {
+				"panel": 0.7,
+				"views": 0.633333,
+				"langs": 0.75,
+				"so": 0.5,
+				"crowd": 0.766667
+			},
+			"composite": 0.705192,
+			"rank": 9,
+			"share": 0.024218,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "kerckhoffss-principle",
+			"signals": {
+				"panel": 0.566667,
+				"views": 0.7,
+				"langs": 0.8,
+				"so": 0.5,
+				"crowd": 0.666667
+			},
+			"composite": 0.686026,
+			"rank": 10,
+			"share": 0.021714,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "robustness-principle",
+			"signals": {
+				"panel": 0.6,
+				"views": 0.666667,
+				"langs": 0.483333,
+				"so": 0.5,
+				"crowd": 0.833333
+			},
+			"composite": 0.68391,
+			"rank": 11,
+			"share": 0.019646,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wirths-law",
+			"signals": {
+				"panel": 0.633333,
+				"views": 0.5,
+				"langs": 0.6,
+				"so": 0.5,
+				"crowd": 0.766667
+			},
+			"composite": 0.661667,
+			"rank": 12,
+			"share": 0.017913,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "fittss-law",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.6,
+				"langs": 0.75,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.634679,
+			"rank": 13,
+			"share": 0.016441,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "landauers-principle",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.766667,
+				"langs": 0.666667,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.512244,
+			"rank": 14,
+			"share": 0.015177,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "gustafsons-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.4,
+				"langs": 0.6,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.474808,
+			"rank": 15,
+			"share": 0.01408,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "greenspuns-tenth-rule",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.433333,
+				"langs": 0.266667,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.449744,
+			"rank": 16,
+			"share": 0.01312,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "galls-law",
+			"signals": {
+				"panel": 0.533333,
+				"views": 0.133333,
+				"langs": 0.2,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.432821,
+			"rank": 17,
+			"share": 0.012273,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dennard-scaling",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.466667,
+				"langs": 0.433333,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.427756,
+			"rank": 18,
+			"share": 0.011522,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lehmans-laws",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.333333,
+				"langs": 0.3,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.399038,
+			"rank": 19,
+			"share": 0.010851,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "moores-second-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.2,
+				"langs": 0.366667,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.397244,
+			"rank": 20,
+			"share": 0.010248,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "huangs-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.566667,
+				"langs": 0.366667,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.395705,
+			"rank": 21,
+			"share": 0.009704,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "zawinskis-law",
+			"signals": {
+				"panel": 0.466667,
+				"views": 0.033333,
+				"langs": 0.033333,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.379744,
+			"rank": 22,
+			"share": 0.009211,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bells-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.166667,
+				"langs": 0.2,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.372115,
+			"rank": 23,
+			"share": 0.008761,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "reeds-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.233333,
+				"langs": 0.483333,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.364487,
+			"rank": 24,
+			"share": 0.008351,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "koomeys-law",
+			"signals": {
+				"panel": 0.033333,
+				"views": 0.266667,
+				"langs": 0.366667,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.361795,
+			"rank": 25,
+			"share": 0.007974,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "joys-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.033333,
+				"langs": 0.033333,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.33891,
+			"rank": 26,
+			"share": 0.007627,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kryders-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.033333,
+				"langs": 0.033333,
+				"so": 0.5,
+				"crowd": 0.416667
+			},
+			"composite": 0.33891,
+			"rank": 27,
+			"share": 0.007307,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "andy-and-bills-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.366667,
+				"langs": 0.2,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.337115,
+			"rank": 28,
+			"share": 0.007011,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "teslers-law",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.3,
+				"langs": 0.116667,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.320513,
+			"rank": 29,
+			"share": 0.006736,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mooerss-law",
+			"signals": {
+				"panel": 0,
+				"views": 0.1,
+				"langs": 0.116667,
+				"so": 0.5,
+				"crowd": 0.1
+			},
+			"composite": 0.257244,
+			"rank": 30,
+			"share": 0.00648,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

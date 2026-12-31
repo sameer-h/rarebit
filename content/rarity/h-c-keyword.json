@@ -1,0 +1,747 @@
+{
+	"prompt": "h-c-keyword",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "c-while",
+			"signals": {
+				"panel": 0.964286,
+				"crowd": 1
+			},
+			"composite": 0.986538,
+			"rank": 0,
+			"share": 0.224565,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "c-for",
+			"signals": {
+				"panel": 0.982143,
+				"crowd": 0.9375
+			},
+			"composite": 0.96772,
+			"rank": 1,
+			"share": 0.121653,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "c-return",
+			"signals": {
+				"panel": 0.892857,
+				"crowd": 0.982143
+			},
+			"composite": 0.948489,
+			"rank": 2,
+			"share": 0.08124,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "c-int",
+			"signals": {
+				"panel": 1,
+				"crowd": 0.839286
+			},
+			"composite": 0.948077,
+			"rank": 3,
+			"share": 0.060089,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "c-struct",
+			"signals": {
+				"panel": 0.919643,
+				"crowd": 0.9375
+			},
+			"composite": 0.930769,
+			"rank": 4,
+			"share": 0.04723,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "c-void",
+			"signals": {
+				"panel": 0.919643,
+				"crowd": 0.9375
+			},
+			"composite": 0.930769,
+			"rank": 5,
+			"share": 0.038651,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "c-if",
+			"signals": {
+				"panel": 0.946429,
+				"crowd": 0.839286
+			},
+			"composite": 0.911813,
+			"rank": 6,
+			"share": 0.032552,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-sizeof",
+			"signals": {
+				"panel": 0.732143,
+				"crowd": 0.9375
+			},
+			"composite": 0.860096,
+			"rank": 7,
+			"share": 0.028012,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-static",
+			"signals": {
+				"panel": 0.857143,
+				"crowd": 0.839286
+			},
+			"composite": 0.851374,
+			"rank": 8,
+			"share": 0.024512,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-const",
+			"signals": {
+				"panel": 0.839286,
+				"crowd": 0.839286
+			},
+			"composite": 0.839286,
+			"rank": 9,
+			"share": 0.021738,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-switch",
+			"signals": {
+				"panel": 0.821429,
+				"crowd": 0.839286
+			},
+			"composite": 0.832555,
+			"rank": 10,
+			"share": 0.01949,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-char",
+			"signals": {
+				"panel": 0.875,
+				"crowd": 0.741071
+			},
+			"composite": 0.831731,
+			"rank": 11,
+			"share": 0.017634,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-break",
+			"signals": {
+				"panel": 0.785714,
+				"crowd": 0.839286
+			},
+			"composite": 0.819093,
+			"rank": 12,
+			"share": 0.016079,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-else",
+			"signals": {
+				"panel": 0.758929,
+				"crowd": 0.741071
+			},
+			"composite": 0.753159,
+			"rank": 13,
+			"share": 0.014757,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-float",
+			"signals": {
+				"panel": 0.803571,
+				"crowd": 0.642857
+			},
+			"composite": 0.751648,
+			"rank": 14,
+			"share": 0.013622,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-typedef",
+			"signals": {
+				"panel": 0.598214,
+				"crowd": 0.839286
+			},
+			"composite": 0.74842,
+			"rank": 15,
+			"share": 0.012638,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-double",
+			"signals": {
+				"panel": 0.758929,
+				"crowd": 0.625
+			},
+			"composite": 0.715659,
+			"rank": 16,
+			"share": 0.011776,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-enum",
+			"signals": {
+				"panel": 0.598214,
+				"crowd": 0.741071
+			},
+			"composite": 0.687225,
+			"rank": 17,
+			"share": 0.011017,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-continue",
+			"signals": {
+				"panel": 0.6875,
+				"crowd": 0.678571
+			},
+			"composite": 0.684615,
+			"rank": 18,
+			"share": 0.010342,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-goto",
+			"signals": {
+				"panel": 0.6875,
+				"crowd": 0.678571
+			},
+			"composite": 0.684615,
+			"rank": 19,
+			"share": 0.00974,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "c-union",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.741071
+			},
+			"composite": 0.646841,
+			"rank": 20,
+			"share": 0.009199,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-case",
+			"signals": {
+				"panel": 0.6875,
+				"crowd": 0.508929
+			},
+			"composite": 0.629808,
+			"rank": 21,
+			"share": 0.00871,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-default",
+			"signals": {
+				"panel": 0.633929,
+				"crowd": 0.580357
+			},
+			"composite": 0.616621,
+			"rank": 22,
+			"share": 0.008267,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-do",
+			"signals": {
+				"panel": 0.6875,
+				"crowd": 0.455357
+			},
+			"composite": 0.6125,
+			"rank": 23,
+			"share": 0.007864,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-volatile",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.678571
+			},
+			"composite": 0.607898,
+			"rank": 24,
+			"share": 0.007496,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-long",
+			"signals": {
+				"panel": 0.633929,
+				"crowd": 0.508929
+			},
+			"composite": 0.593544,
+			"rank": 25,
+			"share": 0.007157,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-unsigned",
+			"signals": {
+				"panel": 0.571429,
+				"crowd": 0.508929
+			},
+			"composite": 0.551236,
+			"rank": 26,
+			"share": 0.006846,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-extern",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.580357
+			},
+			"composite": 0.546703,
+			"rank": 27,
+			"share": 0.006559,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-register",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.580357
+			},
+			"composite": 0.546703,
+			"rank": 28,
+			"share": 0.006293,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "c-bool",
+			"signals": {
+				"panel": 0.410714,
+				"crowd": 0.580357
+			},
+			"composite": 0.516415,
+			"rank": 29,
+			"share": 0.006046,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-auto",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.508929
+			},
+			"composite": 0.502198,
+			"rank": 30,
+			"share": 0.005817,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-short",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.455357
+			},
+			"composite": 0.479533,
+			"rank": 31,
+			"share": 0.005603,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-inline",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.410714
+			},
+			"composite": 0.46511,
+			"rank": 32,
+			"share": 0.005403,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-signed",
+			"signals": {
+				"panel": 0.491071,
+				"crowd": 0.410714
+			},
+			"composite": 0.46511,
+			"rank": 33,
+			"share": 0.005215,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-restrict",
+			"signals": {
+				"panel": 0.357143,
+				"crowd": 0.410714
+			},
+			"composite": 0.390522,
+			"rank": 34,
+			"share": 0.005039,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-false",
+			"signals": {
+				"panel": 0.383929,
+				"crowd": 0.267857
+			},
+			"composite": 0.346429,
+			"rank": 35,
+			"share": 0.004874,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-true",
+			"signals": {
+				"panel": 0.383929,
+				"crowd": 0.267857
+			},
+			"composite": 0.346429,
+			"rank": 36,
+			"share": 0.004719,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-asm",
+			"signals": {
+				"panel": 0.330357,
+				"crowd": 0.267857
+			},
+			"composite": 0.310165,
+			"rank": 37,
+			"share": 0.004572,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-complex",
+			"signals": {
+				"panel": 0.276786,
+				"crowd": 0.267857
+			},
+			"composite": 0.273901,
+			"rank": 38,
+			"share": 0.004433,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-generic",
+			"signals": {
+				"panel": 0.276786,
+				"crowd": 0.267857
+			},
+			"composite": 0.273901,
+			"rank": 39,
+			"share": 0.004302,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-static-assert",
+			"signals": {
+				"panel": 0.276786,
+				"crowd": 0.267857
+			},
+			"composite": 0.273901,
+			"rank": 40,
+			"share": 0.004178,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "c-typeof",
+			"signals": {
+				"panel": 0.330357,
+				"crowd": 0.071429
+			},
+			"composite": 0.246703,
+			"rank": 41,
+			"share": 0.004061,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "c-alignas",
+			"signals": {
+				"panel": 0.178571,
+				"crowd": 0.267857
+			},
+			"composite": 0.234203,
+			"rank": 42,
+			"share": 0.003949,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "c-alignof",
+			"signals": {
+				"panel": 0.178571,
+				"crowd": 0.267857
+			},
+			"composite": 0.234203,
+			"rank": 43,
+			"share": 0.003843,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "c-atomic",
+			"signals": {
+				"panel": 0.178571,
+				"crowd": 0.267857
+			},
+			"composite": 0.234203,
+			"rank": 44,
+			"share": 0.003741,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "c-noreturn",
+			"signals": {
+				"panel": 0.178571,
+				"crowd": 0.267857
+			},
+			"composite": 0.234203,
+			"rank": 45,
+			"share": 0.003645,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "c-thread-local",
+			"signals": {
+				"panel": 0.178571,
+				"crowd": 0.267857
+			},
+			"composite": 0.234203,
+			"rank": 46,
+			"share": 0.003553,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "c-imaginary",
+			"signals": {
+				"panel": 0.116071,
+				"crowd": 0.267857
+			},
+			"composite": 0.210646,
+			"rank": 47,
+			"share": 0.003465,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "c-constexpr",
+			"signals": {
+				"panel": 0.276786,
+				"crowd": 0.071429
+			},
+			"composite": 0.21044,
+			"rank": 48,
+			"share": 0.003382,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "c-fortran",
+			"signals": {
+				"panel": 0.071429,
+				"crowd": 0.267857
+			},
+			"composite": 0.193819,
+			"rank": 49,
+			"share": 0.003301,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "c-nullptr",
+			"signals": {
+				"panel": 0.232143,
+				"crowd": 0.071429
+			},
+			"composite": 0.18022,
+			"rank": 50,
+			"share": 0.003225,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "c-bitint",
+			"signals": {
+				"panel": 0.116071,
+				"crowd": 0.071429
+			},
+			"composite": 0.101648,
+			"rank": 51,
+			"share": 0.003151,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "c-countof",
+			"signals": {
+				"panel": 0.071429,
+				"crowd": 0.071429
+			},
+			"composite": 0.071429,
+			"rank": 52,
+			"share": 0.003081,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "c-typeof-unqual",
+			"signals": {
+				"panel": 0.071429,
+				"crowd": 0.071429
+			},
+			"composite": 0.071429,
+			"rank": 53,
+			"share": 0.003013,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "c-decimal128",
+			"signals": {
+				"panel": 0.017857,
+				"crowd": 0.071429
+			},
+			"composite": 0.051236,
+			"rank": 54,
+			"share": 0.002948,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "c-decimal32",
+			"signals": {
+				"panel": 0.017857,
+				"crowd": 0.071429
+			},
+			"composite": 0.051236,
+			"rank": 55,
+			"share": 0.002885,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "c-decimal64",
+			"signals": {
+				"panel": 0.017857,
+				"crowd": 0.071429
+			},
+			"composite": 0.051236,
+			"rank": 56,
+			"share": 0.002825,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

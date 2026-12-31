@@ -1,0 +1,4568 @@
+{
+	"id": "chip-companies",
+	"title": "Chip companies",
+	"rule": "curated",
+	"scope": "A company is an answer if its own English Wikipedia article states that it designs or manufactures a chip of its own (integrated circuit, processor or memory), anywhere in the article, one statement being enough when it names the chip or says the company designed it, or if the articles on integrated circuit manufacturers or system-on-a-chip suppliers name it and its own article agrees: making chips itself, having them made, making them for others or licensing processor designs, whether or not it still exists, and including companies known for something else and subsidiaries its article calls a company; makers of chip-making machines, chip-design software, silicon or memory modules, firms that only package, test or assemble, firms whose article names no chip of their own, a processor's brand name and a unit that is not a company of its own do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "intel",
+			"label": "Intel",
+			"wikidata": "Q248",
+			"aliases": [
+				"INTC"
+			],
+			"explain": {
+				"standard": "Designs and makes processors for computers, and also runs a foundry that fabricates chips to other firms' designs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel",
+			"facts": {
+				"year": 1968,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amd",
+			"label": "AMD",
+			"wikidata": "Q128896",
+			"aliases": [
+				"Advanced Micro Devices"
+			],
+			"explain": {
+				"standard": "Designs processors and graphics chips, and took over the programmable-chip maker Xilinx in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/AMD",
+			"facts": {
+				"year": 1969,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AMD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nvidia",
+			"label": "Nvidia",
+			"wikidata": "Q182477",
+			"aliases": [
+				"NVDA"
+			],
+			"explain": {
+				"standard": "Began with graphics chips for games and also makes chips and software for AI and for cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nvidia",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Nvidia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qualcomm",
+			"label": "Qualcomm",
+			"wikidata": "Q544847",
+			"aliases": [
+				"QCOM"
+			],
+			"explain": {
+				"standard": "Designs the Snapdragon processors for phones and holds essential patents for 4G and 5G mobile networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qualcomm",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Qualcomm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "broadcom",
+			"label": "Broadcom",
+			"wikidata": "Q790060",
+			"aliases": [
+				"Avago",
+				"Avago Technologies",
+				"Broadcom Limited",
+				"AVGO"
+			],
+			"explain": {
+				"standard": "Designs chips for networks, phones and broadband, and traces back to a Hewlett-Packard chip unit begun in 1961"
+			},
+			"link": "https://en.wikipedia.org/wiki/Broadcom",
+			"facts": {
+				"year": 1961,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Broadcom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "texas-instruments",
+			"label": "Texas Instruments",
+			"wikidata": "Q193412",
+			"aliases": [
+				"TI",
+				"TXN"
+			],
+			"explain": {
+				"standard": "Best known to students for calculators, yet it earns most of its money from analog chips and embedded processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Texas_Instruments",
+			"facts": {
+				"year": 1951,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Texas Instruments"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "micron",
+			"label": "Micron Technology",
+			"wikidata": "Q1197548",
+			"aliases": [
+				"Micron"
+			],
+			"explain": {
+				"standard": "Makes memory such as DRAM and flash, and sold it to shoppers under the Crucial brand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Micron_Technology",
+			"facts": {
+				"year": 1978,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Micron Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "analog-devices",
+			"label": "Analog Devices",
+			"wikidata": "Q484930",
+			"aliases": [
+				"ADI",
+				"Analog"
+			],
+			"explain": {
+				"standard": "Specialises in chips that turn real-world signals into digital data, plus others that process signals and manage power"
+			},
+			"link": "https://en.wikipedia.org/wiki/Analog_Devices",
+			"facts": {
+				"year": 1965,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Analog Devices"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microchip",
+			"label": "Microchip Technology",
+			"wikidata": "Q1545076",
+			"aliases": [
+				"Microchip",
+				"MCHP"
+			],
+			"explain": {
+				"standard": "Makes microcontrollers, the small control chips inside appliances and gadgets, and took over Atmel in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microchip_Technology",
+			"facts": {
+				"year": 1989,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microchip Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marvell",
+			"label": "Marvell Technology",
+			"wikidata": "Q1347782",
+			"aliases": [
+				"Marvell",
+				"MRVL"
+			],
+			"explain": {
+				"standard": "Designs chips for networking and 5G equipment, and offers custom chips tailored to a client's own design goals"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marvell_Technology",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Marvell Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cirrus-logic",
+			"label": "Cirrus Logic",
+			"wikidata": "Q1067998",
+			"aliases": [
+				"Cirrus"
+			],
+			"explain": {
+				"standard": "A fabless company, meaning it designs chips and lets others make them, specialising in audio and analog parts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cirrus_Logic",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cirrus Logic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "skyworks",
+			"label": "Skyworks Solutions",
+			"wikidata": "Q7538146",
+			"aliases": [
+				"Skyworks",
+				"SWKS"
+			],
+			"explain": {
+				"standard": "Makes chips for wireless communication, and was formed in 2002 by merging Alpha Industries with Conexant's wireless division"
+			},
+			"link": "https://en.wikipedia.org/wiki/Skyworks_Solutions",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Skyworks Solutions"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qorvo",
+			"label": "Qorvo",
+			"wikidata": "Q18169198",
+			"aliases": [],
+			"explain": {
+				"standard": "Made radio-frequency chips that let phones send and receive signals; formed in 2015 by merging TriQuint and RF Micro Devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qorvo",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Qorvo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silicon-labs",
+			"label": "Silicon Labs",
+			"wikidata": "Q2286044",
+			"aliases": [
+				"Silicon Laboratories"
+			],
+			"explain": {
+				"standard": "Sells chips and software that let everyday gadgets connect to the internet, the Internet of Things"
+			},
+			"link": "https://en.wikipedia.org/wiki/Silicon_Labs",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Silicon Labs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lattice",
+			"label": "Lattice Semiconductor",
+			"wikidata": "Q747207",
+			"aliases": [
+				"Lattice"
+			],
+			"explain": {
+				"standard": "Designs low-power chips whose circuits a customer can rewire after they are made, known as FPGAs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lattice_Semiconductor",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Lattice Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xilinx",
+			"label": "Xilinx",
+			"wikidata": "Q1046482",
+			"aliases": [],
+			"explain": {
+				"standard": "Made FPGAs, chips whose circuits a customer can rewire after manufacture, and became part of AMD in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xilinx",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Xilinx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "altera",
+			"label": "Altera",
+			"wikidata": "Q438294",
+			"aliases": [],
+			"explain": {
+				"standard": "Made FPGAs, chips a customer can rewire after manufacture; Intel bought it in 2015 and it returned under its own name in 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Altera",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Altera"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "onsemi",
+			"label": "Onsemi",
+			"wikidata": "Q1671509",
+			"aliases": [
+				"ON Semiconductor"
+			],
+			"explain": {
+				"standard": "Supplies power and signal-management chips to carmakers and other industries, and bought Fairchild in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Onsemi",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Onsemi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fairchild",
+			"label": "Fairchild Semiconductor",
+			"wikidata": "Q1096013",
+			"aliases": [
+				"Fairchild"
+			],
+			"explain": {
+				"standard": "Founded by the 'traitorous eight' who left Shockley's lab, and a pioneer of making integrated circuits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fairchild_Semiconductor",
+			"facts": {
+				"year": 1957,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fairchild Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "national-semiconductor",
+			"label": "National Semiconductor",
+			"wikidata": "Q432492",
+			"aliases": [
+				"National",
+				"NatSemi"
+			],
+			"explain": {
+				"standard": "Specialised in analog chips such as amplifiers and power management until Texas Instruments bought it in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/National_Semiconductor",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "National Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola",
+			"label": "Motorola",
+			"wikidata": "Q259011",
+			"aliases": [],
+			"explain": {
+				"standard": "Better known for radios and mobile phones; its chip division was spun off in 2004 as Freescale"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola",
+			"facts": {
+				"year": 1928,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freescale",
+			"label": "Freescale Semiconductor",
+			"wikidata": "Q863675",
+			"aliases": [
+				"Freescale"
+			],
+			"explain": {
+				"standard": "Made chips for cars and other embedded devices, went private in 2006, and merged into NXP in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Freescale_Semiconductor",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Freescale Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zilog",
+			"label": "Zilog",
+			"wikidata": "Q203262",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1974 by engineers who left Intel; its Z80 chip went into video game systems and early home computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zilog",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zilog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mos-technology",
+			"label": "MOS Technology",
+			"wikidata": "Q852174",
+			"aliases": [
+				"MOS Technologies",
+				"Commodore Semiconductor Group",
+				"Commodore Semiconductor"
+			],
+			"explain": {
+				"standard": "Its 6502 processor was built to outperform Motorola's at a much lower cost; it also designed chips for Commodore's home computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOS_Technology",
+			"facts": {
+				"year": 1969,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MOS Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyrix",
+			"label": "Cyrix",
+			"wikidata": "Q747489",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 1988 making maths helper chips for early PC processors, then sold cheaper processors of its own that people used to upgrade old PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyrix",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cyrix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "transmeta",
+			"label": "Transmeta",
+			"wikidata": "Q836542",
+			"aliases": [],
+			"explain": {
+				"standard": "Made chips that ran software written for Intel's PC processors by translating it as it ran; Linux's creator Linus Torvalds once worked there"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transmeta",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Transmeta"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cerebras",
+			"label": "Cerebras Systems",
+			"wikidata": "Q66604886",
+			"aliases": [
+				"Cerebras"
+			],
+			"explain": {
+				"standard": "Builds AI chips that fill an entire silicon wafer, the disc most chips are cut from, and sells them in its own supercomputers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cerebras_Systems",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cerebras Systems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "groq",
+			"label": "Groq",
+			"wikidata": "Q126050137",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2016 by ex-Google engineers, one a designer of Google's AI chip, it builds a chip to run AI language models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Groq",
+			"facts": {
+				"year": 2016,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Groq"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sifive",
+			"label": "SiFive",
+			"wikidata": "Q29096531",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2015 by Berkeley researchers to sell chips and designs built on RISC-V, a processor design anyone may use"
+			},
+			"link": "https://en.wikipedia.org/wiki/SiFive",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SiFive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "globalfoundries",
+			"label": "GlobalFoundries",
+			"wikidata": "Q691592",
+			"aliases": [],
+			"explain": {
+				"standard": "Born in 2009 when AMD split off its factories, it makes chips that other companies have designed"
+			},
+			"link": "https://en.wikipedia.org/wiki/GlobalFoundries",
+			"facts": {
+				"year": 2009,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "GlobalFoundries"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wolfspeed",
+			"label": "Wolfspeed",
+			"wikidata": "Q5183828",
+			"aliases": [
+				"Cree",
+				"Cree Inc"
+			],
+			"explain": {
+				"standard": "Formerly called Cree; makes power chips from silicon carbide for uses such as transport and power supplies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wolfspeed",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Wolfspeed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maxim",
+			"label": "Maxim Integrated",
+			"wikidata": "Q1784671",
+			"aliases": [
+				"Maxim",
+				"Maxim Integrated Products"
+			],
+			"explain": {
+				"standard": "Made analog chips, from battery management to sensors and security, until Analog Devices acquired it in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maxim_Integrated",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Maxim Integrated"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linear-technology",
+			"label": "Linear Technology",
+			"wikidata": "Q999567",
+			"aliases": [
+				"Linear Tech"
+			],
+			"explain": {
+				"standard": "Built high-performance analog chips used from mobile phones to military and space systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linear_Technology",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Linear Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atmel",
+			"label": "Atmel",
+			"wikidata": "Q757489",
+			"aliases": [],
+			"explain": {
+				"standard": "Built microcontrollers, the small control chips inside devices, alongside flash memory, touch sensors and Wi-Fi chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atmel",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Atmel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cypress",
+			"label": "Cypress Semiconductor",
+			"wikidata": "Q478354",
+			"aliases": [
+				"Cypress"
+			],
+			"explain": {
+				"standard": "Made flash memory, programmable microcontrollers and Bluetooth chips before Infineon bought it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cypress_Semiconductor",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cypress Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lsi-logic",
+			"label": "LSI Logic",
+			"wikidata": "Q1587129",
+			"aliases": [
+				"LSI",
+				"LSI Corporation"
+			],
+			"explain": {
+				"standard": "Designed chips built to order for a single customer's product, and in 1987 licensed a processor design from MIPS to put into them"
+			},
+			"link": "https://en.wikipedia.org/wiki/LSI_Logic",
+			"facts": {
+				"year": 1980,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "LSI Logic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rambus",
+			"label": "Rambus",
+			"wikidata": "Q1196745",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1990 to license very fast links for passing data between chips; its RDRAM memory ran over ten times faster than ordinary memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rambus",
+			"facts": {
+				"year": 1990,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rambus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mips",
+			"label": "MIPS Technologies",
+			"wikidata": "Q1631366",
+			"aliases": [
+				"MIPS",
+				"MIPS Computer Systems"
+			],
+			"explain": {
+				"standard": "Founded in 1984 to turn a Stanford research project on a streamlined processor design into products; it sells designs, not chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/MIPS_Technologies",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MIPS Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3dfx",
+			"label": "3dfx",
+			"wikidata": "Q229698",
+			"aliases": [
+				"3dfx Interactive"
+			],
+			"explain": {
+				"standard": "Pioneered 3D graphics chips with its Voodoo Graphics series, then sold its assets to Nvidia in 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/3dfx",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "3dfx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "s3-graphics",
+			"label": "S3 Graphics",
+			"wikidata": "Q632336",
+			"aliases": [
+				"S3"
+			],
+			"explain": {
+				"standard": "Made graphics chips called Trio, ViRGE, Savage and Chrome, and competed with 3dfx, ATI and Nvidia"
+			},
+			"link": "https://en.wikipedia.org/wiki/S3_Graphics",
+			"facts": {
+				"year": 1989,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "S3 Graphics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sandisk",
+			"label": "Sandisk",
+			"wikidata": "Q260833",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1988 as SunDisk, it designs and makes the flash memory chips inside cards, USB sticks and solid-state drives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sandisk",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sandisk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "western-digital",
+			"label": "Western Digital",
+			"wikidata": "Q738770",
+			"aliases": [
+				"WD"
+			],
+			"explain": {
+				"standard": "In the 1970s and 80s it made calculator chips and disk-controller chips, before becoming known for hard drives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Western_Digital",
+			"facts": {
+				"year": 1970,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Western Digital"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seagate",
+			"label": "Seagate",
+			"wikidata": "Q705392",
+			"aliases": [
+				"Seagate Technology",
+				"STX"
+			],
+			"explain": {
+				"standard": "Known for hard drives, it also has a controller chip of its own, called VelosCT, which runs its Exos CORVAULT storage arrays"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seagate_Technology",
+			"facts": {
+				"year": 1978,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Seagate Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cisco",
+			"label": "Cisco",
+			"wikidata": "Q173395",
+			"aliases": [
+				"CSCO"
+			],
+			"explain": {
+				"standard": "Better known for network equipment, it builds its own Silicon One chips for the switches that move data around, from 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cisco",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cisco"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ampere",
+			"label": "Ampere Computing",
+			"wikidata": "Q59491380",
+			"aliases": [
+				"Ampere"
+			],
+			"explain": {
+				"standard": "Designs ARM-based server processors that pack many cores onto one chip, for cloud computing and data centres"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ampere_Computing",
+			"facts": {
+				"year": 2017,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ampere Computing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ambarella",
+			"label": "Ambarella",
+			"wikidata": "Q4741030",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs low-power chips that compress video and help cameras recognise what they see, for security cameras and cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ambarella_Inc.",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ambarella Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "synaptics",
+			"label": "Synaptics",
+			"wikidata": "Q1571490",
+			"aliases": [],
+			"explain": {
+				"standard": "Known for laptop touchpads, and also makes fingerprint sensors and display-driver chips for phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Synaptics",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Synaptics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "semtech",
+			"label": "Semtech",
+			"wikidata": "Q3459777",
+			"aliases": [],
+			"explain": {
+				"standard": "Sells analog and mixed-signal chips, meaning chips that deal with real-world signals as well as digital ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Semtech",
+			"facts": {
+				"year": 1960,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Semtech"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "signetics",
+			"label": "Signetics",
+			"wikidata": "Q592443",
+			"aliases": [],
+			"explain": {
+				"standard": "Brought out the 555 timer chip around 1971, a design that went on to appear in many simple timers and oscillators"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signetics",
+			"facts": {
+				"year": 1961,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Signetics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mostek",
+			"label": "Mostek",
+			"wikidata": "Q1580324",
+			"aliases": [],
+			"explain": {
+				"standard": "Its 1973 memory chip took each memory address in two goes over the same pins, so 4K of memory fit in 16 pins instead of 22"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mostek",
+			"facts": {
+				"year": 1969,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mostek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vlsi-technology",
+			"label": "VLSI Technology",
+			"wikidata": "Q5362061",
+			"aliases": [
+				"VLSI"
+			],
+			"explain": {
+				"standard": "Designed and made custom chips for other companies' products until Philips acquired it in 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/VLSI_Technology",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "VLSI Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple",
+			"label": "Apple",
+			"wikidata": "Q312",
+			"aliases": [
+				"Apple Computer",
+				"Apple Inc",
+				"AAPL"
+			],
+			"explain": {
+				"standard": "Famous for phones and computers, yet it designs the Apple silicon processors inside its Macs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Inc.",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google",
+			"label": "Google",
+			"wikidata": "Q95",
+			"aliases": [
+				"Google LLC",
+				"Alphabet",
+				"GOOGL"
+			],
+			"explain": {
+				"standard": "Known for search, but also designs AI chips of its own, the Tensor Processing Unit or TPU"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Google"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm",
+			"label": "IBM",
+			"wikidata": "Q37156",
+			"aliases": [
+				"International Business Machines"
+			],
+			"explain": {
+				"standard": "Released its Power microprocessors in 1990; they ended up in the Xbox 360, PlayStation 3 and Wii U"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM",
+			"facts": {
+				"year": 1911,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sun-microsystems",
+			"label": "Sun Microsystems",
+			"wikidata": "Q14647",
+			"aliases": [
+				"Sun"
+			],
+			"explain": {
+				"standard": "Built servers and workstations around processors of its own design, called SPARC, and created the Java programming language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sun_Microsystems",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sun Microsystems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dec",
+			"label": "Digital Equipment Corporation",
+			"wikidata": "Q690079",
+			"aliases": [
+				"DEC",
+				"Digital Equipment"
+			],
+			"explain": {
+				"standard": "Launched the Alpha processor in 1992, which led its class for speed at launch and was used in a Cray supercomputer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_Equipment_Corporation",
+			"facts": {
+				"year": 1957,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Digital Equipment Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sambanova",
+			"label": "SambaNova",
+			"wikidata": "Q127693035",
+			"aliases": [
+				"SambaNova Systems"
+			],
+			"explain": {
+				"standard": "Designs AI chips, grown from research funded by a US defence agency; Intel and Alphabet put $150 million into it in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/SambaNova",
+			"facts": {
+				"year": 2017,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SambaNova"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amlogic",
+			"label": "Amlogic",
+			"wikidata": "Q2843604",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs systems-on-a-chip, whole computers on one chip, from Mountain View with offices across Asia and Europe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amlogic",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Amlogic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ceva",
+			"label": "Ceva",
+			"wikidata": "Q3648676",
+			"aliases": [],
+			"explain": {
+				"standard": "Licenses designs for Bluetooth, Wi-Fi and signal-processing chips rather than selling finished chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ceva_(semiconductor_company)",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ceva (semiconductor company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexgen",
+			"label": "NexGen",
+			"wikidata": "Q1053326",
+			"aliases": [],
+			"explain": {
+				"standard": "Designed PC processors, built for it by IBM; their trick of turning instructions into simpler ones lived on in AMD's chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/NexGen",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "NexGen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "centaur",
+			"label": "Centaur Technology",
+			"wikidata": "Q1053492",
+			"aliases": [
+				"Centaur"
+			],
+			"explain": {
+				"standard": "Designed PC processors kept deliberately small, so they were cheap to make and used little power"
+			},
+			"link": "https://en.wikipedia.org/wiki/Centaur_Technology",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Centaur Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chips-and-technologies",
+			"label": "Chips and Technologies",
+			"wikidata": "Q1074631",
+			"aliases": [
+				"C&T"
+			],
+			"explain": {
+				"standard": "An early fabless chip company, meaning it designed chips and left the factories to others, founded in Milpitas in 1984"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chips_and_Technologies",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Chips and Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atheros",
+			"label": "Atheros",
+			"wikidata": "Q1083858",
+			"aliases": [],
+			"explain": {
+				"standard": "Made wireless networking chipsets until Qualcomm acquired it in 2011; its first name was T-Span"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atheros",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Atheros"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "conexant",
+			"label": "Conexant",
+			"wikidata": "Q1124769",
+			"aliases": [],
+			"explain": {
+				"standard": "Spun out of Rockwell International, it designed chips for voice, audio and modems, and itself spawned Skyworks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Conexant",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Conexant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "agere",
+			"label": "Agere Systems",
+			"wikidata": "Q2826795",
+			"aliases": [
+				"Agere"
+			],
+			"explain": {
+				"standard": "Spun out of Lucent in 2002 to make integrated circuit components, and merged into LSI in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Agere_Systems",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Agere Systems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tseng-labs",
+			"label": "Tseng Labs",
+			"wikidata": "Q1800392",
+			"aliases": [
+				"Tseng"
+			],
+			"explain": {
+				"standard": "Built graphics controllers and chips for clones of IBM's PC, from Newtown, Pennsylvania"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tseng_Labs",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tseng Labs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "western-design-center",
+			"label": "Western Design Center",
+			"wikidata": "Q1505987",
+			"aliases": [],
+			"explain": {
+				"standard": "Licenses processor designs, among them the 65C816, used in Apple's Apple IIGS and in the Super Nintendo's processor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Western_Design_Center",
+			"facts": {
+				"year": 1978,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Western Design Center"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tsmc",
+			"label": "TSMC",
+			"wikidata": "Q713418",
+			"aliases": [
+				"Taiwan Semiconductor Manufacturing Company",
+				"Taiwan Semiconductor Manufacturing",
+				"Taiwan Semiconductor",
+				"Taiwan Semi",
+				"TSM"
+			],
+			"explain": {
+				"standard": "A foundry that makes chips designed by other companies, among them Apple, AMD, Nvidia and Qualcomm"
+			},
+			"link": "https://en.wikipedia.org/wiki/TSMC",
+			"facts": {
+				"year": 1987,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "TSMC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "umc",
+			"label": "United Microelectronics Corporation",
+			"wikidata": "Q143616",
+			"aliases": [
+				"UMC",
+				"United Microelectronics"
+			],
+			"explain": {
+				"standard": "Taiwan's first semiconductor company, spun off from a government research institute in 1980"
+			},
+			"link": "https://en.wikipedia.org/wiki/United_Microelectronics_Corporation",
+			"facts": {
+				"year": 1980,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "United Microelectronics Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mediatek",
+			"label": "MediaTek",
+			"wikidata": "Q699848",
+			"aliases": [
+				"MTK"
+			],
+			"explain": {
+				"standard": "A fabless company whose chips go into phones, tablets, televisions and navigation systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/MediaTek",
+			"facts": {
+				"year": 1997,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "MediaTek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "realtek",
+			"label": "Realtek",
+			"wikidata": "Q619364",
+			"aliases": [
+				"Realtek Semiconductor"
+			],
+			"explain": {
+				"standard": "Designs chips for computer networking, computer peripherals and multimedia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Realtek",
+			"facts": {
+				"year": 1987,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Realtek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "winbond",
+			"label": "Winbond",
+			"wikidata": "Q700305",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1987 in Taiwan to make memory chips and others; in 2008 it spun off its computer and consumer-chip divisions as Nuvoton"
+			},
+			"link": "https://en.wikipedia.org/wiki/Winbond",
+			"facts": {
+				"year": 1987,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Winbond"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macronix",
+			"label": "Macronix",
+			"wikidata": "Q11087244",
+			"aliases": [
+				"Macronix International"
+			],
+			"explain": {
+				"standard": "Founded in 1989 in Taiwan, it makes flash memory and ROM chips, among them memory for the Nintendo 3DS and the Switch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Macronix",
+			"facts": {
+				"year": 1988,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Macronix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "powerchip",
+			"label": "Powerchip",
+			"wikidata": "Q701636",
+			"aliases": [
+				"PSMC",
+				"Powerchip Semiconductor",
+				"Powerchip Semiconductor Manufacturing Corporation"
+			],
+			"explain": {
+				"standard": "A Taiwanese maker of memory chips that also makes chips to order, working from six wafer factories"
+			},
+			"link": "https://en.wikipedia.org/wiki/Powerchip",
+			"facts": {
+				"year": 1994,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Powerchip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vanguard",
+			"label": "Vanguard International Semiconductor Corporation",
+			"wikidata": "Q1539149",
+			"aliases": [
+				"Vanguard International",
+				"VIS",
+				"Vanguard Semiconductor"
+			],
+			"explain": {
+				"standard": "A Taiwanese contract chip maker, started in 1994 in the Hsinchu science park, working from its customers' designs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vanguard_International_Semiconductor_Corporation",
+			"facts": {
+				"year": 1994,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Vanguard International Semiconductor Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "via",
+			"label": "VIA Technologies",
+			"wikidata": "Q633839",
+			"aliases": [
+				"VIA"
+			],
+			"explain": {
+				"standard": "Once the largest independent maker of motherboard chipsets, the support chips around a PC's processor; it leaves manufacturing to foundries"
+			},
+			"link": "https://en.wikipedia.org/wiki/VIA_Technologies",
+			"facts": {
+				"year": 1987,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "VIA Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "himax",
+			"label": "Himax",
+			"wikidata": "Q5765159",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs the chips that tell the screens in TVs, laptops and phones what to show, and also makes tiny displays for augmented reality glasses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Himax",
+			"facts": {
+				"year": 2001,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Himax"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "phison",
+			"label": "Phison",
+			"wikidata": "Q7186466",
+			"aliases": [
+				"Phison Electronics"
+			],
+			"explain": {
+				"standard": "Designs the controller chips that manage the flash memory in USB sticks, memory cards and SSDs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Phison",
+			"facts": {
+				"year": 2000,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Phison"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silicon-motion",
+			"label": "Silicon Motion",
+			"wikidata": "Q11074158",
+			"aliases": [
+				"SMI",
+				"Silicon Motion Technology"
+			],
+			"explain": {
+				"standard": "Designs the controller chips that manage the flash memory in SSDs and memory cards; says it shipped over five billion, 2006 to 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Silicon_Motion",
+			"facts": {
+				"year": 1995,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Silicon Motion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sis",
+			"label": "Silicon Integrated Systems",
+			"wikidata": "Q376193",
+			"aliases": [
+				"SiS",
+				"Silicon Integrated"
+			],
+			"explain": {
+				"standard": "Designs and makes chipsets, the chips that link a PC's processor to its memory and other parts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Silicon_Integrated_Systems",
+			"facts": {
+				"year": 1987,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Silicon Integrated Systems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "etron",
+			"label": "Etron",
+			"wikidata": "Q112672895",
+			"aliases": [],
+			"explain": {
+				"standard": "Nicky Lu started it in 1991 to make memory chips and systems on a chip, each a whole computer circuit on one chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Etron_Technology",
+			"facts": {
+				"year": 1991,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Etron Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "guc",
+			"label": "Global Unichip Corporation",
+			"wikidata": "Q5570747",
+			"aliases": [
+				"GUC",
+				"Global Unichip"
+			],
+			"explain": {
+				"standard": "Founded in 1998, it designs made-to-order chips for other companies and can also arrange for them to be made, packaged and tested"
+			},
+			"link": "https://en.wikipedia.org/wiki/Global_Unichip_Corporation",
+			"facts": {
+				"year": 1998,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Global Unichip Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nuvoton",
+			"label": "Nuvoton",
+			"wikidata": "Q2005766",
+			"aliases": [],
+			"explain": {
+				"standard": "Makes microcontrollers and voice and speech chips; it started inside Winbond before going independent"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nuvoton",
+			"facts": {
+				"year": 2008,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Nuvoton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smic",
+			"label": "Semiconductor Manufacturing International Corporation",
+			"wikidata": "Q648533",
+			"aliases": [
+				"SMIC",
+				"Semiconductor Manufacturing International"
+			],
+			"explain": {
+				"standard": "A Shanghai-based contract chip maker, formed in 2000, that builds chips designed by other companies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Semiconductor_Manufacturing_International_Corporation",
+			"facts": {
+				"year": 2000,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Semiconductor Manufacturing International Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hua-hong",
+			"label": "Hua Hong Semiconductor",
+			"wikidata": "Q109344306",
+			"aliases": [
+				"Hua Hong"
+			],
+			"explain": {
+				"standard": "Set up in Shanghai in 1996 to do one job only: build other companies' chips to their designs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hua_Hong_Semiconductor",
+			"facts": {
+				"year": 1996,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Hua Hong Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hisilicon",
+			"label": "HiSilicon",
+			"wikidata": "Q3135124",
+			"aliases": [],
+			"explain": {
+				"standard": "A Shenzhen chip designer that buys licences for ARM processor designs and builds them into its own Kirin phone chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/HiSilicon",
+			"facts": {
+				"year": 1991,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "HiSilicon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "unisoc",
+			"label": "UNISOC",
+			"wikidata": "Q7580289",
+			"aliases": [
+				"Spreadtrum",
+				"Spreadtrum Communications"
+			],
+			"explain": {
+				"standard": "Founded as Spreadtrum, it designs chips for phones, connected devices and cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/UNISOC",
+			"facts": {
+				"year": 2001,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "UNISOC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockchip",
+			"label": "Rockchip",
+			"wikidata": "Q1187307",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs systems-on-a-chip, whole computers on one chip, around ARM designs that it licenses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockchip",
+			"facts": {
+				"year": 2001,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Rockchip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "allwinner",
+			"label": "Allwinner Technology",
+			"wikidata": "Q2165106",
+			"aliases": [
+				"Allwinner"
+			],
+			"explain": {
+				"standard": "Founded in 2007 by engineers who left another Zhuhai chip firm, it was in 2012 and 2013 the top supplier of processors for Android tablets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Allwinner_Technology",
+			"facts": {
+				"year": 2007,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Allwinner Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ymtc",
+			"label": "Yangtze Memory Technologies",
+			"wikidata": "Q28415694",
+			"aliases": [
+				"YMTC",
+				"Yangtze Memory"
+			],
+			"explain": {
+				"standard": "Specialises in NAND flash memory chips and was founded in Wuhan in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yangtze_Memory_Technologies",
+			"facts": {
+				"year": 2016,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Yangtze Memory Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cxmt",
+			"label": "ChangXin Memory Technologies",
+			"wikidata": "Q60787452",
+			"aliases": [
+				"CXMT",
+				"ChangXin Memory",
+				"Changxin"
+			],
+			"explain": {
+				"standard": "One of several Chinese memory plants set up in 2016 to take on the world's big memory makers; it specialises in DRAM memory chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChangXin_Memory_Technologies",
+			"facts": {
+				"year": 2016,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "ChangXin Memory Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cambricon",
+			"label": "Cambricon Technologies",
+			"wikidata": "Q48890160",
+			"aliases": [
+				"Cambricon"
+			],
+			"explain": {
+				"standard": "Named after the Cambrian explosion; it began as a Chinese Academy of Sciences project in 2008 to build a brain-inspired chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cambricon_Technologies",
+			"facts": {
+				"year": 2016,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Cambricon Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "espressif",
+			"label": "Espressif Systems",
+			"wikidata": "Q21095035",
+			"aliases": [
+				"Espressif"
+			],
+			"explain": {
+				"standard": "Makes low-cost wireless microcontroller chips for Internet of Things gadgets, based in Shanghai"
+			},
+			"link": "https://en.wikipedia.org/wiki/Espressif_Systems",
+			"facts": {
+				"year": 2008,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Espressif Systems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gigadevice",
+			"label": "GigaDevice",
+			"wikidata": "Q25231158",
+			"aliases": [],
+			"explain": {
+				"standard": "Develops flash memory and microcontrollers built on ARM and RISC-V designs"
+			},
+			"link": "https://en.wikipedia.org/wiki/GigaDevice",
+			"facts": {
+				"year": 2005,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "GigaDevice"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hygon",
+			"label": "Hygon Information Technology",
+			"wikidata": "Q124607404",
+			"aliases": [
+				"Hygon"
+			],
+			"explain": {
+				"standard": "Designs processors in Beijing; its first, the Dhyana of 2018, came from a joint venture with AMD to make its chips for China"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hygon_Information_Technology",
+			"facts": {
+				"year": 2014,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Hygon Information Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zhaoxin",
+			"label": "Zhaoxin",
+			"wikidata": "Q47485387",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs PC processors; its name means million core, and it began in 2013 as a Shanghai venture to cut China's reliance on foreign tech"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zhaoxin",
+			"facts": {
+				"year": 2013,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Zhaoxin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "loongson",
+			"label": "Loongson",
+			"wikidata": "Q615955",
+			"aliases": [
+				"Godson"
+			],
+			"explain": {
+				"standard": "Grew out of a Chinese Academy of Sciences project begun in 2001 to build processors in China; its name means Dragon Core"
+			},
+			"link": "https://en.wikipedia.org/wiki/Loongson",
+			"facts": {
+				"year": 2010,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Loongson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moore-threads",
+			"label": "Moore Threads",
+			"wikidata": "Q111937231",
+			"aliases": [],
+			"explain": {
+				"standard": "Specialises in designing graphics processing units, the chips behind graphics and AI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moore_Threads",
+			"facts": {
+				"year": 2020,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Moore Threads"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "biren",
+			"label": "Biren Technology",
+			"wikidata": "Q116741527",
+			"aliases": [
+				"Biren"
+			],
+			"explain": {
+				"standard": "Designs large graphics processors for AI and supercomputing, advertised as the BR100 and BR104"
+			},
+			"link": "https://en.wikipedia.org/wiki/Biren_Technology",
+			"facts": {
+				"year": 2019,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Biren Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "t-head",
+			"label": "T-Head",
+			"wikidata": "Q109342732",
+			"aliases": [
+				"Alibaba T-Head"
+			],
+			"explain": {
+				"standard": "Designs processors, starting with the XuanTie 910 announced in 2019; its Chinese name, Pingtouge, is internet slang for the honey badger"
+			},
+			"link": "https://en.wikipedia.org/wiki/T-Head",
+			"facts": {
+				"year": 2018,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "T-Head"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "horizon-robotics",
+			"label": "Horizon Robotics",
+			"wikidata": "Q109351566",
+			"aliases": [],
+			"explain": {
+				"standard": "Develops AI chips for self-driving cars and driver-assistance systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Horizon_Robotics",
+			"facts": {
+				"year": 2015,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Horizon Robotics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "montage",
+			"label": "Montage Technology",
+			"wikidata": "Q106222118",
+			"aliases": [
+				"Montage"
+			],
+			"explain": {
+				"standard": "Founded in Shanghai in 2004 by two engineers who had both studied and worked in America; it began with analog and radio chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Montage_Technology",
+			"facts": {
+				"year": 2004,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Montage Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tsinghua-unigroup",
+			"label": "Tsinghua Unigroup",
+			"wikidata": "Q18165284",
+			"aliases": [
+				"Unigroup",
+				"Tsinghua Group"
+			],
+			"explain": {
+				"standard": "A Beijing technology group that makes chips, network equipment and storage servers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tsinghua_Unigroup",
+			"facts": {
+				"year": 1988,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Tsinghua Unigroup"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "huawei",
+			"label": "Huawei",
+			"wikidata": "Q160120",
+			"aliases": [],
+			"explain": {
+				"standard": "Best known for telecom equipment and phones; its subsidiary HiSilicon designs chips for them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Huawei",
+			"facts": {
+				"year": 1987,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Huawei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xiaomi",
+			"label": "Xiaomi",
+			"wikidata": "Q1636958",
+			"aliases": [],
+			"explain": {
+				"standard": "Phone maker that released the XRING O1 in 2025, a 3 nm mobile processor it designed itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xiaomi",
+			"facts": {
+				"year": 2010,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Xiaomi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samsung",
+			"label": "Samsung Electronics",
+			"wikidata": "Q20718",
+			"aliases": [
+				"Samsung"
+			],
+			"explain": {
+				"standard": "Known for phones, displays and appliances, it also makes memory chips and fabricates chips for outside customers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samsung_Electronics",
+			"facts": {
+				"year": 1969,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Samsung Electronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sk-hynix",
+			"label": "SK Hynix",
+			"wikidata": "Q370719",
+			"aliases": [
+				"Hynix",
+				"Hyundai Electronics"
+			],
+			"explain": {
+				"standard": "Makes DRAM and flash memory, and began in 1983 as Hyundai Electronics"
+			},
+			"link": "https://en.wikipedia.org/wiki/SK_Hynix",
+			"facts": {
+				"year": 1983,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "SK Hynix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "db-hitek",
+			"label": "DB HiTek",
+			"wikidata": "Q16182544",
+			"aliases": [
+				"Dongbu HiTek",
+				"Dongbu"
+			],
+			"explain": {
+				"standard": "A contract chip maker in Bucheon, South Korea, that manufactures chips on contract and designs some too"
+			},
+			"link": "https://en.wikipedia.org/wiki/DB_HiTek",
+			"facts": {
+				"year": 1997,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "DB HiTek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telechips",
+			"label": "Telechips",
+			"wikidata": "Q3517277",
+			"aliases": [],
+			"explain": {
+				"standard": "A fabless company whose systems-on-a-chip run car dashboards and set-top boxes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telechips",
+			"facts": {
+				"year": 1999,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Telechips"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rebellions",
+			"label": "Rebellions",
+			"wikidata": "Q131904558",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs AI chips, which it calls neural processing units, for running trained AI models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rebellions_(company)",
+			"facts": {
+				"year": 2020,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Rebellions (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "toshiba",
+			"label": "Toshiba",
+			"wikidata": "Q49125",
+			"aliases": [],
+			"explain": {
+				"standard": "A sprawling company that invented flash memory, and was once among the top ten in the chip industry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Toshiba",
+			"facts": {
+				"year": 1875,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Toshiba"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kioxia",
+			"label": "Kioxia",
+			"wikidata": "Q28840043",
+			"aliases": [
+				"Toshiba Memory"
+			],
+			"explain": {
+				"standard": "Develops, makes and sells NAND flash memory and solid-state drives, and began in 2017 as Toshiba's memory business"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kioxia",
+			"facts": {
+				"year": 2019,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Kioxia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "renesas",
+			"label": "Renesas Electronics",
+			"wikidata": "Q1196269",
+			"aliases": [
+				"Renesas",
+				"NEC Electronics"
+			],
+			"explain": {
+				"standard": "Makes microcontrollers, the small control chips in cars and appliances, and began as NEC Electronics in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Renesas_Electronics",
+			"facts": {
+				"year": 2002,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Renesas Electronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sony",
+			"label": "Sony",
+			"wikidata": "Q41187",
+			"aliases": [],
+			"explain": {
+				"standard": "Besides PlayStation and music, it makes the image sensors that capture pictures in phones and cameras"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sony",
+			"facts": {
+				"year": 1946,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sony"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fujitsu",
+			"label": "Fujitsu",
+			"wikidata": "Q186394",
+			"aliases": [],
+			"explain": {
+				"standard": "Spun off its chip manufacturing division in 2014, which later passed to a UMC subsidiary"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fujitsu",
+			"facts": {
+				"year": 1935,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Fujitsu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nec",
+			"label": "NEC",
+			"wikidata": "Q219203",
+			"aliases": [],
+			"explain": {
+				"standard": "Once among the world's largest chip makers, before handing its chip business to Renesas and Elpida"
+			},
+			"link": "https://en.wikipedia.org/wiki/NEC",
+			"facts": {
+				"year": 1899,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "NEC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mitsubishi-electric",
+			"label": "Mitsubishi Electric",
+			"wikidata": "Q53257",
+			"aliases": [],
+			"explain": {
+				"standard": "Makes semiconductors alongside electrical equipment, and in 2023 announced plans for a new chip factory in Kumamoto"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mitsubishi_Electric",
+			"facts": {
+				"year": 1921,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Mitsubishi Electric"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panasonic",
+			"label": "Panasonic",
+			"wikidata": "Q53247",
+			"aliases": [],
+			"explain": {
+				"standard": "Has been in chips since 1957, starting with silicon transistors, and its chip design unit became part of Socionext"
+			},
+			"link": "https://en.wikipedia.org/wiki/Panasonic",
+			"facts": {
+				"year": 1918,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Panasonic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rohm",
+			"label": "Rohm",
+			"wikidata": "Q1192667",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in Kyoto in 1958 making resistors, and now gets about 80% of its revenue from integrated circuits and other semiconductors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rohm",
+			"facts": {
+				"year": 1958,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Rohm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hitachi",
+			"label": "Hitachi",
+			"wikidata": "Q53238",
+			"aliases": [],
+			"explain": {
+				"standard": "A conglomerate that spun its system LSI chip business into Renesas Technology, a venture with Mitsubishi Electric"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hitachi",
+			"facts": {
+				"year": 1910,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hitachi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "socionext",
+			"label": "Socionext",
+			"wikidata": "Q20983128",
+			"aliases": [],
+			"explain": {
+				"standard": "Formed in 2015 from the chip design businesses of Fujitsu and Panasonic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Socionext",
+			"facts": {
+				"year": 2015,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Socionext"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rapidus",
+			"label": "Rapidus",
+			"wikidata": "Q115165470",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese chip maker set up in 2022 with the backing of eight big Japanese companies, among them Sony, NEC and Toyota"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rapidus",
+			"facts": {
+				"year": 2022,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Rapidus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elpida",
+			"label": "Elpida Memory",
+			"wikidata": "Q1192687",
+			"aliases": [
+				"Elpida",
+				"Micron Memory Japan"
+			],
+			"explain": {
+				"standard": "A Japanese DRAM maker formed in 1999 that Micron took over and renamed Micron Memory Japan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Micron_Memory_Japan",
+			"facts": {
+				"year": 1999,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Micron Memory Japan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oki",
+			"label": "Oki Electric Industry",
+			"wikidata": "Q786947",
+			"aliases": [
+				"OKI",
+				"Oki Electric"
+			],
+			"explain": {
+				"standard": "Known for ATMs and printers, it sold its semiconductor business to Rohm in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oki_Electric_Industry",
+			"facts": {
+				"year": 1881,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Oki Electric Industry"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pezy",
+			"label": "PEZY Computing",
+			"wikidata": "Q24875478",
+			"aliases": [
+				"PEZY"
+			],
+			"explain": {
+				"standard": "Designer of supercomputer chips, named from peta, exa, zetta and yotta; in 2015 machines using them took the top three Green 500 places"
+			},
+			"link": "https://en.wikipedia.org/wiki/PEZY_Computing",
+			"facts": {
+				"year": 2010,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PEZY Computing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "infineon",
+			"label": "Infineon Technologies",
+			"wikidata": "Q311394",
+			"aliases": [
+				"Infineon"
+			],
+			"explain": {
+				"standard": "Designs and makes chips for cars, power systems and security, and began as the chip arm of Siemens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Infineon_Technologies",
+			"facts": {
+				"year": 1999,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Infineon Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stmicroelectronics",
+			"label": "STMicroelectronics",
+			"wikidata": "Q661845",
+			"aliases": [
+				"ST",
+				"STMicro",
+				"STM"
+			],
+			"explain": {
+				"standard": "Maker of the STM32 and STM8 microcontrollers, small control chips in cars and gadgets, formed in 1987 by a French-Italian merger"
+			},
+			"link": "https://en.wikipedia.org/wiki/STMicroelectronics",
+			"facts": {
+				"year": 1987,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "STMicroelectronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nxp",
+			"label": "NXP Semiconductors",
+			"wikidata": "Q1155668",
+			"aliases": [
+				"NXP",
+				"NXPI"
+			],
+			"explain": {
+				"standard": "Spun off from Philips in 2006, it sells chips to makers such as Apple, Dell and Samsung"
+			},
+			"link": "https://en.wikipedia.org/wiki/NXP_Semiconductors",
+			"facts": {
+				"year": 2006,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "NXP Semiconductors"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nordic-semiconductor",
+			"label": "Nordic Semiconductor",
+			"wikidata": "Q3425637",
+			"aliases": [
+				"Nordic"
+			],
+			"explain": {
+				"standard": "A fabless Norwegian company designing ultra-low-power wireless chips for Internet of Things devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nordic_Semiconductor",
+			"facts": {
+				"year": 1983,
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Nordic Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arm",
+			"label": "Arm Holdings",
+			"wikidata": "Q296782",
+			"aliases": [
+				"ARM",
+				"Advanced RISC Machines"
+			],
+			"explain": {
+				"standard": "Designs the processor cores of the ARM family, which other companies license to build into their chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arm_Holdings",
+			"facts": {
+				"year": 1990,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Arm Holdings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imagination",
+			"label": "Imagination Technologies",
+			"wikidata": "Q1119662",
+			"aliases": [
+				"Imagination"
+			],
+			"explain": {
+				"standard": "A British design company whose PowerVR graphics processors are aimed at AI processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Imagination_Technologies",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Imagination Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graphcore",
+			"label": "Graphcore",
+			"wikidata": "Q38251361",
+			"aliases": [],
+			"explain": {
+				"standard": "Its Intelligence Processing Unit keeps an entire machine-learning model on the chip itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graphcore",
+			"facts": {
+				"year": 2016,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Graphcore"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inmos",
+			"label": "Inmos",
+			"wikidata": "Q1663844",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in 1978 making memory chips, then in 1985 brought out the transputer, a processor built to work in teams, used in supercomputers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inmos",
+			"facts": {
+				"year": 1978,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Inmos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acorn",
+			"label": "Acorn Computers",
+			"wikidata": "Q342149",
+			"aliases": [
+				"Acorn"
+			],
+			"explain": {
+				"standard": "Best known for the BBC Micro; its engineers also created the original ARM architecture"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acorn_Computers",
+			"facts": {
+				"year": 1978,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Acorn Computers"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dialog-semiconductor",
+			"label": "Dialog Semiconductor",
+			"wikidata": "Q1208459",
+			"aliases": [
+				"Dialog"
+			],
+			"explain": {
+				"standard": "Designed chips mixing analog and digital circuits, tuned for smartphones, computers and smart-home gadgets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dialog_Semiconductor",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Dialog Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "csr",
+			"label": "CSR plc",
+			"wikidata": "Q5014255",
+			"aliases": [
+				"CSR",
+				"Cambridge Silicon Radio"
+			],
+			"explain": {
+				"standard": "Began as Cambridge Silicon Radio, designing connectivity, audio and location chips, until Qualcomm acquired it in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/CSR_plc",
+			"facts": {
+				"year": 1998,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "CSR plc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raspberry-pi",
+			"label": "Raspberry Pi Holdings",
+			"wikidata": "Q129710524",
+			"aliases": [
+				"Raspberry Pi"
+			],
+			"explain": {
+				"standard": "Sells small Raspberry Pi computers and designs semiconductors too, though the main chip on its boards comes from Broadcom"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raspberry_Pi_Holdings",
+			"facts": {
+				"year": 2012,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Raspberry Pi Holdings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xmos",
+			"label": "XMOS",
+			"wikidata": "Q64698",
+			"aliases": [],
+			"explain": {
+				"standard": "A fabless company whose chips run many tasks in parallel with predictable timing"
+			},
+			"link": "https://en.wikipedia.org/wiki/XMOS",
+			"facts": {
+				"year": 2005,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "XMOS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elmos",
+			"label": "Elmos Semiconductor",
+			"wikidata": "Q1333071",
+			"aliases": [
+				"Elmos"
+			],
+			"explain": {
+				"standard": "Supplies custom chips for cars from its base in Dortmund"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elmos_Semiconductor",
+			"facts": {
+				"year": 1984,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Elmos Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ams-osram",
+			"label": "AMS-Osram",
+			"wikidata": "Q477875",
+			"aliases": [
+				"ams",
+				"AMS AG"
+			],
+			"explain": {
+				"standard": "An Austrian maker of sensors and light emitters, begun as a venture between AMI Semiconductor and voestalpine"
+			},
+			"link": "https://en.wikipedia.org/wiki/AMS-Osram",
+			"facts": {
+				"year": 1981,
+				"country": "AT"
+			},
+			"lookup": {
+				"wiki": "AMS-Osram"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "x-fab",
+			"label": "X-Fab",
+			"wikidata": "Q690374",
+			"aliases": [],
+			"explain": {
+				"standard": "A group of foundries that build chips for fabless companies, many of them handling real-world signals, based in Erfurt"
+			},
+			"link": "https://en.wikipedia.org/wiki/X-Fab",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "X-Fab"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qimonda",
+			"label": "Qimonda",
+			"wikidata": "Q682533",
+			"aliases": [],
+			"explain": {
+				"standard": "Split from Infineon in 2006 to make DRAM memory chips, then filed for insolvency in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qimonda",
+			"facts": {
+				"year": 2006,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Qimonda"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "philips",
+			"label": "Philips",
+			"wikidata": "Q170416",
+			"aliases": [
+				"Royal Philips",
+				"Koninklijke Philips"
+			],
+			"explain": {
+				"standard": "Known for lighting and health technology; its chip business was sold off in 2006 and became NXP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Philips",
+			"facts": {
+				"year": 1891,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Philips"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "siemens",
+			"label": "Siemens",
+			"wikidata": "Q81230",
+			"aliases": [],
+			"explain": {
+				"standard": "Started making semiconductor devices in the 1950s, and its chip arm was spun off as Infineon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Siemens",
+			"facts": {
+				"year": 1847,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Siemens"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plessey",
+			"label": "Plessey",
+			"wikidata": "Q7204713",
+			"aliases": [],
+			"explain": {
+				"standard": "British electronics group whose chip arm, GEC Plessey Semiconductors, later became Zarlink"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plessey",
+			"facts": {
+				"year": 1917,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Plessey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexperia",
+			"label": "Nexperia",
+			"wikidata": "Q7020892",
+			"aliases": [],
+			"explain": {
+				"standard": "Makes basic chips such as diodes, transistors and logic chips, and was NXP's standard products unit until 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nexperia",
+			"facts": {
+				"year": 2017,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Nexperia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zarlink",
+			"label": "Zarlink",
+			"wikidata": "Q4053546",
+			"aliases": [],
+			"explain": {
+				"standard": "Designed and made communication and medical chips in Ottawa until Microsemi bought it in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zarlink",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Zarlink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mikron",
+			"label": "Mikron Group",
+			"wikidata": "Q4310655",
+			"aliases": [
+				"Mikron"
+			],
+			"explain": {
+				"standard": "A Russian chip maker founded in 1964, with plants in Zelenograd, Saint Petersburg and Voronezh"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mikron_Group",
+			"facts": {
+				"year": 1964,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Mikron Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "angstrem",
+			"label": "Angstrem",
+			"wikidata": "Q4065218",
+			"aliases": [],
+			"explain": {
+				"standard": "One of the main Soviet makers of integrated circuits, based in Moscow, which later turned out calculators and bank cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Angstrem_(company)",
+			"facts": {
+				"year": 1963,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Angstrem (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mcst",
+			"label": "MCST",
+			"wikidata": "Q4273688",
+			"aliases": [],
+			"explain": {
+				"standard": "A Russian processor company set up in 1992, descended from Moscow's Lebedev computer engineering institute; its chips went into PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/MCST",
+			"facts": {
+				"year": 1992,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "MCST"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "axelera",
+			"label": "Axelera AI",
+			"wikidata": "Q133456370",
+			"aliases": [
+				"Axelera"
+			],
+			"explain": {
+				"standard": "Spun out of the research centre imec in 2021 to build AI processing units for robots, drones and cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Axelera_AI",
+			"facts": {
+				"year": 2021,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Axelera AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tower",
+			"label": "Tower Semiconductor",
+			"wikidata": "Q7829730",
+			"aliases": [
+				"Tower",
+				"TowerJazz"
+			],
+			"explain": {
+				"standard": "An Israeli maker of specialty chips, including ones that carry data as light and image sensors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tower_Semiconductor",
+			"facts": {
+				"year": 1993,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Tower Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "valens",
+			"label": "Valens Semiconductor",
+			"wikidata": "Q3553552",
+			"aliases": [
+				"Valens"
+			],
+			"explain": {
+				"standard": "An Israeli fabless company making chips that carry ultra-high-definition video and in-car connections"
+			},
+			"link": "https://en.wikipedia.org/wiki/Valens_Semiconductor",
+			"facts": {
+				"year": 2006,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Valens Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vayyar",
+			"label": "Vayyar",
+			"wikidata": "Q65071572",
+			"aliases": [],
+			"explain": {
+				"standard": "Puts a whole radar imaging system on a chip, first meant to screen for early breast cancer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vayyar",
+			"facts": {
+				"year": 2011,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Vayyar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ati",
+			"label": "ATI Technologies",
+			"wikidata": "Q213849",
+			"aliases": [
+				"ATI",
+				"ATI Tech"
+			],
+			"explain": {
+				"standard": "A Canadian maker of graphics chips and chipsets in Markham, Ontario, until AMD acquired it in 2006",
+				"hard": "Canadian maker of GPUs and chipsets from Markham, Ontario; its full name \"ATI Technologies Inc.\" starts with its own initials"
+			},
+			"link": "https://en.wikipedia.org/wiki/ATI_Technologies",
+			"facts": {
+				"year": 1985,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "ATI Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chartered",
+			"label": "Chartered Semiconductor Manufacturing",
+			"wikidata": "Q1067845",
+			"aliases": [
+				"Chartered Semiconductor",
+				"Chartered"
+			],
+			"explain": {
+				"standard": "A Singaporean contract chip maker that GlobalFoundries acquired"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chartered_Semiconductor_Manufacturing",
+			"facts": {
+				"year": 1987,
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Chartered Semiconductor Manufacturing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silterra",
+			"label": "Silterra Malaysia",
+			"wikidata": "Q28219529",
+			"aliases": [
+				"Silterra"
+			],
+			"explain": {
+				"standard": "A Malaysian chip maker in Kulim, formerly named Wafer Technology (Malaysia)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Silterra_Malaysia",
+			"facts": {
+				"year": 1995,
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Silterra Malaysia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ceitec",
+			"label": "CEITEC",
+			"wikidata": "Q5010251",
+			"aliases": [],
+			"explain": {
+				"standard": "A Brazilian technology centre in Porto Alegre, set up under federal policy, that develops and makes microelectronics chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/CEITEC",
+			"facts": {
+				"year": 2008,
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "CEITEC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parse",
+			"label": "Parsé Semiconductor",
+			"wikidata": "Q7140080",
+			"aliases": [],
+			"explain": {
+				"standard": "A Tehran chip-design house that in 2006 announced a 32-bit microprocessor designed and produced in Iran"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parsé_Semiconductor_Co.",
+			"facts": {
+				"year": 2003,
+				"country": "IR"
+			},
+			"lookup": {
+				"wiki": "Parsé Semiconductor Co."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spansion",
+			"label": "Spansion",
+			"wikidata": "Q1192654",
+			"aliases": [],
+			"explain": {
+				"standard": "Made flash memory and microcontrollers; it began as a joint venture of AMD and Fujitsu and ended up bought by Cypress"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spansion",
+			"facts": {
+				"year": 2003,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Spansion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intersil",
+			"label": "Intersil",
+			"wikidata": "Q1065090",
+			"aliases": [],
+			"explain": {
+				"standard": "Made chips for early electronic watches, and in the 1970s its 6100 put a whole computer onto a single chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intersil",
+			"facts": {
+				"year": 1967,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intersil"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cavium",
+			"label": "Cavium",
+			"wikidata": "Q5055187",
+			"aliases": [],
+			"explain": {
+				"standard": "Designed processors for routers and switches, starting in 2001 with security chips, and in 2014 announced a 48-core server chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cavium",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cavium"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dallas-semiconductor",
+			"label": "Dallas Semiconductor",
+			"wikidata": "Q1158005",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in Dallas in 1984, it made specialised chips, among them real-time clocks, the tiny clocks that keep a device's date"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dallas_Semiconductor",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dallas Semiconductor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsemi",
+			"label": "Microsemi",
+			"wikidata": "Q6840048",
+			"aliases": [],
+			"explain": {
+				"standard": "Supplied chips for aerospace, defence and data centres, from FPGAs to atomic-clock parts, until Microchip bought it in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsemi",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microsemi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "diodes-incorporated",
+			"label": "Diodes Incorporated",
+			"wikidata": "Q5279096",
+			"aliases": [
+				"Diodes Inc"
+			],
+			"explain": {
+				"standard": "Makes analog, power and logic chips for consumer electronics, computers, communications and cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Diodes_Incorporated",
+			"facts": {
+				"year": 1959,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Diodes Incorporated"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "power-integrations",
+			"label": "Power Integrations",
+			"wikidata": "Q30265954",
+			"aliases": [],
+			"explain": {
+				"standard": "Specialises in high-voltage chips that manage power conversion, from consumer electronics to renewable-energy equipment"
+			},
+			"link": "https://en.wikipedia.org/wiki/Power_Integrations,_Inc.",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Power Integrations, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "monolithic-power",
+			"label": "Monolithic Power Systems",
+			"wikidata": "Q22058448",
+			"aliases": [
+				"MPS"
+			],
+			"explain": {
+				"standard": "Designs power circuits, the chips that convert and control voltage, for cloud computing, telecom, cars and industry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Monolithic_Power_Systems",
+			"facts": {
+				"year": 1997,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Monolithic Power Systems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tilera",
+			"label": "Tilera",
+			"wikidata": "Q3991326",
+			"aliases": [],
+			"explain": {
+				"standard": "Grew out of MIT research on chips with many processors working together; its first product, in 2007, held 64 of them on one chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tilera",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tilera"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "burr-brown",
+			"label": "Burr-Brown Corporation",
+			"wikidata": "Q5000308",
+			"aliases": [
+				"Burr-Brown"
+			],
+			"explain": {
+				"standard": "Designed analog and mixed-signal chips for audio, medical imaging and industry, until Texas Instruments bought it in 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/Burr-Brown_Corporation",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Burr-Brown Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ixys",
+			"label": "IXYS",
+			"wikidata": "Q16997492",
+			"aliases": [],
+			"explain": {
+				"standard": "Made power semiconductors and radio-frequency power chips, plus digital and analog ICs, until Littelfuse bought it in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/IXYS",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IXYS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trident-microsystems",
+			"label": "Trident Microsystems",
+			"wikidata": "Q1193833",
+			"aliases": [],
+			"explain": {
+				"standard": "Known in the 1990s for the graphics chips on PC video cards, then made display chips for flat-screen televisions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trident_Microsystems",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Trident Microsystems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oak-technology",
+			"label": "Oak Technology",
+			"wikidata": "Q175192",
+			"aliases": [],
+			"explain": {
+				"standard": "Supplied chips for sound cards and CD-ROM drives; Sun named its new language Java because this firm already held the trademark on Oak"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oak_Technology",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Oak Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rendition",
+			"label": "Rendition",
+			"wikidata": "Q179822",
+			"aliases": [
+				"Rendition Inc"
+			],
+			"explain": {
+				"standard": "Made 3D graphics chips in the 1990s, and was among the first to work with Quake's developer on a hardware-accelerated version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rendition,_Inc.",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rendition, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weitek",
+			"label": "Weitek",
+			"wikidata": "Q1937841",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in 1981 by engineers who left Intel, it designed maths helper chips that do the heavy sums for processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Weitek",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Weitek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neomagic",
+			"label": "NeoMagic",
+			"wikidata": "Q1977427",
+			"aliases": [],
+			"explain": {
+				"standard": "A fabless company, one with no factories of its own, making low-power audio and video chips for mobile devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/NeoMagic",
+			"facts": {
+				"year": 1993,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "NeoMagic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "general-instrument",
+			"label": "General Instrument",
+			"wikidata": "Q1501636",
+			"aliases": [],
+			"explain": {
+				"standard": "Bought its way into transistors in 1960 and went on to make integrated circuits, alongside cable television gear"
+			},
+			"link": "https://en.wikipedia.org/wiki/General_Instrument",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "General Instrument"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "omnivision",
+			"label": "OmniVision Technologies",
+			"wikidata": "Q17084327",
+			"aliases": [
+				"OmniVision"
+			],
+			"explain": {
+				"standard": "Designs the image sensor chips that let phones, laptops and cars take pictures"
+			},
+			"link": "https://en.wikipedia.org/wiki/OmniVision_Technologies",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "OmniVision Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mellanox",
+			"label": "Mellanox Technologies",
+			"wikidata": "Q6813052",
+			"aliases": [
+				"Mellanox"
+			],
+			"explain": {
+				"standard": "Started out making chips and grew into a seller of network adapters, switches and cables; Nvidia acquired it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mellanox_Technologies",
+			"facts": {
+				"year": 1999,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Mellanox Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mobileye",
+			"label": "Mobileye",
+			"wikidata": "Q2901365",
+			"aliases": [],
+			"explain": {
+				"standard": "Designs the EyeQ chips that let cars with cameras see the road and assist the driver"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mobileye",
+			"facts": {
+				"year": 1999,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Mobileye"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hailo",
+			"label": "Hailo Technologies",
+			"wikidata": "Q108884640",
+			"aliases": [
+				"Hailo"
+			],
+			"explain": {
+				"standard": "Designs AI processors for self-driving vehicles, security cameras and robots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hailo_Technologies",
+			"facts": {
+				"year": 2017,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Hailo Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kalray",
+			"label": "Kalray",
+			"wikidata": "Q30150948",
+			"aliases": [],
+			"explain": {
+				"standard": "Spun out of a French research lab in 2008 to design chips of many small processors, one paired with NXP chips for self-driving"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kalray",
+			"facts": {
+				"year": 2008,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Kalray"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brainchip",
+			"label": "BrainChip",
+			"wikidata": "Q109626945",
+			"aliases": [],
+			"explain": {
+				"standard": "Builds the AKD1000 AI chip, which imitates how brain cells fire to run neural networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/BrainChip",
+			"facts": {
+				"year": 2004,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "BrainChip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wolfson",
+			"label": "Wolfson Microelectronics",
+			"wikidata": "Q8030218",
+			"aliases": [
+				"Wolfson"
+			],
+			"explain": {
+				"standard": "An Edinburgh fabless company making audio and signal-processing chips for consumer electronics, until Cirrus Logic bought it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wolfson_Microelectronics",
+			"facts": {
+				"year": 1984,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Wolfson Microelectronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "black-sesame",
+			"label": "Black Sesame Technologies",
+			"wikidata": "Q131632167",
+			"aliases": [
+				"Black Sesame"
+			],
+			"explain": {
+				"standard": "Founded in 2016 by a veteran of nearly two decades at chipmaker OmniVision; it designs AI chips for self-driving cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Black_Sesame_Technologies",
+			"facts": {
+				"year": 2016,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Black Sesame Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alchip",
+			"label": "Alchip",
+			"wikidata": "Q4713049",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded by former staff of the firm that designed the PlayStation 2's graphics chip; Sony became a major customer for its custom chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alchip",
+			"facts": {
+				"year": 2003,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Alchip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asmedia",
+			"label": "ASMedia",
+			"wikidata": "Q55639089",
+			"aliases": [
+				"ASMedia Technology"
+			],
+			"explain": {
+				"standard": "Taiwanese designer of the chips that run a computer's USB ports and storage connections; it designed most support chips for AMD's Zen boards"
+			},
+			"link": "https://en.wikipedia.org/wiki/ASMedia",
+			"facts": {
+				"year": 2004,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "ASMedia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andes",
+			"label": "Andes Technology",
+			"wikidata": "Q11090217",
+			"aliases": [
+				"Andes"
+			],
+			"explain": {
+				"standard": "Licenses processor cores, including RISC-V ones, to other companies to build into their own chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andes_Technology",
+			"facts": {
+				"year": 2005,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Andes Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mosel-vitelic",
+			"label": "Mosel Vitelic",
+			"wikidata": "Q28402071",
+			"aliases": [],
+			"explain": {
+				"standard": "Made DRAM memory chips and later power-management and analog chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mosel_Vitelic",
+			"facts": {
+				"year": 1983,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Mosel Vitelic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "u-blox",
+			"label": "u-blox",
+			"wikidata": "Q2466238",
+			"aliases": [],
+			"explain": {
+				"standard": "A fabless Swiss company making wireless chips and modules for cars and industry, spun out of ETH Zurich"
+			},
+			"link": "https://en.wikipedia.org/wiki/U-blox",
+			"facts": {
+				"year": 1997,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "U-blox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "em-microelectronic",
+			"label": "EM Microelectronic",
+			"wikidata": "Q5323653",
+			"aliases": [],
+			"explain": {
+				"standard": "A Swiss designer of ultra-low-power chips, such as RFID, Bluetooth and real-time clock chips, for battery-powered gadgets"
+			},
+			"link": "https://en.wikipedia.org/wiki/EM_Microelectronic",
+			"facts": {
+				"year": 1975,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "EM Microelectronic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thine",
+			"label": "THine Electronics",
+			"wikidata": "Q11306317",
+			"aliases": [
+				"THine"
+			],
+			"explain": {
+				"standard": "A Japanese fabless company designing chips that carry video signals inside TVs, phones and cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/THine_Electronics",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "THine Electronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "epson",
+			"label": "Epson",
+			"wikidata": "Q159614",
+			"aliases": [
+				"Seiko Epson"
+			],
+			"explain": {
+				"standard": "Known for printers and projectors, it also makes semiconductors and crystal oscillators"
+			},
+			"link": "https://en.wikipedia.org/wiki/Epson",
+			"facts": {
+				"year": 1942,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Epson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sanyo",
+			"label": "Sanyo",
+			"wikidata": "Q49203",
+			"aliases": [],
+			"explain": {
+				"standard": "Known for batteries, solar cells and appliances, it also made semiconductors at a plant in Niigata"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sanyo",
+			"facts": {
+				"year": 1947,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sanyo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sharp",
+			"label": "Sharp",
+			"wikidata": "Q53227",
+			"aliases": [
+				"Sharp Corporation"
+			],
+			"explain": {
+				"standard": "Known for televisions and calculators, it also makes integrated circuits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sharp_Corporation",
+			"facts": {
+				"year": 1912,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Sharp Corporation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ampleon",
+			"label": "Ampleon",
+			"wikidata": "Q28401733",
+			"aliases": [],
+			"explain": {
+				"standard": "A semiconductor maker that was NXP's radio-frequency power business before becoming independent in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ampleon",
+			"facts": {
+				"year": 2015,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Ampleon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iptronics",
+			"label": "IPtronics",
+			"wikidata": "Q5973271",
+			"aliases": [],
+			"explain": {
+				"standard": "A Copenhagen fabless company making chips for optical links that carry data between computers and storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPtronics",
+			"facts": {
+				"year": 2003,
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "IPtronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bosch",
+			"label": "Bosch",
+			"wikidata": "Q234021",
+			"aliases": [
+				"Robert Bosch"
+			],
+			"explain": {
+				"standard": "Known for car parts and power tools, it also builds chips, and opened a new chip factory in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bosch_(company)",
+			"facts": {
+				"year": 1886,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Bosch (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft",
+			"label": "Microsoft",
+			"wikidata": "Q2283",
+			"aliases": [
+				"MSFT"
+			],
+			"explain": {
+				"standard": "Known for Windows, but announced two custom chips in 2023: Maia for AI language models and Cobalt for cloud services"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microsoft"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon",
+			"label": "Amazon",
+			"wikidata": "Q3884",
+			"aliases": [
+				"Amazon.com",
+				"AWS",
+				"Amazon Web Services",
+				"AMZN"
+			],
+			"explain": {
+				"standard": "Known for online shopping and cloud computing, it also has its own AI chips, called Trainium and Inferentia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_(company)",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Amazon (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meta-platforms",
+			"label": "Meta",
+			"wikidata": "Q380",
+			"aliases": [
+				"Meta Platforms",
+				"Facebook"
+			],
+			"explain": {
+				"standard": "Known for social media, it has said it is making four new AI chips in-house, under a programme called MTIA"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meta_Platforms",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Meta Platforms"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tesla",
+			"label": "Tesla",
+			"wikidata": "Q478214",
+			"aliases": [
+				"Tesla Motors"
+			],
+			"explain": {
+				"standard": "Known for electric cars, it designed the FSD Chip for its driver-assistance computers, made for it by Samsung"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tesla,_Inc.",
+			"facts": {
+				"year": 2003,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tesla, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hewlett-packard",
+			"label": "Hewlett-Packard",
+			"wikidata": "Q80978",
+			"aliases": [
+				"HP"
+			],
+			"explain": {
+				"standard": "Famous for computers and printers, it set up a division around 1960 to develop semiconductor devices for its own products"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hewlett-Packard",
+			"facts": {
+				"year": 1939,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Hewlett-Packard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "annapurna-labs",
+			"label": "Annapurna Labs",
+			"wikidata": "Q19599375",
+			"aliases": [
+				"Annapurna"
+			],
+			"explain": {
+				"standard": "Designs the chips called Nitro, Graviton and Trainium for Amazon; it began in Israel in 2011 and Amazon bought it in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Annapurna_Labs",
+			"facts": {
+				"year": 2011,
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Annapurna Labs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

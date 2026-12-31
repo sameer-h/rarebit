@@ -1,0 +1,640 @@
+{
+	"set": "streaming-services",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"netflix": {
+			"langs": 135,
+			"views": 2433918,
+			"so": null,
+			"links": null
+		},
+		"jiohotstar": {
+			"langs": 26,
+			"views": 568890,
+			"so": null,
+			"links": null
+		},
+		"paramount-plus": {
+			"langs": 40,
+			"views": 512106,
+			"so": null,
+			"links": null
+		},
+		"hbo-max": {
+			"langs": 46,
+			"views": 669882,
+			"so": null,
+			"links": null
+		},
+		"discovery-plus": {
+			"langs": 18,
+			"views": 72888,
+			"so": null,
+			"links": null
+		},
+		"skyshowtime": {
+			"langs": 16,
+			"views": 64038,
+			"so": null,
+			"links": null
+		},
+		"amazon-prime-video": {
+			"langs": 54,
+			"views": 898086,
+			"so": null,
+			"links": null
+		},
+		"mgm-plus": {
+			"langs": 16,
+			"views": 292002,
+			"so": null,
+			"links": null
+		},
+		"disney-plus": {
+			"langs": 63,
+			"views": 677244,
+			"so": null,
+			"links": null
+		},
+		"hulu": {
+			"langs": 51,
+			"views": 541818,
+			"so": null,
+			"links": null
+		},
+		"youtube-premium": {
+			"langs": 41,
+			"views": 188970,
+			"so": null,
+			"links": null
+		},
+		"youtube-tv": {
+			"langs": 19,
+			"views": 199092,
+			"so": null,
+			"links": null
+		},
+		"tencent-video": {
+			"langs": 19,
+			"views": 57690,
+			"so": null,
+			"links": null
+		},
+		"youku": {
+			"langs": 32,
+			"views": 52662,
+			"so": null,
+			"links": null
+		},
+		"mango-tv": {
+			"langs": 11,
+			"views": 20862,
+			"so": null,
+			"links": null
+		},
+		"zee5": {
+			"langs": 16,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"vidio": {
+			"langs": 8,
+			"views": 47136,
+			"so": null,
+			"links": null
+		},
+		"apple-tv-plus": {
+			"langs": 44,
+			"views": 377724,
+			"so": null,
+			"links": null
+		},
+		"peacock": {
+			"langs": 32,
+			"views": 432054,
+			"so": null,
+			"links": null
+		},
+		"sonyliv": {
+			"langs": 11,
+			"views": 125004,
+			"so": null,
+			"links": null
+		},
+		"bilibili": {
+			"langs": 33,
+			"views": 511416,
+			"so": null,
+			"links": null
+		},
+		"curiositystream": {
+			"langs": 10,
+			"views": 36876,
+			"so": null,
+			"links": null
+		},
+		"shahid": {
+			"langs": 4,
+			"views": 19350,
+			"so": null,
+			"links": null
+		},
+		"crunchyroll": {
+			"langs": 40,
+			"views": 393798,
+			"so": null,
+			"links": null
+		},
+		"dazn": {
+			"langs": 22,
+			"views": 282246,
+			"so": null,
+			"links": null
+		},
+		"lionsgate-plus": {
+			"langs": 8,
+			"views": 5664,
+			"so": null,
+			"links": null
+		},
+		"eros-now": {
+			"langs": 3,
+			"views": 11976,
+			"so": null,
+			"links": null
+		},
+		"viu": {
+			"langs": 10,
+			"views": 53436,
+			"so": null,
+			"links": null
+		},
+		"rakuten-tv": {
+			"langs": 8,
+			"views": 46368,
+			"so": null,
+			"links": null
+		},
+		"globoplay": {
+			"langs": 5,
+			"views": 14676,
+			"so": null,
+			"links": null
+		},
+		"fubotv": {
+			"langs": 10,
+			"views": 126810,
+			"so": null,
+			"links": null
+		},
+		"viaplay": {
+			"langs": 13,
+			"views": 20610,
+			"so": null,
+			"links": null
+		},
+		"u-next": {
+			"langs": 4,
+			"views": 24678,
+			"so": null,
+			"links": null
+		},
+		"crave": {
+			"langs": 6,
+			"views": 123198,
+			"so": null,
+			"links": null
+		},
+		"showmax": {
+			"langs": 3,
+			"views": 42696,
+			"so": null,
+			"links": null
+		},
+		"stan": {
+			"langs": 9,
+			"views": 65322,
+			"so": null,
+			"links": null
+		},
+		"britbox": {
+			"langs": 5,
+			"views": 125436,
+			"so": null,
+			"links": null
+		},
+		"sling-tv": {
+			"langs": 4,
+			"views": 77802,
+			"so": null,
+			"links": null
+		},
+		"mubi": {
+			"langs": 22,
+			"views": 165480,
+			"so": null,
+			"links": null
+		},
+		"kayo-sports": {
+			"langs": 2,
+			"views": 26268,
+			"so": null,
+			"links": null
+		},
+		"binge": {
+			"langs": 3,
+			"views": 28182,
+			"so": null,
+			"links": null
+		},
+		"philo": {
+			"langs": 3,
+			"views": 58986,
+			"so": null,
+			"links": null
+		},
+		"hayu": {
+			"langs": 4,
+			"views": 31176,
+			"so": null,
+			"links": null
+		},
+		"acorn-tv": {
+			"langs": 3,
+			"views": 62988,
+			"so": null,
+			"links": null
+		},
+		"shudder": {
+			"langs": 10,
+			"views": 122982,
+			"so": null,
+			"links": null
+		},
+		"tubi": {
+			"langs": 12,
+			"views": 458088,
+			"so": null,
+			"links": null
+		},
+		"pluto-tv": {
+			"langs": 13,
+			"views": 236412,
+			"so": null,
+			"links": null
+		},
+		"roku-channel": {
+			"langs": 4,
+			"views": 87186,
+			"so": null,
+			"links": null
+		},
+		"samsung-tv-plus": {
+			"langs": 7,
+			"views": 35838,
+			"so": null,
+			"links": null
+		},
+		"crackle": {
+			"langs": 7,
+			"views": 86394,
+			"so": null,
+			"links": null
+		},
+		"quibi": {
+			"langs": 12,
+			"views": 174450,
+			"so": null,
+			"links": null
+		},
+		"funimation": {
+			"langs": 25,
+			"views": 139236,
+			"so": null,
+			"links": null
+		},
+		"itvx": {
+			"langs": 4,
+			"views": 76866,
+			"so": null,
+			"links": null
+		},
+		"twitch": {
+			"langs": 69,
+			"views": 923190,
+			"so": null,
+			"links": null
+		},
+		"kick": {
+			"langs": 29,
+			"views": 507978,
+			"so": null,
+			"links": null
+		},
+		"dailymotion": {
+			"langs": 41,
+			"views": 592212,
+			"so": null,
+			"links": null
+		},
+		"niconico": {
+			"langs": 27,
+			"views": 89832,
+			"so": null,
+			"links": null
+		},
+		"mixer": {
+			"langs": 18,
+			"views": 36282,
+			"so": null,
+			"links": null
+		},
+		"wwe-network": {
+			"langs": 23,
+			"views": 79398,
+			"so": null,
+			"links": null
+		},
+		"star-plus": {
+			"langs": 12,
+			"views": 13248,
+			"so": null,
+			"links": null
+		},
+		"facebook-watch": {
+			"langs": 15,
+			"views": 43176,
+			"so": null,
+			"links": null
+		},
+		"seeso": {
+			"langs": 1,
+			"views": 17394,
+			"so": null,
+			"links": null
+		},
+		"kanopy": {
+			"langs": 1,
+			"views": 36024,
+			"so": null,
+			"links": null
+		},
+		"hoopla": {
+			"langs": 4,
+			"views": 30018,
+			"so": null,
+			"links": null
+		},
+		"plex": {
+			"langs": 11,
+			"views": 109890,
+			"so": null,
+			"links": null
+		},
+		"espn-plus": {
+			"langs": 14,
+			"views": 63798,
+			"so": null,
+			"links": null
+		},
+		"spotify": {
+			"langs": 101,
+			"views": 1241136,
+			"so": null,
+			"links": null
+		},
+		"apple-music": {
+			"langs": 56,
+			"views": 175080,
+			"so": null,
+			"links": null
+		},
+		"amazon-music": {
+			"langs": 21,
+			"views": 45792,
+			"so": null,
+			"links": null
+		},
+		"youtube-music": {
+			"langs": 41,
+			"views": 643140,
+			"so": null,
+			"links": null
+		},
+		"tidal": {
+			"langs": 30,
+			"views": 219504,
+			"so": null,
+			"links": null
+		},
+		"deezer": {
+			"langs": 38,
+			"views": 78252,
+			"so": null,
+			"links": null
+		},
+		"pandora-music": {
+			"langs": 24,
+			"views": 62814,
+			"so": null,
+			"links": null
+		},
+		"soundcloud": {
+			"langs": 63,
+			"views": 340452,
+			"so": null,
+			"links": null
+		},
+		"qobuz": {
+			"langs": 16,
+			"views": 89124,
+			"so": null,
+			"links": null
+		},
+		"napster": {
+			"langs": 3,
+			"views": 22872,
+			"so": null,
+			"links": null
+		},
+		"anghami": {
+			"langs": 8,
+			"views": 14088,
+			"so": null,
+			"links": null
+		},
+		"bandcamp": {
+			"langs": 30,
+			"views": 123066,
+			"so": null,
+			"links": null
+		},
+		"jiosaavn": {
+			"langs": 6,
+			"views": 28560,
+			"so": null,
+			"links": null
+		},
+		"kkbox": {
+			"langs": 9,
+			"views": 7704,
+			"so": null,
+			"links": null
+		},
+		"netease-cloud-music": {
+			"langs": 8,
+			"views": 19746,
+			"so": null,
+			"links": null
+		},
+		"qq-music": {
+			"langs": 15,
+			"views": 34338,
+			"so": null,
+			"links": null
+		},
+		"siriusxm": {
+			"langs": 17,
+			"views": 171378,
+			"so": null,
+			"links": null
+		},
+		"tunein": {
+			"langs": 16,
+			"views": 23010,
+			"so": null,
+			"links": null
+		},
+		"last-fm": {
+			"langs": 60,
+			"views": 84120,
+			"so": null,
+			"links": null
+		},
+		"google-play-music": {
+			"langs": 33,
+			"views": 52332,
+			"so": null,
+			"links": null
+		},
+		"grooveshark": {
+			"langs": 19,
+			"views": 23394,
+			"so": null,
+			"links": null
+		},
+		"rdio": {
+			"langs": 12,
+			"views": 8442,
+			"so": null,
+			"links": null
+		},
+		"beats-music": {
+			"langs": 4,
+			"views": 18102,
+			"so": null,
+			"links": null
+		},
+		"vevo": {
+			"langs": 45,
+			"views": 176016,
+			"so": null,
+			"links": null
+		},
+		"amazon-freevee": {
+			"langs": 5,
+			"views": 91536,
+			"so": null,
+			"links": null
+		},
+		"justin-tv": {
+			"langs": 16,
+			"views": 246108,
+			"so": null,
+			"links": null
+		},
+		"xumo": {
+			"langs": 2,
+			"views": 38196,
+			"so": null,
+			"links": null
+		},
+		"dramafever": {
+			"langs": 6,
+			"views": 8592,
+			"so": null,
+			"links": null
+		},
+		"songza": {
+			"langs": 5,
+			"views": 6018,
+			"so": null,
+			"links": null
+		},
+		"joox": {
+			"langs": 11,
+			"views": 7716,
+			"so": null,
+			"links": null
+		},
+		"boomplay": {
+			"langs": 6,
+			"views": 16308,
+			"so": null,
+			"links": null
+		},
+		"audiomack": {
+			"langs": 4,
+			"views": 34644,
+			"so": null,
+			"links": null
+		},
+		"liveone": {
+			"langs": 1,
+			"views": 8484,
+			"so": null,
+			"links": null
+		},
+		"youtube": {
+			"langs": 215,
+			"views": 16187598,
+			"so": null,
+			"links": null
+		},
+		"periscope": {
+			"langs": 27,
+			"views": 53052,
+			"so": null,
+			"links": null
+		},
+		"iqiyi": {
+			"langs": 24,
+			"views": 99450,
+			"so": null,
+			"links": null
+		},
+		"iflix": {
+			"langs": 9,
+			"views": 23130,
+			"so": null,
+			"links": null
+		},
+		"iheartradio": {
+			"langs": 17,
+			"views": 100128,
+			"so": null,
+			"links": null
+		},
+		"iplayer": {
+			"langs": 22,
+			"views": 149274,
+			"so": null,
+			"links": null
+		}
+	}
+}

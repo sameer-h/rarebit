@@ -1,0 +1,844 @@
+{
+	"prompt": "h-browser-engine",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "v8",
+			"signals": {
+				"panel": 1,
+				"views": 0.941176,
+				"langs": 0.960784,
+				"so": 0.980392,
+				"crowd": 1
+			},
+			"composite": 0.98733,
+			"rank": 0,
+			"share": 0.227928,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "webkit",
+			"signals": {
+				"panel": 0.960784,
+				"views": 1,
+				"langs": 0.980392,
+				"so": 1,
+				"crowd": 0.941176
+			},
+			"composite": 0.980468,
+			"rank": 1,
+			"share": 0.123475,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "gecko",
+			"signals": {
+				"panel": 0.980392,
+				"views": 0.980392,
+				"langs": 1,
+				"so": 0.372549,
+				"crowd": 0.980392
+			},
+			"composite": 0.907089,
+			"rank": 2,
+			"share": 0.082456,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "spidermonkey",
+			"signals": {
+				"panel": 0.921569,
+				"views": 0.862745,
+				"langs": 0.823529,
+				"so": 0.901961,
+				"crowd": 0.921569
+			},
+			"composite": 0.90098,
+			"rank": 3,
+			"share": 0.060989,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "servo",
+			"signals": {
+				"panel": 0.843137,
+				"views": 0.921569,
+				"langs": 0.852941,
+				"so": 0.882353,
+				"crowd": 0.843137
+			},
+			"composite": 0.8796,
+			"rank": 4,
+			"share": 0.047937,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "blink",
+			"signals": {
+				"panel": 0.941176,
+				"views": 0.960784,
+				"langs": 0.911765,
+				"so": 0.372549,
+				"crowd": 0.960784
+			},
+			"composite": 0.871305,
+			"rank": 5,
+			"share": 0.039229,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "trident",
+			"signals": {
+				"panel": 0.872549,
+				"views": 0.803922,
+				"langs": 0.882353,
+				"so": 0.862745,
+				"crowd": 0.862745
+			},
+			"composite": 0.868363,
+			"rank": 6,
+			"share": 0.033039,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "javascriptcore",
+			"signals": {
+				"panel": 0.901961,
+				"views": 0.764706,
+				"langs": 0.568627,
+				"so": 0.921569,
+				"crowd": 0.901961
+			},
+			"composite": 0.854525,
+			"rank": 7,
+			"share": 0.028432,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nashorn",
+			"signals": {
+				"panel": 0.754902,
+				"views": 0.666667,
+				"langs": 0.676471,
+				"so": 0.941176,
+				"crowd": 0.696078
+			},
+			"composite": 0.808673,
+			"rank": 8,
+			"share": 0.024879,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jscript",
+			"signals": {
+				"panel": 0.705882,
+				"views": 0.843137,
+				"langs": 0.911765,
+				"so": 0.960784,
+				"crowd": 0.284314
+			},
+			"composite": 0.787368,
+			"rank": 9,
+			"share": 0.022064,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "khtml",
+			"signals": {
+				"panel": 0.705882,
+				"views": 0.901961,
+				"langs": 0.941176,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.777526,
+			"rank": 10,
+			"share": 0.019782,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rhino",
+			"signals": {
+				"panel": 0.872549,
+				"views": 0.745098,
+				"langs": 0.784314,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.754563,
+			"rank": 11,
+			"share": 0.017898,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "chakra",
+			"signals": {
+				"panel": 0.823529,
+				"views": 0.686275,
+				"langs": 0.598039,
+				"so": 0.372549,
+				"crowd": 0.882353
+			},
+			"composite": 0.748529,
+			"rank": 12,
+			"share": 0.016319,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "presto",
+			"signals": {
+				"panel": 0.754902,
+				"views": 0.823529,
+				"langs": 0.852941,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.742081,
+			"rank": 13,
+			"share": 0.014978,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "edgehtml",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.784314,
+				"langs": 0.764706,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.721569,
+			"rank": 14,
+			"share": 0.013826,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hermes",
+			"signals": {
+				"panel": 0.705882,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.784314,
+				"crowd": 0.823529
+			},
+			"composite": 0.66727,
+			"rank": 15,
+			"share": 0.012827,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "quickjs",
+			"signals": {
+				"panel": 0.784314,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.764706,
+				"crowd": 0.696078
+			},
+			"composite": 0.647059,
+			"rank": 16,
+			"share": 0.011953,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jscript-net",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.627451,
+				"langs": 0.676471,
+				"so": 0.843137,
+				"crowd": 0.284314
+			},
+			"composite": 0.642798,
+			"rank": 17,
+			"share": 0.011182,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "netsurf",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.882353,
+				"langs": 0.803922,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.628959,
+			"rank": 18,
+			"share": 0.010497,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "duktape",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.823529,
+				"crowd": 0.696078
+			},
+			"composite": 0.607617,
+			"rank": 19,
+			"share": 0.009886,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "graaljs",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.470588,
+				"langs": 0.470588,
+				"so": 0.803922,
+				"crowd": 0.284314
+			},
+			"composite": 0.58537,
+			"rank": 20,
+			"share": 0.009336,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tasman",
+			"signals": {
+				"panel": 0.264706,
+				"views": 0.54902,
+				"langs": 0.735294,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.576395,
+			"rank": 21,
+			"share": 0.008841,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jerryscript",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.509804,
+				"langs": 0.539216,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.573869,
+			"rank": 22,
+			"share": 0.008391,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "netfront",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.72549,
+				"langs": 0.735294,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.562934,
+			"rank": 23,
+			"share": 0.007982,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "chakra-ie",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.647059,
+				"langs": 0.627451,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.558446,
+			"rank": 24,
+			"share": 0.007608,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tamarin",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.568627,
+				"langs": 0.676471,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.524698,
+			"rank": 25,
+			"share": 0.007265,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "kjs",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.490196,
+				"langs": 0.676471,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.518363,
+			"rank": 26,
+			"share": 0.006949,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "boa-js",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.508673,
+			"rank": 27,
+			"share": 0.006657,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "goanna",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.508673,
+			"rank": 28,
+			"share": 0.006387,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "libjs",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.696078
+			},
+			"composite": 0.508673,
+			"rank": 29,
+			"share": 0.006137,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "qtscript",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.588235,
+				"langs": 0.598039,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.492195,
+			"rank": 30,
+			"share": 0.005904,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "espruino",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.607843,
+				"langs": 0.5,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.483522,
+			"rank": 31,
+			"share": 0.005687,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "flow",
+			"signals": {
+				"panel": 0.205882,
+				"views": 0.705882,
+				"langs": 0.5,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.470965,
+			"rank": 32,
+			"share": 0.005483,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "tkhtml",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.529412,
+				"langs": 0.539216,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.389819,
+			"rank": 33,
+			"share": 0.005293,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "carakan",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.37451,
+			"rank": 34,
+			"share": 0.005115,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "engine262",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.37451,
+			"rank": 35,
+			"share": 0.004947,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "goja",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.37451,
+			"rank": 36,
+			"share": 0.004789,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "libweb",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.37451,
+			"rank": 37,
+			"share": 0.00464,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mocha",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.37451,
+			"rank": 38,
+			"share": 0.0045,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "narcissus",
+			"signals": {
+				"panel": 0.470588,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.37451,
+			"rank": 39,
+			"share": 0.004367,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "otto",
+			"signals": {
+				"panel": 0.264706,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.306297,
+			"rank": 40,
+			"share": 0.004241,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mujs",
+			"signals": {
+				"panel": 0.235294,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.300754,
+			"rank": 41,
+			"share": 0.004121,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "v4",
+			"signals": {
+				"panel": 0.205882,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.295211,
+			"rank": 42,
+			"share": 0.004008,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "epimetheus",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 43,
+			"share": 0.0039,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "escargot",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 44,
+			"share": 0.003797,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "futhark",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 45,
+			"share": 0.0037,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kiesel",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 46,
+			"share": 0.003606,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "linear-a",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 47,
+			"share": 0.003517,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "linear-b",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 48,
+			"share": 0.003432,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mariner",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 49,
+			"share": 0.003351,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "scriptease",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 50,
+			"share": 0.003273,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "xs",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.22549,
+				"langs": 0.22549,
+				"so": 0.372549,
+				"crowd": 0.284314
+			},
+			"composite": 0.273039,
+			"rank": 51,
+			"share": 0.003198,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		}
+	]
+}

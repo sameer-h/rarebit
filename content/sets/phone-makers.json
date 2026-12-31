@@ -1,0 +1,1930 @@
+{
+	"id": "phone-makers",
+	"title": "Phone makers",
+	"rule": "curated",
+	"scope": "A company or brand is an answer if it has an article of its own on English Wikipedia and is named in English Wikipedia's list of mobile phone brands by country, or is a phone maker named in the article of a company on that list, and its article says it makes or made mobile phones, under its own name or one licensed to it, past or present; phone networks and shops that only sell phones made by others, makers of phone chips or phone software, brands with no article of their own, and companies whose article does not say they made phones do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "condor-electronics",
+			"label": "Condor",
+			"wikidata": "Q16124570",
+			"aliases": [
+				"Condor Electronics"
+			],
+			"explain": {
+				"standard": "Leads the Algerian phone market and launched the two-screen flip phone Unique U1 in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Condor_Electronics",
+			"facts": {
+				"year": 2002,
+				"country": "DZ"
+			},
+			"lookup": {
+				"wiki": "Condor Electronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "symphony",
+			"label": "Symphony",
+			"wikidata": "Q21265550",
+			"aliases": [
+				"Symphony Mobile"
+			],
+			"explain": {
+				"standard": "Sells only phones; most were once imported from China, but it now builds them in its factories in Bangladesh"
+			},
+			"link": "https://en.wikipedia.org/wiki/Symphony_Mobile",
+			"facts": {
+				"country": "BD"
+			},
+			"lookup": {
+				"wiki": "Symphony Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "walton",
+			"label": "Walton",
+			"wikidata": "Q7966717",
+			"aliases": [
+				"Walton Group"
+			],
+			"explain": {
+				"standard": "Bangladeshi electronics group whose range stretches from phones and fridges to cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Walton_Group",
+			"facts": {
+				"year": 1977,
+				"country": "BD"
+			},
+			"lookup": {
+				"wiki": "Walton Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coolpad",
+			"label": "Coolpad",
+			"wikidata": "Q5167530",
+			"aliases": [
+				"Yulong"
+			],
+			"explain": {
+				"standard": "Started out making pagers, began making mobile phones in 2002 and later sold them in the United States"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coolpad",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Coolpad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cubot",
+			"label": "Cubot",
+			"wikidata": "Q18215859",
+			"aliases": [],
+			"explain": {
+				"standard": "Shenzhen brand of Android smartphones, founded in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cubot",
+			"facts": {
+				"year": 2012,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Cubot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "honor",
+			"label": "Honor",
+			"wikidata": "Q27070331",
+			"aliases": [
+				"Honor Device"
+			],
+			"explain": {
+				"standard": "Was Huawei's phone brand until it was sold in November 2020; it still makes phones, tablets and wearables"
+			},
+			"link": "https://en.wikipedia.org/wiki/Honor_(company)",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Honor (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "infinix",
+			"label": "Infinix",
+			"wikidata": "Q30594096",
+			"aliases": [
+				"Infinix Mobile"
+			],
+			"explain": {
+				"standard": "Designs its phones in Nigeria and was the first smartphone brand to be made in Pakistan"
+			},
+			"link": "https://en.wikipedia.org/wiki/Infinix_Mobile",
+			"facts": {
+				"year": 2013,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Infinix Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "itel",
+			"label": "Itel",
+			"wikidata": "Q56375178",
+			"aliases": [
+				"Itel Mobile"
+			],
+			"explain": {
+				"standard": "Brand that in 2024 put out an Indian 4G feature phone with cloud-based widgets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Itel_Mobile",
+			"facts": {
+				"year": 2007,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Itel Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nubia",
+			"label": "Nubia",
+			"wikidata": "Q28410819",
+			"aliases": [
+				"Nubia Technology"
+			],
+			"explain": {
+				"standard": "Started in 2012 as a ZTE subsidiary and makes the Red Magic gaming phones, known for built-in cooling fans"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nubia_Technology",
+			"facts": {
+				"year": 2012,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Nubia Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oneplus",
+			"label": "OnePlus",
+			"wikidata": "Q16499972",
+			"aliases": [],
+			"explain": {
+				"standard": "Set up to sell a top-quality phone for less than rivals, under the slogan Never Settle"
+			},
+			"link": "https://en.wikipedia.org/wiki/OnePlus",
+			"facts": {
+				"year": 2013,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "OnePlus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oppo",
+			"label": "Oppo",
+			"wikidata": "Q2084900",
+			"aliases": [],
+			"explain": {
+				"standard": "Became the biggest phone seller in China in 2016 and unveiled its VOOC fast charging in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oppo",
+			"facts": {
+				"year": 2004,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Oppo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oukitel",
+			"label": "Oukitel",
+			"wikidata": "Q31086474",
+			"aliases": [],
+			"explain": {
+				"standard": "Shenzhen company that makes smartphones, tablets and smartwatches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oukitel",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Oukitel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "realme",
+			"label": "Realme",
+			"wikidata": "Q56275466",
+			"aliases": [],
+			"explain": {
+				"standard": "Oppo-backed brand that ranked sixth among the world's phone sellers in 2021 and was taken back inside Oppo in 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/Realme",
+			"facts": {
+				"year": 2018,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Realme"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "redmi",
+			"label": "Redmi",
+			"wikidata": "Q15954223",
+			"aliases": [],
+			"explain": {
+				"standard": "Xiaomi's budget phone line since 2013; its top Redmi K phones are sold as Poco in some countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Redmi",
+			"facts": {
+				"year": 2013,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Redmi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "poco",
+			"label": "Poco",
+			"wikidata": "Q106317276",
+			"aliases": [
+				"Pocophone"
+			],
+			"explain": {
+				"standard": "Began in 2018 as Xiaomi's Pocophone F1 and became a brand of its own in 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Poco_(smartphone)",
+			"facts": {
+				"year": 2018,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Poco (smartphone)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tcl",
+			"label": "TCL",
+			"wikidata": "Q733958",
+			"aliases": [
+				"TCL Technology"
+			],
+			"explain": {
+				"standard": "Makes TVs and phones; the name began as Telephone Communications Limited, and in 2005 it moved to buy Alcatel's phone venture stake"
+			},
+			"link": "https://en.wikipedia.org/wiki/TCL_Technology",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "TCL Technology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tecno",
+			"label": "Tecno",
+			"wikidata": "Q22909292",
+			"aliases": [
+				"Tecno Mobile"
+			],
+			"explain": {
+				"standard": "Transsion brand whose phones sold in India are put together at a factory in Noida"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tecno_Mobile",
+			"facts": {
+				"year": 2006,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Tecno Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ulefone",
+			"label": "Ulefone",
+			"wikidata": "Q50318712",
+			"aliases": [],
+			"explain": {
+				"standard": "Shenzhen brand set up in 2014 and known for rugged smartphones and Android tablets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ulefone",
+			"facts": {
+				"year": 2014,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Ulefone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "umidigi",
+			"label": "Umidigi",
+			"wikidata": "Q39058088",
+			"aliases": [
+				"UMI"
+			],
+			"explain": {
+				"standard": "Launched its first phone, the UMI X1, in 2012 and has since put out more than 55 phone models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Umidigi",
+			"facts": {
+				"year": 2012,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Umidigi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "unihertz",
+			"label": "Unihertz",
+			"wikidata": "Q107639462",
+			"aliases": [],
+			"explain": {
+				"standard": "Won attention on Kickstarter with a miniature smartphone, now sells retro keyboard phones and rugged ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unihertz",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Unihertz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vivo-electronics",
+			"label": "Vivo",
+			"wikidata": "Q18301787",
+			"aliases": [],
+			"explain": {
+				"standard": "Built its own Android-based software, Origin OS in China and Funtouch OS elsewhere until it was dropped"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vivo_(technology_company)",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Vivo (technology company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zte",
+			"label": "ZTE",
+			"wikidata": "Q136484",
+			"aliases": [],
+			"explain": {
+				"standard": "Telecom equipment firm that sells phones under its own name and also builds them for other brands"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZTE",
+			"facts": {
+				"year": 1985,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "ZTE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gionee",
+			"label": "Gionee",
+			"wikidata": "Q18125122",
+			"aliases": [],
+			"explain": {
+				"standard": "Shenzhen maker that sold phones across Asia and Africa and was among China's largest in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gionee",
+			"facts": {
+				"year": 2002,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Gionee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leeco",
+			"label": "LeEco",
+			"wikidata": "Q6506480",
+			"aliases": [
+				"Letv",
+				"Le.com"
+			],
+			"explain": {
+				"standard": "Video streaming group that also sold phones, TVs and bikes, and began selling in the United States in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/LeEco",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "LeEco"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "konka",
+			"label": "Konka",
+			"wikidata": "Q6429482",
+			"aliases": [
+				"Konka Group"
+			],
+			"explain": {
+				"standard": "Television and appliance maker that added mobile phones, tablets and smartwatches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Konka_Group",
+			"facts": {
+				"year": 1980,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Konka Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meitu",
+			"label": "Meitu",
+			"wikidata": "Q18658020",
+			"aliases": [],
+			"explain": {
+				"standard": "Xiamen company set up in 2008 that makes selfie apps as well as smartphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meitu",
+			"facts": {
+				"year": 2008,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Meitu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meizu",
+			"label": "Meizu",
+			"wikidata": "Q1143917",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2003 and first known for its MP3 players before it moved on to smartphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meizu",
+			"facts": {
+				"year": 2003,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Meizu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ningbo-bird",
+			"label": "Ningbo Bird",
+			"wikidata": "Q585504",
+			"aliases": [
+				"Bird",
+				"Bodao"
+			],
+			"explain": {
+				"standard": "China's biggest phone seller from 2003 to 2005; it began as a pager maker and made phones from 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ningbo_Bird",
+			"facts": {
+				"year": 1992,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Ningbo Bird"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smartisan",
+			"label": "Smartisan",
+			"wikidata": "Q17029238",
+			"aliases": [
+				"Chuizi"
+			],
+			"explain": {
+				"standard": "Beijing phone maker whose public mission was artisanship and perfectionism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smartisan",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Smartisan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "haier",
+			"label": "Haier",
+			"wikidata": "Q1143211",
+			"aliases": [],
+			"explain": {
+				"standard": "Appliance giant whose electronics arm also makes phones, computers and televisions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Haier",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Haier"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "transsion",
+			"label": "Transsion",
+			"wikidata": "Q47542612",
+			"aliases": [],
+			"explain": {
+				"standard": "Biggest smartphone seller in Africa in 2017, behind the itel, Tecno and Infinix brands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transsion",
+			"facts": {
+				"year": 2006,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Transsion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evolveo",
+			"label": "Evolveo",
+			"wikidata": "Q101002664",
+			"aliases": [
+				"Evolve"
+			],
+			"explain": {
+				"standard": "Czech brand that was called Evolve until it entered English-speaking markets, known for rugged phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Evolveo",
+			"facts": {
+				"year": 2005,
+				"country": "CZ"
+			},
+			"lookup": {
+				"wiki": "Evolveo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jolla",
+			"label": "Jolla",
+			"wikidata": "Q62299",
+			"aliases": [
+				"Jolla Phone"
+			],
+			"explain": {
+				"standard": "Its name is Finnish for a small dinghy, a nimble boat against the giants: Nokia MeeGo staff founded it for Sailfish OS phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jolla",
+			"facts": {
+				"year": 2011,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Jolla"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hmd",
+			"label": "HMD",
+			"wikidata": "Q24090301",
+			"aliases": [
+				"HMD Global",
+				"Human Mobile Devices"
+			],
+			"explain": {
+				"standard": "Run by former Nokia executives who bought back Nokia's phone business in 2016 and sell Nokia-branded phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/HMD_Global",
+			"facts": {
+				"year": 2016,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "HMD Global"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nokia",
+			"label": "Nokia",
+			"wikidata": "Q1418",
+			"aliases": [
+				"Nokia Corporation",
+				"Nokia Mobile"
+			],
+			"explain": {
+				"standard": "Became the world's best-selling phone brand in 1998, then sold its phone business to Microsoft in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nokia",
+			"facts": {
+				"year": 1865,
+				"country": "FI"
+			},
+			"lookup": {
+				"wiki": "Nokia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "archos",
+			"label": "Archos",
+			"wikidata": "Q636211",
+			"aliases": [],
+			"explain": {
+				"standard": "French company whose name is an anagram of founder Henri Crohas's surname"
+			},
+			"link": "https://en.wikipedia.org/wiki/Archos",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Archos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alcatel",
+			"label": "Alcatel",
+			"wikidata": "Q4712953",
+			"aliases": [
+				"Alcatel One Touch",
+				"Alcatel Mobile"
+			],
+			"explain": {
+				"standard": "Built its first digital GSM phone in 1991, the first GSM handset sold in France; TCL now uses the brand under licence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alcatel_Mobile",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Alcatel Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "medion",
+			"label": "Medion",
+			"wikidata": "Q136915",
+			"aliases": [],
+			"explain": {
+				"standard": "German electronics firm best known for computers and notebooks that also sells smartphones and tablets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Medion",
+			"facts": {
+				"year": 1983,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Medion"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shift-gmbh",
+			"label": "Shift",
+			"wikidata": "Q106696516",
+			"aliases": [
+				"Shiftphone"
+			],
+			"explain": {
+				"standard": "German maker of modular phones, built around fair manufacturing and sustainability"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shift_(company)",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Shift (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "benq-mobile",
+			"label": "BenQ Mobile",
+			"wikidata": "Q662623",
+			"aliases": [
+				"BenQ-Siemens"
+			],
+			"explain": {
+				"standard": "Formed in 2005 when BenQ took over Siemens' phone business, selling phones under the BenQ-Siemens name"
+			},
+			"link": "https://en.wikipedia.org/wiki/BenQ_Mobile",
+			"facts": {
+				"year": 2005,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "BenQ Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vertu",
+			"label": "Vertu",
+			"wikidata": "Q1130409",
+			"aliases": [],
+			"explain": {
+				"standard": "Luxury phone maker that began as a Nokia offshoot in 1998, with its phones hand-assembled in Hampshire"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vertu",
+			"facts": {
+				"year": 1998,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Vertu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lenovo",
+			"label": "Lenovo",
+			"wikidata": "Q14799",
+			"aliases": [
+				"Lenovo Vibe",
+				"ZUK Mobile"
+			],
+			"explain": {
+				"standard": "Computer maker whose phones came as Lenovo Vibe and ZUK before it moved to selling Motorola handsets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lenovo",
+			"facts": {
+				"year": 1984,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Lenovo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lava",
+			"label": "Lava",
+			"wikidata": "Q18127147",
+			"aliases": [
+				"Lava International"
+			],
+			"explain": {
+				"standard": "Indian company founded in 2009 that held about a quarter of India's feature phone market in 2023 and also makes tablets and laptops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lava_International",
+			"facts": {
+				"year": 2009,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Lava International"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "karbonn",
+			"label": "Karbonn",
+			"wikidata": "Q6368978",
+			"aliases": [
+				"Karbonn Mobiles",
+				"Karbonn Smart"
+			],
+			"explain": {
+				"standard": "Indian firm that built one of the first Android One phones with Google, the Sparkle V"
+			},
+			"link": "https://en.wikipedia.org/wiki/Karbonn_Mobiles",
+			"facts": {
+				"year": 2009,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Karbonn Mobiles"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "micromax",
+			"label": "Micromax",
+			"wikidata": "Q6839659",
+			"aliases": [
+				"Micromax Informatics"
+			],
+			"explain": {
+				"standard": "Began as a software firm, entered phones in 2008 and in 2014 sold more in India than Samsung did"
+			},
+			"link": "https://en.wikipedia.org/wiki/Micromax_Informatics",
+			"facts": {
+				"year": 2000,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Micromax Informatics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intex",
+			"label": "Intex",
+			"wikidata": "Q18636315",
+			"aliases": [
+				"Intex Technologies"
+			],
+			"explain": {
+				"standard": "Delhi company that sold phones alongside speakers, DVD players and washing machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intex_Technologies",
+			"facts": {
+				"year": 1996,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Intex Technologies"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "celkon",
+			"label": "Celkon",
+			"wikidata": "Q16858609",
+			"aliases": [],
+			"explain": {
+				"standard": "Hyderabad company whose phones came under the Campus and Millennia brands until it stopped making them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Celkon",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Celkon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yu",
+			"label": "YU",
+			"wikidata": "Q19899300",
+			"aliases": [
+				"YU Televentures",
+				"Yureka"
+			],
+			"explain": {
+				"standard": "Joint venture of Micromax and Cyanogen set up in 2014, holding the Indian rights to Cyanogen OS"
+			},
+			"link": "https://en.wikipedia.org/wiki/YU_Televentures",
+			"facts": {
+				"year": 2014,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "YU Televentures"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xolo",
+			"label": "Xolo",
+			"wikidata": "Q19899253",
+			"aliases": [],
+			"explain": {
+				"standard": "Its X900 of April 2012 was the first Indian smartphone with an Intel chip inside"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xolo_(company)",
+			"facts": {
+				"year": 2012,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Xolo (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kyocera",
+			"label": "Kyocera",
+			"wikidata": "Q745099",
+			"aliases": [],
+			"explain": {
+				"standard": "Japanese ceramics firm that also built phones, including handsets for the Iridium satellite network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kyocera",
+			"facts": {
+				"year": 1959,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Kyocera"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "casio",
+			"label": "Casio",
+			"wikidata": "Q217338",
+			"aliases": [
+				"Casio Computer",
+				"G'zOne"
+			],
+			"explain": {
+				"standard": "Entered phones in 2000 with the rugged, water- and shock-resistant G'zOne C303CA"
+			},
+			"link": "https://en.wikipedia.org/wiki/Casio",
+			"facts": {
+				"year": 1957,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Casio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lanix",
+			"label": "Lanix",
+			"wikidata": "Q266556",
+			"aliases": [],
+			"explain": {
+				"standard": "Mexican computer maker that began making mobile phones in 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lanix",
+			"facts": {
+				"country": "MX"
+			},
+			"lookup": {
+				"wiki": "Lanix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fairphone",
+			"label": "Fairphone",
+			"wikidata": "Q5019402",
+			"aliases": [],
+			"explain": {
+				"standard": "Dutch maker of modular phones with parts owners can swap themselves, rated 10 out of 10 for repairability by iFixit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fairphone",
+			"facts": {
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Fairphone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qmobile",
+			"label": "QMobile",
+			"wikidata": "Q6844149",
+			"aliases": [],
+			"explain": {
+				"standard": "Pakistani brand that launched the country's first Android One phone and at its peak sold an estimated million phones a month"
+			},
+			"link": "https://en.wikipedia.org/wiki/QMobile",
+			"facts": {
+				"year": 2009,
+				"country": "PK"
+			},
+			"lookup": {
+				"wiki": "QMobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cherry-mobile",
+			"label": "Cherry Mobile",
+			"wikidata": "Q5092432",
+			"aliases": [
+				"Cherry",
+				"Cherry Philippines"
+			],
+			"explain": {
+				"standard": "Philippine brand started in 2009 by Maynard Ngu, selling China-made phones under its own name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cherry_(brand)",
+			"facts": {
+				"year": 2009,
+				"country": "PH"
+			},
+			"lookup": {
+				"wiki": "Cherry (brand)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "allview",
+			"label": "Allview",
+			"wikidata": "Q55482135",
+			"aliases": [],
+			"explain": {
+				"standard": "Romanian brand based in Brasov, with phones made in China by partner factories"
+			},
+			"link": "https://en.wikipedia.org/wiki/Allview",
+			"facts": {
+				"year": 2002,
+				"country": "RO"
+			},
+			"lookup": {
+				"wiki": "Allview"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "texet",
+			"label": "teXet",
+			"wikidata": "Q4050763",
+			"aliases": [],
+			"explain": {
+				"standard": "Russian electronics maker from Saint Petersburg that also builds simple feature phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/TeXet",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "TeXet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lg",
+			"label": "LG",
+			"wikidata": "Q162345",
+			"aliases": [
+				"LG Electronics",
+				"Goldstar"
+			],
+			"explain": {
+				"standard": "Made phones from 1995 to 2021; its 2007 Prada was called the first capacitive touchscreen phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/LG_Electronics",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "LG Electronics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "doro",
+			"label": "Doro",
+			"wikidata": "Q568229",
+			"aliases": [],
+			"explain": {
+				"standard": "Swedish firm making phones with loud sound and large separate keys for older people"
+			},
+			"link": "https://en.wikipedia.org/wiki/Doro_(company)",
+			"facts": {
+				"year": 1974,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Doro (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sony-ericsson",
+			"label": "Sony Ericsson",
+			"wikidata": "Q376692",
+			"aliases": [
+				"Sony Mobile",
+				"Sony Mobile Communications"
+			],
+			"explain": {
+				"standard": "Sony and Ericsson's joint venture to 2012, behind the Walkman and Cyber-shot branded phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sony_Mobile",
+			"facts": {
+				"year": 2001,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Sony Mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ericsson",
+			"label": "Ericsson",
+			"wikidata": "Q52618",
+			"aliases": [
+				"LM Ericsson"
+			],
+			"explain": {
+				"standard": "Its R380 was the first cellphone to run the Symbian system, and its phone production moved to Sony Ericsson in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ericsson",
+			"facts": {
+				"year": 1876,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Ericsson"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acer",
+			"label": "Acer",
+			"wikidata": "Q481778",
+			"aliases": [
+				"Acer Inc"
+			],
+			"explain": {
+				"standard": "Taiwanese computer maker whose range of laptops, tablets and gaming PCs under the Predator name also includes smartphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acer_Inc.",
+			"facts": {
+				"year": 1976,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Acer Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asus",
+			"label": "Asus",
+			"wikidata": "Q152864",
+			"aliases": [
+				"Asustek",
+				"ZenFone"
+			],
+			"explain": {
+				"standard": "Sells the ZenFone line, and before that made feature phones such as the v70 and Windows Mobile smartphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Asus",
+			"facts": {
+				"year": 1989,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "Asus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "htc",
+			"label": "HTC",
+			"wikidata": "Q186012",
+			"aliases": [
+				"High Tech Computer"
+			],
+			"explain": {
+				"standard": "Began as a maker of notebook computers and in 2010 built the Google Nexus One"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTC",
+			"facts": {
+				"year": 1997,
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "HTC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nothing",
+			"label": "Nothing",
+			"wikidata": "Q110339215",
+			"aliases": [
+				"Nothing Technology",
+				"CMF"
+			],
+			"explain": {
+				"standard": "London company co-founded in 2020 that began with Ear (1) earbuds and put out its first phone, the Phone (1), in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nothing_(company)",
+			"facts": {
+				"year": 2020,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Nothing (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bullitt",
+			"label": "Bullitt Group",
+			"wikidata": "Q16985647",
+			"aliases": [
+				"Bullitt",
+				"CAT Phones"
+			],
+			"explain": {
+				"standard": "British firm behind rugged phones, which in 2021 teamed up with Motorola on drop-proof Moto phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bullitt_Group",
+			"facts": {
+				"year": 2009,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Bullitt Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wileyfox",
+			"label": "Wileyfox",
+			"wikidata": "Q22102031",
+			"aliases": [],
+			"explain": {
+				"standard": "British phone maker founded in 2015 that went into administration in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wileyfox",
+			"facts": {
+				"year": 2015,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Wileyfox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kazam",
+			"label": "Kazam",
+			"wikidata": "Q21071550",
+			"aliases": [],
+			"explain": {
+				"standard": "British phone brand started in 2013 by former HTC staff, which offered free screen replacements"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kazam",
+			"facts": {
+				"year": 2013,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Kazam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blu",
+			"label": "BLU Products",
+			"wikidata": "Q15725666",
+			"aliases": [
+				"BLU",
+				"Blu Mobile"
+			],
+			"explain": {
+				"standard": "Miami company whose name means Bold Like Us, selling cheap phones made by Chinese factories under its label"
+			},
+			"link": "https://en.wikipedia.org/wiki/BLU_Products",
+			"facts": {
+				"year": 2009,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "BLU Products"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "purism",
+			"label": "Purism",
+			"wikidata": "Q28450799",
+			"aliases": [
+				"Purism SPC",
+				"Librem"
+			],
+			"explain": {
+				"standard": "Ships the Librem 5, a phone with hardware switches that shut off its camera, Wi-Fi, Bluetooth and mobile modem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Purism_(company)",
+			"facts": {
+				"year": 2014,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Purism (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "essential",
+			"label": "Essential Products",
+			"wikidata": "Q30093000",
+			"aliases": [
+				"Essential",
+				"Essential Phone"
+			],
+			"explain": {
+				"standard": "Palo Alto firm that made the Essential Phone and a 360 camera for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Essential_Products",
+			"facts": {
+				"year": 2015,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Essential Products"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "palm",
+			"label": "Palm",
+			"wikidata": "Q854437",
+			"aliases": [
+				"Palm Inc",
+				"Treo"
+			],
+			"explain": {
+				"standard": "Made the PalmPilot organiser, then the Treo 600, an early smartphone that sold well"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palm,_Inc.",
+			"facts": {
+				"year": 1992,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Palm, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blackberry-limited",
+			"label": "BlackBerry",
+			"wikidata": "Q502121",
+			"aliases": [
+				"Research In Motion",
+				"RIM"
+			],
+			"explain": {
+				"standard": "Known for BlackBerry phones from 1999; its last, the Key2 LE, came out in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/BlackBerry_Limited",
+			"facts": {
+				"year": 1984,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "BlackBerry Limited"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vinsmart",
+			"label": "VinSmart",
+			"wikidata": "Q61132693",
+			"aliases": [],
+			"explain": {
+				"standard": "Vietnamese firm set up in 2018 whose phones included the Aris, Live and Star lines"
+			},
+			"link": "https://en.wikipedia.org/wiki/VinSmart",
+			"facts": {
+				"year": 2018,
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "VinSmart"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sendo",
+			"label": "Sendo",
+			"wikidata": "Q390732",
+			"aliases": [],
+			"explain": {
+				"standard": "Birmingham firm that sold cheap pay-as-you-go handsets as well as some high-end Symbian smartphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sendo",
+			"facts": {
+				"year": 1998,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Sendo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sagem",
+			"label": "Sagem",
+			"wikidata": "Q1347160",
+			"aliases": [],
+			"explain": {
+				"standard": "French firm that at one point held roughly half of the French market for GSM phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/SAGEM",
+			"facts": {
+				"year": 1924,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "SAGEM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pantech",
+			"label": "Pantech",
+			"wikidata": "Q493163",
+			"aliases": [],
+			"explain": {
+				"standard": "South Korean firm that ranked second among home-market handset makers in 2012, according to Gartner"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pantech",
+			"facts": {
+				"year": 1991,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Pantech"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "razer",
+			"label": "Razer",
+			"wikidata": "Q367412",
+			"aliases": [
+				"Razer Inc",
+				"Razer Phone"
+			],
+			"explain": {
+				"standard": "Makes gaming laptops and accessories, and in 2017 brought out a phone built for gamers, the Razer Phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Razer_Inc.",
+			"facts": {
+				"year": 1998,
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Razer Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nextbit",
+			"label": "Nextbit",
+			"wikidata": "Q22907284",
+			"aliases": [
+				"Nextbit Robin",
+				"Robin"
+			],
+			"explain": {
+				"standard": "Its Robin phone, which kept little-used files in cloud storage, hit its crowdfunding goal in twelve hours in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nextbit_Robin",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Nextbit Robin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "handspring",
+			"label": "Handspring",
+			"wikidata": "Q1575227",
+			"aliases": [],
+			"explain": {
+				"standard": "Started by the people behind the PalmPilot, it made the Treo, which put a phone inside a Palm organiser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Handspring,_Inc.",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Handspring, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wiko",
+			"label": "Wiko",
+			"wikidata": "Q14541544",
+			"aliases": [
+				"Wiko Mobile"
+			],
+			"explain": {
+				"standard": "French brand owned by the Chinese maker Tinno, which sold mostly dual-SIM Android phones and shipped 2.6 million in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wiko",
+			"facts": {
+				"year": 2011,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Wiko"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lyf",
+			"label": "LYF",
+			"wikidata": "Q24589909",
+			"aliases": [
+				"Jio LYF",
+				"Reliance LYF",
+				"Jio LYF Mobile",
+				"Reliance LYF Mobile"
+			],
+			"explain": {
+				"standard": "Smartphone brand of the Jio network, which by early 2016 was India's fifth-biggest smartphone maker"
+			},
+			"link": "https://en.wikipedia.org/wiki/LYF",
+			"facts": {
+				"year": 2015,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "LYF"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pine64",
+			"label": "Pine64",
+			"wikidata": "Q28132320",
+			"aliases": [
+				"PinePhone",
+				"Pine Store"
+			],
+			"explain": {
+				"standard": "Made the PinePhone, a Linux smartphone meant to work with existing Linux-on-phone projects, and later a pricier PinePhone Pro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pine64",
+			"facts": {
+				"year": 2015,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Pine64"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "light-phone",
+			"label": "Light Phone",
+			"wikidata": "Q105123918",
+			"aliases": [
+				"The Light Phone"
+			],
+			"explain": {
+				"standard": "Sells deliberately basic phones built to take up less of your day, and the first one could only make calls"
+			},
+			"link": "https://en.wikipedia.org/wiki/Light_Phone",
+			"facts": {
+				"year": 2014,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Light Phone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dell",
+			"label": "Dell",
+			"wikidata": "Q30873",
+			"aliases": [
+				"Dell Inc",
+				"Dell Venue"
+			],
+			"explain": {
+				"standard": "Better known for computers, it also sold smartphones and tablets, among them the Dell Streak and the Venue range"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dell",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"amazon",
+		"apple",
+		"fujitsu",
+		"google",
+		"hitachi",
+		"huawei",
+		"iqoo",
+		"microsoft",
+		"motorola",
+		"nec",
+		"panasonic",
+		"samsung",
+		"sanyo",
+		"sharp",
+		"siemens",
+		"sony",
+		"toshiba",
+		"xiaomi"
+	]
+}

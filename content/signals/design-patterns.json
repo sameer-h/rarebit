@@ -1,0 +1,148 @@
+{
+	"set": "design-patterns",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"abstract-factory": {
+			"langs": 23,
+			"views": 12804,
+			"so": 257,
+			"links": null
+		},
+		"builder": {
+			"langs": 21,
+			"views": 26448,
+			"so": 242,
+			"links": null
+		},
+		"factory-method": {
+			"langs": 28,
+			"views": 49602,
+			"so": 265,
+			"links": null
+		},
+		"prototype": {
+			"langs": 23,
+			"views": 6456,
+			"so": 58,
+			"links": null
+		},
+		"singleton": {
+			"langs": 32,
+			"views": 73794,
+			"so": 8652,
+			"links": null
+		},
+		"adapter": {
+			"langs": 26,
+			"views": 39600,
+			"so": null,
+			"links": null
+		},
+		"bridge": {
+			"langs": 22,
+			"views": 11760,
+			"so": null,
+			"links": null
+		},
+		"composite": {
+			"langs": 23,
+			"views": 18912,
+			"so": null,
+			"links": null
+		},
+		"decorator": {
+			"langs": 26,
+			"views": 43200,
+			"so": null,
+			"links": null
+		},
+		"facade": {
+			"langs": 26,
+			"views": 43068,
+			"so": 388,
+			"links": null
+		},
+		"flyweight": {
+			"langs": 21,
+			"views": 17430,
+			"so": 89,
+			"links": null
+		},
+		"proxy": {
+			"langs": 20,
+			"views": 16014,
+			"so": 131,
+			"links": null
+		},
+		"chain-of-responsibility": {
+			"langs": 19,
+			"views": 15396,
+			"so": 158,
+			"links": null
+		},
+		"command-pattern": {
+			"langs": 23,
+			"views": 31962,
+			"so": 322,
+			"links": null
+		},
+		"interpreter": {
+			"langs": 17,
+			"views": 8754,
+			"so": null,
+			"links": null
+		},
+		"iterator": {
+			"langs": 17,
+			"views": 7020,
+			"so": null,
+			"links": null
+		},
+		"mediator": {
+			"langs": 18,
+			"views": 16152,
+			"so": null,
+			"links": null
+		},
+		"memento": {
+			"langs": 19,
+			"views": 10398,
+			"so": 76,
+			"links": null
+		},
+		"observer": {
+			"langs": 24,
+			"views": 61746,
+			"so": 1839,
+			"links": null
+		},
+		"state": {
+			"langs": 19,
+			"views": 21360,
+			"so": 217,
+			"links": null
+		},
+		"strategy": {
+			"langs": 22,
+			"views": 61872,
+			"so": 726,
+			"links": null
+		},
+		"template-method": {
+			"langs": 18,
+			"views": 16230,
+			"so": 120,
+			"links": null
+		},
+		"visitor": {
+			"langs": 19,
+			"views": 67866,
+			"so": 791,
+			"links": null
+		}
+	}
+}

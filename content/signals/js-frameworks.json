@@ -1,0 +1,334 @@
+{
+	"set": "js-frameworks",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"react": {
+			"langs": 49,
+			"views": 199878,
+			"so": 473717,
+			"links": null
+		},
+		"angular": {
+			"langs": 24,
+			"views": 108348,
+			"so": 306368,
+			"links": null
+		},
+		"angularjs": {
+			"langs": 33,
+			"views": 36774,
+			"so": 261206,
+			"links": null
+		},
+		"vue": {
+			"langs": 39,
+			"views": 65262,
+			"so": 107901,
+			"links": null
+		},
+		"svelte": {
+			"langs": 20,
+			"views": 42402,
+			"so": 6285,
+			"links": null
+		},
+		"jquery": {
+			"langs": 52,
+			"views": 51708,
+			"so": 1029853,
+			"links": null
+		},
+		"backbone": {
+			"langs": 21,
+			"views": 8514,
+			"so": 20541,
+			"links": null
+		},
+		"ember": {
+			"langs": 14,
+			"views": 10572,
+			"so": 23953,
+			"links": null
+		},
+		"sproutcore": {
+			"langs": 6,
+			"views": 1656,
+			"so": 248,
+			"links": null
+		},
+		"knockout": {
+			"langs": 8,
+			"views": 4320,
+			"so": 20221,
+			"links": null
+		},
+		"mootools": {
+			"langs": 12,
+			"views": 5820,
+			"so": 2570,
+			"links": null
+		},
+		"prototype-js": {
+			"langs": 18,
+			"views": 3054,
+			"so": 2760,
+			"links": null
+		},
+		"scriptaculous": {
+			"langs": 9,
+			"views": 630,
+			"so": 363,
+			"links": null
+		},
+		"dojo": {
+			"langs": 16,
+			"views": 3666,
+			"so": 9183,
+			"links": null
+		},
+		"extjs": {
+			"langs": 16,
+			"views": 9090,
+			"so": 24795,
+			"links": null
+		},
+		"qooxdoo": {
+			"langs": 9,
+			"views": 1206,
+			"so": 527,
+			"links": null
+		},
+		"enyo": {
+			"langs": 3,
+			"views": 2214,
+			"so": 195,
+			"links": null
+		},
+		"gwt": {
+			"langs": 29,
+			"views": 11958,
+			"so": 20743,
+			"links": null
+		},
+		"apache-royale": {
+			"langs": 1,
+			"views": 6456,
+			"so": 64,
+			"links": null
+		},
+		"htmx": {
+			"langs": 5,
+			"views": 28566,
+			"so": 602,
+			"links": null
+		},
+		"jqwidgets": {
+			"langs": 1,
+			"views": 900,
+			"so": null,
+			"links": null
+		},
+		"openui5": {
+			"langs": 7,
+			"views": 2400,
+			"so": null,
+			"links": null
+		},
+		"webix": {
+			"langs": 2,
+			"views": 1398,
+			"so": 320,
+			"links": null
+		},
+		"zk": {
+			"langs": 9,
+			"views": 4278,
+			"so": 1175,
+			"links": null
+		},
+		"nextjs": {
+			"langs": 24,
+			"views": 134838,
+			"so": 41490,
+			"links": null
+		},
+		"react-router": {
+			"langs": 2,
+			"views": 7758,
+			"so": 20532,
+			"links": null
+		},
+		"polymer": {
+			"langs": 8,
+			"views": 3720,
+			"so": 8254,
+			"links": null
+		},
+		"jquery-ui": {
+			"langs": 14,
+			"views": 5376,
+			"so": 39576,
+			"links": null
+		},
+		"jquery-mobile": {
+			"langs": 13,
+			"views": 2094,
+			"so": 22418,
+			"links": null
+		},
+		"bootstrap": {
+			"langs": 46,
+			"views": 66618,
+			"so": 102653,
+			"links": null
+		},
+		"foundation": {
+			"langs": null,
+			"views": 3918,
+			"so": 5106,
+			"links": null
+		},
+		"winjs": {
+			"langs": 6,
+			"views": 2766,
+			"so": 1687,
+			"links": null
+		},
+		"glow": {
+			"langs": 3,
+			"views": 282,
+			"so": 187,
+			"links": null
+		},
+		"lively-kernel": {
+			"langs": 2,
+			"views": 1422,
+			"so": null,
+			"links": null
+		},
+		"yui": {
+			"langs": 11,
+			"views": 6918,
+			"so": 1775,
+			"links": null
+		},
+		"echo": {
+			"langs": null,
+			"views": 1092,
+			"so": 4,
+			"links": null
+		},
+		"express": {
+			"langs": 26,
+			"views": 21594,
+			"so": 94704,
+			"links": null
+		},
+		"meteor": {
+			"langs": 13,
+			"views": 6360,
+			"so": 29005,
+			"links": null
+		},
+		"nuxt": {
+			"langs": 14,
+			"views": 11484,
+			"so": 12978,
+			"links": null
+		},
+		"mochikit": {
+			"langs": 6,
+			"views": 714,
+			"so": 2,
+			"links": null
+		},
+		"spry": {
+			"langs": 6,
+			"views": 588,
+			"so": 125,
+			"links": null
+		},
+		"jsrender": {
+			"langs": 1,
+			"views": 264,
+			"so": 472,
+			"links": null
+		},
+		"sencha-touch": {
+			"langs": 4,
+			"views": 1692,
+			"so": 4722,
+			"links": null
+		},
+		"preact": {
+			"langs": 0,
+			"views": null,
+			"so": 581,
+			"links": null
+		},
+		"astro": {
+			"langs": 3,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fresh": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gatsby": {
+			"langs": 4,
+			"views": 4440,
+			"so": 5826,
+			"links": null
+		},
+		"solid": {
+			"langs": 2,
+			"views": null,
+			"so": 323,
+			"links": null
+		},
+		"mithril": {
+			"langs": null,
+			"views": null,
+			"so": 264,
+			"links": null
+		},
+		"lit": {
+			"langs": null,
+			"views": null,
+			"so": 401,
+			"links": null
+		},
+		"stencil": {
+			"langs": null,
+			"views": null,
+			"so": 762,
+			"links": null
+		},
+		"riot": {
+			"langs": null,
+			"views": null,
+			"so": 224,
+			"links": null
+		},
+		"inferno": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"aurelia": {
+			"langs": null,
+			"views": null,
+			"so": 3405,
+			"links": null
+		}
+	}
+}

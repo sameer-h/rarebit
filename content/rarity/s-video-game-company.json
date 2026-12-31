@@ -1,0 +1,1554 @@
+{
+	"prompt": "s-video-game-company",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "nintendo",
+			"signals": {
+				"panel": 1,
+				"views": 0.990099,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 0.998493,
+			"rank": 0,
+			"share": 0.275245,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "rockstar-games",
+			"signals": {
+				"panel": 0.970297,
+				"views": 1,
+				"langs": 0.960396,
+				"crowd": 0.980198
+			},
+			"composite": 0.984331,
+			"rank": 1,
+			"share": 0.134627,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "electronic-arts",
+			"signals": {
+				"panel": 0.990099,
+				"views": 0.940594,
+				"langs": 0.970297,
+				"crowd": 0.990099
+			},
+			"composite": 0.980155,
+			"rank": 2,
+			"share": 0.084053,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ubisoft",
+			"signals": {
+				"panel": 0.980198,
+				"views": 0.910891,
+				"langs": 0.940594,
+				"crowd": 0.970297
+			},
+			"composite": 0.963022,
+			"rank": 3,
+			"share": 0.059122,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "valve",
+			"signals": {
+				"panel": 0.910891,
+				"views": 0.980198,
+				"langs": 0.990099,
+				"crowd": 0.935644
+			},
+			"composite": 0.959363,
+			"rank": 4,
+			"share": 0.044642,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sega",
+			"signals": {
+				"panel": 0.950495,
+				"views": 0.950495,
+				"langs": 0.980198,
+				"crowd": 0.915842
+			},
+			"composite": 0.956694,
+			"rank": 5,
+			"share": 0.035332,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "epic-games",
+			"signals": {
+				"panel": 0.940594,
+				"views": 0.920792,
+				"langs": 0.89604,
+				"crowd": 0.935644
+			},
+			"composite": 0.931253,
+			"rank": 6,
+			"share": 0.028918,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sony-interactive-entertainment",
+			"signals": {
+				"panel": 0.960396,
+				"views": 0.881188,
+				"langs": 0.871287,
+				"crowd": 0.915842
+			},
+			"composite": 0.929359,
+			"rank": 7,
+			"share": 0.024269,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "blizzard-entertainment",
+			"signals": {
+				"panel": 0.930693,
+				"views": 0.752475,
+				"langs": 0.950495,
+				"crowd": 0.955446
+			},
+			"composite": 0.917929,
+			"rank": 8,
+			"share": 0.02077,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "capcom",
+			"signals": {
+				"panel": 0.876238,
+				"views": 0.930693,
+				"langs": 0.915842,
+				"crowd": 0.861386
+			},
+			"composite": 0.90297,
+			"rank": 9,
+			"share": 0.018054,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "activision",
+			"signals": {
+				"panel": 0.920792,
+				"views": 0.782178,
+				"langs": 0.915842,
+				"crowd": 0.891089
+			},
+			"composite": 0.893672,
+			"rank": 10,
+			"share": 0.015895,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "square-enix",
+			"signals": {
+				"panel": 0.876238,
+				"views": 0.891089,
+				"langs": 0.861386,
+				"crowd": 0.861386
+			},
+			"composite": 0.878433,
+			"rank": 11,
+			"share": 0.014144,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "konami",
+			"signals": {
+				"panel": 0.836634,
+				"views": 0.831683,
+				"langs": 0.930693,
+				"crowd": 0.831683
+			},
+			"composite": 0.874645,
+			"rank": 12,
+			"share": 0.012699,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "take-two-interactive",
+			"signals": {
+				"panel": 0.767327,
+				"views": 0.960396,
+				"langs": 0.772277,
+				"crowd": 0.831683
+			},
+			"composite": 0.866982,
+			"rank": 13,
+			"share": 0.01149,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "xbox-game-studios",
+			"signals": {
+				"panel": 0.90099,
+				"views": 0.60396,
+				"langs": 0.752475,
+				"crowd": 0.955446
+			},
+			"composite": 0.863991,
+			"rank": 14,
+			"share": 0.010466,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mojang-studios",
+			"signals": {
+				"panel": 0.836634,
+				"views": 0.861386,
+				"langs": 0.89604,
+				"crowd": 0.782178
+			},
+			"composite": 0.85551,
+			"rank": 15,
+			"share": 0.009589,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bethesda-softworks",
+			"signals": {
+				"panel": 0.836634,
+				"views": 0.821782,
+				"langs": 0.821782,
+				"crowd": 0.881188
+			},
+			"composite": 0.854068,
+			"rank": 16,
+			"share": 0.008831,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "riot-games",
+			"signals": {
+				"panel": 0.891089,
+				"views": 0.762376,
+				"langs": 0.678218,
+				"crowd": 0.90099
+			},
+			"composite": 0.850366,
+			"rank": 17,
+			"share": 0.00817,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "atari",
+			"signals": {
+				"panel": 0.836634,
+				"views": 0.693069,
+				"langs": 0.851485,
+				"crowd": 0.831683
+			},
+			"composite": 0.820146,
+			"rank": 18,
+			"share": 0.007589,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "naughty-dog",
+			"signals": {
+				"panel": 0.688119,
+				"views": 0.90099,
+				"langs": 0.752475,
+				"crowd": 0.782178
+			},
+			"composite": 0.809384,
+			"rank": 19,
+			"share": 0.007076,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "fromsoftware",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.970297,
+				"langs": 0.519802,
+				"crowd": 0.782178
+			},
+			"composite": 0.795523,
+			"rank": 20,
+			"share": 0.00662,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "activision-blizzard",
+			"signals": {
+				"panel": 0.836634,
+				"views": 0.712871,
+				"langs": 0.79703,
+				"crowd": 0.70297
+			},
+			"composite": 0.788571,
+			"rank": 21,
+			"share": 0.006211,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bungie",
+			"signals": {
+				"panel": 0.688119,
+				"views": 0.841584,
+				"langs": 0.519802,
+				"crowd": 0.782178
+			},
+			"composite": 0.754197,
+			"rank": 22,
+			"share": 0.005845,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "roblox-corporation",
+			"signals": {
+				"panel": 0.836634,
+				"views": 0.772277,
+				"langs": 0.277228,
+				"crowd": 0.782178
+			},
+			"composite": 0.748795,
+			"rank": 23,
+			"share": 0.005513,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bandai-namco-entertainment",
+			"signals": {
+				"panel": 0.767327,
+				"views": 0.653465,
+				"langs": 0.678218,
+				"crowd": 0.782178
+			},
+			"composite": 0.746319,
+			"rank": 24,
+			"share": 0.005213,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "supercell",
+			"signals": {
+				"panel": 0.767327,
+				"views": 0.475248,
+				"langs": 0.881188,
+				"crowd": 0.608911
+			},
+			"composite": 0.741972,
+			"rank": 25,
+			"share": 0.00494,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "2k",
+			"signals": {
+				"panel": 0.767327,
+				"views": 0.594059,
+				"langs": 0.678218,
+				"crowd": 0.70297
+			},
+			"composite": 0.71836,
+			"rank": 26,
+			"share": 0.00469,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cd-projekt",
+			"signals": {
+				"panel": 0.722772,
+				"views": 0.247525,
+				"langs": 0.70297,
+				"crowd": 0.861386
+			},
+			"composite": 0.714938,
+			"rank": 27,
+			"share": 0.004461,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "id-software",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.683168,
+				"langs": 0.841584,
+				"crowd": 0.70297
+			},
+			"composite": 0.706586,
+			"rank": 28,
+			"share": 0.004251,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "insomniac-games",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.80198,
+				"langs": 0.594059,
+				"crowd": 0.608911
+			},
+			"composite": 0.696814,
+			"rank": 29,
+			"share": 0.004057,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "game-freak",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.792079,
+				"langs": 0.722772,
+				"crowd": 0.70297
+			},
+			"composite": 0.693844,
+			"rank": 30,
+			"share": 0.003878,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pokemon-company",
+			"signals": {
+				"panel": 0.767327,
+				"views": 0.633663,
+				"langs": 0.678218,
+				"crowd": 0.524752
+			},
+			"composite": 0.691842,
+			"rank": 31,
+			"share": 0.003712,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bioware",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.643564,
+				"langs": 0.722772,
+				"crowd": 0.70297
+			},
+			"composite": 0.681791,
+			"rank": 32,
+			"share": 0.003558,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "namco",
+			"signals": {
+				"panel": 0.688119,
+				"views": 0.485149,
+				"langs": 0.79703,
+				"crowd": 0.524752
+			},
+			"composite": 0.673332,
+			"rank": 33,
+			"share": 0.003414,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "netease",
+			"signals": {
+				"panel": 0.722772,
+				"views": 0.722772,
+				"langs": 0.475248,
+				"crowd": 0.524752
+			},
+			"composite": 0.656479,
+			"rank": 34,
+			"share": 0.00328,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zynga",
+			"signals": {
+				"panel": 0.767327,
+				"views": 0.49505,
+				"langs": 0.277228,
+				"crowd": 0.70297
+			},
+			"composite": 0.654477,
+			"rank": 35,
+			"share": 0.003155,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tencent-games",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.366337,
+				"langs": 0.148515,
+				"crowd": 0.782178
+			},
+			"composite": 0.652518,
+			"rank": 36,
+			"share": 0.003038,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "obsidian-entertainment",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.851485,
+				"langs": 0.648515,
+				"crowd": 0.608911
+			},
+			"composite": 0.649892,
+			"rank": 37,
+			"share": 0.002928,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "mihoyo",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.742574,
+				"langs": 0.277228,
+				"crowd": 0.70297
+			},
+			"composite": 0.648558,
+			"rank": 38,
+			"share": 0.002825,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gameloft",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.425743,
+				"langs": 0.79703,
+				"crowd": 0.524752
+			},
+			"composite": 0.647417,
+			"rank": 39,
+			"share": 0.002728,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rovio-entertainment",
+			"signals": {
+				"panel": 0.688119,
+				"views": 0.415842,
+				"langs": 0.623762,
+				"crowd": 0.70297
+			},
+			"composite": 0.646018,
+			"rank": 40,
+			"share": 0.002636,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "remedy-entertainment",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.871287,
+				"langs": 0.376238,
+				"crowd": 0.608911
+			},
+			"composite": 0.6257,
+			"rank": 41,
+			"share": 0.00255,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "infinity-ward",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.554455,
+				"langs": 0.79703,
+				"crowd": 0.242574
+			},
+			"composite": 0.615476,
+			"rank": 42,
+			"share": 0.002468,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "square",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.455446,
+				"langs": 0.623762,
+				"crowd": 0.70297
+			},
+			"composite": 0.603831,
+			"rank": 43,
+			"share": 0.002391,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "paradox-interactive",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.574257,
+				"langs": 0.831683,
+				"crowd": 0.608911
+			},
+			"composite": 0.590314,
+			"rank": 44,
+			"share": 0.002318,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "telltale-games",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.811881,
+				"langs": 0.475248,
+				"crowd": 0.242574
+			},
+			"composite": 0.588592,
+			"rank": 45,
+			"share": 0.002248,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "king",
+			"signals": {
+				"panel": 0.722772,
+				"views": 0.326733,
+				"langs": 0.277228,
+				"crowd": 0.608911
+			},
+			"composite": 0.587473,
+			"rank": 46,
+			"share": 0.002182,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rare",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.732673,
+				"langs": 0.564356,
+				"crowd": 0.242574
+			},
+			"composite": 0.563625,
+			"rank": 47,
+			"share": 0.002119,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "maxis",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.237624,
+				"langs": 0.752475,
+				"crowd": 0.242574
+			},
+			"composite": 0.548472,
+			"rank": 48,
+			"share": 0.00206,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "respawn-entertainment",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.544554,
+				"langs": 0.376238,
+				"crowd": 0.608911
+			},
+			"composite": 0.541864,
+			"rank": 49,
+			"share": 0.002003,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "larian-studios",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.70297,
+				"langs": 0.212871,
+				"crowd": 0.608911
+			},
+			"composite": 0.529703,
+			"rank": 50,
+			"share": 0.001949,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "warner-bros-games",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.287129,
+				"langs": 0.376238,
+				"crowd": 0.524752
+			},
+			"composite": 0.521632,
+			"rank": 51,
+			"share": 0.001897,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gearbox-software",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.346535,
+				"langs": 0.376238,
+				"crowd": 0.608911
+			},
+			"composite": 0.511731,
+			"rank": 52,
+			"share": 0.001847,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "crytek",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.277228,
+				"langs": 0.594059,
+				"crowd": 0.524752
+			},
+			"composite": 0.507878,
+			"rank": 53,
+			"share": 0.0018,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nexon",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.613861,
+				"langs": 0.475248,
+				"crowd": 0.242574
+			},
+			"composite": 0.499053,
+			"rank": 54,
+			"share": 0.001755,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "krafton",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.663366,
+				"langs": 0.277228,
+				"crowd": 0.242574
+			},
+			"composite": 0.497331,
+			"rank": 55,
+			"share": 0.001712,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "embracer-group",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.623762,
+				"langs": 0.188119,
+				"crowd": 0.608911
+			},
+			"composite": 0.490874,
+			"rank": 56,
+			"share": 0.00167,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "popcap-games",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.336634,
+				"langs": 0.445545,
+				"crowd": 0.242574
+			},
+			"composite": 0.486074,
+			"rank": 57,
+			"share": 0.00163,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "taito",
+			"signals": {
+				"panel": 0.618812,
+				"views": 0.217822,
+				"langs": 0.594059,
+				"crowd": 0.242574
+			},
+			"composite": 0.486074,
+			"rank": 58,
+			"share": 0.001592,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "santa-monica-studio",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.514851,
+				"langs": 0.277228,
+				"crowd": 0.524752
+			},
+			"composite": 0.484675,
+			"rank": 59,
+			"share": 0.001555,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "thq",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.524752,
+				"langs": 0.564356,
+				"crowd": 0.242574
+			},
+			"composite": 0.481489,
+			"rank": 60,
+			"share": 0.00152,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "treyarch",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.316832,
+				"langs": 0.722772,
+				"crowd": 0.242574
+			},
+			"composite": 0.472062,
+			"rank": 61,
+			"share": 0.001486,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sierra-entertainment",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.584158,
+				"langs": 0.623762,
+				"crowd": 0.242574
+			},
+			"composite": 0.470986,
+			"rank": 62,
+			"share": 0.001453,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "wizards-of-the-coast",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.673267,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.469264,
+			"rank": 63,
+			"share": 0.001422,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "midway-games",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.534653,
+				"langs": 0.564356,
+				"crowd": 0.242574
+			},
+			"composite": 0.438399,
+			"rank": 64,
+			"share": 0.001392,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zenimax-media",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.564356,
+				"langs": 0.519802,
+				"crowd": 0.242574
+			},
+			"composite": 0.437495,
+			"rank": 65,
+			"share": 0.001362,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "snk",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.465347,
+				"langs": 0.445545,
+				"crowd": 0.242574
+			},
+			"composite": 0.435708,
+			"rank": 66,
+			"share": 0.001334,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "garena",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.50495,
+				"langs": 0.227723,
+				"crowd": 0.242574
+			},
+			"composite": 0.419673,
+			"rank": 67,
+			"share": 0.001307,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "codemasters",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.39604,
+				"langs": 0.519802,
+				"crowd": 0.242574
+			},
+			"composite": 0.398515,
+			"rank": 68,
+			"share": 0.001281,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "wargaming",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.19802,
+				"langs": 0.445545,
+				"crowd": 0.242574
+			},
+			"composite": 0.395028,
+			"rank": 69,
+			"share": 0.001255,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "koei-tecmo",
+			"signals": {
+				"panel": 0.490099,
+				"views": 0.29703,
+				"langs": 0.212871,
+				"crowd": 0.242574
+			},
+			"composite": 0.381769,
+			"rank": 70,
+			"share": 0.001231,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ensemble-studios",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.138614,
+				"langs": 0.648515,
+				"crowd": 0.242574
+			},
+			"composite": 0.379875,
+			"rank": 71,
+			"share": 0.001207,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "interplay-entertainment",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.267327,
+				"langs": 0.519802,
+				"crowd": 0.242574
+			},
+			"composite": 0.378928,
+			"rank": 72,
+			"share": 0.001184,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "guerrilla-games",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.445545,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.366294,
+			"rank": 73,
+			"share": 0.001162,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "crystal-dynamics",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.435644,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.361817,
+			"rank": 74,
+			"share": 0.001141,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "eidos-interactive",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.405941,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.348386,
+			"rank": 75,
+			"share": 0.00112,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cygames",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.376238,
+				"langs": 0.173267,
+				"crowd": 0.242574
+			},
+			"composite": 0.310245,
+			"rank": 76,
+			"share": 0.0011,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "black-isle-studios",
+			"signals": {
+				"panel": 0.044554,
+				"views": 0.188119,
+				"langs": 0.519802,
+				"crowd": 0.242574
+			},
+			"composite": 0.302992,
+			"rank": 77,
+			"share": 0.00108,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hal-laboratory",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.386139,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.293629,
+			"rank": 78,
+			"share": 0.001061,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "scopely",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.356436,
+				"langs": 0.054455,
+				"crowd": 0.242574
+			},
+			"composite": 0.286827,
+			"rank": 79,
+			"share": 0.001043,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "microprose",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.227723,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.278605,
+			"rank": 80,
+			"share": 0.001025,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "westwood-studios",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.207921,
+				"langs": 0.376238,
+				"crowd": 0.242574
+			},
+			"composite": 0.275592,
+			"rank": 81,
+			"share": 0.001007,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "netmarble",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.168317,
+				"langs": 0.19802,
+				"crowd": 0.242574
+			},
+			"composite": 0.260827,
+			"rank": 82,
+			"share": 0.000991,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ncsoft",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.09901,
+				"langs": 0.277228,
+				"crowd": 0.242574
+			},
+			"composite": 0.259923,
+			"rank": 83,
+			"share": 0.000974,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "raven-software",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.306931,
+				"langs": 0.277228,
+				"crowd": 0.242574
+			},
+			"composite": 0.257813,
+			"rank": 84,
+			"share": 0.000958,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "playrix",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.178218,
+				"langs": 0.138614,
+				"crowd": 0.242574
+			},
+			"composite": 0.255101,
+			"rank": 85,
+			"share": 0.000943,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "voodoo",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.108911,
+				"langs": 0.113861,
+				"crowd": 0.242574
+			},
+			"composite": 0.241541,
+			"rank": 86,
+			"share": 0.000928,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hudson-soft",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.257426,
+				"langs": 0.277228,
+				"crowd": 0.242574
+			},
+			"composite": 0.241369,
+			"rank": 87,
+			"share": 0.000913,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "playtika",
+			"signals": {
+				"panel": 0.306931,
+				"views": 0.079208,
+				"langs": 0.074257,
+				"crowd": 0.242574
+			},
+			"composite": 0.2322,
+			"rank": 88,
+			"share": 0.000899,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kingsoft",
+			"signals": {
+				"panel": 0.168317,
+				"views": 0.069307,
+				"langs": 0.173267,
+				"crowd": 0.242574
+			},
+			"composite": 0.18969,
+			"rank": 89,
+			"share": 0.000885,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "perfect-world",
+			"signals": {
+				"panel": 0.089109,
+				"views": 0.148515,
+				"langs": 0.158416,
+				"crowd": 0.242574
+			},
+			"composite": 0.18065,
+			"rank": 90,
+			"share": 0.000871,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dream-games",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.158416,
+				"langs": 0,
+				"crowd": 0.242574
+			},
+			"composite": 0.170103,
+			"rank": 91,
+			"share": 0.000858,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "smilegate",
+			"signals": {
+				"panel": 0.089109,
+				"views": 0.128713,
+				"langs": 0.089109,
+				"crowd": 0.242574
+			},
+			"composite": 0.169199,
+			"rank": 92,
+			"share": 0.000845,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "aristocrat",
+			"signals": {
+				"panel": 0.064356,
+				"views": 0.089109,
+				"langs": 0.113861,
+				"crowd": 0.242574
+			},
+			"composite": 0.160159,
+			"rank": 93,
+			"share": 0.000833,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "moon-active",
+			"signals": {
+				"panel": 0.118812,
+				"views": 0.029703,
+				"langs": 0.024752,
+				"crowd": 0.242574
+			},
+			"composite": 0.15353,
+			"rank": 94,
+			"share": 0.000821,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kakao-games",
+			"signals": {
+				"panel": 0.044554,
+				"views": 0.049505,
+				"langs": 0.128713,
+				"crowd": 0.242574
+			},
+			"composite": 0.151119,
+			"rank": 95,
+			"share": 0.000809,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "funplus",
+			"signals": {
+				"panel": 0.089109,
+				"views": 0.059406,
+				"langs": 0.009901,
+				"crowd": 0.242574
+			},
+			"composite": 0.14901,
+			"rank": 96,
+			"share": 0.000797,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "com2us",
+			"signals": {
+				"panel": 0.064356,
+				"views": 0.039604,
+				"langs": 0.054455,
+				"crowd": 0.242574
+			},
+			"composite": 0.145394,
+			"rank": 97,
+			"share": 0.000786,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "keywords-studios",
+			"signals": {
+				"panel": 0.009901,
+				"views": 0.118812,
+				"langs": 0.039604,
+				"crowd": 0.242574
+			},
+			"composite": 0.142381,
+			"rank": 98,
+			"share": 0.000775,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "netdragon",
+			"signals": {
+				"panel": 0.029703,
+				"views": 0.009901,
+				"langs": 0.074257,
+				"crowd": 0.242574
+			},
+			"composite": 0.134847,
+			"rank": 99,
+			"share": 0.000764,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wemade",
+			"signals": {
+				"panel": 0.009901,
+				"views": 0,
+				"langs": 0.09901,
+				"crowd": 0.242574
+			},
+			"composite": 0.131533,
+			"rank": 100,
+			"share": 0.000754,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "37games",
+			"signals": {
+				"panel": 0.009901,
+				"views": 0.019802,
+				"langs": 0.024752,
+				"crowd": 0.242574
+			},
+			"composite": 0.125506,
+			"rank": 101,
+			"share": 0.000743,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

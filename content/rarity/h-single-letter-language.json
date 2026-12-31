@@ -1,0 +1,266 @@
+{
+	"prompt": "h-single-letter-language",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "c",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"so": 0.933333,
+				"crowd": 1
+			},
+			"composite": 0.991026,
+			"rank": 0,
+			"share": 0.289962,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "r-language",
+			"signals": {
+				"panel": 0.933333,
+				"views": 0.933333,
+				"langs": 0.933333,
+				"so": 1,
+				"crowd": 0.933333
+			},
+			"composite": 0.962308,
+			"rank": 1,
+			"share": 0.157081,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "d-language",
+			"signals": {
+				"panel": 0.866667,
+				"views": 0.8,
+				"langs": 0.866667,
+				"so": 0.266667,
+				"crowd": 0.866667
+			},
+			"composite": 0.780513,
+			"rank": 2,
+			"share": 0.104898,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "j-language",
+			"signals": {
+				"panel": 0.8,
+				"views": 0.6,
+				"langs": 0.666667,
+				"so": 0.8,
+				"crowd": 0.8
+			},
+			"composite": 0.765897,
+			"rank": 3,
+			"share": 0.077588,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "b",
+			"signals": {
+				"panel": 0.733333,
+				"views": 0.866667,
+				"langs": 0.8,
+				"so": 0.266667,
+				"crowd": 0.666667
+			},
+			"composite": 0.719487,
+			"rank": 4,
+			"share": 0.060984,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "k-language",
+			"signals": {
+				"panel": 0.6,
+				"views": 0.466667,
+				"langs": 0.4,
+				"so": 0.666667,
+				"crowd": 0.733333
+			},
+			"composite": 0.632821,
+			"rank": 5,
+			"share": 0.049906,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "s-language",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.666667,
+				"langs": 0.733333,
+				"so": 0.266667,
+				"crowd": 0.6
+			},
+			"composite": 0.631026,
+			"rank": 6,
+			"share": 0.042032,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "q-language",
+			"signals": {
+				"panel": 0.533333,
+				"views": 0.4,
+				"langs": 0.2,
+				"so": 0.866667,
+				"crowd": 0.4
+			},
+			"composite": 0.601026,
+			"rank": 7,
+			"share": 0.03617,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mumps",
+			"signals": {
+				"panel": 0.2,
+				"views": 0.733333,
+				"langs": 0.6,
+				"so": 0.733333,
+				"crowd": 0.233333
+			},
+			"composite": 0.534103,
+			"rank": 8,
+			"share": 0.031651,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "v-language",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.533333,
+				"langs": 0.466667,
+				"so": 0.6,
+				"crowd": 0.533333
+			},
+			"composite": 0.509359,
+			"rank": 9,
+			"share": 0.028069,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "e-language",
+			"signals": {
+				"panel": 0.4,
+				"views": 0.266667,
+				"langs": 0.533333,
+				"so": 0.266667,
+				"crowd": 0.4
+			},
+			"composite": 0.429231,
+			"rank": 10,
+			"share": 0.025166,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "f-language",
+			"signals": {
+				"panel": 0.466667,
+				"views": 0.333333,
+				"langs": 0.2,
+				"so": 0.266667,
+				"crowd": 0.4
+			},
+			"composite": 0.382308,
+			"rank": 11,
+			"share": 0.02277,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "t-language",
+			"signals": {
+				"panel": 0.133333,
+				"views": 0.133333,
+				"langs": 0.333333,
+				"so": 0.266667,
+				"crowd": 0.233333
+			},
+			"composite": 0.254359,
+			"rank": 12,
+			"share": 0.020761,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "p-language",
+			"signals": {
+				"panel": 0.3,
+				"views": 0.2,
+				"langs": 0.033333,
+				"so": 0.266667,
+				"crowd": 0.1
+			},
+			"composite": 0.219231,
+			"rank": 13,
+			"share": 0.019055,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "e-verification-language",
+			"signals": {
+				"panel": 0.066667,
+				"views": 0.066667,
+				"langs": 0.2,
+				"so": 0.266667,
+				"crowd": 0
+			},
+			"composite": 0.160769,
+			"rank": 14,
+			"share": 0.017589,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "language-h",
+			"signals": {
+				"panel": 0,
+				"views": 0,
+				"langs": 0.033333,
+				"so": 0.266667,
+				"crowd": 0.1
+			},
+			"composite": 0.136538,
+			"rank": 15,
+			"share": 0.016318,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		}
+	]
+}

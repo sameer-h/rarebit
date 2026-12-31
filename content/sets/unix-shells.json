@@ -1,0 +1,557 @@
+{
+	"id": "unix-shells",
+	"title": "Unix shells",
+	"rule": "curated",
+	"scope": "A command-line shell that English Wikipedia's article calls a Unix shell, or that one of its lists of Unix shells names (the articles Unix shell, Shell script and Bash, and the list of command-line interpreters), including shell modes and forks with their own entry there, but not terminal emulators, remote-login programs or graphical shells.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "bash",
+			"label": "Bash",
+			"wikidata": "Q189248",
+			"aliases": [
+				"Bourne Again shell",
+				"GNU Bash",
+				"bahs",
+				"bassh"
+			],
+			"explain": {
+				"hard": "Short for Bourne Again SHell, a free Bourne shell replacement made in 1989 for the GNU project; a common Linux default login shell"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Bash (Unix shell)",
+				"so": "bash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "c-shell",
+			"label": "C shell",
+			"wikidata": "Q1064516",
+			"aliases": [
+				"csh"
+			],
+			"explain": {
+				"hard": "Borrowed C's syntax for its scripting language and added history, aliases and job control for typing at a terminal; written by Bill Joy"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_shell",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "C shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tcsh",
+			"label": "Tcsh",
+			"wikidata": "Q306031",
+			"aliases": [
+				"TENEX C shell",
+				"tee-see-shell",
+				"tsch"
+			],
+			"explain": {
+				"hard": "Adds filename and command completion and line editing, ideas taken from the TENEX system, to the C shell while staying compatible with it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tcsh",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Tcsh",
+				"so": "tcsh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "korn-shell",
+			"label": "KornShell",
+			"wikidata": "Q204222",
+			"aliases": [
+				"ksh",
+				"ksh93",
+				"ksh88"
+			],
+			"explain": {
+				"hard": "Joined Bourne shell syntax to C shell job control; its ksh88 version became the basis of the POSIX shell standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/KornShell",
+			"facts": {
+				"year": 1983,
+				"namedAfter": "David Korn"
+			},
+			"lookup": {
+				"wiki": "KornShell",
+				"so": "ksh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "almquist-shell",
+			"label": "Almquist shell",
+			"wikidata": "Q2641209",
+			"aliases": [
+				"ash",
+				"Kenneth Almquist's shell"
+			],
+			"explain": {
+				"hard": "A lightweight clone of the System V Bourne shell that replaced the original in BSD Unix; derivatives are still /bin/sh on FreeBSD and NetBSD"
+			},
+			"link": "https://en.wikipedia.org/wiki/Almquist_shell",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Almquist shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dash",
+			"label": "Debian Almquist shell",
+			"wikidata": "Q1144911",
+			"aliases": [
+				"dash",
+				"Debian ash"
+			],
+			"explain": {
+				"hard": "Debian's port of ash; Ubuntu made it the default /bin/sh in 2006 so that boot-time scripts would run faster than under Bash"
+			},
+			"link": "https://en.wikipedia.org/wiki/Almquist_shell#Dash",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "thompson-shell",
+			"label": "Thompson shell",
+			"wikidata": "Q3555576",
+			"aliases": [
+				"tsh",
+				"Ken Thompson shell"
+			],
+			"explain": {
+				"hard": "Ken Thompson's 1971 command interpreter for early Unix, so bare that even if and goto were separate programs rather than built-in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thompson_shell",
+			"facts": {
+				"year": 1971,
+				"namedAfter": "Ken Thompson"
+			},
+			"lookup": {
+				"wiki": "Thompson shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pwb-shell",
+			"label": "PWB shell",
+			"wikidata": "Q7121160",
+			"aliases": [
+				"Mashey shell",
+				"Programmer's Workbench shell"
+			],
+			"explain": {
+				"hard": "Mashey's extension of the Thompson shell with variables and loops; Version 7 Unix replaced it with the Bourne shell in 1979"
+			},
+			"link": "https://en.wikipedia.org/wiki/PWB_shell",
+			"facts": {
+				"namedAfter": "Programmer's Workbench"
+			},
+			"lookup": {
+				"wiki": "PWB shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rc-shell",
+			"label": "rc",
+			"wikidata": "Q1050629",
+			"aliases": [
+				"rc shell",
+				"run commands shell"
+			],
+			"explain": {
+				"hard": "Tom Duff's shell for Plan 9 and Version 10 Unix, with C-like control structures and variables that are all lists of strings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rc_(Unix_shell)",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Rc (Unix shell)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scsh",
+			"label": "Scsh",
+			"wikidata": "Q7439368",
+			"aliases": [
+				"Scheme shell"
+			],
+			"explain": {
+				"hard": "Built on the Scheme 48 interpreter, it turns POSIX shell features like redirection into a Scheme programming interface"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scsh",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Scsh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hamilton-c-shell",
+			"label": "Hamilton C shell",
+			"wikidata": "Q5644861",
+			"aliases": [
+				"Hamilton csh",
+				"Hamilton C"
+			],
+			"explain": {
+				"hard": "A C shell clone written from scratch with no borrowed code, shipped first for OS/2 in 1988, then for Windows NT in 1992"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hamilton_C_shell",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Hamilton C shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stand-alone-shell",
+			"label": "Stand-alone shell",
+			"wikidata": "Q2869650",
+			"aliases": [
+				"sash"
+			],
+			"explain": {
+				"hard": "Links its built-in commands such as cp statically, so it still works for repairs when the system's shared libraries are corrupted"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stand-alone_shell",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stand-alone shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "restricted-shell",
+			"label": "Restricted shell",
+			"wikidata": "Q7316308",
+			"aliases": [
+				"rbash",
+				"restricted bash",
+				"Bash restricted mode"
+			],
+			"explain": {
+				"hard": "A limited mode of the Bourne, Bash and Korn shells that bars changing directory or setting PATH, sometimes paired with a chroot jail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Restricted_shell",
+			"facts": {},
+			"lookup": {
+				"wiki": "Restricted shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wish",
+			"label": "Wish",
+			"wikidata": "Q1954925",
+			"aliases": [
+				"Windowing shell"
+			],
+			"explain": {
+				"hard": "The Tcl interpreter with Tk added, so scripts can open graphical windows and widgets on X11, macOS, Windows and Android"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wish_(Unix_shell)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wish (Unix shell)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qshell",
+			"label": "Qshell",
+			"wikidata": "Q5974633",
+			"aliases": [],
+			"explain": {
+				"hard": "IBM i's Bourne-like shell with Korn shell features; its builders had to translate between ASCII and EBCDIC text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qshell",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Qshell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "powershell",
+			"label": "PowerShell",
+			"wikidata": "Q840410",
+			"aliases": [
+				"pwsh",
+				"Windows PowerShell",
+				"PowerShell Core",
+				"Monad"
+			],
+			"explain": {
+				"hard": "Passes .NET objects between commands instead of plain text; began on Windows, then went open source and cross-platform in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/PowerShell",
+			"facts": {
+				"year": 2006,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "PowerShell",
+				"so": "powershell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "es-shell",
+			"label": "es",
+			"wikidata": "Q262824",
+			"aliases": [
+				"extensible shell",
+				"es shell"
+			],
+			"explain": {
+				"hard": "Byron Rakitzis and Paul Haahr's extensible shell, with rc-influenced syntax, braced code blocks as values and let scoping"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rc_(Unix_shell)#es",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nushell",
+			"label": "Nushell",
+			"wikidata": "Q103695637",
+			"aliases": [
+				"nu"
+			],
+			"explain": {
+				"hard": "A newer shell outside the Bourne family that, like PowerShell, runs natively on Windows as well as on Unix-like systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shell_script#Other_Unix_shells",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xonsh",
+			"label": "Xonsh",
+			"wikidata": "Q107381125",
+			"aliases": [],
+			"explain": {
+				"hard": "Its language builds on Python 3, and it also runs natively on Windows; the name is pronounced like conch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shell_script#Other_Unix_shells",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oil-shell",
+			"label": "Oil shell",
+			"wikidata": "Q88176916",
+			"aliases": [
+				"osh",
+				"Oil"
+			],
+			"explain": {
+				"hard": "A Bash-compatible command-line shell, run as osh, that is packaged for Arch Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Unix_shells",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mksh",
+			"label": "mksh",
+			"wikidata": "Q88506733",
+			"aliases": [
+				"MirBSD Korn shell"
+			],
+			"explain": {
+				"hard": "The MirBSD Korn shell, a KornShell-language fork of OpenBSD's pdksh that Android adopted as its default shell"
+			},
+			"link": "https://en.wikipedia.org/wiki/KornShell#Variants",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pdksh",
+			"label": "pdksh",
+			"wikidata": "Q104522843",
+			"aliases": [
+				"Public Domain Korn Shell",
+				"public domain ksh"
+			],
+			"explain": {
+				"hard": "A public-domain Korn shell clone built on Charles Forsyth's V7 shell, used as OpenBSD's standard shell under the name ksh"
+			},
+			"link": "https://en.wikipedia.org/wiki/KornShell#Variants",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yash",
+			"label": "Yash",
+			"wikidata": "Q65233440",
+			"aliases": [
+				"Yet Another Shell"
+			],
+			"explain": {
+				"hard": "Yet Another Shell, whose stated aim is to follow the POSIX shell standard more faithfully than any other shell"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bash_(Unix_shell)#Unix_shells",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ion-shell",
+			"label": "Ion",
+			"wikidata": "Q68592990",
+			"aliases": [
+				"Ion shell",
+				"Redox shell"
+			],
+			"explain": {
+				"hard": "Written in Rust for Redox OS, where it is the default login and script shell; it also runs on Linux but is not POSIX compatible"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comparison_of_command_shells#General_characteristics",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eshell",
+			"label": "Eshell",
+			"wikidata": "Q110792952",
+			"aliases": [
+				"Emacs shell"
+			],
+			"explain": {
+				"hard": "A shell written in Emacs Lisp that runs inside Emacs, where Elisp functions work as commands and output can go to an editor buffer"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Emacs#Extensibility",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"zsh",
+		"bourne-shell",
+		"fish-shell"
+	]
+}

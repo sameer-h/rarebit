@@ -1,0 +1,293 @@
+/* Gallery-only styles. Lengths are calc(var(--px) * N), colours are tokens. */
+.gal {
+	box-sizing: border-box;
+	max-width: 100%;
+	padding: calc(var(--px) * 8);
+	overflow-wrap: anywhere;
+}
+
+.gal p {
+	margin: 0;
+}
+
+.gal a {
+	color: var(--accent);
+}
+
+.gal a:focus-visible {
+	outline: calc(var(--px) * 1) solid var(--accent);
+	outline-offset: calc(var(--px) * 1);
+}
+
+.gal-h1,
+.gal-h2,
+.gal-h3 {
+	margin: 0;
+	font: inherit;
+}
+
+.gal-h1 {
+	font-size: calc(var(--px) * 22);
+	line-height: calc(var(--px) * 28);
+	margin-bottom: calc(var(--px) * 8);
+}
+
+.gal-h2 {
+	color: var(--accent);
+	padding-bottom: calc(var(--px) * 3);
+	margin-bottom: calc(var(--px) * 8);
+	box-shadow: 0 calc(var(--px) * 1) 0 var(--line);
+}
+
+.gal-h3 {
+	color: var(--soft);
+	margin-bottom: calc(var(--px) * 6);
+}
+
+.gal .gal-text {
+	color: var(--soft);
+	margin-bottom: calc(var(--px) * 8);
+	max-width: calc(var(--px) * 420);
+}
+
+.gal-note {
+	color: var(--dim);
+}
+
+.gal-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: calc(var(--px) * 4) calc(var(--px) * 12);
+	margin: 0 0 calc(var(--px) * 8);
+	padding: 0;
+	list-style: none;
+}
+
+.gal-section {
+	margin-top: calc(var(--px) * 24);
+}
+
+.gal-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: calc(var(--px) * 12);
+	margin-bottom: calc(var(--px) * 12);
+}
+
+.gal-item {
+	display: flex;
+	flex-direction: column;
+	gap: calc(var(--px) * 4);
+	margin-bottom: calc(var(--px) * 10);
+}
+
+.gal-row > .gal-item {
+	margin-bottom: 0;
+}
+
+/* A block drawn in one stage's palette (data-stage and data-round). */
+.gal-block {
+	padding: calc(var(--px) * 8);
+	margin-bottom: calc(var(--px) * 12);
+	background: var(--bg);
+	color: var(--fg);
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+}
+
+.gal-tint {
+	background: var(--bg);
+	color: var(--fg);
+}
+
+.gal-swatches {
+	display: flex;
+	flex-wrap: wrap;
+	gap: calc(var(--px) * 6);
+	margin: 0 0 calc(var(--px) * 10);
+	padding: 0;
+	list-style: none;
+}
+
+.gal-swatch {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: calc(var(--px) * 4);
+	width: calc(var(--px) * 20);
+}
+
+/* The ring keeps a chip visible when it matches the background. */
+.gal-swatch__chip {
+	width: calc(var(--px) * 14);
+	height: calc(var(--px) * 14);
+	margin-top: calc(var(--px) * 2);
+	outline: calc(var(--px) * 1) solid var(--line);
+	outline-offset: calc(var(--px) * 1);
+}
+
+.gal-table {
+	border-collapse: collapse;
+	font: inherit;
+}
+
+.gal-table th,
+.gal-table td {
+	padding: 0 calc(var(--px) * 7) 0 0;
+	text-align: left;
+	font-weight: normal;
+}
+
+.gal-table th {
+	color: var(--dim);
+}
+
+.gal-type--1 {
+	font-size: calc(var(--px) * 11);
+	line-height: calc(var(--px) * 14);
+}
+
+.gal-type--2 {
+	font-size: calc(var(--px) * 22);
+	line-height: calc(var(--px) * 28);
+}
+
+.gal-type--3 {
+	font-size: calc(var(--px) * 33);
+	line-height: calc(var(--px) * 42);
+}
+
+/* The kit's pressed look (kit.css, .px-btn:active), held still for review. */
+.gal-pressed .px-btn {
+	transform: translateY(calc(var(--px) * 1));
+	box-shadow:
+		inset 0 calc(var(--px) * -1) 0 var(--line),
+		inset 0 calc(var(--px) * 1) 0 var(--soft);
+}
+
+.gal-big {
+	container-type: inline-size;
+	width: calc(var(--px) * 256);
+	max-width: 100%;
+}
+
+/* On a narrow phone an 8x sprite shrinks to fit rather than overflow. */
+.gal-big .px-sprite {
+	max-width: 100cqw;
+	max-height: 100cqw;
+}
+
+.gal-mocks {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: flex-start;
+	gap: calc(var(--px) * 16);
+}
+
+.gal-frame {
+	box-sizing: border-box;
+	max-width: 100%;
+}
+
+.gal-frame--full {
+	flex: 1 1 calc(var(--px) * 224);
+}
+
+/* A mock screen sets its own type so a frame's --px applies to the text. */
+.gal-mock {
+	font-size: calc(var(--px) * 11);
+	line-height: calc(var(--px) * 14);
+	background: var(--bg);
+	color: var(--fg);
+}
+
+.gal-mock p {
+	margin: 0;
+	text-wrap: balance;
+}
+
+.gal-mock__top {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	gap: calc(var(--px) * 8);
+	min-height: calc(var(--px) * 14);
+}
+
+.gal-tag {
+	padding: 0 calc(var(--px) * 3);
+	background: var(--accent);
+	color: var(--bg);
+}
+
+.gal-mock__rabbit {
+	display: flex;
+	justify-content: center;
+	margin: calc(var(--px) * 8) 0;
+}
+
+.gal-mock .gal-mock__prompt {
+	margin-bottom: calc(var(--px) * 4);
+}
+
+.gal-mock .gal-mock__help,
+.gal-mock .gal-mock__explain {
+	font-size: calc(var(--fine) * 11);
+	line-height: calc(var(--fine) * 15);
+	color: var(--dim);
+}
+
+.gal-mock .gal-mock__help {
+	margin-bottom: calc(var(--px) * 4);
+}
+
+.gal-mock__answer {
+	margin: calc(var(--px) * 10) 0 calc(var(--px) * 8);
+}
+
+.gal-fieldset {
+	margin: 0;
+	padding: calc(var(--px) * 6) calc(var(--px) * 8);
+	border: 0;
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+	display: flex;
+	flex-direction: column;
+	gap: calc(var(--px) * 4);
+}
+
+.gal-legend {
+	float: left;
+	color: var(--dim);
+	margin-bottom: calc(var(--px) * 2);
+}
+
+.gal-option {
+	display: flex;
+	align-items: center;
+	gap: calc(var(--px) * 6);
+	cursor: pointer;
+	clear: both;
+}
+
+/* Checked is a filled box, unchecked an empty one: shape, not just colour. */
+.gal-check {
+	appearance: none;
+	flex: none;
+	margin: 0;
+	width: calc(var(--px) * 9);
+	height: calc(var(--px) * 9);
+	box-shadow: inset 0 0 0 calc(var(--px) * 1) var(--line);
+	cursor: pointer;
+}
+
+.gal-check:checked {
+	box-shadow:
+		inset 0 0 0 calc(var(--px) * 1) var(--fg),
+		inset 0 0 0 calc(var(--px) * 2) var(--bg);
+	background: var(--fg);
+}
+
+.gal-check:focus-visible {
+	outline: calc(var(--px) * 1) solid var(--accent);
+	outline-offset: calc(var(--px) * 2);
+}

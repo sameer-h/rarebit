@@ -1,0 +1,176 @@
+{
+	"id": "h-default-port",
+	"round": "hard",
+	"track": "networks",
+	"text": "Name a well-known service's default port number",
+	"scope": "A TCP or UDP port number that English Wikipedia's list of TCP and UDP port numbers marks as assigned by IANA and in use for a protocol or server program in common use that has an article of its own: from 0 to 1023, the ports of such protocols, and above 1023, those of widely deployed database, VPN, remote-desktop, messaging and version-control servers in its Registered ports table.",
+	"set": "default-ports",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"port",
+		"ports",
+		"number",
+		"default",
+		"tcp",
+		"udp",
+		"service",
+		"protocol"
+	],
+	"typos": false,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "mongodb-and-search-ports",
+			"forms": [
+				"27017",
+				"mongodb",
+				"mongo",
+				"9200",
+				"elasticsearch",
+				"11211",
+				"memcached",
+				"25565",
+				"minecraft",
+				"9092",
+				"kafka",
+				"6881",
+				"bittorrent",
+				"mongodb 27017",
+				"mongo 27017",
+				"27017 mongodb",
+				"elasticsearch 9200",
+				"kafka 9092",
+				"memcached 11211",
+				"2181",
+				"zookeeper",
+				"zookeeper 2181"
+			],
+			"reason": "The usual port of one product, but no registry assigns it to that service; this list holds ports assigned to a service",
+			"duringPlay": true
+		},
+		{
+			"id": "dev-server-ports",
+			"forms": [
+				"3000",
+				"5000",
+				"8000",
+				"8888",
+				"8443",
+				"3128",
+				"squid",
+				"4200",
+				"5173",
+				"8081",
+				"8008",
+				"9000",
+				"9090",
+				"2222",
+				"jupyter",
+				"jupyter 8888"
+			],
+			"reason": "A port many people use for a framework, a proxy or an alternate server; no well-known protocol on this list is assigned to it",
+			"duringPlay": true
+		},
+		{
+			"id": "oracle-listener",
+			"forms": [
+				"1521",
+				"oracle",
+				"oracle db",
+				"oracle 1521"
+			],
+			"reason": "Oracle's listener traditionally used it, but the registry gives 1521 to another product; Oracle's own assigned number is different",
+			"duringPlay": true
+		},
+		{
+			"id": "transport-protocols",
+			"forms": [
+				"transport layer",
+				"ip",
+				"icmp",
+				"ping",
+				"localhost",
+				"127.0.0.1"
+			],
+			"reason": "A layer, a message type or an address, not a port: ports are numbers that TCP and UDP use to tell services apart on one host",
+			"duringPlay": true
+		},
+		{
+			"id": "port-ranges",
+			"forms": [
+				"well known",
+				"well-known",
+				"registered",
+				"ephemeral",
+				"dynamic",
+				"privileged",
+				"1024",
+				"65535",
+				"65536",
+				"49152"
+			],
+			"reason": "A range or boundary of port numbers rather than the default of one service",
+			"duringPlay": true
+		},
+		{
+			"id": "port-zero",
+			"forms": [
+				"0",
+				"reserved"
+			],
+			"reason": "Port 0 is not a service: programs use it to ask the system to pick a free port for them",
+			"duringPlay": true
+		},
+		{
+			"id": "service-categories",
+			"forms": [
+				"web",
+				"web server",
+				"email",
+				"mail",
+				"database",
+				"file transfer"
+			],
+			"reason": "A kind of service that several protocols fill, so no single port goes with it; name one protocol or product instead",
+			"duringPlay": true
+		},
+		{
+			"id": "encryption-layers",
+			"forms": [
+				"ssl",
+				"tls",
+				"encryption",
+				"https ssl",
+				"ssl tls"
+			],
+			"reason": "A way of encrypting a connection that many services borrow, so it has no port of its own; each protocol that uses it has its own number",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"port-17",
+		"port-19",
+		"port-37"
+	],
+	"picks": [
+		"port-6379"
+	],
+	"overrides": [
+		{
+			"id": "port-22",
+			"level": 1,
+			"reason": "The simulated players typed SSH 32 times in 300 inputs, level with HTTPS (32) and just behind HTTP (34), and more than MySQL, PostgreSQL and DNS (23, 23 and 6), which the formula puts on level 1; its panel and page-view signals sit lower only because the number alone has no article"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

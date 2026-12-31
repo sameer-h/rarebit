@@ -1,0 +1,869 @@
+{
+	"id": "iphone-models",
+	"title": "iPhone models",
+	"rule": "curated",
+	"scope": "A model of iPhone that English Wikipedia's list of iPhone models names, from the first iPhone of 2007 to the iPhone Duo of 2026, with models sold side by side under one article (the 6 and 6 Plus, the 12 Pro and 12 Pro Max) counted as one answer that accepts either name; the iPhone as a product line, other Apple devices and other makers' phones do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "iphone-1st-generation",
+			"label": "iPhone (1st generation)",
+			"wikidata": "Q621427",
+			"aliases": [
+				"Original iPhone",
+				"iPhone 1",
+				"First iPhone",
+				"iPhone 2G",
+				"iPhone 1G",
+				"iPhone 2007",
+				"Original"
+			],
+			"explain": {
+				"standard": "Had no physical keyboard and needed no stylus: you worked it with a fingertip on the touchscreen, which reshaped the phone industry"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "IPhone (1st generation)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-3g",
+			"label": "iPhone 3G",
+			"wikidata": "Q300947",
+			"aliases": [
+				"3G"
+			],
+			"explain": {
+				"standard": "Added GPS and faster 3G data, and launched with the software that brought the App Store to the iPhone"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_3G",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "IPhone 3G"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-3gs",
+			"label": "iPhone 3GS",
+			"wikidata": "Q300859",
+			"aliases": [],
+			"explain": {
+				"standard": "The S stood for Speed: it ran about twice as fast as the 3G and added video recording and voice control"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_3GS",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "IPhone 3GS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-4",
+			"label": "iPhone 4",
+			"wikidata": "Q300890",
+			"aliases": [
+				"4"
+			],
+			"explain": {
+				"standard": "Its steel frame doubled as the antenna, so holding it a certain way could cut the signal; it also brought the first Retina screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_4",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "IPhone 4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-4s",
+			"label": "iPhone 4s",
+			"wikidata": "Q245135",
+			"aliases": [
+				"4S"
+			],
+			"explain": {
+				"standard": "The s stood for Siri, the voice assistant that first appeared on this phone; its camera also grew to 8 megapixels"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_4s",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "IPhone 4s"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-5",
+			"label": "iPhone 5",
+			"wikidata": "Q61504",
+			"aliases": [
+				"5"
+			],
+			"explain": {
+				"standard": "A taller 4-inch screen and a thin aluminium body, plus the small Lightning charging plug that replaced the old wide connector"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_5",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "IPhone 5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-5c",
+			"label": "iPhone 5c",
+			"wikidata": "Q14883923",
+			"aliases": [
+				"5C"
+			],
+			"explain": {
+				"standard": "Swapped the metal back for a bright plastic shell in several colours; the c in its name stands for colour"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_5c",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "IPhone 5c"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-5s",
+			"label": "iPhone 5s",
+			"wikidata": "Q14850354",
+			"aliases": [
+				"5S"
+			],
+			"explain": {
+				"standard": "The first smartphone with a 64-bit processor, and the first iPhone with a Touch ID fingerprint button"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_5s",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "IPhone 5s"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-6",
+			"label": "iPhone 6 and 6 Plus",
+			"wikidata": "Q18010890",
+			"aliases": [
+				"iPhone 6",
+				"iPhone 6 Plus",
+				"6"
+			],
+			"explain": {
+				"standard": "Grew to 4.7 and 5.5-inch screens, and the thin bodies became known for bending under hard pressure, nicknamed Bendgate"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_6",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "IPhone 6"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-6s",
+			"label": "iPhone 6s and 6s Plus",
+			"wikidata": "Q20962117",
+			"aliases": [
+				"iPhone 6s",
+				"iPhone 6s Plus",
+				"6S"
+			],
+			"explain": {
+				"standard": "Added 3D Touch, a screen that senses how hard you press, and Live Photos that capture a moment of movement"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_6s",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "IPhone 6s"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-se-1st-generation",
+			"label": "iPhone SE (1st generation)",
+			"wikidata": "Q23309966",
+			"aliases": [
+				"iPhone SE 1",
+				"SE 2016",
+				"original iPhone SE",
+				"iPhone SE first generation"
+			],
+			"explain": {
+				"standard": "Put newer 6s-class insides into the older 4-inch iPhone 5s body, for people who still wanted a small phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_SE_(1st_generation)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "IPhone SE (1st generation)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-7",
+			"label": "iPhone 7 and 7 Plus",
+			"wikidata": "Q26831164",
+			"aliases": [
+				"iPhone 7",
+				"iPhone 7 Plus",
+				"7"
+			],
+			"explain": {
+				"standard": "Dropped the headphone jack and became water and dust resistant, while the Plus gained a second lens for 2x zoom"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_7",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "IPhone 7"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-8",
+			"label": "iPhone 8 and 8 Plus",
+			"wikidata": "Q29480689",
+			"aliases": [
+				"iPhone 8",
+				"iPhone 8 Plus",
+				"8"
+			],
+			"explain": {
+				"standard": "The last flagship iPhones with a home button; a new glass back let them charge wirelessly"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_8",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "IPhone 8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-x",
+			"label": "iPhone X",
+			"wikidata": "Q39510168",
+			"aliases": [
+				"iPhone 10",
+				"iPhone Ten",
+				"iPhone 10th anniversary",
+				"iPhone Ten X",
+				"X",
+				"Ten"
+			],
+			"explain": {
+				"standard": "No home button, an OLED screen and Face ID face unlocking; its name skipped nine to mark the iPhone's tenth anniversary"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_X",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "IPhone X"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-xs",
+			"label": "iPhone XS and XS Max",
+			"wikidata": "Q56599248",
+			"aliases": [
+				"iPhone XS",
+				"iPhone XS Max",
+				"iPhone 10S",
+				"XS"
+			],
+			"explain": {
+				"standard": "A near twin of the X with a faster chip and dual SIM support; the Max version had a 6.5-inch screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_XS",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "IPhone XS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-xr",
+			"label": "iPhone XR",
+			"wikidata": "Q56599334",
+			"aliases": [
+				"iPhone 10R",
+				"iPhone Ten R",
+				"XR"
+			],
+			"explain": {
+				"standard": "A cheaper cousin of the XS with an LCD screen, one rear camera and six colours; it was Apple's best-selling model of 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_XR",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "IPhone XR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-11",
+			"label": "iPhone 11",
+			"wikidata": "Q67214165",
+			"aliases": [
+				"11"
+			],
+			"explain": {
+				"standard": "Added an ultra-wide second camera to the cheaper line, and had sold about 159 million by March 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_11",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "IPhone 11"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-11-pro",
+			"label": "iPhone 11 Pro and 11 Pro Max",
+			"wikidata": "Q67216142",
+			"aliases": [
+				"iPhone 11 Pro",
+				"iPhone 11 Pro Max"
+			],
+			"explain": {
+				"standard": "The first iPhones to carry the Pro name, with three rear cameras and a fast-charging adapter in the box"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_11_Pro",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "IPhone 11 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-se-2nd-generation",
+			"label": "iPhone SE (2nd generation)",
+			"wikidata": "Q90696274",
+			"aliases": [
+				"iPhone SE 2",
+				"SE 2020"
+			],
+			"explain": {
+				"standard": "Fitted an iPhone 11-class chip into the iPhone 8 body and started at 399 dollars, as a budget phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_SE_(2nd_generation)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "IPhone SE (2nd generation)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-12",
+			"label": "iPhone 12 and 12 mini",
+			"wikidata": "Q96608989",
+			"aliases": [
+				"iPhone 12",
+				"iPhone 12 mini",
+				"12"
+			],
+			"explain": {
+				"standard": "Brought 5G and MagSafe magnetic charging, and was the first iPhone sold from launch without a charger or earphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_12",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "IPhone 12"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-12-pro",
+			"label": "iPhone 12 Pro and 12 Pro Max",
+			"wikidata": "Q100319367",
+			"aliases": [
+				"iPhone 12 Pro",
+				"iPhone 12 Pro Max"
+			],
+			"explain": {
+				"standard": "Added a lidar depth sensor and the ProRAW photo format, with a big 6.7-inch screen on the Max"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_12_Pro",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "IPhone 12 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-13",
+			"label": "iPhone 13 and 13 mini",
+			"wikidata": "Q108118280",
+			"aliases": [
+				"iPhone 13",
+				"iPhone 13 mini",
+				"13"
+			],
+			"explain": {
+				"standard": "Shrank the notch by moving the earpiece up; its mini became the last mini iPhone after weak demand"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_13",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "IPhone 13"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-13-pro",
+			"label": "iPhone 13 Pro and 13 Pro Max",
+			"wikidata": "Q108541719",
+			"aliases": [
+				"iPhone 13 Pro",
+				"iPhone 13 Pro Max"
+			],
+			"explain": {
+				"standard": "The first iPhones with a smooth 120 Hz ProMotion screen, plus Cinematic Mode video; the last Pro models with a notch"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_13_Pro",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "IPhone 13 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-se-3rd-generation",
+			"label": "iPhone SE (3rd generation)",
+			"wikidata": "Q111153193",
+			"aliases": [
+				"iPhone SE 3",
+				"SE 2022"
+			],
+			"explain": {
+				"standard": "Put a 2021-class chip and 5G into the old iPhone 8 body, still with a home button and Touch ID"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_SE_(3rd_generation)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "IPhone SE (3rd generation)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-14",
+			"label": "iPhone 14 and 14 Plus",
+			"wikidata": "Q110397828",
+			"aliases": [
+				"iPhone 14",
+				"iPhone 14 Plus",
+				"14"
+			],
+			"explain": {
+				"standard": "Swapped the mini for a big-screen Plus, and added a way to contact emergency services by satellite when out of signal"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_14",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "IPhone 14"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-14-pro",
+			"label": "iPhone 14 Pro and 14 Pro Max",
+			"wikidata": "Q113800722",
+			"aliases": [
+				"iPhone 14 Pro",
+				"iPhone 14 Pro Max"
+			],
+			"explain": {
+				"standard": "Replaced the notch with the Dynamic Island, a pill-shaped cutout that changes shape, and added an always-on display"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_14_Pro",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "IPhone 14 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-15",
+			"label": "iPhone 15 and 15 Plus",
+			"wikidata": "Q121992935",
+			"aliases": [
+				"iPhone 15",
+				"iPhone 15 Plus",
+				"15"
+			],
+			"explain": {
+				"standard": "Swapped the Lightning port for USB-C, in line with a European Union rule on common chargers"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_15",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "IPhone 15"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-15-pro",
+			"label": "iPhone 15 Pro and 15 Pro Max",
+			"wikidata": "Q122442399",
+			"aliases": [
+				"iPhone 15 Pro",
+				"iPhone 15 Pro Max"
+			],
+			"explain": {
+				"standard": "Used a titanium frame in place of stainless steel and swapped the mute switch for a programmable Action Button"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_15_Pro",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "IPhone 15 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-16",
+			"label": "iPhone 16 and 16 Plus",
+			"wikidata": "Q130267745",
+			"aliases": [
+				"iPhone 16",
+				"iPhone 16 Plus",
+				"16"
+			],
+			"explain": {
+				"standard": "Announced on a Monday, which no iPhone launch had been since 2010, and the first iPhone boxed without Apple stickers"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_16",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "IPhone 16"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-16-pro",
+			"label": "iPhone 16 Pro and 16 Pro Max",
+			"wikidata": "Q130267746",
+			"aliases": [
+				"iPhone 16 Pro",
+				"iPhone 16 Pro Max"
+			],
+			"explain": {
+				"standard": "Grew to 6.3 and 6.9-inch screens with the thinnest borders on any Apple product; the last Pro iPhones made of titanium"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_16_Pro",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "IPhone 16 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-16e",
+			"label": "iPhone 16e",
+			"wikidata": "Q132559447",
+			"aliases": [],
+			"explain": {
+				"standard": "The e stands for economical; it took over from the SE line, with a single 48 megapixel camera and Apple's own cellular modem"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_16e",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "IPhone 16e"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-17",
+			"label": "iPhone 17",
+			"wikidata": "Q136193312",
+			"aliases": [
+				"17"
+			],
+			"explain": {
+				"standard": "Gave a standard iPhone the smooth 120 Hz ProMotion screen for the first time, and started at 256 GB of storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_17",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "IPhone 17"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-air",
+			"label": "iPhone Air",
+			"wikidata": "Q136193414",
+			"aliases": [],
+			"explain": {
+				"standard": "A body only 5.6 millimetres thick with one rear camera and a smaller battery, standing in for the Plus models"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_Air",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "IPhone Air"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-17-pro",
+			"label": "iPhone 17 Pro and 17 Pro Max",
+			"wikidata": "Q136193477",
+			"aliases": [
+				"iPhone 17 Pro",
+				"iPhone 17 Pro Max"
+			],
+			"explain": {
+				"standard": "Swapped titanium for an aluminium body, the first Pro iPhones built that way, and came in cosmic orange, deep blue or silver"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_17_Pro",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "IPhone 17 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-17e",
+			"label": "iPhone 17e",
+			"wikidata": "Q138529589",
+			"aliases": [],
+			"explain": {
+				"standard": "A cheaper model with MagSafe and Qi2 charging, using chips with one defective graphics core switched off"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_17e",
+			"facts": {
+				"year": 2026
+			},
+			"lookup": {
+				"wiki": "IPhone 17e"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-18-pro",
+			"label": "iPhone 18 Pro and 18 Pro Max",
+			"wikidata": "Q140421681",
+			"aliases": [
+				"iPhone 18 Pro",
+				"iPhone 18 Pro Max"
+			],
+			"explain": {
+				"standard": "Revealed with no plain iPhone 18 beside it, and the first iPhones whose camera lens can change its aperture"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_18_Pro",
+			"facts": {
+				"year": 2026
+			},
+			"lookup": {
+				"wiki": "IPhone 18 Pro"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iphone-duo",
+			"label": "iPhone Duo",
+			"wikidata": "Q141393879",
+			"aliases": [
+				"iPhone Fold",
+				"iPhone Foldable"
+			],
+			"explain": {
+				"standard": "Apple's first foldable phone, opening from a 5.4-inch outer screen to a 7.6-inch inner one"
+			},
+			"link": "https://en.wikipedia.org/wiki/IPhone_Duo",
+			"facts": {
+				"year": 2026
+			},
+			"lookup": {
+				"wiki": "IPhone Duo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

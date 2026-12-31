@@ -1,0 +1,220 @@
+{
+	"id": "s-display-tech",
+	"round": "standard",
+	"track": "how",
+	"text": "Name a type of screen or display technology",
+	"scope": "Counts if it is a way of making a screen's picture that English Wikipedia's article on display devices lists as a type of display, or its Display technology box names in the rows of video displays, non-video displays and 3D displays, or whose own article calls it a display or screen technology; a resolution, a screen size, a maker's name for a screen, a connector, a touch feature and a device that has a screen do not count.",
+	"set": "display-technologies",
+	"only": null,
+	"help": "A way a screen makes its picture. A size, a cable or a brand does not count.",
+	"affixes": [
+		"display",
+		"displays",
+		"screen",
+		"screens",
+		"panel",
+		"technology",
+		"tech",
+		"type",
+		"tv",
+		"television",
+		"monitor"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "resolution",
+			"forms": [
+				"4k",
+				"8k",
+				"2k",
+				"1080p",
+				"720p",
+				"1440p",
+				"hd",
+				"full hd",
+				"uhd",
+				"ultra hd",
+				"ppi",
+				"dpi",
+				"pixel density",
+				"resolution",
+				"4k uhd"
+			],
+			"reason": "How many pixels a screen has, which says how sharp it is and nothing about how the picture is made",
+			"duringPlay": true
+		},
+		{
+			"id": "pixel",
+			"forms": [
+				"pixel",
+				"pixels",
+				"subpixel"
+			],
+			"reason": "The smallest dot of a picture; every one of these screens is built from them, so it is a part and not a kind",
+			"duringPlay": true
+		},
+		{
+			"id": "brand-names",
+			"forms": [
+				"retina",
+				"liquid retina",
+				"super retina",
+				"pro motion",
+				"promotion",
+				"trinitron",
+				"bravia",
+				"infinity display",
+				"xdr",
+				"pixelsense",
+				"neo qled",
+				"dynamic amoled",
+				"super amoled",
+				"super lcd",
+				"ambilight",
+				"gorilla glass",
+				"retina xdr",
+				"nanocell",
+				"nano cell",
+				"gorilla",
+				"retna",
+				"retinna"
+			],
+			"reason": "A maker's own name for its screens or screen glass, not a way of making the picture",
+			"duringPlay": true
+		},
+		{
+			"id": "connectors",
+			"forms": [
+				"hdmi",
+				"displayport",
+				"display port",
+				"vga",
+				"dvi",
+				"usb c",
+				"usb-c",
+				"thunderbolt",
+				"lightning"
+			],
+			"reason": "A cable or port that carries a picture to a screen; it makes no picture itself",
+			"duringPlay": true
+		},
+		{
+			"id": "touchscreen",
+			"forms": [
+				"touch",
+				"touchscreen",
+				"touch screen",
+				"multitouch",
+				"multi touch",
+				"capacitive",
+				"resistive",
+				"tuchscreen",
+				"touch scren"
+			],
+			"reason": "Senses fingers on a screen, so it is about input; it does not decide how the picture is made",
+			"duringPlay": true
+		},
+		{
+			"id": "devices",
+			"forms": [
+				"projector",
+				"video projector",
+				"smartphone",
+				"phone screen",
+				"laptop",
+				"tablet",
+				"smart tv",
+				"smartwatch",
+				"kindle",
+				"e-reader",
+				"ereader",
+				"ebook reader",
+				"iphone",
+				"tv",
+				"television",
+				"monitor",
+				"computer screen",
+				"computer monitor"
+			],
+			"reason": "A gadget or surface that shows a picture, not the way the picture is made",
+			"duringPlay": true
+		},
+		{
+			"id": "picture-qualities",
+			"forms": [
+				"hdr",
+				"dolby vision",
+				"refresh rate",
+				"60hz",
+				"120hz",
+				"144hz",
+				"hz",
+				"contrast ratio",
+				"aspect ratio",
+				"curved",
+				"dark mode",
+				"brightness",
+				"nits",
+				"flat",
+				"flat screen",
+				"flatscreen",
+				"widescreen",
+				"wide screen"
+			],
+			"reason": "A quality of the picture or the shape of the screen, not a way of making the picture",
+			"duringPlay": true
+		},
+		{
+			"id": "signals",
+			"forms": [
+				"analog",
+				"analogue",
+				"digital",
+				"pixelated",
+				"video"
+			],
+			"reason": "How a signal is carried or what is shown, which does not name a kind of screen",
+			"duringPlay": true
+		},
+		{
+			"id": "backlight",
+			"forms": [
+				"backlight",
+				"backlit",
+				"frontlight"
+			],
+			"reason": "A lamp behind or in front of a screen that some types need; the lamp is a part, not the screen type",
+			"duringPlay": true
+		},
+		{
+			"id": "makers",
+			"forms": [
+				"samsung",
+				"apple",
+				"lg",
+				"sony"
+			],
+			"reason": "A company that makes screens and the devices that carry them, not a way of making the picture",
+			"duringPlay": true
+		}
+	],
+	"flags": [],
+	"status": "ready",
+	"revision": 1,
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"flip-disc",
+		"virtual-retinal-display"
+	],
+	"picks": [],
+	"overrides": []
+}

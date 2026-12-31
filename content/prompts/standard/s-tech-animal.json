@@ -1,0 +1,634 @@
+{
+	"id": "s-tech-animal",
+	"round": "standard",
+	"track": "words",
+	"text": "Name a tech term that is also an animal",
+	"scope": "An animal's name is an answer when a piece of technology goes by that word or has it as one of its words, as Snow Leopard, Camel case and Gorilla Glass do, and English Wikipedia describes it in an article or a section of one. A word for an animal's sex, age or breed counts (ram, poodle), and a plural is the same answer. A name that only hides an animal inside another word, a creature of legend, an extinct animal, a mascot that is only a drawing and a company do not count.",
+	"set": "tech-animals",
+	"only": null,
+	"help": "A tech thing with an animal's name, even a young or male one. A mascot does not.",
+	"affixes": [
+		"language",
+		"programming",
+		"program",
+		"software",
+		"computer",
+		"app",
+		"library",
+		"server",
+		"tool",
+		"framework",
+		"engine",
+		"browser",
+		"emulator",
+		"shell",
+		"command",
+		"update",
+		"algorithm",
+		"apache",
+		"google",
+		"apple",
+		"mac",
+		"macos",
+		"os",
+		"osx",
+		"x",
+		"ibm",
+		"amd",
+		"atari",
+		"mozilla",
+		"linux",
+		"adobe",
+		"tech",
+		"term"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"bat": [
+			"bat file",
+			".bat"
+		],
+		"cuckoo": [
+			"cuckoo sandbox"
+		],
+		"urchin": [
+			"sea urchin"
+		],
+		"monitor": [
+			"monitor lizard"
+		],
+		"worm": [
+			"worm virus"
+		],
+		"lynx": [
+			"lucid lynx",
+			"lynxes"
+		],
+		"puffin": [
+			"plucky puffin",
+			"puffins"
+		],
+		"gnu-project": [
+			"gnus"
+		],
+		"ladybird": [
+			"ladybirds"
+		],
+		"basilisk": [
+			"basilisks"
+		],
+		"gazelle": [
+			"gazelles"
+		],
+		"trojan-horse": [
+			"Trojan virus",
+			"Trojan horse virus",
+			"Horses"
+		],
+		"firefox": [
+			"Red panda",
+			"Red pandas",
+			"firefoxes"
+		]
+	},
+	"shown": {
+		"trojan-horse": {
+			"label": "Horse",
+			"line": "Malware that disguises itself as a normal program, named after the wooden horse of the Greek tale of Troy"
+		},
+		"remote-access-trojan": {
+			"label": "Rat",
+			"line": "Short for remote access trojan, malware that lets someone control an infected machine from far away; the letters spell the animal"
+		},
+		"firefox": {
+			"line": "Mozilla's free browser, said to be named for a red panda nickname; the little panda later became its mascot"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "mascots",
+			"forms": [
+				"tux",
+				"tux penguin",
+				"duke",
+				"ferris",
+				"octocat",
+				"hexley",
+				"konqi",
+				"wilber",
+				"bsd daemon",
+				"bugdroid",
+				"android robot",
+				"twitter bird",
+				"ferris the crab",
+				"rust crab",
+				"linux mascot",
+				"tux the penguin",
+				"sonic",
+				"elephpant"
+			],
+			"reason": "A cartoon character that stands for a product; the product has its own name, and the character is not the thing itself",
+			"duringPlay": true
+		},
+		{
+			"id": "legend",
+			"forms": [
+				"dragon",
+				"unicorn",
+				"kraken",
+				"yeti",
+				"gremlin",
+				"griffin",
+				"gnome",
+				"thunderbird",
+				"goblin",
+				"sasquatch",
+				"bigfoot",
+				"mermaid",
+				"cerberus",
+				"chimera",
+				"minotaur",
+				"hydra monster",
+				"jackalope",
+				"jackalopes",
+				"werewolf",
+				"werewolves",
+				"phoenix",
+				"firebird"
+			],
+			"reason": "A creature from legend or fable, not a real animal",
+			"duringPlay": true
+		},
+		{
+			"id": "extinct",
+			"forms": [
+				"mastodon",
+				"dodo",
+				"mammoth",
+				"dinosaur",
+				"t rex",
+				"trex",
+				"tyrannosaurus",
+				"saber tooth tiger",
+				"pterodactyl",
+				"triceratops"
+			],
+			"reason": "An animal that died out long ago; the question wants the name of a living animal",
+			"duringPlay": true
+		},
+		{
+			"id": "companies",
+			"forms": [
+				"barracuda networks",
+				"cheetah mobile",
+				"cockroach labs",
+				"zebra technologies",
+				"falcon northwest",
+				"piranha games",
+				"raven software",
+				"llamasoft",
+				"owl labs",
+				"jaguar land rover"
+			],
+			"reason": "A company with an animal's name; the question wants a product or term, not the firm that makes things",
+			"duringPlay": true
+		},
+		{
+			"id": "sound-alikes",
+			"forms": [
+				"bluetooth",
+				"pidgin"
+			],
+			"reason": "Not named after an animal: Bluetooth is named after a Danish king, and Pidgin after a kind of simple shared speech",
+			"duringPlay": true
+		},
+		{
+			"id": "other-animals",
+			"forms": [
+				"giraffe",
+				"giraffes",
+				"kangaroo",
+				"kangaroos",
+				"sheep",
+				"deer",
+				"gator",
+				"gators",
+				"alligator",
+				"alligators",
+				"crocodile",
+				"crocodiles",
+				"chimp",
+				"chimps",
+				"chimpanzee",
+				"chimpanzees",
+				"emu",
+				"emus",
+				"stork",
+				"storks",
+				"swan",
+				"swans",
+				"bee",
+				"bees",
+				"wasp",
+				"wasps",
+				"moth",
+				"moths",
+				"flea",
+				"fleas",
+				"beetle",
+				"beetles",
+				"termite",
+				"termites",
+				"roach",
+				"roaches",
+				"cockroach",
+				"cockroaches",
+				"glowworm",
+				"glowworms",
+				"honey badger",
+				"honeybee",
+				"honeybees",
+				"gerbil",
+				"gerbils",
+				"ferret",
+				"ferrets",
+				"coyote",
+				"coyotes",
+				"jackal",
+				"jackals",
+				"bulldog",
+				"bulldogs",
+				"robin",
+				"robins",
+				"blue jay",
+				"cardinal",
+				"vulture",
+				"vultures",
+				"antelope",
+				"antelopes",
+				"wildebeest",
+				"sloth",
+				"sloths",
+				"platypus",
+				"platypuses",
+				"tarantula",
+				"tarantulas",
+				"bull",
+				"bulls",
+				"manta ray",
+				"electric eel",
+				"trout",
+				"catfish",
+				"goat",
+				"goats",
+				"lamb",
+				"lambs",
+				"buffalo",
+				"buffaloes",
+				"mink",
+				"skunk",
+				"skunks",
+				"polar bear",
+				"polar bears",
+				"wolf",
+				"wolves",
+				"donkey",
+				"donkeys",
+				"crow",
+				"crows",
+				"hawk",
+				"hawks",
+				"lizard",
+				"lizards",
+				"hyena",
+				"hyenas",
+				"flamingo",
+				"flamingos",
+				"turkey",
+				"turkeys",
+				"rooster",
+				"roosters",
+				"hen",
+				"hens",
+				"tuna",
+				"kitten",
+				"kittens",
+				"sea lion",
+				"sea lions",
+				"elephant",
+				"elephants",
+				"dog",
+				"dogs",
+				"hound",
+				"hounds",
+				"kite",
+				"kites"
+			],
+			"reason": "A real animal, but this list has found no piece of technology that goes by this name",
+			"duringPlay": true
+		},
+		{
+			"id": "generic-animal",
+			"forms": [
+				"animal",
+				"animals",
+				"creature",
+				"creatures",
+				"pet",
+				"pets",
+				"insect",
+				"insects",
+				"bird",
+				"birds"
+			],
+			"reason": "That names a whole group, not one kind of animal; the question wants a single kind whose name a tech thing also carries",
+			"duringPlay": true
+		},
+		{
+			"id": "gem-and-island",
+			"forms": [
+				"ruby",
+				"rubies",
+				"java"
+			],
+			"reason": "Named after a gem and an island or coffee, not an animal; the languages that share these words borrowed them",
+			"duringPlay": true
+		},
+		{
+			"id": "products-not-animals",
+			"forms": [
+				"alexa",
+				"cortana",
+				"siri",
+				"android",
+				"blackberry",
+				"blackberries",
+				"raspberry",
+				"raspberries",
+				"raspberry pi",
+				"pi"
+			],
+			"reason": "A real product or term, but its name comes from a first name or character, a robot, a fruit or a number, not an animal",
+			"duringPlay": true
+		},
+		{
+			"id": "browsers-not-animals",
+			"forms": [
+				"chrome",
+				"safari",
+				"opera",
+				"brave",
+				"vivaldi",
+				"konqueror",
+				"servo",
+				"edge",
+				"internet explorer"
+			],
+			"reason": "A real web browser or browser engine, but its name is not an animal's",
+			"duringPlay": true
+		},
+		{
+			"id": "linux-not-animals",
+			"forms": [
+				"debian",
+				"ubuntu",
+				"fedora",
+				"mint",
+				"red hat",
+				"red hat linux",
+				"ubuntu linux",
+				"linux mint"
+			],
+			"reason": "A real Linux system, but its name is not an animal's",
+			"duringPlay": true
+		},
+		{
+			"id": "virus",
+			"forms": [
+				"virus",
+				"viruses",
+				"computer virus"
+			],
+			"reason": "A virus is a program that copies itself into other files; it is a kind of malware, not an animal",
+			"duringPlay": true
+		},
+		{
+			"id": "real-tech-no-article",
+			"forms": [
+				"ray",
+				"rays",
+				"pelican",
+				"pelicans",
+				"viper",
+				"vipers",
+				"locust",
+				"locusts",
+				"goose",
+				"geese",
+				"raven",
+				"ravens",
+				"pika",
+				"pikas",
+				"mandrill",
+				"mandrills"
+			],
+			"reason": "A real piece of technology goes by this name, but the encyclopedia this game checks its answers against has no article on it",
+			"duringPlay": true
+		},
+		{
+			"id": "longer-animal-name",
+			"forms": [
+				"komodo",
+				"komodo ide"
+			],
+			"reason": "Komodo is an island and a code editor; the lizard is called the Komodo dragon, so the word alone does not name an animal",
+			"duringPlay": true
+		},
+		{
+			"id": "dogecoin",
+			"forms": [
+				"doge",
+				"dogecoin",
+				"dogecoins"
+			],
+			"reason": "Dogecoin is a coin named after a dog meme; the dog is hidden inside one word of its name, not a word of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "not-tech",
+			"forms": [
+				"fox news",
+				"bullish",
+				"bookworm",
+				"earworm",
+				"mamba mentality"
+			],
+			"reason": "A real word or phrase, but not a piece of technology",
+			"duringPlay": true
+		},
+		{
+			"id": "cookie",
+			"forms": [
+				"cookie",
+				"cookies"
+			],
+			"reason": "A small file a website saves in your browser; the name comes from magic cookie, a term Unix programmers used, not from an animal",
+			"duringPlay": true
+		},
+		{
+			"id": "spam",
+			"forms": [
+				"spam"
+			],
+			"reason": "Unwanted mass messages; the word was borrowed from a Monty Python sketch about a tinned meat, not an animal",
+			"duringPlay": true
+		},
+		{
+			"id": "plain-tech-words",
+			"forms": [
+				"honeypot",
+				"honeypots",
+				"firewall",
+				"firewalls",
+				"cloud",
+				"tablet",
+				"tablets",
+				"tweet",
+				"tweets",
+				"phish",
+				"phishing",
+				"hive",
+				"apache hive",
+				"kafka",
+				"apache kafka",
+				"cassandra",
+				"apache cassandra",
+				"mongodb",
+				"mongo"
+			],
+			"reason": "A real piece of technology or a tech word, but its name is not an animal's",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"axolotl",
+		"ostrich",
+		"cuckoo"
+	],
+	"picks": [
+		"camel",
+		"cobra",
+		"gopher"
+	],
+	"overrides": [
+		{
+			"id": "bug",
+			"level": 1,
+			"reason": "The simulated players typed Bug 11 times in 300 (sim.ts --counts), third most after Python 22 and Mouse 16; the panel's crowd named it in all five runs, 4 to 8 times in 100, yet it sits on level 2"
+		},
+		{
+			"id": "ram",
+			"level": 2,
+			"reason": "The simulated players typed RAM 2 times in 300, against 22, 16, 11 and 5 for the four level 1 answers; the panel's crowd named it in 3 of 5 runs, 4 in 100 each, so level 2 and not lower"
+		},
+		{
+			"id": "spider",
+			"level": 2,
+			"reason": "The simulated players typed Spider 7 times in 300, fourth most, while Gorilla, Swift and Llama on level 2 were typed 2, 2 and 1 times; its panel score only reaches the level 3 band"
+		},
+		{
+			"id": "trojan-horse",
+			"level": 2,
+			"reason": "The simulated players typed Horse 5 times in 300, as often as Worm and Firefox, while Tiger and Gorilla on level 2 were typed 1 and 2 times; the panel rates its familiarity only 1 to 2 of 4"
+		},
+		{
+			"id": "monitor",
+			"level": 5,
+			"reason": "No simulated player typed Monitor in 300 (sim.ts --counts, 0 times); the panel and page counts rate how well known the screen is, not how readily its name brings the lizard to mind"
+		},
+		{
+			"id": "drone",
+			"level": 4,
+			"reason": "No simulated player typed Drone in 300 (sim.ts --counts, 0 times); the panel rates how well known the aircraft is, not how readily its name brings the male bee to mind"
+		},
+		{
+			"id": "pointer",
+			"level": 4,
+			"reason": "No simulated player typed Pointer in 300 (sim.ts --counts, 0 times); the panel and page counts rate how well known the programming word is, not how readily it brings the dog breed to mind"
+		},
+		{
+			"id": "oyster",
+			"level": 6,
+			"reason": "No simulated player typed Oyster in 300 (sim.ts --counts, 0 times); the panel and page counts rate how well known the travel card is, not how readily its name brings the shellfish to mind"
+		},
+		{
+			"id": "koala",
+			"level": 5,
+			"reason": "The simulated players typed Koala 2 times in 300, as often as Mustang on level 5 and Jaguar on level 3, the Ubuntu release name drawing it; the panel rates it 1 of 4 and so leaves it on level 7"
+		}
+	],
+	"panelOnly": [
+		{
+			"id": "spider",
+			"reason": "Its article is titled Web crawler: the page counts measure the web robot, not the word spider"
+		},
+		{
+			"id": "owl",
+			"reason": "Its article is titled Web Ontology Language: the page counts measure the language, not the word owl"
+		},
+		{
+			"id": "cheetah",
+			"reason": "Its article is titled Mac OS X 10.0: the page counts measure the release number, not the word cheetah"
+		},
+		{
+			"id": "puma",
+			"reason": "Its article is titled Mac OS X 10.1: the page counts measure the release number, not the word puma"
+		},
+		{
+			"id": "rabbit",
+			"reason": "Its article is titled Fork bomb: the page counts measure that attack, not the word rabbit"
+		},
+		{
+			"id": "ram",
+			"reason": "Its article is titled Random-access memory: the page counts measure computer memory, not the word ram"
+		},
+		{
+			"id": "copy-on-write",
+			"reason": "Its article is titled Copy-on-write: the page counts measure a way of sharing copies, not the word cow"
+		},
+		{
+			"id": "asp",
+			"reason": "Its article is titled Active Server Pages: the page counts measure a kind of web page, not the word asp"
+		},
+		{
+			"id": "axolotl",
+			"reason": "Its article is titled Double Ratchet Algorithm: the page counts measure that scheme, not the word axolotl"
+		},
+		{
+			"id": "carp",
+			"reason": "Its article is titled Common Address Redundancy Protocol: the page counts measure that protocol, not the word carp"
+		},
+		{
+			"id": "nautilus",
+			"reason": "Its article is titled GNOME Files: the page counts measure the file manager's current name, not the word nautilus"
+		},
+		{
+			"id": "dove",
+			"reason": "Its article is titled Distributed Overlay Virtual Ethernet: the page counts measure that network, not the word dove"
+		},
+		{
+			"id": "drone",
+			"reason": "Its article is titled Unmanned aerial vehicle: the page counts measure the aircraft, not the word drone"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 2,
+	"status": "ready"
+}

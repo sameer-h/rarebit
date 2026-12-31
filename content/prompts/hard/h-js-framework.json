@@ -1,0 +1,213 @@
+{
+	"id": "h-js-framework",
+	"round": "hard",
+	"track": "networks",
+	"text": "Name a JavaScript framework or library for building web pages",
+	"scope": "A JavaScript framework or library, past or present, for building web pages or web applications that English Wikipedia names as a front-end, widget, DOM, mobile-web or web-application tool, not a chart, test, build or utility library, runtime or language.",
+	"set": "js-frameworks",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"framework",
+		"library",
+		"javascript",
+		"lib",
+		"frontend"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "node-runtimes",
+			"forms": [
+				"node.js",
+				"nodejs",
+				"node js",
+				"node",
+				"deno",
+				"bun"
+			],
+			"reason": "Runtimes that execute JavaScript outside the browser, on a server or a laptop; they run code rather than help build page interfaces",
+			"duringPlay": true
+		},
+		{
+			"id": "languages",
+			"forms": [
+				"typescript",
+				"javascript",
+				"html",
+				"css",
+				"coffeescript",
+				"dart",
+				"elm",
+				"webassembly"
+			],
+			"reason": "A language or markup format that pages and apps are written in; the question asks for a ready-made toolkit built on one",
+			"duringPlay": true
+		},
+		{
+			"id": "css-toolkits",
+			"forms": [
+				"tailwind",
+				"tailwind css",
+				"sass",
+				"less",
+				"bulma",
+				"material design"
+			],
+			"reason": "A style kit or stylesheet tool that decides how a page looks; it adds little or no script behaviour",
+			"duringPlay": true
+		},
+		{
+			"id": "build-tools",
+			"forms": [
+				"webpack",
+				"vite",
+				"babel",
+				"rollup",
+				"parcel",
+				"gulp",
+				"grunt",
+				"npm",
+				"yarn",
+				"eslint",
+				"browserify"
+			],
+			"reason": "Tools that bundle, compile, lint or install code before it ships; they prepare a page's code and do not run in it",
+			"duringPlay": true
+		},
+		{
+			"id": "chart-3d",
+			"forms": [
+				"d3",
+				"d3.js",
+				"three.js",
+				"chart.js",
+				"highcharts",
+				"leaflet",
+				"p5.js",
+				"babylon.js",
+				"pixi.js"
+			],
+			"reason": "A library for drawing charts, maps, 3D scenes or graphics in a page; it draws pictures, not the page's interface",
+			"duringPlay": true
+		},
+		{
+			"id": "utility-libs",
+			"forms": [
+				"lodash",
+				"underscore",
+				"underscore.js",
+				"moment",
+				"moment.js",
+				"axios",
+				"rxjs",
+				"ramda"
+			],
+			"reason": "A helper library for arrays, dates, requests or streams of events; it supplies functions, not a way to build pages",
+			"duringPlay": true
+		},
+		{
+			"id": "test-tools",
+			"forms": [
+				"jest",
+				"mocha",
+				"jasmine",
+				"cypress",
+				"playwright",
+				"selenium",
+				"qunit",
+				"puppeteer"
+			],
+			"reason": "A tool for testing code or driving a browser to check a page; it checks pages and does not build them",
+			"duringPlay": true
+		},
+		{
+			"id": "state-libs",
+			"forms": [
+				"redux",
+				"mobx",
+				"vuex",
+				"zustand",
+				"ngrx"
+			],
+			"reason": "Keeps an app's data in one predictable store; it manages state for a UI library and does not draw a page itself",
+			"duringPlay": true
+		},
+		{
+			"id": "other-language-frameworks",
+			"forms": [
+				"django",
+				"rails",
+				"ruby on rails",
+				"laravel",
+				"flask",
+				"spring",
+				"asp.net",
+				"symfony",
+				"wordpress",
+				"php"
+			],
+			"reason": "A server-side web framework, content system or language from outside JavaScript; the question asks for a JavaScript one",
+			"duringPlay": true
+		},
+		{
+			"id": "app-shells",
+			"forms": [
+				"electron",
+				"cordova",
+				"phonegap",
+				"react native",
+				"flutter",
+				"capacitor",
+				"nativescript"
+			],
+			"reason": "Packages web code, or its own toolkit, into a phone or desktop app; it targets apps rather than building pages for the web",
+			"duringPlay": true
+		},
+		{
+			"id": "browser-standards",
+			"forms": [
+				"web components",
+				"custom elements",
+				"shadow dom",
+				"dom",
+				"ajax",
+				"json",
+				"webgl"
+			],
+			"reason": "A browser standard or technique that toolkits build on or use; it is part of the platform, not a named toolkit you add to a page",
+			"duringPlay": true
+		},
+		{
+			"id": "framework-add-ons",
+			"forms": [
+				"vue router",
+				"angular material",
+				"angular cli",
+				"vue cli",
+				"create react app"
+			],
+			"reason": "An add-on or command-line helper that belongs to a larger toolkit; it builds on one rather than being one",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"openui5",
+		"winjs"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,32 @@
+{
+	"set": "macos-versions",
+	"date": "2026-12-19",
+	"checked": {
+		"macos-hera": "8aee71edba31",
+		"macos-public-beta": "24e037de68cd",
+		"macos-mavericks": "20c80aa0185d",
+		"macos-yosemite": "35c4db352f54",
+		"macos-el-capitan": "41d16fc248ee",
+		"macos-sierra": "8a16e7798451",
+		"macos-high-sierra": "37c91b768e03",
+		"macos-mojave": "de7d6ed45a00",
+		"macos-catalina": "272169b7e24c",
+		"macos-big-sur": "29b8b4e36890",
+		"macos-monterey": "e319b041f759",
+		"macos-ventura": "f0f6d74798f5",
+		"macos-sonoma": "e162751d4a68",
+		"macos-sequoia": "abeb0efad46f",
+		"macos-tahoe": "93d05724fbb7",
+		"macos-golden-gate": "07008b10a5e3",
+		"leopard": "13d309472e35",
+		"snow-leopard": "4c2578efd94c",
+		"lion": "d8f08066f70f",
+		"jaguar": "1a8dcd0a4ebb",
+		"jaguar@s-macos-version": "28bfc5ad8377",
+		"tiger": "5370c0208a69",
+		"panther": "02a3ea535839",
+		"puma": "1a28ede4d734",
+		"cheetah": "87a3851101e5",
+		"mountain-lion": "ba5bfcc9af7c"
+	}
+}

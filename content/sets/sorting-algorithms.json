@@ -1,0 +1,1213 @@
+{
+	"id": "sorting-algorithms",
+	"title": "Sorting algorithms",
+	"rule": "curated",
+	"scope": "Named, published algorithms whose purpose is to put a list of items in order, including joke sorts and variants with their own name, but not data structures, searches, selection algorithms, general techniques or sorting networks that are only a device.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "bubble-sort",
+			"label": "Bubble sort",
+			"wikidata": "Q60864",
+			"aliases": [
+				"Sinking sort"
+			],
+			"explain": {
+				"hard": "Swaps out-of-order neighbours on every pass so big values drift to the end; O(n²), mostly a teaching example"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bubble_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bubble sort",
+				"so": "bubble-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "insertion-sort",
+			"label": "Insertion sort",
+			"wikidata": "Q117241",
+			"aliases": [
+				"Insert sort"
+			],
+			"explain": {
+				"hard": "Grows a sorted prefix one item at a time; quadratic overall, but quick on tiny or nearly sorted input"
+			},
+			"link": "https://en.wikipedia.org/wiki/Insertion_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Insertion sort",
+				"so": "insertion-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "selection-sort",
+			"label": "Selection sort",
+			"wikidata": "Q220831",
+			"aliases": [
+				"Select sort"
+			],
+			"explain": {
+				"hard": "Repeatedly swaps the smallest remaining item into place: under n swaps, yet always about n² comparisons"
+			},
+			"link": "https://en.wikipedia.org/wiki/Selection_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Selection sort",
+				"so": "selection-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "merge-sort",
+			"label": "Merge sort",
+			"wikidata": "Q189057",
+			"aliases": [
+				"Bottom-up merge sort",
+				"In-place merge sort",
+				"External merge sort"
+			],
+			"explain": {
+				"hard": "Splits the list, sorts each half and merges them; guaranteed O(n log n) and stable, devised by von Neumann in 1945"
+			},
+			"link": "https://en.wikipedia.org/wiki/Merge_sort",
+			"facts": {
+				"year": 1945
+			},
+			"lookup": {
+				"wiki": "Merge sort",
+				"so": "mergesort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "quicksort",
+			"label": "Quicksort",
+			"wikidata": "Q486598",
+			"aliases": [
+				"Partition-exchange sort",
+				"Qsort",
+				"Randomized quicksort",
+				"3-way quicksort",
+				"Three-way quicksort"
+			],
+			"explain": {
+				"hard": "Partitions around a pivot and recurses on both sides; average O(n log n), worst case O(n²), published by Tony Hoare in 1961"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quicksort",
+			"facts": {
+				"year": 1961
+			},
+			"lookup": {
+				"wiki": "Quicksort",
+				"so": "quicksort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "heapsort",
+			"label": "Heapsort",
+			"wikidata": "Q474095",
+			"aliases": [],
+			"explain": {
+				"hard": "Builds a max-heap, then keeps moving the largest item to the end; O(n log n) worst case and in place, but not stable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Heapsort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Heapsort",
+				"so": "heapsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "shellsort",
+			"label": "Shellsort",
+			"wikidata": "Q848955",
+			"aliases": [],
+			"explain": {
+				"hard": "Insertion sort over shrinking gaps so far-apart items move early; its running time hinges on the gap sequence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shellsort",
+			"facts": {
+				"namedAfter": "Donald Shell"
+			},
+			"lookup": {
+				"wiki": "Shellsort",
+				"so": "shellsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "counting-sort",
+			"label": "Counting sort",
+			"wikidata": "Q1124964",
+			"aliases": [
+				"Count sort"
+			],
+			"explain": {
+				"hard": "Tallies each small integer key and derives final positions from the tallies, with no comparisons; often radix sort's inner pass"
+			},
+			"link": "https://en.wikipedia.org/wiki/Counting_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Counting sort",
+				"so": "counting-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "radix-sort",
+			"label": "Radix sort",
+			"wikidata": "Q830223",
+			"aliases": [
+				"Digital sort",
+				"LSD radix sort",
+				"MSD radix sort"
+			],
+			"explain": {
+				"hard": "Orders keys digit by digit with a stable pass for each, never comparing two whole keys; fast for fixed-width integers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Radix_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Radix sort",
+				"so": "radix-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bucket-sort",
+			"label": "Bucket sort",
+			"wikidata": "Q6787153",
+			"aliases": [
+				"Bin sort"
+			],
+			"explain": {
+				"hard": "Scatters items into value ranges, sorts each bucket separately, then concatenates; near-linear when input is spread evenly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bucket_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bucket sort",
+				"so": "bucket-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "timsort",
+			"label": "Timsort",
+			"wikidata": "Q942403",
+			"aliases": [],
+			"explain": {
+				"hard": "Detects natural runs in the data and merges them, using insertion sort on short ones; Tim Peters wrote it for Python in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Timsort",
+			"facts": {
+				"year": 2002,
+				"namedAfter": "Tim Peters"
+			},
+			"lookup": {
+				"wiki": "Timsort",
+				"so": "timsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "introsort",
+			"label": "Introsort",
+			"wikidata": "Q1395653",
+			"aliases": [
+				"Introspective sort"
+			],
+			"explain": {
+				"hard": "Starts as quicksort, switches to heapsort when recursion runs too deep and to insertion sort on small ranges, so worst case is O(n log n)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Introsort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Introsort",
+				"so": "introsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "comb-sort",
+			"label": "Comb sort",
+			"wikidata": "Q133939",
+			"aliases": [],
+			"explain": {
+				"hard": "Bubble sort with a gap that shrinks each pass so far-off items travel fast; devised by Dobosiewicz and Borowy in 1980"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comb_sort",
+			"facts": {
+				"year": 1980
+			},
+			"lookup": {
+				"wiki": "Comb sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cocktail-shaker-sort",
+			"label": "Cocktail shaker sort",
+			"wikidata": "Q847294",
+			"aliases": [
+				"Cocktail sort",
+				"Shaker sort",
+				"Bidirectional bubble sort"
+			],
+			"explain": {
+				"hard": "Bubble sort that alternates passes left to right and back again, a modest gain over its parent that still takes quadratic time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cocktail_shaker_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cocktail shaker sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnome-sort",
+			"label": "Gnome sort",
+			"wikidata": "Q936797",
+			"aliases": [],
+			"explain": {
+				"hard": "Insertion sort with no nested loops: step on if a pair is ordered, otherwise swap and step back; first nicknamed stupid sort"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gnome_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gnome sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "odd-even-sort",
+			"label": "Odd–even sort",
+			"wikidata": "Q578580",
+			"aliases": [
+				"Odd-even transposition sort",
+				"Brick sort",
+				"Parity sort"
+			],
+			"explain": {
+				"hard": "A bubble sort relative that alternates odd-indexed and even-indexed neighbour pairs, so each step's comparisons can run in parallel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Odd–even_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Odd–even sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cycle-sort",
+			"label": "Cycle sort",
+			"wikidata": "Q5198176",
+			"aliases": [],
+			"explain": {
+				"hard": "Rotates each permutation cycle into place, so it makes the theoretical minimum of writes; in place and unstable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cycle_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cycle sort",
+				"so": "cycle-sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "smoothsort",
+			"label": "Smoothsort",
+			"wikidata": "Q1714823",
+			"aliases": [],
+			"explain": {
+				"hard": "A heapsort variant from Dijkstra in 1981 that nears O(n) on nearly sorted input, though it is not stable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smoothsort",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "Smoothsort",
+				"so": "smoothsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "patience-sorting",
+			"label": "Patience sorting",
+			"wikidata": "Q3480255",
+			"aliases": [],
+			"explain": {
+				"hard": "Deals items onto piles as in the card game, and the final pile count is the size of the longest ascending subsequence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Patience_sorting",
+			"facts": {},
+			"lookup": {
+				"wiki": "Patience sorting"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "library-sort",
+			"label": "Library sort",
+			"wikidata": "Q3495147",
+			"aliases": [
+				"Gapped insertion sort"
+			],
+			"explain": {
+				"hard": "Insertion sort that leaves deliberate gaps in the array, like spare shelf room, so each insertion shifts fewer items"
+			},
+			"link": "https://en.wikipedia.org/wiki/Library_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Library sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tree-sort",
+			"label": "Tree sort",
+			"wikidata": "Q863521",
+			"aliases": [
+				"Binary tree sort",
+				"Binary search tree sort",
+				"BST sort"
+			],
+			"explain": {
+				"hard": "Inserts items into a binary search tree and reads it back in order; good when items arrive one at a time, but a lopsided tree goes quadratic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tree_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tree sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bogosort",
+			"label": "Bogosort",
+			"wikidata": "Q762850",
+			"aliases": [
+				"Monkey sort",
+				"Permutation sort",
+				"Shotgun sort"
+			],
+			"explain": {
+				"hard": "Shuffles until the list happens to be sorted: expected O(n·n!) with no upper bound, so only a joke or a teaching foil"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bogosort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bogosort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sleep-sort",
+			"label": "Sleep sort",
+			"wikidata": "Q3962760",
+			"aliases": [],
+			"explain": {
+				"hard": "Gives each value a delay proportional to itself and emits it when the delay ends, so the clock does the ordering"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stooge-sort",
+			"label": "Stooge sort",
+			"wikidata": "Q1754846",
+			"aliases": [],
+			"explain": {
+				"hard": "Recursively sorts the first two thirds, the last two thirds, then the first two thirds again, in O(n^2.71) time, slower than bubble sort"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stooge_sort",
+			"facts": {
+				"namedAfter": "The Three Stooges"
+			},
+			"lookup": {
+				"wiki": "Stooge sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slowsort",
+			"label": "Slowsort",
+			"wikidata": "Q1408601",
+			"aliases": [],
+			"explain": {
+				"hard": "A deliberately slow \"multiply and surrender\" recursion, published as a joke by Broder and Stolfi in 1984"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slowsort",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Slowsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bead-sort",
+			"label": "Bead sort",
+			"wikidata": "Q1082955",
+			"aliases": [
+				"Gravity sort"
+			],
+			"explain": {
+				"hard": "Lets beads fall along rods like gravity, sorting positive integers; linear time in hardware, slow in software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bead_sort",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Bead sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pancake-sorting",
+			"label": "Pancake sorting",
+			"wikidata": "Q2736589",
+			"aliases": [],
+			"explain": {
+				"hard": "Sorts a stack using only prefix reversals, like a spatula flipping pancakes; the most flips any stack of n can need is the pancake number"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pancake_sorting",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pancake sorting"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pigeonhole-sort",
+			"label": "Pigeonhole sort",
+			"wikidata": "Q3235843",
+			"aliases": [],
+			"explain": {
+				"hard": "Drops each item into the slot for its key and reads the slots in order; suits cases where item count and key range are alike"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pigeonhole_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pigeonhole sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "strand-sort",
+			"label": "Strand sort",
+			"wikidata": "Q4808297",
+			"aliases": [],
+			"explain": {
+				"hard": "Repeatedly pulls an increasing run out of the list and merges it into the output; O(n) best case, O(n²) worst"
+			},
+			"link": "https://en.wikipedia.org/wiki/Strand_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Strand sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spaghetti-sort",
+			"label": "Spaghetti sort",
+			"wikidata": "Q7572825",
+			"aliases": [],
+			"explain": {
+				"hard": "Analog trick: cut rods to each value's length, then pull out the longest one at a time; Dewdney described it in Scientific American"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spaghetti_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spaghetti sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bitonic-sort",
+			"label": "Bitonic sort",
+			"wikidata": "Q4918918",
+			"aliases": [
+				"Bitonic mergesort"
+			],
+			"explain": {
+				"hard": "Ken Batcher's parallel merge network of O(n log² n) comparators, popular on GPUs where many units run in lockstep"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bitonic_sorter",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bitonic sorter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "batcher-odd-even-mergesort",
+			"label": "Batcher odd–even mergesort",
+			"wikidata": "Q4868734",
+			"aliases": [
+				"Odd-even merge sort"
+			],
+			"explain": {
+				"hard": "A sorting network built by odd-even merging, size O(n log² n): not optimal, but simple and easy to parallelise"
+			},
+			"link": "https://en.wikipedia.org/wiki/Batcher_odd–even_mergesort",
+			"facts": {
+				"namedAfter": "Ken Batcher"
+			},
+			"lookup": {
+				"wiki": "Batcher odd–even mergesort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flashsort",
+			"label": "Flashsort",
+			"wikidata": "Q1370778",
+			"aliases": [],
+			"explain": {
+				"hard": "A distribution sort published by Neubert in 1998 that runs in linear time on uniformly spread keys and needs little extra memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flashsort",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Flashsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "american-flag-sort",
+			"label": "American flag sort",
+			"wikidata": "Q4745457",
+			"aliases": [],
+			"explain": {
+				"hard": "An in-place radix sort variant that counts each bucket first, then moves items straight into place; good for strings"
+			},
+			"link": "https://en.wikipedia.org/wiki/American_flag_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "American flag sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "burstsort",
+			"label": "Burstsort",
+			"wikidata": "Q5000665",
+			"aliases": [],
+			"explain": {
+				"hard": "A cache-efficient radix-sort variant for strings, first published in 2003 and faster than plain radix on big string sets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Burstsort",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Burstsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spreadsort",
+			"label": "Spreadsort",
+			"wikidata": "Q7580303",
+			"aliases": [],
+			"explain": {
+				"hard": "Steven Ross's 2002 hybrid that bins keys by radix, then finishes with comparison sorts; it ships in the Boost C++ libraries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spreadsort",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Spreadsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "proxmap-sort",
+			"label": "Proxmap sort",
+			"wikidata": "Q7252882",
+			"aliases": [],
+			"explain": {
+				"hard": "Computes a proximity map to place keys in subarrays, each finished by insertion sort; linear when keys are well spread"
+			},
+			"link": "https://en.wikipedia.org/wiki/Proxmap_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Proxmap sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samplesort",
+			"label": "Samplesort",
+			"wikidata": "Q182425",
+			"aliases": [],
+			"explain": {
+				"hard": "Sorts a random sample to choose bucket boundaries so buckets come out balanced, which makes it popular for parallel sorting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samplesort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Samplesort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tournament-sort",
+			"label": "Tournament sort",
+			"wikidata": "Q7829328",
+			"aliases": [],
+			"explain": {
+				"hard": "Selection sort sped up with a priority queue, so each next-smallest pick costs O(log n) rather than O(n)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tournament_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tournament sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cubesort",
+			"label": "Cubesort",
+			"wikidata": "Q18349415",
+			"aliases": [],
+			"explain": {
+				"hard": "A parallel sort that inserts keys by binary search along each axis of a cube-like array, splitting any axis that grows too large"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cubesort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cubesort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "block-sort",
+			"label": "Block sort",
+			"wikidata": "Q17019833",
+			"aliases": [],
+			"explain": {
+				"hard": "Merges by rolling sorted blocks through the other run, giving stable, in-place O(n log n) without a large buffer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Block_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Block sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "merge-insertion-sort",
+			"label": "Merge-insertion sort",
+			"wikidata": "Q56277713",
+			"aliases": [
+				"Ford–Johnson algorithm"
+			],
+			"explain": {
+				"hard": "Ford and Johnson's 1959 method that uses very few comparisons, and held the record for fewest for about 20 years"
+			},
+			"link": "https://en.wikipedia.org/wiki/Merge-insertion_sort",
+			"facts": {
+				"year": 1959
+			},
+			"lookup": {
+				"wiki": "Merge-insertion sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "polyphase-merge-sort",
+			"label": "Polyphase merge sort",
+			"wikidata": "Q7226739",
+			"aliases": [],
+			"explain": {
+				"hard": "A tape-era merge sort that spreads uneven runs across files, beating plain merging when fewer than eight files are free"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polyphase_merge_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Polyphase merge sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cascade-merge-sort",
+			"label": "Cascade merge sort",
+			"wikidata": "Q5048185",
+			"aliases": [],
+			"explain": {
+				"hard": "A tape merge in the polyphase family with a simpler run distribution, which only pays off with more than six files"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cascade_merge_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cascade merge sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oscillating-merge-sort",
+			"label": "Oscillating merge sort",
+			"wikidata": "Q7106409",
+			"aliases": [
+				"Oscillating sort"
+			],
+			"explain": {
+				"hard": "A tape-drive merge sort that reads backwards, interleaving distribution and merging so no time is lost rewinding"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oscillating_merge_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Oscillating merge sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "powersort",
+			"label": "Powersort",
+			"wikidata": "Q136399159",
+			"aliases": [],
+			"explain": {
+				"hard": "Timsort with a better rule for choosing which runs to merge next, backed by guarantees; it has sorted Python lists since 3.11"
+			},
+			"link": "https://en.wikipedia.org/wiki/Powersort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Powersort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stalin-sort",
+			"label": "Stalin sort",
+			"wikidata": "Q140601923",
+			"aliases": [],
+			"explain": {
+				"hard": "A joke: walk the list and eliminate any element that is out of order, leaving a sorted but shorter list"
+			},
+			"link": null,
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "interpolation-sort",
+			"label": "Interpolation sort",
+			"wikidata": "Q11078256",
+			"aliases": [],
+			"explain": {
+				"hard": "A bucket sort variant that picks each item's bucket with an interpolation formula over the minimum and maximum"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interpolation_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Interpolation sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "splaysort",
+			"label": "Splaysort",
+			"wikidata": "Q15890559",
+			"aliases": [],
+			"explain": {
+				"hard": "Inserting through a splay tree gives O(n log n) worst case, and in a 2005 comparison it was fastest on inputs with few inversions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Splaysort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Splaysort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "multi-key-quicksort",
+			"label": "Multi-key quicksort",
+			"wikidata": "Q25303858",
+			"aliases": [
+				"Three-way radix quicksort"
+			],
+			"explain": {
+				"hard": "Partitions strings on one character at a time, exploiting shared prefixes; Bentley and Sedgewick developed it in the mid-1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multi-key_quicksort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multi-key quicksort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "funnelsort",
+			"label": "Funnelsort",
+			"wikidata": "Q17090479",
+			"aliases": [],
+			"explain": {
+				"hard": "A cache-oblivious cousin of mergesort from 1999 that merges through funnels, needing no knowledge of the cache size"
+			},
+			"link": "https://en.wikipedia.org/wiki/Funnelsort",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Funnelsort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cache-oblivious-distribution-sort",
+			"label": "Cache-oblivious distribution sort",
+			"wikidata": "Q17082367",
+			"aliases": [],
+			"explain": {
+				"hard": "A quicksort-like distribution sort that is optimal in cache transfers without ever knowing the cache's size"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cache-oblivious_distribution_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cache-oblivious distribution sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kirkpatrick-reisch-sort",
+			"label": "Kirkpatrick–Reisch sort",
+			"wikidata": "Q96386046",
+			"aliases": [],
+			"explain": {
+				"hard": "An integer sort for limited-size keys whose asymptotic running time beats that of radix sort"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kirkpatrick–Reisch_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kirkpatrick–Reisch sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "proportion-extend-sort",
+			"label": "Proportion extend sort",
+			"wikidata": "Q104843517",
+			"aliases": [],
+			"explain": {
+				"hard": "Sorts a prefix, then uses its median to partition a bounded multiple of that prefix, which keeps quicksort's splits from going lopsided"
+			},
+			"link": "https://en.wikipedia.org/wiki/Proportion_extend_sort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Proportion extend sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dual-pivot-quicksort",
+			"label": "Dual-pivot quicksort",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Quicksort with two pivots and three partitions; Yaroslavskiy's 2009 version became the standard for primitive arrays in Java 7"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quicksort#Multi-pivot_quicksort",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pdqsort",
+			"label": "Pdqsort",
+			"wikidata": null,
+			"aliases": [
+				"Pattern-defeating quicksort"
+			],
+			"explain": {
+				"hard": "Orson Peters's introsort variant: linear on some input patterns, and shuffles elements when quicksort goes badly; Boost and Go use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Introsort#pdqsort",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bozosort",
+			"label": "Bozosort",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Random-swap cousin of bogosort: swap two random items, check whether the list is sorted, repeat; expected running time O(n!)"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bogosort#Related_algorithms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bogobogosort",
+			"label": "Bogobogosort",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A recursive joke that checks ever-longer prefixes and reshuffles from scratch whenever a new item is below the maximum before it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bogosort#Related_algorithms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adaptive-heap-sort",
+			"label": "Adaptive heap sort",
+			"wikidata": "Q4680746",
+			"aliases": [],
+			"explain": {
+				"hard": "Levcopoulos and Petersson's 1992 heapsort variant that heaps only part of the data, so it speeds up when the input is mostly in order"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adaptive_heap_sort",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Adaptive heap sort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "natural-merge-sort",
+			"label": "Natural merge sort",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Merge sort that starts from the sorted runs already in the data, so presorted input needs one pass; Timsort builds on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Merge_sort#Natural_merge_sort",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bottom-up-heapsort",
+			"label": "Bottom-up heapsort",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Heapsort variant whose sift-down goes to the leaves first, then climbs back, cutting comparisons to about n log n on average"
+			},
+			"link": "https://en.wikipedia.org/wiki/Heapsort#Bottom-up_heapsort",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

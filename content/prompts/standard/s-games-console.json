@@ -1,0 +1,562 @@
+{
+	"id": "s-games-console",
+	"round": "standard",
+	"track": "gadgets",
+	"text": "Name a video game console",
+	"scope": "Counts as a console if it went on sale and either its English Wikipedia article calls it a video game console, handheld game console, microconsole or handheld gaming computer (even if it also plays films or runs apps), or one of English Wikipedia's lists of consoles, or the box of consoles at the foot of a console article, names it (which brings in the CD-i, the Steam Machine and a memory card with a screen of its own); a game, a controller and a maker do not count, and neither does a computer, phone, media player, toy, memory card or add-on that no such list names.",
+	"set": "game-consoles",
+	"only": null,
+	"help": "Any home or handheld games console. A game or a controller does not count.",
+	"affixes": [
+		"console",
+		"consoles",
+		"gaming",
+		"game console",
+		"games console",
+		"handheld console",
+		"nintendo",
+		"sony",
+		"sega",
+		"microsoft",
+		"atari",
+		"nec",
+		"snk",
+		"bandai",
+		"philips",
+		"panasonic",
+		"mattel",
+		"magnavox",
+		"coleco",
+		"commodore",
+		"vtech",
+		"epoch",
+		"casio",
+		"amstrad",
+		"nvidia",
+		"valve",
+		"asus",
+		"lenovo",
+		"msi",
+		"apple",
+		"tiger",
+		"nokia"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"steam-machine": [
+			"steam console"
+		]
+	},
+	"blocked": [
+		"super",
+		"advance",
+		"drive",
+		"system",
+		"ultra",
+		"first",
+		"series",
+		"wi",
+		"revolution",
+		"machine",
+		"machines",
+		"player",
+		"boy",
+		"master",
+		"gear",
+		"wave",
+		"gadget",
+		"light",
+		"colour",
+		"atari 7800+",
+		"7800+",
+		"7800 plus",
+		"atari 7800 plus"
+	],
+	"invalid": [
+		{
+			"id": "companies",
+			"forms": [
+				"nintendo",
+				"sony",
+				"sega",
+				"microsoft",
+				"atari",
+				"nec",
+				"snk",
+				"valve",
+				"commodore",
+				"coleco",
+				"bandai",
+				"mattel",
+				"philips",
+				"panasonic",
+				"apple",
+				"nokia",
+				"nvidia",
+				"asus",
+				"lenovo",
+				"msi",
+				"vtech",
+				"sony interactive entertainment",
+				"nintendo of america",
+				"epoch",
+				"casio",
+				"amstrad",
+				"tiger",
+				"magnavox",
+				"nintindo",
+				"atarri",
+				"ayaneo",
+				"subor",
+				"anbernic"
+			],
+			"reason": "A company that makes consoles; the answer wanted is one of its machines, not the name of the company",
+			"duringPlay": true
+		},
+		{
+			"id": "kind-of-machine",
+			"forms": [
+				"console",
+				"consoles",
+				"game console",
+				"video game console",
+				"games console",
+				"gaming console",
+				"handheld",
+				"handheld console",
+				"home console",
+				"portable console",
+				"game system",
+				"gaming system",
+				"video game",
+				"video games",
+				"gaming",
+				"game",
+				"handheld pc",
+				"handheld gaming pc",
+				"handheld gaming computer",
+				"gaming handheld",
+				"best console",
+				"video game system",
+				"games system",
+				"entertainment system",
+				"retro console",
+				"mini console",
+				"dedicated console",
+				"plug and play",
+				"plug and play console",
+				"tv game",
+				"electronic game",
+				"home game console",
+				"home games console",
+				"home game"
+			],
+			"reason": "These words name the whole kind of machine, with or without a maker; the answer wanted is one particular console",
+			"duringPlay": true
+		},
+		{
+			"id": "computers",
+			"forms": [
+				"pc",
+				"gaming pc",
+				"personal computer",
+				"computer",
+				"laptop",
+				"gaming laptop",
+				"desktop",
+				"mac",
+				"macintosh",
+				"commodore 64",
+				"c64",
+				"commodore 128",
+				"amiga",
+				"commodore amiga",
+				"amiga 500",
+				"zx spectrum",
+				"spectrum",
+				"sinclair",
+				"atari st",
+				"atari 800",
+				"atari 400",
+				"apple ii",
+				"apple 2",
+				"bbc micro",
+				"amstrad cpc",
+				"msx",
+				"vic 20",
+				"trs 80",
+				"ibm pc",
+				"raspberry pi",
+				"commodore 64 consoles",
+				"commodore 64 gaming",
+				"commodore 64 handheld",
+				"handheld commodore 64"
+			],
+			"reason": "A home or personal computer that plays games among many other jobs; it is not called a console",
+			"duringPlay": true
+		},
+		{
+			"id": "phones",
+			"forms": [
+				"phone",
+				"smartphone",
+				"mobile phone",
+				"cell phone",
+				"iphone",
+				"android",
+				"android phone",
+				"ios",
+				"ipad",
+				"tablet",
+				"my phone"
+			],
+			"reason": "A phone or tablet, or the system inside one, plays games among its other jobs; its article calls it that and no list of consoles names it",
+			"duringPlay": true
+		},
+		{
+			"id": "gaming-tablets",
+			"forms": [
+				"razer edge"
+			],
+			"reason": "A tablet built for games; its own article calls it a gaming tablet, not a console, and no list of consoles names it",
+			"duringPlay": true
+		},
+		{
+			"id": "headsets",
+			"forms": [
+				"vr",
+				"vr headset",
+				"virtual reality",
+				"oculus",
+				"oculus quest",
+				"oculus rift",
+				"rift",
+				"meta quest",
+				"quest",
+				"htc vive",
+				"vive",
+				"valve index",
+				"playstation vr",
+				"psvr",
+				"psvr2",
+				"ps vr",
+				"hololens",
+				"apple vision pro",
+				"google cardboard",
+				"quest 2",
+				"quest 3",
+				"quest pro",
+				"meta quest 2",
+				"meta quest 3",
+				"playstation vr2",
+				"psvr 2",
+				"ps vr2",
+				"oculus go",
+				"meta quest 3s",
+				"quest 3s",
+				"vision pro",
+				"apple vision",
+				"quest 1",
+				"oculus quest 2"
+			],
+			"reason": "A headset worn to see a virtual or mixed-reality world around you, a different kind of gadget from a games console",
+			"duringPlay": true
+		},
+		{
+			"id": "arcade",
+			"forms": [
+				"arcade",
+				"arcade cabinet",
+				"arcade machine",
+				"pinball",
+				"pinball machine",
+				"slot machine",
+				"pachinko",
+				"neo geo mvs",
+				"mvs",
+				"jukebox"
+			],
+			"reason": "A large coin-operated machine for public places such as arcades, not something you buy to play at home or in your hand",
+			"duringPlay": true
+		},
+		{
+			"id": "built-in-games",
+			"forms": [
+				"tamagotchi",
+				"tiger handheld",
+				"virtual pet",
+				"lcd game"
+			],
+			"reason": "A pocket toy with one small game or a virtual pet; its article calls it an electronic game or a digital pet",
+			"duringPlay": true
+		},
+		{
+			"id": "kits",
+			"forms": [
+				"nintendo labo",
+				"labo"
+			],
+			"reason": "Cardboard kits you fold and build, then use with a Switch; they need a console to work and are not one",
+			"duringPlay": true
+		},
+		{
+			"id": "reissues",
+			"forms": [
+				"intellivision sprint"
+			],
+			"reason": "A new copy of an old console with its games built in; it has no article of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "add-ons",
+			"forms": [
+				"sega cd",
+				"mega cd",
+				"mega-cd",
+				"32x",
+				"sega 32x",
+				"genesis 32x",
+				"turbografx cd",
+				"turbografx-cd",
+				"pc engine cd",
+				"pc engine cd rom",
+				"cd rom2",
+				"famicom disk system",
+				"disk system",
+				"fds",
+				"64dd",
+				"nintendo 64dd",
+				"satellaview",
+				"atari jaguar cd",
+				"jaguar cd",
+				"super game boy",
+				"game boy player",
+				"super game boy 2"
+			],
+			"reason": "An add-on that plugs into a console to give it a new drive, extra power or another console’s games, so it is an accessory",
+			"duringPlay": true
+		},
+		{
+			"id": "streaming-sticks",
+			"forms": [
+				"chromecast",
+				"google chromecast",
+				"chromecast hd",
+				"chromecast with google tv"
+			],
+			"reason": "The ordinary sticks are for video; only one model, sold with a game service, is on a list of consoles, so type its full name",
+			"duringPlay": true
+		},
+		{
+			"id": "streaming",
+			"forms": [
+				"roku",
+				"android tv",
+				"google tv",
+				"smart tv",
+				"tv",
+				"netflix",
+				"stadia",
+				"google stadia",
+				"geforce now",
+				"xbox cloud gaming",
+				"xcloud",
+				"luna",
+				"amazon luna",
+				"playstation now"
+			],
+			"reason": "A television, streaming stick or online service for shows or games; its article calls it that and no list of consoles names it",
+			"duringPlay": true
+		},
+		{
+			"id": "stores",
+			"forms": [
+				"steam",
+				"epic games store",
+				"epic games",
+				"gog",
+				"xbox live",
+				"playstation network",
+				"psn",
+				"nintendo eshop",
+				"eshop",
+				"game pass",
+				"xbox game pass",
+				"playstation plus",
+				"ps plus",
+				"nintendo switch online",
+				"apple arcade"
+			],
+			"reason": "A store or online service for getting games, not a machine to play them on",
+			"duringPlay": true
+		},
+		{
+			"id": "accessories",
+			"forms": [
+				"joy con",
+				"joycon",
+				"dualshock",
+				"dualsense",
+				"wii remote",
+				"wiimote",
+				"kinect",
+				"power glove",
+				"zapper",
+				"xbox controller",
+				"playstation controller",
+				"controller",
+				"gamepad",
+				"joystick",
+				"game boy camera",
+				"light gun",
+				"playstation move",
+				"ps move",
+				"wii balance board",
+				"balance board"
+			],
+			"reason": "A controller or add-on used with a console; it is not a machine to play games on by itself",
+			"duringPlay": true
+		},
+		{
+			"id": "never-released",
+			"forms": [
+				"sega neptune",
+				"neptune",
+				"atari panther",
+				"panther",
+				"atari 2700",
+				"nintendo playstation",
+				"konix multisystem",
+				"konix",
+				"phantom",
+				"phantom console",
+				"intellivision amico",
+				"amico",
+				"panasonic m2",
+				"atari game brain",
+				"sony nintendo playstation",
+				"nintendo playstation console",
+				"nintendo playstation consoles",
+				"nintendo playstation game",
+				"nintendo playstation games",
+				"nintendo playstation handheld",
+				"game nintendo playstation",
+				"games nintendo playstation",
+				"handheld nintendo playstation",
+				"sony nintendo playstation game",
+				"super nes cd",
+				"snes cd"
+			],
+			"reason": "A console that was announced or built but never went on sale to the public",
+			"duringPlay": true
+		},
+		{
+			"id": "emulators",
+			"forms": [
+				"emulator",
+				"emulators",
+				"mame",
+				"retroarch",
+				"dolphin",
+				"retropie",
+				"ppsspp",
+				"zsnes",
+				"snes9x",
+				"pico 8",
+				"pico-8",
+				"tic 80"
+			],
+			"reason": "A program, or a small computer running one, that imitates old consoles or an invented one; it is not a console itself",
+			"duringPlay": true
+		},
+		{
+			"id": "games",
+			"forms": [
+				"mario",
+				"super mario",
+				"mario kart",
+				"zelda",
+				"pokemon",
+				"minecraft",
+				"fortnite",
+				"tetris",
+				"pac man",
+				"sonic",
+				"halo",
+				"call of duty",
+				"gta",
+				"grand theft auto",
+				"wii sports",
+				"wii play",
+				"pong",
+				"wii fit"
+			],
+			"reason": "A game or game series that is played on a console, not the machine itself",
+			"duringPlay": true
+		},
+		{
+			"id": "streaming-handheld",
+			"forms": [
+				"playstation portal",
+				"ps portal",
+				"ps5 portal",
+				"playstation 5 portal"
+			],
+			"reason": "Its own article calls it a handheld gaming accessory: it shows games streamed from a home console and runs none itself",
+			"duringPlay": true
+		},
+		{
+			"id": "disc-players",
+			"forms": [
+				"dvd player",
+				"blu ray player"
+			],
+			"reason": "A machine that plays films or music from discs; it is not sold as a games console",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"dendy",
+		"action-max",
+		"casio-loopy"
+	],
+	"picks": [
+		"sega-genesis"
+	],
+	"overrides": [
+		{
+			"id": "xbox",
+			"level": 1,
+			"reason": "The simulated players typed it 18 times in 300, more than the PlayStation 4 (12) and three times the PlayStation 2 (6) on level 1, and the panel put 29 of its 500 players on it, in four of five runs; its page views (0.875) are lower than theirs"
+		},
+		{
+			"id": "playstation",
+			"level": 1,
+			"reason": "The simulated players typed it 19 times in 300, more than the PlayStation 4 (12) and three times the PlayStation 2 (6), and the panel put 23 of its 500 players on it, in four of five runs; its page views and language editions are a hair below theirs"
+		},
+		{
+			"id": "playstation-2",
+			"level": 2,
+			"reason": "Moved down beside the Wii (11 typed) and Xbox Series X/S (11) to make room for Xbox: the simulated players typed it 6 times in 300, fewer than the Wii, Xbox Series X/S and Xbox One (7) on level 2, and the panel (33 of 500) puts it level with the Wii"
+		},
+		{
+			"id": "apple-tv",
+			"level": 4,
+			"reason": "Its page views (0.847) are for a streaming box better known as that than as a console: typed once in 300, its panel rating (0.747) is level with the 3DO and the Magnavox Odyssey (typed once each), so the panel and the players agree with level 4 and not with its views"
+		},
+		{
+			"id": "amazon-fire-tv",
+			"level": 5,
+			"reason": "Its page views (0.8125) come from the streaming stick it is known as; the simulated players never typed it in 300 and the panel rated it 0.747, level with the 3DO and the Nvidia Shield TV, which was typed once, so only its views and language editions (0.642) set it apart"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 2,
+	"status": "ready"
+}

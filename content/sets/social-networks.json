@@ -1,0 +1,1794 @@
+{
+	"id": "social-networks",
+	"title": "Social networks",
+	"rule": "curated",
+	"scope": "A website or app whose own English Wikipedia article calls it a social network, social networking service or social media platform, past or present, or that English Wikipedia's list of social networking services names and has an article of its own; blogging engines, wikis, dating-only apps, video streaming services and chat apps that Wikipedia calls only messaging are left out.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "facebook",
+			"label": "Facebook",
+			"wikidata": "Q355",
+			"aliases": [
+				"FB",
+				"Thefacebook"
+			],
+			"explain": {
+				"standard": "Started by Harvard roommates; its name comes from the printed face book directories handed to US university students"
+			},
+			"link": "https://en.wikipedia.org/wiki/Facebook",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Facebook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "instagram",
+			"label": "Instagram",
+			"wikidata": "Q209330",
+			"aliases": [
+				"Insta",
+				"IG"
+			],
+			"explain": {
+				"standard": "Built around sharing photos and short videos, with filters to edit them and hashtags and location tags to organise them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Instagram",
+			"facts": {},
+			"lookup": {
+				"wiki": "Instagram"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tiktok",
+			"label": "TikTok",
+			"wikidata": "Q48938223",
+			"aliases": [],
+			"explain": {
+				"standard": "Short videos that can run from three seconds up to 60 minutes; the app is blocked in mainland China, where Douyin plays its role"
+			},
+			"link": "https://en.wikipedia.org/wiki/TikTok",
+			"facts": {},
+			"lookup": {
+				"wiki": "TikTok"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snapchat",
+			"label": "Snapchat",
+			"wikidata": "Q333618",
+			"aliases": [
+				"Snap"
+			],
+			"explain": {
+				"standard": "Pictures and messages sent as Snaps that its recipients can see only for a short while before they vanish"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snapchat",
+			"facts": {},
+			"lookup": {
+				"wiki": "Snapchat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "twitter",
+			"label": "Twitter",
+			"wikidata": "Q918",
+			"aliases": [
+				"X",
+				"X Twitter",
+				"Twitter X",
+				"X formerly Twitter",
+				"X.com"
+			],
+			"explain": {
+				"standard": "Posts called tweets were first held to 140 characters, a limit doubled to 280 in 2017; it began life under the name twttr"
+			},
+			"link": "https://en.wikipedia.org/wiki/X_(social_network)",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "X (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pinterest",
+			"label": "Pinterest",
+			"wikidata": "Q255381",
+			"aliases": [],
+			"explain": {
+				"standard": "Users save images from around the web as pins on themed boards, such as recipes or home ideas, and repin other people's finds"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pinterest",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pinterest"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linkedin",
+			"label": "LinkedIn",
+			"wikidata": "Q213660",
+			"aliases": [],
+			"explain": {
+				"standard": "Where people keep a work profile, link up with colleagues as connections and browse job listings"
+			},
+			"link": "https://en.wikipedia.org/wiki/LinkedIn",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "LinkedIn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reddit",
+			"label": "Reddit",
+			"wikidata": "Q1136",
+			"aliases": [
+				"Reditt"
+			],
+			"explain": {
+				"standard": "Posts are sorted into user-made communities called subreddits, and votes from members push the best to the top"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reddit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Reddit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tumblr",
+			"label": "Tumblr",
+			"wikidata": "Q384060",
+			"aliases": [],
+			"explain": {
+				"standard": "A short-form blogging site whose dashboard shows blogs you follow, with a reblog button to repost anything to your own blog"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tumblr",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Tumblr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "myspace",
+			"label": "Myspace",
+			"wikidata": "Q40629",
+			"aliases": [],
+			"explain": {
+				"standard": "A few staff of an internet company with Friendster accounts copied its best features and had a first version up in ten days in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Myspace",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Myspace"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "friendster",
+			"label": "Friendster",
+			"wikidata": "Q1347103",
+			"aliases": [],
+			"explain": {
+				"standard": "One of the original social networks, popular in Southeast Asia; it relaunched as a social gaming site in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Friendster",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Friendster"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orkut",
+			"label": "Orkut",
+			"wikidata": "Q231396",
+			"aliases": [],
+			"explain": {
+				"standard": "Google's network, named after the Google engineer who made it, and among the most visited sites in Brazil and India in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orkut",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Orkut"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-plus",
+			"label": "Google+",
+			"wikidata": "Q356",
+			"aliases": [
+				"G+"
+			],
+			"explain": {
+				"standard": "Let you sort people into groups called Circles, and also had Hangouts video chat; it closed in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google+",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Google+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vine",
+			"label": "Vine",
+			"wikidata": "Q3700238",
+			"aliases": [],
+			"explain": {
+				"standard": "Looping video clips capped at six seconds; Twitter shut it down in January 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vine_(service)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Vine (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bebo",
+			"label": "Bebo",
+			"wikidata": "Q813559",
+			"aliases": [],
+			"explain": {
+				"standard": "A social site that went bankrupt in 2013, was relaunched several times, and was shut down again after Amazon bought it in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bebo",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Bebo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hi5",
+			"label": "Hi5",
+			"wikidata": "Q1777270",
+			"aliases": [],
+			"explain": {
+				"standard": "A social networking site based in San Francisco that competed with Facebook and Myspace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hi5_(website)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hi5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "threads",
+			"label": "Threads",
+			"wikidata": "Q120281745",
+			"aliases": [
+				"Instagram Threads",
+				"Meta Threads"
+			],
+			"explain": {
+				"standard": "A Twitter-style text service you can only join through an Instagram account; five days after its 2023 start it had 100 million sign-ups"
+			},
+			"link": "https://en.wikipedia.org/wiki/Threads_(social_network)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Threads (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bluesky",
+			"label": "Bluesky",
+			"wikidata": "Q78194383",
+			"aliases": [
+				"Bsky"
+			],
+			"explain": {
+				"standard": "Microblogging that lets you pick which feed algorithms you see and follow whole communities through starter packs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bluesky",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bluesky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mastodon",
+			"label": "Mastodon",
+			"wikidata": "Q27986619",
+			"aliases": [
+				"Mastadon"
+			],
+			"explain": {
+				"standard": "Free software run as many independent servers that talk to each other, so no single company owns the whole network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mastodon_(social_network)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mastodon (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bereal",
+			"label": "BeReal",
+			"wikidata": "Q111947460",
+			"aliases": [],
+			"explain": {
+				"standard": "A daily notification asks everyone to post an unedited photo within a two-minute window; it was made in France"
+			},
+			"link": "https://en.wikipedia.org/wiki/BeReal",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "BeReal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "youtube",
+			"label": "YouTube",
+			"wikidata": "Q866",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 2005 by three former PayPal employees as a place to upload and share videos"
+			},
+			"link": "https://en.wikipedia.org/wiki/YouTube",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "YouTube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whatsapp",
+			"label": "WhatsApp",
+			"wikidata": "Q1049511",
+			"aliases": [
+				"Whatsapp Messenger"
+			],
+			"explain": {
+				"standard": "Messages and calls sent over the internet; you sign up with your phone number, and its 2015 web version links to the phone by QR code"
+			},
+			"link": "https://en.wikipedia.org/wiki/WhatsApp",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "WhatsApp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wechat",
+			"label": "WeChat",
+			"wikidata": "Q283233",
+			"aliases": [
+				"Weixin"
+			],
+			"explain": {
+				"standard": "Chat, social feed and mobile payments in one app; it passed a billion monthly users in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/WeChat",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "WeChat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telegram",
+			"label": "Telegram",
+			"wikidata": "Q15616276",
+			"aliases": [],
+			"explain": {
+				"standard": "A cloud-based chat service whose channels let one person broadcast to any number of followers; it launched for iPhones in August 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telegram_(software)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Telegram (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "discord",
+			"label": "Discord",
+			"wikidata": "Q22907849",
+			"aliases": [],
+			"explain": {
+				"standard": "Chat and voice servers arranged in channels, first adopted by gamers; it opened to the public in May 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Discord",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Discord"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flickr",
+			"label": "Flickr",
+			"wikidata": "Q103204",
+			"aliases": [],
+			"explain": {
+				"standard": "A photo-sharing community that offered free accounts with 1 TB of space until 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flickr",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Flickr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swarm",
+			"label": "Swarm",
+			"wikidata": "Q17630870",
+			"aliases": [
+				"Foursquare Swarm",
+				"Swarm by Foursquare"
+			],
+			"explain": {
+				"standard": "Lets you check in at places to log where you have been and show your friends your outings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swarm_(app)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Swarm (app)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "periscope",
+			"label": "Periscope",
+			"wikidata": "Q19687076",
+			"aliases": [],
+			"explain": {
+				"standard": "A live-video app that Twitter bought before its March 2015 launch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Periscope_(service)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Periscope (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clubhouse",
+			"label": "Clubhouse",
+			"wikidata": "Q104101703",
+			"aliases": [],
+			"explain": {
+				"standard": "Audio-only rooms where people drop in to listen or speak in live talks; it launched in March 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clubhouse_(app)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Clubhouse (app)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parler",
+			"label": "Parler",
+			"wikidata": "Q64852796",
+			"aliases": [],
+			"explain": {
+				"standard": "A microblogging site launched in 2018 that pitched itself as a free-speech alternative to the big networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parler",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "Parler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gab",
+			"label": "Gab",
+			"wikidata": "Q28134981",
+			"aliases": [],
+			"explain": {
+				"standard": "A microblogging site where people post short messages and follow other users, in the style of Twitter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gab_(social_network)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gab (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "truth-social",
+			"label": "Truth Social",
+			"wikidata": "Q109001687",
+			"aliases": [],
+			"explain": {
+				"standard": "Posts short messages to followers' feeds, in a layout that is often compared to Twitter's"
+			},
+			"link": "https://en.wikipedia.org/wiki/Truth_Social",
+			"facts": {},
+			"lookup": {
+				"wiki": "Truth Social"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "weibo",
+			"label": "Weibo",
+			"wikidata": "Q92526",
+			"aliases": [
+				"Sina Weibo"
+			],
+			"explain": {
+				"standard": "China's big microblogging site, launched by Sina in August 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Weibo",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Weibo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qzone",
+			"label": "Qzone",
+			"wikidata": "Q986608",
+			"aliases": [
+				"QQ Zone",
+				"QQ Space"
+			],
+			"explain": {
+				"standard": "Tencent's network where users write blogs and diaries, send photos and play music, with customisable backgrounds"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qzone",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Qzone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "douyin",
+			"label": "Douyin",
+			"wikidata": "Q65924658",
+			"aliases": [],
+			"explain": {
+				"standard": "China's short-video app, the sibling of TikTok that runs separately on mainland China's side of the border"
+			},
+			"link": "https://en.wikipedia.org/wiki/Douyin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Douyin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vk",
+			"label": "VK",
+			"wikidata": "Q116933",
+			"aliases": [
+				"VKontakte",
+				"In Contact"
+			],
+			"explain": {
+				"standard": "A Russian network where users message, join groups and public pages, share media and play browser games"
+			},
+			"link": "https://en.wikipedia.org/wiki/VK_(service)",
+			"facts": {},
+			"lookup": {
+				"wiki": "VK (service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "odnoklassniki",
+			"label": "Odnoklassniki",
+			"wikidata": "Q1123836",
+			"aliases": [
+				"OK.ru",
+				"Classmates Russia"
+			],
+			"explain": {
+				"standard": "Its name means classmates in Russian, and it is used mostly in Russia and across other ex-Soviet countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Odnoklassniki",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Odnoklassniki"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "renren",
+			"label": "Renren",
+			"wikidata": "Q784022",
+			"aliases": [
+				"Xiaonei"
+			],
+			"explain": {
+				"standard": "A Chinese network much like Facebook that was popular with college students and was first called Xiaonei"
+			},
+			"link": "https://en.wikipedia.org/wiki/Renren",
+			"facts": {},
+			"lookup": {
+				"wiki": "Renren"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mixi",
+			"label": "Mixi",
+			"wikidata": "Q1051289",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese social network that opened in 1999 and later gave its name to its parent company"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mixi",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Mixi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyworld",
+			"label": "Cyworld",
+			"wikidata": "Q29760",
+			"aliases": [],
+			"explain": {
+				"standard": "South Korean network where members kept a personal page called a minihompy, with avatars and little rooms like a Sims game"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyworld",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyworld"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "douban",
+			"label": "Douban",
+			"wikidata": "Q5299559",
+			"aliases": [],
+			"explain": {
+				"standard": "A Chinese site for logging films, books and music, named after the Beijing alley where its founder lived while making it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Douban",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Douban"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nextdoor",
+			"label": "Nextdoor",
+			"wikidata": "Q7021239",
+			"aliases": [],
+			"explain": {
+				"standard": "A neighbourhood network where people meet the people living near them; it began in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nextdoor",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Nextdoor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deviantart",
+			"label": "DeviantArt",
+			"wikidata": "Q46523",
+			"aliases": [
+				"DA"
+			],
+			"explain": {
+				"standard": "An online community for artwork, photography and writing that launched on 7 August 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/DeviantArt",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "DeviantArt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "askfm",
+			"label": "Ask.fm",
+			"wikidata": "Q309959",
+			"aliases": [],
+			"explain": {
+				"standard": "Users answered questions from other people, which could be sent anonymously; it began in Latvia in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ask.fm",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Ask.fm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "friends-reunited",
+			"label": "Friends Reunited",
+			"wikidata": "Q5504196",
+			"aliases": [],
+			"explain": {
+				"standard": "Began in a Barnet back bedroom in 1999 after a woman wondered what had become of her old school friends"
+			},
+			"link": "https://en.wikipedia.org/wiki/Friends_Reunited",
+			"facts": {},
+			"lookup": {
+				"wiki": "Friends Reunited"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "classmates",
+			"label": "Classmates.com",
+			"wikidata": "Q176243",
+			"aliases": [
+				"Classmates"
+			],
+			"explain": {
+				"standard": "Founded in 1995 to find old school friends, making it older than most networks people remember"
+			},
+			"link": "https://en.wikipedia.org/wiki/Classmates.com",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Classmates.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "livejournal",
+			"label": "LiveJournal",
+			"wikidata": "Q219523",
+			"aliases": [
+				"LJ"
+			],
+			"explain": {
+				"standard": "A diary and blog site that Brad Fitzpatrick started in 1999 to keep his school friends up to date"
+			},
+			"link": "https://en.wikipedia.org/wiki/LiveJournal",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "LiveJournal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xanga",
+			"label": "Xanga",
+			"wikidata": "Q8015086",
+			"aliases": [],
+			"explain": {
+				"standard": "A New York site hosting weblogs, photo blogs and profiles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xanga",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xanga"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hyves",
+			"label": "Hyves",
+			"wikidata": "Q1056882",
+			"aliases": [],
+			"explain": {
+				"standard": "The Dutch network that competed with Facebook and Myspace in the Netherlands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hyves",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Hyves"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "studivz",
+			"label": "StudiVZ",
+			"wikidata": "Q292220",
+			"aliases": [
+				"SchuelerVZ",
+				"MeinVZ"
+			],
+			"explain": {
+				"standard": "A Berlin social network for students whose name abbreviates the German for students' directory"
+			},
+			"link": "https://en.wikipedia.org/wiki/StudiVZ",
+			"facts": {},
+			"lookup": {
+				"wiki": "StudiVZ"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jaiku",
+			"label": "Jaiku",
+			"wikidata": "Q1139551",
+			"aliases": [],
+			"explain": {
+				"standard": "A Finnish microblogging service founded a month before Twitter, then bought by Google in October 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jaiku",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Jaiku"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "friendfeed",
+			"label": "FriendFeed",
+			"wikidata": "Q2341037",
+			"aliases": [],
+			"explain": {
+				"standard": "Pulled updates from social sites, blogs and feeds into one stream you could follow in a single place"
+			},
+			"link": "https://en.wikipedia.org/wiki/FriendFeed",
+			"facts": {},
+			"lookup": {
+				"wiki": "FriendFeed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-buzz",
+			"label": "Google Buzz",
+			"wikidata": "Q476786",
+			"aliases": [
+				"Buzz"
+			],
+			"explain": {
+				"standard": "Built into Gmail so you could share links, photos and updates without leaving your inbox"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Buzz",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Buzz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "miiverse",
+			"label": "Miiverse",
+			"wikidata": "Q9032999",
+			"aliases": [],
+			"explain": {
+				"standard": "Built into the Wii U and 3DS home menus, where players posted handwritten notes, drawings and screenshots in a community for each game"
+			},
+			"link": "https://en.wikipedia.org/wiki/Miiverse",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Miiverse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "peach",
+			"label": "Peach",
+			"wikidata": "Q22096342",
+			"aliases": [],
+			"explain": {
+				"standard": "A mobile network made by Vine's co-founder Dom Hofmann and released in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Peach_(social_network)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Peach (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "path-app",
+			"label": "Path",
+			"wikidata": "Q1342648",
+			"aliases": [],
+			"explain": {
+				"standard": "A photo-sharing and messaging app that capped your contacts at 50 close friends and family"
+			},
+			"link": "https://en.wikipedia.org/wiki/Path_(social_network)",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Path (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whisper",
+			"label": "Whisper",
+			"wikidata": "Q16927887",
+			"aliases": [],
+			"explain": {
+				"standard": "An app for sharing photos and text anonymously, though its claim of anonymity was questioned over privacy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whisper_(app)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Whisper (app)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kik",
+			"label": "Kik",
+			"wikidata": "Q874394",
+			"aliases": [
+				"Kik Messenger"
+			],
+			"explain": {
+				"standard": "A phone chat app that raised $98 million in 2017 by selling the public its own cryptocurrency token, Kin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kik_(app)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kik (app)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mewe",
+			"label": "MeWe",
+			"wikidata": "Q62639540",
+			"aliases": [],
+			"explain": {
+				"standard": "A social app that pitched itself as a Facebook alternative built around data privacy, founded in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mewe_(social_media)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Mewe (social media)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "diaspora",
+			"label": "Diaspora",
+			"wikidata": "Q1973097",
+			"aliases": [],
+			"explain": {
+				"standard": "A nonprofit, user-owned network made of separate servers that work together so no one owns it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Diaspora_(social_network)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Diaspora (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pixelfed",
+			"label": "Pixelfed",
+			"wikidata": "Q60691545",
+			"aliases": [],
+			"explain": {
+				"standard": "A free, open-source place for sharing images, spread across many servers like email providers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pixelfed",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pixelfed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "4chan",
+			"label": "4chan",
+			"wikidata": "Q238330",
+			"aliases": [
+				"Four Chan"
+			],
+			"explain": {
+				"standard": "An anonymous English-language imageboard that moot started in October 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/4chan",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "4chan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tellonym",
+			"label": "Tellonym",
+			"wikidata": "Q65245762",
+			"aliases": [],
+			"explain": {
+				"standard": "An app for getting questions and anonymous feedback, made by a German software firm"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tellonym",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tellonym"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sixdegrees",
+			"label": "SixDegrees.com",
+			"wikidata": "Q7532624",
+			"aliases": [
+				"Six Degrees"
+			],
+			"explain": {
+				"standard": "Named for six degrees of separation and begun in 1997, it let you list contacts who had not joined and then invited them to sign up"
+			},
+			"link": "https://en.wikipedia.org/wiki/SixDegrees.com",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "SixDegrees.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "multiply",
+			"label": "Multiply",
+			"wikidata": "Q3294243",
+			"aliases": [],
+			"explain": {
+				"standard": "Members posted photos, videos and blog entries to the people they knew offline; it began as an American service and later ran from Indonesia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multiply_(website)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Multiply (website)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netlog",
+			"label": "Netlog",
+			"wikidata": "Q1138672",
+			"aliases": [],
+			"explain": {
+				"standard": "A Belgian site for young people where members made web pages, chatted, played games and posted blogs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netlog",
+			"facts": {},
+			"lookup": {
+				"wiki": "Netlog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plurk",
+			"label": "Plurk",
+			"wikidata": "Q32111",
+			"aliases": [],
+			"explain": {
+				"standard": "A short-message service that caps each post at 360 characters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plurk",
+			"facts": {},
+			"lookup": {
+				"wiki": "Plurk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cohost",
+			"label": "Cohost",
+			"wikidata": "Q117203288",
+			"aliases": [],
+			"explain": {
+				"standard": "A small social site opened to everyone in June 2022 and run by a nonprofit software collective"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cohost",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Cohost"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gettr",
+			"label": "Gettr",
+			"wikidata": "Q107392911",
+			"aliases": [],
+			"explain": {
+				"standard": "A microblogging site that launched on 4 July 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gettr",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Gettr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "behance",
+			"label": "Behance",
+			"wikidata": "Q4880667",
+			"aliases": [
+				"Behance.net"
+			],
+			"explain": {
+				"standard": "A site for showing off and finding creative work, owned by Adobe since 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Behance",
+			"facts": {},
+			"lookup": {
+				"wiki": "Behance"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xing",
+			"label": "XING",
+			"wikidata": "Q681849",
+			"aliases": [],
+			"explain": {
+				"standard": "A German career network for finding jobs and building contacts"
+			},
+			"link": "https://en.wikipedia.org/wiki/XING",
+			"facts": {},
+			"lookup": {
+				"wiki": "XING"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viadeo",
+			"label": "Viadeo",
+			"wikidata": "Q181592",
+			"aliases": [],
+			"explain": {
+				"standard": "A professional network often compared with LinkedIn but unable to match its size"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viadeo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Viadeo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "academia-edu",
+			"label": "Academia.edu",
+			"wikidata": "Q2777905",
+			"aliases": [
+				"Academia"
+			],
+			"explain": {
+				"standard": "A platform where researchers upload papers, free to read for visitors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Academia.edu",
+			"facts": {},
+			"lookup": {
+				"wiki": "Academia.edu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "researchgate",
+			"label": "ResearchGate",
+			"wikidata": "Q754454",
+			"aliases": [],
+			"explain": {
+				"standard": "Scientists upload papers here, put questions to colleagues and look for people to work with"
+			},
+			"link": "https://en.wikipedia.org/wiki/ResearchGate",
+			"facts": {},
+			"lookup": {
+				"wiki": "ResearchGate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viva-engage",
+			"label": "Viva Engage",
+			"wikidata": "Q131910",
+			"aliases": [
+				"Yammer"
+			],
+			"explain": {
+				"standard": "Microsoft's network for private chat inside a company, formerly known as Yammer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viva_Engage",
+			"facts": {},
+			"lookup": {
+				"wiki": "Viva Engage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spaces",
+			"label": "Spaces",
+			"wikidata": "Q6554497",
+			"aliases": [],
+			"explain": {
+				"standard": "A Russian social network aimed at people on mobile phones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spaces_(social_network)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spaces (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "letterboxd",
+			"label": "Letterboxd",
+			"wikidata": "Q18709181",
+			"aliases": [],
+			"explain": {
+				"standard": "Members log and rate films and write reviews; it was founded in Auckland in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Letterboxd",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Letterboxd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lemon8",
+			"label": "Lemon8",
+			"wikidata": "Q117384741",
+			"aliases": [],
+			"explain": {
+				"standard": "A lifestyle app for beauty, fashion and food posts that launched in Japan in 2020 in the style of Xiaohongshu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lemon8",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Lemon8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rednote",
+			"label": "RedNote",
+			"wikidata": "Q55637991",
+			"aliases": [
+				"Xiaohongshu",
+				"Little Red Book"
+			],
+			"explain": {
+				"standard": "A Chinese app mixing user-written notes with product discovery and shopping"
+			},
+			"link": "https://en.wikipedia.org/wiki/RedNote",
+			"facts": {},
+			"lookup": {
+				"wiki": "RedNote"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "koo",
+			"label": "Koo",
+			"wikidata": "Q97621095",
+			"aliases": [],
+			"explain": {
+				"standard": "An Indian microblogging service that launched in early 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Koo_(social_network)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Koo (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sharechat",
+			"label": "ShareChat",
+			"wikidata": "Q66769115",
+			"aliases": [],
+			"explain": {
+				"standard": "An Indian network, incorporated in January 2015 by three founders"
+			},
+			"link": "https://en.wikipedia.org/wiki/ShareChat",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "ShareChat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "likee",
+			"label": "Likee",
+			"wikidata": "Q71207116",
+			"aliases": [],
+			"explain": {
+				"standard": "A phone app for making and posting short clips, with video effects built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Likee",
+			"facts": {},
+			"lookup": {
+				"wiki": "Likee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "musically",
+			"label": "Musical.ly",
+			"wikidata": "Q24037520",
+			"aliases": [],
+			"explain": {
+				"standard": "Users made short lip-sync videos to songs; its first prototype came out in April 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Musical.ly",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Musical.ly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yik-yak",
+			"label": "Yik Yak",
+			"wikidata": "Q18216046",
+			"aliases": [],
+			"explain": {
+				"standard": "Posts are seen by people nearby and the app was aimed at college students; it relaunched in 2021 after a break"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yik_Yak",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Yik Yak"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grindr",
+			"label": "Grindr",
+			"wikidata": "Q2302402",
+			"aliases": [],
+			"explain": {
+				"standard": "A location-based app that shows LGBTQ people who is nearby"
+			},
+			"link": "https://en.wikipedia.org/wiki/Grindr",
+			"facts": {},
+			"lookup": {
+				"wiki": "Grindr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "badoo",
+			"label": "Badoo",
+			"wikidata": "Q799677",
+			"aliases": [],
+			"explain": {
+				"standard": "A dating-leaning network founded in 2006 by Andrey Andreev and based in London"
+			},
+			"link": "https://en.wikipedia.org/wiki/Badoo",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Badoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meetup",
+			"label": "Meetup",
+			"wikidata": "Q1625371",
+			"aliases": [],
+			"explain": {
+				"standard": "For setting up and going to in-person or online events with people who share a hobby"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meetup",
+			"facts": {},
+			"lookup": {
+				"wiki": "Meetup"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digg",
+			"label": "Digg",
+			"wikidata": "Q270478",
+			"aliases": [],
+			"explain": {
+				"standard": "Members submitted links and voted them up (digging) or down (burying); a 2010 redesign sent many users to Reddit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digg",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Digg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minds",
+			"label": "Minds",
+			"wikidata": "Q21006490",
+			"aliases": [],
+			"explain": {
+				"standard": "An open-source network where users can earn cryptocurrency tokens and spend them to boost their posts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Minds_(social_network)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Minds (social network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"meerkat"
+	]
+}

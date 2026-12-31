@@ -1,0 +1,30 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+	"files": {
+		"includes": [
+			"**",
+			"!dist",
+			"!src/generated",
+			"!public",
+			"!.review",
+			"!.npm-cache",
+			"!content",
+			"!node_modules",
+			"!tests/fixtures/scene/sketch",
+			"!tests/fixtures/content/api",
+			"!**/*.md"
+		]
+	},
+	"formatter": { "enabled": true },
+	"javascript": { "formatter": { "quoteStyle": "single" } },
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"preset": "recommended",
+			"correctness": {
+				"noUnusedVariables": "error",
+				"noUnusedImports": "error"
+			}
+		}
+	}
+}

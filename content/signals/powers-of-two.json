@@ -1,0 +1,136 @@
+{
+	"set": "powers-of-two",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"two-1": {
+			"langs": 206,
+			"views": 879198,
+			"so": null,
+			"links": null
+		},
+		"two-2": {
+			"langs": 190,
+			"views": 434694,
+			"so": null,
+			"links": null
+		},
+		"two-4": {
+			"langs": 177,
+			"views": 559806,
+			"so": null,
+			"links": null
+		},
+		"two-8": {
+			"langs": 167,
+			"views": 409476,
+			"so": null,
+			"links": null
+		},
+		"two-16": {
+			"langs": 113,
+			"views": 59628,
+			"so": null,
+			"links": null
+		},
+		"two-32": {
+			"langs": 88,
+			"views": 63534,
+			"so": null,
+			"links": null
+		},
+		"two-64": {
+			"langs": 81,
+			"views": 43224,
+			"so": null,
+			"links": null
+		},
+		"two-128": {
+			"langs": 53,
+			"views": 10764,
+			"so": null,
+			"links": null
+		},
+		"two-256": {
+			"langs": 44,
+			"views": 14616,
+			"so": null,
+			"links": null
+		},
+		"two-512": {
+			"langs": 30,
+			"views": 6036,
+			"so": null,
+			"links": null
+		},
+		"two-1024": {
+			"langs": 35,
+			"views": 9900,
+			"so": null,
+			"links": null
+		},
+		"two-2048": {
+			"langs": 10,
+			"views": 1320,
+			"so": null,
+			"links": null
+		},
+		"two-4096": {
+			"langs": 4,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"two-8192": {
+			"langs": 6,
+			"views": 2946,
+			"so": null,
+			"links": null
+		},
+		"two-16384": {
+			"langs": 3,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"two-32768": {
+			"langs": 5,
+			"views": 450,
+			"so": null,
+			"links": null
+		},
+		"two-65536": {
+			"langs": 17,
+			"views": 12120,
+			"so": null,
+			"links": null
+		},
+		"two-131072": {
+			"langs": 1,
+			"views": 186,
+			"so": null,
+			"links": null
+		},
+		"two-262144": {
+			"langs": 3,
+			"views": 144,
+			"so": null,
+			"links": null
+		},
+		"two-524288": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"two-1048576": {
+			"langs": 5,
+			"views": 138,
+			"so": null,
+			"links": null
+		}
+	}
+}

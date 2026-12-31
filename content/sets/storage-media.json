@@ -1,0 +1,1445 @@
+{
+	"id": "storage-media",
+	"title": "Ways computers have stored data",
+	"rule": "curated",
+	"scope": "A named kind of storage medium, drive or memory that a computer has used to keep data, which English Wikipedia's articles on computer data storage, its media (tape, disks, optical discs, memory cards) and its memory technologies describe, from punched cards and delay lines to flash and experimental memories; a service, a file system or format, a way of arranging many drives, a unit of data and a card or label made for payments or sound and video alone do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "floppy-disk",
+			"label": "Floppy disk",
+			"wikidata": "Q5293",
+			"aliases": [
+				"Floppy",
+				"Floppy diskette",
+				"Diskette",
+				"Floppy drive",
+				"3.5 inch floppy",
+				"3.5 floppy",
+				"5.25 inch floppy",
+				"5.25 floppy",
+				"8 inch floppy"
+			],
+			"explain": {
+				"standard": "A thin flexible magnetic disc in a plastic shell; IBM's first, in 1971, was eight inches across before 5¼ and 3½ inch sizes took over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Floppy_disk",
+			"facts": {},
+			"lookup": {
+				"wiki": "Floppy disk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "magnetic-tape",
+			"label": "Magnetic tape",
+			"wikidata": "Q193663",
+			"aliases": [
+				"Tape",
+				"Mag tape",
+				"Tape drive",
+				"Computer tape",
+				"Reel to reel tape"
+			],
+			"explain": {
+				"standard": "A long plastic strip with a magnetic coating, developed in Germany in 1928; the same stuff records sound, pictures and computer data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magnetic_tape",
+			"facts": {},
+			"lookup": {
+				"wiki": "Magnetic tape"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cassette-tape",
+			"label": "Cassette tape",
+			"wikidata": "Q149757",
+			"aliases": [
+				"Cassette",
+				"Compact Cassette",
+				"Audio cassette",
+				"Tape cassette"
+			],
+			"explain": {
+				"standard": "Philips's audio cassette also saved data for early home computers, and in the UK most 8-bit software was sold on it until the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cassette_tape",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cassette tape"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "punched-card",
+			"label": "Punched card",
+			"wikidata": "Q183414",
+			"aliases": [
+				"Punch card",
+				"Punched cards",
+				"Punch cards",
+				"Hollerith card",
+				"IBM card",
+				"Computer punch card"
+			],
+			"explain": {
+				"standard": "Holes in set positions on a stiff paper card hold the data; Herman Hollerith's cards were built to tabulate the 1890 US census"
+			},
+			"link": "https://en.wikipedia.org/wiki/Punched_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "Punched card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "punched-tape",
+			"label": "Punched tape",
+			"wikidata": "Q66241",
+			"aliases": [
+				"Paper tape",
+				"Punch tape",
+				"Perforated tape",
+				"Punched paper tape"
+			],
+			"explain": {
+				"standard": "Holes punched along a long paper strip hold the data, like a punched card that never ends"
+			},
+			"link": "https://en.wikipedia.org/wiki/Punched_tape",
+			"facts": {},
+			"lookup": {
+				"wiki": "Punched tape"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "drum-memory",
+			"label": "Drum memory",
+			"wikidata": "Q908463",
+			"aliases": [
+				"Magnetic drum",
+				"Magnetic drum memory",
+				"Drum storage"
+			],
+			"explain": {
+				"standard": "A spinning magnetic cylinder devised in 1932 by the Austrian Gustav Tauschek; it served as computer memory through the 1950s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Drum_memory",
+			"facts": {
+				"year": 1932
+			},
+			"lookup": {
+				"wiki": "Drum memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "core-memory",
+			"label": "Magnetic-core memory",
+			"wikidata": "Q839647",
+			"aliases": [
+				"Core memory",
+				"Magnetic core",
+				"Core",
+				"Ferrite core memory"
+			],
+			"explain": {
+				"standard": "Often just called core, it was the leading form of working memory for about twenty years starting around 1955"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magnetic-core_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Magnetic-core memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "core-rope-memory",
+			"label": "Core rope memory",
+			"wikidata": "Q5170214",
+			"aliases": [
+				"Rope memory",
+				"Core rope"
+			],
+			"explain": {
+				"standard": "Read-only memory of wire and magnetic cores: Apollo's guidance software was woven into it in factories, nicknamed Little Old Lady memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Core_rope_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Core rope memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "delay-line-memory",
+			"label": "Delay-line memory",
+			"wikidata": "Q1778158",
+			"aliases": [
+				"Delay line",
+				"Mercury delay line",
+				"Acoustic delay line"
+			],
+			"explain": {
+				"standard": "Data kept circulating as pulses and read in order rather than at random, a trick of several of the first digital computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Delay-line_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Delay-line memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "williams-tube",
+			"label": "Williams tube",
+			"wikidata": "Q1424528",
+			"aliases": [
+				"Williams-Kilburn tube",
+				"CRT memory",
+				"Cathode ray tube memory"
+			],
+			"explain": {
+				"standard": "A screen tube turned into memory: its dots held charges a metal plate read back, and it stored the Manchester Baby's first program in 1948"
+			},
+			"link": "https://en.wikipedia.org/wiki/Williams_tube",
+			"facts": {},
+			"lookup": {
+				"wiki": "Williams tube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "selectron-tube",
+			"label": "Selectron tube",
+			"wikidata": "Q583664",
+			"aliases": [
+				"Selectron",
+				"RCA Selectron"
+			],
+			"explain": {
+				"standard": "RCA's vacuum tube that kept bits as electric charge; it never reached a sellable design before magnetic cores took over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Selectron_tube",
+			"facts": {},
+			"lookup": {
+				"wiki": "Selectron tube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "twistor-memory",
+			"label": "Twistor memory",
+			"wikidata": "Q7858590",
+			"aliases": [
+				"Twistor"
+			],
+			"explain": {
+				"standard": "Magnetic tape wrapped around a live wire made a twistor, which worked much like core memory and promised cheaper machine building"
+			},
+			"link": "https://en.wikipedia.org/wiki/Twistor_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Twistor memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plated-wire-memory",
+			"label": "Plated-wire memory",
+			"wikidata": "Q7202240",
+			"aliases": [
+				"Plated wire"
+			],
+			"explain": {
+				"standard": "Bell Labs devised it in 1957 as a cousin of core memory that machines could assemble, where core was almost always strung by hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plated-wire_memory",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "Plated-wire memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bubble-memory",
+			"label": "Bubble memory",
+			"wikidata": "Q1752093",
+			"aliases": [
+				"Magnetic bubble memory",
+				"Bubble storage"
+			],
+			"explain": {
+				"standard": "Tiny magnetised bubbles in a thin film each hold one bit, and are pushed along tracks past a reader to keep the memory cycling"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bubble_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bubble memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zip-drive",
+			"label": "Zip drive",
+			"wikidata": "Q335185",
+			"aliases": [
+				"Zip disk",
+				"Zip disc",
+				"Iomega Zip",
+				"Zip"
+			],
+			"explain": {
+				"standard": "Iomega's removable cartridges held 100 MB at launch and 750 MB by the end, a roomy alternative to the floppy from 1995 to 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zip_drive",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Zip drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jaz-drive",
+			"label": "Jaz drive",
+			"wikidata": "Q707793",
+			"aliases": [
+				"Jaz",
+				"Jaz disk",
+				"Iomega Jaz"
+			],
+			"explain": {
+				"standard": "A removable hard disk from Iomega, the maker of the Zip drive, on sale from 1996 to 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jaz_drive",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Jaz drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "superdisk",
+			"label": "SuperDisk",
+			"wikidata": "Q517919",
+			"aliases": [
+				"LS-120"
+			],
+			"explain": {
+				"standard": "Imation launched it in 1996 as a faster, bigger stand-in for the 1.44 MB floppy, with Matsushita doing most of the manufacturing"
+			},
+			"link": "https://en.wikipedia.org/wiki/SuperDisk",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "SuperDisk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "magneto-optical-drive",
+			"label": "Magneto-optical drive",
+			"wikidata": "Q125703231",
+			"aliases": [
+				"Magneto optical",
+				"Magneto-optical disc",
+				"MO drive",
+				"MO disk"
+			],
+			"explain": {
+				"standard": "A rewritable kind of optical disc drive; 5¼-inch and 3½-inch discs were the usual sizes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magneto-optical_drive",
+			"facts": {},
+			"lookup": {
+				"wiki": "Magneto-optical drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bernoulli-box",
+			"label": "Bernoulli Box",
+			"wikidata": "Q2755266",
+			"aliases": [
+				"Iomega Bernoulli",
+				"Bernoulli drive",
+				"Bernoulli disk"
+			],
+			"explain": {
+				"standard": "The removable disk cartridge system that made Iomega known, released in 1982"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bernoulli_Box",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Bernoulli Box"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dectape",
+			"label": "DECtape",
+			"wikidata": "Q568702",
+			"aliases": [
+				"Microtape"
+			],
+			"explain": {
+				"standard": "Digital Equipment's magnetic tape, first called Microtape, was used on its PDP machines from the PDP-1 to the PDP-15"
+			},
+			"link": "https://en.wikipedia.org/wiki/DECtape",
+			"facts": {},
+			"lookup": {
+				"wiki": "DECtape"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quarter-inch-cartridge",
+			"label": "Quarter-inch cartridge",
+			"wikidata": "Q1362537",
+			"aliases": [
+				"QIC",
+				"QIC tape"
+			],
+			"explain": {
+				"standard": "3M's 1972 tape in a tough aluminium and plastic case, with two reels turned by one belt touching the tape"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quarter-inch_cartridge",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "Quarter-inch cartridge"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lto",
+			"label": "Linear Tape-Open",
+			"wikidata": "Q1826441",
+			"aliases": [
+				"LTO",
+				"LTO tape",
+				"Ultrium"
+			],
+			"explain": {
+				"standard": "A tape format for backups and archives, made as an open standard instead of one company's, that became the best-selling kind of its class"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linear_Tape-Open",
+			"facts": {},
+			"lookup": {
+				"wiki": "Linear Tape-Open"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dds",
+			"label": "DDS tape",
+			"wikidata": "Q1224723",
+			"aliases": [
+				"DDS",
+				"DAT",
+				"DAT tape"
+			],
+			"explain": {
+				"standard": "Short for Digital Data Storage: backup tapes built on the Digital Audio Tape format of the 1980s, aimed at off-line copies of working data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_Data_Storage",
+			"facts": {},
+			"lookup": {
+				"wiki": "Digital Data Storage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microdrive",
+			"label": "Microdrive",
+			"wikidata": "Q1931574",
+			"aliases": [
+				"IBM Microdrive"
+			],
+			"explain": {
+				"standard": "IBM's one-inch hard disk of 1998, an idea first sketched in 1992 by Timothy Riley and Thomas Albrecht at its Almaden lab"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microdrive",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Microdrive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cd-rom",
+			"label": "CD-ROM",
+			"wikidata": "Q7982",
+			"aliases": [
+				"CD",
+				"Compact disc",
+				"Compact disk"
+			],
+			"explain": {
+				"standard": "A pre-pressed disc of data a computer can read but never write; 'enhanced' ones also carry audio for ordinary players"
+			},
+			"link": "https://en.wikipedia.org/wiki/CD-ROM",
+			"facts": {},
+			"lookup": {
+				"wiki": "CD-ROM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cd-r",
+			"label": "CD-R",
+			"wikidata": "Q420778",
+			"aliases": [
+				"CD-recordable",
+				"Recordable CD"
+			],
+			"explain": {
+				"standard": "A compact disc you can write once and then read as many times as you like"
+			},
+			"link": "https://en.wikipedia.org/wiki/CD-R",
+			"facts": {},
+			"lookup": {
+				"wiki": "CD-R"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cd-rw",
+			"label": "CD-RW",
+			"wikidata": "Q203638",
+			"aliases": [
+				"Rewritable CD"
+			],
+			"explain": {
+				"standard": "A compact disc from Ricoh, 1997, that can be erased and written again"
+			},
+			"link": "https://en.wikipedia.org/wiki/CD-RW",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "CD-RW"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dvd",
+			"label": "DVD",
+			"wikidata": "Q5294",
+			"aliases": [
+				"DVD-ROM",
+				"DVD disc",
+				"Digital Versatile Disc",
+				"DVD-R"
+			],
+			"explain": {
+				"standard": "The same size as a CD but holding 4.7 GB on one layer, it first went on sale in Japan in November 1996"
+			},
+			"link": "https://en.wikipedia.org/wiki/DVD",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "DVD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dvd-ram",
+			"label": "DVD-RAM",
+			"wikidata": "Q866544",
+			"aliases": [],
+			"explain": {
+				"standard": "A rewritable DVD specified in 1996 that camcorders and video recorders used as well as computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/DVD-RAM",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "DVD-RAM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blu-ray",
+			"label": "Blu-ray",
+			"wikidata": "Q47770",
+			"aliases": [
+				"Blu-ray disc",
+				"BD"
+			],
+			"explain": {
+				"standard": "Named for the blue laser that reads it, which packs data tighter than a DVD's red one; released worldwide in June 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blu-ray",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Blu-ray"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hd-dvd",
+			"label": "HD DVD",
+			"wikidata": "Q178990",
+			"aliases": [],
+			"explain": {
+				"standard": "Toshiba's high-definition disc, meant to follow the DVD, that lost a format fight with Blu-ray"
+			},
+			"link": "https://en.wikipedia.org/wiki/HD_DVD",
+			"facts": {},
+			"lookup": {
+				"wiki": "HD DVD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m-disc",
+			"label": "M-DISC",
+			"wikidata": "Q15727650",
+			"aliases": [],
+			"explain": {
+				"standard": "Millenniata introduced in 2009 a write-once disc that came as either a DVD or a Blu-ray"
+			},
+			"link": "https://en.wikipedia.org/wiki/M-DISC",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "M-DISC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minidisc",
+			"label": "MiniDisc",
+			"wikidata": "Q275079",
+			"aliases": [
+				"MD",
+				"MD Data",
+				"Sony MiniDisc"
+			],
+			"explain": {
+				"standard": "Sony's erasable magneto-optical disc, remembered mostly for music, released in Japan in November 1992"
+			},
+			"link": "https://en.wikipedia.org/wiki/MiniDisc",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "MiniDisc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "universal-media-disc",
+			"label": "Universal Media Disc",
+			"wikidata": "Q270309",
+			"aliases": [
+				"UMD",
+				"UMD disc"
+			],
+			"explain": {
+				"standard": "Sony's disc for the PlayStation Portable, holding up to 1.8 GB of games, films or music"
+			},
+			"link": "https://en.wikipedia.org/wiki/Universal_Media_Disc",
+			"facts": {},
+			"lookup": {
+				"wiki": "Universal Media Disc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "optical-disc",
+			"label": "Optical disc",
+			"wikidata": "Q234870",
+			"aliases": [
+				"Optical disk",
+				"Optical media"
+			],
+			"explain": {
+				"standard": "Information stored as physical changes on its surface and read back with a beam of light, used to hand out media and to archive data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Optical_disc",
+			"facts": {},
+			"lookup": {
+				"wiki": "Optical disc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "holographic-data-storage",
+			"label": "Holographic data storage",
+			"wikidata": "Q1625061",
+			"aliases": [
+				"Holographic storage",
+				"Holographic memory",
+				"Holographic disc"
+			],
+			"explain": {
+				"standard": "An experimental technology that records data through the whole volume of the medium, stacking many images in one spot at different angles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Holographic_data_storage",
+			"facts": {},
+			"lookup": {
+				"wiki": "Holographic data storage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "5d-optical-data-storage",
+			"label": "5D optical data storage",
+			"wikidata": "Q22984459",
+			"aliases": [
+				"5D memory crystal",
+				"Superman memory crystal",
+				"Memory crystal",
+				"Glass storage",
+				"Project Silica"
+			],
+			"explain": {
+				"standard": "Experimental glass written with an ultrafast laser and nicknamed the Superman memory crystal, claimed to keep data for billions of years"
+			},
+			"link": "https://en.wikipedia.org/wiki/5D_optical_data_storage",
+			"facts": {},
+			"lookup": {
+				"wiki": "5D optical data storage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "usb-flash-drive",
+			"label": "USB flash drive",
+			"wikidata": "Q1647694",
+			"aliases": [
+				"Flash drive",
+				"USB drive",
+				"USB stick",
+				"Thumb drive",
+				"Pen drive",
+				"Jump drive",
+				"Memory stick",
+				"USB memory stick",
+				"USB",
+				"USB flash",
+				"USB key",
+				"Keychain drive"
+			],
+			"explain": {
+				"standard": "Flash memory with a USB plug, first sold in late 2000 at 8 megabytes; a typical one weighs under 30 grams"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB_flash_drive",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "USB flash drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flash-memory",
+			"label": "Flash memory",
+			"wikidata": "Q174077",
+			"aliases": [
+				"NAND flash",
+				"NOR flash",
+				"Flash storage",
+				"NAND",
+				"Flash chip"
+			],
+			"explain": {
+				"standard": "Memory that can be erased and rewritten electrically; its two main types take their names from NOR and NAND logic gates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flash_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flash memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sd-card",
+			"label": "SD card",
+			"wikidata": "Q466977",
+			"aliases": [
+				"SD",
+				"Secure Digital",
+				"microSD",
+				"miniSD",
+				"SDHC",
+				"SDXC",
+				"SD memory card"
+			],
+			"explain": {
+				"standard": "A flash card format from the SD Association that comes in full, mini and micro sizes, used in cameras, phones and game consoles"
+			},
+			"link": "https://en.wikipedia.org/wiki/SD_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "SD card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "compactflash",
+			"label": "CompactFlash",
+			"wikidata": "Q678615",
+			"aliases": [
+				"CF",
+				"CF card"
+			],
+			"explain": {
+				"standard": "SanDisk specified this flash card format in 1994 and made the first ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/CompactFlash",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "CompactFlash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "memory-stick",
+			"label": "Sony Memory Stick",
+			"wikidata": "Q733906",
+			"aliases": [
+				"Memory Stick Duo",
+				"Memory Stick PRO",
+				"Sony Memory Stick Duo",
+				"Sony Memory Stick PRO"
+			],
+			"explain": {
+				"standard": "Sony's flash card format of late 1998, which grew into Duo, PRO and Micro versions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Memory_Stick",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Memory Stick"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smartmedia",
+			"label": "SmartMedia",
+			"wikidata": "Q1051763",
+			"aliases": [
+				"SM card"
+			],
+			"explain": {
+				"standard": "A Toshiba flash card of 0.5 to 128 MB that lived mostly in digital cameras in the early 2000s"
+			},
+			"link": "https://en.wikipedia.org/wiki/SmartMedia",
+			"facts": {},
+			"lookup": {
+				"wiki": "SmartMedia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xd-picture-card",
+			"label": "xD-Picture Card",
+			"wikidata": "Q283631",
+			"aliases": [
+				"xD card",
+				"xD"
+			],
+			"explain": {
+				"standard": "Olympus and Fujifilm made it in 2002 as their own camera card, then moved to SD in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/XD-Picture_Card",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "XD-Picture Card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "memory-card",
+			"label": "Memory card",
+			"wikidata": "Q183731",
+			"aliases": [
+				"Memory cards",
+				"Game memory card",
+				"PlayStation memory card",
+				"PS1 memory card",
+				"Console memory card"
+			],
+			"explain": {
+				"standard": "A card for keeping digital information, widely used in cameras and in some early game machines such as the Neo Geo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Memory_card",
+			"facts": {},
+			"lookup": {
+				"wiki": "Memory card"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rom",
+			"label": "Read-only memory",
+			"wikidata": "Q160710",
+			"aliases": [
+				"ROM",
+				"ROM chip"
+			],
+			"explain": {
+				"standard": "Memory whose contents cannot be changed electronically once it is made, which suits built-in instructions that rarely need updating"
+			},
+			"link": "https://en.wikipedia.org/wiki/Read-only_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Read-only memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "prom",
+			"label": "Programmable ROM",
+			"wikidata": "Q381364",
+			"aliases": [
+				"PROM",
+				"Programmable read-only memory"
+			],
+			"explain": {
+				"standard": "A ROM chip that is blank at the factory and filled in once afterwards, handy for trying out a program before mass-producing it as plain ROM"
+			},
+			"link": "https://en.wikipedia.org/wiki/Programmable_ROM",
+			"facts": {},
+			"lookup": {
+				"wiki": "Programmable ROM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eprom",
+			"label": "EPROM",
+			"wikidata": "Q378210",
+			"aliases": [
+				"Erasable programmable read only memory",
+				"UV EPROM"
+			],
+			"explain": {
+				"standard": "A chip you can wipe with ultraviolet light through its little quartz window; Dov Frohman invented it in 1971"
+			},
+			"link": "https://en.wikipedia.org/wiki/EPROM",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "EPROM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eeprom",
+			"label": "EEPROM",
+			"wikidata": "Q205908",
+			"aliases": [
+				"E2PROM",
+				"Electrically erasable PROM"
+			],
+			"explain": {
+				"standard": "Lets single bytes be erased and rewritten electrically, so it keeps small amounts of data in smart cards and keyless entry systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/EEPROM",
+			"facts": {},
+			"lookup": {
+				"wiki": "EEPROM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rom-cartridge",
+			"label": "ROM cartridge",
+			"wikidata": "Q633454",
+			"aliases": [
+				"Cartridge",
+				"Game cartridge",
+				"ROM cart",
+				"Video game cartridge",
+				"Console cartridge"
+			],
+			"explain": {
+				"standard": "A plug-in part carrying ROM for a home computer, a game console or, less often, an electronic musical instrument"
+			},
+			"link": "https://en.wikipedia.org/wiki/ROM_cartridge",
+			"facts": {},
+			"lookup": {
+				"wiki": "ROM cartridge"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3d-xpoint",
+			"label": "3D XPoint",
+			"wikidata": "Q20738631",
+			"aliases": [
+				"Optane",
+				"Intel Optane",
+				"XPoint"
+			],
+			"explain": {
+				"standard": "Intel and Micron announced it in 2015; Intel sold it as Optane from April 2017 until July 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/3D_XPoint",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "3D XPoint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "feram",
+			"label": "Ferroelectric RAM",
+			"wikidata": "Q703656",
+			"aliases": [
+				"FeRAM",
+				"FRAM",
+				"Ferroelectric memory"
+			],
+			"explain": {
+				"standard": "A memory chip with a thin film of lead zirconate titanate whose atoms flip polarity, so it keeps its data when power is lost"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferroelectric_RAM",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ferroelectric RAM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mram",
+			"label": "Magnetoresistive RAM",
+			"wikidata": "Q1061546",
+			"aliases": [
+				"MRAM",
+				"Magnetoresistive random access memory"
+			],
+			"explain": {
+				"standard": "Stores bits in tiny magnetic regions, not electric charge; its backers hoped it would dominate, but flash and DRAM kept it niche"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magnetoresistive_RAM",
+			"facts": {},
+			"lookup": {
+				"wiki": "Magnetoresistive RAM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "phase-change-memory",
+			"label": "Phase-change memory",
+			"wikidata": "Q1153902",
+			"aliases": [
+				"PCM",
+				"PRAM",
+				"Phase-change RAM"
+			],
+			"explain": {
+				"standard": "A current heats a special glass so it turns glassy or crystalline, and it can hold several bits in one cell"
+			},
+			"link": "https://en.wikipedia.org/wiki/Phase-change_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Phase-change memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reram",
+			"label": "Resistive random-access memory",
+			"wikidata": "Q1143830",
+			"aliases": [
+				"ReRAM",
+				"RRAM",
+				"Memristor",
+				"Resistive RAM"
+			],
+			"explain": {
+				"standard": "Stores data by changing the electrical resistance of a solid material, and can be scaled below 10 nanometres"
+			},
+			"link": "https://en.wikipedia.org/wiki/Resistive_random-access_memory",
+			"facts": {},
+			"lookup": {
+				"wiki": "Resistive random-access memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "racetrack-memory",
+			"label": "Racetrack memory",
+			"wikidata": "Q1651623",
+			"aliases": [
+				"Domain-wall memory",
+				"Racetrack"
+			],
+			"explain": {
+				"standard": "An experimental design under IBM's Stuart Parkin; a 3-bit version was demonstrated in early 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Racetrack_memory",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Racetrack memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ram-drive",
+			"label": "RAM drive",
+			"wikidata": "Q1076974",
+			"aliases": [
+				"RAM disk"
+			],
+			"explain": {
+				"standard": "A block of memory that software treats like a disk, quick and gentle on flash drives that wear out with writing"
+			},
+			"link": "https://en.wikipedia.org/wiki/RAM_drive",
+			"facts": {},
+			"lookup": {
+				"wiki": "RAM drive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "disk-pack",
+			"label": "Disk pack",
+			"wikidata": "Q5282316",
+			"aliases": [
+				"Disk cartridge",
+				"Disk packs",
+				"Removable disk pack"
+			],
+			"explain": {
+				"standard": "A stack of disks that could be lifted out of the drive; an early removable medium of the 1960s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Disk_pack",
+			"facts": {},
+			"lookup": {
+				"wiki": "Disk pack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-datasette",
+			"label": "Commodore Datasette",
+			"wikidata": "Q767429",
+			"aliases": [
+				"Datasette",
+				"Commodore 1530",
+				"C2N"
+			],
+			"explain": {
+				"standard": "Commodore's cheap tape recorder for the Commodore 64 and kin: most British owners loaded games from tape, most Americans bought a disk drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_Datasette",
+			"facts": {},
+			"lookup": {
+				"wiki": "Commodore Datasette"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "processor-register",
+			"label": "Processor register",
+			"wikidata": "Q187466",
+			"aliases": [
+				"Register",
+				"CPU register",
+				"Registers",
+				"Processor registers"
+			],
+			"explain": {
+				"standard": "A few very quick storage slots inside the processor itself, usually built from simple on-off circuits called flip-flops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Processor_register",
+			"facts": {},
+			"lookup": {
+				"wiki": "Processor register"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dna-data-storage",
+			"label": "DNA digital data storage",
+			"wikidata": "Q5205754",
+			"aliases": [
+				"DNA storage",
+				"DNA data storage",
+				"DNA digital storage"
+			],
+			"explain": {
+				"standard": "Binary data is encoded into synthesized strands of DNA and read back by decoding them"
+			},
+			"link": "https://en.wikipedia.org/wiki/DNA_digital_data_storage",
+			"facts": {},
+			"lookup": {
+				"wiki": "DNA digital data storage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mellon-optical-memory",
+			"label": "Mellon optical memory",
+			"wikidata": "Q6813170",
+			"aliases": [
+				"Mellon memory"
+			],
+			"explain": {
+				"standard": "Invented in 1951, it looped light between two surfaces and read a one or zero by whether a photocell saw the light"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mellon_optical_memory",
+			"facts": {
+				"year": 1951
+			},
+			"lookup": {
+				"wiki": "Mellon optical memory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "floptical",
+			"label": "Floptical",
+			"wikidata": "Q3267946",
+			"aliases": [
+				"Floptical drive",
+				"Floptical disk"
+			],
+			"explain": {
+				"standard": "A floppy drive that blends magnetic and optical technology, using media like ordinary 3½-inch floppies; the name joins floppy and optical"
+			},
+			"link": "https://en.wikipedia.org/wiki/Floptical",
+			"facts": {},
+			"lookup": {
+				"wiki": "Floptical"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"ram",
+		"hard-disk-drive",
+		"ssd",
+		"hybrid-drive",
+		"cpu-cache"
+	]
+}

@@ -1,0 +1,742 @@
+{
+	"set": "mobile-carriers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"china-mobile": {
+			"langs": 39,
+			"views": 78570,
+			"so": null,
+			"links": null
+		},
+		"bharti-airtel": {
+			"langs": 27,
+			"views": 248496,
+			"so": null,
+			"links": null
+		},
+		"jio": {
+			"langs": 28,
+			"views": 244152,
+			"so": null,
+			"links": null
+		},
+		"china-telecom": {
+			"langs": 12,
+			"views": 24654,
+			"so": null,
+			"links": null
+		},
+		"china-unicom": {
+			"langs": 27,
+			"views": 31722,
+			"so": null,
+			"links": null
+		},
+		"vodafone": {
+			"langs": 59,
+			"views": 254052,
+			"so": null,
+			"links": null
+		},
+		"america-movil": {
+			"langs": 30,
+			"views": 55236,
+			"so": null,
+			"links": null
+		},
+		"orange": {
+			"langs": 49,
+			"views": 84774,
+			"so": null,
+			"links": null
+		},
+		"mtn": {
+			"langs": 24,
+			"views": 82374,
+			"so": null,
+			"links": null
+		},
+		"deutsche-telekom": {
+			"langs": 49,
+			"views": 204000,
+			"so": null,
+			"links": null
+		},
+		"e-and": {
+			"langs": 22,
+			"views": 79932,
+			"so": null,
+			"links": null
+		},
+		"telefonica": {
+			"langs": 45,
+			"views": 79548,
+			"so": null,
+			"links": null
+		},
+		"vodafone-idea": {
+			"langs": 9,
+			"views": 148632,
+			"so": null,
+			"links": null
+		},
+		"axiata": {
+			"langs": 18,
+			"views": 27468,
+			"so": null,
+			"links": null
+		},
+		"veon": {
+			"langs": 22,
+			"views": 26976,
+			"so": null,
+			"links": null
+		},
+		"telkomsel": {
+			"langs": 12,
+			"views": 17364,
+			"so": null,
+			"links": null
+		},
+		"verizon": {
+			"langs": 23,
+			"views": 66762,
+			"so": null,
+			"links": null
+		},
+		"ooredoo": {
+			"langs": 19,
+			"views": 32616,
+			"so": null,
+			"links": null
+		},
+		"att": {
+			"langs": 17,
+			"views": 84408,
+			"so": null,
+			"links": null
+		},
+		"telenor": {
+			"langs": 38,
+			"views": 61578,
+			"so": null,
+			"links": null
+		},
+		"viettel": {
+			"langs": 17,
+			"views": 45216,
+			"so": null,
+			"links": null
+		},
+		"bsnl": {
+			"langs": 20,
+			"views": 87564,
+			"so": null,
+			"links": null
+		},
+		"ntt-docomo": {
+			"langs": 31,
+			"views": 55542,
+			"so": null,
+			"links": null
+		},
+		"tim": {
+			"langs": 27,
+			"views": 29382,
+			"so": null,
+			"links": null
+		},
+		"millicom": {
+			"langs": 13,
+			"views": 23232,
+			"so": null,
+			"links": null
+		},
+		"iridium-communications": {
+			"langs": 30,
+			"views": 47802,
+			"so": null,
+			"links": null
+		},
+		"globalstar": {
+			"langs": 20,
+			"views": 67326,
+			"so": null,
+			"links": null
+		},
+		"thuraya": {
+			"langs": 21,
+			"views": 20748,
+			"so": null,
+			"links": null
+		},
+		"inmarsat": {
+			"langs": 33,
+			"views": 59286,
+			"so": null,
+			"links": null
+		},
+		"aces": {
+			"langs": 9,
+			"views": 2202,
+			"so": null,
+			"links": null
+		},
+		"t-mobile": {
+			"langs": 18,
+			"views": 346284,
+			"so": null,
+			"links": null
+		},
+		"sprint": {
+			"langs": 29,
+			"views": 147312,
+			"so": null,
+			"links": null
+		},
+		"us-cellular": {
+			"langs": 10,
+			"views": 54744,
+			"so": null,
+			"links": null
+		},
+		"cricket": {
+			"langs": 9,
+			"views": 54420,
+			"so": null,
+			"links": null
+		},
+		"rogers": {
+			"langs": 19,
+			"views": 136296,
+			"so": null,
+			"links": null
+		},
+		"bell": {
+			"langs": 22,
+			"views": 100044,
+			"so": null,
+			"links": null
+		},
+		"telus": {
+			"langs": 20,
+			"views": 34206,
+			"so": null,
+			"links": null
+		},
+		"o2": {
+			"langs": 17,
+			"views": 29496,
+			"so": null,
+			"links": null
+		},
+		"ee": {
+			"langs": 9,
+			"views": 111852,
+			"so": null,
+			"links": null
+		},
+		"telia": {
+			"langs": 34,
+			"views": 35346,
+			"so": null,
+			"links": null
+		},
+		"tele2": {
+			"langs": 33,
+			"views": 28164,
+			"so": null,
+			"links": null
+		},
+		"swisscom": {
+			"langs": 30,
+			"views": 30390,
+			"so": null,
+			"links": null
+		},
+		"kpn": {
+			"langs": 26,
+			"views": 31302,
+			"so": null,
+			"links": null
+		},
+		"proximus": {
+			"langs": 10,
+			"views": 11100,
+			"so": null,
+			"links": null
+		},
+		"a1-telekom": {
+			"langs": 21,
+			"views": 12462,
+			"so": null,
+			"links": null
+		},
+		"bouygues": {
+			"langs": 16,
+			"views": 14484,
+			"so": null,
+			"links": null
+		},
+		"sfr": {
+			"langs": 18,
+			"views": 23430,
+			"so": null,
+			"links": null
+		},
+		"iliad-telecom": {
+			"langs": 14,
+			"views": 26094,
+			"so": null,
+			"links": null
+		},
+		"wind-tre": {
+			"langs": 10,
+			"views": 12192,
+			"so": null,
+			"links": null
+		},
+		"mts": {
+			"langs": 27,
+			"views": 3486,
+			"so": null,
+			"links": null
+		},
+		"megafon": {
+			"langs": 27,
+			"views": 20400,
+			"so": null,
+			"links": null
+		},
+		"beeline": {
+			"langs": 21,
+			"views": 21948,
+			"so": null,
+			"links": null
+		},
+		"kyivstar": {
+			"langs": 21,
+			"views": 16236,
+			"so": null,
+			"links": null
+		},
+		"lifecell": {
+			"langs": 14,
+			"views": 8376,
+			"so": null,
+			"links": null
+		},
+		"turkcell": {
+			"langs": 33,
+			"views": 18228,
+			"so": null,
+			"links": null
+		},
+		"turk-telekom": {
+			"langs": 24,
+			"views": 12204,
+			"so": null,
+			"links": null
+		},
+		"play": {
+			"langs": 8,
+			"views": 11040,
+			"so": null,
+			"links": null
+		},
+		"elisa": {
+			"langs": 23,
+			"views": 11856,
+			"so": null,
+			"links": null
+		},
+		"eir": {
+			"langs": 11,
+			"views": 19518,
+			"so": null,
+			"links": null
+		},
+		"telekom-srbija": {
+			"langs": 21,
+			"views": 14256,
+			"so": null,
+			"links": null
+		},
+		"hrvatski-telekom": {
+			"langs": 14,
+			"views": 9216,
+			"so": null,
+			"links": null
+		},
+		"magyar-telekom": {
+			"langs": 20,
+			"views": 12708,
+			"so": null,
+			"links": null
+		},
+		"telekom-slovenije": {
+			"langs": 12,
+			"views": 5136,
+			"so": null,
+			"links": null
+		},
+		"cosmote": {
+			"langs": 11,
+			"views": 4464,
+			"so": null,
+			"links": null
+		},
+		"vivacom": {
+			"langs": 9,
+			"views": 9918,
+			"so": null,
+			"links": null
+		},
+		"cyta": {
+			"langs": 12,
+			"views": 5862,
+			"so": null,
+			"links": null
+		},
+		"yoigo": {
+			"langs": 11,
+			"views": 4854,
+			"so": null,
+			"links": null
+		},
+		"movistar": {
+			"langs": 21,
+			"views": 47484,
+			"so": null,
+			"links": null
+		},
+		"e-plus": {
+			"langs": 12,
+			"views": 4284,
+			"so": null,
+			"links": null
+		},
+		"digi-romania": {
+			"langs": 22,
+			"views": 33924,
+			"so": null,
+			"links": null
+		},
+		"azercell": {
+			"langs": 19,
+			"views": 4656,
+			"so": null,
+			"links": null
+		},
+		"moldcell": {
+			"langs": 13,
+			"views": 2706,
+			"so": null,
+			"links": null
+		},
+		"softbank": {
+			"langs": 42,
+			"views": 289158,
+			"so": null,
+			"links": null
+		},
+		"kddi": {
+			"langs": 21,
+			"views": 35148,
+			"so": null,
+			"links": null
+		},
+		"sk-telecom": {
+			"langs": 27,
+			"views": 51216,
+			"so": null,
+			"links": null
+		},
+		"kt": {
+			"langs": 24,
+			"views": 34368,
+			"so": null,
+			"links": null
+		},
+		"lg-uplus": {
+			"langs": 17,
+			"views": 16440,
+			"so": null,
+			"links": null
+		},
+		"telstra": {
+			"langs": 23,
+			"views": 87138,
+			"so": null,
+			"links": null
+		},
+		"optus": {
+			"langs": 19,
+			"views": 50298,
+			"so": null,
+			"links": null
+		},
+		"singtel": {
+			"langs": 27,
+			"views": 74610,
+			"so": null,
+			"links": null
+		},
+		"starhub": {
+			"langs": 13,
+			"views": 18750,
+			"so": null,
+			"links": null
+		},
+		"maxis-telecom": {
+			"langs": 14,
+			"views": 27642,
+			"so": null,
+			"links": null
+		},
+		"celcom": {
+			"langs": 10,
+			"views": 12942,
+			"so": null,
+			"links": null
+		},
+		"celcomdigi": {
+			"langs": 12,
+			"views": 29226,
+			"so": null,
+			"links": null
+		},
+		"ais": {
+			"langs": 16,
+			"views": 19596,
+			"so": null,
+			"links": null
+		},
+		"true": {
+			"langs": 16,
+			"views": 22350,
+			"so": null,
+			"links": null
+		},
+		"globe-telecom": {
+			"langs": 15,
+			"views": 49140,
+			"so": null,
+			"links": null
+		},
+		"pldt": {
+			"langs": 21,
+			"views": 38886,
+			"so": null,
+			"links": null
+		},
+		"indosat": {
+			"langs": 14,
+			"views": 17100,
+			"so": null,
+			"links": null
+		},
+		"xlsmart": {
+			"langs": 9,
+			"views": 11598,
+			"so": null,
+			"links": null
+		},
+		"chunghwa": {
+			"langs": 18,
+			"views": 13098,
+			"so": null,
+			"links": null
+		},
+		"taiwan-mobile": {
+			"langs": 18,
+			"views": 6756,
+			"so": null,
+			"links": null
+		},
+		"far-eastone": {
+			"langs": 11,
+			"views": 4590,
+			"so": null,
+			"links": null
+		},
+		"dialog": {
+			"langs": 10,
+			"views": 18480,
+			"so": null,
+			"links": null
+		},
+		"vinaphone": {
+			"langs": 9,
+			"views": 6822,
+			"so": null,
+			"links": null
+		},
+		"mobifone": {
+			"langs": 9,
+			"views": 6396,
+			"so": null,
+			"links": null
+		},
+		"spark": {
+			"langs": 11,
+			"views": 20034,
+			"so": null,
+			"links": null
+		},
+		"stc": {
+			"langs": 16,
+			"views": 31740,
+			"so": null,
+			"links": null
+		},
+		"zain": {
+			"langs": 9,
+			"views": 26388,
+			"so": null,
+			"links": null
+		},
+		"vodacom": {
+			"langs": 21,
+			"views": 45768,
+			"so": null,
+			"links": null
+		},
+		"telkom-sa": {
+			"langs": 10,
+			"views": 17244,
+			"so": null,
+			"links": null
+		},
+		"maroc-telecom": {
+			"langs": 14,
+			"views": 12408,
+			"so": null,
+			"links": null
+		},
+		"syriatel": {
+			"langs": 11,
+			"views": 8040,
+			"so": null,
+			"links": null
+		},
+		"partner": {
+			"langs": 12,
+			"views": 7908,
+			"so": null,
+			"links": null
+		},
+		"cellcom-israel": {
+			"langs": 18,
+			"views": 6648,
+			"so": null,
+			"links": null
+		},
+		"pelephone": {
+			"langs": 10,
+			"views": 6522,
+			"so": null,
+			"links": null
+		},
+		"telcel": {
+			"langs": 9,
+			"views": 20886,
+			"so": null,
+			"links": null
+		},
+		"vivo": {
+			"langs": 14,
+			"views": 18282,
+			"so": null,
+			"links": null
+		},
+		"oi": {
+			"langs": 14,
+			"views": 9654,
+			"so": null,
+			"links": null
+		},
+		"telecom-argentina": {
+			"langs": 12,
+			"views": 8676,
+			"so": null,
+			"links": null
+		},
+		"digicel": {
+			"langs": 12,
+			"views": 34536,
+			"so": null,
+			"links": null
+		},
+		"three-uk": {
+			"langs": 6,
+			"views": 54090,
+			"so": null,
+			"links": null
+		},
+		"metro-by-t-mobile": {
+			"langs": 7,
+			"views": 64752,
+			"so": null,
+			"links": null
+		},
+		"freedom-mobile": {
+			"langs": 6,
+			"views": 49224,
+			"so": null,
+			"links": null
+		},
+		"free-mobile": {
+			"langs": 7,
+			"views": 13416,
+			"so": null,
+			"links": null
+		},
+		"safaricom": {
+			"langs": 7,
+			"views": 36222,
+			"so": null,
+			"links": null
+		},
+		"glo": {
+			"langs": 5,
+			"views": 15300,
+			"so": null,
+			"links": null
+		},
+		"du": {
+			"langs": 9,
+			"views": 26706,
+			"so": null,
+			"links": null
+		},
+		"entel": {
+			"langs": 8,
+			"views": 5544,
+			"so": null,
+			"links": null
+		},
+		"m1": {
+			"langs": 5,
+			"views": 10572,
+			"so": null,
+			"links": null
+		},
+		"alltel": {
+			"langs": 11,
+			"views": 24498,
+			"so": null,
+			"links": null
+		},
+		"nextel": {
+			"langs": 7,
+			"views": 43626,
+			"so": null,
+			"links": null
+		}
+	}
+}

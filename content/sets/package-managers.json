@@ -1,0 +1,1580 @@
+{
+	"id": "package-managers",
+	"title": "Package managers",
+	"rule": "curated",
+	"scope": "Software that finds, installs and updates other software, where English Wikipedia's article calls it a package manager or its list of software package management systems names it, including the app stores that list names under an operating system and game stores it names, but not repository servers, container engines, package file formats, or stores that list does not name.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "dpkg",
+			"label": "dpkg",
+			"wikidata": "Q305892",
+			"aliases": [],
+			"explain": {
+				"hard": "Debian's low-level installer for .deb files, which began life as a shell script in 1994 before being rewritten in C"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dpkg",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dpkg",
+				"so": "dpkg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "apt-tool",
+			"label": "APT",
+			"wikidata": "Q230724",
+			"aliases": [
+				"apt-get",
+				"Advanced Package Tool",
+				"Advanced Packaging Tool",
+				"apt-cache"
+			],
+			"explain": {
+				"hard": "Works out dependencies and fetches from remote repositories, then calls dpkg in a safe order to do the installing"
+			},
+			"link": "https://en.wikipedia.org/wiki/APT_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "APT (software)",
+				"so": "apt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "aptitude",
+			"label": "aptitude",
+			"wikidata": "Q310923",
+			"aliases": [],
+			"explain": {
+				"hard": "A terminal front end for APT with pull-down menus built on ncurses, and a tiny Minesweeper hidden inside"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aptitude_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Aptitude (software)",
+				"so": "aptitude"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "synaptic",
+			"label": "Synaptic",
+			"wikidata": "Q213057",
+			"aliases": [],
+			"explain": {
+				"hard": "A GTK window onto APT where you mark every change first and apply them together; a Brazilian company, Conectiva, paid for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Synaptic_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Synaptic (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flatpak",
+			"label": "Flatpak",
+			"wikidata": "Q22661286",
+			"aliases": [
+				"xdg-app"
+			],
+			"explain": {
+				"hard": "Runs apps in a sandbox that provides stable system libraries, and uses OSTree to deduplicate files so each is stored once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flatpak",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flatpak",
+				"so": "flatpak"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "snap",
+			"label": "Snap",
+			"wikidata": "Q22908866",
+			"aliases": [
+				"snapd",
+				"snaps"
+			],
+			"explain": {
+				"hard": "Canonical's sandboxed app format for Linux; its daemon checks for updates several times a day and applies them atomically"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snap_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Snap (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nix",
+			"label": "Nix",
+			"wikidata": "Q7041957",
+			"aliases": [
+				"Nix package manager"
+			],
+			"explain": {
+				"hard": "Installs each package in a directory named by a hash of its inputs, so versions coexist and upgrades roll back; begun in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nix_(package_manager)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nix (package manager)",
+				"so": "nix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "guix",
+			"label": "GNU Guix",
+			"wikidata": "Q18968627",
+			"aliases": [
+				"Guix"
+			],
+			"explain": {
+				"hard": "Takes Nix's hash-addressed store but writes package recipes in Guile Scheme; its name blends Guile and Nix"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Guix",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU Guix",
+				"so": "guix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pacman",
+			"label": "pacman",
+			"wikidata": "Q69952",
+			"aliases": [
+				"Pacman package manager"
+			],
+			"explain": {
+				"hard": "Arch Linux's package manager; signature checks only became mandatory for new packages in November 2011 and default in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arch_Linux#Pacman",
+			"facts": {},
+			"lookup": {
+				"so": "pacman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pamac",
+			"label": "Pamac",
+			"wikidata": "Q85876021",
+			"aliases": [],
+			"explain": {
+				"hard": "A GTK graphical front end to pacman that comes preinstalled on Manjaro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Manjaro#Features",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "portage",
+			"label": "Portage",
+			"wikidata": "Q908542",
+			"aliases": [
+				"emerge",
+				"Gentoo Portage"
+			],
+			"explain": {
+				"hard": "Gentoo's system that compiles packages from source using ebuild recipes, so you choose compiler options for each build"
+			},
+			"link": "https://en.wikipedia.org/wiki/Portage_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Portage (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zypp",
+			"label": "ZYpp",
+			"wikidata": "Q1823191",
+			"aliases": [
+				"Zypper",
+				"libzypp"
+			],
+			"explain": {
+				"hard": "The engine behind openSUSE's zypper and YaST, using a satisfiability solver to settle dependencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZYpp",
+			"facts": {},
+			"lookup": {
+				"wiki": "ZYpp",
+				"so": "zypper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dnf",
+			"label": "DNF",
+			"wikidata": "Q18851353",
+			"aliases": [
+				"Dandified YUM",
+				"DNF5"
+			],
+			"explain": {
+				"hard": "Rebuilt yum around the libsolv dependency solver and became Fedora's default tool in release 22"
+			},
+			"link": "https://en.wikipedia.org/wiki/DNF_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "DNF (software)",
+				"so": "dnf"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "yum",
+			"label": "YUM",
+			"wikidata": "Q625662",
+			"aliases": [
+				"Yellowdog Updater Modified"
+			],
+			"explain": {
+				"hard": "Grew out of Yellow Dog Linux's updater and was rewritten to look after Red Hat systems in a university physics department"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yum_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yum (software)",
+				"so": "yum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "slackpkg",
+			"label": "slackpkg",
+			"wikidata": "Q3279761",
+			"aliases": [],
+			"explain": {
+				"hard": "Slackware's official way to update over a network; it started as someone's own side tool and joined the main tree in release 12.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slackware#Management",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slapt-get",
+			"label": "slapt-get",
+			"wikidata": "Q1050511",
+			"aliases": [],
+			"explain": {
+				"hard": "An apt-get lookalike for Slackware; the distribution's own packages carry no dependency data, so it solves them only for third-party sets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Slapt-get",
+			"facts": {},
+			"lookup": {
+				"wiki": "Slapt-get"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "openpkg",
+			"label": "OpenPKG",
+			"wikidata": "Q7095845",
+			"aliases": [],
+			"explain": {
+				"hard": "Built on RPM to give Solaris, Linux and FreeBSD one packaging system; Ralf Engelschall launched it in November 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenPKG",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenPKG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "urpmi",
+			"label": "urpmi",
+			"wikidata": "Q285780",
+			"aliases": [],
+			"explain": {
+				"hard": "Wraps RPM to resolve dependencies on Mandriva systems, with Rpmdrake as its graphical front end"
+			},
+			"link": "https://en.wikipedia.org/wiki/Urpmi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Urpmi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xbps",
+			"label": "XBPS",
+			"wikidata": "Q21088094",
+			"aliases": [
+				"X Binary Package System"
+			],
+			"explain": {
+				"hard": "Void Linux's own package manager, written from scratch; its xbps-src builds packages in a clean chroot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Void_Linux#Features",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apk",
+			"label": "apk",
+			"wikidata": "Q51821718",
+			"aliases": [
+				"Alpine Package Keeper",
+				"apk-tools"
+			],
+			"explain": {
+				"hard": "Alpine Linux's package keeper began as shell scripts and was later rewritten in C"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alpine_Linux#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "abs",
+			"label": "Arch Build System",
+			"wikidata": "Q10854958",
+			"aliases": [
+				"ABS"
+			],
+			"explain": {
+				"hard": "A ports-like tree of PKGBUILD scripts that compiles Arch packages from source, even with custom compiler flags"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arch_Linux#Arch_build_system_(ABS)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sorcery",
+			"label": "Sorcery",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Source Mage's package program: each package is a spell you cast, which downloads, compiles and installs it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Source_Mage#Compiling",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pkgsrc",
+			"label": "pkgsrc",
+			"wikidata": "Q310603",
+			"aliases": [
+				"package source"
+			],
+			"explain": {
+				"hard": "NetBSD's package system, forked from FreeBSD's ports in 1997 and since made portable across 23 operating systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pkgsrc",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pkgsrc",
+				"so": "pkgsrc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "freebsd-ports",
+			"label": "FreeBSD Ports",
+			"wikidata": "Q2474726",
+			"aliases": [
+				"FreeBSD ports collection"
+			],
+			"explain": {
+				"hard": "Makefile trees that download, patch and build software from source; Jordan Hubbard's port macros entered FreeBSD in August 1994"
+			},
+			"link": "https://en.wikipedia.org/wiki/FreeBSD_Ports",
+			"facts": {},
+			"lookup": {
+				"wiki": "FreeBSD Ports"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ports-collection",
+			"label": "Ports collection",
+			"wikidata": "Q730548",
+			"aliases": [
+				"BSD ports",
+				"OpenBSD ports",
+				"ports tree"
+			],
+			"explain": {
+				"hard": "The BSD family's makefiles and patches for building software from source, tuned to the machine at the price of compile time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ports_collection",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ports collection"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fink",
+			"label": "Fink",
+			"wikidata": "Q1417352",
+			"aliases": [],
+			"explain": {
+				"hard": "Brings Unix free software to macOS and manages it with dpkg and APT"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fink_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fink (software)",
+				"so": "fink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "macports",
+			"label": "MacPorts",
+			"wikidata": "Q1475706",
+			"aliases": [
+				"DarwinPorts"
+			],
+			"explain": {
+				"hard": "Formerly DarwinPorts; installs ports with switchable variants, set by plus and minus flags on the command line"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacPorts",
+			"facts": {},
+			"lookup": {
+				"wiki": "MacPorts",
+				"so": "macports"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "munki",
+			"label": "Munki",
+			"wikidata": "Q22907114",
+			"aliases": [],
+			"explain": {
+				"hard": "Open-source tools for macOS administrators, installing from a package repository kept on any ordinary web server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Munki_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Munki (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "image-packaging-system",
+			"label": "Image Packaging System",
+			"wikidata": "Q1631645",
+			"aliases": [
+				"IPS"
+			],
+			"explain": {
+				"hard": "Created by the OpenSolaris community with Sun; ZFS lets it keep several boot environments and roll packages back"
+			},
+			"link": "https://en.wikipedia.org/wiki/Image_Packaging_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Image Packaging System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opencsw",
+			"label": "OpenCSW",
+			"wikidata": "Q2025396",
+			"aliases": [],
+			"explain": {
+				"hard": "A Swiss association supplying Solaris binary packages, forked off by people who had worked on the CSW packages at Blastwave"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenCSW",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenCSW"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "app-store",
+			"label": "App Store",
+			"wikidata": "Q368215",
+			"aliases": [
+				"Apple App Store",
+				"iOS App Store",
+				"iPhone App Store"
+			],
+			"explain": {
+				"hard": "Opened in July 2008 with 500 apps for the iPhone and iPod Touch, and passed ten million downloads in its first weekend"
+			},
+			"link": "https://en.wikipedia.org/wiki/App_Store_(Apple)",
+			"facts": {},
+			"lookup": {
+				"wiki": "App Store (Apple)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mac-app-store",
+			"label": "Mac App Store",
+			"wikidata": "Q932688",
+			"aliases": [],
+			"explain": {
+				"hard": "Announced in October 2010 and live in January 2011 through the free Snow Leopard 10.6.6 update"
+			},
+			"link": "https://en.wikipedia.org/wiki/App_Store_(Apple)#Mac_App_Store",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cydia",
+			"label": "Cydia",
+			"wikidata": "Q502129",
+			"aliases": [],
+			"explain": {
+				"hard": "Jay Freeman's front end to APT for jailbroken iPhones, named after the moth genus that includes the codling moth"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cydia",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cydia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-store",
+			"label": "Microsoft Store",
+			"wikidata": "Q135288",
+			"aliases": [
+				"Windows Store"
+			],
+			"explain": {
+				"hard": "Began as the Windows Store for Windows 8 apps, then absorbed the Windows Phone, Xbox Music and Xbox Video stores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Store",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft Store"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "winget",
+			"label": "Windows Package Manager",
+			"wikidata": "Q95225611",
+			"aliases": [
+				"winget"
+			],
+			"explain": {
+				"hard": "Microsoft's command-line installer, announced at Build in May 2020 after its team studied Chocolatey, Scoop and Ninite"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Package_Manager",
+			"facts": {},
+			"lookup": {
+				"wiki": "Windows Package Manager",
+				"so": "winget"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scoop",
+			"label": "Scoop",
+			"wikidata": "Q116947690",
+			"aliases": [
+				"Scoop Package Manager"
+			],
+			"explain": {
+				"hard": "Installs apps into the user's own home folder on Windows, so it needs no administrator rights and avoids the permission prompt"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scoop_Package_Manager",
+			"facts": {},
+			"lookup": {
+				"wiki": "Scoop Package Manager",
+				"so": "scoop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "chocolatey",
+			"label": "Chocolatey",
+			"wikidata": "Q16988239",
+			"aliases": [
+				"choco"
+			],
+			"explain": {
+				"hard": "Windows command-line manager built on NuGet's infrastructure; its name puns on NuGet sounding like nougat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chocolatey",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chocolatey",
+				"so": "chocolatey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cygwin",
+			"label": "Cygwin",
+			"wikidata": "Q216192",
+			"aliases": [],
+			"explain": {
+				"hard": "A Unix-like layer for Windows with its own package repository, started by Cygnus to carry the GNU toolchain over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cygwin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cygwin",
+				"so": "cygwin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ninite",
+			"label": "Ninite",
+			"wikidata": "Q4045355",
+			"aliases": [],
+			"explain": {
+				"hard": "Turns a ticked list of popular Windows programs into one custom installer file, free for personal use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ninite",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ninite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nuget",
+			"label": "NuGet",
+			"wikidata": "Q975870",
+			"aliases": [
+				"NuPack"
+			],
+			"explain": {
+				"hard": "The .NET ecosystem's package manager; Outercurve launched it as NuPack and it arrived in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/NuGet",
+			"facts": {},
+			"lookup": {
+				"wiki": "NuGet",
+				"so": "nuget"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "allmyapps",
+			"label": "Allmyapps",
+			"wikidata": "Q4732962",
+			"aliases": [],
+			"explain": {
+				"hard": "A Windows app store that launched in beta at LeWeb in December 2010; ironSource bought it in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Allmyapps",
+			"facts": {},
+			"lookup": {
+				"wiki": "Allmyapps"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smpe",
+			"label": "SMP/E",
+			"wikidata": "Q4048804",
+			"aliases": [
+				"System Modification Program/Extended"
+			],
+			"explain": {
+				"hard": "IBM's tool for installing and patching software on z/OS mainframes, with trial-run installs and rollback"
+			},
+			"link": "https://en.wikipedia.org/wiki/SMP/E",
+			"facts": {},
+			"lookup": {
+				"wiki": "SMP/E"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "appimage",
+			"label": "AppImage",
+			"wikidata": "Q310877",
+			"aliases": [
+				"klik"
+			],
+			"explain": {
+				"hard": "A portable Linux app format; it began as klik in 2004 and Linus Torvalds praised its simplicity in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/AppImage",
+			"facts": {},
+			"lookup": {
+				"wiki": "AppImage",
+				"so": "appimage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "autopackage",
+			"label": "Autopackage",
+			"wikidata": "Q286277",
+			"aliases": [],
+			"explain": {
+				"hard": "Mike Hearn's attempt around 2002 at one installer for every Linux distribution; it merged with Listaller in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autopackage",
+			"facts": {},
+			"lookup": {
+				"wiki": "Autopackage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "packagekit",
+			"label": "PackageKit",
+			"wikidata": "Q1204382",
+			"aliases": [],
+			"explain": {
+				"hard": "A layer that lets one tool drive APT, DNF and other back ends; it first shipped by default in Fedora 9 in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/PackageKit",
+			"facts": {},
+			"lookup": {
+				"wiki": "PackageKit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steam",
+			"label": "Steam",
+			"wikidata": "Q337535",
+			"aliases": [
+				"Valve Steam"
+			],
+			"explain": {
+				"hard": "Valve's PC game platform began in 2003 as a client that updated Valve's own games, then took third-party titles in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steam_(service)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Steam (service)",
+				"so": "steam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ubisoft-connect",
+			"label": "Ubisoft Connect",
+			"wikidata": "Q7898372",
+			"aliases": [
+				"Uplay",
+				"Ubisoft Game Launcher"
+			],
+			"explain": {
+				"hard": "Formerly Uplay; its PC client is also a storefront and download manager for Ubisoft's own games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ubisoft_Connect",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ubisoft Connect"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bitnami",
+			"label": "Bitnami",
+			"wikidata": "Q749851",
+			"aliases": [],
+			"explain": {
+				"hard": "Bundles web apps with the stack they need, such as WordPress with MySQL and Apache; VMware bought its maker in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bitnami",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bitnami"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cargo",
+			"label": "Cargo",
+			"wikidata": "Q47258851",
+			"aliases": [
+				"Rust Cargo"
+			],
+			"explain": {
+				"hard": "Rust's build tool and package manager, which pulls packages called crates from crates.io by default"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rust_(programming_language)#Cargo",
+			"facts": {},
+			"lookup": {
+				"so": "cargo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cocoapods",
+			"label": "CocoaPods",
+			"wikidata": "Q16247893",
+			"aliases": [],
+			"explain": {
+				"hard": "Dependency manager for Objective-C and Swift projects, first released on 1 September 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/CocoaPods",
+			"facts": {},
+			"lookup": {
+				"wiki": "CocoaPods",
+				"so": "cocoapods"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "composer",
+			"label": "Composer",
+			"wikidata": "Q15252222",
+			"aliases": [],
+			"explain": {
+				"hard": "PHP's dependency manager, first released in March 2012; it installs from the Packagist repository"
+			},
+			"link": "https://en.wikipedia.org/wiki/Composer_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Composer (software)",
+				"so": "composer-php"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "conda",
+			"label": "Conda",
+			"wikidata": "Q22907431",
+			"aliases": [
+				"anaconda",
+				"Miniconda",
+				"Anaconda Python"
+			],
+			"explain": {
+				"hard": "Installs packages into isolated environments for any language; it was first built for Python data scientists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Conda_(package_manager)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Conda (package manager)",
+				"so": "conda"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cpan",
+			"label": "CPAN",
+			"wikidata": "Q841507",
+			"aliases": [
+				"Comprehensive Perl Archive Network"
+			],
+			"explain": {
+				"hard": "Perl's module archive, conceived in 1993 on the model of CTAN, also names the program that installs from it"
+			},
+			"link": "https://en.wikipedia.org/wiki/CPAN",
+			"facts": {},
+			"lookup": {
+				"wiki": "CPAN",
+				"so": "cpan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cran",
+			"label": "CRAN",
+			"wikidata": "Q2086703",
+			"aliases": [
+				"Comprehensive R Archive Network"
+			],
+			"explain": {
+				"hard": "R's package archive, founded in 1997 with twelve packages; its name copies CTAN and CPAN"
+			},
+			"link": "https://en.wikipedia.org/wiki/R_(programming_language)#Packages",
+			"facts": {},
+			"lookup": {
+				"so": "cran"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ctan",
+			"label": "CTAN",
+			"wikidata": "Q1121988",
+			"aliases": [
+				"Comprehensive TeX Archive Network"
+			],
+			"explain": {
+				"hard": "TeX's central archive, an idea that came out of a podium discussion at the 1991 EuroTeX conference"
+			},
+			"link": "https://en.wikipedia.org/wiki/CTAN",
+			"facts": {},
+			"lookup": {
+				"wiki": "CTAN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deno",
+			"label": "Deno",
+			"wikidata": "Q65070939",
+			"aliases": [],
+			"explain": {
+				"hard": "A JavaScript runtime co-created by Node.js's creator that also serves as its own package manager in a single executable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Deno_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Deno (software)",
+				"so": "deno"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "enthought-canopy",
+			"label": "Enthought Canopy",
+			"wikidata": "Q5380524",
+			"aliases": [
+				"Canopy"
+			],
+			"explain": {
+				"hard": "Python distribution for scientific computing, from the company known for early work on the SciPy library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enthought",
+			"facts": {},
+			"lookup": {
+				"wiki": "Enthought"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gradle",
+			"label": "Gradle",
+			"wikidata": "Q965596",
+			"aliases": [],
+			"explain": {
+				"hard": "Orders build tasks and dependencies as a directed acyclic graph, configured in Groovy or Kotlin rather than Maven's XML"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gradle",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gradle",
+				"so": "gradle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ivy",
+			"label": "Apache Ivy",
+			"wikidata": "Q616872",
+			"aliases": [
+				"Ivy"
+			],
+			"explain": {
+				"hard": "A sub-project of Ant that only resolves transitive dependencies, where Maven also runs the whole build"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Ivy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Ivy",
+				"so": "ivy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "leiningen",
+			"label": "Leiningen",
+			"wikidata": "Q6519964",
+			"aliases": [
+				"lein"
+			],
+			"explain": {
+				"hard": "Clojure's build and dependency tool, started to simplify the complexity of Apache Maven"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leiningen_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Leiningen (software)",
+				"so": "leiningen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "luarocks",
+			"label": "LuaRocks",
+			"wikidata": "Q28444605",
+			"aliases": [],
+			"explain": {
+				"hard": "Lua's package manager, whose self-contained packages are called rocks, with a public server to host them"
+			},
+			"link": "https://en.wikipedia.org/wiki/LuaRocks",
+			"facts": {},
+			"lookup": {
+				"wiki": "LuaRocks",
+				"so": "luarocks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "maven",
+			"label": "Apache Maven",
+			"wikidata": "Q139941",
+			"aliases": [
+				"Maven",
+				"mvn"
+			],
+			"explain": {
+				"hard": "A Java build tool where convention sets the build and an XML file lists the project's dependencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Maven",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Maven",
+				"so": "maven"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "npm",
+			"label": "npm",
+			"wikidata": "Q7067518",
+			"aliases": [
+				"Node Package Manager",
+				"Node.js package manager",
+				"nmp"
+			],
+			"explain": {
+				"hard": "Ships with Node.js and talks to a public registry of JavaScript packages, with paid private ones beside them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Npm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Npm",
+				"so": "npm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rubygems",
+			"label": "RubyGems",
+			"wikidata": "Q1853420",
+			"aliases": [
+				"gem",
+				"gems"
+			],
+			"explain": {
+				"hard": "Ruby's packaging format and installer, started in 2004; its packages are called gems"
+			},
+			"link": "https://en.wikipedia.org/wiki/RubyGems",
+			"facts": {},
+			"lookup": {
+				"wiki": "RubyGems",
+				"so": "rubygems"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sbt",
+			"label": "sbt",
+			"wikidata": "Q7520651",
+			"aliases": [
+				"Simple Build Tool"
+			],
+			"explain": {
+				"hard": "A Scala build tool whose name once stood for Simple Build Tool but is now an orphan initialism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sbt_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sbt (software)",
+				"so": "sbt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "vcpkg",
+			"label": "vcpkg",
+			"wikidata": "Q85812832",
+			"aliases": [],
+			"explain": {
+				"hard": "Microsoft's package manager for C and C++ libraries, running on Windows, macOS and Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vcpkg",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vcpkg",
+				"so": "vcpkg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "yarn",
+			"label": "Yarn",
+			"wikidata": "Q28518314",
+			"aliases": [
+				"yarnpkg",
+				"yran"
+			],
+			"explain": {
+				"hard": "Started in 2016 by Facebook with Google, Exponent and Tilde as an alternative to npm, aimed at consistency and speed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yarn_(package_manager)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yarn (package manager)",
+				"so": "yarnpkg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pnpm",
+			"label": "pnpm",
+			"wikidata": "Q118939881",
+			"aliases": [
+				"Performant npm"
+			],
+			"explain": {
+				"hard": "Short for performant npm; stores each package version once in a central place and hard-links it into projects to save disk space"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pnpm",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pnpm",
+				"so": "pnpm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bun",
+			"label": "Bun",
+			"wikidata": "Q113048518",
+			"aliases": [],
+			"explain": {
+				"hard": "A JavaScript runtime that bundles a package manager and test runner and runs on Safari's JavaScriptCore engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bun_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bun (software)",
+				"so": "bun"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "helm",
+			"label": "Helm",
+			"wikidata": "Q125398382",
+			"aliases": [],
+			"explain": {
+				"hard": "Kubernetes's package manager, whose packages are charts written in YAML and filled in with Go templates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Helm_(package_manager)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Helm (package manager)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-play",
+			"label": "Google Play",
+			"wikidata": "Q79576",
+			"aliases": [
+				"Play Store",
+				"Google Play Store",
+				"Android Market"
+			],
+			"explain": {
+				"hard": "Launched in March 2012 by merging Android Market with Google's music, movie and book stores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Play",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Play"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "huawei-appgallery",
+			"label": "Huawei AppGallery",
+			"wikidata": "Q95611555",
+			"aliases": [
+				"AppGallery"
+			],
+			"explain": {
+				"hard": "Huawei's app store, launched in China in 2011 and internationally in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Huawei_AppGallery",
+			"facts": {},
+			"lookup": {
+				"wiki": "Huawei AppGallery"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-appstore",
+			"label": "Amazon Appstore",
+			"wikidata": "Q456078",
+			"aliases": [],
+			"explain": {
+				"hard": "Opened in March 2011 giving away one paid app each day; it became the storefront for Fire tablets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Appstore",
+			"facts": {},
+			"lookup": {
+				"wiki": "Amazon Appstore"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aptoide",
+			"label": "Aptoide",
+			"wikidata": "Q4782260",
+			"aliases": [],
+			"explain": {
+				"hard": "An Android store with no central catalogue, where every user can run their own; its name joins APT and the end of Android"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aptoide",
+			"facts": {},
+			"lookup": {
+				"wiki": "Aptoide"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "f-droid",
+			"label": "F-Droid",
+			"wikidata": "Q1386210",
+			"aliases": [],
+			"explain": {
+				"hard": "Android's free-software-only store, founded in 2010, whose client app started life as a copy of Aptoide's code"
+			},
+			"link": "https://en.wikipedia.org/wiki/F-Droid",
+			"facts": {},
+			"lookup": {
+				"wiki": "F-Droid"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "galaxy-store",
+			"label": "Galaxy Store",
+			"wikidata": "Q484531",
+			"aliases": [
+				"Samsung Galaxy Store",
+				"Samsung Apps"
+			],
+			"explain": {
+				"hard": "Samsung's store, which began in 2009 as Samsung Apps, for phones running Java, Windows Mobile and later Bada"
+			},
+			"link": "https://en.wikipedia.org/wiki/Galaxy_Store",
+			"facts": {},
+			"lookup": {
+				"wiki": "Galaxy Store"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "getjar",
+			"label": "GetJar",
+			"wikidata": "Q1519886",
+			"aliases": [],
+			"explain": {
+				"hard": "A mobile app store from Lithuania, dating to 2004, that began as a beta-testing place for developers"
+			},
+			"link": "https://en.wikipedia.org/wiki/GetJar",
+			"facts": {},
+			"lookup": {
+				"wiki": "GetJar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"pip-package-manager",
+		"rpm-package-manager",
+		"homebrew",
+		"pear"
+	]
+}

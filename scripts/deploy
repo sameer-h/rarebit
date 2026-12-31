@@ -1,0 +1,21 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")/.."
+[ "$#" -le 1 ] || { echo "deploy: one argument at most, --build-only" >&2; exit 2; }
+case "${1:-}" in
+"" | --build-only) ;;
+*)
+	echo "deploy: unknown argument $1 (the only one is --build-only)" >&2
+	exit 2
+	;;
+esac
+export RAREBIT_PUBLIC=1
+export RAREBIT_CONTENT=real
+export RAREBIT_DAYS="${RAREBIT_DAYS:-21}"
+export RAREBIT_ORIGIN="${RAREBIT_ORIGIN:-https://rarebit.zebooce.workers.dev}"
+node tools/generate.ts
+./node_modules/.bin/vite build
+node tools/smoke.ts
+echo "built for the public: $(ls dist/d | wc -l | tr -d ' ') days of questions, the last one $(ls dist/d | tail -1)"
+[ "${1:-}" = "--build-only" ] && exit 0
+./node_modules/.bin/wrangler deploy

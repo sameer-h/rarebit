@@ -1,0 +1,196 @@
+{
+	"id": "s-image-format",
+	"round": "standard",
+	"track": "how",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a file format for pictures",
+	"scope": "A file format for storing a still picture (a photograph or a drawing, as pixels or as shapes) that English Wikipedia's article on image file formats names among its raster, vector or metafile formats, or that its category of raster graphics file formats holds; video, sound, document, 3D and animation formats do not count.",
+	"set": "image-formats",
+	"only": null,
+	"help": "A way to save a picture or drawing as a file. Video and sound do not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"pict",
+		"fits",
+		"jpeg-xr"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"file",
+		"format",
+		"image",
+		"picture",
+		"photo",
+		"extension",
+		"type",
+		"dot"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"shown": {
+		"png-format": {
+			"line": "Made as a patent-free replacement for GIF; it shrinks a picture's file without losing any detail and allows see-through areas"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "video-formats",
+			"forms": [
+				"mp4",
+				"mov",
+				"avi",
+				"mkv",
+				"webm",
+				"mpeg",
+				"mpeg4",
+				"wmv",
+				"flv"
+			],
+			"reason": "A way of storing moving pictures, usually with sound; the answer wanted holds a still picture",
+			"duringPlay": true
+		},
+		{
+			"id": "office-programs",
+			"forms": [
+				"word",
+				"excel",
+				"powerpoint",
+				"indd",
+				"indesign"
+			],
+			"reason": "A program for writing, calculating, presenting or laying out pages, and the file it saves is a document, not a picture format",
+			"duringPlay": true
+		},
+		{
+			"id": "sound-formats",
+			"forms": [
+				"mp3",
+				"wav",
+				"flac",
+				"aac",
+				"ogg",
+				"m4a",
+				"wma",
+				"midi"
+			],
+			"reason": "A way of storing sound; it holds no picture at all",
+			"duringPlay": true
+		},
+		{
+			"id": "document-formats",
+			"forms": [
+				"pdf",
+				"doc",
+				"docx",
+				"txt",
+				"rtf",
+				"html",
+				"postscript",
+				"odt",
+				"xlsx",
+				"pptx"
+			],
+			"reason": "Made to hold pages of text and data; it can carry pictures, but it is a document format, not a picture format",
+			"duringPlay": true
+		},
+		{
+			"id": "three-d-formats",
+			"forms": [
+				"stl",
+				"obj",
+				"fbx",
+				"gltf",
+				"glb",
+				"blend",
+				"dwg",
+				"dxf",
+				"3ds",
+				"collada"
+			],
+			"reason": "Describes 3D models or CAD drawings for modelling, engineering and printing, rather than a picture to look at",
+			"duringPlay": true
+		},
+		{
+			"id": "animation-formats",
+			"forms": [
+				"swf",
+				"flash",
+				"lottie",
+				"gifv"
+			],
+			"reason": "Made for animated or interactive graphics that play like a small program, not for one still picture",
+			"duringPlay": true
+		},
+		{
+			"id": "archive-formats",
+			"forms": [
+				"zip",
+				"rar",
+				"7z",
+				"tar",
+				"gz",
+				"iso"
+			],
+			"reason": "A way of packing files together or shrinking them; whatever they hold, they are not a picture format",
+			"duringPlay": true
+		},
+		{
+			"id": "kinds-of-picture",
+			"forms": [
+				"raster",
+				"vector",
+				"lossy",
+				"lossless",
+				"pixel",
+				"pixels",
+				"raster graphics",
+				"vector graphics",
+				"compressed",
+				"uncompressed"
+			],
+			"reason": "Names a kind of picture or of compression, not one particular format; the answer wanted is a specific format",
+			"duringPlay": true
+		},
+		{
+			"id": "picture-programs",
+			"forms": [
+				"gimp",
+				"paint",
+				"ms paint",
+				"microsoft paint",
+				"canva",
+				"lightroom",
+				"inkscape",
+				"figma",
+				"affinity",
+				"paint shop pro"
+			],
+			"reason": "A program for making or editing pictures; the answer wanted is the format a picture is saved in",
+			"duringPlay": true
+		},
+		{
+			"id": "camera-and-screen-terms",
+			"forms": [
+				"pixel art",
+				"dpi",
+				"ppi",
+				"resolution",
+				"thumbnail",
+				"screenshot",
+				"meme"
+			],
+			"reason": "A word about how a picture looks or is used, not a way of saving it as a file",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

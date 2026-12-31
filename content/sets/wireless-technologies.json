@@ -1,0 +1,1389 @@
+{
+	"id": "wireless-technologies",
+	"title": "Wireless technologies",
+	"rule": "curated",
+	"scope": "A wireless technology, standard or system that everyday devices use to connect to each other or to the internet, to find their place, to stay in touch with a phone network or to charge without a cable, counted when its own English Wikipedia article opens by calling it a wireless technology, standard, protocol, system or radio method (so mobile network generations and standards such as 3G, GSM, LTE and 5G, Wi-Fi generations and satellite navigation systems such as GPS count); products, apps, features, devices and services built on them, and standards still in development do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "wi-fi",
+			"label": "Wi-Fi",
+			"wikidata": "Q29643",
+			"aliases": [
+				"WLAN",
+				"Wireless LAN",
+				"802.11",
+				"IEEE 802.11",
+				"Wi-Fi network",
+				"wfi",
+				"wiif"
+			],
+			"explain": {
+				"standard": "A branding firm invented the name to replace the clunky 'IEEE 802.11b Direct Sequence'; the Wi-Fi Alliance tests products for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wi-Fi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wi-Fi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bluetooth",
+			"label": "Bluetooth",
+			"wikidata": "Q39531",
+			"aliases": [
+				"BT"
+			],
+			"explain": {
+				"standard": "Links headphones, speakers and car stereos to a phone over about 10 metres, using radio at very low power"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bluetooth",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bluetooth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bluetooth-low-energy",
+			"label": "Bluetooth Low Energy",
+			"wikidata": "Q1638779",
+			"aliases": [
+				"BLE",
+				"Bluetooth LE",
+				"Bluetooth Smart",
+				"Wibree"
+			],
+			"explain": {
+				"standard": "Started as Nokia's Wibree in 2006, then joined Bluetooth 4.0 in 2009 as a version that sips far less power"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bluetooth_Low_Energy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bluetooth Low Energy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nfc",
+			"label": "NFC",
+			"wikidata": "Q273353",
+			"aliases": [
+				"Near-field communication"
+			],
+			"explain": {
+				"standard": "Only works within about 4 cm, so two devices must nearly touch, as when a phone is tapped on a reader"
+			},
+			"link": "https://en.wikipedia.org/wiki/Near-field_communication",
+			"facts": {},
+			"lookup": {
+				"wiki": "Near-field communication"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rfid",
+			"label": "RFID",
+			"wikidata": "Q104954",
+			"aliases": [
+				"Radio-frequency identification",
+				"RFID tag"
+			],
+			"explain": {
+				"standard": "A reader's radio pulse powers a tiny passive tag with no battery, which replies with an ID; unlike a barcode it needs no line of sight"
+			},
+			"link": "https://en.wikipedia.org/wiki/Radio-frequency_identification",
+			"facts": {},
+			"lookup": {
+				"wiki": "Radio-frequency identification"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gps",
+			"label": "GPS",
+			"wikidata": "Q18822",
+			"aliases": [
+				"Global Positioning System"
+			],
+			"explain": {
+				"standard": "Works out where you are from timing signals sent down by satellites, and your device never has to send anything back"
+			},
+			"link": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Global Positioning System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "glonass",
+			"label": "GLONASS",
+			"wikidata": "Q486250",
+			"aliases": [],
+			"explain": {
+				"standard": "Russia's own satellite positioning system; a phone that reads it as well as GPS has more satellites in view among tall buildings"
+			},
+			"link": "https://en.wikipedia.org/wiki/GLONASS",
+			"facts": {},
+			"lookup": {
+				"wiki": "GLONASS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "galileo",
+			"label": "Galileo",
+			"wikidata": "Q193902",
+			"aliases": [
+				"Galileo satellite navigation",
+				"Galileo GNSS"
+			],
+			"explain": {
+				"standard": "Europe's own satellite positioning system, named after the Italian astronomer; its basic service is free for anyone to use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Galileo_(satellite_navigation_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Galileo (satellite navigation system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beidou",
+			"label": "BeiDou",
+			"wikidata": "Q857141",
+			"aliases": [
+				"BDS",
+				"Beidou navigation satellite system"
+			],
+			"explain": {
+				"standard": "China's satellite positioning system; its third generation gives worldwide coverage with satellites in three kinds of orbit"
+			},
+			"link": "https://en.wikipedia.org/wiki/BeiDou",
+			"facts": {},
+			"lookup": {
+				"wiki": "BeiDou"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "navic",
+			"label": "NavIC",
+			"wikidata": "Q94915",
+			"aliases": [
+				"IRNSS",
+				"Indian Regional Navigation Satellite System"
+			],
+			"explain": {
+				"standard": "India's regional satellite positioning system, whose name means sailor; it covers the country and about 1,500 km beyond it"
+			},
+			"link": "https://en.wikipedia.org/wiki/NavIC",
+			"facts": {},
+			"lookup": {
+				"wiki": "NavIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qzss",
+			"label": "QZSS",
+			"wikidata": "Q862327",
+			"aliases": [
+				"Michibiki",
+				"Quasi-Zenith Satellite System"
+			],
+			"explain": {
+				"standard": "Japan's regional satellite system, nicknamed Michibiki, meaning guidance; it was built to sharpen GPS over Japan and nearby lands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quasi-Zenith_Satellite_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Quasi-Zenith Satellite System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "1g",
+			"label": "1G",
+			"wikidata": "Q1046079",
+			"aliases": [
+				"first generation mobile network"
+			],
+			"explain": {
+				"standard": "The first mobile phone networks were analogue, starting in Japan in 1979; the name 1G was only added after later generations arrived"
+			},
+			"link": "https://en.wikipedia.org/wiki/1G",
+			"facts": {},
+			"lookup": {
+				"wiki": "1G"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "2g",
+			"label": "2G",
+			"wikidata": "Q845349",
+			"aliases": [
+				"second generation mobile network"
+			],
+			"explain": {
+				"standard": "Phone signals turned digital in the early 1990s, which made it possible to encrypt calls and send data as well as voice"
+			},
+			"link": "https://en.wikipedia.org/wiki/2G",
+			"facts": {},
+			"lookup": {
+				"wiki": "2G"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3g",
+			"label": "3G",
+			"wikidata": "Q79692",
+			"aliases": [
+				"third generation mobile network"
+			],
+			"explain": {
+				"standard": "Mobile networks of the early 2000s that gave phones a usable internet, promising speeds from about 144 kbit/s upward"
+			},
+			"link": "https://en.wikipedia.org/wiki/3G",
+			"facts": {},
+			"lookup": {
+				"wiki": "3G"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "4g",
+			"label": "4G",
+			"wikidata": "Q79697",
+			"aliases": [
+				"fourth generation mobile network"
+			],
+			"explain": {
+				"standard": "Mobile networks of the late 2000s that move everything, even voice, as internet-style data, which made phone video streaming practical"
+			},
+			"link": "https://en.wikipedia.org/wiki/4G",
+			"facts": {},
+			"lookup": {
+				"wiki": "4G"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "5g",
+			"label": "5G",
+			"wikidata": "Q1363408",
+			"aliases": [
+				"5G NR",
+				"NR",
+				"New Radio",
+				"fifth generation mobile network"
+			],
+			"explain": {
+				"standard": "Large-scale rollouts began in 2019, South Korea's national one among them; early ones ran on top of existing 4G equipment"
+			},
+			"link": "https://en.wikipedia.org/wiki/5G",
+			"facts": {},
+			"lookup": {
+				"wiki": "5G"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gsm",
+			"label": "GSM",
+			"wikidata": "Q46904",
+			"aliases": [
+				"Global System for Mobile Communications",
+				"Global System for Mobile"
+			],
+			"explain": {
+				"standard": "The 2G system that became the first used worldwide; its first network opened in Finland in 1991"
+			},
+			"link": "https://en.wikipedia.org/wiki/GSM",
+			"facts": {},
+			"lookup": {
+				"wiki": "GSM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gprs",
+			"label": "GPRS",
+			"wikidata": "Q79708",
+			"aliases": [
+				"General Packet Radio Service",
+				"2.5G"
+			],
+			"explain": {
+				"standard": "Added an always-on internet link to GSM phones around 2001 by sending data in small packets rather than holding a line open"
+			},
+			"link": "https://en.wikipedia.org/wiki/GPRS",
+			"facts": {},
+			"lookup": {
+				"wiki": "GPRS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edge-gsm",
+			"label": "EDGE",
+			"wikidata": "Q204833",
+			"aliases": [
+				"Enhanced Data rates for GSM Evolution",
+				"EGPRS",
+				"2.75G"
+			],
+			"explain": {
+				"standard": "A speed boost for GPRS that carriers began rolling out in 2003, nicknamed 2.75G because it came close to 3G speeds"
+			},
+			"link": "https://en.wikipedia.org/wiki/EDGE_(telecommunication)",
+			"facts": {},
+			"lookup": {
+				"wiki": "EDGE (telecommunication)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "umts",
+			"label": "UMTS",
+			"wikidata": "Q79686",
+			"aliases": [
+				"Universal Mobile Telecommunications System",
+				"W-CDMA",
+				"3GSM"
+			],
+			"explain": {
+				"standard": "The 3G system built on GSM networks, using wideband CDMA radio; it is also called 3GSM"
+			},
+			"link": "https://en.wikipedia.org/wiki/UMTS",
+			"facts": {},
+			"lookup": {
+				"wiki": "UMTS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hspa",
+			"label": "HSPA",
+			"wikidata": "Q731991",
+			"aliases": [
+				"High Speed Packet Access",
+				"HSPA+",
+				"HSDPA",
+				"HSUPA",
+				"3.5G"
+			],
+			"explain": {
+				"standard": "A speed upgrade for 3G: the first version offered up to 14 Mbit/s, and its later HSPA+ form allowed up to 337 Mbit/s"
+			},
+			"link": "https://en.wikipedia.org/wiki/High_Speed_Packet_Access",
+			"facts": {},
+			"lookup": {
+				"wiki": "High Speed Packet Access"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lte",
+			"label": "LTE",
+			"wikidata": "Q79703",
+			"aliases": [
+				"Long Term Evolution",
+				"LTE Advanced",
+				"LTE-A"
+			],
+			"explain": {
+				"standard": "Often sold as 4G, though its first version missed the official 4G bar, hence the nickname 3.95G; it builds on GSM and 3G UMTS"
+			},
+			"link": "https://en.wikipedia.org/wiki/LTE_(telecommunication)",
+			"facts": {},
+			"lookup": {
+				"wiki": "LTE (telecommunication)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lte-m",
+			"label": "LTE-M",
+			"wikidata": "Q60761487",
+			"aliases": [
+				"LTE-MTC",
+				"eMTC",
+				"LTE Cat-M1"
+			],
+			"explain": {
+				"standard": "A low-power slice of LTE for machines and gadgets that keeps its connection as they move from tower to tower"
+			},
+			"link": "https://en.wikipedia.org/wiki/LTE-M",
+			"facts": {},
+			"lookup": {
+				"wiki": "LTE-M"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nb-iot",
+			"label": "NB-IoT",
+			"wikidata": "Q25021569",
+			"aliases": [
+				"Narrowband IoT",
+				"Narrowband Internet of Things"
+			],
+			"explain": {
+				"standard": "Squeezes into one narrow 200 kHz slice of LTE, trading speed for long battery life and good reach inside buildings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Narrowband_IoT",
+			"facts": {},
+			"lookup": {
+				"wiki": "Narrowband IoT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cdma",
+			"label": "CDMA",
+			"wikidata": "Q233394",
+			"aliases": [
+				"Code-division multiple access",
+				"cdmaOne",
+				"IS-95"
+			],
+			"explain": {
+				"standard": "Lets many phones share one band at once by giving each transmitter its own secret-code pattern to spread its signal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code-division_multiple_access",
+			"facts": {},
+			"lookup": {
+				"wiki": "Code-division multiple access"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cdma2000",
+			"label": "CDMA2000",
+			"wikidata": "Q1023122",
+			"aliases": [
+				"C2K",
+				"1xRTT"
+			],
+			"explain": {
+				"standard": "A 3G family descended from cdmaOne that went head to head with UMTS, favoured by carriers in the US and South Korea"
+			},
+			"link": "https://en.wikipedia.org/wiki/CDMA2000",
+			"facts": {},
+			"lookup": {
+				"wiki": "CDMA2000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ev-do",
+			"label": "EV-DO",
+			"wikidata": "Q155028",
+			"aliases": [
+				"Evolution-Data Optimized",
+				"1xEV-DO"
+			],
+			"explain": {
+				"standard": "A data-only upgrade of CDMA2000 for internet access; the Globalstar satellite phone network runs it too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Evolution-Data_Optimized",
+			"facts": {},
+			"lookup": {
+				"wiki": "Evolution-Data Optimized"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wimax",
+			"label": "WiMAX",
+			"wikidata": "Q133973",
+			"aliases": [
+				"Worldwide Interoperability for Microwave Access",
+				"Mobile WiMAX",
+				"IEEE 802.16"
+			],
+			"explain": {
+				"standard": "Built on IEEE 802.16 to bring broadband the last stretch to homes, pitched as a rival to cable and DSL lines"
+			},
+			"link": "https://en.wikipedia.org/wiki/WiMAX",
+			"facts": {},
+			"lookup": {
+				"wiki": "WiMAX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zigbee",
+			"label": "Zigbee",
+			"wikidata": "Q199324",
+			"aliases": [],
+			"explain": {
+				"standard": "Tiny low-power radios for wireless light switches and home energy monitors, reaching 10 to 100 metres in clear line of sight"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zigbee",
+			"facts": {},
+			"lookup": {
+				"wiki": "Zigbee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "z-wave",
+			"label": "Z-Wave",
+			"wikidata": "Q135803",
+			"aliases": [],
+			"explain": {
+				"standard": "A smart-home radio where each lock, light or thermostat passes messages on to the next, forming a mesh"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z-Wave",
+			"facts": {},
+			"lookup": {
+				"wiki": "Z-Wave"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thread",
+			"label": "Thread",
+			"wikidata": "Q18394272",
+			"aliases": [
+				"Thread protocol",
+				"Thread mesh"
+			],
+			"explain": {
+				"standard": "Gives every smart-home gadget its own internet address; it is often used to carry the Matter smart-home standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thread_(network_protocol)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Thread (network protocol)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "uwb",
+			"label": "Ultra-wideband",
+			"wikidata": "Q851424",
+			"aliases": [
+				"UWB"
+			],
+			"explain": {
+				"standard": "Sends very short radio pulses across a wide band to pinpoint locations; it first appeared in high-end phones in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ultra-wideband",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ultra-wideband"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "irda",
+			"label": "IrDA",
+			"wikidata": "Q339953",
+			"aliases": [
+				"Infrared Data Association"
+			],
+			"explain": {
+				"standard": "Beamed files between PDAs, laptops and printers by point-and-shoot infrared, until Bluetooth made it fade away"
+			},
+			"link": "https://en.wikipedia.org/wiki/IrDA",
+			"facts": {},
+			"lookup": {
+				"wiki": "IrDA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "infrared",
+			"label": "Infrared",
+			"wikidata": "Q5164667",
+			"aliases": [
+				"IR",
+				"Consumer IR",
+				"infrared remote",
+				"infrared port",
+				"consumer infrared"
+			],
+			"explain": {
+				"standard": "Light your eyes cannot see carries the 'channel up' command from a TV remote to the set; some laptops and game controllers have ports too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Consumer_IR",
+			"facts": {},
+			"lookup": {
+				"wiki": "Consumer IR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "li-fi",
+			"label": "Li-Fi",
+			"wikidata": "Q3237534",
+			"aliases": [
+				"light fidelity"
+			],
+			"explain": {
+				"standard": "Sends data by flickering LED light faster than the eye can notice; Harald Haas introduced the term in a 2011 TED talk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Li-Fi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Li-Fi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lora",
+			"label": "LoRa",
+			"wikidata": "Q50552023",
+			"aliases": [
+				"LoRaWAN",
+				"Long Range radio"
+			],
+			"explain": {
+				"standard": "Long-range radio for small, rare messages from hard-to-reach spots; made by Cycleo, which Semtech bought in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/LoRa",
+			"facts": {},
+			"lookup": {
+				"wiki": "LoRa"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigfox",
+			"label": "Sigfox",
+			"wikidata": "Q18415353",
+			"aliases": [
+				"Sigfox 0G"
+			],
+			"explain": {
+				"standard": "A French low-power network for things like electricity meters; the company filed for bankruptcy in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sigfox",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sigfox"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wi-fi-direct",
+			"label": "Wi-Fi Direct",
+			"wikidata": "Q1151146",
+			"aliases": [
+				"Wi-Fi P2P"
+			],
+			"explain": {
+				"standard": "Lets two devices make a Wi-Fi link with no router in between, for printing, file transfer and casting; specified in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wi-Fi_Direct",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Wi-Fi Direct"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wi-fi-6",
+			"label": "Wi-Fi 6",
+			"wikidata": "Q24534575",
+			"aliases": [
+				"Wi-Fi 6E",
+				"802.11ax",
+				"IEEE 802.11ax"
+			],
+			"explain": {
+				"standard": "The 802.11ax generation, which borrows a phone-network trick called OFDMA to keep crowded places running smoothly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wi-Fi_6",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wi-Fi 6"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wi-fi-7",
+			"label": "Wi-Fi 7",
+			"wikidata": "Q65071978",
+			"aliases": [
+				"802.11be",
+				"IEEE 802.11be"
+			],
+			"explain": {
+				"standard": "The 802.11be generation, with a top theoretical speed of 23 Gbit/s; products built on drafts reached shops in 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wi-Fi_7",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wi-Fi 7"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wi-fi-5",
+			"label": "Wi-Fi 5",
+			"wikidata": "Q1188495",
+			"aliases": [
+				"802.11ac",
+				"IEEE 802.11ac"
+			],
+			"explain": {
+				"standard": "The 5 GHz generation known as 802.11ac, which only got the name Wi-Fi 5 afterwards, and which can use up to eight streams"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEEE_802.11ac",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEEE 802.11ac"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wi-fi-4",
+			"label": "Wi-Fi 4",
+			"wikidata": "Q1193354",
+			"aliases": [
+				"802.11n",
+				"IEEE 802.11n"
+			],
+			"explain": {
+				"standard": "Standardised the use of several antennas at once (MIMO) for more speed; it only got the name Wi-Fi 4 afterwards"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEEE_802.11n",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEEE 802.11n"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "802-11g",
+			"label": "802.11g",
+			"wikidata": "Q2746589",
+			"aliases": [
+				"IEEE 802.11g"
+			],
+			"explain": {
+				"standard": "Raised Wi-Fi to 54 Mbit/s on the 2.4 GHz band while staying compatible with 802.11b gear"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEEE_802.11g-2003",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEEE 802.11g-2003"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "802-11b",
+			"label": "802.11b",
+			"wikidata": "Q2747387",
+			"aliases": [
+				"IEEE 802.11b"
+			],
+			"explain": {
+				"standard": "The 1999 Wi-Fi that reached 11 Mbit/s on the 2.4 GHz band"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEEE_802.11b-1999",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEEE 802.11b-1999"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "802-11a",
+			"label": "802.11a",
+			"wikidata": "Q1421681",
+			"aliases": [
+				"IEEE 802.11a"
+			],
+			"explain": {
+				"standard": "Wi-Fi's 1999 variant for the 5 GHz band, reaching up to 54 Mbit/s while 802.11b of the same year stopped at 11"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEEE_802.11a-1999",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEEE 802.11a-1999"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wigig",
+			"label": "WiGig",
+			"wikidata": "Q59325959",
+			"aliases": [
+				"60 GHz Wi-Fi",
+				"802.11ad",
+				"IEEE 802.11ad",
+				"802.11ay"
+			],
+			"explain": {
+				"standard": "Wi-Fi at 60 GHz for multi-gigabit speeds; its signal cannot pass through walls, so it bounces off them instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/WiGig",
+			"facts": {},
+			"lookup": {
+				"wiki": "WiGig"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wi-fi-halow",
+			"label": "Wi-Fi HaLow",
+			"wikidata": "Q15995157",
+			"aliases": [
+				"HaLow",
+				"802.11ah",
+				"IEEE 802.11ah"
+			],
+			"explain": {
+				"standard": "Stretches Wi-Fi's reach by moving down to the 900 MHz band, for sensors and other low-power gadgets"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEEE_802.11ah",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEEE 802.11ah"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "miracast",
+			"label": "Miracast",
+			"wikidata": "Q1638863",
+			"aliases": [
+				"Smart View",
+				"screen mirroring"
+			],
+			"explain": {
+				"standard": "Mirrors a phone or laptop screen on a TV over a direct Wi-Fi link, and is often summed up as HDMI over Wi-Fi"
+			},
+			"link": "https://en.wikipedia.org/wiki/Miracast",
+			"facts": {},
+			"lookup": {
+				"wiki": "Miracast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "airplay",
+			"label": "AirPlay",
+			"wikidata": "Q406668",
+			"aliases": [
+				"Apple AirPlay",
+				"AirTunes"
+			],
+			"explain": {
+				"standard": "Apple's way of streaming media or mirroring a screen to other devices; it began as AirTunes in iTunes in 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/AirPlay",
+			"facts": {},
+			"lookup": {
+				"wiki": "AirPlay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-cast",
+			"label": "Google Cast",
+			"wikidata": "Q28222576",
+			"aliases": [
+				"Chromecast",
+				"Cast"
+			],
+			"explain": {
+				"standard": "The protocol that lets a phone tell a TV or speaker what to play; launched in 2013 for the first Chromecast"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Cast",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Cast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wireless-usb",
+			"label": "Wireless USB",
+			"wikidata": "Q1057062",
+			"aliases": [
+				"WUSB"
+			],
+			"explain": {
+				"standard": "A cable-free USB that moved 480 Mbps over three metres, but faded once its backing alliance shut down in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wireless_USB",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wireless USB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ant-plus",
+			"label": "ANT+",
+			"wikidata": "Q295802",
+			"aliases": [
+				"ANT"
+			],
+			"explain": {
+				"standard": "Links sports sensors to watches and bike computers; Garmin bought its maker, Dynastream, in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/ANT_(network)",
+			"facts": {},
+			"lookup": {
+				"wiki": "ANT (network)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dect",
+			"label": "DECT",
+			"wikidata": "Q1224749",
+			"aliases": [
+				"Digital Enhanced Cordless Telecommunications",
+				"DECT 6.0"
+			],
+			"explain": {
+				"standard": "The cordless-phone standard common in Europe; North American handsets use a different frequency range so they cannot mix with it"
+			},
+			"link": "https://en.wikipedia.org/wiki/DECT",
+			"facts": {},
+			"lookup": {
+				"wiki": "DECT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qi",
+			"label": "Qi",
+			"wikidata": "Q1357469",
+			"aliases": [
+				"Qi charging",
+				"wireless charging",
+				"inductive charging",
+				"wireless charger",
+				"Qi2"
+			],
+			"explain": {
+				"standard": "Charges a phone that is set on a pad, no cable needed, across up to 4 cm; version 1.0 appeared in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qi_(standard)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Qi (standard)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "radio",
+			"label": "Radio",
+			"wikidata": "Q872",
+			"aliases": [
+				"radio waves",
+				"radio frequency",
+				"RF"
+			],
+			"explain": {
+				"standard": "Sends information as radio waves from a transmitter's antenna to a receiver, the principle behind phones, TV and Wi-Fi alike"
+			},
+			"link": "https://en.wikipedia.org/wiki/Radio",
+			"facts": {},
+			"lookup": {
+				"wiki": "Radio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fm-radio",
+			"label": "FM radio",
+			"wikidata": "Q1368380",
+			"aliases": [
+				"FM",
+				"FM broadcasting",
+				"frequency modulation"
+			],
+			"explain": {
+				"standard": "Varies the frequency of the signal for clearer sound with less static than AM; Edwin Armstrong began wide-band FM in 1933"
+			},
+			"link": "https://en.wikipedia.org/wiki/FM_broadcasting",
+			"facts": {},
+			"lookup": {
+				"wiki": "FM broadcasting"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "am-radio",
+			"label": "AM radio",
+			"wikidata": "Q1377707",
+			"aliases": [
+				"AM",
+				"AM broadcasting",
+				"amplitude modulation",
+				"medium wave"
+			],
+			"explain": {
+				"standard": "The first way developed to send sound by radio, still used on the medium wave band"
+			},
+			"link": "https://en.wikipedia.org/wiki/AM_broadcasting",
+			"facts": {},
+			"lookup": {
+				"wiki": "AM broadcasting"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dab",
+			"label": "DAB",
+			"wikidata": "Q815830",
+			"aliases": [
+				"Digital Audio Broadcasting",
+				"DAB+",
+				"digital radio",
+				"DAB radio"
+			],
+			"explain": {
+				"standard": "Digital radio that let Norway switch off its national FM in 2017; receivers went on sale in the late 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_Audio_Broadcasting",
+			"facts": {},
+			"lookup": {
+				"wiki": "Digital Audio Broadcasting"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hd-radio",
+			"label": "HD Radio",
+			"wikidata": "Q1563454",
+			"aliases": [
+				"HDR radio",
+				"in-band on-channel"
+			],
+			"explain": {
+				"standard": "Hides a digital copy of an AM or FM station in the gaps of the same band; used mainly in the United States"
+			},
+			"link": "https://en.wikipedia.org/wiki/HD_Radio",
+			"facts": {},
+			"lookup": {
+				"wiki": "HD Radio"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nearlink",
+			"label": "NearLink",
+			"wikidata": "Q122828004",
+			"aliases": [
+				"SparkLink",
+				"Greentooth"
+			],
+			"explain": {
+				"standard": "A short-range standard led by Huawei that blends features of Bluetooth and Wi-Fi; version 1.0 came out in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/NearLink",
+			"facts": {},
+			"lookup": {
+				"wiki": "NearLink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "enocean",
+			"label": "EnOcean",
+			"wikidata": "Q534402",
+			"aliases": [],
+			"explain": {
+				"standard": "Wireless switches and sensors that need no battery because they harvest tiny scraps of energy to send their message"
+			},
+			"link": "https://en.wikipedia.org/wiki/EnOcean",
+			"facts": {},
+			"lookup": {
+				"wiki": "EnOcean"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cellular-network",
+			"label": "Cellular network",
+			"wikidata": "Q535695",
+			"aliases": [
+				"mobile network",
+				"mobile data",
+				"cellular data",
+				"cellular",
+				"mobile broadband",
+				"phone network",
+				"cell service",
+				"mobile"
+			],
+			"explain": {
+				"standard": "Splits the land into cells, each with its own tower, so neighbouring cells can reuse frequencies as phones move between them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cellular_network",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cellular network"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "auracast",
+			"label": "Auracast",
+			"wikidata": "Q121832642",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets one phone or TV stream audio to many earbuds or hearing aids at once instead of pairing with just one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Auracast",
+			"facts": {},
+			"lookup": {
+				"wiki": "Auracast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "felica",
+			"label": "FeliCa",
+			"wikidata": "Q1402951",
+			"aliases": [
+				"Felicity Card"
+			],
+			"explain": {
+				"standard": "Sony's contactless card system, first used in Hong Kong's Octopus card; its name stands for Felicity Card"
+			},
+			"link": "https://en.wikipedia.org/wiki/FeliCa",
+			"facts": {},
+			"lookup": {
+				"wiki": "FeliCa"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "volte",
+			"label": "VoLTE",
+			"wikidata": "Q18136234",
+			"aliases": [
+				"Voice over LTE",
+				"HD voice"
+			],
+			"explain": {
+				"standard": "Sends voice calls and texts over LTE data instead of the older phone network; some carriers sold it as HD voice"
+			},
+			"link": "https://en.wikipedia.org/wiki/Voice_over_LTE",
+			"facts": {},
+			"lookup": {
+				"wiki": "Voice over LTE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

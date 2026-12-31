@@ -1,0 +1,943 @@
+{
+	"id": "cyber-words",
+	"title": "Words that start with cyber",
+	"rule": "curated",
+	"scope": "A word, written as one word or with a hyphen, that starts with cyber and is the title of an English Wikipedia article or a name that the opening of an article gives for its subject; products, companies, games and films are decided the same way. Names of two or more words (Cyber Monday), the bare prefix and pages that only list several things do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "cyberspace",
+			"label": "Cyberspace",
+			"wikidata": "Q204606",
+			"aliases": [],
+			"explain": {
+				"standard": "The word for the online world as if it were a place you can go to, which spread from science fiction into government and business talk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberspace",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberspace"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberpunk",
+			"label": "Cyberpunk",
+			"wikidata": "Q174526",
+			"aliases": [],
+			"explain": {
+				"standard": "Science fiction set in a high-tech but run-down future, where artificial intelligence sits alongside social collapse"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberpunk",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberpunk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberbullying",
+			"label": "Cyberbullying",
+			"wikidata": "Q494348",
+			"aliases": [
+				"Cyberbully",
+				"Cyberbullies"
+			],
+			"explain": {
+				"standard": "Bullying through screens and apps, which grew common from the 2000s as teenagers took to social media"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberbullying",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberbullying"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybercrime",
+			"label": "Cybercrime",
+			"wikidata": "Q29137",
+			"aliases": [
+				"Cybercrimes",
+				"Computer crime"
+			],
+			"explain": {
+				"standard": "Crime carried out on computers or networks, such as breaking into systems to steal information or cut services off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybercrime",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cybercrime"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberattack",
+			"label": "Cyberattack",
+			"wikidata": "Q4071928",
+			"aliases": [
+				"Cyberattacks"
+			],
+			"explain": {
+				"standard": "An unauthorised strike on computer systems that puts the secrecy, accuracy or availability of what they hold at risk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberattack",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberattack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberwarfare",
+			"label": "Cyberwarfare",
+			"wikidata": "Q849340",
+			"aliases": [
+				"Cyberwar"
+			],
+			"explain": {
+				"standard": "Attacks on computers aimed at an enemy state to do harm comparable to war, from spying and sabotage to propaganda"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberwarfare",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberwarfare"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberterrorism",
+			"label": "Cyberterrorism",
+			"wikidata": "Q1137004",
+			"aliases": [],
+			"explain": {
+				"standard": "Using the Internet for violent acts, or threats of them, in order to win a political or ideological goal through fear"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberterrorism",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberterrorism"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberstalking",
+			"label": "Cyberstalking",
+			"wikidata": "Q3242086",
+			"aliases": [
+				"Cyberstalker"
+			],
+			"explain": {
+				"standard": "Using the Internet to harass a person or group, from false accusations and threats to monitoring and publishing private details"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberstalking",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberstalking"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybersex",
+			"label": "Cybersex",
+			"wikidata": "Q626268",
+			"aliases": [
+				"Cybering"
+			],
+			"explain": {
+				"standard": "A long-distance sexual encounter between people through text or video over a computer network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybersex",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cybersex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybersquatting",
+			"label": "Cybersquatting",
+			"wikidata": "Q862581",
+			"aliases": [
+				"Cybersquatter"
+			],
+			"explain": {
+				"standard": "Registering a web address that matches someone else's trademark in bad faith, hoping to profit; named after squatting in empty buildings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybersquatting",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cybersquatting"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybernetics",
+			"label": "Cybernetics",
+			"wikidata": "Q123637",
+			"aliases": [
+				"Cybernetic"
+			],
+			"explain": {
+				"standard": "The study of feedback, where the result of an action returns as the input for the next, across engineering, biology and society"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybernetics",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cybernetics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberman",
+			"label": "Cyberman",
+			"wikidata": "Q3008212",
+			"aliases": [
+				"Cybermen"
+			],
+			"explain": {
+				"standard": "Cyborg villains of Doctor Who who convert humans into more of themselves, first seen in a serial broadcast in 1966"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberman",
+			"facts": {
+				"year": 1966,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Cyberman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybertruck",
+			"label": "Cybertruck",
+			"wikidata": "Q66311587",
+			"aliases": [
+				"Tesla Cybertruck"
+			],
+			"explain": {
+				"standard": "Tesla's angular electric pickup, shown as a prototype in 2019, with flat unpainted stainless steel panels"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tesla_Cybertruck",
+			"facts": {
+				"year": 2019,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Tesla Cybertruck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyber-shot",
+			"label": "Cyber-shot",
+			"wikidata": "Q1052707",
+			"aliases": [
+				"Sony Cybershot"
+			],
+			"explain": {
+				"standard": "Sony's compact digital camera range, whose models carry a DSC code and often a lens branded Carl Zeiss"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyber-shot",
+			"facts": {
+				"year": 1996,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Cyber-shot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybersecurity",
+			"label": "Cybersecurity",
+			"wikidata": "Q3510521",
+			"aliases": [
+				"Computer security"
+			],
+			"explain": {
+				"standard": "Keeping computers and networks safe from theft, damage and having their services knocked offline; also called computer security"
+			},
+			"link": "https://en.wikipedia.org/wiki/Computer_security",
+			"facts": {},
+			"lookup": {
+				"wiki": "Computer security"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybercafe",
+			"label": "Cybercafe",
+			"wikidata": "Q272399",
+			"aliases": [],
+			"explain": {
+				"standard": "A café that charges by the minute for computer and Internet use, a main way to get online in many developing countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_café",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet café"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberlocker",
+			"label": "Cyberlocker",
+			"wikidata": "Q1343205",
+			"aliases": [],
+			"explain": {
+				"standard": "Another name for a file-hosting service, where people upload files to a server and fetch them later with a login"
+			},
+			"link": "https://en.wikipedia.org/wiki/File-hosting_service",
+			"facts": {},
+			"lookup": {
+				"wiki": "File-hosting service"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberlaw",
+			"label": "Cyberlaw",
+			"wikidata": "Q977345",
+			"aliases": [],
+			"explain": {
+				"standard": "Another name for information technology law, the rules for computing, software, artificial intelligence and the internet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Information_technology_law",
+			"facts": {},
+			"lookup": {
+				"wiki": "Information technology law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberlibertarianism",
+			"label": "Cyberlibertarianism",
+			"wikidata": "Q16973619",
+			"aliases": [
+				"Cyberlibertarian"
+			],
+			"explain": {
+				"standard": "A political outlook with roots in early 1990s hacker culture in Silicon Valley, blended with American libertarianism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Technolibertarianism",
+			"facts": {},
+			"lookup": {
+				"wiki": "Technolibertarianism"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberdog",
+			"label": "Cyberdog",
+			"wikidata": "Q1147130",
+			"aliases": [],
+			"explain": {
+				"standard": "Apple's Internet app suite for the Mac, released as a beta in 1996 and abandoned a year later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberdog",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cyberdog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberduck",
+			"label": "Cyberduck",
+			"wikidata": "Q1147137",
+			"aliases": [],
+			"explain": {
+				"standard": "A free, open-source Mac and Windows program that moves files to servers and cloud storage by drag and drop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberduck",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberduck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberdeck",
+			"label": "Cyberdeck",
+			"wikidata": "Q112261988",
+			"aliases": [],
+			"explain": {
+				"standard": "A custom-built portable computer, often run by a Raspberry Pi and styled after the gadgets of cyberpunk fiction"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberdeck",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberdeck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberware",
+			"label": "Cyberware",
+			"wikidata": "Q1147220",
+			"aliases": [],
+			"explain": {
+				"standard": "Technology that links straight to the human nervous system, such as implants that let a body and a machine talk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberware",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberware"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberflashing",
+			"label": "Cyberflashing",
+			"wikidata": "Q55608715",
+			"aliases": [],
+			"explain": {
+				"standard": "Sending unwanted explicit photos to strangers online, often over Bluetooth or AirDrop between nearby devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberflashing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberflashing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberchondria",
+			"label": "Cyberchondria",
+			"wikidata": "Q933899",
+			"aliases": [
+				"Compucondria"
+			],
+			"explain": {
+				"standard": "Worrying far too much about common symptoms after reading search results online; also called compucondria"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberchondria",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberchondria"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberpsychology",
+			"label": "Cyberpsychology",
+			"wikidata": "Q2905785",
+			"aliases": [],
+			"explain": {
+				"standard": "The study of how people think, feel and act when they use digital technology, from social media to online games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberpsychology",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberpsychology"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberfeminism",
+			"label": "Cyberfeminism",
+			"wikidata": "Q3008160",
+			"aliases": [],
+			"explain": {
+				"standard": "A feminist approach from the early 1990s that looks at women's place in the Internet and new technology"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberfeminism",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberfeminism"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberethics",
+			"label": "Cyberethics",
+			"wikidata": "Q5197779",
+			"aliases": [],
+			"explain": {
+				"standard": "The branch of ethics that asks how people should behave online"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberethics",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberethics"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberinfrastructure",
+			"label": "Cyberinfrastructure",
+			"wikidata": "Q1450531",
+			"aliases": [],
+			"explain": {
+				"standard": "A US government term for research setups that share data storage, data mining and computing over the Internet across institutions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberinfrastructure",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberinfrastructure"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybergoth",
+			"label": "Cybergoth",
+			"wikidata": "Q176497",
+			"aliases": [],
+			"explain": {
+				"standard": "A fashion subculture blending goth, raver and cyberpunk looks that peaked between the late nineties and the 2000s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybergoth",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cybergoth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberdelic",
+			"label": "Cyberdelic",
+			"wikidata": "Q5197764",
+			"aliases": [],
+			"explain": {
+				"standard": "A 1980s and 1990s countercultural scene that mixed personal computers, rave music and psychedelic art"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberdelic",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberdelic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberjaya",
+			"label": "Cyberjaya",
+			"wikidata": "Q1147163",
+			"aliases": [],
+			"explain": {
+				"standard": "A planned city in Malaysia built beside the government seat Putrajaya, hoping to become the country's Silicon Valley"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberjaya",
+			"facts": {
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Cyberjaya"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybertext",
+			"label": "Cybertext",
+			"wikidata": "Q5197859",
+			"aliases": [],
+			"explain": {
+				"standard": "A kind of writing named by Espen Aarseth in 1997, where reading means doing real work to find a path through it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybertext",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Cybertext"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberocracy",
+			"label": "Cyberocracy",
+			"wikidata": "Q5197824",
+			"aliases": [],
+			"explain": {
+				"standard": "A speculative form of government that rules through clever use of information, a theory worked out mostly by David Ronfeldt"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberocracy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberocracy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberlink",
+			"label": "CyberLink",
+			"wikidata": "Q707730",
+			"aliases": [],
+			"explain": {
+				"standard": "Taiwanese software firm whose programs play movies, edit videos and photos, and burn discs"
+			},
+			"link": "https://en.wikipedia.org/wiki/CyberLink",
+			"facts": {
+				"country": "TW"
+			},
+			"lookup": {
+				"wiki": "CyberLink"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberark",
+			"label": "CyberArk",
+			"wikidata": "Q5197666",
+			"aliases": [],
+			"explain": {
+				"standard": "Israeli security company that sells identity-management tools, headquartered in Petach Tikva"
+			},
+			"link": "https://en.wikipedia.org/wiki/CyberArk",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "CyberArk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberagent",
+			"label": "CyberAgent",
+			"wikidata": "Q11304138",
+			"aliases": [],
+			"explain": {
+				"standard": "Japanese entertainment group set up by Susumu Fujita in 1998 and based in Shibuya, Tokyo"
+			},
+			"link": "https://en.wikipedia.org/wiki/CyberAgent",
+			"facts": {
+				"year": 1998,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "CyberAgent"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybereason",
+			"label": "Cybereason",
+			"wikidata": "Q28407257",
+			"aliases": [],
+			"explain": {
+				"standard": "American cybersecurity firm founded in 2012, with offices in La Jolla, London and Tel Aviv"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybereason",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cybereason"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberconnect2",
+			"label": "CyberConnect2",
+			"wikidata": "Q3008126",
+			"aliases": [
+				"Cyberconnect"
+			],
+			"explain": {
+				"standard": "Japanese game studio best known for the .hack series and the Naruto fighting games, made with Bandai Namco"
+			},
+			"link": "https://en.wikipedia.org/wiki/CyberConnect2",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "CyberConnect2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybersource",
+			"label": "CyberSource",
+			"wikidata": "Q5197697",
+			"aliases": [],
+			"explain": {
+				"standard": "American payment gateway started in 1994 that handles online payments and checks them for fraud"
+			},
+			"link": "https://en.wikipedia.org/wiki/CyberSource",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "CyberSource"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberchase",
+			"label": "Cyberchase",
+			"wikidata": "Q2576777",
+			"aliases": [],
+			"explain": {
+				"standard": "A PBS Kids cartoon in which three children enter a digital universe and use maths to foil the villain Hacker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberchase",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cyberchase"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberball",
+			"label": "Cyberball",
+			"wikidata": "Q3008142",
+			"aliases": [],
+			"explain": {
+				"standard": "Atari Games' 1988 arcade game of seven-a-side American football played by robots, later ported to home machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberball",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cyberball"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybermorph",
+			"label": "Cybermorph",
+			"wikidata": "Q1050712",
+			"aliases": [],
+			"explain": {
+				"standard": "The shooter bundled with the Atari Jaguar when it launched in North America in 1993, flown in a morphing fighter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybermorph",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Cybermorph"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybernoid",
+			"label": "Cybernoid",
+			"wikidata": "Q2544020",
+			"aliases": [
+				"Cybernoid The Fighting Machine"
+			],
+			"explain": {
+				"standard": "A 1988 ZX Spectrum shoot-em-up from Hewson Consultants, programmed by Raffaele Cecco"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybernoid",
+			"facts": {
+				"year": 1988,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Cybernoid"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybergeddon",
+			"label": "Cybergeddon",
+			"wikidata": "Q5197783",
+			"aliases": [],
+			"explain": {
+				"standard": "A feared disaster in which linked attacks on networks disrupt the Internet and the systems society depends on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybergeddon",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cybergeddon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberport",
+			"label": "Cyberport",
+			"wikidata": "Q837033",
+			"aliases": [],
+			"explain": {
+				"standard": "A business park in Hong Kong with office towers, a hotel and shops, which calls itself a digital technology community"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberport",
+			"facts": {
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "Cyberport"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cyberdyne",
+			"label": "Cyberdyne",
+			"wikidata": "Q5197777",
+			"aliases": [
+				"Cyberdyne Systems",
+				"Cyberdyne Inc"
+			],
+			"explain": {
+				"standard": "The name of a Japanese maker of a robotic exoskeleton suit, and of the fictional firm that built Skynet in the Terminator films"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cyberdyne_Inc.",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cyberdyne Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"cyberweapon"
+	]
+}

@@ -1,0 +1,1891 @@
+{
+	"id": "text-editors",
+	"title": "Text editors",
+	"rule": "curated",
+	"scope": "Programs whose own English Wikipedia article calls them a text editor, source-code editor or line editor, which are also the ones named in its list of text editors, including historical and minor editors; not integrated development environments, word processors, stream filters, or the components that editors are built on.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "vi",
+			"label": "vi",
+			"wikidata": "Q214743",
+			"aliases": [],
+			"explain": {
+				"hard": "Standardised by POSIX and the Single Unix Specification, so a working vi is expected on every conforming Unix system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vi_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vi (text editor)",
+				"so": "vi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "vim",
+			"label": "Vim",
+			"wikidata": "Q131382",
+			"aliases": [
+				"Vi IMproved",
+				"gvim"
+			],
+			"explain": {
+				"hard": "A free, open-source modal editor with both a terminal and a graphical face, built up from the ideas of vi"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vim_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vim (text editor)",
+				"so": "vim"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "neovim",
+			"label": "Neovim",
+			"wikidata": "Q28975246",
+			"aliases": [
+				"nvim"
+			],
+			"explain": {
+				"hard": "A fork of Vim made to clean up its code, adding built-in Language Server Protocol support, an embedded terminal and Lua scripting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neovim",
+			"facts": {},
+			"lookup": {
+				"wiki": "Neovim",
+				"so": "neovim"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xemacs",
+			"label": "XEmacs",
+			"wikidata": "Q2164944",
+			"aliases": [],
+			"explain": {
+				"hard": "Lucid built this fork of a late-1980s GNU Emacs to ship with its Energize C++ IDE; it runs graphically or in a console"
+			},
+			"link": "https://en.wikipedia.org/wiki/XEmacs",
+			"facts": {},
+			"lookup": {
+				"wiki": "XEmacs",
+				"so": "xemacs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "nano",
+			"label": "GNU nano",
+			"wikidata": "Q306101",
+			"aliases": [
+				"Nano"
+			],
+			"explain": {
+				"hard": "Chris Allegretta's 1999 editor emulates Pico under the GPL and adds features; it joined the GNU Project in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_nano",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "GNU nano",
+				"so": "nano"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pico",
+			"label": "Pico",
+			"wikidata": "Q2335664",
+			"aliases": [],
+			"explain": {
+				"hard": "The simple editor that ships inside the Pine and Alpine mail programs from the University of Washington"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pico_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pico (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "notepad",
+			"label": "Notepad",
+			"wikidata": "Q274098",
+			"aliases": [
+				"Windows Notepad",
+				"Microsoft Notepad"
+			],
+			"explain": {
+				"hard": "The bare plain-text editor that comes with Windows; its first release in 1983 was tied to launching the mouse for MS-DOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Notepad",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Windows Notepad",
+				"so": "notepad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "notepad-plus-plus",
+			"label": "Notepad++",
+			"wikidata": "Q2033",
+			"aliases": [
+				"NPP"
+			],
+			"explain": {
+				"hard": "Tabbed Windows editor whose name comes from the C operator that adds one to a variable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Notepad++",
+			"facts": {},
+			"lookup": {
+				"wiki": "Notepad++",
+				"so": "notepad++"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sublime-text",
+			"label": "Sublime Text",
+			"wikidata": "Q267193",
+			"aliases": [],
+			"explain": {
+				"hard": "Minimal-interface editor for Windows, macOS and Linux that is extended with plugins written in Python"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sublime_Text",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sublime Text",
+				"so": "sublimetext"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "atom-editor",
+			"label": "Atom",
+			"wikidata": "Q16766305",
+			"aliases": [],
+			"explain": {
+				"hard": "GitHub's JavaScript-extensible editor, released in June 2015 and later discontinued; it inspired Zed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atom_(text_editor)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Atom (text editor)",
+				"so": "atom-editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "zed",
+			"label": "Zed",
+			"wikidata": "Q112301707",
+			"aliases": [],
+			"explain": {
+				"hard": "Written in Rust by contributors who had worked on Atom, Nathan Sobo among them; announced in 2023 and open-sourced in 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zed_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Zed (text editor)",
+				"so": "zed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "brackets",
+			"label": "Brackets",
+			"wikidata": "Q4683967",
+			"aliases": [],
+			"explain": {
+				"hard": "Adobe's web-development editor, remembered for Live Preview, which pushed every keystroke to a browser as you typed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brackets_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Brackets (text editor)",
+				"so": "brackets"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "textmate",
+			"label": "TextMate",
+			"wikidata": "Q2297533",
+			"aliases": [],
+			"explain": {
+				"hard": "Allan Odgaard's macOS editor, known for recordable macros, folding and its extensible bundle system"
+			},
+			"link": "https://en.wikipedia.org/wiki/TextMate",
+			"facts": {},
+			"lookup": {
+				"wiki": "TextMate",
+				"so": "textmate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bbedit",
+			"label": "BBEdit",
+			"wikidata": "Q795617",
+			"aliases": [
+				"TextWrangler",
+				"Bare Bones BBEdit"
+			],
+			"explain": {
+				"hard": "Bare Bones Software's long-running Mac editor, which began on Macintosh System Software 6"
+			},
+			"link": "https://en.wikipedia.org/wiki/BBEdit",
+			"facts": {},
+			"lookup": {
+				"wiki": "BBEdit",
+				"so": "bbedit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "textedit",
+			"label": "TextEdit",
+			"wikidata": "Q519774",
+			"aliases": [
+				"Apple TextEdit"
+			],
+			"explain": {
+				"hard": "Ships with macOS but began in NeXT's NeXTSTEP, and is a word processor as much as a text editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/TextEdit",
+			"facts": {},
+			"lookup": {
+				"wiki": "TextEdit",
+				"so": "textedit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gedit",
+			"label": "gedit",
+			"wikidata": "Q194501",
+			"aliases": [
+				"GNU gedit"
+			],
+			"explain": {
+				"hard": "GNOME's default editor until GNOME 42 in March 2022, built around simplicity and a clean look"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gedit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gedit",
+				"so": "gedit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gnome-text-editor",
+			"label": "GNOME Text Editor",
+			"wikidata": "Q114258073",
+			"aliases": [],
+			"explain": {
+				"hard": "GNOME's default editor since version 42 in March 2022, one of the free graphical GNOME Core Applications"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNOME_Text_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNOME Text Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kate",
+			"label": "Kate",
+			"wikidata": "Q261933",
+			"aliases": [
+				"KDE Advanced Text Editor"
+			],
+			"explain": {
+				"hard": "The KDE Advanced Text Editor, bundled with KDE since version 2.2 and aimed at developers, with multiple cursors and folding"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kate_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kate (text editor)",
+				"so": "kate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kwrite",
+			"label": "KWrite",
+			"wikidata": "Q742712",
+			"aliases": [],
+			"explain": {
+				"hard": "KDE's lightweight editor that, since KDE 3, is a slimmed-down face on the Kate engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/KWrite",
+			"facts": {},
+			"lookup": {
+				"wiki": "KWrite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "geany",
+			"label": "Geany",
+			"wikidata": "Q1122464",
+			"aliases": [],
+			"explain": {
+				"hard": "A fast-starting editor on Scintilla and GTK with a few basic IDE features, ported to BSD, Solaris, macOS and Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Geany",
+			"facts": {},
+			"lookup": {
+				"wiki": "Geany",
+				"so": "geany"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bluefish",
+			"label": "Bluefish",
+			"wikidata": "Q651027",
+			"aliases": [],
+			"explain": {
+				"hard": "Editor for programmers and web builders that handles HTML, YAML, PHP and Python among many other languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bluefish_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bluefish (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jedit",
+			"label": "jEdit",
+			"wikidata": "Q292976",
+			"aliases": [],
+			"explain": {
+				"hard": "Written in Java, so it runs wherever Java does, from BSD and Linux to macOS and Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/JEdit",
+			"facts": {},
+			"lookup": {
+				"wiki": "JEdit",
+				"so": "jedit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scite",
+			"label": "SciTE",
+			"wikidata": "Q186301",
+			"aliases": [
+				"Scintilla Text Editor"
+			],
+			"explain": {
+				"hard": "Neil Hodgson wrote it on his own Scintilla editing component, which is where the name comes from: Scintilla-based Text Editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/SciTE",
+			"facts": {},
+			"lookup": {
+				"wiki": "SciTE",
+				"so": "scite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "leafpad",
+			"label": "Leafpad",
+			"wikidata": "Q1194102",
+			"aliases": [],
+			"explain": {
+				"hard": "Deliberately tiny GTK editor with few dependencies, modelled on Windows Notepad for Linux, BSD and Maemo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leafpad",
+			"facts": {},
+			"lookup": {
+				"wiki": "Leafpad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mousepad",
+			"label": "Mousepad",
+			"wikidata": "Q10750580",
+			"aliases": [],
+			"explain": {
+				"hard": "Xfce's small editor, named for the mouse in the Xfce logo, with plugins and search history Leafpad lacks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mousepad_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mousepad (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pluma",
+			"label": "Pluma",
+			"wikidata": "Q20712439",
+			"aliases": [],
+			"explain": {
+				"hard": "MATE's default editor, a fork of gedit 2 that carries its classic design forward"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pluma_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pluma (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xed",
+			"label": "Xed",
+			"wikidata": "Q65117692",
+			"aliases": [],
+			"explain": {
+				"hard": "Linux Mint's default editor, a fork of Pluma"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xed",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "featherpad",
+			"label": "FeatherPad",
+			"wikidata": "Q78908533",
+			"aliases": [],
+			"explain": {
+				"hard": "A Qt editor with few dependencies that does not need any particular desktop environment"
+			},
+			"link": "https://en.wikipedia.org/wiki/FeatherPad",
+			"facts": {},
+			"lookup": {
+				"wiki": "FeatherPad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "textadept",
+			"label": "Textadept",
+			"wikidata": "Q18388827",
+			"aliases": [],
+			"explain": {
+				"hard": "Minimalist programmer's editor written in C and Lua, scriptable in Lua, and it runs in a window or in a terminal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Textadept",
+			"facts": {},
+			"lookup": {
+				"wiki": "Textadept"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kakoune",
+			"label": "Kakoune",
+			"wikidata": "Q28974962",
+			"aliases": [],
+			"explain": {
+				"hard": "Maxime Coste's 2011 modal editor, inspired by vi and Vim, built around multi-cursor workflows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kakoune",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Kakoune"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ed",
+			"label": "ed",
+			"wikidata": "Q283992",
+			"aliases": [
+				"ed line editor"
+			],
+			"explain": {
+				"hard": "The line editor that was among Unix's earliest features; it remains in the POSIX standard beside vi"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ed_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ed (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ex",
+			"label": "ex",
+			"wikidata": "Q284328",
+			"aliases": [],
+			"explain": {
+				"hard": "An improved ed whose full-screen visual mode grew into what people now call vi, and is also standardised by POSIX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ex_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ex (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edlin",
+			"label": "Edlin",
+			"wikidata": "Q648402",
+			"aliases": [],
+			"explain": {
+				"hard": "A line editor, the only editor in early MS-DOS and PC DOS, until MS-DOS 5.0 superseded it with a full-screen one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edlin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Edlin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ms-dos-editor",
+			"label": "MS-DOS Editor",
+			"wikidata": "Q1066510",
+			"aliases": [
+				"edit.com",
+				"MS-DOS Edit"
+			],
+			"explain": {
+				"hard": "Began as a stub that launched QBasic in editor mode, then stood on its own in Windows 95 when QBasic stopped shipping"
+			},
+			"link": "https://en.wikipedia.org/wiki/MS-DOS_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "MS-DOS Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qed",
+			"label": "QED",
+			"wikidata": "Q1055723",
+			"aliases": [],
+			"explain": {
+				"hard": "Lampson and Deutsch's line editor for the SDS 940's Berkeley Timesharing System, built by Deutsch and Dana Angluin in 1965-66"
+			},
+			"link": "https://en.wikipedia.org/wiki/QED_(text_editor)",
+			"facts": {
+				"year": 1965
+			},
+			"lookup": {
+				"wiki": "QED (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nvi",
+			"label": "nvi",
+			"wikidata": "Q556171",
+			"aliases": [],
+			"explain": {
+				"hard": "A re-implementation of the original Berkeley ex and vi, first shipped with 4BSD"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nvi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nvi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elvis",
+			"label": "Elvis",
+			"wikidata": "Q2631227",
+			"aliases": [],
+			"explain": {
+				"hard": "Steve Kirkendall's 1990 vi clone, an early one to add syntax highlighting and to preview nroff and HTML"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elvis_(text_editor)",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Elvis (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vile",
+			"label": "vile",
+			"wikidata": "Q4119396",
+			"aliases": [],
+			"explain": {
+				"hard": "A deliberate peace offering in the editor wars: Emacs-style windows and buffers wrapped around vi commands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vile_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vile (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stevie",
+			"label": "Stevie",
+			"wikidata": "Q19903677",
+			"aliases": [],
+			"explain": {
+				"hard": "Tim Thompson posted its source to a Usenet group on 28 June 1987 as a vi clone for the Atari ST"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stevie_(text_editor)",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Stevie (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jed",
+			"label": "JED",
+			"wikidata": "Q467413",
+			"aliases": [
+				"JED editor"
+			],
+			"explain": {
+				"hard": "A terminal editor customised through the S-Lang library, whose add-on modes stretch as far as basic web browsing"
+			},
+			"link": "https://en.wikipedia.org/wiki/JED_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "JED (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jove",
+			"label": "JOVE",
+			"wikidata": "Q3156938",
+			"aliases": [],
+			"explain": {
+				"hard": "Jonathan Payne wrote this small Emacs-like editor in 1983 as a high school student on a PDP-11, and BSD Unix shipped it"
+			},
+			"link": "https://en.wikipedia.org/wiki/JOVE",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "JOVE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microemacs",
+			"label": "MicroEMACS",
+			"wikidata": "Q3312002",
+			"aliases": [],
+			"explain": {
+				"hard": "Dave Conroy's compact 1985 Emacs-style editor, ported to systems as different as CP/M, AmigaOS and the Atari ST"
+			},
+			"link": "https://en.wikipedia.org/wiki/MicroEMACS",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "MicroEMACS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mined",
+			"label": "MinEd",
+			"wikidata": "Q6864142",
+			"aliases": [],
+			"explain": {
+				"hard": "A terminal editor with Unicode and Chinese-Japanese-Korean text support, usable on Unix, Windows, DOS and VMS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mined_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mined (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ne-editor",
+			"label": "ne",
+			"wikidata": "Q6983892",
+			"aliases": [],
+			"explain": {
+				"hard": "A console editor from Milan, written by Sebastiano Vigna and built on the terminfo library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ne_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ne (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "le",
+			"label": "LE",
+			"wikidata": "Q4042433",
+			"aliases": [],
+			"explain": {
+				"hard": "Terminal editor that looks like the Norton Editor but adds rectangle selection, a hex mode and multilevel undo"
+			},
+			"link": "https://en.wikipedia.org/wiki/LE_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "LE (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "setedit",
+			"label": "SETEDIT",
+			"wikidata": "Q7389885",
+			"aliases": [],
+			"explain": {
+				"hard": "Open-source clone of the editor inside Borland's Turbo IDEs, begun in 1996, and the editor used by RHIDE"
+			},
+			"link": "https://en.wikipedia.org/wiki/SETEDIT",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "SETEDIT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "epsilon",
+			"label": "Epsilon",
+			"wikidata": "Q5383949",
+			"aliases": [],
+			"explain": {
+				"hard": "Emacs-style editor whose extension language, EEL, is a dialect of C instead of Lisp"
+			},
+			"link": "https://en.wikipedia.org/wiki/Epsilon_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Epsilon (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acme",
+			"label": "Acme",
+			"wikidata": "Q341970",
+			"aliases": [
+				"Plan 9 Acme"
+			],
+			"explain": {
+				"hard": "Rob Pike's Plan 9 editor and shell in one, driven by mouse chords and exposing itself to other programs as a 9P server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Acme_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Acme (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sam",
+			"label": "Sam",
+			"wikidata": "Q522265",
+			"aliases": [],
+			"explain": {
+				"hard": "Built at Bell Labs in the early 1980s, it edits many files at once through structural regular expressions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sam_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sam (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nedit",
+			"label": "NEdit",
+			"wikidata": "Q2719620",
+			"aliases": [],
+			"explain": {
+				"hard": "The Nirvana Editor, begun by Mark Edel at Fermilab, gave X Window users an interface like Windows and Mac editors"
+			},
+			"link": "https://en.wikipedia.org/wiki/NEdit",
+			"facts": {},
+			"lookup": {
+				"wiki": "NEdit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ultraedit",
+			"label": "UltraEdit",
+			"wikidata": "Q1305902",
+			"aliases": [],
+			"explain": {
+				"hard": "Ian Mead released it in 1994; the commercial editor also works as a hex editor, and Idera bought it in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/UltraEdit",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "UltraEdit",
+				"so": "ultraedit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "textpad",
+			"label": "TextPad",
+			"wikidata": "Q2295946",
+			"aliases": [],
+			"explain": {
+				"hard": "A Windows shareware editor from Helios Software Solutions, sold from 1992 on a pay-if-you-keep-it basis"
+			},
+			"link": "https://en.wikipedia.org/wiki/TextPad",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "TextPad",
+				"so": "textpad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "emeditor",
+			"label": "EmEditor",
+			"wikidata": "Q1050703",
+			"aliases": [],
+			"explain": {
+				"hard": "Commercial Windows editor from Emurasoft, built around full Unicode, column-wise selection and very large files"
+			},
+			"link": "https://en.wikipedia.org/wiki/EmEditor",
+			"facts": {},
+			"lookup": {
+				"wiki": "EmEditor",
+				"so": "emeditor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pspad",
+			"label": "PSPad",
+			"wikidata": "Q1342374",
+			"aliases": [],
+			"explain": {
+				"hard": "Jan Fiala, a single Czech developer, has produced this freeware Windows programmer's editor since 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/PSPad",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "PSPad",
+				"so": "pspad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "crimson-editor",
+			"label": "Crimson Editor",
+			"wikidata": "Q2591922",
+			"aliases": [],
+			"explain": {
+				"hard": "Ingyu Kang's freeware Windows editor, typically used for source code and HTML"
+			},
+			"link": "https://en.wikipedia.org/wiki/Crimson_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Crimson Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "editra",
+			"label": "Editra",
+			"wikidata": "Q5338746",
+			"aliases": [],
+			"explain": {
+				"hard": "Cody Precord's Python editor, which Ren'Py adopted as its built-in editor; no release has appeared since 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Editra",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Editra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "komodo-edit",
+			"label": "Komodo Edit",
+			"wikidata": "Q1265324",
+			"aliases": [],
+			"explain": {
+				"hard": "The free, open-source editor that ActiveState introduced in 2007 to complement its commercial Komodo IDE"
+			},
+			"link": "https://en.wikipedia.org/wiki/Komodo_Edit",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Komodo Edit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slickedit",
+			"label": "SlickEdit",
+			"wikidata": "Q10852588",
+			"aliases": [],
+			"explain": {
+				"hard": "Formerly Visual SlickEdit, a commercial editor that grew built-in debuggers for C++, Java, Python and more"
+			},
+			"link": "https://en.wikipedia.org/wiki/SlickEdit",
+			"facts": {},
+			"lookup": {
+				"wiki": "SlickEdit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "codewright",
+			"label": "CodeWright",
+			"wikidata": "Q5139983",
+			"aliases": [],
+			"explain": {
+				"hard": "A Windows programmer's editing system launched in 1991 by Premia, later passing to Borland through two takeovers"
+			},
+			"link": "https://en.wikipedia.org/wiki/CodeWright",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "CodeWright"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "multi-edit",
+			"label": "Multi-Edit",
+			"wikidata": "Q4044630",
+			"aliases": [],
+			"explain": {
+				"hard": "Todd Johnson's 1980s commercial Windows editor, with macros, folding and three block-highlight modes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multi-Edit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multi-Edit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vedit",
+			"label": "VEDIT",
+			"wikidata": "Q7906727",
+			"aliases": [],
+			"explain": {
+				"hard": "A commercial editor from Greenview Data that started on 8080 and Z80 machines before reaching DOS and Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/VEDIT",
+			"facts": {},
+			"lookup": {
+				"wiki": "VEDIT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "semware",
+			"label": "The SemWare Editor",
+			"wikidata": "Q7763278",
+			"aliases": [
+				"TSE",
+				"QEdit"
+			],
+			"explain": {
+				"hard": "Shareware QEdit of 1985 was reworked into a terminate-and-stay-resident program, then a long line of products"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_SemWare_Editor",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "The SemWare Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brief",
+			"label": "Brief",
+			"wikidata": "Q4967008",
+			"aliases": [],
+			"explain": {
+				"hard": "A 1980s and early-1990s programmer's favourite for DOS whose interface lives on in the GRIEF editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brief_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Brief (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xedit-vm",
+			"label": "XEDIT",
+			"wikidata": "Q2597422",
+			"aliases": [
+				"XEDIT VM/CMS"
+			],
+			"explain": {
+				"hard": "A full-screen editor for VM/CMS, made for IBM 3270 block-mode terminals"
+			},
+			"link": "https://en.wikipedia.org/wiki/XEDIT",
+			"facts": {},
+			"lookup": {
+				"wiki": "XEDIT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "winedit",
+			"label": "WinEdt",
+			"wikidata": "Q1755575",
+			"aliases": [],
+			"explain": {
+				"hard": "A shareware Unicode editor for Windows used chiefly as a front end to TeX systems such as MiKTeX and TeX Live"
+			},
+			"link": "https://en.wikipedia.org/wiki/WinEdt",
+			"facts": {},
+			"lookup": {
+				"wiki": "WinEdt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "texshop",
+			"label": "TeXShop",
+			"wikidata": "Q1417891",
+			"aliases": [],
+			"explain": {
+				"hard": "A free macOS editor for TeX and LaTeX that shows a live preview of the typeset page"
+			},
+			"link": "https://en.wikipedia.org/wiki/TeXShop",
+			"facts": {},
+			"lookup": {
+				"wiki": "TeXShop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kile",
+			"label": "Kile",
+			"wikidata": "Q1332666",
+			"aliases": [],
+			"explain": {
+				"hard": "A TeX and LaTeX source editor built on the Qt and KDE libraries, also usable on Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kile",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leo",
+			"label": "Leo",
+			"wikidata": "Q6523506",
+			"aliases": [],
+			"explain": {
+				"hard": "An editor and outliner whose central idea is clones, one node shown in many places in the outline"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leo_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Leo (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ulysses",
+			"label": "Ulysses",
+			"wikidata": "Q3548159",
+			"aliases": [],
+			"explain": {
+				"hard": "Aimed at creative writers on Mac, iPad and iPhone, with Markdown formatting and nothing to fuss over layout"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ulysses_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ulysses (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hxd",
+			"label": "HxD",
+			"wikidata": "Q5952164",
+			"aliases": [],
+			"explain": {
+				"hard": "Maël Hörz's freeware hex editor, which opens files over 4 GiB and can edit raw disks and process memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/HxD",
+			"facts": {},
+			"lookup": {
+				"wiki": "HxD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smultron",
+			"label": "Smultron",
+			"wikidata": "Q167140",
+			"aliases": [],
+			"explain": {
+				"hard": "A Mac editor for beginners and experts alike, whose name is Swedish for woodland strawberry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smultron",
+			"facts": {},
+			"lookup": {
+				"wiki": "Smultron"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "subethaedit",
+			"label": "SubEthaEdit",
+			"wikidata": "Q664378",
+			"aliases": [],
+			"explain": {
+				"hard": "Mac editor for writing together in real time; the name nods to the Sub-Etha network in Hitchhiker's Guide"
+			},
+			"link": "https://en.wikipedia.org/wiki/SubEthaEdit",
+			"facts": {},
+			"lookup": {
+				"wiki": "SubEthaEdit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simpletext",
+			"label": "SimpleText",
+			"wikidata": "Q3484684",
+			"aliases": [],
+			"explain": {
+				"hard": "The native classic Mac OS editor that merged the several TeachText versions produced by Apple's teams"
+			},
+			"link": "https://en.wikipedia.org/wiki/SimpleText",
+			"facts": {},
+			"lookup": {
+				"wiki": "SimpleText"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "teachtext",
+			"label": "TeachText",
+			"wikidata": "Q7691157",
+			"aliases": [],
+			"explain": {
+				"hard": "The Apple utility that opened ReadMe files on System 7.1 and earlier, by programmer Bryan Stearns"
+			},
+			"link": "https://en.wikipedia.org/wiki/TeachText",
+			"facts": {},
+			"lookup": {
+				"wiki": "TeachText"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tex-edit-plus",
+			"label": "Tex-Edit Plus",
+			"wikidata": "Q7707222",
+			"aliases": [],
+			"explain": {
+				"hard": "Tom Bender's freeware Mac editor, named after his home state of Texas and nothing to do with TeX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tex-Edit_Plus",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tex-Edit Plus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cygnused",
+			"label": "CygnusEd",
+			"wikidata": "Q5199203",
+			"aliases": [],
+			"explain": {
+				"hard": "An Amiga editor of 1986-87 that was the first one there with undo and redo and had an ARexx port to drive compilers"
+			},
+			"link": "https://en.wikipedia.org/wiki/CygnusEd",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "CygnusEd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metapad",
+			"label": "Metapad",
+			"wikidata": "Q11777663",
+			"aliases": [],
+			"explain": {
+				"hard": "Alexander Davidson's 1999 Windows editor meant as a near drop-in replacement for Notepad, open-sourced after ten years"
+			},
+			"link": "https://en.wikipedia.org/wiki/Metapad",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Metapad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ted-notepad",
+			"label": "TED Notepad",
+			"wikidata": "Q1761171",
+			"aliases": [],
+			"explain": {
+				"hard": "Juraj Simlovic began this portable freeware Notepad lookalike in 2001 as a school project"
+			},
+			"link": "https://en.wikipedia.org/wiki/TED_Notepad",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "TED Notepad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rj-texted",
+			"label": "RJ TextEd",
+			"wikidata": "Q4047864",
+			"aliases": [],
+			"explain": {
+				"hard": "Freeware Unicode editor for Windows that can double as a light tool for building websites"
+			},
+			"link": "https://en.wikipedia.org/wiki/RJ_TextEd",
+			"facts": {},
+			"lookup": {
+				"wiki": "RJ TextEd"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pfe",
+			"label": "Programmer's File Editor",
+			"wikidata": "Q7248476",
+			"aliases": [
+				"PFE"
+			],
+			"explain": {
+				"hard": "Alan Phillips of Lancaster University wrote this freeware programmer's editor; work stopped in 1999 yet people still use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Programmer's_File_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Programmer's File Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "polyedit",
+			"label": "PolyEdit",
+			"wikidata": "Q4047184",
+			"aliases": [],
+			"explain": {
+				"hard": "Compact Windows editor from PolySoft Solutions that doubles as a word processor, in development since 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/PolyEdit",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "PolyEdit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphatk",
+			"label": "Alphatk",
+			"wikidata": "Q4735278",
+			"aliases": [],
+			"explain": {
+				"hard": "A rewrite in Tcl of the Mac-only Alpha editor so it could run anywhere Tk does"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alphatk",
+			"facts": {},
+			"lookup": {
+				"wiki": "Alphatk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yudit",
+			"label": "Yudit",
+			"wikidata": "Q1414741",
+			"aliases": [],
+			"explain": {
+				"hard": "A Unicode editor for X11 with its own TrueType rendering and handwriting recognition"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yudit",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yudit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lapis",
+			"label": "Lapis",
+			"wikidata": "Q6488206",
+			"aliases": [],
+			"explain": {
+				"hard": "Experimental editor that guesses a list of selected pieces of text from a few positive and negative examples you give it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lapis_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lapis (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pe",
+			"label": "Pe",
+			"wikidata": "Q7157162",
+			"aliases": [],
+			"explain": {
+				"hard": "Programmer's Editor for BeOS and Haiku, modelled on Apple's MPW and on BBEdit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pe_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pe (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lse",
+			"label": "Language-Sensitive Editor",
+			"wikidata": "Q6486610",
+			"aliases": [
+				"LSE"
+			],
+			"explain": {
+				"hard": "DEC's full-screen editor that knows programming-language structure, written in the Text Processing Utility language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Language-Sensitive_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Language-Sensitive Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ecce",
+			"label": "ECCE",
+			"wikidata": "Q65083008",
+			"aliases": [],
+			"explain": {
+				"hard": "Hamish Dewar wrote this Edinburgh editor in the 1960s with a command set a compiler could parse easily"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edinburgh_Compatible_Context_Editor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Edinburgh Compatible Context Editor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e-pc-dos",
+			"label": "E",
+			"wikidata": "Q5324774",
+			"aliases": [],
+			"explain": {
+				"hard": "IBM adapted its 1986 OS/2 System Editor into this when PC DOS 6.1 dropped QBASIC and needed some editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/E_(PC_DOS)",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "E (PC DOS)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "edt",
+			"label": "EDT",
+			"wikidata": "Q5322881",
+			"aliases": [
+				"DEC EDT"
+			],
+			"explain": {
+				"hard": "DEC's character-based editor for PDP-11 and then OpenVMS, which began life in line mode"
+			},
+			"link": "https://en.wikipedia.org/wiki/EDT_(Digital)",
+			"facts": {},
+			"lookup": {
+				"wiki": "EDT (Digital)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "red",
+			"label": "Red",
+			"wikidata": "Q7303609",
+			"aliases": [],
+			"explain": {
+				"hard": "A VT100 screen editor for VAX/VMS written in the STOIC language, with commands in the manner of TECO"
+			},
+			"link": "https://en.wikipedia.org/wiki/Red_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Red (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "se",
+			"label": "se",
+			"wikidata": "Q7439755",
+			"aliases": [],
+			"explain": {
+				"hard": "The Georgia Tech Screen Editor, grown out of the Ratfor version of ed from Kernighan and Plauger's Software Tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/Se_(text_editor)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Se (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dec-sed",
+			"label": "DEC SED",
+			"wikidata": "Q5204789",
+			"aliases": [],
+			"explain": {
+				"hard": "A cross-platform editor by A. Christopher Hall, from the early 1980s, for Digital's TOPS operating systems and VMS"
+			},
+			"link": "https://en.wikipedia.org/wiki/DEC_SED",
+			"facts": {},
+			"lookup": {
+				"wiki": "DEC SED"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spmol",
+			"label": "SPMOL-II",
+			"wikidata": "Q132746085",
+			"aliases": [
+				"SPMOL",
+				"SPMOL 2"
+			],
+			"explain": {
+				"hard": "IBM mainframe programmers edited source online with it under CICS from a 3270 terminal in the late 1970s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Source_Program_Maintenance_Online_II",
+			"facts": {},
+			"lookup": {
+				"wiki": "Source Program Maintenance Online II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stet",
+			"label": "STET",
+			"wikidata": "Q7394729",
+			"aliases": [],
+			"explain": {
+				"hard": "Mike Cowlishaw wrote it in 1977 for VM/CMS, and it may have been the first editor to fold away lines of text"
+			},
+			"link": "https://en.wikipedia.org/wiki/STET_(text_editor)",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "STET (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "o26",
+			"label": "O26",
+			"wikidata": "Q7072242",
+			"aliases": [],
+			"explain": {
+				"hard": "Named for the IBM 026 keypunch, this 1967 editor by two CDC programmers served the operator consoles of the 6000 series"
+			},
+			"link": "https://en.wikipedia.org/wiki/O26_(text_editor)",
+			"facts": {
+				"year": 1967
+			},
+			"lookup": {
+				"wiki": "O26 (text editor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colossal-typewriter",
+			"label": "Colossal Typewriter",
+			"wikidata": "Q5149117",
+			"aliases": [],
+			"explain": {
+				"hard": "McCarthy and Silver's program for the PDP-1 at BBN, running by December 1960, ranks among the earliest computer text editors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colossal_Typewriter",
+			"facts": {
+				"year": 1960
+			},
+			"lookup": {
+				"wiki": "Colossal Typewriter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"emacs",
+		"teco",
+		"joe-editor",
+		"ia-writer"
+	]
+}

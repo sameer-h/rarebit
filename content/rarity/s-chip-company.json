@@ -1,0 +1,2804 @@
+{
+	"prompt": "s-chip-company",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "nvidia",
+			"signals": {
+				"panel": 0.99505,
+				"views": 1,
+				"langs": 0.994048
+			},
+			"composite": 0.997389,
+			"rank": 0,
+			"share": 0.263272,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "intel",
+			"signals": {
+				"panel": 1,
+				"views": 0.97619,
+				"langs": 1
+			},
+			"composite": 0.995098,
+			"rank": 1,
+			"share": 0.128771,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "amd",
+			"signals": {
+				"panel": 0.990099,
+				"views": 0.988095,
+				"langs": 0.988095
+			},
+			"composite": 0.989356,
+			"rank": 2,
+			"share": 0.080397,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "apple",
+			"signals": {
+				"panel": 0.985149
+			},
+			"composite": 0.985149,
+			"rank": 3,
+			"share": 0.05655,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "tsmc",
+			"signals": {
+				"panel": 0.950495,
+				"views": 0.994048,
+				"langs": 0.967262
+			},
+			"composite": 0.975289,
+			"rank": 4,
+			"share": 0.0427,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "samsung",
+			"signals": {
+				"panel": 0.975248,
+				"views": 0.970238,
+				"langs": 0.97619
+			},
+			"composite": 0.974654,
+			"rank": 5,
+			"share": 0.033795,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "qualcomm",
+			"signals": {
+				"panel": 0.980198,
+				"views": 0.958333,
+				"langs": 0.967262
+			},
+			"composite": 0.973566,
+			"rank": 6,
+			"share": 0.02766,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ibm",
+			"signals": {
+				"panel": 0.970297
+			},
+			"composite": 0.970297,
+			"rank": 7,
+			"share": 0.023214,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "google",
+			"signals": {
+				"panel": 0.965347
+			},
+			"composite": 0.965347,
+			"rank": 8,
+			"share": 0.019866,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "microsoft",
+			"signals": {
+				"panel": 0.960396
+			},
+			"composite": 0.960396,
+			"rank": 9,
+			"share": 0.017269,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sony",
+			"signals": {
+				"panel": 0.955446
+			},
+			"composite": 0.955446,
+			"rank": 10,
+			"share": 0.015204,
+			"auto": 2,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "texas-instruments",
+			"signals": {
+				"panel": 0.945545,
+				"views": 0.946429,
+				"langs": 0.958333
+			},
+			"composite": 0.95167,
+			"rank": 11,
+			"share": 0.013529,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "toshiba",
+			"signals": {
+				"panel": 0.910891,
+				"views": 0.928571,
+				"langs": 0.982143
+			},
+			"composite": 0.947642,
+			"rank": 12,
+			"share": 0.012147,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "micron",
+			"signals": {
+				"panel": 0.90099,
+				"views": 0.982143,
+				"langs": 0.907738
+			},
+			"composite": 0.943155,
+			"rank": 13,
+			"share": 0.010991,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "arm",
+			"signals": {
+				"panel": 0.940594,
+				"views": 0.940476,
+				"langs": 0.934524
+			},
+			"composite": 0.93957,
+			"rank": 14,
+			"share": 0.010011,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "huawei",
+			"signals": {
+				"panel": 0.935644
+			},
+			"composite": 0.935644,
+			"rank": 15,
+			"share": 0.009172,
+			"auto": 3,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tesla",
+			"signals": {
+				"panel": 0.930693
+			},
+			"composite": 0.930693,
+			"rank": 16,
+			"share": 0.008447,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "amazon",
+			"signals": {
+				"panel": 0.923267
+			},
+			"composite": 0.923267,
+			"rank": 17,
+			"share": 0.007814,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "motorola",
+			"signals": {
+				"panel": 0.923267
+			},
+			"composite": 0.923267,
+			"rank": 18,
+			"share": 0.007259,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sandisk",
+			"signals": {
+				"panel": 0.888614,
+				"views": 0.934524,
+				"langs": 0.919643
+			},
+			"composite": 0.91695,
+			"rank": 19,
+			"share": 0.006768,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "broadcom",
+			"signals": {
+				"panel": 0.876238,
+				"views": 0.964286,
+				"langs": 0.85119
+			},
+			"composite": 0.916654,
+			"rank": 20,
+			"share": 0.006332,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "hewlett-packard",
+			"signals": {
+				"panel": 0.910891
+			},
+			"composite": 0.910891,
+			"rank": 21,
+			"share": 0.005941,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "xiaomi",
+			"signals": {
+				"panel": 0.910891
+			},
+			"composite": 0.910891,
+			"rank": 22,
+			"share": 0.00559,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mediatek",
+			"signals": {
+				"panel": 0.871287,
+				"views": 0.904762,
+				"langs": 0.934524
+			},
+			"composite": 0.907565,
+			"rank": 23,
+			"share": 0.005274,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nec",
+			"signals": {
+				"panel": 0.824257,
+				"views": 0.910714,
+				"langs": 0.952381
+			},
+			"composite": 0.901597,
+			"rank": 24,
+			"share": 0.004986,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sk-hynix",
+			"signals": {
+				"panel": 0.80198,
+				"views": 0.952381,
+				"langs": 0.919643
+			},
+			"composite": 0.897445,
+			"rank": 25,
+			"share": 0.004725,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ati",
+			"signals": {
+				"panel": 0.85396,
+				"views": 0.85119,
+				"langs": 0.946429
+			},
+			"composite": 0.896361,
+			"rank": 26,
+			"share": 0.004486,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hitachi",
+			"signals": {
+				"panel": 0.888614
+			},
+			"composite": 0.888614,
+			"rank": 27,
+			"share": 0.004267,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "panasonic",
+			"signals": {
+				"panel": 0.888614
+			},
+			"composite": 0.888614,
+			"rank": 28,
+			"share": 0.004066,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "philips",
+			"signals": {
+				"panel": 0.888614
+			},
+			"composite": 0.888614,
+			"rank": 29,
+			"share": 0.003881,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "stmicroelectronics",
+			"signals": {
+				"panel": 0.782178,
+				"views": 0.916667,
+				"langs": 0.934524
+			},
+			"composite": 0.880663,
+			"rank": 30,
+			"share": 0.003709,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "globalfoundries",
+			"signals": {
+				"panel": 0.85396,
+				"views": 0.886905,
+				"langs": 0.77381
+			},
+			"composite": 0.857425,
+			"rank": 31,
+			"share": 0.003551,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cisco",
+			"signals": {
+				"panel": 0.85396
+			},
+			"composite": 0.85396,
+			"rank": 32,
+			"share": 0.003403,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "meta-platforms",
+			"signals": {
+				"panel": 0.85396
+			},
+			"composite": 0.85396,
+			"rank": 33,
+			"share": 0.003266,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "western-digital",
+			"signals": {
+				"panel": 0.85396
+			},
+			"composite": 0.85396,
+			"rank": 34,
+			"share": 0.003138,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "infineon",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.880952,
+				"langs": 0.907738
+			},
+			"composite": 0.826617,
+			"rank": 35,
+			"share": 0.003018,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bosch",
+			"signals": {
+				"panel": 0.824257
+			},
+			"composite": 0.824257,
+			"rank": 36,
+			"share": 0.002906,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "fujitsu",
+			"signals": {
+				"panel": 0.824257
+			},
+			"composite": 0.824257,
+			"rank": 37,
+			"share": 0.002801,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sharp",
+			"signals": {
+				"panel": 0.824257
+			},
+			"composite": 0.824257,
+			"rank": 38,
+			"share": 0.002702,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "siemens",
+			"signals": {
+				"panel": 0.824257
+			},
+			"composite": 0.824257,
+			"rank": 39,
+			"share": 0.002609,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sun-microsystems",
+			"signals": {
+				"panel": 0.824257
+			},
+			"composite": 0.824257,
+			"rank": 40,
+			"share": 0.002522,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nxp",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.892857,
+				"langs": 0.889881
+			},
+			"composite": 0.821662,
+			"rank": 41,
+			"share": 0.002439,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "marvell",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.89881,
+				"langs": 0.821429
+			},
+			"composite": 0.813399,
+			"rank": 42,
+			"share": 0.002361,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "microchip",
+			"signals": {
+				"panel": 0.782178,
+				"views": 0.833333,
+				"langs": 0.785714
+			},
+			"composite": 0.808639,
+			"rank": 43,
+			"share": 0.002287,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "xilinx",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.827381,
+				"langs": 0.889881
+			},
+			"composite": 0.807289,
+			"rank": 44,
+			"share": 0.002217,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fairchild",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.869048,
+				"langs": 0.85119
+			},
+			"composite": 0.803245,
+			"rank": 45,
+			"share": 0.00215,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "smic",
+			"signals": {
+				"panel": 0.782178,
+				"views": 0.821429,
+				"langs": 0.785714
+			},
+			"composite": 0.802617,
+			"rank": 46,
+			"share": 0.002087,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "epson",
+			"signals": {
+				"panel": 0.80198
+			},
+			"composite": 0.80198,
+			"rank": 47,
+			"share": 0.002027,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "seagate",
+			"signals": {
+				"panel": 0.80198
+			},
+			"composite": 0.80198,
+			"rank": 48,
+			"share": 0.00197,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "3dfx",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.839286,
+				"langs": 0.872024
+			},
+			"composite": 0.801442,
+			"rank": 49,
+			"share": 0.001916,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "freescale",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.785714,
+				"langs": 0.889881
+			},
+			"composite": 0.798711,
+			"rank": 50,
+			"share": 0.001864,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "groq",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.922619,
+				"langs": 0.607143
+			},
+			"composite": 0.79015,
+			"rank": 51,
+			"share": 0.001814,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "analog-devices",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.857143,
+				"langs": 0.761905
+			},
+			"composite": 0.782517,
+			"rank": 52,
+			"share": 0.001767,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mitsubishi-electric",
+			"signals": {
+				"panel": 0.782178
+			},
+			"composite": 0.782178,
+			"rank": 53,
+			"share": 0.001722,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mobileye",
+			"signals": {
+				"panel": 0.782178
+			},
+			"composite": 0.782178,
+			"rank": 54,
+			"share": 0.001679,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "via",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.690476,
+				"langs": 0.889881
+			},
+			"composite": 0.779103,
+			"rank": 55,
+			"share": 0.001637,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "renesas",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.809524,
+				"langs": 0.830357
+			},
+			"composite": 0.775951,
+			"rank": 56,
+			"share": 0.001597,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "realtek",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.761905,
+				"langs": 0.85119
+			},
+			"composite": 0.775829,
+			"rank": 57,
+			"share": 0.001559,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kioxia",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.845238,
+				"langs": 0.747024
+			},
+			"composite": 0.774043,
+			"rank": 58,
+			"share": 0.001523,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "national-semiconductor",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.72619,
+				"langs": 0.85119
+			},
+			"composite": 0.768476,
+			"rank": 59,
+			"share": 0.001488,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cerebras",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.875,
+				"langs": 0.607143
+			},
+			"composite": 0.76606,
+			"rank": 60,
+			"share": 0.001454,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mos-technology",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.708333,
+				"langs": 0.85119
+			},
+			"composite": 0.764799,
+			"rank": 61,
+			"share": 0.001421,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hisilicon",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.803571,
+				"langs": 0.806548
+			},
+			"composite": 0.763662,
+			"rank": 62,
+			"share": 0.00139,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "altera",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.797619,
+				"langs": 0.806548
+			},
+			"composite": 0.762436,
+			"rank": 63,
+			"share": 0.00136,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cyrix",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.696429,
+				"langs": 0.830357
+			},
+			"composite": 0.752667,
+			"rank": 64,
+			"share": 0.001331,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "umc",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.732143,
+				"langs": 0.806548
+			},
+			"composite": 0.748956,
+			"rank": 65,
+			"share": 0.001303,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "atmel",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.571429,
+				"langs": 0.872024
+			},
+			"composite": 0.746295,
+			"rank": 66,
+			"share": 0.001276,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "zilog",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.678571,
+				"langs": 0.806548
+			},
+			"composite": 0.737926,
+			"rank": 67,
+			"share": 0.00125,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "onsemi",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.791667,
+				"langs": 0.684524
+			},
+			"composite": 0.736648,
+			"rank": 68,
+			"share": 0.001225,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "espressif",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.77381,
+				"langs": 0.529762
+			},
+			"composite": 0.702124,
+			"rank": 69,
+			"share": 0.001201,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mips",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.619048,
+				"langs": 0.747024
+			},
+			"composite": 0.69801,
+			"rank": 70,
+			"share": 0.001177,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rapidus",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.755952,
+				"langs": 0.479167
+			},
+			"composite": 0.684757,
+			"rank": 71,
+			"share": 0.001155,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ampere",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.738095,
+				"langs": 0.529762
+			},
+			"composite": 0.684057,
+			"rank": 72,
+			"share": 0.001133,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "acorn",
+			"signals": {
+				"panel": 0.678218
+			},
+			"composite": 0.678218,
+			"rank": 73,
+			"share": 0.001112,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dec",
+			"signals": {
+				"panel": 0.678218
+			},
+			"composite": 0.678218,
+			"rank": 74,
+			"share": 0.001091,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sanyo",
+			"signals": {
+				"panel": 0.678218
+			},
+			"composite": 0.678218,
+			"rank": 75,
+			"share": 0.001071,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "synaptics",
+			"signals": {
+				"panel": 0.678218
+			},
+			"composite": 0.678218,
+			"rank": 76,
+			"share": 0.001052,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "imagination",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.64881,
+				"langs": 0.684524
+			},
+			"composite": 0.675094,
+			"rank": 77,
+			"share": 0.001033,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rockchip",
+			"signals": {
+				"panel": 0.539604,
+				"views": 0.744048,
+				"langs": 0.717262
+			},
+			"composite": 0.67229,
+			"rank": 78,
+			"share": 0.001015,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "raspberry-pi",
+			"signals": {
+				"panel": 0.85396,
+				"views": 0.595238,
+				"langs": 0.0625
+			},
+			"composite": 0.670336,
+			"rank": 79,
+			"share": 0.000997,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cirrus-logic",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.666667,
+				"langs": 0.630952
+			},
+			"composite": 0.668055,
+			"rank": 80,
+			"share": 0.00098,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "unisoc",
+			"signals": {
+				"panel": 0.517327,
+				"views": 0.720238,
+				"langs": 0.747024
+			},
+			"composite": 0.665844,
+			"rank": 81,
+			"share": 0.000964,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ymtc",
+			"signals": {
+				"panel": 0.517327,
+				"views": 0.767857,
+				"langs": 0.630952
+			},
+			"composite": 0.66278,
+			"rank": 82,
+			"share": 0.000947,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nexperia",
+			"signals": {
+				"panel": 0.517327,
+				"views": 0.779762,
+				"langs": 0.592262
+			},
+			"composite": 0.66243,
+			"rank": 83,
+			"share": 0.000932,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "transmeta",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.529762,
+				"langs": 0.767857
+			},
+			"composite": 0.652617,
+			"rank": 84,
+			"share": 0.000917,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "s3-graphics",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.613095,
+				"langs": 0.717262
+			},
+			"composite": 0.646262,
+			"rank": 85,
+			"share": 0.000902,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "skyworks",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.702381,
+				"langs": 0.380952
+			},
+			"composite": 0.64148,
+			"rank": 86,
+			"share": 0.000887,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "wolfspeed",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.684524,
+				"langs": 0.607143
+			},
+			"composite": 0.63301,
+			"rank": 87,
+			"share": 0.000873,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "qorvo",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.660714,
+				"langs": 0.425595
+			},
+			"composite": 0.633006,
+			"rank": 88,
+			"share": 0.00086,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rambus",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.636905,
+				"langs": 0.717262
+			},
+			"composite": 0.617734,
+			"rank": 89,
+			"share": 0.000846,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cxmt",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.863095,
+				"langs": 0.657738
+			},
+			"composite": 0.61508,
+			"rank": 90,
+			"share": 0.000834,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "cypress",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.589286,
+				"langs": 0.657738
+			},
+			"composite": 0.613699,
+			"rank": 91,
+			"share": 0.000821,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sifive",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.52381,
+				"langs": 0.380952
+			},
+			"composite": 0.597467,
+			"rank": 92,
+			"share": 0.000809,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "maxim",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.559524,
+				"langs": 0.630952
+			},
+			"composite": 0.595124,
+			"rank": 93,
+			"share": 0.000797,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "graphcore",
+			"signals": {
+				"panel": 0.678218,
+				"views": 0.642857,
+				"langs": 0.205357
+			},
+			"composite": 0.593055,
+			"rank": 94,
+			"share": 0.000785,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rohm",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.505952,
+				"langs": 0.684524
+			},
+			"composite": 0.57556,
+			"rank": 95,
+			"share": 0.000774,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "general-instrument",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.553571,
+				"langs": 0.657738
+			},
+			"composite": 0.572916,
+			"rank": 96,
+			"share": 0.000763,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lsi-logic",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.607143,
+				"langs": 0.630952
+			},
+			"composite": 0.571498,
+			"rank": 97,
+			"share": 0.000752,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "loongson",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.75,
+				"langs": 0.684524
+			},
+			"composite": 0.562279,
+			"rank": 98,
+			"share": 0.000741,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "elpida",
+			"signals": {
+				"panel": 0.517327,
+				"views": 0.392857,
+				"langs": 0.657738
+			},
+			"composite": 0.556951,
+			"rank": 99,
+			"share": 0.000731,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lattice",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.60119,
+				"langs": 0.592262
+			},
+			"composite": 0.554971,
+			"rank": 100,
+			"share": 0.000721,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "winbond",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.482143,
+				"langs": 0.568452
+			},
+			"composite": 0.550149,
+			"rank": 101,
+			"share": 0.000711,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "annapurna-labs",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.815476,
+				"langs": 0.380952
+			},
+			"composite": 0.545402,
+			"rank": 102,
+			"share": 0.000701,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "mellanox",
+			"signals": {
+				"panel": 0.539604
+			},
+			"composite": 0.539604,
+			"rank": 103,
+			"share": 0.000692,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "oki",
+			"signals": {
+				"panel": 0.539604
+			},
+			"composite": 0.539604,
+			"rank": 104,
+			"share": 0.000683,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cambricon",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.583333,
+				"langs": 0.479167
+			},
+			"composite": 0.52731,
+			"rank": 105,
+			"share": 0.000674,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nordic-semiconductor",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.672619,
+				"langs": 0.684524
+			},
+			"composite": 0.526705,
+			"rank": 106,
+			"share": 0.000665,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tower",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.714286,
+				"langs": 0.568452
+			},
+			"composite": 0.525094,
+			"rank": 107,
+			"share": 0.000657,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "allwinner",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.577381,
+				"langs": 0.717262
+			},
+			"composite": 0.522311,
+			"rank": 108,
+			"share": 0.000648,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "linear-technology",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.428571,
+				"langs": 0.425595
+			},
+			"composite": 0.515104,
+			"rank": 109,
+			"share": 0.00064,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "qimonda",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.517857,
+				"langs": 0.717262
+			},
+			"composite": 0.510056,
+			"rank": 110,
+			"share": 0.000632,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nexgen",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.35119,
+				"langs": 0.785714
+			},
+			"composite": 0.507552,
+			"rank": 111,
+			"share": 0.000624,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sis",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.416667,
+				"langs": 0.747024
+			},
+			"composite": 0.503053,
+			"rank": 112,
+			"share": 0.000617,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "atheros",
+			"signals": {
+				"panel": 0.517327,
+				"views": 0.375,
+				"langs": 0.529762
+			},
+			"composite": 0.493803,
+			"rank": 113,
+			"share": 0.000609,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "omnivision",
+			"signals": {
+				"panel": 0.566832,
+				"views": 0.535714,
+				"langs": 0.133929
+			},
+			"composite": 0.489123,
+			"rank": 114,
+			"share": 0.000602,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "silicon-labs",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.654762,
+				"langs": 0.529762
+			},
+			"composite": 0.48861,
+			"rank": 115,
+			"share": 0.000594,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "amlogic",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.630952,
+				"langs": 0.479167
+			},
+			"composite": 0.468232,
+			"rank": 116,
+			"share": 0.000587,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "phison",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.446429,
+				"langs": 0.479167
+			},
+			"composite": 0.467874,
+			"rank": 117,
+			"share": 0.00058,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nuvoton",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.303571,
+				"langs": 0.717262
+			},
+			"composite": 0.465938,
+			"rank": 118,
+			"share": 0.000574,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zhaoxin",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.625,
+				"langs": 0.479167
+			},
+			"composite": 0.46522,
+			"rank": 119,
+			"share": 0.000567,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "conexant",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.410714,
+				"langs": 0.479167
+			},
+			"composite": 0.460521,
+			"rank": 120,
+			"share": 0.00056,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "spansion",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.255952,
+				"langs": 0.529762
+			},
+			"composite": 0.45217,
+			"rank": 121,
+			"share": 0.000554,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ams-osram",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.541667,
+				"langs": 0.568452
+			},
+			"composite": 0.445805,
+			"rank": 122,
+			"share": 0.000548,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "signetics",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.363095,
+				"langs": 0.630952
+			},
+			"composite": 0.438084,
+			"rank": 123,
+			"share": 0.000542,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "ambarella",
+			"signals": {
+				"panel": 0.517327,
+				"views": 0.511905,
+				"langs": 0.011905
+			},
+			"composite": 0.432964,
+			"rank": 124,
+			"share": 0.000536,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gigadevice",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.404762,
+				"langs": 0.321429
+			},
+			"composite": 0.429169,
+			"rank": 125,
+			"share": 0.00053,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "moore-threads",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.565476,
+				"langs": 0.425595
+			},
+			"composite": 0.426285,
+			"rank": 126,
+			"share": 0.000524,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "microsemi",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.434524,
+				"langs": 0.261905
+			},
+			"composite": 0.425493,
+			"rank": 127,
+			"share": 0.000518,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dialog-semiconductor",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.291667,
+				"langs": 0.380952
+			},
+			"composite": 0.415689,
+			"rank": 128,
+			"share": 0.000513,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "macronix",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.345238,
+				"langs": 0.261905
+			},
+			"composite": 0.40711,
+			"rank": 129,
+			"share": 0.000507,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "powerchip",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.440476,
+				"langs": 0.529762
+			},
+			"composite": 0.406992,
+			"rank": 130,
+			"share": 0.000502,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "semtech",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.547619,
+				"langs": 0.321429
+			},
+			"composite": 0.400094,
+			"rank": 131,
+			"share": 0.000496,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "western-design-center",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.297619,
+				"langs": 0.568452
+			},
+			"composite": 0.39556,
+			"rank": 132,
+			"share": 0.000491,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mostek",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.285714,
+				"langs": 0.568452
+			},
+			"composite": 0.393109,
+			"rank": 133,
+			"share": 0.000486,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "trident-microsystems",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.267857,
+				"langs": 0.568452
+			},
+			"composite": 0.389433,
+			"rank": 134,
+			"share": 0.000481,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hua-hong",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.488095,
+				"langs": 0.425595
+			},
+			"composite": 0.387139,
+			"rank": 135,
+			"share": 0.000476,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "horizon-robotics",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.494048,
+				"langs": 0.380952
+			},
+			"composite": 0.382797,
+			"rank": 136,
+			"share": 0.000471,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "centaur",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.357143,
+				"langs": 0.479167
+			},
+			"composite": 0.366323,
+			"rank": 137,
+			"share": 0.000467,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "u-blox",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.458333,
+				"langs": 0.380952
+			},
+			"composite": 0.36473,
+			"rank": 138,
+			"share": 0.000462,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "intersil",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.333333,
+				"langs": 0.479167
+			},
+			"composite": 0.361421,
+			"rank": 139,
+			"share": 0.000457,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "x-fab",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.464286,
+				"langs": 0.321429
+			},
+			"composite": 0.357937,
+			"rank": 140,
+			"share": 0.000453,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tseng-labs",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.190476,
+				"langs": 0.529762
+			},
+			"composite": 0.355521,
+			"rank": 141,
+			"share": 0.000448,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tsinghua-unigroup",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.422619,
+				"langs": 0.425595
+			},
+			"composite": 0.354909,
+			"rank": 142,
+			"share": 0.000444,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "himax",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.125,
+				"langs": 0.205357
+			},
+			"composite": 0.352453,
+			"rank": 143,
+			"share": 0.00044,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "vlsi-technology",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.470238,
+				"langs": 0.261905
+			},
+			"composite": 0.351145,
+			"rank": 144,
+			"share": 0.000435,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "asmedia",
+			"signals": {
+				"panel": 0.465347,
+				"views": 0.14881,
+				"langs": 0.133929
+			},
+			"composite": 0.345591,
+			"rank": 145,
+			"share": 0.000431,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "diodes-incorporated",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.47619,
+				"langs": 0.205357
+			},
+			"composite": 0.344842,
+			"rank": 146,
+			"share": 0.000427,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "cavium",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.327381,
+				"langs": 0.425595
+			},
+			"composite": 0.335301,
+			"rank": 147,
+			"share": 0.000423,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hailo",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.5,
+				"langs": 0.0625
+			},
+			"composite": 0.333358,
+			"rank": 148,
+			"share": 0.000419,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "dallas-semiconductor",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.184524,
+				"langs": 0.479167
+			},
+			"composite": 0.330784,
+			"rank": 149,
+			"share": 0.000415,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "weitek",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.160714,
+				"langs": 0.479167
+			},
+			"composite": 0.325882,
+			"rank": 150,
+			"share": 0.000411,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "hygon",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.383929,
+				"langs": 0.321429
+			},
+			"composite": 0.317286,
+			"rank": 151,
+			"share": 0.000408,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "chips-and-technologies",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.22619,
+				"langs": 0.425595
+			},
+			"composite": 0.314468,
+			"rank": 152,
+			"share": 0.000404,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "vanguard",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.369048,
+				"langs": 0.321429
+			},
+			"composite": 0.309758,
+			"rank": 153,
+			"share": 0.0004,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mcst",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.202381,
+				"langs": 0.425595
+			},
+			"composite": 0.309566,
+			"rank": 154,
+			"share": 0.000397,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "axelera",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.452381,
+				"langs": 0.0625
+			},
+			"composite": 0.309268,
+			"rank": 155,
+			"share": 0.000393,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "biren",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.39881,
+				"langs": 0.205357
+			},
+			"composite": 0.305697,
+			"rank": 156,
+			"share": 0.00039,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "silicon-motion",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.383929,
+				"langs": 0.205357
+			},
+			"composite": 0.298169,
+			"rank": 157,
+			"share": 0.000386,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "socionext",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.220238,
+				"langs": 0.380952
+			},
+			"composite": 0.292496,
+			"rank": 158,
+			"share": 0.000383,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "csr",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.279762,
+				"langs": 0.321429
+			},
+			"composite": 0.27709,
+			"rank": 159,
+			"share": 0.00038,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mikron",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.339286,
+				"langs": 0.205357
+			},
+			"composite": 0.275584,
+			"rank": 160,
+			"share": 0.000376,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wolfson",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.261905,
+				"langs": 0.321429
+			},
+			"composite": 0.273414,
+			"rank": 161,
+			"share": 0.000373,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ceva",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.309524,
+				"langs": 0.261905
+			},
+			"composite": 0.269842,
+			"rank": 162,
+			"share": 0.00037,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "agere",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.244048,
+				"langs": 0.321429
+			},
+			"composite": 0.269737,
+			"rank": 163,
+			"share": 0.000367,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xmos",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.238095,
+				"langs": 0.321429
+			},
+			"composite": 0.268512,
+			"rank": 164,
+			"share": 0.000364,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "elmos",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.178571,
+				"langs": 0.321429
+			},
+			"composite": 0.256257,
+			"rank": 165,
+			"share": 0.000361,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "burr-brown",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.315476,
+				"langs": 0.133929
+			},
+			"composite": 0.251775,
+			"rank": 166,
+			"share": 0.000358,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rendition",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.154762,
+				"langs": 0.321429
+			},
+			"composite": 0.251355,
+			"rank": 167,
+			"share": 0.000355,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "angstrem",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.130952,
+				"langs": 0.321429
+			},
+			"composite": 0.246453,
+			"rank": 168,
+			"share": 0.000352,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "montage",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.232143,
+				"langs": 0.261905
+			},
+			"composite": 0.239625,
+			"rank": 169,
+			"share": 0.000349,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tilera",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.077381,
+				"langs": 0.321429
+			},
+			"composite": 0.235423,
+			"rank": 170,
+			"share": 0.000346,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "brainchip",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.321429,
+				"langs": 0.011905
+			},
+			"composite": 0.234688,
+			"rank": 171,
+			"share": 0.000343,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "alchip",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.27381,
+				"langs": 0.0625
+			},
+			"composite": 0.218932,
+			"rank": 172,
+			"share": 0.00034,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "telechips",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.113095,
+				"langs": 0.261905
+			},
+			"composite": 0.215115,
+			"rank": 173,
+			"share": 0.000338,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "monolithic-power",
+			"signals": {
+				"panel": 0.212871
+			},
+			"composite": 0.212871,
+			"rank": 174,
+			"share": 0.000335,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "plessey",
+			"signals": {
+				"panel": 0.212871
+			},
+			"composite": 0.212871,
+			"rank": 175,
+			"share": 0.000332,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "chartered",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.214286,
+				"langs": 0.205357
+			},
+			"composite": 0.212349,
+			"rank": 176,
+			"share": 0.00033,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "silterra",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.25,
+				"langs": 0.0625
+			},
+			"composite": 0.206887,
+			"rank": 177,
+			"share": 0.000327,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "neomagic",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.059524,
+				"langs": 0.261905
+			},
+			"composite": 0.204086,
+			"rank": 178,
+			"share": 0.000325,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "inmos",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.172619,
+				"langs": 0.205357
+			},
+			"composite": 0.203346,
+			"rank": 179,
+			"share": 0.000322,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "t-head",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.196429,
+				"langs": 0.133929
+			},
+			"composite": 0.196484,
+			"rank": 180,
+			"share": 0.00032,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "db-hitek",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.166667,
+				"langs": 0.133929
+			},
+			"composite": 0.190356,
+			"rank": 181,
+			"share": 0.000317,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ixys",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.107143,
+				"langs": 0.205357
+			},
+			"composite": 0.189866,
+			"rank": 182,
+			"share": 0.000315,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rebellions",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.208333,
+				"langs": 0.0625
+			},
+			"composite": 0.18717,
+			"rank": 183,
+			"share": 0.000312,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "black-sesame",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.142857,
+				"langs": 0.133929
+			},
+			"composite": 0.185454,
+			"rank": 184,
+			"share": 0.00031,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "power-integrations",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.071429,
+				"langs": 0.205357
+			},
+			"composite": 0.182513,
+			"rank": 185,
+			"share": 0.000308,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "oak-technology",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.065476,
+				"langs": 0.205357
+			},
+			"composite": 0.181288,
+			"rank": 186,
+			"share": 0.000305,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "guc",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.119048,
+				"langs": 0.133929
+			},
+			"composite": 0.180552,
+			"rank": 187,
+			"share": 0.000303,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "andes",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.10119,
+				"langs": 0.133929
+			},
+			"composite": 0.176876,
+			"rank": 188,
+			"share": 0.000301,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ceitec",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.041667,
+				"langs": 0.205357
+			},
+			"composite": 0.176386,
+			"rank": 189,
+			"share": 0.000299,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "valens",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.095238,
+				"langs": 0.133929
+			},
+			"composite": 0.17565,
+			"rank": 190,
+			"share": 0.000296,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "em-microelectronic",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.089286,
+				"langs": 0.133929
+			},
+			"composite": 0.174425,
+			"rank": 191,
+			"share": 0.000294,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ampleon",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.136905,
+				"langs": 0.0625
+			},
+			"composite": 0.172464,
+			"rank": 192,
+			"share": 0.000292,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "zarlink",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.053571,
+				"langs": 0.133929
+			},
+			"composite": 0.167072,
+			"rank": 193,
+			"share": 0.00029,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kalray",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.083333,
+				"langs": 0.0625
+			},
+			"composite": 0.161435,
+			"rank": 194,
+			"share": 0.000288,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pezy",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.011905,
+				"langs": 0.133929
+			},
+			"composite": 0.158493,
+			"rank": 195,
+			"share": 0.000286,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vayyar",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.047619,
+				"langs": 0.0625
+			},
+			"composite": 0.154082,
+			"rank": 196,
+			"share": 0.000284,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "etron",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.035714,
+				"langs": 0.0625
+			},
+			"composite": 0.151631,
+			"rank": 197,
+			"share": 0.000282,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "thine",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.02381,
+				"langs": 0.0625
+			},
+			"composite": 0.14918,
+			"rank": 198,
+			"share": 0.00028,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "parse",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.017857,
+				"langs": 0.0625
+			},
+			"composite": 0.147954,
+			"rank": 199,
+			"share": 0.000278,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mosel-vitelic",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.029762,
+				"langs": 0.011905
+			},
+			"composite": 0.142072,
+			"rank": 200,
+			"share": 0.000276,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "iptronics",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0.005952,
+				"langs": 0.011905
+			},
+			"composite": 0.13717,
+			"rank": 201,
+			"share": 0.000274,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "sambanova",
+			"signals": {
+				"panel": 0.212871,
+				"views": 0,
+				"langs": 0.011905
+			},
+			"composite": 0.135944,
+			"rank": 202,
+			"share": 0.000272,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

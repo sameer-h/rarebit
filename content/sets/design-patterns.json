@@ -1,0 +1,521 @@
+{
+	"id": "design-patterns",
+	"title": "Gang of Four design patterns",
+	"rule": "registry",
+	"scope": "The 23 patterns catalogued in the 1994 book Design Patterns: Elements of Reusable Object-Oriented Software, as English Wikipedia's article on the book lists them (5 creational, 7 structural, 11 behavioral), and no pattern from another catalogue.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "abstract-factory",
+			"label": "Abstract factory",
+			"wikidata": "Q333348",
+			"aliases": [
+				"Abstract factory pattern"
+			],
+			"explain": {
+				"hard": "Hands the client one factory object that builds a whole matching family of products, so the client never names their concrete classes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Abstract_factory_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Abstract factory pattern",
+				"so": "abstract-factory"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "builder",
+			"label": "Builder",
+			"wikidata": "Q765164",
+			"aliases": [],
+			"explain": {
+				"hard": "Assembles a complex object step by step through a separate builder, so one construction process can yield different representations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Builder_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Builder pattern",
+				"so": "builder-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "factory-method",
+			"label": "Factory method",
+			"wikidata": "Q637921",
+			"aliases": [
+				"Factory pattern",
+				"Factory",
+				"Factories"
+			],
+			"explain": {
+				"hard": "Replaces a direct constructor call with an overridable method, so a subclass decides which class gets instantiated"
+			},
+			"link": "https://en.wikipedia.org/wiki/Factory_method_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Factory method pattern",
+				"so": "factory-method"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "prototype",
+			"label": "Prototype",
+			"wikidata": "Q928696",
+			"aliases": [],
+			"explain": {
+				"hard": "Makes new objects by cloning a ready-made instance, which skips the cost of building one from scratch when that is steep"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prototype_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Prototype pattern",
+				"so": "prototype-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "singleton",
+			"label": "Singleton",
+			"wikidata": "Q746699",
+			"aliases": [],
+			"explain": {
+				"hard": "Allows a class one instance only; some call it an anti-pattern because it brings global state that makes unit tests harder"
+			},
+			"link": "https://en.wikipedia.org/wiki/Singleton_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Singleton pattern",
+				"so": "singleton"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "adapter",
+			"label": "Adapter",
+			"wikidata": "Q23836",
+			"aliases": [],
+			"explain": {
+				"hard": "Wraps an existing class in the interface a client expects, so code with mismatched interfaces works together unchanged"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adapter_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Adapter pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bridge",
+			"label": "Bridge",
+			"wikidata": "Q23802",
+			"aliases": [],
+			"explain": {
+				"hard": "Splits an abstraction from its implementation into separate class hierarchies, so the implementation can be chosen at run time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bridge_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Bridge pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "composite",
+			"label": "Composite",
+			"wikidata": "Q1061379",
+			"aliases": [],
+			"explain": {
+				"hard": "Arranges objects as a tree in which a single item and a whole group share one interface, so callers treat both alike"
+			},
+			"link": "https://en.wikipedia.org/wiki/Composite_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Composite pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "decorator",
+			"label": "Decorator",
+			"wikidata": "Q23839",
+			"aliases": [],
+			"explain": {
+				"hard": "Wraps an object in layers that each add behaviour at runtime, stacking like the stream classes in Java's I/O library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Decorator_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Decorator pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "facade",
+			"label": "Facade",
+			"wikidata": "Q428170",
+			"aliases": [],
+			"explain": {
+				"hard": "Puts one simple front interface over a tangle of classes in a library or subsystem, so most callers never touch the internals"
+			},
+			"link": "https://en.wikipedia.org/wiki/Facade_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Facade pattern",
+				"so": "facade"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "flyweight",
+			"label": "Flyweight",
+			"wikidata": "Q1060964",
+			"aliases": [],
+			"explain": {
+				"hard": "Saves memory by sharing the identical part of many small objects, such as one glyph shape reused for every copy of a letter in a document"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flyweight_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Flyweight pattern",
+				"so": "flyweight-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "proxy",
+			"label": "Proxy",
+			"wikidata": "Q23846",
+			"aliases": [],
+			"explain": {
+				"hard": "A stand-in with the real object's interface that controls access to it, for instance loading a huge image only when it is needed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Proxy_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Proxy pattern",
+				"so": "proxy-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "chain-of-responsibility",
+			"label": "Chain of responsibility",
+			"wikidata": "Q231062",
+			"aliases": [],
+			"explain": {
+				"hard": "Passes a request along a line of handlers until one deals with it; servlet filters in Java work this way"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chain-of-responsibility_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Chain-of-responsibility pattern",
+				"so": "chain-of-responsibility"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "command-pattern",
+			"label": "Command",
+			"wikidata": "Q386776",
+			"aliases": [],
+			"explain": {
+				"hard": "Turns an action into an object holding everything needed to run it later, which is how editors keep a stack of steps to undo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Command_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Command pattern",
+				"so": "command-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "interpreter",
+			"label": "Interpreter",
+			"wikidata": "Q1537002",
+			"aliases": [],
+			"explain": {
+				"hard": "Gives each symbol of a small language its own class and evaluates a sentence by walking its syntax tree, itself built as a composite"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interpreter_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Interpreter pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iterator",
+			"label": "Iterator",
+			"wikidata": "Q2142696",
+			"aliases": [],
+			"explain": {
+				"hard": "Gives callers a cursor for walking a collection's elements one at a time without learning how the collection stores them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iterator_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Iterator pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mediator",
+			"label": "Mediator",
+			"wikidata": "Q1546118",
+			"aliases": [],
+			"explain": {
+				"hard": "Routes all talk between a group of objects through one hub, so they stop referring to each other directly and become less tangled"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mediator_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Mediator pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "memento",
+			"label": "Memento",
+			"wikidata": "Q1418619",
+			"aliases": [],
+			"explain": {
+				"hard": "Captures an object's state in an immutable token that a caretaker can hand back later to roll the object back, as in undo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Memento_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Memento pattern",
+				"so": "memento"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "observer",
+			"label": "Observer",
+			"wikidata": "Q818562",
+			"aliases": [
+				"Observable",
+				"Event listener",
+				"Listener"
+			],
+			"explain": {
+				"hard": "A subject keeps a list of listeners and calls each one when its state changes; commonly used for event handling in GUI toolkits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Observer_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Observer pattern",
+				"so": "observer-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "state",
+			"label": "State",
+			"wikidata": "Q230866",
+			"aliases": [],
+			"explain": {
+				"hard": "Swaps in a different object for each mode an object can be in, so its behaviour changes without a chain of conditionals"
+			},
+			"link": "https://en.wikipedia.org/wiki/State_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "State pattern",
+				"so": "state-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "strategy",
+			"label": "Strategy",
+			"wikidata": "Q775349",
+			"aliases": [
+				"Policy pattern",
+				"Strategies"
+			],
+			"explain": {
+				"hard": "Keeps interchangeable algorithms behind one interface and picks one at runtime, such as a different validation rule per kind of data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Strategy_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Strategy pattern",
+				"so": "strategy-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "template-method",
+			"label": "Template method",
+			"wikidata": "Q771778",
+			"aliases": [],
+			"explain": {
+				"hard": "A base class fixes the order of an operation's steps and leaves some to subclasses, which should not override the skeleton itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Template_method_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Template method pattern",
+				"so": "template-method-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "visitor",
+			"label": "Visitor",
+			"wikidata": "Q830719",
+			"aliases": [],
+			"explain": {
+				"hard": "Lets you bolt new operations onto existing classes without editing them, choosing the code by the types of both element and visitor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Visitor_pattern",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Visitor pattern",
+				"so": "visitor-pattern"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		}
+	],
+	"also": []
+}

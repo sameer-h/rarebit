@@ -1,0 +1,839 @@
+{
+	"prompt": "h-paradigm",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "object-oriented",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.225855,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "functional",
+			"signals": {
+				"panel": 0.981481,
+				"views": 0.981481,
+				"langs": 0.962963,
+				"crowd": 0.981481
+			},
+			"composite": 0.978395,
+			"rank": 1,
+			"share": 0.122352,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "imperative",
+			"signals": {
+				"panel": 0.944444,
+				"views": 0.962963,
+				"langs": 0.888889,
+				"crowd": 0.925926
+			},
+			"composite": 0.938889,
+			"rank": 2,
+			"share": 0.081707,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "procedural",
+			"signals": {
+				"panel": 0.962963,
+				"views": 0.833333,
+				"langs": 0.861111,
+				"crowd": 0.953704
+			},
+			"composite": 0.931173,
+			"rank": 3,
+			"share": 0.060434,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "declarative",
+			"signals": {
+				"panel": 0.925926,
+				"views": 0.888889,
+				"langs": 0.833333,
+				"crowd": 0.953704
+			},
+			"composite": 0.920679,
+			"rank": 4,
+			"share": 0.047501,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "logic",
+			"signals": {
+				"panel": 0.87963,
+				"views": 0.777778,
+				"langs": 0.861111,
+				"crowd": 0.907407
+			},
+			"composite": 0.880247,
+			"rank": 5,
+			"share": 0.038873,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "structured",
+			"signals": {
+				"panel": 0.87963,
+				"views": 0.796296,
+				"langs": 0.907407,
+				"crowd": 0.777778
+			},
+			"composite": 0.863889,
+			"rank": 6,
+			"share": 0.032739,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "parallel",
+			"signals": {
+				"panel": 0.814815,
+				"views": 0.907407,
+				"langs": 0.962963,
+				"crowd": 0.62037
+			},
+			"composite": 0.854321,
+			"rank": 7,
+			"share": 0.028173,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "event-driven",
+			"signals": {
+				"panel": 0.907407,
+				"views": 0.611111,
+				"langs": 0.740741,
+				"crowd": 0.888889
+			},
+			"composite": 0.846296,
+			"rank": 8,
+			"share": 0.024653,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "generic",
+			"signals": {
+				"panel": 0.796296,
+				"views": 0.648148,
+				"langs": 0.814815,
+				"crowd": 0.777778
+			},
+			"composite": 0.78642,
+			"rank": 9,
+			"share": 0.021863,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "aspect-oriented",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.851852,
+				"langs": 0.740741,
+				"crowd": 0.842593
+			},
+			"composite": 0.786111,
+			"rank": 10,
+			"share": 0.019602,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "reactive",
+			"signals": {
+				"panel": 0.851852,
+				"views": 0.722222,
+				"langs": 0.537037,
+				"crowd": 0.842593
+			},
+			"composite": 0.784568,
+			"rank": 11,
+			"share": 0.017736,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "class-based",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.62963,
+				"langs": 0.925926,
+				"crowd": 0.62037
+			},
+			"composite": 0.772531,
+			"rank": 12,
+			"share": 0.016171,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "actor",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.944444,
+				"langs": 0.462963,
+				"crowd": 0.777778
+			},
+			"composite": 0.763889,
+			"rank": 13,
+			"share": 0.014842,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "metaprogramming",
+			"signals": {
+				"panel": 0.777778,
+				"views": 0.740741,
+				"langs": 0.787037,
+				"crowd": 0.62037
+			},
+			"composite": 0.746914,
+			"rank": 14,
+			"share": 0.013701,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "concurrent",
+			"signals": {
+				"panel": 0.833333,
+				"views": 0.574074,
+				"langs": 0.685185,
+				"crowd": 0.62037
+			},
+			"composite": 0.740123,
+			"rank": 15,
+			"share": 0.01271,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "prototype-based",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.5,
+				"langs": 0.666667,
+				"crowd": 0.842593
+			},
+			"composite": 0.735802,
+			"rank": 16,
+			"share": 0.011844,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "visual",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.814815,
+				"langs": 0.787037,
+				"crowd": 0.62037
+			},
+			"composite": 0.734568,
+			"rank": 17,
+			"share": 0.01108,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "distributed",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.925926,
+				"langs": 0.962963,
+				"crowd": 0.12963
+			},
+			"composite": 0.721296,
+			"rank": 18,
+			"share": 0.010402,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "modular",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.666667,
+				"langs": 0.740741,
+				"crowd": 0.62037
+			},
+			"composite": 0.689815,
+			"rank": 19,
+			"share": 0.009796,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "literate",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.87037,
+				"langs": 0.62963,
+				"crowd": 0.37963
+			},
+			"composite": 0.682407,
+			"rank": 20,
+			"share": 0.009252,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "constraint",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.703704,
+				"langs": 0.648148,
+				"crowd": 0.62037
+			},
+			"composite": 0.666975,
+			"rank": 21,
+			"share": 0.00876,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dataflow",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.592593,
+				"langs": 0.462963,
+				"crowd": 0.62037
+			},
+			"composite": 0.611111,
+			"rank": 22,
+			"share": 0.008315,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "reflective",
+			"signals": {
+				"panel": 0.435185,
+				"views": 0.759259,
+				"langs": 0.703704,
+				"crowd": 0.37963
+			},
+			"composite": 0.598457,
+			"rank": 23,
+			"share": 0.007909,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "stack-oriented",
+			"signals": {
+				"panel": 0.435185,
+				"views": 0.333333,
+				"langs": 0.231481,
+				"crowd": 0.842593
+			},
+			"composite": 0.594753,
+			"rank": 24,
+			"share": 0.007539,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "array",
+			"signals": {
+				"panel": 0.490741,
+				"views": 0.555556,
+				"langs": 0.611111,
+				"crowd": 0.62037
+			},
+			"composite": 0.582099,
+			"rank": 25,
+			"share": 0.007199,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "data-oriented",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.685185,
+				"langs": 0.138889,
+				"crowd": 0.62037
+			},
+			"composite": 0.574691,
+			"rank": 26,
+			"share": 0.006886,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "purely-functional",
+			"signals": {
+				"panel": 0.657407,
+				"views": 0.518519,
+				"langs": 0.268519,
+				"crowd": 0.62037
+			},
+			"composite": 0.571296,
+			"rank": 27,
+			"share": 0.006597,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "functional-reactive",
+			"signals": {
+				"panel": 0.527778,
+				"views": 0.444444,
+				"langs": 0.074074,
+				"crowd": 0.62037
+			},
+			"composite": 0.490123,
+			"rank": 28,
+			"share": 0.006329,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "template-metaprogramming",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.537037,
+				"langs": 0.555556,
+				"crowd": 0.37963
+			},
+			"composite": 0.466667,
+			"rank": 29,
+			"share": 0.006081,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tacit",
+			"signals": {
+				"panel": 0.212963,
+				"views": 0.425926,
+				"langs": 0.361111,
+				"crowd": 0.62037
+			},
+			"composite": 0.462654,
+			"rank": 30,
+			"share": 0.00585,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "non-structured",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.166667,
+				"langs": 0.462963,
+				"crowd": 0.62037
+			},
+			"composite": 0.462346,
+			"rank": 31,
+			"share": 0.005635,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "data-driven",
+			"signals": {
+				"panel": 0.527778,
+				"views": 0.37037,
+				"langs": 0.361111,
+				"crowd": 0.37963
+			},
+			"composite": 0.45463,
+			"rank": 32,
+			"share": 0.005434,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rule-based",
+			"signals": {
+				"panel": 0.435185,
+				"views": 0.481481,
+				"langs": 0.462963,
+				"crowd": 0.37963
+			},
+			"composite": 0.447222,
+			"rank": 33,
+			"share": 0.005245,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "probabilistic",
+			"signals": {
+				"panel": 0.490741,
+				"views": 0.351852,
+				"langs": 0.361111,
+				"crowd": 0.37963
+			},
+			"composite": 0.433025,
+			"rank": 34,
+			"share": 0.005068,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "differentiable",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.462963,
+				"langs": 0.462963,
+				"crowd": 0.37963
+			},
+			"composite": 0.416049,
+			"rank": 35,
+			"share": 0.004902,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "agent-oriented",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.314815,
+				"langs": 0.592593,
+				"crowd": 0.12963
+			},
+			"composite": 0.411728,
+			"rank": 36,
+			"share": 0.004746,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pipeline",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.388889,
+				"langs": 0.574074,
+				"crowd": 0.12963
+			},
+			"composite": 0.410494,
+			"rank": 37,
+			"share": 0.004598,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "flow-based",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.407407,
+				"langs": 0.305556,
+				"crowd": 0.37963
+			},
+			"composite": 0.367593,
+			"rank": 38,
+			"share": 0.004459,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "object-based",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.148148,
+				"langs": 0.518519,
+				"crowd": 0.12963
+			},
+			"composite": 0.360494,
+			"rank": 39,
+			"share": 0.004327,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "automata-based",
+			"signals": {
+				"panel": 0.25,
+				"views": 0.259259,
+				"langs": 0.407407,
+				"crowd": 0.37963
+			},
+			"composite": 0.350309,
+			"rank": 40,
+			"share": 0.004202,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "symbolic",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.277778,
+				"langs": 0.305556,
+				"crowd": 0.37963
+			},
+			"composite": 0.346296,
+			"rank": 41,
+			"share": 0.004084,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "service-oriented",
+			"signals": {
+				"panel": 0.435185,
+				"views": 0.074074,
+				"langs": 0.027778,
+				"crowd": 0.12963
+			},
+			"composite": 0.270062,
+			"rank": 42,
+			"share": 0.003971,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "feature-oriented",
+			"signals": {
+				"panel": 0.12963,
+				"views": 0.111111,
+				"langs": 0.203704,
+				"crowd": 0.37963
+			},
+			"composite": 0.265123,
+			"rank": 43,
+			"share": 0.003865,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "function-level",
+			"signals": {
+				"panel": 0.046296,
+				"views": 0.203704,
+				"langs": 0.361111,
+				"crowd": 0.12963
+			},
+			"composite": 0.225617,
+			"rank": 44,
+			"share": 0.003763,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "macroprogramming",
+			"signals": {
+				"panel": 0.046296,
+				"views": 0.018519,
+				"langs": 0.027778,
+				"crowd": 0.37963
+			},
+			"composite": 0.207099,
+			"rank": 45,
+			"share": 0.003666,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "language-oriented",
+			"signals": {
+				"panel": 0.175926,
+				"views": 0.240741,
+				"langs": 0.231481,
+				"crowd": 0.12963
+			},
+			"composite": 0.201852,
+			"rank": 46,
+			"share": 0.003574,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "functional-logic",
+			"signals": {
+				"panel": 0.175926,
+				"views": 0.092593,
+				"langs": 0.268519,
+				"crowd": 0.12963
+			},
+			"composite": 0.201543,
+			"rank": 47,
+			"share": 0.003485,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "total-functional",
+			"signals": {
+				"panel": 0.12963,
+				"views": 0.296296,
+				"langs": 0.138889,
+				"crowd": 0.12963
+			},
+			"composite": 0.19784,
+			"rank": 48,
+			"share": 0.003401,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "process-oriented",
+			"signals": {
+				"panel": 0.212963,
+				"views": 0.055556,
+				"langs": 0.138889,
+				"crowd": 0.12963
+			},
+			"composite": 0.16821,
+			"rank": 49,
+			"share": 0.00332,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dci",
+			"signals": {
+				"panel": 0.046296,
+				"views": 0.185185,
+				"langs": 0.138889,
+				"crowd": 0.12963
+			},
+			"composite": 0.133951,
+			"rank": 50,
+			"share": 0.003243,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "subject-oriented",
+			"signals": {
+				"panel": 0.12963,
+				"views": 0.12963,
+				"langs": 0.138889,
+				"crowd": 0.12963
+			},
+			"composite": 0.133951,
+			"rank": 51,
+			"share": 0.003169,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "choreographic",
+			"signals": {
+				"panel": 0.046296,
+				"views": 0.222222,
+				"langs": 0.027778,
+				"crowd": 0.12963
+			},
+			"composite": 0.130247,
+			"rank": 52,
+			"share": 0.003098,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "set-theoretic",
+			"signals": {
+				"panel": 0.046296,
+				"views": 0.037037,
+				"langs": 0.138889,
+				"crowd": 0.12963
+			},
+			"composite": 0.105247,
+			"rank": 53,
+			"share": 0.00303,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "multitier",
+			"signals": {
+				"panel": 0.046296,
+				"views": 0,
+				"langs": 0.027778,
+				"crowd": 0.12963
+			},
+			"composite": 0.080247,
+			"rank": 54,
+			"share": 0.002965,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

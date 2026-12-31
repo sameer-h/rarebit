@@ -1,0 +1,418 @@
+{
+	"set": "storage-media",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"floppy-disk": {
+			"langs": 79,
+			"views": 363918,
+			"so": null,
+			"links": null
+		},
+		"magnetic-tape": {
+			"langs": 61,
+			"views": 62052,
+			"so": null,
+			"links": null
+		},
+		"cassette-tape": {
+			"langs": 60,
+			"views": 248364,
+			"so": null,
+			"links": null
+		},
+		"punched-card": {
+			"langs": 60,
+			"views": 145476,
+			"so": null,
+			"links": null
+		},
+		"punched-tape": {
+			"langs": 37,
+			"views": 32148,
+			"so": null,
+			"links": null
+		},
+		"drum-memory": {
+			"langs": 27,
+			"views": 18402,
+			"so": null,
+			"links": null
+		},
+		"core-memory": {
+			"langs": 30,
+			"views": 87090,
+			"so": null,
+			"links": null
+		},
+		"core-rope-memory": {
+			"langs": 7,
+			"views": 62064,
+			"so": null,
+			"links": null
+		},
+		"delay-line-memory": {
+			"langs": 19,
+			"views": 28074,
+			"so": null,
+			"links": null
+		},
+		"williams-tube": {
+			"langs": 22,
+			"views": 21186,
+			"so": null,
+			"links": null
+		},
+		"selectron-tube": {
+			"langs": 14,
+			"views": 4188,
+			"so": null,
+			"links": null
+		},
+		"twistor-memory": {
+			"langs": 5,
+			"views": 4122,
+			"so": null,
+			"links": null
+		},
+		"plated-wire-memory": {
+			"langs": 5,
+			"views": 3294,
+			"so": null,
+			"links": null
+		},
+		"bubble-memory": {
+			"langs": 23,
+			"views": 20160,
+			"so": null,
+			"links": null
+		},
+		"zip-drive": {
+			"langs": 32,
+			"views": 67170,
+			"so": null,
+			"links": null
+		},
+		"jaz-drive": {
+			"langs": 13,
+			"views": 16800,
+			"so": null,
+			"links": null
+		},
+		"superdisk": {
+			"langs": 9,
+			"views": 20166,
+			"so": null,
+			"links": null
+		},
+		"magneto-optical-drive": {
+			"langs": 5,
+			"views": 20790,
+			"so": null,
+			"links": null
+		},
+		"bernoulli-box": {
+			"langs": 7,
+			"views": 10122,
+			"so": null,
+			"links": null
+		},
+		"dectape": {
+			"langs": 7,
+			"views": 6000,
+			"so": null,
+			"links": null
+		},
+		"quarter-inch-cartridge": {
+			"langs": 8,
+			"views": 7218,
+			"so": null,
+			"links": null
+		},
+		"lto": {
+			"langs": 16,
+			"views": 126102,
+			"so": null,
+			"links": null
+		},
+		"dds": {
+			"langs": 12,
+			"views": 12264,
+			"so": null,
+			"links": null
+		},
+		"microdrive": {
+			"langs": 15,
+			"views": 18306,
+			"so": null,
+			"links": null
+		},
+		"cd-rom": {
+			"langs": 50,
+			"views": 118578,
+			"so": null,
+			"links": null
+		},
+		"cd-r": {
+			"langs": 32,
+			"views": 53004,
+			"so": null,
+			"links": null
+		},
+		"cd-rw": {
+			"langs": 31,
+			"views": 34602,
+			"so": null,
+			"links": null
+		},
+		"dvd": {
+			"langs": 100,
+			"views": 409002,
+			"so": null,
+			"links": null
+		},
+		"dvd-ram": {
+			"langs": 23,
+			"views": 24534,
+			"so": null,
+			"links": null
+		},
+		"blu-ray": {
+			"langs": 82,
+			"views": 420216,
+			"so": null,
+			"links": null
+		},
+		"hd-dvd": {
+			"langs": 50,
+			"views": 91566,
+			"so": null,
+			"links": null
+		},
+		"m-disc": {
+			"langs": 12,
+			"views": 90492,
+			"so": null,
+			"links": null
+		},
+		"minidisc": {
+			"langs": 35,
+			"views": 114150,
+			"so": null,
+			"links": null
+		},
+		"universal-media-disc": {
+			"langs": 33,
+			"views": 69762,
+			"so": null,
+			"links": null
+		},
+		"optical-disc": {
+			"langs": 55,
+			"views": 83298,
+			"so": null,
+			"links": null
+		},
+		"holographic-data-storage": {
+			"langs": 16,
+			"views": 11418,
+			"so": null,
+			"links": null
+		},
+		"5d-optical-data-storage": {
+			"langs": 12,
+			"views": 75714,
+			"so": null,
+			"links": null
+		},
+		"usb-flash-drive": {
+			"langs": 85,
+			"views": 156048,
+			"so": null,
+			"links": null
+		},
+		"flash-memory": {
+			"langs": 64,
+			"views": 179772,
+			"so": null,
+			"links": null
+		},
+		"sd-card": {
+			"langs": 43,
+			"views": 262974,
+			"so": null,
+			"links": null
+		},
+		"compactflash": {
+			"langs": 34,
+			"views": 55524,
+			"so": null,
+			"links": null
+		},
+		"memory-stick": {
+			"langs": 25,
+			"views": 44634,
+			"so": null,
+			"links": null
+		},
+		"smartmedia": {
+			"langs": 20,
+			"views": 18354,
+			"so": null,
+			"links": null
+		},
+		"xd-picture-card": {
+			"langs": 24,
+			"views": 20214,
+			"so": null,
+			"links": null
+		},
+		"memory-card": {
+			"langs": 63,
+			"views": 37482,
+			"so": null,
+			"links": null
+		},
+		"rom": {
+			"langs": 76,
+			"views": 104730,
+			"so": null,
+			"links": null
+		},
+		"prom": {
+			"langs": 41,
+			"views": 10068,
+			"so": null,
+			"links": null
+		},
+		"eprom": {
+			"langs": 40,
+			"views": 35772,
+			"so": null,
+			"links": null
+		},
+		"eeprom": {
+			"langs": 42,
+			"views": 61596,
+			"so": null,
+			"links": null
+		},
+		"rom-cartridge": {
+			"langs": 36,
+			"views": 54360,
+			"so": null,
+			"links": null
+		},
+		"3d-xpoint": {
+			"langs": 13,
+			"views": 25392,
+			"so": null,
+			"links": null
+		},
+		"feram": {
+			"langs": 18,
+			"views": 29976,
+			"so": null,
+			"links": null
+		},
+		"mram": {
+			"langs": 22,
+			"views": 25056,
+			"so": null,
+			"links": null
+		},
+		"phase-change-memory": {
+			"langs": 19,
+			"views": 11574,
+			"so": null,
+			"links": null
+		},
+		"reram": {
+			"langs": 15,
+			"views": 18306,
+			"so": null,
+			"links": null
+		},
+		"racetrack-memory": {
+			"langs": 15,
+			"views": 6402,
+			"so": null,
+			"links": null
+		},
+		"ram-drive": {
+			"langs": 23,
+			"views": 14646,
+			"so": null,
+			"links": null
+		},
+		"disk-pack": {
+			"langs": 4,
+			"views": 4818,
+			"so": null,
+			"links": null
+		},
+		"commodore-datasette": {
+			"langs": 9,
+			"views": 15546,
+			"so": null,
+			"links": null
+		},
+		"processor-register": {
+			"langs": 47,
+			"views": 53898,
+			"so": null,
+			"links": null
+		},
+		"dna-data-storage": {
+			"langs": 11,
+			"views": 34656,
+			"so": null,
+			"links": null
+		},
+		"mellon-optical-memory": {
+			"langs": 2,
+			"views": 1398,
+			"so": null,
+			"links": null
+		},
+		"floptical": {
+			"langs": 6,
+			"views": 8028,
+			"so": null,
+			"links": null
+		},
+		"ram": {
+			"langs": 110,
+			"views": 272124,
+			"so": null,
+			"links": null
+		},
+		"hard-disk-drive": {
+			"langs": 130,
+			"views": 222738,
+			"so": null,
+			"links": null
+		},
+		"ssd": {
+			"langs": 63,
+			"views": 225606,
+			"so": null,
+			"links": null
+		},
+		"hybrid-drive": {
+			"langs": 20,
+			"views": 16266,
+			"so": null,
+			"links": null
+		},
+		"cpu-cache": {
+			"langs": 33,
+			"views": 98154,
+			"so": null,
+			"links": null
+		}
+	}
+}

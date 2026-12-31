@@ -1,0 +1,221 @@
+{
+	"prompt": "h-single-letter-language",
+	"revision": 1,
+	"runs": [
+		{
+			"run": 1,
+			"seed": 3360396102,
+			"crowd": {
+				"c": 45,
+				"r-language": 20,
+				"d-language": 8,
+				"j-language": 5,
+				"b": 4,
+				"s-language": 3,
+				"k-language": 2,
+				"v-language": 2,
+				"q-language": 1,
+				"e-language": 1,
+				"f-language": 1,
+				"p-language": 1,
+				"other": 4,
+				"blank": 3
+			},
+			"familiarity": {
+				"e-verification-language": 1,
+				"t-language": 1,
+				"k-language": 2,
+				"e-language": 1,
+				"q-language": 1,
+				"mumps": 1,
+				"f-language": 1,
+				"p-language": 0,
+				"j-language": 2,
+				"language-h": 0,
+				"s-language": 2,
+				"c": 4,
+				"d-language": 3,
+				"b": 2,
+				"r-language": 4,
+				"v-language": 1
+			},
+			"picks": [
+				"j-language",
+				"k-language",
+				"s-language"
+			]
+		},
+		{
+			"run": 2,
+			"seed": 3343618483,
+			"crowd": {
+				"c": 40,
+				"r-language": 25,
+				"d-language": 8,
+				"j-language": 6,
+				"b": 3,
+				"k-language": 3,
+				"v-language": 2,
+				"s-language": 2,
+				"f-language": 2,
+				"q-language": 1,
+				"p-language": 1,
+				"e-language": 1,
+				"other": 3,
+				"blank": 3
+			},
+			"familiarity": {
+				"language-h": 0,
+				"p-language": 1,
+				"v-language": 1,
+				"r-language": 4,
+				"s-language": 2,
+				"c": 4,
+				"d-language": 3,
+				"e-verification-language": 0,
+				"k-language": 1,
+				"b": 2,
+				"t-language": 1,
+				"e-language": 1,
+				"mumps": 0,
+				"q-language": 1,
+				"f-language": 1,
+				"j-language": 2
+			},
+			"picks": [
+				"s-language",
+				"b",
+				"j-language"
+			]
+		},
+		{
+			"run": 3,
+			"seed": 3326840864,
+			"crowd": {
+				"c": 45,
+				"r-language": 25,
+				"d-language": 6,
+				"j-language": 5,
+				"b": 3,
+				"k-language": 2,
+				"q-language": 2,
+				"f-language": 1,
+				"p-language": 1,
+				"e-language": 1,
+				"s-language": 1,
+				"v-language": 1,
+				"other": 4,
+				"blank": 3
+			},
+			"familiarity": {
+				"e-verification-language": 1,
+				"q-language": 1,
+				"k-language": 1,
+				"j-language": 2,
+				"v-language": 0,
+				"b": 2,
+				"mumps": 1,
+				"e-language": 1,
+				"s-language": 2,
+				"t-language": 0,
+				"d-language": 3,
+				"language-h": 0,
+				"r-language": 4,
+				"c": 4,
+				"f-language": 1,
+				"p-language": 1
+			},
+			"picks": [
+				"j-language",
+				"b",
+				"d-language"
+			]
+		},
+		{
+			"run": 4,
+			"seed": 3444284197,
+			"crowd": {
+				"c": 54,
+				"r-language": 20,
+				"d-language": 7,
+				"j-language": 3,
+				"b": 2,
+				"k-language": 1,
+				"s-language": 1,
+				"f-language": 1,
+				"e-language": 1,
+				"q-language": 1,
+				"mumps": 1,
+				"p-language": 1,
+				"other": 4,
+				"blank": 3
+			},
+			"familiarity": {
+				"t-language": 0,
+				"r-language": 4,
+				"e-verification-language": 0,
+				"c": 4,
+				"e-language": 1,
+				"k-language": 2,
+				"s-language": 2,
+				"f-language": 1,
+				"p-language": 1,
+				"mumps": 1,
+				"q-language": 1,
+				"b": 2,
+				"v-language": 1,
+				"d-language": 3,
+				"j-language": 2,
+				"language-h": 0
+			},
+			"picks": [
+				"d-language",
+				"j-language",
+				"b"
+			]
+		},
+		{
+			"run": 5,
+			"seed": 3427506578,
+			"crowd": {
+				"c": 40,
+				"r-language": 25,
+				"d-language": 8,
+				"b": 3,
+				"j-language": 3,
+				"s-language": 3,
+				"k-language": 2,
+				"f-language": 2,
+				"q-language": 1,
+				"p-language": 1,
+				"t-language": 1,
+				"e-language": 1,
+				"other": 5,
+				"blank": 5
+			},
+			"familiarity": {
+				"p-language": 1,
+				"language-h": 0,
+				"e-language": 1,
+				"mumps": 1,
+				"d-language": 3,
+				"v-language": 1,
+				"q-language": 2,
+				"r-language": 4,
+				"c": 4,
+				"k-language": 2,
+				"t-language": 1,
+				"e-verification-language": 1,
+				"f-language": 1,
+				"s-language": 2,
+				"j-language": 2,
+				"b": 2
+			},
+			"picks": [
+				"b",
+				"j-language",
+				"s-language"
+			]
+		}
+	]
+}

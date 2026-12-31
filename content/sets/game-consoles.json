@@ -1,0 +1,4015 @@
+{
+	"id": "game-consoles",
+	"title": "Game consoles",
+	"rule": "curated",
+	"scope": "Counts as a console if it went on sale and either its English Wikipedia article calls it a video game console, handheld game console, microconsole or handheld gaming computer (even if it also plays films or runs apps), or one of English Wikipedia's lists of consoles, or the box of consoles at the foot of a console article, names it (which brings in the CD-i, the Steam Machine and a memory card with a screen of its own); a game, a controller and a maker do not count, and neither does a computer, phone, media player, toy, memory card or add-on that no such list names.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "magnavox-odyssey",
+			"label": "Magnavox Odyssey",
+			"wikidata": "Q744987",
+			"aliases": [],
+			"explain": {
+				"standard": "The first commercial home console for video games, sold from 1972; plastic sheets stuck on the TV screen added scenery to its dots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magnavox_Odyssey",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "Magnavox Odyssey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fairchild-channel-f",
+			"label": "Channel F",
+			"wikidata": "Q1053294",
+			"aliases": [
+				"Fairchild Channel F",
+				"Fairchild Video Entertainment System"
+			],
+			"explain": {
+				"standard": "Sold from 1976, it was the first console run by a microprocessor and the first to use cartridges instead of built-in games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fairchild_Channel_F",
+			"facts": {
+				"year": 1976
+			},
+			"lookup": {
+				"wiki": "Fairchild Channel F"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rca-studio-ii",
+			"label": "RCA Studio II",
+			"wikidata": "Q1143954",
+			"aliases": [
+				"Studio II",
+				"Studio 2"
+			],
+			"explain": {
+				"standard": "Black-and-white pictures only, and two ten-button keypads in place of joysticks"
+			},
+			"link": "https://en.wikipedia.org/wiki/RCA_Studio_II",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "RCA Studio II"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bally-astrocade",
+			"label": "Bally Astrocade",
+			"wikidata": "Q805385",
+			"aliases": [
+				"Astrocade",
+				"Bally Professional Arcade",
+				"Bally Computer System"
+			],
+			"explain": {
+				"standard": "Two games came built in, and a cartridge for programming let owners write their own software, which grew a community of hobbyists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Astrocade",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "Astrocade"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-2600",
+			"label": "Atari 2600",
+			"wikidata": "Q206261",
+			"aliases": [
+				"Atari Video Computer System",
+				"Video Computer System",
+				"Atari 2600 Jr",
+				"Atari 2800",
+				"Tele-Games Video Arcade",
+				"VCS",
+				"Atari VCS",
+				"Atari 26oo"
+			],
+			"explain": {
+				"standard": "Its big hit was Space Invaders, the first officially licensed arcade game at home; Activision became its first outside games maker"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_2600",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "Atari 2600"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apf-mp1000",
+			"label": "APF-MP1000",
+			"wikidata": "Q2038236",
+			"aliases": [
+				"MP-1000",
+				"M-1000",
+				"APF M-1000",
+				"APF Microcomputer System"
+			],
+			"explain": {
+				"standard": "Sold with Rocket Patrol built in, it belonged to the APF Imagination Machine range, which engineer Ed Smith helped develop"
+			},
+			"link": "https://en.wikipedia.org/wiki/APF-MP1000",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "APF-MP1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "interton-vc-4000",
+			"label": "Interton VC 4000",
+			"wikidata": "Q302411",
+			"aliases": [
+				"VC 4000",
+				"Interton Video Computer 4000"
+			],
+			"explain": {
+				"standard": "Made by a German hearing-aid firm, it ran the same games as machines other companies sold under their own names"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interton_Video_Computer_4000",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "Interton Video Computer 4000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "advanced-programmable-video-system",
+			"label": "1292 Advanced Programmable Video System",
+			"wikidata": "Q2037599",
+			"aliases": [
+				"1292 APVS",
+				"Radofin 1292",
+				"Advanced Programmable Video System",
+				"1392 Advanced Programmable Video System",
+				"APVS",
+				"1292"
+			],
+			"explain": {
+				"standard": "About 59 games came out for it, and its cartridges also ran on the Interton VC 4000 and other look-alike machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/1292_Advanced_Programmable_Video_System",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "1292 Advanced Programmable Video System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "odyssey-2",
+			"label": "Odyssey 2",
+			"wikidata": "Q576932",
+			"aliases": [
+				"Magnavox Odyssey 2",
+				"Philips Odyssey 2",
+				"Philips Videopac G7000",
+				"Videopac G7000",
+				"Videopac",
+				"Philips Videopac"
+			],
+			"explain": {
+				"standard": "Unlike other consoles of its day it had a full typewriter-style keyboard built in, meant for learning games and simple programming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Magnavox_Odyssey_2",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "Magnavox Odyssey 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "super-vision-8000",
+			"label": "Bandai Super Vision 8000",
+			"wikidata": "Q2503052",
+			"aliases": [
+				"TV Jack 8000"
+			],
+			"explain": {
+				"standard": "The last of Bandai's TV Jack line and a break from it: the earlier ones were simple Pong-style boxes, this one had a real processor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bandai_Super_Vision_8000",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "Bandai Super Vision 8000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intellivision",
+			"label": "Intellivision",
+			"wikidata": "Q1061441",
+			"aliases": [
+				"Intellivision II"
+			],
+			"explain": {
+				"standard": "Known for more realistic sports games, it helped its maker hold close to a fifth of the home video game market by 1981"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intellivision",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "Intellivision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "creativision",
+			"label": "VTech CreatiVision",
+			"wikidata": "Q2502670",
+			"aliases": [],
+			"explain": {
+				"standard": "Its two controllers had keypads that slotted into the top of the console to form a computer keyboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/VTech_CreatiVision",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "VTech CreatiVision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cassette-vision",
+			"label": "Cassette Vision",
+			"wikidata": "Q1140676",
+			"aliases": [
+				"Cassette Vision Jr"
+			],
+			"explain": {
+				"standard": "By 1982 it held about 70% of Japan's console market, until Nintendo's Famicom overtook it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cassette_Vision",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "Cassette Vision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arcadia-2001",
+			"label": "Arcadia 2001",
+			"wikidata": "Q1196518",
+			"aliases": [
+				"Emerson Arcadia 2001",
+				"Emerson Arcadia"
+			],
+			"explain": {
+				"standard": "Cheap at US$99, it was still dropped after 18 months, with only 35 games ever made for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arcadia_2001",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Arcadia 2001"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colecovision",
+			"label": "ColecoVision",
+			"wikidata": "Q1046862",
+			"aliases": [
+				"CBS ColecoVision"
+			],
+			"explain": {
+				"standard": "Sold on arcade-like graphics, it came with Donkey Kong in the box, the first home version of that game"
+			},
+			"link": "https://en.wikipedia.org/wiki/ColecoVision",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "ColecoVision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-5200",
+			"label": "Atari 5200",
+			"wikidata": "Q743222",
+			"aliases": [],
+			"explain": {
+				"standard": "Its joysticks did not spring back to the centre, which was meant to give more control but drew heavy criticism"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_5200",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Atari 5200"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vectrex",
+			"label": "Vectrex",
+			"wikidata": "Q767631",
+			"aliases": [],
+			"explain": {
+				"standard": "Its built-in screen draws pictures out of lines, and it is the only console of that kind ever made for the home market"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vectrex",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Vectrex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tv-boy",
+			"label": "Compact Vision TV Boy",
+			"wikidata": "Q60787281",
+			"aliases": [
+				"Gakken Compact Vision TV Boy",
+				"TV Boy",
+				"Gakken TV Boy"
+			],
+			"explain": {
+				"standard": "Arriving months after the Famicom, with an odd shape and few games, it sold poorly and is now a collector's item"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gakken_Compact_Vision_TV_Boy",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Gakken Compact Vision TV Boy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "videopac-g7400",
+			"label": "Videopac+ G7400",
+			"wikidata": "Q7185533",
+			"aliases": [
+				"Videopac G7400",
+				"Videopac+",
+				"Odyssey 3 Command Center"
+			],
+			"explain": {
+				"standard": "Sold in Europe only in small numbers, and its planned US release as the Odyssey3 Command Center never happened"
+			},
+			"link": "https://en.wikipedia.org/wiki/Philips_Videopac+_G7400",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Philips Videopac+ G7400"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sg-1000",
+			"label": "SG-1000",
+			"wikidata": "Q1136956",
+			"aliases": [],
+			"explain": {
+				"standard": "Built after arcade business slumped, it was Sega's first home console and went on sale the same day as Nintendo's Famicom"
+			},
+			"link": "https://en.wikipedia.org/wiki/SG-1000",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "SG-1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nes",
+			"label": "NES",
+			"wikidata": "Q172742",
+			"aliases": [
+				"Nintendo Entertainment System",
+				"Famicom",
+				"Family Computer",
+				"NES-101",
+				"New-Style NES",
+				"Twin Famicom",
+				"Famicom Titler"
+			],
+			"explain": {
+				"standard": "In the US it was styled like a video recorder and sold with a toy robot and a light gun to win over wary shops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_Entertainment_System",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Nintendo Entertainment System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pv-1000",
+			"label": "Casio PV-1000",
+			"wikidata": "Q60407",
+			"aliases": [],
+			"explain": {
+				"standard": "Only thirteen games were ever released for it, and it was taken off sale less than a year after it appeared"
+			},
+			"link": "https://en.wikipedia.org/wiki/PV-1000",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "PV-1000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "super-cassette-vision",
+			"label": "Super Cassette Vision",
+			"wikidata": "Q8018077",
+			"aliases": [],
+			"explain": {
+				"standard": "France got it too, under the name Yeno, with at least sixteen Japanese games shipped over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Super_Cassette_Vision",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Super Cassette Vision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "master-system",
+			"label": "Master System",
+			"wikidata": "Q209868",
+			"aliases": [
+				"Mark III",
+				"Mark 3",
+				"SMS",
+				"Master System II",
+				"Master System 2"
+			],
+			"explain": {
+				"standard": "Beaten by the NES in Japan, the US and much of Europe, it still did well in Britain, Spain, Brazil and Korea"
+			},
+			"link": "https://en.wikipedia.org/wiki/Master_System",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "Master System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-7800",
+			"label": "Atari 7800",
+			"wikidata": "Q753600",
+			"aliases": [
+				"ProSystem",
+				"Atari 7800 ProSystem"
+			],
+			"explain": {
+				"standard": "It ran almost all 2600 cartridges, which made it the first console that could play its predecessor's games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_7800",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Atari 7800"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-xegs",
+			"label": "Atari XEGS",
+			"wikidata": "Q1840662",
+			"aliases": [
+				"Atari XE Video Game System"
+			],
+			"explain": {
+				"standard": "Really a repackaged 65XE home computer, it was sold as a game console against the NES and Master System"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_XEGS",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Atari XEGS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "action-max",
+			"label": "Action Max",
+			"wikidata": "Q343682",
+			"aliases": [],
+			"explain": {
+				"standard": "Its games were VHS tapes played on your own video recorder, and its light-gun games never varied from one play to the next"
+			},
+			"link": "https://en.wikipedia.org/wiki/Action_Max",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Action Max"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vtech-socrates",
+			"label": "VTech Socrates",
+			"wikidata": "Q7907638",
+			"aliases": [
+				"Socrates"
+			],
+			"explain": {
+				"standard": "A learning console starring a robot mascot; its wireless keyboard talked to it by infrared, and it had over 90 built-in activities"
+			},
+			"link": "https://en.wikipedia.org/wiki/VTech_Socrates",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "VTech Socrates"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gx4000",
+			"label": "Amstrad GX4000",
+			"wikidata": "Q981935",
+			"aliases": [],
+			"explain": {
+				"standard": "Built on the hardware of Amstrad's CPC Plus computers, so many games were copies of computer games; it was off sale within a year"
+			},
+			"link": "https://en.wikipedia.org/wiki/GX4000",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "GX4000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "commodore-64-games-system",
+			"label": "Commodore 64 Games System",
+			"wikidata": "Q1115883",
+			"aliases": [
+				"C64GS",
+				"C64 Games System",
+				"Commodore 64 GS",
+				"Commodore 64 Game System",
+				"Commodore 64 Game",
+				"Commodore 64 Games",
+				"Commodore 64 Console",
+				"C64 Console"
+			],
+			"explain": {
+				"standard": "A cartridge console built on the famous C64 home computer; it flopped and sold only in Europe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_64_Games_System",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Commodore 64 Games System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turbografx-16",
+			"label": "TurboGrafx-16",
+			"wikidata": "Q1057377",
+			"aliases": [
+				"PC Engine",
+				"TurboGrafx",
+				"TG16",
+				"TurboDuo",
+				"PC Engine Duo",
+				"PC Engine Duo-R",
+				"PC Engine Duo-RX",
+				"Duo-R",
+				"CoreGrafx",
+				"PC Engine CoreGrafx"
+			],
+			"explain": {
+				"standard": "Games began on thin credit-card-sized cards, then disc and LaserDisc versions needing extra hardware split owners and confused buyers"
+			},
+			"link": "https://en.wikipedia.org/wiki/TurboGrafx-16",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "TurboGrafx-16"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sega-genesis",
+			"label": "Sega Genesis",
+			"wikidata": "Q10676",
+			"aliases": [
+				"Mega Drive",
+				"Genesis 2",
+				"Genesis II",
+				"Genesis 3",
+				"Mega Drive 2",
+				"Mega Drive II"
+			],
+			"explain": {
+				"standard": "Ads pitched it at teenagers as the cooler choice, and Sonic the Hedgehog helped it win over North America and Europe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sega_Genesis",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Sega Genesis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "supergrafx",
+			"label": "SuperGrafx",
+			"wikidata": "Q202375",
+			"aliases": [
+				"PC Engine SuperGrafx",
+				"PC Engine 2"
+			],
+			"explain": {
+				"standard": "Rushed out months early, it had only six games that used its upgrades and sold about 75,000 units in all"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC_Engine_SuperGrafx",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "PC Engine SuperGrafx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neo-geo",
+			"label": "Neo Geo",
+			"wikidata": "Q1054350",
+			"aliases": [
+				"Neo Geo AES"
+			],
+			"explain": {
+				"standard": "The home version had the same hardware as the arcade machine, so games played as in arcades, but high prices kept US sales low"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neo_Geo",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Neo Geo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snes",
+			"label": "Super Nintendo",
+			"wikidata": "Q183259",
+			"aliases": [
+				"SNES",
+				"Super NES",
+				"Super Famicom",
+				"Super Nintendo Entertainment System",
+				"Super Famicom Jr",
+				"New-Style Super NES"
+			],
+			"explain": {
+				"standard": "Super Mario World came in the box, and with 49.1 million sold it was the best-selling home console of its generation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Super_Nintendo_Entertainment_System",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Super Nintendo Entertainment System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cdtv",
+			"label": "Commodore CDTV",
+			"wikidata": "Q955368",
+			"aliases": [],
+			"explain": {
+				"standard": "Built to look like a hi-fi component, with a remote and no keyboard at first, it could be turned into a full computer with add-ons"
+			},
+			"link": "https://en.wikipedia.org/wiki/CDTV",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "CDTV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cd-i",
+			"label": "CD-i",
+			"wikidata": "Q1023103",
+			"aliases": [
+				"Compact Disc Interactive",
+				"Philips CD-i"
+			],
+			"explain": {
+				"standard": "Its Zelda and Mario games, licensed from Nintendo but made by others, are still widely criticised as poor"
+			},
+			"link": "https://en.wikipedia.org/wiki/CD-i",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "CD-i"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sega-pico",
+			"label": "Sega Pico",
+			"wikidata": "Q1374482",
+			"aliases": [
+				"Pico",
+				"Kids Computer Pico"
+			],
+			"explain": {
+				"standard": "Shaped like a laptop, it came with a Magic Pen and drawing pad, and ran on the same hardware as the Genesis"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sega_Pico",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Sega Pico"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "advanced-pico-beena",
+			"label": "Advanced Pico Beena",
+			"wikidata": null,
+			"aliases": [
+				"Pico Beena",
+				"Beena",
+				"BeenaLite"
+			],
+			"explain": {
+				"standard": "Unlike its predecessor it could be played without a TV, and parents could set limits on how long a child played"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sega_Pico#Advanced_Pico_Beena",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fm-towns-marty",
+			"label": "FM Towns Marty",
+			"wikidata": "Q923987",
+			"aliases": [
+				"Marty",
+				"Fujitsu FM Towns Marty"
+			],
+			"explain": {
+				"standard": "A console version of a Fujitsu home computer, sold only in Japan, with a CD drive built in and able to run that computer's games"
+			},
+			"link": "https://en.wikipedia.org/wiki/FM_Towns_Marty",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "FM Towns Marty"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "laseractive",
+			"label": "LaserActive",
+			"wikidata": "Q3276319",
+			"aliases": [
+				"Pioneer LaserActive"
+			],
+			"explain": {
+				"standard": "At US$970, and needing extra plug-in modules for games, only about 10,000 were sold before it was dropped"
+			},
+			"link": "https://en.wikipedia.org/wiki/LaserActive",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "LaserActive"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amiga-cd32",
+			"label": "Amiga CD32",
+			"wikidata": "Q695161",
+			"aliases": [
+				"CD32"
+			],
+			"explain": {
+				"standard": "In effect an Amiga 1200 computer without the keyboard, in a console case, and the last hardware Commodore ever made"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amiga_CD32",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Amiga CD32"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "3do",
+			"label": "3DO",
+			"wikidata": "Q229429",
+			"aliases": [
+				"3DO Interactive Multiplayer"
+			],
+			"explain": {
+				"standard": "Other firms made the machines under licence, which pushed the price up and kept it from matching Sega and Sony"
+			},
+			"link": "https://en.wikipedia.org/wiki/3DO",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "3DO"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-jaguar",
+			"label": "Atari Jaguar",
+			"wikidata": "Q650601",
+			"aliases": [
+				"Jag"
+			],
+			"explain": {
+				"standard": "Atari sold it as the first 64-bit machine, meaning a stronger brain than rivals, though critics said it had not earned the label"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_Jaguar",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Atari Jaguar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neo-geo-cd",
+			"label": "Neo Geo CD",
+			"wikidata": "Q2703883",
+			"aliases": [
+				"NeoCD"
+			],
+			"explain": {
+				"standard": "Cheap discs replaced cartridges, so games cost $49 to $79 rather than up to $300"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neo_Geo_CD",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Neo Geo CD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playdia",
+			"label": "Playdia",
+			"wikidata": "Q1198088",
+			"aliases": [],
+			"explain": {
+				"standard": "Most of its games were anime quizzes and learning programs for young children, nearly all made by Bandai itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Playdia",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Playdia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sega-saturn",
+			"label": "Sega Saturn",
+			"wikidata": "Q200912",
+			"aliases": [],
+			"explain": {
+				"standard": "Two main processors and a complicated design made it hard to program; Virtua Fighter used one processor for each character"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sega_Saturn",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Sega Saturn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation",
+			"label": "PlayStation",
+			"wikidata": "Q10677",
+			"aliases": [
+				"PS1",
+				"PSone",
+				"PSX",
+				"PlayStation 1",
+				"PlayStation One",
+				"Original PlayStation"
+			],
+			"explain": {
+				"standard": "Born as a CD add-on Sony was building for Nintendo's Super Nintendo, until Nintendo turned to Philips and Sony went alone"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_(console)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "PlayStation (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pc-fx",
+			"label": "PC-FX",
+			"wikidata": "Q1136902",
+			"aliases": [],
+			"explain": {
+				"standard": "Shaped like a tower PC and lacking a 3D graphics chip, it flopped and ended NEC's time in home consoles"
+			},
+			"link": "https://en.wikipedia.org/wiki/PC-FX",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "PC-FX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pippin",
+			"label": "Apple Pippin",
+			"wikidata": "Q15015195",
+			"aliases": [
+				"Pippin"
+			],
+			"explain": {
+				"standard": "Apple licensed it to other firms and left the marketing to them, and Bandai was barred from calling it a computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Pippin",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Apple Pippin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "casio-loopy",
+			"label": "Casio Loopy",
+			"wikidata": "Q661952",
+			"aliases": [],
+			"explain": {
+				"standard": "Marketed to girls and women, it had a built-in printer that made stickers from game pictures"
+			},
+			"link": "https://en.wikipedia.org/wiki/Casio_Loopy",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Casio Loopy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "super-acan",
+			"label": "Super A'Can",
+			"wikidata": "Q2475188",
+			"aliases": [],
+			"explain": {
+				"standard": "It used the same family of processor as the Genesis but had only twelve games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Super_A'Can",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Super A'Can"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-64",
+			"label": "Nintendo 64",
+			"wikidata": "Q184839",
+			"aliases": [
+				"N64",
+				"64",
+				"Ultra 64",
+				"Nintendo 64 Console"
+			],
+			"explain": {
+				"standard": "Its cartridges loaded fast but cost more and held less than discs, which sent many game makers to the PlayStation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_64",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Nintendo 64"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dreamcast",
+			"label": "Dreamcast",
+			"wikidata": "Q184198",
+			"aliases": [
+				"DC"
+			],
+			"explain": {
+				"standard": "The first console with a modem built into every box, so online play was part of the design from the start"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dreamcast",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Dreamcast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nuon",
+			"label": "Nuon",
+			"wikidata": "Q3111078",
+			"aliases": [],
+			"explain": {
+				"standard": "A games chip built into DVD players from Samsung, Toshiba and RCA that made them consoles too; only eight games came out"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nuon_(DVD_technology)",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Nuon (DVD technology)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-2",
+			"label": "PlayStation 2",
+			"wikidata": "Q10680",
+			"aliases": [
+				"PS2",
+				"PS2 Slim",
+				"PS2 Slimline",
+				"PlayStation 2 Slim",
+				"PlayStation 2 Slimline",
+				"PlayStation Two"
+			],
+			"explain": {
+				"standard": "Playing DVD films and original PlayStation games as well as its own gave it a huge library on day one"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_2",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "PlayStation 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gamecube",
+			"label": "GameCube",
+			"wikidata": "Q182172",
+			"aliases": [
+				"GCN",
+				"NGC",
+				"Panasonic Q",
+				"GC"
+			],
+			"explain": {
+				"standard": "It played only games, on small discs of its own that held up to 1.5 GB, and most models could not play DVDs or CDs"
+			},
+			"link": "https://en.wikipedia.org/wiki/GameCube",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "GameCube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xbox",
+			"label": "Xbox",
+			"wikidata": "Q132020",
+			"aliases": [
+				"Original Xbox",
+				"OG Xbox",
+				"Xbox Original",
+				"First Xbox",
+				"Xbx",
+				"Xobx",
+				"Xbos",
+				"Xbxo"
+			],
+			"explain": {
+				"standard": "Built from ordinary PC parts, it was the first console with a hard disk built in, and it had a built-in broadband internet port"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xbox_(console)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Xbox (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "v-smile",
+			"label": "V.Smile",
+			"wikidata": "Q1055215",
+			"aliases": [],
+			"explain": {
+				"standard": "Its Pocket handheld used the same full-size cartridges as the TV version, called Smartridges as a pun on its learning aims"
+			},
+			"link": "https://en.wikipedia.org/wiki/V.Smile",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "V.Smile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-wave",
+			"label": "Game Wave",
+			"wikidata": "Q3094980",
+			"aliases": [
+				"Game Wave Family Entertainment System"
+			],
+			"explain": {
+				"standard": "Its controllers copied DVD remotes and its 13 games were mostly trivia and puzzles, which won some success with Christian families"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Wave_Family_Entertainment_System",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Game Wave Family Entertainment System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xbox-360",
+			"label": "Xbox 360",
+			"wikidata": "Q48263",
+			"aliases": [
+				"360",
+				"X360",
+				"Xbox 360 S",
+				"Xbox 360 E",
+				"Xbox 360 Slim",
+				"Xbox 360 Elite",
+				"Xbox 360 Arcade",
+				"Xbox36"
+			],
+			"explain": {
+				"standard": "Early ones broke so often that Microsoft had to extend the warranty"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xbox_360",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Xbox 360"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "v-flash",
+			"label": "V.Flash",
+			"wikidata": "Q3552867",
+			"aliases": [
+				"V.Smile Pro"
+			],
+			"explain": {
+				"standard": "Unlike the V.Smile it draws 3D pictures, and in Europe it was sold as the V.Smile Pro"
+			},
+			"link": "https://en.wikipedia.org/wiki/V.Flash",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "V.Flash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hyperscan",
+			"label": "HyperScan",
+			"wikidata": "Q3144093",
+			"aliases": [],
+			"explain": {
+				"standard": "Radio-tagged cards unlocked features in its games and saved your progress"
+			},
+			"link": "https://en.wikipedia.org/wiki/HyperScan",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "HyperScan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-3",
+			"label": "PlayStation 3",
+			"wikidata": "Q10683",
+			"aliases": [
+				"PS3",
+				"PS3 Slim",
+				"PlayStation 3 Slim",
+				"PS3 Super Slim",
+				"PlayStation 3 Super Slim",
+				"PlayStation Three"
+			],
+			"explain": {
+				"standard": "First console to play games from Blu-ray discs, and the first with an HDMI socket for sharp pictures on new TVs"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_3",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "PlayStation 3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wii",
+			"label": "Wii",
+			"wikidata": "Q8079",
+			"aliases": [
+				"Wii Mini",
+				"Wiii",
+				"Wii Family Edition",
+				"Nintendo Revolution"
+			],
+			"explain": {
+				"standard": "Its motion-sensing remote drew a much broader audience to consoles, though it put off many keen gamers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wii",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Wii"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zeebo",
+			"label": "Zeebo",
+			"wikidata": "Q184372",
+			"aliases": [],
+			"explain": {
+				"standard": "A console for developing countries such as Brazil and Mexico, with a built-in 3G modem for going online"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zeebo",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Zeebo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wii-u",
+			"label": "Wii U",
+			"wikidata": "Q56942",
+			"aliases": [
+				"Wi U"
+			],
+			"explain": {
+				"standard": "Its main controller had a touchscreen built in, but the console flopped and became the home console Nintendo sold least of"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wii_U",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Wii U"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-4",
+			"label": "PlayStation 4",
+			"wikidata": "Q5014725",
+			"aliases": [
+				"PS4",
+				"PS4 Pro",
+				"PlayStation 4 Pro",
+				"PS4 Slim",
+				"PlayStation 4 Slim",
+				"PlayStation Four"
+			],
+			"explain": {
+				"standard": "Its Share Play let a friend take over your game remotely over the internet, and it went on to sell more than 115 million"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_4",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "PlayStation 4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xbox-one",
+			"label": "Xbox One",
+			"wikidata": "Q13361286",
+			"aliases": [
+				"Xbox One S",
+				"Xbox One X",
+				"XB1",
+				"Xbone",
+				"Xbox 1"
+			],
+			"explain": {
+				"standard": "Microsoft's third Xbox came with an improved Kinect motion camera and could record and share clips of your play"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xbox_One",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Xbox One"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-switch",
+			"label": "Nintendo Switch",
+			"wikidata": "Q19610114",
+			"aliases": [
+				"Switch Lite",
+				"Switch OLED",
+				"Switch OLED Model"
+			],
+			"explain": {
+				"standard": "It works as a handheld or, in its dock, on a TV, and its Joy-Con controllers detach from the screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_Switch",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Nintendo Switch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xbox-series-x-and-s",
+			"label": "Xbox Series X/S",
+			"wikidata": "Q98973368",
+			"aliases": [
+				"Xbox Series X",
+				"Xbox Series S",
+				"Series X",
+				"Series S",
+				"Xbox Series",
+				"XSX",
+				"XSS",
+				"Xbox Series X and S",
+				"Xbox X",
+				"Xbox S",
+				"Xbox X/S"
+			],
+			"explain": {
+				"standard": "Two models share one name: the stronger Series X, and the cheaper Series S, which has no disc drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xbox_Series_X_and_Series_S",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Xbox Series X and Series S"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-5",
+			"label": "PlayStation 5",
+			"wikidata": "Q63184502",
+			"aliases": [
+				"PS5",
+				"PS5 Pro",
+				"PS5 Slim",
+				"PlayStation 5 Pro",
+				"PlayStation 5 Slim",
+				"PS5 Digital Edition",
+				"PS5 Digital",
+				"PlayStation 5 Digital Edition",
+				"PlayStation 5 Digital",
+				"PlayStation Five"
+			],
+			"explain": {
+				"standard": "Its controller can make you feel the game through fine vibrations, and a fast solid-state drive speeds up loading"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_5",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "PlayStation 5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evercade",
+			"label": "Evercade",
+			"wikidata": "Q74408971",
+			"aliases": [
+				"Evercade VS",
+				"Evercade EXP",
+				"Evercade EXP-R"
+			],
+			"explain": {
+				"standard": "A British retro machine whose cartridges each hold a bundle of re-created old games, with a TV version that followed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Evercade",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Evercade"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nex-playground",
+			"label": "Nex Playground",
+			"wikidata": "Q131686109",
+			"aliases": [],
+			"explain": {
+				"standard": "A built-in camera tracks your movements to encourage active play indoors, and it is aimed at family audiences"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nex_Playground",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Nex Playground"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-switch-2",
+			"label": "Nintendo Switch 2",
+			"wikidata": "Q122761124",
+			"aliases": [],
+			"explain": {
+				"standard": "Its Joy-Con 2 controllers hold on to the screen with magnets, and like the original it also works on a TV"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_Switch_2",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "Nintendo Switch 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-vcs",
+			"label": "Atari VCS (2021)",
+			"wikidata": "Q41168744",
+			"aliases": [
+				"Ataribox",
+				"Project Ataribox"
+			],
+			"explain": {
+				"standard": "First called the Ataribox, it has its own Atari system and can install games made for Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_VCS_(2021_console)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Atari VCS (2021 console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steam-machine",
+			"label": "Steam Machine",
+			"wikidata": "Q136769190",
+			"aliases": [
+				"Steam Machines",
+				"GabeCube"
+			],
+			"explain": {
+				"standard": "Valve's cube-shaped gaming computer, nicknamed the GabeCube; its base price passed US$1,000 as memory chip costs rose"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steam_Machine",
+			"facts": {
+				"year": 2026
+			},
+			"lookup": {
+				"wiki": "Steam Machine"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leaptv",
+			"label": "LeapTV",
+			"wikidata": "Q60767182",
+			"aliases": [],
+			"explain": {
+				"standard": "A learning console for young children that uses a motion-sensing camera to follow their movements"
+			},
+			"link": "https://en.wikipedia.org/wiki/LeapTV",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "LeapTV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "polymega",
+			"label": "Polymega",
+			"wikidata": "Q112039846",
+			"aliases": [
+				"RetroBlox"
+			],
+			"explain": {
+				"standard": "The original discs and cartridges of many older systems, such as the PlayStation and Saturn, run on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polymega",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Polymega"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ouya",
+			"label": "Ouya",
+			"wikidata": "Q1391641",
+			"aliases": [],
+			"explain": {
+				"standard": "An Android-based little box for the TV, paid for by a Kickstarter that raised US$8.5 million before launch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ouya",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Ouya"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-tv",
+			"label": "PlayStation TV",
+			"wikidata": "Q14918005",
+			"aliases": [
+				"PS Vita TV",
+				"PlayStation Vita TV",
+				"PSTV",
+				"Vita TV"
+			],
+			"explain": {
+				"standard": "A small box that plays Vita games on a television; in Japan it was called the PlayStation Vita TV"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_TV",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "PlayStation TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gamestick",
+			"label": "GameStick",
+			"wikidata": "Q13422025",
+			"aliases": [],
+			"explain": {
+				"standard": "A games console the size of a USB stick that plugs straight into a TV's HDMI socket"
+			},
+			"link": "https://en.wikipedia.org/wiki/GameStick",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "GameStick"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mojo",
+			"label": "MOJO",
+			"wikidata": "Q15059982",
+			"aliases": [
+				"Mad Catz MOJO"
+			],
+			"explain": {
+				"standard": "Mad Catz's Android-based little box for the TV, released at the end of 2013, that could play any game made for Android"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mojo_(microconsole)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Mojo (microconsole)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ique-player",
+			"label": "iQue Player",
+			"wikidata": "Q285025",
+			"aliases": [],
+			"explain": {
+				"standard": "A Nintendo 64 built into a controller, sold only in mainland China, where traditional consoles were banned"
+			},
+			"link": "https://en.wikipedia.org/wiki/IQue_Player",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "IQue Player"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microvision",
+			"label": "Microvision",
+			"wikidata": "Q1475303",
+			"aliases": [
+				"Milton Bradley Microvision",
+				"MB Microvision"
+			],
+			"explain": {
+				"standard": "The first handheld to use interchangeable cartridges, each carrying its own processor, made by Milton Bradley"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microvision",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "Microvision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "entex-select-a-game",
+			"label": "Entex Select-A-Game",
+			"wikidata": "Q5380510",
+			"aliases": [
+				"Select-A-Game"
+			],
+			"explain": {
+				"standard": "It got only six games before its maker moved on to the Adventure Vision"
+			},
+			"link": "https://en.wikipedia.org/wiki/Entex_Select-A-Game",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "Entex Select-A-Game"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adventure-vision",
+			"label": "Entex Adventure Vision",
+			"wikidata": "Q379965",
+			"aliases": [
+				"Adventure Vision"
+			],
+			"explain": {
+				"standard": "Its built-in screen shows only red pixels, and just four games came out for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Entex_Adventure_Vision",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Entex Adventure Vision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "palmtex",
+			"label": "Palmtex Portable Videogame System",
+			"wikidata": "Q58823058",
+			"aliases": [
+				"Super Micro",
+				"PVS",
+				"Palmtex"
+			],
+			"explain": {
+				"standard": "Its screen was so dark that a clip-on light box, the LightPak, was sold for it, and the console was later renamed the Super Micro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palmtex_Portable_Videogame_System",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Palmtex Portable Videogame System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-pocket-computer",
+			"label": "Epoch Game Pocket Computer",
+			"wikidata": "Q840865",
+			"aliases": [
+				"Game Pokekon",
+				"Pokekon"
+			],
+			"explain": {
+				"standard": "Priced close to a Famicom, it sold badly and only seven games were made for it, with a puzzle game and paint program built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Epoch_Game_Pocket_Computer",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Epoch Game Pocket Computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digi-casse",
+			"label": "Digi Casse",
+			"wikidata": "Q60763054",
+			"aliases": [],
+			"explain": {
+				"standard": "Only eight games are known for it, and every console came with two of them in the box"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digi_Casse",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Digi Casse"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-boy",
+			"label": "Game Boy",
+			"wikidata": "Q186437",
+			"aliases": [
+				"Game Boy Pocket",
+				"Game Boy Light",
+				"Original Game Boy",
+				"DMG-01"
+			],
+			"explain": {
+				"standard": "Bundled with Tetris, it won over people who did not play games, as its low price and long battery life outweighed its plain screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Boy",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Game Boy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-lynx",
+			"label": "Atari Lynx",
+			"wikidata": "Q753657",
+			"aliases": [
+				"Lynx II"
+			],
+			"explain": {
+				"standard": "The first handheld with a colour screen, released in the same year as the Game Boy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_Lynx",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Atari Lynx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-gear",
+			"label": "Game Gear",
+			"wikidata": "Q751719",
+			"aliases": [],
+			"explain": {
+				"standard": "Its full-colour backlit screen beat the Game Boy's, but six AA batteries lasted only three to five hours"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Gear",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Game Gear"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turboexpress",
+			"label": "TurboExpress",
+			"wikidata": "Q966193",
+			"aliases": [
+				"PC Engine GT",
+				"TurboExpress Handheld Entertainment System"
+			],
+			"explain": {
+				"standard": "A handheld version of NEC's TurboGrafx-16 that played the home console's own games, sold in Japan as the PC Engine GT"
+			},
+			"link": "https://en.wikipedia.org/wiki/TurboExpress",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "TurboExpress"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gamate",
+			"label": "Gamate",
+			"wikidata": "Q2395462",
+			"aliases": [],
+			"explain": {
+				"standard": "The first of the many Game Boy rivals, and unusually well built, with a heft and solidity close to Nintendo's own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gamate",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Gamate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-master",
+			"label": "Hartung Game Master",
+			"wikidata": "Q5675347",
+			"aliases": [
+				"Game Master",
+				"Systema 2000"
+			],
+			"explain": {
+				"standard": "Styled like the Game Gear rather than the Game Boy it competed with, and sold in Britain by a maker of cheap LCD games as the Systema 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Master_(console)",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Game Master (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "watara-supervision",
+			"label": "Watara Supervision",
+			"wikidata": "Q732683",
+			"aliases": [
+				"Supervision",
+				"QuickShot Supervision"
+			],
+			"explain": {
+				"standard": "A cut-price Game Boy rival that could link to a TV to show four colours, much as Nintendo's Super Game Boy did"
+			},
+			"link": "https://en.wikipedia.org/wiki/Watara_Supervision",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Watara Supervision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mega-duck",
+			"label": "Mega Duck",
+			"wikidata": "Q733136",
+			"aliases": [
+				"Cougar Boy"
+			],
+			"explain": {
+				"standard": "Sold as both the Mega Duck and the Cougar Boy, with the same games under each name, some even opening with the Mega Duck logo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mega_Duck",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Mega Duck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sega-nomad",
+			"label": "Sega Nomad",
+			"wikidata": "Q540868",
+			"aliases": [
+				"Genesis Nomad"
+			],
+			"explain": {
+				"standard": "A portable Genesis that ran the home console's own cartridges, sold only in North America"
+			},
+			"link": "https://en.wikipedia.org/wiki/Genesis_Nomad",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Genesis Nomad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "design-master-senshi",
+			"label": "Design Master Denshi Mangajuku",
+			"wikidata": "Q18149876",
+			"aliases": [
+				"Design Master Senshi Mangajukuu",
+				"Design Master Senshi Mangajuku",
+				"Denshi Mangajuku"
+			],
+			"explain": {
+				"standard": "A touchscreen handheld, sold in Japan as the follow-up to the Digi Casse"
+			},
+			"link": "https://en.wikipedia.org/wiki/Design_Master_Denshi_Mangajuku",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Design Master Denshi Mangajuku"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-com",
+			"label": "Game.com",
+			"wikidata": "Q2498396",
+			"aliases": [
+				"Game.com Pocket Pro"
+			],
+			"explain": {
+				"standard": "A handheld with a touchscreen and early internet features, aimed at older players"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game.com",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Game.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-boy-color",
+			"label": "Game Boy Color",
+			"wikidata": "Q203992",
+			"aliases": [
+				"GBC",
+				"Game Boy Colour"
+			],
+			"explain": {
+				"standard": "A Game Boy with a colour screen that could still play the older Game Boy cartridges"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Boy_Color",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Game Boy Color"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neo-geo-pocket",
+			"label": "Neo Geo Pocket",
+			"wikidata": "Q1977455",
+			"aliases": [
+				"Neo Geo Pocket Color",
+				"NGP",
+				"NGPC",
+				"New Neo Geo Pocket Color"
+			],
+			"explain": {
+				"standard": "It launched as a black-and-white model and was quickly replaced by a colour version that played the same games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neo_Geo_Pocket",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Neo Geo Pocket"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wonderswan",
+			"label": "WonderSwan",
+			"wikidata": "Q1065792",
+			"aliases": [
+				"WonderSwan Color",
+				"SwanCrystal"
+			],
+			"explain": {
+				"standard": "Made with Gunpei Yokoi's company, it was the last hardware he worked on"
+			},
+			"link": "https://en.wikipedia.org/wiki/WonderSwan",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "WonderSwan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybiko",
+			"label": "Cybiko",
+			"wikidata": "Q1147227",
+			"aliases": [],
+			"explain": {
+				"standard": "Made for teenagers, it let owners near each other chat by text over its own radio, from up to about 100 metres apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cybiko",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Cybiko"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-boy-advance",
+			"label": "Game Boy Advance",
+			"wikidata": "Q188642",
+			"aliases": [
+				"GBA",
+				"Game Boy Advance SP",
+				"GBA SP",
+				"Game Boy Micro"
+			],
+			"explain": {
+				"standard": "A big step up from the Game Boy Color, and it could still play the older games too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Boy_Advance",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Game Boy Advance"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gp32",
+			"label": "GP32",
+			"wikidata": "Q426119",
+			"aliases": [],
+			"explain": {
+				"standard": "Game Park charged no royalties, so hobbyists and small studios made free games and programs that imitate older consoles for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/GP32",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "GP32"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pece",
+			"label": "P/ECE",
+			"wikidata": "Q11238715",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese handheld built on open hardware, with games loaded onto it from a computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles#List",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "n-gage",
+			"label": "N-Gage",
+			"wikidata": "Q336434",
+			"aliases": [
+				"N-Gage QD"
+			],
+			"explain": {
+				"standard": "Mocked as the 'taco phone' for its shape, it was awkward enough that changing a game meant removing part of the phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/N-Gage",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "N-Gage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gameking",
+			"label": "GameKing",
+			"wikidata": "Q3183771",
+			"aliases": [],
+			"explain": {
+				"standard": "Its second model showed a fixed colour picture behind the screen, a trick to make a black-and-white display look coloured"
+			},
+			"link": "https://en.wikipedia.org/wiki/GameKing",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "GameKing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tapwave-zodiac",
+			"label": "Tapwave Zodiac",
+			"wikidata": "Q523532",
+			"aliases": [
+				"Zodiac"
+			],
+			"explain": {
+				"standard": "Started by former Palm staff, it won many gadget awards, but a lack of money and the PSP and DS ended Tapwave in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tapwave_Zodiac",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Tapwave Zodiac"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-ds",
+			"label": "Nintendo DS",
+			"wikidata": "Q170323",
+			"aliases": [
+				"DS",
+				"NDS",
+				"DS Lite",
+				"DSi",
+				"DSi XL"
+			],
+			"explain": {
+				"standard": "A foldable handheld with two screens, the lower one a touchscreen; DS stands for Dual Screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_DS",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Nintendo DS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-portable",
+			"label": "PlayStation Portable",
+			"wikidata": "Q170325",
+			"aliases": [
+				"PSP",
+				"PSP Go",
+				"PSP Street",
+				"PSP 1000",
+				"PSP 2000",
+				"PSP 3000",
+				"PSP E1000",
+				"PSP Slim",
+				"PlayStation Portable Slim",
+				"PSPP"
+			],
+			"explain": {
+				"standard": "Sony's first handheld, which sold over 80 million, the most of any handheld not made by Nintendo"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_Portable",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "PlayStation Portable"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gizmondo",
+			"label": "Gizmondo",
+			"wikidata": "Q909005",
+			"aliases": [],
+			"explain": {
+				"standard": "A launch party and a Le Mans entry cost millions, and a better model announced weeks before its US launch may have put buyers off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gizmondo",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Gizmondo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gp2x",
+			"label": "GP2X",
+			"wikidata": "Q907531",
+			"aliases": [],
+			"explain": {
+				"standard": "Made to play music and video as well as games, with open software anyone could write for, but sold only in South Korea"
+			},
+			"link": "https://en.wikipedia.org/wiki/GP2X",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "GP2X"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dingoo-a320",
+			"label": "Dingoo A320",
+			"wikidata": "Q935719",
+			"aliases": [
+				"Dingoo"
+			],
+			"explain": {
+				"standard": "A Chinese handheld that also played music, video and radio, and sold over a million units"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dingoo",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Dingoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gp2x-wiz",
+			"label": "GP2X Wiz",
+			"wikidata": "Q930260",
+			"aliases": [],
+			"explain": {
+				"standard": "The first console from its maker to go on sale outside South Korea, with a small touchscreen"
+			},
+			"link": "https://en.wikipedia.org/wiki/GP2X_Wiz",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "GP2X Wiz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pandora",
+			"label": "Pandora",
+			"wikidata": "Q225009",
+			"aliases": [
+				"OpenPandora"
+			],
+			"explain": {
+				"standard": "A handheld built by fans from the GP32 and GP2X communities, aimed at running free software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pandora_(computer)",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Pandora (computer)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "caanoo",
+			"label": "Caanoo",
+			"wikidata": "Q1132204",
+			"aliases": [
+				"GP2X Caanoo"
+			],
+			"explain": {
+				"standard": "An open-source handheld that cost about US$150 and sold across Europe but never reached shops in North America"
+			},
+			"link": "https://en.wikipedia.org/wiki/Caanoo",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Caanoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nintendo-3ds",
+			"label": "Nintendo 3DS",
+			"wikidata": "Q203597",
+			"aliases": [
+				"3DS XL",
+				"New 3DS",
+				"New 3DS XL",
+				"2DS",
+				"New 2DS XL",
+				"New Nintendo 3DS",
+				"New Nintendo 3DS XL",
+				"New Nintendo 2DS XL"
+			],
+			"explain": {
+				"standard": "3D pictures appear on its top screen without needing special glasses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nintendo_3DS",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Nintendo 3DS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-vita",
+			"label": "PlayStation Vita",
+			"wikidata": "Q188808",
+			"aliases": [
+				"PS Vita",
+				"Vita",
+				"PS Vita Slim",
+				"PlayStation Vita Slim",
+				"PS Vita 2000",
+				"Vita 2000",
+				"Vita Slim"
+			],
+			"explain": {
+				"standard": "A touchscreen on the front and a touchpad on the back meant games could be touched from either side"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_Vita",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "PlayStation Vita"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neo-geo-x",
+			"label": "Neo Geo X",
+			"wikidata": "Q1186868",
+			"aliases": [],
+			"explain": {
+				"standard": "A Neo Geo tribute that came with 20 built-in games and took extra games on cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neo_Geo_X",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Neo Geo X"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-gadget",
+			"label": "Game Gadget",
+			"wikidata": "Q5519854",
+			"aliases": [],
+			"explain": {
+				"standard": "An open-source handheld, first developed in Britain, that plays music and video and can also read text books aloud"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_Gadget",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Game Gadget"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gcw-zero",
+			"label": "GCW Zero",
+			"wikidata": "Q16638273",
+			"aliases": [],
+			"explain": {
+				"standard": "A handheld paid for through Kickstarter and built for home-made games and for programs that imitate older consoles"
+			},
+			"link": "https://en.wikipedia.org/wiki/GCW_Zero",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "GCW Zero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nvidia-shield-portable",
+			"label": "Nvidia Shield Portable",
+			"wikidata": "Q27076301",
+			"aliases": [
+				"Shield Portable"
+			],
+			"explain": {
+				"standard": "A handheld shaped like an Xbox 360 controller, with a flip-up 5-inch screen, running Android"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nvidia_Shield_Portable",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Nvidia Shield Portable"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gpd-xd",
+			"label": "GPD XD",
+			"wikidata": "Q30592482",
+			"aliases": [],
+			"explain": {
+				"standard": "Sold mainly for running programs that imitate older consoles, up to the Dreamcast and Nintendo DS, though not always well"
+			},
+			"link": "https://en.wikipedia.org/wiki/GPD_XD",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "GPD XD"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arduboy",
+			"label": "Arduboy",
+			"wikidata": "Q25389541",
+			"aliases": [],
+			"explain": {
+				"standard": "A tiny handheld game console built on the open Arduino platform, with software anyone can read and change"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arduboy",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Arduboy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gpd-win",
+			"label": "GPD Win",
+			"wikidata": "Q27983315",
+			"aliases": [],
+			"explain": {
+				"standard": "A pocket device that runs Windows and has both a keyboard and game controls"
+			},
+			"link": "https://en.wikipedia.org/wiki/GPD_Win",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "GPD Win"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "analogue-pocket",
+			"label": "Analogue Pocket",
+			"wikidata": "Q85741461",
+			"aliases": [],
+			"explain": {
+				"standard": "Its special chips copy the hardware of older handhelds, so it plays their original cartridges"
+			},
+			"link": "https://en.wikipedia.org/wiki/Analogue_Pocket",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Analogue Pocket"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "steam-deck",
+			"label": "Steam Deck",
+			"wikidata": "Q107542665",
+			"aliases": [
+				"Steam Deck OLED",
+				"SDeck"
+			],
+			"explain": {
+				"standard": "Valve's follow-up to its 2015 Steam Machines, which relied on other makers; this time Valve built the whole thing itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Steam_Deck",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Steam Deck"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playdate",
+			"label": "Playdate",
+			"wikidata": "Q63993524",
+			"aliases": [],
+			"explain": {
+				"standard": "A handheld with a black-and-white screen and a crank on the side that games use as a control"
+			},
+			"link": "https://en.wikipedia.org/wiki/Playdate_(console)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Playdate (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thumby",
+			"label": "Thumby",
+			"wikidata": "Q111990345",
+			"aliases": [],
+			"explain": {
+				"standard": "A tiny handheld from TinyCircuits, funded on Kickstarter, that measures only 1.2 by 0.7 inches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thumby_(console)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Thumby (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rog-ally",
+			"label": "ROG Ally",
+			"wikidata": "Q117409295",
+			"aliases": [
+				"ROG Ally X"
+			],
+			"explain": {
+				"standard": "It runs Windows 11 and, with a dock or dongle, plugs into a TV or monitor to work like a desktop computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Asus_ROG_Ally",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Asus ROG Ally"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rog-xbox-ally",
+			"label": "ROG Xbox Ally",
+			"wikidata": "Q134739802",
+			"aliases": [
+				"ROG Xbox Ally X",
+				"Xbox Ally",
+				"Xbox Ally X"
+			],
+			"explain": {
+				"standard": "Made by Asus together with Microsoft, in a standard model and a dearer Ally X with a faster chip and more memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/ROG_Xbox_Ally",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "ROG Xbox Ally"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "legion-go",
+			"label": "Lenovo Legion Go",
+			"wikidata": "Q121722630",
+			"aliases": [
+				"Legion Go 2"
+			],
+			"explain": {
+				"standard": "Its controllers come off the main body, which takes its weight down from 854 grams to 650 grams"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lenovo_Legion_Go",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Lenovo Legion Go"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "msi-claw",
+			"label": "MSI Claw",
+			"wikidata": "Q124252480",
+			"aliases": [
+				"MSI Claw A1M",
+				"Claw A1M"
+			],
+			"explain": {
+				"standard": "It ran on Intel Core Ultra chips, where rivals such as the Steam Deck and ROG Ally use AMD ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/MSI_Claw_A1M",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "MSI Claw A1M"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tecno-pocket-go",
+			"label": "Tecno Pocket Go",
+			"wikidata": "Q130783996",
+			"aliases": [],
+			"explain": {
+				"standard": "A Windows 11 handheld gaming PC with an AMD Ryzen 7 chip, made by Tecno, a smartphone maker"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_handheld_game_consoles#List",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "virtual-boy",
+			"label": "Virtual Boy",
+			"wikidata": "Q164651",
+			"aliases": [],
+			"explain": {
+				"standard": "A red-and-black 3D display that you look into like a pair of binoculars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virtual_Boy",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Virtual Boy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pokemon-mini",
+			"label": "Pokémon Mini",
+			"wikidata": "Q1759168",
+			"aliases": [],
+			"explain": {
+				"standard": "Nintendo's least expensive console and its smallest with changeable cartridges, with a shake sensor that let it count steps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pokémon_Mini",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Pokémon Mini"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "r-zone",
+			"label": "R-Zone",
+			"wikidata": "Q7273280",
+			"aliases": [],
+			"explain": {
+				"standard": "Worn on the head at first: each cartridge held its own small screen, seen as a reflection in a mirror in front of one eye"
+			},
+			"link": "https://en.wikipedia.org/wiki/R-Zone",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "R-Zone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leapster",
+			"label": "Leapster",
+			"wikidata": "Q6509976",
+			"aliases": [
+				"Leapster Learning Game System"
+			],
+			"explain": {
+				"standard": "A learning handheld for children aged 4 to 10, with games that teach letters, sums and animal facts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leapster",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Leapster"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leapfrog-didj",
+			"label": "LeapFrog Didj",
+			"wikidata": "Q6509960",
+			"aliases": [
+				"Didj"
+			],
+			"explain": {
+				"standard": "Its educational games for children used licensed characters from Disney, Nickelodeon and Marvel"
+			},
+			"link": "https://en.wikipedia.org/wiki/LeapFrog_Didj",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "LeapFrog Didj"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pocketstation",
+			"label": "PocketStation",
+			"wikidata": "Q1147129",
+			"aliases": [],
+			"explain": {
+				"standard": "A PlayStation memory card for Japan with its own small screen and buttons, so it could play games itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/PocketStation",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "PocketStation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "video-information-system",
+			"label": "Video Information System",
+			"wikidata": "Q7682528",
+			"aliases": [
+				"Memorex VIS",
+				"Tandy VIS",
+				"VIS"
+			],
+			"explain": {
+				"standard": "Sold only at Radio Shack and similar to the CD-i and CDTV, it reportedly sold just about 11,000 units"
+			},
+			"link": "https://en.wikipedia.org/wiki/Video_Information_System",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Video Information System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terebikko",
+			"label": "Terebikko",
+			"wikidata": "Q3518305",
+			"aliases": [
+				"See 'n Say Video Phone"
+			],
+			"explain": {
+				"standard": "It played games from VHS tapes, and a year later in the US it was sold as a toy video phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terebikko",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Terebikko"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "video-challenger",
+			"label": "Video Challenger",
+			"wikidata": "Q11330849",
+			"aliases": [],
+			"explain": {
+				"standard": "It played video tapes, with players shooting at targets on screen with a ray gun"
+			},
+			"link": "https://en.wikipedia.org/wiki/Video_Challenger",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Video Challenger"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "view-master-interactive-vision",
+			"label": "View-Master Interactive Vision",
+			"wikidata": "Q7928734",
+			"aliases": [
+				"Interactive Vision"
+			],
+			"explain": {
+				"standard": "A VHS-tape system whose Sesame Street and Muppet Show games let the player's choices change the sound and pictures"
+			},
+			"link": "https://en.wikipedia.org/wiki/View-Master_Interactive_Vision",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "View-Master Interactive Vision"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cps-changer",
+			"label": "CPS Changer",
+			"wikidata": null,
+			"aliases": [
+				"Capcom Power System Changer",
+				"CP System Changer"
+			],
+			"explain": {
+				"standard": "An attempt to sell Capcom's arcade games for home use; only 1,000 units were made at first"
+			},
+			"link": "https://en.wikipedia.org/wiki/CP_System#Capcom_Power_System_Changer",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "playstation-classic",
+			"label": "PlayStation Classic",
+			"wikidata": "Q56668812",
+			"aliases": [
+				"PS Classic",
+				"PS1 Classic"
+			],
+			"explain": {
+				"standard": "A mini PlayStation with its games built in, panned by critics for a weak game list and a high price"
+			},
+			"link": "https://en.wikipedia.org/wiki/PlayStation_Classic",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "PlayStation Classic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nes-classic-edition",
+			"label": "NES Classic Edition",
+			"wikidata": "Q26706777",
+			"aliases": [
+				"NES Classic",
+				"NES Mini",
+				"Nintendo Classic Mini",
+				"Famicom Mini",
+				"Nintendo Classic Mini Family Computer"
+			],
+			"explain": {
+				"standard": "A miniature NES with 30 games built in, each with a save-anywhere feature"
+			},
+			"link": "https://en.wikipedia.org/wiki/NES_Classic_Edition",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "NES Classic Edition"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "snes-classic-edition",
+			"label": "Super NES Classic Edition",
+			"wikidata": "Q30827691",
+			"aliases": [
+				"SNES Classic",
+				"SNES Classic Edition",
+				"SNES Mini",
+				"Super NES Classic",
+				"Super Famicom Mini"
+			],
+			"explain": {
+				"standard": "A miniature Super Nintendo with 21 games built in, and the place where Star Fox 2 finally came out officially"
+			},
+			"link": "https://en.wikipedia.org/wiki/Super_NES_Classic_Edition",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Super NES Classic Edition"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "genesis-mini",
+			"label": "Sega Genesis Mini",
+			"wikidata": "Q62603091",
+			"aliases": [
+				"Genesis Mini",
+				"Mega Drive Mini",
+				"Sega Mega Drive Mini"
+			],
+			"explain": {
+				"standard": "A miniature Genesis with 42 built-in games run by emulation; a later sequel added Sega CD games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sega_Genesis_Mini",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Sega Genesis Mini"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-flashback",
+			"label": "Atari Flashback",
+			"wikidata": "Q753622",
+			"aliases": [
+				"Flashback",
+				"Atari Flashback 8"
+			],
+			"explain": {
+				"standard": "A long-running line of Atari 2600 versions that plug in and play, with games built in, later made by AtGames under licence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_Flashback",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Atari Flashback"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-2600-plus",
+			"label": "Atari 2600+",
+			"wikidata": "Q122210372",
+			"aliases": [],
+			"explain": {
+				"standard": "A smaller copy of the woodgrain Atari 2600 that plays original 2600 cartridges and 7800 ones too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_2600+",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Atari 2600+"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coleco-telstar",
+			"label": "Coleco Telstar",
+			"wikidata": "Q1064163",
+			"aliases": [
+				"Telstar"
+			],
+			"explain": {
+				"standard": "Fourteen Pong-style machines in one series; the first sold about a million and was built around a single game chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coleco_Telstar_series",
+			"facts": {
+				"year": 1976
+			},
+			"lookup": {
+				"wiki": "Coleco Telstar series"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "color-tv-game",
+			"label": "Color TV-Game",
+			"wikidata": "Q1073032",
+			"aliases": [
+				"Nintendo Color TV-Game"
+			],
+			"explain": {
+				"standard": "Nintendo's first video game machine, sold only in Japan as five models; the first four sold three million units"
+			},
+			"link": "https://en.wikipedia.org/wiki/Color_TV-Game",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "Color TV-Game"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-tv",
+			"label": "Apple TV",
+			"wikidata": "Q270285",
+			"aliases": [
+				"Apple TV 4K",
+				"Apple TV HD"
+			],
+			"explain": {
+				"standard": "The games industry saw it as a possible rival to small consoles, and from its 2015 model it ran other firms' games from an App Store"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_TV_(device)",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Apple TV (device)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nvidia-shield-tv",
+			"label": "Nvidia Shield TV",
+			"wikidata": "Q19605735",
+			"aliases": [
+				"Shield TV",
+				"Shield Android TV",
+				"Shield TV Pro",
+				"Nvidia Shield",
+				"Shield"
+			],
+			"explain": {
+				"standard": "An Android TV box first marketed as a games machine that plays downloads and streams PC games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nvidia_Shield_TV",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Nvidia Shield TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-fire-tv",
+			"label": "Amazon Fire TV",
+			"wikidata": "Q16203668",
+			"aliases": [
+				"Fire TV",
+				"Fire TV Stick",
+				"Firestick",
+				"Fire TV Cube"
+			],
+			"explain": {
+				"standard": "A streaming box that also plays games with its remote or a game controller, and launched in 2014 with the game Sev Zero"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Fire_TV",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Amazon Fire TV"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexus-player",
+			"label": "Nexus Player",
+			"wikidata": "Q18290165",
+			"aliases": [],
+			"explain": {
+				"standard": "Made with Intel and Asus, it was the first device to run Android TV and took an Asus gamepad; sales ended in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nexus_Player",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Nexus Player"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ayaneo-2",
+			"label": "Ayaneo 2",
+			"wikidata": "Q116055728",
+			"aliases": [],
+			"explain": {
+				"standard": "A handheld that runs Windows 11 and plays PC games, sold as a rival to Valve's Steam Deck and to the Asus ROG Ally"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ayaneo_2",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Ayaneo 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "logitech-g-cloud",
+			"label": "Logitech G Cloud",
+			"wikidata": "Q114222973",
+			"aliases": [
+				"G Cloud"
+			],
+			"explain": {
+				"standard": "Made with Tencent Games, it streams games through GeForce Now, Xbox Cloud Gaming or Steam Link, and reviewers found its US$350 price steep"
+			},
+			"link": "https://en.wikipedia.org/wiki/Logitech_G_Cloud",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Logitech G Cloud"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ayn-odin",
+			"label": "Ayn Odin",
+			"wikidata": "Q112189963",
+			"aliases": [
+				"Odin",
+				"Ayn Odin 2",
+				"Odin 2",
+				"Ayn Odin Lite",
+				"Ayn Odin Pro"
+			],
+			"explain": {
+				"standard": "A crowdfunded Android handheld sold in Lite, Base and Pro versions, praised for its power for the price"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ayn_Odin",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Ayn Odin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "retroid-pocket-2",
+			"label": "Retroid Pocket 2",
+			"wikidata": "Q110588891",
+			"aliases": [
+				"Retroid Pocket",
+				"Retroid Pocket 2+",
+				"Retroid Pocket 2S"
+			],
+			"explain": {
+				"standard": "A cheap Android handheld with no slot for cartridges or discs, so players load old games from files they supply"
+			},
+			"link": "https://en.wikipedia.org/wiki/Retroid_Pocket_2",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Retroid Pocket 2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anbernic-rg351",
+			"label": "Anbernic RG351",
+			"wikidata": "Q109170709",
+			"aliases": [
+				"RG351",
+				"RG351P",
+				"RG351M",
+				"RG351V",
+				"RG351MP"
+			],
+			"explain": {
+				"standard": "A handheld that loads games from a memory card, offered with a choice of casings and screens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anbernic_RG351",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Anbernic RG351"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anbernic-rg552",
+			"label": "Anbernic RG552",
+			"wikidata": "Q112058782",
+			"aliases": [
+				"RG552"
+			],
+			"explain": {
+				"standard": "A larger Anbernic handheld, about the size of a Switch Lite, that can start up in either of two operating systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anbernic_RG552",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Anbernic RG552"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "anbernic-rg35xxsp",
+			"label": "Anbernic RG35XXSP",
+			"wikidata": "Q128812263",
+			"aliases": [
+				"RG35XXSP"
+			],
+			"explain": {
+				"standard": "A handheld styled like the Game Boy Advance SP that plays old games from a memory card"
+			},
+			"link": "https://en.wikipedia.org/wiki/Anbernic_RG35XXSP",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Anbernic RG35XXSP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dendy",
+			"label": "Dendy",
+			"wikidata": "Q2994828",
+			"aliases": [],
+			"explain": {
+				"standard": "An unofficial Nintendo copy that, with no official NES sold there, grew so popular in Russia that its name was used for other consoles too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dendy",
+			"facts": {
+				"year": 1992
+			},
+			"lookup": {
+				"wiki": "Dendy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pegasus",
+			"label": "Pegasus",
+			"wikidata": "Q7160551",
+			"aliases": [
+				"Super Pegasus",
+				"Pegasus IQ-502"
+			],
+			"explain": {
+				"standard": "A Famicom copy sold in Poland, the Czech Republic, Indonesia and parts of ex-Yugoslavia in the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pegasus_(console)",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Pegasus (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "home-pong",
+			"label": "Home Pong",
+			"wikidata": "Q6390435",
+			"aliases": [
+				"Atari Home Pong",
+				"Atari Pong"
+			],
+			"explain": {
+				"standard": "Sold only through Sears at Christmas 1975, it became Sears' most successful product of the time and set off a wave of clones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pong#Home_version",
+			"facts": {
+				"year": 1975
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rdi-halcyon",
+			"label": "Halcyon",
+			"wikidata": "Q5641195",
+			"aliases": [
+				"RDI Halcyon",
+				"RDI Video Systems Halcyon"
+			],
+			"explain": {
+				"standard": "It had to learn each player's voice and ran LaserDisc adventures by speech, but at about US$2,500 only a few were ever sold"
+			},
+			"link": "https://en.wikipedia.org/wiki/Halcyon_(console)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Halcyon (console)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-and-watch",
+			"label": "Game & Watch",
+			"wikidata": "Q215034",
+			"aliases": [
+				"Nintendo Game & Watch"
+			],
+			"explain": {
+				"standard": "Gunpei Yokoi dreamed it up after seeing a bored businessman fiddle with a calculator; it sold 43.4 million as Nintendo's first big hit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_%26_Watch",
+			"facts": {
+				"year": 1980
+			},
+			"lookup": {
+				"wiki": "Game & Watch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neo-geo-mini",
+			"label": "Neo Geo Mini",
+			"wikidata": "Q55535853",
+			"aliases": [],
+			"explain": {
+				"standard": "A miniature arcade cabinet with its own screen and 40 built-in SNK games, made for SNK's 40th anniversary"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neo_Geo#Neo_Geo_Mini",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thec64",
+			"label": "THEC64",
+			"wikidata": "Q114839989",
+			"aliases": [
+				"THEC64 Mini",
+				"C64 Mini",
+				"Commodore 64 Mini"
+			],
+			"explain": {
+				"standard": "Its name has no space because its British makers had no licence for Commodore's names, so the Commodore key became a THEC64 key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Commodore_64#THEC64_and_THEC64_Mini",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chromecast-ultra",
+			"label": "Chromecast Ultra",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A 4K streaming device that came with a controller in Stadia's Founder's Edition bundle, for the cloud gaming service Google dropped"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chromecast#Chromecast_Ultra",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "onlive-game-system",
+			"label": "OnLive Game System",
+			"wikidata": null,
+			"aliases": [
+				"OnLive",
+				"OnLive MicroConsole"
+			],
+			"explain": {
+				"standard": "A small box that joined a TV straight to the OnLive game streaming service, so no computer was needed, with up to four controllers"
+			},
+			"link": "https://en.wikipedia.org/wiki/OnLive#OnLive_Game_System",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xperia-play",
+			"label": "Xperia Play",
+			"wikidata": "Q762020",
+			"aliases": [
+				"Sony Ericsson Xperia Play",
+				"PlayStation Phone"
+			],
+			"explain": {
+				"standard": "A phone whose screen slid sideways to show a D-pad and PlayStation's four symbol buttons; it was first rumoured as a PlayStation Phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xperia_Play",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Xperia Play"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

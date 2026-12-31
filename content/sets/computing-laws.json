@@ -1,0 +1,781 @@
+{
+	"id": "computing-laws",
+	"title": "Laws and principles of computing named after a person",
+	"rule": "curated",
+	"scope": "A law, rule, principle or thesis of computing (hardware, software, networks, security, computer-human interaction or the Internet) whose name, in the title of its own English Wikipedia article or of the section that describes it, honours one or two particular people, as its article states; not a proven theorem, a design principle named for what it says, or a general adage whose article puts it outside computing.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "moores-law",
+			"label": "Moore's law",
+			"wikidata": "Q178655",
+			"aliases": [
+				"Moore"
+			],
+			"explain": {
+				"hard": "Gordon Moore's 1965 forecast of chip components doubling, revised in 1975 to every two years, which chipmakers then used to set targets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moore's_law",
+			"facts": {
+				"year": 1965,
+				"country": "US",
+				"namedAfter": "Gordon Moore"
+			},
+			"lookup": {
+				"wiki": "Moore's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moores-second-law",
+			"label": "Moore's second law",
+			"wikidata": "Q3258356",
+			"aliases": [
+				"Rock's law",
+				"Moore's 2nd law"
+			],
+			"explain": {
+				"hard": "The cost of building a chip fabrication plant doubles about every four years, the money-side partner of the transistor-count trend"
+			},
+			"link": "https://en.wikipedia.org/wiki/Moore's_second_law",
+			"facts": {
+				"country": "US",
+				"namedAfter": "Arthur Rock or Gordon Moore"
+			},
+			"lookup": {
+				"wiki": "Moore's second law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amdahls-law",
+			"label": "Amdahl's law",
+			"wikidata": "Q460419",
+			"aliases": [
+				"Amdahl"
+			],
+			"explain": {
+				"hard": "Caps the speedup from adding processors by the share of the work that must stay serial; presented at a 1967 conference"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amdahl's_law",
+			"facts": {
+				"year": 1967,
+				"country": "US",
+				"namedAfter": "Gene Amdahl"
+			},
+			"lookup": {
+				"wiki": "Amdahl's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gustafsons-law",
+			"label": "Gustafson's law",
+			"wikidata": "Q1276790",
+			"aliases": [
+				"Gustafson",
+				"Gustafson-Barsis's law"
+			],
+			"explain": {
+				"hard": "Answers Amdahl by letting the problem grow with the machine, so parallel speedup keeps scaling; published in 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gustafson's_law",
+			"facts": {
+				"year": 1988,
+				"country": "US",
+				"namedAfter": "John L. Gustafson and Edwin H. Barsis"
+			},
+			"lookup": {
+				"wiki": "Gustafson's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dennard-scaling",
+			"label": "Dennard scaling",
+			"wikidata": "Q17008889",
+			"aliases": [
+				"Dennard",
+				"MOSFET scaling",
+				"Dennard's law"
+			],
+			"explain": {
+				"hard": "Says that shrinking a transistor's dimensions and voltage together keeps its power density constant, drawn from a 1974 paper"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dennard_scaling",
+			"facts": {
+				"year": 1974,
+				"country": "US",
+				"namedAfter": "Robert H. Dennard"
+			},
+			"lookup": {
+				"wiki": "Dennard scaling"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "huangs-law",
+			"label": "Huang's law",
+			"wikidata": "Q99521057",
+			"aliases": [
+				"Huang"
+			],
+			"explain": {
+				"hard": "Jensen Huang remarked in 2018 that Nvidia's GPUs had grown 25-fold quicker in five years, against about tenfold from Moore's law"
+			},
+			"link": "https://en.wikipedia.org/wiki/Huang's_law",
+			"facts": {
+				"year": 2018,
+				"country": "TW",
+				"namedAfter": "Jensen Huang"
+			},
+			"lookup": {
+				"wiki": "Huang's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bells-law",
+			"label": "Bell's law of computer classes",
+			"wikidata": "Q4883071",
+			"aliases": [
+				"Bell",
+				"Bell's law",
+				"Bell's computer classes"
+			],
+			"explain": {
+				"hard": "Roughly every decade a cheaper new class of computer forms, from minicomputers to PCs, and can then displace the older classes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bell's_law_of_computer_classes",
+			"facts": {
+				"year": 1972,
+				"country": "US",
+				"namedAfter": "Gordon Bell"
+			},
+			"lookup": {
+				"wiki": "Bell's law of computer classes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wirths-law",
+			"label": "Wirth's law",
+			"wikidata": "Q1516845",
+			"aliases": [
+				"Wirth",
+				"Page's law"
+			],
+			"explain": {
+				"hard": "Complains that software slows down faster than hardware speeds up, argued in a 1995 article that called for leaner programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wirth's_law",
+			"facts": {
+				"year": 1995,
+				"country": "CH",
+				"namedAfter": "Niklaus Wirth"
+			},
+			"lookup": {
+				"wiki": "Wirth's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andy-and-bills-law",
+			"label": "Andy and Bill's law",
+			"wikidata": "Q48969916",
+			"aliases": [
+				"What Andy giveth, Bill taketh away",
+				"Andy Bill law",
+				"Great Moore's Law Compensator"
+			],
+			"explain": {
+				"hard": "New software eats whatever speed new hardware adds, from a 1990s conference joke about Intel's and Microsoft's chief executives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andy_and_Bill's_law",
+			"facts": {
+				"country": "US",
+				"namedAfter": "Andy Grove and Bill Gates"
+			},
+			"lookup": {
+				"wiki": "Andy and Bill's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metcalfes-law",
+			"label": "Metcalfe's law",
+			"wikidata": "Q151103",
+			"aliases": [
+				"Metcalfe"
+			],
+			"explain": {
+				"hard": "A network's value grows with the square of its users, an idea first put to the 3Com sales force in 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/Metcalfe's_law",
+			"facts": {
+				"year": 1983,
+				"country": "US",
+				"namedAfter": "Robert Metcalfe"
+			},
+			"lookup": {
+				"wiki": "Metcalfe's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "reeds-law",
+			"label": "Reed's law",
+			"wikidata": "Q525787",
+			"aliases": [
+				"Reed"
+			],
+			"explain": {
+				"hard": "Argues that networks letting people form groups gain value exponentially, since possible subgroups grow as 2 to the power N"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reed's_law",
+			"facts": {
+				"country": "US",
+				"namedAfter": "David P. Reed"
+			},
+			"lookup": {
+				"wiki": "Reed's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "robustness-principle",
+			"label": "Robustness principle",
+			"wikidata": "Q633480",
+			"aliases": [
+				"Postel's law",
+				"Postel's principle",
+				"Postel"
+			],
+			"explain": {
+				"hard": "Send strictly by the specification but accept sloppy input when its meaning is clear; written into the 1979 IPv4 specification"
+			},
+			"link": "https://en.wikipedia.org/wiki/Robustness_principle",
+			"facts": {
+				"year": 1979,
+				"country": "US",
+				"namedAfter": "Jon Postel"
+			},
+			"lookup": {
+				"wiki": "Robustness principle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kerckhoffss-principle",
+			"label": "Kerckhoffs's principle",
+			"wikidata": "Q1331187",
+			"aliases": [
+				"Kerckhoff's principle",
+				"Kerckhoffs",
+				"Kerckhoff",
+				"Shannon's maxim"
+			],
+			"explain": {
+				"hard": "A cipher should stay secure even if everything but the key is public, one of six rules for military ciphers from 1883"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kerckhoffs's_principle",
+			"facts": {
+				"year": 1883,
+				"country": "NL",
+				"namedAfter": "Auguste Kerckhoffs"
+			},
+			"lookup": {
+				"wiki": "Kerckhoffs's principle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brooks-law",
+			"label": "Brooks's law",
+			"wikidata": "Q850028",
+			"aliases": [
+				"Brooks",
+				"Brooks' law"
+			],
+			"explain": {
+				"hard": "Adding staff to a software project that is behind delays it further: newcomers need ramp-up time and talking costs grow"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brooks's_law",
+			"facts": {
+				"year": 1975,
+				"country": "US",
+				"namedAfter": "Fred Brooks"
+			},
+			"lookup": {
+				"wiki": "Brooks's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "conways-law",
+			"label": "Conway's law",
+			"wikidata": "Q1518855",
+			"aliases": [
+				"Conway"
+			],
+			"explain": {
+				"hard": "A system's design ends up copying the communication structure of the organization that builds it, an idea put forward in 1967"
+			},
+			"link": "https://en.wikipedia.org/wiki/Conway's_law",
+			"facts": {
+				"year": 1967,
+				"country": "US",
+				"namedAfter": "Melvin Conway"
+			},
+			"lookup": {
+				"wiki": "Conway's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linuss-law",
+			"label": "Linus's law",
+			"wikidata": "Q189286",
+			"aliases": [
+				"Linus",
+				"Linus' law",
+				"Torvalds",
+				"Given enough eyeballs all bugs are shallow"
+			],
+			"explain": {
+				"hard": "Eric Raymond's 1999 open-source mantra that many reviewers make every bug easy to spot, named in honour of Torvalds"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linus's_law",
+			"facts": {
+				"year": 1999,
+				"country": "FI",
+				"namedAfter": "Linus Torvalds"
+			},
+			"lookup": {
+				"wiki": "Linus's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "greenspuns-tenth-rule",
+			"label": "Greenspun's tenth rule",
+			"wikidata": "Q4159272",
+			"aliases": [
+				"Greenspun",
+				"Greenspun's rule",
+				"Greenspun's law"
+			],
+			"explain": {
+				"hard": "Holds that big C or Fortran programs hold a slow, bug-ridden half of Common Lisp; written around 1993, with no rules one to nine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Greenspun's_tenth_rule",
+			"facts": {
+				"year": 1993,
+				"country": "US",
+				"namedAfter": "Philip Greenspun"
+			},
+			"lookup": {
+				"wiki": "Greenspun's tenth rule"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "liskov-substitution-principle",
+			"label": "Liskov substitution principle",
+			"wikidata": "Q957386",
+			"aliases": [
+				"Liskov",
+				"LSP",
+				"Liskov substitution"
+			],
+			"explain": {
+				"hard": "Code written for a type must keep working when handed any of its subtypes, a rule introduced in a 1987 keynote"
+			},
+			"link": "https://en.wikipedia.org/wiki/Liskov_substitution_principle",
+			"facts": {
+				"year": 1987,
+				"country": "US",
+				"namedAfter": "Barbara Liskov"
+			},
+			"lookup": {
+				"wiki": "Liskov substitution principle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "teslers-law",
+			"label": "Law of conservation of complexity",
+			"wikidata": "Q6503446",
+			"aliases": [
+				"Tesler's law",
+				"Waterbed theory",
+				"Conservation of complexity"
+			],
+			"explain": {
+				"hard": "Every application carries a fixed amount of complexity, and someone must deal with it, either the developer or the user"
+			},
+			"link": "https://en.wikipedia.org/wiki/Law_of_conservation_of_complexity",
+			"facts": {
+				"country": "US",
+				"namedAfter": "Larry Tesler"
+			},
+			"lookup": {
+				"wiki": "Law of conservation of complexity"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lehmans-laws",
+			"label": "Lehman's laws of software evolution",
+			"wikidata": "Q6518886",
+			"aliases": [
+				"Lehman's laws",
+				"Lehman",
+				"Laws of software evolution"
+			],
+			"explain": {
+				"hard": "Eight laws, formulated from 1974 by Lehman and Belady, on why software in use must keep being adapted or it grows steadily less satisfactory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lehman's_laws_of_software_evolution",
+			"facts": {
+				"year": 1974,
+				"country": "HU",
+				"namedAfter": "Lehman and Bélády"
+			},
+			"lookup": {
+				"wiki": "Lehman's laws of software evolution"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mooerss-law",
+			"label": "Mooers's law",
+			"wikidata": "Q3258342",
+			"aliases": [
+				"Mooers' law",
+				"Mooers"
+			],
+			"explain": {
+				"hard": "The more painful an information system is to use, the less it is used, an observation Mooers made about retrieval in 1959"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mooers's_law",
+			"facts": {
+				"year": 1959,
+				"country": "US",
+				"namedAfter": "Calvin Mooers"
+			},
+			"lookup": {
+				"wiki": "Mooers's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fittss-law",
+			"label": "Fitts's law",
+			"wikidata": "Q1137548",
+			"aliases": [
+				"Fitts' law",
+				"Fitts"
+			],
+			"explain": {
+				"hard": "Predicts how long pointing at a target takes from its distance and width, and was used to show the mouse beating the joystick"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fitts's_law",
+			"facts": {
+				"year": 1954,
+				"country": "US",
+				"namedAfter": "Paul Fitts"
+			},
+			"lookup": {
+				"wiki": "Fitts's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "church-turing-thesis",
+			"label": "Church–Turing thesis",
+			"wikidata": "Q309157",
+			"aliases": [
+				"Church Turing",
+				"Church's thesis",
+				"Turing's thesis"
+			],
+			"explain": {
+				"hard": "Holds that whatever an effective method can calculate, a Turing machine can too; a thesis, not a proven theorem"
+			},
+			"link": "https://en.wikipedia.org/wiki/Church–Turing_thesis",
+			"facts": {
+				"year": 1936,
+				"country": "US",
+				"namedAfter": "Alonzo Church and Alan Turing"
+			},
+			"lookup": {
+				"wiki": "Church–Turing thesis"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "godwins-law",
+			"label": "Godwin's law",
+			"wikidata": "Q154619",
+			"aliases": [
+				"Godwin",
+				"Godwin's rule"
+			],
+			"explain": {
+				"hard": "The longer an online debate runs, the likelier someone compares an opponent to Nazis, until it is certain; coined for Usenet in 1990"
+			},
+			"link": "https://en.wikipedia.org/wiki/Godwin's_law",
+			"facts": {
+				"year": 1990,
+				"country": "US",
+				"namedAfter": "Mike Godwin"
+			},
+			"lookup": {
+				"wiki": "Godwin's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "landauers-principle",
+			"label": "Landauer's principle",
+			"wikidata": "Q657486",
+			"aliases": [
+				"Landauer",
+				"Landauer limit"
+			],
+			"explain": {
+				"hard": "Erasing one bit must give off a minimum of heat, which sets a physical floor for the energy a computation needs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Landauer's_principle",
+			"facts": {
+				"year": 1961,
+				"country": "DE",
+				"namedAfter": "Rolf Landauer"
+			},
+			"lookup": {
+				"wiki": "Landauer's principle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "galls-law",
+			"label": "Gall's law",
+			"wikidata": "Q3258321",
+			"aliases": [
+				"Gall"
+			],
+			"explain": {
+				"hard": "A complex system that works grew from a simple one that worked; one designed from scratch never does, he wrote in 1975"
+			},
+			"link": "https://en.wikipedia.org/wiki/John_Gall_(author)#Gall's_law",
+			"facts": {
+				"year": 1975,
+				"country": "US",
+				"namedAfter": "John Gall"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zawinskis-law",
+			"label": "Zawinski's law",
+			"wikidata": null,
+			"aliases": [
+				"Zawinski's law of software envelopment",
+				"jwz's law",
+				"Zawinski"
+			],
+			"explain": {
+				"hard": "Every program grows until it can read email, and those that cannot are replaced by ones that can"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jamie_Zawinski#Zawinski's_Law",
+			"facts": {
+				"country": "US",
+				"namedAfter": "Jamie Zawinski"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joys-law",
+			"label": "Joy's law",
+			"wikidata": null,
+			"aliases": [
+				"Joy",
+				"Joys law of computing"
+			],
+			"explain": {
+				"hard": "Peak computer speed doubles every year, by a 1983 formula giving speed in MIPS as 2 to the power year minus 1984"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bill_Joy#Of_computing",
+			"facts": {
+				"year": 1983,
+				"country": "US",
+				"namedAfter": "Bill Joy"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "de-morgans-laws",
+			"label": "De Morgan's laws",
+			"wikidata": "Q173300",
+			"aliases": [
+				"De Morgan",
+				"De Morgan's theorem"
+			],
+			"explain": {
+				"hard": "Negating an AND gives an OR of the negated parts, and the reverse, a swap used to simplify logic in programs and digital circuits"
+			},
+			"link": "https://en.wikipedia.org/wiki/De_Morgan's_laws",
+			"facts": {
+				"country": "GB",
+				"namedAfter": "Augustus De Morgan"
+			},
+			"lookup": {
+				"wiki": "De Morgan's laws"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "koomeys-law",
+			"label": "Koomey's law",
+			"wikidata": "Q11981823",
+			"aliases": [
+				"Koomey"
+			],
+			"explain": {
+				"hard": "Work done per unit of energy kept doubling for about half a century, then slowed after 2000, Koomey and Naffziger found in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Koomey's_law",
+			"facts": {
+				"year": 2010,
+				"country": "US",
+				"namedAfter": "Jonathan Koomey"
+			},
+			"lookup": {
+				"wiki": "Koomey's law"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kryders-law",
+			"label": "Kryder's law",
+			"wikidata": null,
+			"aliases": [
+				"Kryder"
+			],
+			"explain": {
+				"hard": "Hard disk storage density rose faster than Moore's law doubled chips, until progress slowed to about 15% a year by 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mark_Kryder#Kryder's_law_projection",
+			"facts": {
+				"year": 2005,
+				"country": "US",
+				"namedAfter": "Mark Kryder"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

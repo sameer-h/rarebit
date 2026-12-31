@@ -1,0 +1,550 @@
+{
+	"set": "social-networks",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"facebook": {
+			"langs": 228,
+			"views": 6720354,
+			"so": null,
+			"links": null
+		},
+		"instagram": {
+			"langs": 157,
+			"views": 11939142,
+			"so": null,
+			"links": null
+		},
+		"tiktok": {
+			"langs": 128,
+			"views": 4072416,
+			"so": null,
+			"links": null
+		},
+		"snapchat": {
+			"langs": 81,
+			"views": 1947228,
+			"so": null,
+			"links": null
+		},
+		"twitter": {
+			"langs": 173,
+			"views": 3142404,
+			"so": null,
+			"links": null
+		},
+		"pinterest": {
+			"langs": 74,
+			"views": 1188522,
+			"so": null,
+			"links": null
+		},
+		"linkedin": {
+			"langs": 84,
+			"views": 1538310,
+			"so": null,
+			"links": null
+		},
+		"reddit": {
+			"langs": 85,
+			"views": 2090808,
+			"so": null,
+			"links": null
+		},
+		"tumblr": {
+			"langs": 68,
+			"views": 388578,
+			"so": null,
+			"links": null
+		},
+		"myspace": {
+			"langs": 84,
+			"views": 456666,
+			"so": null,
+			"links": null
+		},
+		"friendster": {
+			"langs": 22,
+			"views": 72816,
+			"so": null,
+			"links": null
+		},
+		"orkut": {
+			"langs": 43,
+			"views": 83244,
+			"so": null,
+			"links": null
+		},
+		"google-plus": {
+			"langs": 63,
+			"views": 351282,
+			"so": null,
+			"links": null
+		},
+		"vine": {
+			"langs": 49,
+			"views": 275994,
+			"so": null,
+			"links": null
+		},
+		"bebo": {
+			"langs": 23,
+			"views": 54642,
+			"so": null,
+			"links": null
+		},
+		"hi5": {
+			"langs": 20,
+			"views": 69708,
+			"so": null,
+			"links": null
+		},
+		"threads": {
+			"langs": 64,
+			"views": 245970,
+			"so": null,
+			"links": null
+		},
+		"bluesky": {
+			"langs": 47,
+			"views": 471438,
+			"so": null,
+			"links": null
+		},
+		"mastodon": {
+			"langs": 59,
+			"views": 139314,
+			"so": null,
+			"links": null
+		},
+		"bereal": {
+			"langs": 28,
+			"views": 138984,
+			"so": null,
+			"links": null
+		},
+		"youtube": {
+			"langs": 215,
+			"views": 16187598,
+			"so": null,
+			"links": null
+		},
+		"whatsapp": {
+			"langs": 129,
+			"views": 4403820,
+			"so": null,
+			"links": null
+		},
+		"wechat": {
+			"langs": 65,
+			"views": 226710,
+			"so": null,
+			"links": null
+		},
+		"telegram": {
+			"langs": 107,
+			"views": 2579646,
+			"so": null,
+			"links": null
+		},
+		"discord": {
+			"langs": 75,
+			"views": 1130826,
+			"so": null,
+			"links": null
+		},
+		"flickr": {
+			"langs": 70,
+			"views": 126582,
+			"so": null,
+			"links": null
+		},
+		"swarm": {
+			"langs": 14,
+			"views": 1536,
+			"so": null,
+			"links": null
+		},
+		"periscope": {
+			"langs": 27,
+			"views": 53052,
+			"so": null,
+			"links": null
+		},
+		"clubhouse": {
+			"langs": 33,
+			"views": 74994,
+			"so": null,
+			"links": null
+		},
+		"parler": {
+			"langs": 28,
+			"views": 91638,
+			"so": null,
+			"links": null
+		},
+		"gab": {
+			"langs": 28,
+			"views": 96492,
+			"so": null,
+			"links": null
+		},
+		"truth-social": {
+			"langs": 48,
+			"views": 450324,
+			"so": null,
+			"links": null
+		},
+		"weibo": {
+			"langs": 40,
+			"views": 126042,
+			"so": null,
+			"links": null
+		},
+		"qzone": {
+			"langs": 15,
+			"views": 12030,
+			"so": null,
+			"links": null
+		},
+		"douyin": {
+			"langs": 9,
+			"views": 52716,
+			"so": null,
+			"links": null
+		},
+		"vk": {
+			"langs": 82,
+			"views": 295236,
+			"so": null,
+			"links": null
+		},
+		"odnoklassniki": {
+			"langs": 45,
+			"views": 98826,
+			"so": null,
+			"links": null
+		},
+		"renren": {
+			"langs": 20,
+			"views": 9228,
+			"so": null,
+			"links": null
+		},
+		"mixi": {
+			"langs": 16,
+			"views": 15612,
+			"so": null,
+			"links": null
+		},
+		"cyworld": {
+			"langs": 20,
+			"views": 15672,
+			"so": null,
+			"links": null
+		},
+		"douban": {
+			"langs": 20,
+			"views": 25212,
+			"so": null,
+			"links": null
+		},
+		"nextdoor": {
+			"langs": 6,
+			"views": 71988,
+			"so": null,
+			"links": null
+		},
+		"deviantart": {
+			"langs": 48,
+			"views": 438210,
+			"so": null,
+			"links": null
+		},
+		"askfm": {
+			"langs": 35,
+			"views": 61962,
+			"so": null,
+			"links": null
+		},
+		"friends-reunited": {
+			"langs": 2,
+			"views": 22560,
+			"so": null,
+			"links": null
+		},
+		"classmates": {
+			"langs": 8,
+			"views": 20550,
+			"so": null,
+			"links": null
+		},
+		"livejournal": {
+			"langs": 44,
+			"views": 58758,
+			"so": null,
+			"links": null
+		},
+		"xanga": {
+			"langs": 6,
+			"views": 24486,
+			"so": null,
+			"links": null
+		},
+		"hyves": {
+			"langs": 12,
+			"views": 6138,
+			"so": null,
+			"links": null
+		},
+		"studivz": {
+			"langs": 9,
+			"views": 3846,
+			"so": null,
+			"links": null
+		},
+		"jaiku": {
+			"langs": 20,
+			"views": 3396,
+			"so": null,
+			"links": null
+		},
+		"friendfeed": {
+			"langs": 12,
+			"views": 12006,
+			"so": null,
+			"links": null
+		},
+		"google-buzz": {
+			"langs": 32,
+			"views": 17328,
+			"so": null,
+			"links": null
+		},
+		"miiverse": {
+			"langs": 9,
+			"views": 20010,
+			"so": null,
+			"links": null
+		},
+		"peach": {
+			"langs": 2,
+			"views": 7308,
+			"so": null,
+			"links": null
+		},
+		"path-app": {
+			"langs": 12,
+			"views": 16782,
+			"so": null,
+			"links": null
+		},
+		"whisper": {
+			"langs": 4,
+			"views": 62076,
+			"so": null,
+			"links": null
+		},
+		"kik": {
+			"langs": 19,
+			"views": 92280,
+			"so": null,
+			"links": null
+		},
+		"mewe": {
+			"langs": 17,
+			"views": 13500,
+			"so": null,
+			"links": null
+		},
+		"diaspora": {
+			"langs": 24,
+			"views": 15966,
+			"so": null,
+			"links": null
+		},
+		"pixelfed": {
+			"langs": 17,
+			"views": 26280,
+			"so": null,
+			"links": null
+		},
+		"4chan": {
+			"langs": 59,
+			"views": 1188276,
+			"so": null,
+			"links": null
+		},
+		"tellonym": {
+			"langs": 8,
+			"views": 6756,
+			"so": null,
+			"links": null
+		},
+		"sixdegrees": {
+			"langs": 14,
+			"views": 36378,
+			"so": null,
+			"links": null
+		},
+		"multiply": {
+			"langs": 5,
+			"views": 6318,
+			"so": null,
+			"links": null
+		},
+		"netlog": {
+			"langs": 22,
+			"views": 10152,
+			"so": null,
+			"links": null
+		},
+		"plurk": {
+			"langs": 15,
+			"views": 8964,
+			"so": null,
+			"links": null
+		},
+		"cohost": {
+			"langs": 3,
+			"views": 19122,
+			"so": null,
+			"links": null
+		},
+		"gettr": {
+			"langs": 14,
+			"views": 25314,
+			"so": null,
+			"links": null
+		},
+		"behance": {
+			"langs": 19,
+			"views": 42282,
+			"so": null,
+			"links": null
+		},
+		"xing": {
+			"langs": 23,
+			"views": 17634,
+			"so": null,
+			"links": null
+		},
+		"viadeo": {
+			"langs": 13,
+			"views": 3798,
+			"so": null,
+			"links": null
+		},
+		"academia-edu": {
+			"langs": 36,
+			"views": 41934,
+			"so": null,
+			"links": null
+		},
+		"researchgate": {
+			"langs": 40,
+			"views": 223026,
+			"so": null,
+			"links": null
+		},
+		"viva-engage": {
+			"langs": 22,
+			"views": 43374,
+			"so": null,
+			"links": null
+		},
+		"spaces": {
+			"langs": 4,
+			"views": 11730,
+			"so": null,
+			"links": null
+		},
+		"letterboxd": {
+			"langs": 29,
+			"views": 186828,
+			"so": null,
+			"links": null
+		},
+		"lemon8": {
+			"langs": 8,
+			"views": 47028,
+			"so": null,
+			"links": null
+		},
+		"rednote": {
+			"langs": 28,
+			"views": 1026,
+			"so": null,
+			"links": null
+		},
+		"koo": {
+			"langs": 12,
+			"views": 17292,
+			"so": null,
+			"links": null
+		},
+		"sharechat": {
+			"langs": 10,
+			"views": 52836,
+			"so": null,
+			"links": null
+		},
+		"likee": {
+			"langs": 18,
+			"views": 32820,
+			"so": null,
+			"links": null
+		},
+		"musically": {
+			"langs": 33,
+			"views": 155928,
+			"so": null,
+			"links": null
+		},
+		"yik-yak": {
+			"langs": 5,
+			"views": 54330,
+			"so": null,
+			"links": null
+		},
+		"grindr": {
+			"langs": 37,
+			"views": 185934,
+			"so": null,
+			"links": null
+		},
+		"badoo": {
+			"langs": 28,
+			"views": 84684,
+			"so": null,
+			"links": null
+		},
+		"meetup": {
+			"langs": 12,
+			"views": 39714,
+			"so": null,
+			"links": null
+		},
+		"meerkat": {
+			"langs": 6,
+			"views": 4944,
+			"so": null,
+			"links": null
+		},
+		"digg": {
+			"langs": 32,
+			"views": 72252,
+			"so": null,
+			"links": null
+		},
+		"minds": {
+			"langs": 14,
+			"views": 15282,
+			"so": null,
+			"links": null
+		}
+	}
+}

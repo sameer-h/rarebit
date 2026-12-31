@@ -1,0 +1,325 @@
+{
+	"set": "http-status-codes",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-18",
+	"entities": {
+		"http-100": {
+			"langs": 3,
+			"views": 54,
+			"so": 25
+		},
+		"http-101": {
+			"langs": 3,
+			"views": 36,
+			"so": null
+		},
+		"http-102": {
+			"langs": 3,
+			"views": 18,
+			"so": null
+		},
+		"http-103": {
+			"langs": 2,
+			"views": 12,
+			"so": null
+		},
+		"http-200": {
+			"langs": 3,
+			"views": 1140,
+			"so": 65
+		},
+		"http-201": {
+			"langs": 3,
+			"views": 132,
+			"so": null
+		},
+		"http-202": {
+			"langs": 3,
+			"views": 84,
+			"so": null
+		},
+		"http-203": {
+			"langs": 3,
+			"views": 12,
+			"so": null
+		},
+		"http-204": {
+			"langs": 3,
+			"views": 306,
+			"so": 66
+		},
+		"http-205": {
+			"langs": 3,
+			"views": 24,
+			"so": null
+		},
+		"http-206": {
+			"langs": 3,
+			"views": 36,
+			"so": null
+		},
+		"http-207": {
+			"langs": 3,
+			"views": 48,
+			"so": null
+		},
+		"http-208": {
+			"langs": 3,
+			"views": 6,
+			"so": null
+		},
+		"http-226": {
+			"langs": 3,
+			"views": 6,
+			"so": null
+		},
+		"http-300": {
+			"langs": 3,
+			"views": 132,
+			"so": null
+		},
+		"http-301": {
+			"langs": 15,
+			"views": 22602,
+			"so": 1786
+		},
+		"http-302": {
+			"langs": 12,
+			"views": 6072,
+			"so": 624
+		},
+		"http-303": {
+			"langs": 10,
+			"views": 4782,
+			"so": 45
+		},
+		"http-304": {
+			"langs": 3,
+			"views": 546,
+			"so": 181
+		},
+		"http-305": {
+			"langs": 3,
+			"views": 90,
+			"so": null
+		},
+		"http-306": {
+			"langs": 3,
+			"views": 36,
+			"so": null
+		},
+		"http-307": {
+			"langs": 4,
+			"views": 282,
+			"so": 56
+		},
+		"http-308": {
+			"langs": 3,
+			"views": 132,
+			"so": 22
+		},
+		"http-400": {
+			"langs": 3,
+			"views": 738,
+			"so": 813
+		},
+		"http-401": {
+			"langs": 3,
+			"views": 810,
+			"so": 1138
+		},
+		"http-402": {
+			"langs": 4,
+			"views": 3138,
+			"so": null
+		},
+		"http-403": {
+			"langs": 22,
+			"views": 155796,
+			"so": 2315
+		},
+		"http-404": {
+			"langs": 54,
+			"views": 1551486,
+			"so": 6948
+		},
+		"http-405": {
+			"langs": 4,
+			"views": 342,
+			"so": 554
+		},
+		"http-406": {
+			"langs": 3,
+			"views": 162,
+			"so": 175
+		},
+		"http-407": {
+			"langs": 3,
+			"views": 72,
+			"so": 54
+		},
+		"http-408": {
+			"langs": 3,
+			"views": 126,
+			"so": 21
+		},
+		"http-409": {
+			"langs": 3,
+			"views": 156,
+			"so": 33
+		},
+		"http-410": {
+			"langs": 7,
+			"views": 408,
+			"so": 90
+		},
+		"http-411": {
+			"langs": 3,
+			"views": 48,
+			"so": 31
+		},
+		"http-412": {
+			"langs": 3,
+			"views": 72,
+			"so": 27
+		},
+		"http-413": {
+			"langs": 3,
+			"views": 114,
+			"so": 142
+		},
+		"http-414": {
+			"langs": 3,
+			"views": 90,
+			"so": 2
+		},
+		"http-415": {
+			"langs": 3,
+			"views": 78,
+			"so": 158
+		},
+		"http-416": {
+			"langs": 3,
+			"views": 72,
+			"so": null
+		},
+		"http-417": {
+			"langs": 3,
+			"views": 60,
+			"so": null
+		},
+		"http-418": {
+			"langs": 4,
+			"views": 66,
+			"so": null
+		},
+		"http-421": {
+			"langs": 3,
+			"views": 36,
+			"so": 7
+		},
+		"http-422": {
+			"langs": 3,
+			"views": 108,
+			"so": 112
+		},
+		"http-423": {
+			"langs": 3,
+			"views": 30,
+			"so": null
+		},
+		"http-424": {
+			"langs": 3,
+			"views": 12,
+			"so": null
+		},
+		"http-425": {
+			"langs": 3,
+			"views": 36,
+			"so": null
+		},
+		"http-426": {
+			"langs": 3,
+			"views": 24,
+			"so": null
+		},
+		"http-428": {
+			"langs": 3,
+			"views": 12,
+			"so": null
+		},
+		"http-429": {
+			"langs": 3,
+			"views": 720,
+			"so": 183
+		},
+		"http-431": {
+			"langs": 3,
+			"views": 30,
+			"so": null
+		},
+		"http-451": {
+			"langs": 21,
+			"views": 37254,
+			"so": null
+		},
+		"http-500": {
+			"langs": 4,
+			"views": 2142,
+			"so": 775
+		},
+		"http-501": {
+			"langs": 3,
+			"views": 48,
+			"so": null
+		},
+		"http-502": {
+			"langs": 5,
+			"views": 1368,
+			"so": 160
+		},
+		"http-503": {
+			"langs": 4,
+			"views": 654,
+			"so": 539
+		},
+		"http-504": {
+			"langs": 4,
+			"views": 438,
+			"so": 281
+		},
+		"http-505": {
+			"langs": 3,
+			"views": 36,
+			"so": 20
+		},
+		"http-506": {
+			"langs": 3,
+			"views": 12,
+			"so": null
+		},
+		"http-507": {
+			"langs": 3,
+			"views": 24,
+			"so": null
+		},
+		"http-508": {
+			"langs": 3,
+			"views": 12,
+			"so": null
+		},
+		"http-510": {
+			"langs": 3,
+			"views": 12,
+			"so": null
+		},
+		"http-511": {
+			"langs": 3,
+			"views": 24,
+			"so": null
+		}
+	}
+}

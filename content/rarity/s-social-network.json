@@ -1,0 +1,1368 @@
+{
+	"prompt": "s-social-network",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "facebook",
+			"signals": {
+				"panel": 1,
+				"views": 0.977528,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 0.99658,
+			"rank": 0,
+			"share": 0.277929,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "instagram",
+			"signals": {
+				"panel": 0.988764,
+				"views": 0.988764,
+				"langs": 0.966292,
+				"crowd": 0.977528
+			},
+			"composite": 0.983977,
+			"rank": 1,
+			"share": 0.135939,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "twitter",
+			"signals": {
+				"panel": 0.977528,
+				"views": 0.94382,
+				"langs": 0.977528,
+				"crowd": 0.988764
+			},
+			"composite": 0.977821,
+			"rank": 2,
+			"share": 0.084872,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "tiktok",
+			"signals": {
+				"panel": 0.966292,
+				"views": 0.955056,
+				"langs": 0.94382,
+				"crowd": 0.966292
+			},
+			"composite": 0.961847,
+			"rank": 3,
+			"share": 0.059699,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "youtube",
+			"signals": {
+				"panel": 0.921348,
+				"views": 1,
+				"langs": 0.988764,
+				"crowd": 0.898876
+			},
+			"composite": 0.961016,
+			"rank": 4,
+			"share": 0.045077,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "whatsapp",
+			"signals": {
+				"panel": 0.910112,
+				"views": 0.966292,
+				"langs": 0.955056,
+				"crowd": 0.921348
+			},
+			"composite": 0.943039,
+			"rank": 5,
+			"share": 0.035677,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "snapchat",
+			"signals": {
+				"panel": 0.955056,
+				"views": 0.910112,
+				"langs": 0.876404,
+				"crowd": 0.955056
+			},
+			"composite": 0.938642,
+			"rank": 6,
+			"share": 0.0292,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "reddit",
+			"signals": {
+				"panel": 0.938202,
+				"views": 0.921348,
+				"langs": 0.921348,
+				"crowd": 0.932584
+			},
+			"composite": 0.93256,
+			"rank": 7,
+			"share": 0.024506,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "linkedin",
+			"signals": {
+				"panel": 0.938202,
+				"views": 0.898876,
+				"langs": 0.904494,
+				"crowd": 0.94382
+			},
+			"composite": 0.930826,
+			"rank": 8,
+			"share": 0.020972,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "telegram",
+			"signals": {
+				"panel": 0.831461,
+				"views": 0.932584,
+				"langs": 0.932584,
+				"crowd": 0.865169
+			},
+			"composite": 0.895652,
+			"rank": 9,
+			"share": 0.01823,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "pinterest",
+			"signals": {
+				"panel": 0.898876,
+				"views": 0.88764,
+				"langs": 0.853933,
+				"crowd": 0.898876
+			},
+			"composite": 0.891695,
+			"rank": 10,
+			"share": 0.01605,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "myspace",
+			"signals": {
+				"panel": 0.88764,
+				"views": 0.842697,
+				"langs": 0.904494,
+				"crowd": 0.825843
+			},
+			"composite": 0.876624,
+			"rank": 11,
+			"share": 0.014282,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "discord",
+			"signals": {
+				"panel": 0.876404,
+				"views": 0.865169,
+				"langs": 0.865169,
+				"crowd": 0.865169
+			},
+			"composite": 0.871275,
+			"rank": 12,
+			"share": 0.012823,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tumblr",
+			"signals": {
+				"panel": 0.848315,
+				"views": 0.808989,
+				"langs": 0.831461,
+				"crowd": 0.898876
+			},
+			"composite": 0.86468,
+			"rank": 13,
+			"share": 0.011602,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "threads",
+			"signals": {
+				"panel": 0.865169,
+				"views": 0.764045,
+				"langs": 0.808989,
+				"crowd": 0.825843
+			},
+			"composite": 0.83576,
+			"rank": 14,
+			"share": 0.010568,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bluesky",
+			"signals": {
+				"panel": 0.786517,
+				"views": 0.853933,
+				"langs": 0.730337,
+				"crowd": 0.865169
+			},
+			"composite": 0.827894,
+			"rank": 15,
+			"share": 0.009682,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "google-plus",
+			"signals": {
+				"panel": 0.814607,
+				"views": 0.797753,
+				"langs": 0.797753,
+				"crowd": 0.775281
+			},
+			"composite": 0.802809,
+			"rank": 16,
+			"share": 0.008917,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "vk",
+			"signals": {
+				"panel": 0.623596,
+				"views": 0.786517,
+				"langs": 0.88764,
+				"crowd": 0.775281
+			},
+			"composite": 0.787445,
+			"rank": 17,
+			"share": 0.008249,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "vine",
+			"signals": {
+				"panel": 0.848315,
+				"views": 0.775281,
+				"langs": 0.764045,
+				"crowd": 0.58427
+			},
+			"composite": 0.778725,
+			"rank": 18,
+			"share": 0.007663,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mastodon",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.696629,
+				"langs": 0.780899,
+				"crowd": 0.825843
+			},
+			"composite": 0.771983,
+			"rank": 19,
+			"share": 0.007145,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wechat",
+			"signals": {
+				"panel": 0.814607,
+				"views": 0.752809,
+				"langs": 0.820225,
+				"crowd": 0.58427
+			},
+			"composite": 0.765511,
+			"rank": 20,
+			"share": 0.006684,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "truth-social",
+			"signals": {
+				"panel": 0.786517,
+				"views": 0.831461,
+				"langs": 0.747191,
+				"crowd": 0.58427
+			},
+			"composite": 0.76512,
+			"rank": 21,
+			"share": 0.006272,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "flickr",
+			"signals": {
+				"panel": 0.764045,
+				"views": 0.674157,
+				"langs": 0.842697,
+				"crowd": 0.58427
+			},
+			"composite": 0.750708,
+			"rank": 22,
+			"share": 0.005902,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "bereal",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.685393,
+				"langs": 0.550562,
+				"crowd": 0.825843
+			},
+			"composite": 0.742233,
+			"rank": 23,
+			"share": 0.005567,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "4chan",
+			"signals": {
+				"panel": 0.786517,
+				"views": 0.876404,
+				"langs": 0.780899,
+				"crowd": 0.207865
+			},
+			"composite": 0.720811,
+			"rank": 24,
+			"share": 0.005264,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "musically",
+			"signals": {
+				"panel": 0.623596,
+				"views": 0.707865,
+				"langs": 0.623596,
+				"crowd": 0.775281
+			},
+			"composite": 0.709624,
+			"rank": 25,
+			"share": 0.004988,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "deviantart",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.820225,
+				"langs": 0.747191,
+				"crowd": 0.207865
+			},
+			"composite": 0.672154,
+			"rank": 26,
+			"share": 0.004736,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "clubhouse",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.58427,
+				"langs": 0.623596,
+				"crowd": 0.58427
+			},
+			"composite": 0.656229,
+			"rank": 27,
+			"share": 0.004505,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "parler",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.617978,
+				"langs": 0.550562,
+				"crowd": 0.58427
+			},
+			"composite": 0.652467,
+			"rank": 28,
+			"share": 0.004293,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "digg",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.561798,
+				"langs": 0.601124,
+				"crowd": 0.58427
+			},
+			"composite": 0.650073,
+			"rank": 29,
+			"share": 0.004097,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "grindr",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.719101,
+				"langs": 0.662921,
+				"crowd": 0.58427
+			},
+			"composite": 0.643869,
+			"rank": 30,
+			"share": 0.003916,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "friendster",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.573034,
+				"langs": 0.460674,
+				"crowd": 0.58427
+			},
+			"composite": 0.634685,
+			"rank": 31,
+			"share": 0.003748,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bebo",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.494382,
+				"langs": 0.488764,
+				"crowd": 0.58427
+			},
+			"composite": 0.626136,
+			"rank": 32,
+			"share": 0.003593,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "weibo",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.662921,
+				"langs": 0.679775,
+				"crowd": 0.58427
+			},
+			"composite": 0.625574,
+			"rank": 33,
+			"share": 0.003448,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "orkut",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.595506,
+				"langs": 0.696629,
+				"crowd": 0.58427
+			},
+			"composite": 0.622423,
+			"rank": 34,
+			"share": 0.003312,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "letterboxd",
+			"signals": {
+				"panel": 0.438202,
+				"views": 0.730337,
+				"langs": 0.58427,
+				"crowd": 0.58427
+			},
+			"composite": 0.614753,
+			"rank": 35,
+			"share": 0.003186,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "livejournal",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.505618,
+				"langs": 0.707865,
+				"crowd": 0.58427
+			},
+			"composite": 0.613483,
+			"rank": 36,
+			"share": 0.003068,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gab",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.640449,
+				"langs": 0.550562,
+				"crowd": 0.58427
+			},
+			"composite": 0.594626,
+			"rank": 37,
+			"share": 0.002957,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "yik-yak",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.483146,
+				"langs": 0.061798,
+				"crowd": 0.775281
+			},
+			"composite": 0.586517,
+			"rank": 38,
+			"share": 0.002852,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nextdoor",
+			"signals": {
+				"panel": 0.707865,
+				"views": 0.550562,
+				"langs": 0.089888,
+				"crowd": 0.58427
+			},
+			"composite": 0.586126,
+			"rank": 39,
+			"share": 0.002754,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "periscope",
+			"signals": {
+				"panel": 0.623596,
+				"views": 0.47191,
+				"langs": 0.516854,
+				"crowd": 0.58427
+			},
+			"composite": 0.580337,
+			"rank": 40,
+			"share": 0.002662,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hi5",
+			"signals": {
+				"panel": 0.623596,
+				"views": 0.539326,
+				"langs": 0.41573,
+				"crowd": 0.58427
+			},
+			"composite": 0.578285,
+			"rank": 41,
+			"share": 0.002575,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rednote",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0,
+				"langs": 0.550562,
+				"crowd": 0.775281
+			},
+			"composite": 0.572496,
+			"rank": 42,
+			"share": 0.002492,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "researchgate",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.741573,
+				"langs": 0.679775,
+				"crowd": 0.207865
+			},
+			"composite": 0.543576,
+			"rank": 43,
+			"share": 0.002414,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "meetup",
+			"signals": {
+				"panel": 0.623596,
+				"views": 0.393258,
+				"langs": 0.213483,
+				"crowd": 0.58427
+			},
+			"composite": 0.531436,
+			"rank": 44,
+			"share": 0.00234,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "classmates",
+			"signals": {
+				"panel": 0.623596,
+				"views": 0.303371,
+				"langs": 0.123596,
+				"crowd": 0.58427
+			},
+			"composite": 0.506815,
+			"rank": 45,
+			"share": 0.00227,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "douyin",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.449438,
+				"langs": 0.157303,
+				"crowd": 0.58427
+			},
+			"composite": 0.50083,
+			"rank": 46,
+			"share": 0.002203,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "kik",
+			"signals": {
+				"panel": 0.539326,
+				"views": 0.629213,
+				"langs": 0.376404,
+				"crowd": 0.207865
+			},
+			"composite": 0.499609,
+			"rank": 47,
+			"share": 0.00214,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "badoo",
+			"signals": {
+				"panel": 0.47191,
+				"views": 0.606742,
+				"langs": 0.550562,
+				"crowd": 0.207865
+			},
+			"composite": 0.494235,
+			"rank": 48,
+			"share": 0.00208,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "askfm",
+			"signals": {
+				"panel": 0.438202,
+				"views": 0.516854,
+				"langs": 0.640449,
+				"crowd": 0.207865
+			},
+			"composite": 0.493405,
+			"rank": 49,
+			"share": 0.002022,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "odnoklassniki",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.651685,
+				"langs": 0.719101,
+				"crowd": 0.207865
+			},
+			"composite": 0.478701,
+			"rank": 50,
+			"share": 0.001968,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "diaspora",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.224719,
+				"langs": 0.505618,
+				"crowd": 0.58427
+			},
+			"composite": 0.465266,
+			"rank": 51,
+			"share": 0.001915,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "academia-edu",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.404494,
+				"langs": 0.651685,
+				"crowd": 0.207865
+			},
+			"composite": 0.461895,
+			"rank": 52,
+			"share": 0.001865,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "google-buzz",
+			"signals": {
+				"panel": 0.438202,
+				"views": 0.258427,
+				"langs": 0.601124,
+				"crowd": 0.207865
+			},
+			"composite": 0.437494,
+			"rank": 53,
+			"share": 0.001818,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "minds",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.191011,
+				"langs": 0.275281,
+				"crowd": 0.58427
+			},
+			"composite": 0.432096,
+			"rank": 54,
+			"share": 0.001772,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "xanga",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.325843,
+				"langs": 0.089888,
+				"crowd": 0.58427
+			},
+			"composite": 0.430044,
+			"rank": 55,
+			"share": 0.001728,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sharechat",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.460674,
+				"langs": 0.179775,
+				"crowd": 0.58427
+			},
+			"composite": 0.412262,
+			"rank": 56,
+			"share": 0.001686,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "behance",
+			"signals": {
+				"panel": 0.47191,
+				"views": 0.41573,
+				"langs": 0.376404,
+				"crowd": 0.207865
+			},
+			"composite": 0.403517,
+			"rank": 57,
+			"share": 0.001646,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "friends-reunited",
+			"signals": {
+				"panel": 0.269663,
+				"views": 0.314607,
+				"langs": 0.005618,
+				"crowd": 0.58427
+			},
+			"composite": 0.39619,
+			"rank": 58,
+			"share": 0.001607,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "koo",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.247191,
+				"langs": 0.213483,
+				"crowd": 0.58427
+			},
+			"composite": 0.383879,
+			"rank": 59,
+			"share": 0.00157,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "path-app",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.235955,
+				"langs": 0.213483,
+				"crowd": 0.58427
+			},
+			"composite": 0.382169,
+			"rank": 60,
+			"share": 0.001535,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lemon8",
+			"signals": {
+				"panel": 0.47191,
+				"views": 0.438202,
+				"langs": 0.123596,
+				"crowd": 0.207865
+			},
+			"composite": 0.37616,
+			"rank": 61,
+			"share": 0.0015,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "whisper",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.52809,
+				"langs": 0.039326,
+				"crowd": 0.207865
+			},
+			"composite": 0.369077,
+			"rank": 62,
+			"share": 0.001467,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "xing",
+			"signals": {
+				"panel": 0.269663,
+				"views": 0.269663,
+				"langs": 0.488764,
+				"crowd": 0.207865
+			},
+			"composite": 0.350782,
+			"rank": 63,
+			"share": 0.001436,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "likee",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.370787,
+				"langs": 0.359551,
+				"crowd": 0.207865
+			},
+			"composite": 0.336932,
+			"rank": 64,
+			"share": 0.001405,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "viva-engage",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.426966,
+				"langs": 0.460674,
+				"crowd": 0.207865
+			},
+			"composite": 0.335515,
+			"rank": 65,
+			"share": 0.001376,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gettr",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.348315,
+				"langs": 0.275281,
+				"crowd": 0.207865
+			},
+			"composite": 0.319883,
+			"rank": 66,
+			"share": 0.001347,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "douban",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.337079,
+				"langs": 0.41573,
+				"crowd": 0.207865
+			},
+			"composite": 0.302882,
+			"rank": 67,
+			"share": 0.00132,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mewe",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.179775,
+				"langs": 0.342697,
+				"crowd": 0.207865
+			},
+			"composite": 0.302443,
+			"rank": 68,
+			"share": 0.001293,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "peach",
+			"signals": {
+				"panel": 0.016854,
+				"views": 0.101124,
+				"langs": 0.005618,
+				"crowd": 0.58427
+			},
+			"composite": 0.302149,
+			"rank": 69,
+			"share": 0.001268,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "miiverse",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.292135,
+				"langs": 0.157303,
+				"crowd": 0.207865
+			},
+			"composite": 0.296971,
+			"rank": 70,
+			"share": 0.001243,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "netlog",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.134831,
+				"langs": 0.460674,
+				"crowd": 0.207865
+			},
+			"composite": 0.29106,
+			"rank": 71,
+			"share": 0.001219,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cyworld",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.213483,
+				"langs": 0.41573,
+				"crowd": 0.207865
+			},
+			"composite": 0.284074,
+			"rank": 72,
+			"share": 0.001196,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sixdegrees",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.382022,
+				"langs": 0.275281,
+				"crowd": 0.207865
+			},
+			"composite": 0.282511,
+			"rank": 73,
+			"share": 0.001173,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "renren",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.123596,
+				"langs": 0.41573,
+				"crowd": 0.207865
+			},
+			"composite": 0.270396,
+			"rank": 74,
+			"share": 0.001152,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "swarm",
+			"signals": {
+				"panel": 0.359551,
+				"views": 0.011236,
+				"langs": 0.275281,
+				"crowd": 0.207865
+			},
+			"composite": 0.268588,
+			"rank": 75,
+			"share": 0.001131,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pixelfed",
+			"signals": {
+				"panel": 0.016854,
+				"views": 0.359551,
+				"langs": 0.342697,
+				"crowd": 0.207865
+			},
+			"composite": 0.246361,
+			"rank": 76,
+			"share": 0.00111,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mixi",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.202247,
+				"langs": 0.325843,
+				"crowd": 0.207865
+			},
+			"composite": 0.244455,
+			"rank": 77,
+			"share": 0.001091,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "friendfeed",
+			"signals": {
+				"panel": 0.269663,
+				"views": 0.157303,
+				"langs": 0.213483,
+				"crowd": 0.207865
+			},
+			"composite": 0.234441,
+			"rank": 78,
+			"share": 0.001071,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "qzone",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.168539,
+				"langs": 0.308989,
+				"crowd": 0.207865
+			},
+			"composite": 0.232218,
+			"rank": 79,
+			"share": 0.001053,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "plurk",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.11236,
+				"langs": 0.308989,
+				"crowd": 0.207865
+			},
+			"composite": 0.223669,
+			"rank": 80,
+			"share": 0.001035,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "jaiku",
+			"signals": {
+				"panel": 0.016854,
+				"views": 0.022472,
+				"langs": 0.41573,
+				"crowd": 0.207865
+			},
+			"composite": 0.220811,
+			"rank": 81,
+			"share": 0.001017,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "tellonym",
+			"signals": {
+				"panel": 0.269663,
+				"views": 0.089888,
+				"langs": 0.123596,
+				"crowd": 0.207865
+			},
+			"composite": 0.213239,
+			"rank": 82,
+			"share": 0.001,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "multiply",
+			"signals": {
+				"panel": 0.269663,
+				"views": 0.078652,
+				"langs": 0.061798,
+				"crowd": 0.207865
+			},
+			"composite": 0.204006,
+			"rank": 83,
+			"share": 0.000984,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cohost",
+			"signals": {
+				"panel": 0.05618,
+				"views": 0.280899,
+				"langs": 0.022472,
+				"crowd": 0.207865
+			},
+			"composite": 0.181387,
+			"rank": 84,
+			"share": 0.000968,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hyves",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.067416,
+				"langs": 0.213483,
+				"crowd": 0.207865
+			},
+			"composite": 0.176551,
+			"rank": 85,
+			"share": 0.000952,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "viadeo",
+			"signals": {
+				"panel": 0.05618,
+				"views": 0.033708,
+				"langs": 0.247191,
+				"crowd": 0.207865
+			},
+			"composite": 0.161016,
+			"rank": 86,
+			"share": 0.000937,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "meerkat",
+			"signals": {
+				"panel": 0.157303,
+				"views": 0.05618,
+				"langs": 0.089888,
+				"crowd": 0.207865
+			},
+			"composite": 0.158109,
+			"rank": 87,
+			"share": 0.000922,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "studivz",
+			"signals": {
+				"panel": 0.05618,
+				"views": 0.044944,
+				"langs": 0.157303,
+				"crowd": 0.207865
+			},
+			"composite": 0.139985,
+			"rank": 88,
+			"share": 0.000908,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "spaces",
+			"signals": {
+				"panel": 0.016854,
+				"views": 0.146067,
+				"langs": 0.039326,
+				"crowd": 0.207865
+			},
+			"composite": 0.131436,
+			"rank": 89,
+			"share": 0.000894,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

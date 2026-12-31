@@ -1,0 +1,22 @@
+[
+	["http", "accept http"],
+	["HTTP/2", "accept http"],
+	["Hypertext Transfer Protocol", "accept http"],
+	["TCP protocol", "accept tcp"],
+	["udp", "accept udp"],
+	["FTP", "accept ftp"],
+	["smtp", "accept smtp"],
+	["pop3", "accept pop"],
+	["IMAP4", "accept imap"],
+	["internet protocol", "accept internet-protocol"],
+	["IPv6", "accept internet-protocol"],
+	["rip", "accept rip"],
+	["jabber", "accept xmpp"],
+	["nat pmp", "accept nat-pmp"],
+	["Post Office Protocol 3", "ask pop"],
+	["https", "wrong"],
+	["ssh", "wrong"],
+	["tcp/ip", "wrong"],
+	["ospf protocol", "wrong"],
+	["idk", "no"]
+]

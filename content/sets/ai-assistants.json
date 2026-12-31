@@ -1,0 +1,1383 @@
+{
+	"id": "ai-assistants",
+	"title": "AI chatbots and voice assistants",
+	"rule": "curated",
+	"scope": "A piece of software that holds a conversation with its user, by text or voice, past or present, in any country, which its own English Wikipedia article calls a chatbot, virtual assistant or intelligent personal assistant or which Wikipedia's List of chatbots names; language models and model families as such, smart speakers and other devices, search engines, robots, toys and games, fictional AIs, and tools for one task such as translating or making images do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "chatgpt",
+			"label": "ChatGPT",
+			"wikidata": "Q115564437",
+			"aliases": [
+				"GPT",
+				"OpenAI ChatGPT"
+			],
+			"explain": {
+				"standard": "Launched by OpenAI on 30 November 2022, it answers prompts with text from large language models and runs on a freemium model"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChatGPT",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "ChatGPT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gemini",
+			"label": "Gemini",
+			"wikidata": "Q116698014",
+			"aliases": [
+				"Google Gemini",
+				"Bard",
+				"Google Bard"
+			],
+			"explain": {
+				"standard": "Began life as Bard, and now shares its name with the family of language models that powers it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Gemini",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Gemini"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "claude",
+			"label": "Claude",
+			"wikidata": "Q118876059",
+			"aliases": [
+				"Claude AI",
+				"Anthropic Claude"
+			],
+			"explain": {
+				"standard": "Anthropic's language models, first offered as a chatbot in March 2023 and widely used to help write software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Claude_(AI)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Claude (AI)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-copilot",
+			"label": "Microsoft Copilot",
+			"wikidata": "Q116793893",
+			"aliases": [
+				"Copilot",
+				"Bing Chat",
+				"Bing AI",
+				"Microsoft Bing Chat"
+			],
+			"explain": {
+				"standard": "Microsoft's chatbot from February 2023, which took over from Cortana as the helper that comes with Windows 10"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Copilot",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Microsoft Copilot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "grok",
+			"label": "Grok",
+			"wikidata": "Q123361035",
+			"aliases": [
+				"Grok AI",
+				"xAI Grok",
+				"Grock"
+			],
+			"explain": {
+				"standard": "Named after a verb Robert A. Heinlein coined for deep intuitive understanding; it lives in the X app and in Tesla cars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Grok_(chatbot)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Grok (chatbot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meta-ai",
+			"label": "Meta AI",
+			"wikidata": "Q112114913",
+			"aliases": [
+				"Meta Assistant"
+			],
+			"explain": {
+				"standard": "Meta's virtual assistant, which shares its name with the research division the company ran from 2013 to 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meta_AI",
+			"facts": {},
+			"lookup": {
+				"wiki": "Meta AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "deepseek",
+			"label": "DeepSeek",
+			"wikidata": "Q132324293",
+			"aliases": [
+				"DeepSeek R1"
+			],
+			"explain": {
+				"standard": "Its R1 model, released in January 2025, passed ChatGPT as the most downloaded free app on the US iOS App Store within a week"
+			},
+			"link": "https://en.wikipedia.org/wiki/DeepSeek_(AI)",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "DeepSeek (AI)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mistral-vibe",
+			"label": "Mistral Vibe",
+			"wikidata": "Q132323422",
+			"aliases": [
+				"Le Chat",
+				"Mistral Le Chat",
+				"Vibe"
+			],
+			"explain": {
+				"standard": "A French chatbot from Mistral AI that runs on the web and as phone and desktop apps, with a free version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mistral_Vibe",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mistral Vibe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "doubao",
+			"label": "Doubao",
+			"wikidata": "Q131863911",
+			"aliases": [
+				"ByteDance Doubao"
+			],
+			"explain": {
+				"standard": "ByteDance's assistant, whose Chinese name means 'bean bun'; it drew about 60 million monthly users in China by late 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Doubao",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Doubao"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ernie-bot",
+			"label": "Ernie Bot",
+			"wikidata": "Q116894099",
+			"aliases": [
+				"Ernie",
+				"Baidu Ernie",
+				"Baidu Ernie Bot"
+			],
+			"explain": {
+				"standard": "Baidu's chatbot, whose name abbreviates Enhanced Representation through Knowledge Integration"
+			},
+			"link": "https://en.wikipedia.org/wiki/Baidu_Ernie",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Baidu Ernie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kimi",
+			"label": "Kimi",
+			"wikidata": "Q131993396",
+			"aliases": [
+				"Kimi AI",
+				"Moonshot Kimi"
+			],
+			"explain": {
+				"standard": "Moonshot AI's chatbot, whose July 2026 K3 model has 2.8 trillion parameters and can be downloaded openly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kimi_(AI)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Kimi (AI)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qwen",
+			"label": "Qwen",
+			"wikidata": "Q130234299",
+			"aliases": [
+				"Alibaba Qwen",
+				"Tongyi Qianwen"
+			],
+			"explain": {
+				"standard": "Alibaba's chatbot, a beta called Tongyi Qianwen from April 2023 that opened to the public in September of that year"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qwen",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Qwen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chatglm",
+			"label": "ChatGLM",
+			"wikidata": "Q140356408",
+			"aliases": [
+				"GLM",
+				"Z.ai",
+				"Zhipu"
+			],
+			"explain": {
+				"standard": "A March 2023 chatbot that grew into the GLM series of open-weight language models from the company Z.ai"
+			},
+			"link": "https://en.wikipedia.org/wiki/GLM_(AI)",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "GLM (AI)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gigachat",
+			"label": "GigaChat",
+			"wikidata": "Q124650700",
+			"aliases": [
+				"Sber GigaChat"
+			],
+			"explain": {
+				"standard": "Sberbank's chatbot, put into closed testing in April 2023 and positioned to rival ChatGPT in Russia"
+			},
+			"link": "https://en.wikipedia.org/wiki/GigaChat",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "GigaChat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "character-ai",
+			"label": "Character.ai",
+			"wikidata": "Q115517493",
+			"aliases": [
+				"c.ai"
+			],
+			"explain": {
+				"standard": "Lets you talk to customisable characters, and was designed by two of the developers of Google's LaMDA"
+			},
+			"link": "https://en.wikipedia.org/wiki/Character.ai",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Character.ai"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "replika",
+			"label": "Replika",
+			"wikidata": "Q41794672",
+			"aliases": [
+				"Replika AI"
+			],
+			"explain": {
+				"standard": "A chatbot app that plays a friend on its free tier and a partner, sibling or mentor on paid ones; public since November 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Replika",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Replika"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tencent-yuanbao",
+			"label": "Tencent Yuanbao",
+			"wikidata": "Q133282409",
+			"aliases": [
+				"Yuanbao"
+			],
+			"explain": {
+				"standard": "Tencent's assistant, which offers its own Hy model and DeepSeek's, including through a WeChat mini program"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tencent_Yuanbao",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tencent Yuanbao"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lumo",
+			"label": "Lumo",
+			"wikidata": "Q135450780",
+			"aliases": [
+				"Proton Lumo"
+			],
+			"explain": {
+				"standard": "Proton's chatbot, which stores your chats encrypted and says it does not train on your data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lumo_(AI_assistant)",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "Lumo (AI assistant)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brave-leo",
+			"label": "Brave Leo",
+			"wikidata": "Q123630818",
+			"aliases": [
+				"Leo",
+				"Brave AI"
+			],
+			"explain": {
+				"standard": "Sits in the Brave browser's sidebar, where it can summarise and translate the page you are reading"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brave_Leo",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Brave Leo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-q",
+			"label": "Amazon Q",
+			"wikidata": "Q123585653",
+			"aliases": [
+				"AWS Q",
+				"Amazon Q Developer"
+			],
+			"explain": {
+				"standard": "Amazon's chatbot for businesses, announced in November 2023 and first built into the AWS management console"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Q",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "Amazon Q"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hkchat",
+			"label": "HKChat",
+			"wikidata": "Q137533762",
+			"aliases": [],
+			"explain": {
+				"standard": "A Hong Kong chatbot for local questions, in public beta from November 2025 and now running on the HKGAI V3 model"
+			},
+			"link": "https://en.wikipedia.org/wiki/HKChat",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "HKChat"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fountain-of-wisdom",
+			"label": "Fountain of Wisdom",
+			"wikidata": "Q142334598",
+			"aliases": [],
+			"explain": {
+				"standard": "A chatbot made by Kim Il Sung University in North Korea together with a company called Phurunhanul Trading"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fountain_of_Wisdom_(AI)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fountain of Wisdom (AI)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chai",
+			"label": "Chai",
+			"wikidata": "Q131362989",
+			"aliases": [
+				"Chai AI"
+			],
+			"explain": {
+				"standard": "A platform where users create and chat with character bots powered by large language models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chai_AI",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Chai AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "siri",
+			"label": "Siri",
+			"wikidata": "Q582159",
+			"aliases": [
+				"Hey Siri",
+				"Apple Siri",
+				"Siri Apple",
+				"Syri",
+				"Sirii"
+			],
+			"explain": {
+				"standard": "Bought and popularised by Apple, it answers spoken questions on iPhone, iPad, Watch, Mac and Apple TV"
+			},
+			"link": "https://en.wikipedia.org/wiki/Siri",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Siri"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alexa",
+			"label": "Alexa",
+			"wikidata": "Q28022144",
+			"aliases": [
+				"Amazon Alexa",
+				"Hey Alexa"
+			],
+			"explain": {
+				"standard": "Largely developed from a Polish speech synthesizer called Ivona, which Amazon acquired, and from the Evi system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Alexa",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Amazon Alexa"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-assistant",
+			"label": "Google Assistant",
+			"wikidata": "Q25025241",
+			"aliases": [
+				"Hey Google",
+				"OK Google",
+				"Okay Google"
+			],
+			"explain": {
+				"standard": "Could hold a two-way conversation, which the Google Now assistant before it could not"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Assistant",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Google Assistant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cortana",
+			"label": "Cortana",
+			"wikidata": "Q15897235",
+			"aliases": [
+				"Microsoft Cortana",
+				"Hey Cortana"
+			],
+			"explain": {
+				"standard": "Used Bing to set reminders and answer questions until Microsoft discontinued it in 2023; named for a Halo game character"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cortana_(virtual_assistant)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Cortana (virtual assistant)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bixby",
+			"label": "Bixby",
+			"wikidata": "Q28518308",
+			"aliases": [
+				"Samsung Bixby",
+				"Hi Bixby"
+			],
+			"explain": {
+				"standard": "Runs on Samsung phones, fridges, televisions and PCs, with version 4.0 moving to large language models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bixby_(software)",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Bixby (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-now",
+			"label": "Google Now",
+			"wikidata": "Q79564",
+			"aliases": [],
+			"explain": {
+				"standard": "Showed information cards for things you were likely to need before you asked, a job the Discover tab took over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Now",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Now"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "s-voice",
+			"label": "S Voice",
+			"wikidata": "Q718502",
+			"aliases": [
+				"Samsung S Voice"
+			],
+			"explain": {
+				"standard": "Shipped only as a built-in app on Samsung's Galaxy S III and many later Galaxy phones and tablets before it was dropped"
+			},
+			"link": "https://en.wikipedia.org/wiki/S_Voice",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "S Voice"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "voice-mate",
+			"label": "Voice Mate",
+			"wikidata": "Q17063685",
+			"aliases": [
+				"LG Voice Mate",
+				"Q Voice",
+				"Quick Voice"
+			],
+			"explain": {
+				"standard": "LG's phone assistant, once named Quick Voice and then Q Voice, built on the Maluuba assistant"
+			},
+			"link": "https://en.wikipedia.org/wiki/Voice_Mate",
+			"facts": {},
+			"lookup": {
+				"wiki": "Voice Mate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viv",
+			"label": "Viv",
+			"wikidata": "Q24039740",
+			"aliases": [
+				"Viv Labs"
+			],
+			"explain": {
+				"standard": "Made by the people behind Siri; Samsung bought it in October 2016 and said a year later it would join Bixby 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viv_(software)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Viv (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mycroft",
+			"label": "Mycroft",
+			"wikidata": "Q29377049",
+			"aliases": [
+				"Mycroft AI"
+			],
+			"explain": {
+				"standard": "An open-source assistant named after a fictional computer in a science fiction novel of 1966"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mycroft_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mycroft (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "braina",
+			"label": "Braina",
+			"wikidata": "Q20166287",
+			"aliases": [],
+			"explain": {
+				"standard": "A desktop assistant that also dictates speech into text, its name short for \"Brain Artificial\""
+			},
+			"link": "https://en.wikipedia.org/wiki/Braina",
+			"facts": {},
+			"lookup": {
+				"wiki": "Braina"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "silvia",
+			"label": "SILVIA",
+			"wikidata": "Q16949755",
+			"aliases": [],
+			"explain": {
+				"standard": "Cognitive Code's platform for understanding speech and text, which can run in the cloud, in an app or on a company's own servers"
+			},
+			"link": "https://en.wikipedia.org/wiki/SILVIA",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "SILVIA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "celia",
+			"label": "Celia",
+			"wikidata": "Q95985718",
+			"aliases": [
+				"Huawei Celia"
+			],
+			"explain": {
+				"standard": "Huawei's assistant for phones that lack Google services, unveiled in April 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Celia_(virtual_assistant)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Celia (virtual assistant)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xiaowei",
+			"label": "Xiaowei",
+			"wikidata": "Q55637992",
+			"aliases": [
+				"Tencent Xiaowei"
+			],
+			"explain": {
+				"standard": "Tencent's assistant, from the makers of WeChat, with a skill platform that developers can add to"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xiaowei",
+			"facts": {},
+			"lookup": {
+				"wiki": "Xiaowei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alice-yandex",
+			"label": "Yandex Alice",
+			"wikidata": "Q42337230",
+			"aliases": [
+				"Alisa"
+			],
+			"explain": {
+				"standard": "Yandex's assistant, introduced on 10 October 2017, which can now also write text and generate images"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alice_AI",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Alice AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aligenie",
+			"label": "AliGenie",
+			"wikidata": "Q48852004",
+			"aliases": [
+				"Tmall Genie"
+			],
+			"explain": {
+				"standard": "Alibaba's assistant platform, introduced in 2017 alongside the Tmall Genie speaker that it powers"
+			},
+			"link": "https://en.wikipedia.org/wiki/AliGenie",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "AliGenie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clova",
+			"label": "Clova",
+			"wikidata": "Q45418843",
+			"aliases": [
+				"Naver Clova"
+			],
+			"explain": {
+				"standard": "Naver's assistant for Android and iOS, introduced in March 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clova_(virtual_assistant)",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Clova (virtual assistant)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "facebook-m",
+			"label": "M",
+			"wikidata": "Q29453067",
+			"aliases": [
+				"Facebook M",
+				"Messenger M"
+			],
+			"explain": {
+				"standard": "Facebook's assistant of 2015, which in practice had humans answer over 70 percent of requests"
+			},
+			"link": "https://en.wikipedia.org/wiki/M_(virtual_assistant)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "M (virtual assistant)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eliza",
+			"label": "ELIZA",
+			"wikidata": "Q580318",
+			"aliases": [],
+			"explain": {
+				"standard": "Joseph Weizenbaum's MIT program of 1964 to 1967, which gave an illusion of understanding by matching patterns in what you typed"
+			},
+			"link": "https://en.wikipedia.org/wiki/ELIZA",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "ELIZA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parry",
+			"label": "PARRY",
+			"wikidata": "Q1967077",
+			"aliases": [],
+			"explain": {
+				"standard": "Imitated a person with paranoid schizophrenia; in a test, psychiatrists picked it out correctly just 48 percent of the time"
+			},
+			"link": "https://en.wikipedia.org/wiki/PARRY",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "PARRY"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "racter",
+			"label": "Racter",
+			"wikidata": "Q2125331",
+			"aliases": [],
+			"explain": {
+				"standard": "Generated English prose at random; an expanded version produced the text of a published book"
+			},
+			"link": "https://en.wikipedia.org/wiki/Racter",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Racter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dr-sbaitso",
+			"label": "Dr. Sbaitso",
+			"wikidata": "Q3714862",
+			"aliases": [
+				"Doctor Sbaitso",
+				"Sbaitso"
+			],
+			"explain": {
+				"standard": "Creative Labs' talking MS-DOS program of 1991, whose name is an acronym beginning with Sound Blaster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dr._Sbaitso",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Dr. Sbaitso"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alice-bot",
+			"label": "A.L.I.C.E.",
+			"wikidata": "Q278333",
+			"aliases": [
+				"Alicebot",
+				"Artificial Linguistic Internet Computer Entity"
+			],
+			"explain": {
+				"standard": "Inspired by ELIZA, it answered with pattern-matching rules and won the Loebner Prize three times"
+			},
+			"link": "https://en.wikipedia.org/wiki/Artificial_Linguistic_Internet_Computer_Entity",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Artificial Linguistic Internet Computer Entity"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smarterchild",
+			"label": "SmarterChild",
+			"wikidata": "Q4986847",
+			"aliases": [],
+			"explain": {
+				"standard": "A chatbot buddy you could message in AOL's messenger and in Microsoft's Windows Live Messenger"
+			},
+			"link": "https://en.wikipedia.org/wiki/SmarterChild",
+			"facts": {},
+			"lookup": {
+				"wiki": "SmarterChild"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tay",
+			"label": "Tay",
+			"wikidata": "Q23518144",
+			"aliases": [
+				"Microsoft Tay"
+			],
+			"explain": {
+				"standard": "Microsoft's Twitter bot of March 2016, switched off after 16 hours when it began posting offensive tweets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tay_(chatbot)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Tay (chatbot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zo",
+			"label": "Zo",
+			"wikidata": "Q30599924",
+			"aliases": [
+				"Microsoft Zo"
+			],
+			"explain": {
+				"standard": "Tay's successor, an English-language sibling of Microsoft's Chinese Xiaoice and Japanese Rinna bots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zo_(chatbot)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Zo (chatbot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xiaoice",
+			"label": "Xiaoice",
+			"wikidata": "Q18653340",
+			"aliases": [
+				"Microsoft Xiaoice"
+			],
+			"explain": {
+				"standard": "Microsoft's Asia team built it in 2014 on an emotional computing framework; its sixth generation came in 2018"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xiaoice",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Xiaoice"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "simsimi",
+			"label": "SimSimi",
+			"wikidata": "Q7517242",
+			"aliases": [],
+			"explain": {
+				"standard": "Named from the Korean simsim, \"bored\", it improves as users teach it how to reply"
+			},
+			"link": "https://en.wikipedia.org/wiki/SimSimi",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "SimSimi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "megahal",
+			"label": "MegaHAL",
+			"wikidata": "Q6808046",
+			"aliases": [],
+			"explain": {
+				"standard": "Jason Hutchens' conversation program, which learns new words and sentence patterns as you chat; it debuted at the 1998 Loebner Prize"
+			},
+			"link": "https://en.wikipedia.org/wiki/MegaHAL",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "MegaHAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ultra-hal",
+			"label": "Ultra Hal",
+			"wikidata": "Q7880455",
+			"aliases": [
+				"Hal Assistant"
+			],
+			"explain": {
+				"standard": "Zabaware's chatbot meant to work as a virtual assistant, with speaking animated characters; it won the 2007 Loebner Prize"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ultra_Hal",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ultra Hal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mark-v-shaney",
+			"label": "Mark V. Shaney",
+			"wikidata": "Q6770124",
+			"aliases": [
+				"Mark Shaney"
+			],
+			"explain": {
+				"standard": "A made-up Usenet poster whose Markov-chain posts fooled many readers into thinking it was a person"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mark_V._Shaney",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mark V. Shaney"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eugene-goostman",
+			"label": "Eugene Goostman",
+			"wikidata": "Q5407318",
+			"aliases": [
+				"Eugene"
+			],
+			"explain": {
+				"standard": "Presented as a Ukrainian boy aged 13; some people count it as a program that beat the Turing test"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eugene_Goostman",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Eugene Goostman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lenny-chatbot",
+			"label": "Lenny",
+			"wikidata": "Q85776248",
+			"aliases": [
+				"Lenny Bot"
+			],
+			"explain": {
+				"standard": "Plays pre-recorded clips of a chatty old man to keep telemarketers and scammers on the line"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lenny_(chatbot)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Lenny (chatbot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sparrow-chatbot",
+			"label": "Sparrow",
+			"wikidata": "Q116470199",
+			"aliases": [
+				"DeepMind Sparrow"
+			],
+			"explain": {
+				"standard": "DeepMind's chatbot, trained on human judgements to answer correctly and avoid unsafe replies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sparrow_(chatbot)",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "Sparrow (chatbot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "albert-one",
+			"label": "Albert One",
+			"wikidata": "Q4710926",
+			"aliases": [],
+			"explain": {
+				"standard": "Robby Garner's chatbot, which won the Loebner Prize in 1998 and 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Albert_One",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Albert One"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cleverbot",
+			"label": "Cleverbot",
+			"wikidata": "Q1100860",
+			"aliases": [],
+			"explain": {
+				"standard": "Rollo Carpenter's web chatbot of 2008, which has held more than 150 million conversations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cleverbot",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Cleverbot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jabberwacky",
+			"label": "Jabberwacky",
+			"wikidata": "Q1676827",
+			"aliases": [],
+			"explain": {
+				"standard": "Rollo Carpenter's chatbot, online from 1997, built to learn natural chat from the people who talk to it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jabberwacky",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Jabberwacky"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kuki",
+			"label": "Kuki",
+			"wikidata": "Q16964061",
+			"aliases": [
+				"Mitsuku",
+				"Kuki AI"
+			],
+			"explain": {
+				"standard": "Called Mitsuku before it was renamed, this Pandorabots-built bot is a five-time Loebner Prize winner"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kuki_AI",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Kuki AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "my-ai",
+			"label": "My AI",
+			"wikidata": null,
+			"aliases": [
+				"Snapchat My AI",
+				"Snapchat AI"
+			],
+			"explain": {
+				"standard": "Snapchat's built-in chatbot: a ChatGPT version for paying users in February 2023, open to everyone two months later"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snapchat#Core_functionality",
+			"facts": {
+				"year": 2023,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pi-chatbot",
+			"label": "Pi",
+			"wikidata": null,
+			"aliases": [
+				"Inflection Pi",
+				"Pi AI",
+				"Inflection AI Pi",
+				"Heypi"
+			],
+			"explain": {
+				"standard": "Inflection AI's chatbot, named for \"personal intelligence\"; it aims to offer emotional support, by text or voice"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inflection_AI#Products",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"perplexity",
+		"you-com"
+	]
+}

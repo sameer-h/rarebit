@@ -1,0 +1,685 @@
+{
+	"id": "h-early-language",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name a programming language that first appeared before 1975",
+	"scope": "A programming language that first appeared in 1974 or earlier, by the year its Wikipedia article gives; a numbered revision is the same answer, an assembler, machine code or shell is not a language, and a text editor or tool counts only where its article also calls it a programming language.",
+	"set": "early-languages",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"language",
+		"programming",
+		"lang"
+	],
+	"typos": true,
+	"exact": [
+		"language-h"
+	],
+	"extra": {},
+	"blocked": [
+		"m",
+		"set",
+		"address",
+		"combined",
+		"meta",
+		"algorithmic",
+		"real time",
+		"for business",
+		"polymorphic",
+		"plsql",
+		"tsql"
+	],
+	"invalid": [
+		{
+			"id": "scheme",
+			"forms": [
+				"scheme"
+			],
+			"reason": "Created at MIT's AI Lab by Sussman and Steele and first released in the Lambda Papers memos, which date from 1975",
+			"duringPlay": true
+		},
+		{
+			"id": "ada",
+			"forms": [
+				"ada",
+				"ada 83",
+				"ada 95"
+			],
+			"reason": "Designed under a US Defense Department contract and first published as a standard in 1980",
+			"duringPlay": true
+		},
+		{
+			"id": "c-plus-plus",
+			"forms": [
+				"c++",
+				"c plus plus",
+				"cpp",
+				"c with classes"
+			],
+			"reason": "Stroustrup began C with Classes in 1979, and C++ itself first appeared in 1985",
+			"duringPlay": true
+		},
+		{
+			"id": "python",
+			"forms": [
+				"python",
+				"python 2",
+				"python 3"
+			],
+			"reason": "Guido van Rossum first released it in 1991, as version 0.9.0",
+			"duringPlay": true
+		},
+		{
+			"id": "java",
+			"forms": [
+				"java"
+			],
+			"reason": "Sun Microsystems released it in May 1995",
+			"duringPlay": true
+		},
+		{
+			"id": "javascript",
+			"forms": [
+				"javascript",
+				"js",
+				"java script",
+				"ecmascript"
+			],
+			"reason": "Brendan Eich created it in 1995 for the web",
+			"duringPlay": true
+		},
+		{
+			"id": "perl",
+			"forms": [
+				"perl"
+			],
+			"reason": "Larry Wall developed it in 1987 as a Unix scripting language",
+			"duringPlay": true
+		},
+		{
+			"id": "ruby",
+			"forms": [
+				"ruby"
+			],
+			"reason": "Its first public release was announced in December 1995",
+			"duringPlay": true
+		},
+		{
+			"id": "haskell",
+			"forms": [
+				"haskell"
+			],
+			"reason": "Its first version was defined in 1990",
+			"duringPlay": true
+		},
+		{
+			"id": "visual-basic",
+			"forms": [
+				"visual basic",
+				"vb",
+				"vb6",
+				"vba"
+			],
+			"reason": "Microsoft released it in 1991, with a visual forms builder",
+			"duringPlay": true
+		},
+		{
+			"id": "microsoft-basic",
+			"forms": [
+				"microsoft basic",
+				"altair basic",
+				"ms basic"
+			],
+			"reason": "The foundation product of Microsoft, first released as the BASIC interpreter for the Altair 8800; it first appeared in 1975",
+			"duringPlay": true
+		},
+		{
+			"id": "tiny-basic",
+			"forms": [
+				"tiny basic"
+			],
+			"reason": "Published as a specification in the September 1975 issue of a hobbyist newsletter",
+			"duringPlay": true
+		},
+		{
+			"id": "c-sharp",
+			"forms": [
+				"c#",
+				"c sharp",
+				"csharp"
+			],
+			"reason": "Developed at Microsoft and first widely distributed in July 2000",
+			"duringPlay": true
+		},
+		{
+			"id": "erlang",
+			"forms": [
+				"erlang"
+			],
+			"reason": "Developed at Ericsson by Armstrong, Virding and Williams in 1986",
+			"duringPlay": true
+		},
+		{
+			"id": "objective-c",
+			"forms": [
+				"objective c",
+				"objectivec",
+				"obj c"
+			],
+			"reason": "Developed by Brad Cox and Tom Love, it first appeared in 1984",
+			"duringPlay": true
+		},
+		{
+			"id": "miranda",
+			"forms": [
+				"miranda"
+			],
+			"reason": "A lazy functional language by David Turner, first released in 1985",
+			"duringPlay": true
+		},
+		{
+			"id": "turing",
+			"forms": [
+				"turing"
+			],
+			"reason": "Developed in 1982 at the University of Toronto to teach first-year students",
+			"duringPlay": true
+		},
+		{
+			"id": "modula-2",
+			"forms": [
+				"modula 2",
+				"modula2",
+				"modula-2"
+			],
+			"reason": "Niklaus Wirth made it for the Lilith workstation; it first appeared in 1978",
+			"duringPlay": true
+		},
+		{
+			"id": "markup",
+			"forms": [
+				"html",
+				"css",
+				"xml",
+				"json",
+				"markdown"
+			],
+			"reason": "Describes the structure or look of documents and data and computes nothing, so it is not a programming language",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-system",
+			"forms": [
+				"unix",
+				"linux",
+				"windows",
+				"dos",
+				"ms dos",
+				"multics"
+			],
+			"reason": "An operating system runs programs; it is not a language that programs are written in",
+			"duringPlay": true
+		},
+		{
+			"id": "modula",
+			"forms": [
+				"modula"
+			],
+			"reason": "A Wirth language for modular multiprogramming, first appearing in 1975 and described in a report published in 1976",
+			"duringPlay": true
+		},
+		{
+			"id": "ratfor",
+			"forms": [
+				"ratfor"
+			],
+			"reason": "Kernighan wrote this Fortran preprocessor in 1974, but it went public later: described in 1975, then used in the 1976 book Software Tools",
+			"duringPlay": true
+		},
+		{
+			"id": "pop-11",
+			"forms": [
+				"pop 11",
+				"pop-11",
+				"pop11"
+			],
+			"reason": "The core language of the Poplog environment, which began at the University of Sussex; it first appeared in 1975",
+			"duringPlay": true
+		},
+		{
+			"id": "clu",
+			"forms": [
+				"clu"
+			],
+			"reason": "Barbara Liskov's MIT language of clusters and iterators first appeared in 1975",
+			"duringPlay": true
+		},
+		{
+			"id": "comal",
+			"forms": [
+				"comal"
+			],
+			"reason": "A Danish teaching language, first released in 1975",
+			"duringPlay": true
+		},
+		{
+			"id": "hope",
+			"forms": [
+				"hope"
+			],
+			"reason": "An Edinburgh functional language that first appeared in 1980",
+			"duringPlay": true
+		},
+		{
+			"id": "matlab",
+			"forms": [
+				"matlab"
+			],
+			"reason": "MathWorks' matrix language was first released in 1984",
+			"duringPlay": true
+		},
+		{
+			"id": "tex",
+			"forms": [
+				"tex"
+			],
+			"reason": "Donald Knuth's typesetting language was first released in 1978",
+			"duringPlay": true
+		},
+		{
+			"id": "delphi",
+			"forms": [
+				"delphi"
+			],
+			"reason": "Borland's object-oriented development tool was released in 1995",
+			"duringPlay": true
+		},
+		{
+			"id": "rust",
+			"forms": [
+				"rust"
+			],
+			"reason": "Graydon Hoare created it in 2006; it first appeared in January 2012, and its first stable release came in May 2015",
+			"duringPlay": true
+		},
+		{
+			"id": "go",
+			"forms": [
+				"go",
+				"golang",
+				"go lang"
+			],
+			"reason": "Google publicly announced it in November 2009",
+			"duringPlay": true
+		},
+		{
+			"id": "swift",
+			"forms": [
+				"swift"
+			],
+			"reason": "Apple first released it in June 2014",
+			"duringPlay": true
+		},
+		{
+			"id": "brainfuck",
+			"forms": [
+				"brainfuck"
+			],
+			"reason": "The student Urban Müller created it in 1993",
+			"duringPlay": true
+		},
+		{
+			"id": "lolcode",
+			"forms": [
+				"lolcode"
+			],
+			"reason": "A joke language that first appeared in 2007",
+			"duringPlay": true
+		},
+		{
+			"id": "whitespace",
+			"forms": [
+				"whitespace"
+			],
+			"reason": "Edwin Brady and Chris Morris created it in 2002 at the University of Durham",
+			"duringPlay": true
+		},
+		{
+			"id": "shell",
+			"forms": [
+				"shell",
+				"unix shell",
+				"sh",
+				"bourne shell",
+				"c shell",
+				"csh",
+				"zsh",
+				"ksh",
+				"korn shell",
+				"thompson shell",
+				"command line",
+				"terminal",
+				"command prompt",
+				"cmd"
+			],
+			"reason": "A shell is a command interpreter, and each family of shells has its own language, so the name covers many languages",
+			"duringPlay": true
+		},
+		{
+			"id": "mathematica",
+			"forms": [
+				"mathematica",
+				"wolfram language",
+				"wolfram"
+			],
+			"reason": "Wolfram Research's symbolic language first appeared in 1988",
+			"duringPlay": true
+		},
+		{
+			"id": "standard-ml",
+			"forms": [
+				"standard ml",
+				"sml"
+			],
+			"reason": "A functional language with a formal specification, first appeared in 1983",
+			"duringPlay": true
+		},
+		{
+			"id": "icon",
+			"forms": [
+				"icon"
+			],
+			"reason": "Ralph Griswold's goal-directed language first appeared in 1977",
+			"duringPlay": true
+		},
+		{
+			"id": "mesa",
+			"forms": [
+				"mesa"
+			],
+			"reason": "Xerox PARC's systems language first appeared in 1976",
+			"duringPlay": true
+		},
+		{
+			"id": "s-language",
+			"forms": [
+				"s",
+				"s plus",
+				"s-plus"
+			],
+			"reason": "John Chambers's statistics language at Bell Labs first appeared in 1976",
+			"duringPlay": true
+		},
+		{
+			"id": "r-language",
+			"forms": [
+				"r"
+			],
+			"reason": "A statistics language that first appeared in August 1993",
+			"duringPlay": true
+		},
+		{
+			"id": "postscript",
+			"forms": [
+				"postscript"
+			],
+			"reason": "A page-description language that first appeared in 1982",
+			"duringPlay": true
+		},
+		{
+			"id": "latex",
+			"forms": [
+				"latex"
+			],
+			"reason": "A document-preparation system built on a typesetting language, first released in 1984",
+			"duringPlay": true
+		},
+		{
+			"id": "ocaml",
+			"forms": [
+				"ocaml"
+			],
+			"reason": "Created by Xavier Leroy and others in 1996, it adds object-oriented features to the Caml dialect of its family",
+			"duringPlay": true
+		},
+		{
+			"id": "f-sharp",
+			"forms": [
+				"f#",
+				"f sharp",
+				"fsharp"
+			],
+			"reason": "Don Syme's functional-first language, most often used on .NET; it first appeared in 2005, with version 1.0",
+			"duringPlay": true
+		},
+		{
+			"id": "lua",
+			"forms": [
+				"lua"
+			],
+			"reason": "Roberto Ierusalimschy's lightweight language, designed mainly to be embedded in applications; it first appeared in 1993",
+			"duringPlay": true
+		},
+		{
+			"id": "php",
+			"forms": [
+				"php"
+			],
+			"reason": "Rasmus Lerdorf's web-development scripting language, created in 1993 and first released in June 1995",
+			"duringPlay": true
+		},
+		{
+			"id": "modula-3",
+			"forms": [
+				"modula 3",
+				"modula3"
+			],
+			"reason": "A successor to Modula-2+ from DEC and Olivetti labs; it first appeared in 1988",
+			"duringPlay": true
+		},
+		{
+			"id": "oberon",
+			"forms": [
+				"oberon"
+			],
+			"reason": "Niklaus Wirth's successor to Modula-2, built with an operating system of the same name at ETH Zurich; first published in 1987",
+			"duringPlay": true
+		},
+		{
+			"id": "eiffel",
+			"forms": [
+				"eiffel"
+			],
+			"reason": "Bertrand Meyer conceived it in 1985, and it first appeared in 1986",
+			"duringPlay": true
+		},
+		{
+			"id": "clojure",
+			"forms": [
+				"clojure"
+			],
+			"reason": "Rich Hickey's Lisp dialect for the Java platform; it first appeared in 2007",
+			"duringPlay": true
+		},
+		{
+			"id": "kotlin",
+			"forms": [
+				"kotlin"
+			],
+			"reason": "JetBrains' language, built to interoperate fully with Java and mostly run on the JVM; it first appeared in July 2011",
+			"duringPlay": true
+		},
+		{
+			"id": "typescript",
+			"forms": [
+				"typescript"
+			],
+			"reason": "Microsoft's language that adds static typing to JavaScript and transpiles to it; it first appeared in October 2012",
+			"duringPlay": true
+		},
+		{
+			"id": "emacs-lisp",
+			"forms": [
+				"emacs lisp",
+				"elisp"
+			],
+			"reason": "The extension language of the Emacs editor, first appeared in 1985",
+			"duringPlay": true
+		},
+		{
+			"id": "lisp-machine-lisp",
+			"forms": [
+				"lisp machine lisp",
+				"zetalisp"
+			],
+			"reason": "The system programming language of MIT's Lisp machines, a Lisp dialect that first appeared in 1976",
+			"duringPlay": true
+		},
+		{
+			"id": "gw-basic",
+			"forms": [
+				"gw basic",
+				"gwbasic"
+			],
+			"reason": "Microsoft's interpreter for PC compatibles first appeared in 1983",
+			"duringPlay": true
+		},
+		{
+			"id": "qbasic",
+			"forms": [
+				"qbasic"
+			],
+			"reason": "A Microsoft dialect that first appeared in 1991",
+			"duringPlay": true
+		},
+		{
+			"id": "quickbasic",
+			"forms": [
+				"quickbasic",
+				"quick basic"
+			],
+			"reason": "A Microsoft compiler dialect that first appeared in 1985",
+			"duringPlay": true
+		},
+		{
+			"id": "bbc-basic",
+			"forms": [
+				"bbc basic"
+			],
+			"reason": "Acorn's dialect for the BBC Micro first appeared in 1981",
+			"duringPlay": true
+		},
+		{
+			"id": "applesoft",
+			"forms": [
+				"applesoft",
+				"applesoft basic"
+			],
+			"reason": "A dialect of Microsoft BASIC, written for the Apple II and released in 1977",
+			"duringPlay": true
+		},
+		{
+			"id": "turbo-basic",
+			"forms": [
+				"turbo basic"
+			],
+			"reason": "Borland rebranded a CP/M BASIC compiler as Turbo Basic in 1987; it was later sold as PowerBASIC",
+			"duringPlay": true
+		},
+		{
+			"id": "turbo-pascal",
+			"forms": [
+				"turbo pascal"
+			],
+			"reason": "Borland's fast compiler and editor was released in 1983",
+			"duringPlay": true
+		},
+		{
+			"id": "object-pascal",
+			"forms": [
+				"object pascal"
+			],
+			"reason": "A dialect with object-oriented extensions first appeared in 1986",
+			"duringPlay": true
+		},
+		{
+			"id": "awk",
+			"forms": [
+				"awk"
+			],
+			"reason": "Written in 1977 and distributed with Version 7 Unix",
+			"duringPlay": true
+		},
+		{
+			"id": "bash",
+			"forms": [
+				"bash",
+				"bourne again shell"
+			],
+			"reason": "Brian Fox created it in 1989 for the GNU Project",
+			"duringPlay": true
+		},
+		{
+			"id": "common-lisp",
+			"forms": [
+				"common lisp"
+			],
+			"reason": "Its first language documentation appeared in 1984",
+			"duringPlay": true
+		},
+		{
+			"id": "assembly",
+			"forms": [
+				"assembly",
+				"assembly language",
+				"assembler",
+				"asm",
+				"x86 assembly",
+				"x86 asm",
+				"arm assembly",
+				"nasm",
+				"masm"
+			],
+			"reason": "Each processor family has its own assembly language, so the name covers many languages and is not one language",
+			"duringPlay": true
+		},
+		{
+			"id": "machine-code",
+			"forms": [
+				"machine code",
+				"machine language",
+				"binary"
+			],
+			"reason": "The numeric instructions a processor runs directly; they differ on every processor family and are not one language",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"laning-and-zierler-system",
+		"absys",
+		"comtran"
+	],
+	"picks": [],
+	"overrides": [
+		{
+			"id": "sed",
+			"level": 3,
+			"reason": "The simulated players never typed it in 300 inputs, and its Stack Overflow signal (0.99, the highest on level 2) counts questions about a command-line tool, while its panel rating (0.82) is among the lowest on level 2, level with SNOBOL, JCL, BCPL and B"
+		},
+		{
+			"id": "jcl",
+			"level": 3,
+			"reason": "The simulated players never typed it in 300 inputs, and its page views (0.74) are the lowest of level 2 and its editions (0.77) are lower there only than MUMPS (0.72)"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

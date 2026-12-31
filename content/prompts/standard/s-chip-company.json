@@ -1,0 +1,1047 @@
+{
+	"id": "s-chip-company",
+	"round": "standard",
+	"track": "companies",
+	"text": "Name a company that designs or makes chips",
+	"scope": "A company is an answer if its own English Wikipedia article states that it designs or manufactures a chip of its own (integrated circuit, processor or memory), anywhere in the article, one statement being enough when it names the chip or says the company designed it, or if the articles on integrated circuit manufacturers or system-on-a-chip suppliers name it and its own article agrees: making chips itself, having them made, making them for others or licensing processor designs, whether or not it still exists, and including companies known for something else and subsidiaries its article calls a company; makers of chip-making machines, chip-design software, silicon or memory modules, firms that only package, test or assemble, firms whose article names no chip of their own, a processor's brand name and a unit that is not a company of its own do not count.",
+	"set": "chip-companies",
+	"only": null,
+	"help": "A firm that designs or makes its own chips, old or new. A chip brand does not count.",
+	"affixes": [
+		"company",
+		"companies",
+		"corporation",
+		"corp",
+		"inc",
+		"incorporated",
+		"ltd",
+		"limited",
+		"co",
+		"group",
+		"holdings",
+		"plc",
+		"semiconductor",
+		"semiconductors",
+		"technologies",
+		"technology",
+		"electronics",
+		"microelectronics",
+		"systems",
+		"solutions",
+		"chip",
+		"chips",
+		"maker",
+		"ag",
+		"gmbh",
+		"nv",
+		"foundry"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"intel": [
+			"intel core",
+			"intel core i3",
+			"intel core i5",
+			"intel core i7",
+			"intel core i9",
+			"intel core ultra",
+			"intel core 2 duo",
+			"intel pentium",
+			"intel pentium 4",
+			"intel celeron",
+			"intel xeon",
+			"intel xeon phi",
+			"intel arc",
+			"intel atom",
+			"intel optane",
+			"intel itanium",
+			"intel gaudi",
+			"intel habana",
+			"intel lunar lake",
+			"intel arrow lake",
+			"intel meteor lake",
+			"intel alder lake",
+			"intel raptor lake",
+			"intel 4004",
+			"intel 8008",
+			"intel 8080",
+			"intel 8086",
+			"intel 8088",
+			"intel 80286",
+			"intel 386",
+			"intel 486",
+			"intel x86",
+			"intel i7",
+			"intel i5",
+			"intel i3",
+			"intel i9",
+			"intel iris",
+			"intel nuc"
+		],
+		"amd": [
+			"amd ryzen",
+			"amd ryzen 5",
+			"amd ryzen 7",
+			"amd ryzen 9",
+			"amd epyc",
+			"amd radeon",
+			"amd threadripper",
+			"amd athlon",
+			"amd opteron",
+			"amd zen",
+			"amd instinct",
+			"amd phenom",
+			"amd bulldozer",
+			"amd rdna",
+			"amd mi300",
+			"amd k6"
+		],
+		"apple": [
+			"apple silicon",
+			"apple m1",
+			"apple m2",
+			"apple m3",
+			"apple m4",
+			"apple m1 pro",
+			"apple m1 max",
+			"apple a17",
+			"apple a15",
+			"apple a16",
+			"apple a14",
+			"apple bionic",
+			"apple neural engine",
+			"apple powerpc",
+			"apple a-series"
+		],
+		"qualcomm": [
+			"qualcomm snapdragon",
+			"qualcomm snapdragon 8 gen 2",
+			"qualcomm adreno",
+			"qualcomm hexagon",
+			"qualcomm kryo"
+		],
+		"nvidia": [
+			"nvidia geforce",
+			"nvidia geforce rtx",
+			"nvidia rtx",
+			"nvidia gtx",
+			"nvidia tegra",
+			"nvidia h100",
+			"nvidia a100",
+			"nvidia blackwell",
+			"nvidia hopper",
+			"nvidia grace",
+			"nvidia jetson",
+			"nvidia titan",
+			"nvidia quadro",
+			"nvidia nforce",
+			"nvidia riva",
+			"nvidia cuda",
+			"nvidia dgx"
+		],
+		"samsung": [
+			"samsung exynos",
+			"samsung system lsi",
+			"samsung foundry",
+			"samsung semiconductor division"
+		],
+		"huawei": [
+			"huawei kirin",
+			"huawei ascend"
+		],
+		"hisilicon": [
+			"hisilicon kirin"
+		],
+		"mediatek": [
+			"mediatek dimensity",
+			"mediatek helio"
+		],
+		"google": [
+			"google tpu",
+			"google tensor",
+			"google coral"
+		],
+		"ati": [
+			"ati radeon",
+			"ati rage",
+			"ati mach"
+		],
+		"arm": [
+			"arm cortex",
+			"arm mali",
+			"arm neoverse",
+			"arm cortex-a"
+		],
+		"ibm": [
+			"ibm powerpc",
+			"ibm power",
+			"ibm power9",
+			"ibm power10",
+			"ibm cell",
+			"ibm telum"
+		],
+		"sony": [
+			"sony cell",
+			"sony exmor"
+		],
+		"sun-microsystems": [
+			"sun sparc",
+			"sun ultrasparc",
+			"sun niagara"
+		],
+		"dec": [
+			"dec alpha",
+			"digital alpha",
+			"digital equipment alpha"
+		],
+		"motorola": [
+			"motorola 68000",
+			"motorola 68k",
+			"motorola 6800",
+			"motorola 68040",
+			"motorola powerpc"
+		],
+		"zilog": [
+			"zilog z80",
+			"zilog z8000"
+		],
+		"micron": [
+			"micron crucial",
+			"micron ballistix"
+		],
+		"broadcom": [
+			"broadcom tomahawk",
+			"broadcom trident"
+		],
+		"marvell": [
+			"marvell armada"
+		],
+		"nxp": [
+			"nxp i.mx",
+			"nxp coldfire"
+		],
+		"stmicroelectronics": [
+			"st stm32",
+			"stmicro stm32",
+			"stmicroelectronics stm32"
+		],
+		"espressif": [
+			"espressif esp32",
+			"espressif esp8266"
+		],
+		"raspberry-pi": [
+			"raspberry pi rp2040",
+			"raspberry pi pico"
+		],
+		"imagination": [
+			"imagination powervr"
+		],
+		"3dfx": [
+			"3dfx voodoo"
+		],
+		"s3-graphics": [
+			"s3 trio",
+			"s3 savage",
+			"s3 virge"
+		],
+		"transmeta": [
+			"transmeta crusoe"
+		],
+		"via": [
+			"via c3",
+			"via nano"
+		],
+		"microsoft": [
+			"microsoft maia",
+			"microsoft cobalt"
+		],
+		"amazon": [
+			"amazon graviton",
+			"amazon trainium",
+			"aws graviton",
+			"aws trainium"
+		],
+		"meta-platforms": [
+			"meta mtia"
+		],
+		"tesla": [
+			"tesla fsd",
+			"tesla fsd chip",
+			"tesla dojo",
+			"tesla d1"
+		],
+		"annapurna-labs": [
+			"annapurna graviton"
+		]
+	},
+	"blocked": [
+		"dallas",
+		"oak",
+		"linear",
+		"micro",
+		"power",
+		"united",
+		"and",
+		"chips and"
+	],
+	"invalid": [
+		{
+			"id": "snacks",
+			"forms": [
+				"lays",
+				"lay's",
+				"pringles",
+				"doritos",
+				"walkers",
+				"ruffles",
+				"cheetos",
+				"tostitos",
+				"fritos",
+				"frito lay",
+				"kettle chips",
+				"potato chips",
+				"tortilla chips",
+				"crisps",
+				"fish and chips",
+				"chocolate chips",
+				"chocolate chip",
+				"bag of chips",
+				"french fries",
+				"fries"
+			],
+			"reason": "Tasty, but those are snacks; the chips this question wants are the tiny slices of silicon inside computers and phones",
+			"duringPlay": true
+		},
+		{
+			"id": "processor-brands",
+			"forms": [
+				"snapdragon",
+				"ryzen",
+				"threadripper",
+				"epyc",
+				"athlon",
+				"core i3",
+				"core i5",
+				"core i7",
+				"core i9",
+				"core ultra",
+				"pentium",
+				"celeron",
+				"xeon",
+				"geforce",
+				"rtx",
+				"radeon",
+				"exynos",
+				"tegra",
+				"kirin",
+				"dimensity",
+				"tensor",
+				"tpu",
+				"m1",
+				"m2",
+				"m3",
+				"m4",
+				"a17",
+				"cortex",
+				"powerpc",
+				"power pc",
+				"6502",
+				"z80",
+				"8086",
+				"gtx",
+				"i3",
+				"i5",
+				"i7",
+				"i9",
+				"ryzen 5",
+				"ryzen 7",
+				"ryzen 9",
+				"rtx 3080",
+				"rtx 4090",
+				"gtx 1080",
+				"snapdragon 888",
+				"snapdragon 8 gen 3",
+				"blackwell",
+				"hopper",
+				"h100",
+				"a100",
+				"graviton",
+				"trainium",
+				"inferentia",
+				"maia",
+				"mtia",
+				"bionic",
+				"a15",
+				"a16",
+				"sparc",
+				"itanium",
+				"opteron",
+				"68000",
+				"80386",
+				"8080",
+				"atom",
+				"core 2 duo",
+				"pentium 4",
+				"mali",
+				"arc",
+				"grace",
+				"adreno",
+				"powervr",
+				"alpha",
+				"cell",
+				"helio",
+				"neural engine",
+				"stm32",
+				"stm8",
+				"esp32",
+				"esp8266",
+				"rp2040",
+				"zen",
+				"gaudi",
+				"dojo",
+				"fsd chip",
+				"crusoe",
+				"kryo",
+				"hexagon",
+				"neoverse",
+				"voodoo",
+				"riva",
+				"ultrasparc",
+				"niagara",
+				"power8",
+				"power9",
+				"power10",
+				"g4",
+				"g5",
+				"6800",
+				"6809",
+				"68040",
+				"8088",
+				"80286",
+				"386",
+				"486",
+				"80486",
+				"z8000",
+				"core 2",
+				"lunar lake",
+				"arrow lake",
+				"meteor lake",
+				"alder lake",
+				"raptor lake",
+				"sandy bridge",
+				"skylake",
+				"haswell",
+				"vega",
+				"navi",
+				"rdna",
+				"cdna",
+				"instinct",
+				"mi300",
+				"rx 580",
+				"rx 7900",
+				"gtx 970",
+				"gtx 980",
+				"rtx 3090",
+				"rtx 4080",
+				"a12",
+				"a13",
+				"a14",
+				"tensor g3",
+				"snapdragon 8 gen 1",
+				"snapdragon 8 gen 2",
+				"h200",
+				"b200",
+				"gb200",
+				"v100",
+				"graviton2",
+				"graviton3",
+				"trainium2",
+				"xeon phi",
+				"larrabee",
+				"knights landing",
+				"emotion engine",
+				"phenom",
+				"bulldozer",
+				"m1 pro",
+				"m1 max",
+				"a-series",
+				"geforce rtx",
+				"jetson",
+				"quadro",
+				"nforce",
+				"dgx",
+				"ascend",
+				"rage",
+				"mach",
+				"telum",
+				"exmor",
+				"tomahawk",
+				"i.mx",
+				"coldfire",
+				"trio",
+				"savage",
+				"virge",
+				"nano",
+				"4004",
+				"8008",
+				"68k",
+				"k6",
+				"elbrus"
+			],
+			"reason": "A chip or family of chips, not the company behind it; the question wants the name of a company",
+			"duringPlay": true
+		},
+		{
+			"id": "instruction-sets",
+			"forms": [
+				"x86",
+				"x86-64",
+				"x64",
+				"amd64",
+				"risc-v",
+				"risc v",
+				"riscv",
+				"arm64",
+				"aarch64"
+			],
+			"reason": "A way of writing instructions that a processor understands, shared by many chips; it is a specification, not a company",
+			"duringPlay": true
+		},
+		{
+			"id": "kinds-of-part",
+			"forms": [
+				"cpu",
+				"gpu",
+				"npu",
+				"apu",
+				"soc",
+				"system on a chip",
+				"ram",
+				"rom",
+				"dram",
+				"nand",
+				"flash memory",
+				"ssd",
+				"hard drive",
+				"motherboard",
+				"processor",
+				"microprocessor",
+				"integrated circuit",
+				"transistor",
+				"ddr5",
+				"hbm",
+				"nvme"
+			],
+			"reason": "A kind of part or technology, not a company; the question wants a company that designs or makes such parts",
+			"duringPlay": true
+		},
+		{
+			"id": "chip-making-machines",
+			"forms": [
+				"asml",
+				"applied materials",
+				"lam research",
+				"tokyo electron",
+				"kla",
+				"advantest",
+				"teradyne",
+				"carl zeiss",
+				"zeiss",
+				"asml holding"
+			],
+			"reason": "Makes machines, lenses or other equipment that companies use to make and test chips; it sells equipment, not chips",
+			"duringPlay": true
+		},
+		{
+			"id": "camera-makers",
+			"forms": [
+				"nikon"
+			],
+			"reason": "Best known for its cameras and lenses, and for the machines that print chip designs onto silicon",
+			"duringPlay": true
+		},
+		{
+			"id": "design-software",
+			"forms": [
+				"synopsys",
+				"cadence",
+				"cadence design systems",
+				"mentor graphics",
+				"siemens eda",
+				"ansys"
+			],
+			"reason": "Sells the software that chip designers use to lay out their chips; it supplies the tools, not the chips",
+			"duringPlay": true
+		},
+		{
+			"id": "silicon-materials",
+			"forms": [
+				"shin etsu",
+				"shin-etsu chemical",
+				"sumco",
+				"siltronic",
+				"globalwafers",
+				"global wafers",
+				"soitec",
+				"hemlock",
+				"hemlock semiconductor"
+			],
+			"reason": "Makes the silicon wafers or raw material that chips are built from, not the finished chips",
+			"duringPlay": true
+		},
+		{
+			"id": "packaging-and-test",
+			"forms": [
+				"amkor",
+				"ase group",
+				"ase",
+				"jcet",
+				"utac",
+				"siliconware",
+				"psi technologies",
+				"silicon box"
+			],
+			"reason": "Best known for packaging and testing chips for the companies that made them, the last step of the job",
+			"duringPlay": true
+		},
+		{
+			"id": "memory-sticks",
+			"forms": [
+				"kingston",
+				"corsair",
+				"g skill",
+				"pny",
+				"lexar",
+				"transcend",
+				"corsair gaming",
+				"kingston technology"
+			],
+			"reason": "Sells memory sticks and cards put together from chips that other companies make, not the chips themselves",
+			"duringPlay": true
+		},
+		{
+			"id": "computer-makers",
+			"forms": [
+				"dell",
+				"lenovo",
+				"asus",
+				"acer",
+				"msi",
+				"gigabyte",
+				"nintendo",
+				"oneplus",
+				"lenovo group"
+			],
+			"reason": "Builds and sells computers, phones or game machines; most of the chips inside come from other companies",
+			"duringPlay": true
+		},
+		{
+			"id": "assemblers",
+			"forms": [
+				"foxconn",
+				"hon hai",
+				"pegatron",
+				"quanta",
+				"wistron",
+				"compal",
+				"flex",
+				"jabil"
+			],
+			"reason": "Assembles finished phones and computers for other brands; most of the chips inside come from other companies",
+			"duringPlay": true
+		},
+		{
+			"id": "carmakers",
+			"forms": [
+				"toyota",
+				"ford",
+				"bmw",
+				"volkswagen",
+				"honda",
+				"mercedes",
+				"mercedes-benz",
+				"general motors",
+				"nissan",
+				"toyota motor",
+				"ford motor",
+				"ford motor company",
+				"toyota motor corporation",
+				"hyundai",
+				"hyundai motor",
+				"kia",
+				"renault",
+				"chrysler",
+				"audi",
+				"porsche",
+				"lexus",
+				"subaru",
+				"mazda"
+			],
+			"reason": "Builds cars; most of the chips inside them come from other companies",
+			"duringPlay": true
+		},
+		{
+			"id": "software-firms",
+			"forms": [
+				"adobe",
+				"salesforce",
+				"netflix",
+				"spotify",
+				"sap"
+			],
+			"reason": "A software or online-services company; it makes programs and services, not chips",
+			"duringPlay": true
+		},
+		{
+			"id": "bell-labs",
+			"forms": [
+				"bell labs",
+				"bell laboratories",
+				"at&t bell labs"
+			],
+			"reason": "A research laboratory best known for inventing the transistor in 1947, the part that chips are built from",
+			"duringPlay": true
+		},
+		{
+			"id": "habana",
+			"forms": [
+				"habana",
+				"habana labs"
+			],
+			"reason": "A real chip designer, but the encyclopedia this game checks its answers against has no article of its own on it",
+			"duringPlay": true
+		},
+		{
+			"id": "the-kind",
+			"forms": [
+				"chip company",
+				"chip maker",
+				"chipmaker",
+				"chip makers",
+				"chip manufacturer",
+				"a company",
+				"company",
+				"tech company"
+			],
+			"reason": "Those words name the kind of company; the answer wanted is the name of one particular company",
+			"duringPlay": true
+		},
+		{
+			"id": "slogans",
+			"forms": [
+				"intel inside",
+				"the way it's meant to be played",
+				"intel inside logo",
+				"the way its meant to be played"
+			],
+			"reason": "An advertising slogan, not a company; the question wants the name of a firm that designs or makes chips",
+			"duringPlay": true
+		},
+		{
+			"id": "places",
+			"forms": [
+				"taiwan",
+				"south korea",
+				"korea",
+				"china",
+				"japan",
+				"silicon valley",
+				"usa",
+				"united states",
+				"america",
+				"netherlands",
+				"the netherlands",
+				"israel",
+				"germany",
+				"singapore",
+				"hsinchu",
+				"shenzhen",
+				"india"
+			],
+			"reason": "A place where many chips are designed or made, not a company; the question wants a firm, not a location",
+			"duringPlay": true
+		},
+		{
+			"id": "memory-brands",
+			"forms": [
+				"crucial",
+				"ballistix",
+				"optane",
+				"evo",
+				"mx500",
+				"crucial mx500",
+				"extreme pro"
+			],
+			"reason": "A brand name for memory or storage products, not the company behind it; the question wants a company",
+			"duringPlay": true
+		},
+		{
+			"id": "other-chips",
+			"forms": [
+				"wood chips",
+				"poker chips",
+				"casino chips",
+				"chipotle",
+				"blue chip",
+				"blue chips",
+				"bargaining chip",
+				"chip and pin",
+				"chip shop"
+			],
+			"reason": "Not that kind of chip; the question means the tiny silicon chips inside computers and phones",
+			"duringPlay": true
+		},
+		{
+			"id": "chip-software",
+			"forms": [
+				"cuda",
+				"rocm",
+				"directx",
+				"opengl",
+				"vulkan",
+				"openvino",
+				"tensorrt"
+			],
+			"reason": "A kind of software that runs on chips, not a company; the question wants a firm that designs or makes chips",
+			"duringPlay": true
+		},
+		{
+			"id": "machines-and-boards",
+			"forms": [
+				"xbox",
+				"xbox one",
+				"xbox 360",
+				"xbox series x",
+				"playstation",
+				"playstation 5",
+				"ps3",
+				"ps4",
+				"ps5",
+				"wii",
+				"wii u",
+				"iphone",
+				"ipad",
+				"macbook",
+				"imac",
+				"arduino"
+			],
+			"reason": "A product, not a company; the question wants a firm that designs or makes chips",
+			"duringPlay": true
+		},
+		{
+			"id": "investment-firms",
+			"forms": [
+				"vanguard",
+				"vanguard group"
+			],
+			"reason": "An investment company, not a chip company",
+			"duringPlay": true
+		},
+		{
+			"id": "commodore",
+			"forms": [
+				"commodore",
+				"commodore computers",
+				"commodore international"
+			],
+			"reason": "Best known for home computers; the chips in them were designed by a company it owned",
+			"duringPlay": true
+		},
+		{
+			"id": "universities",
+			"forms": [
+				"tsinghua",
+				"tsinghua university",
+				"stanford",
+				"stanford university"
+			],
+			"reason": "A university, not a company; the question wants a firm that designs or makes chips",
+			"duringPlay": true
+		},
+		{
+			"id": "appliance-makers",
+			"forms": [
+				"lg",
+				"lg electronics",
+				"lg group"
+			],
+			"reason": "Known for home appliances, televisions and phones, not for chips of its own",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"transmeta",
+		"signetics",
+		"intersil"
+	],
+	"picks": [],
+	"overrides": [
+		{
+			"id": "qualcomm",
+			"level": 1,
+			"reason": "Typed 26 times in 300 by sim.ts --counts, the fourth most typed, ahead of Samsung (9) and TSMC (8) and not far behind AMD (32), and named by the panel's crowds 36 times in 500; it sits on level 1 with Apple, typed 20 times"
+		},
+		{
+			"id": "sony",
+			"level": 3,
+			"reason": "Typed once in 300 by sim.ts --counts and named by none of the panel's five crowds, while Samsung (9) and TSMC (8) were typed on level 2; a famous firm almost nobody gave as a chip company"
+		},
+		{
+			"id": "huawei",
+			"level": 4,
+			"reason": "Typed once in 300 by sim.ts --counts and named once in the panel's five crowds, against Texas Instruments and Micron typed 3 each on level 2; phones and networking come to mind first"
+		},
+		{
+			"id": "broadcom",
+			"level": 2,
+			"reason": "Typed 3 times in 300 by sim.ts --counts, as often as Texas Instruments and Micron on level 2 and more than every other level 3 answer; the panel's crowds named it twice in 500"
+		}
+	],
+	"panelOnly": [
+		{
+			"id": "motorola",
+			"reason": "Opening calls it a telecommunications company making radios and phones; semiconductors come last in a list of products"
+		},
+		{
+			"id": "western-digital",
+			"reason": "Opening calls it a data storage company and one of the largest makers of hard disk drives"
+		},
+		{
+			"id": "seagate",
+			"reason": "Opening calls it a multinational data storage company and names no chips"
+		},
+		{
+			"id": "cisco",
+			"reason": "Opening calls it a technology conglomerate focused on networking, cybersecurity and communications equipment"
+		},
+		{
+			"id": "apple",
+			"reason": "Opening calls it a technology company known for consumer electronics, software and online services"
+		},
+		{
+			"id": "google",
+			"reason": "Opening calls it a technology corporation focused on search, online advertising, email and cloud computing"
+		},
+		{
+			"id": "ibm",
+			"reason": "Opening calls it a multinational technology company and names no chips"
+		},
+		{
+			"id": "sun-microsystems",
+			"reason": "Opening calls it a technology company that developed and sold computers, hardware, software and IT services"
+		},
+		{
+			"id": "dec",
+			"reason": "Opening calls it a major company in the computer industry and names no chips"
+		},
+		{
+			"id": "acorn",
+			"reason": "Opening calls it a British computer company known for the BBC Micro and the Archimedes"
+		},
+		{
+			"id": "huawei",
+			"reason": "Opening calls it a technology conglomerate whose main lines are telecommunications equipment and consumer electronics"
+		},
+		{
+			"id": "xiaomi",
+			"reason": "Opening calls it a technology company best known for consumer electronics, software and electric vehicles"
+		},
+		{
+			"id": "sony",
+			"reason": "Opening calls it a conglomerate spanning games, music, film and electronics; semiconductors sit in a long list"
+		},
+		{
+			"id": "fujitsu",
+			"reason": "Opening calls it an information and communications technology equipment and services corporation"
+		},
+		{
+			"id": "mitsubishi-electric",
+			"reason": "Opening calls it an electronics and electrical equipment manufacturer and names no chips"
+		},
+		{
+			"id": "panasonic",
+			"reason": "Opening calls it an electronics manufacturer making consumer goods, batteries and automotive equipment"
+		},
+		{
+			"id": "hitachi",
+			"reason": "Opening calls it a conglomerate active in digital systems, power, railways and healthcare"
+		},
+		{
+			"id": "oki",
+			"reason": "Opening calls it an information and communications technology company and names no chips"
+		},
+		{
+			"id": "epson",
+			"reason": "Opening calls it a maker of printers and imaging equipment; semiconductors sit in a long list of products"
+		},
+		{
+			"id": "sanyo",
+			"reason": "Opening calls it an electronics manufacturer of appliances, audiovisual gear, batteries and solar cells"
+		},
+		{
+			"id": "sharp",
+			"reason": "Opening calls it an electronics company and names no chips"
+		},
+		{
+			"id": "philips",
+			"reason": "Opening calls it a health technology company and former consumer electronics manufacturer"
+		},
+		{
+			"id": "siemens",
+			"reason": "Opening calls it a multinational focused on industrial automation, rail transport and health technology"
+		},
+		{
+			"id": "plessey",
+			"reason": "Opening calls it a British electronics, defence and telecommunications company"
+		},
+		{
+			"id": "bosch",
+			"reason": "Opening calls it an engineering and technology company and names no chips"
+		},
+		{
+			"id": "microsoft",
+			"reason": "Opening calls it a technology conglomerate known for Windows, internet services and cloud computing"
+		},
+		{
+			"id": "amazon",
+			"reason": "Opening calls it a conglomerate engaged in e-commerce, retail, cloud computing and advertising"
+		},
+		{
+			"id": "meta-platforms",
+			"reason": "Opening calls it a technology company that owns social media platforms and names no chips"
+		},
+		{
+			"id": "tesla",
+			"reason": "Opening calls it an automotive and clean energy company making electric vehicles and batteries"
+		},
+		{
+			"id": "hewlett-packard",
+			"reason": "Opening calls it an information technology company making computers and printers"
+		},
+		{
+			"id": "mellanox",
+			"reason": "Opening calls it a supplier of computer networking products; silicon is one item in a list of offerings"
+		},
+		{
+			"id": "mobileye",
+			"reason": "Opening calls it an autonomous driving company developing self-driving and driver-assistance technology"
+		},
+		{
+			"id": "monolithic-power",
+			"reason": "Opening calls it a publicly traded company that provides power circuits for systems, and never says chips or semiconductors"
+		},
+		{
+			"id": "synaptics",
+			"reason": "Opening calls it a computer-to-human interface devices development company making touchpads and fingerprint sensors"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,298 @@
+{
+	"set": "unix-word-commands",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"cmd-alias": {
+			"langs": 18,
+			"views": 5928,
+			"so": null,
+			"links": null
+		},
+		"cmd-at": {
+			"langs": 24,
+			"views": 7470,
+			"so": null,
+			"links": null
+		},
+		"cmd-command": {
+			"langs": 2,
+			"views": 1488,
+			"so": null,
+			"links": null
+		},
+		"cmd-compress": {
+			"langs": 10,
+			"views": 2862,
+			"so": null,
+			"links": null
+		},
+		"cmd-cut": {
+			"langs": 18,
+			"views": 5154,
+			"so": null,
+			"links": null
+		},
+		"cmd-date": {
+			"langs": 1,
+			"views": 222,
+			"so": null,
+			"links": null
+		},
+		"cmd-echo": {
+			"langs": 26,
+			"views": 10446,
+			"so": null,
+			"links": null
+		},
+		"cmd-expand": {
+			"langs": 3,
+			"views": 696,
+			"so": null,
+			"links": null
+		},
+		"cmd-factor": {
+			"langs": 1,
+			"views": 810,
+			"so": null,
+			"links": null
+		},
+		"cmd-false": {
+			"langs": 10,
+			"views": 1878,
+			"so": null,
+			"links": null
+		},
+		"cmd-file": {
+			"langs": 22,
+			"views": 9774,
+			"so": null,
+			"links": null
+		},
+		"cmd-find": {
+			"langs": 25,
+			"views": 8646,
+			"so": null,
+			"links": null
+		},
+		"cmd-fold": {
+			"langs": 8,
+			"views": 1386,
+			"so": null,
+			"links": null
+		},
+		"cmd-hash": {
+			"langs": 3,
+			"views": 1314,
+			"so": null,
+			"links": null
+		},
+		"cmd-head": {
+			"langs": 23,
+			"views": 11988,
+			"so": null,
+			"links": null
+		},
+		"cmd-install": {
+			"langs": 5,
+			"views": 1920,
+			"so": null,
+			"links": null
+		},
+		"cmd-join": {
+			"langs": 14,
+			"views": 2028,
+			"so": null,
+			"links": null
+		},
+		"cmd-kill": {
+			"langs": 25,
+			"views": 9528,
+			"so": null,
+			"links": null
+		},
+		"cmd-less": {
+			"langs": 23,
+			"views": 11148,
+			"so": null,
+			"links": null
+		},
+		"cmd-link": {
+			"langs": 1,
+			"views": 648,
+			"so": null,
+			"links": null
+		},
+		"cmd-make": {
+			"langs": 29,
+			"views": 69636,
+			"so": null,
+			"links": null
+		},
+		"cmd-man": {
+			"langs": 13,
+			"views": 81636,
+			"so": null,
+			"links": null
+		},
+		"cmd-more": {
+			"langs": 22,
+			"views": 5286,
+			"so": null,
+			"links": null
+		},
+		"cmd-nice": {
+			"langs": 18,
+			"views": 15744,
+			"so": null,
+			"links": null
+		},
+		"cmd-patch": {
+			"langs": 19,
+			"views": 12762,
+			"so": null,
+			"links": null
+		},
+		"cmd-paste": {
+			"langs": 11,
+			"views": 2520,
+			"so": null,
+			"links": null
+		},
+		"cmd-pax": {
+			"langs": 10,
+			"views": 12120,
+			"so": null,
+			"links": null
+		},
+		"cmd-read": {
+			"langs": 4,
+			"views": 2610,
+			"so": null,
+			"links": null
+		},
+		"cmd-shred": {
+			"langs": 6,
+			"views": 6708,
+			"so": null,
+			"links": null
+		},
+		"cmd-sleep": {
+			"langs": 21,
+			"views": 2772,
+			"so": null,
+			"links": null
+		},
+		"cmd-sort": {
+			"langs": 20,
+			"views": 5466,
+			"so": null,
+			"links": null
+		},
+		"cmd-split": {
+			"langs": 23,
+			"views": 1626,
+			"so": null,
+			"links": null
+		},
+		"cmd-strings": {
+			"langs": 18,
+			"views": 2946,
+			"so": null,
+			"links": null
+		},
+		"cmd-strip": {
+			"langs": 7,
+			"views": 3504,
+			"so": null,
+			"links": null
+		},
+		"cmd-tail": {
+			"langs": 26,
+			"views": 3684,
+			"so": null,
+			"links": null
+		},
+		"cmd-talk": {
+			"langs": 15,
+			"views": 4746,
+			"so": null,
+			"links": null
+		},
+		"cmd-tee": {
+			"langs": 19,
+			"views": 23562,
+			"so": null,
+			"links": null
+		},
+		"cmd-test": {
+			"langs": 10,
+			"views": 4674,
+			"so": null,
+			"links": null
+		},
+		"cmd-time": {
+			"langs": 21,
+			"views": 3582,
+			"so": null,
+			"links": null
+		},
+		"cmd-touch": {
+			"langs": 23,
+			"views": 10590,
+			"so": null,
+			"links": null
+		},
+		"cmd-true": {
+			"langs": 10,
+			"views": 1878,
+			"so": null,
+			"links": null
+		},
+		"cmd-type": {
+			"langs": 12,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"cmd-unlink": {
+			"langs": 7,
+			"views": 1350,
+			"so": null,
+			"links": null
+		},
+		"cmd-wait": {
+			"langs": 17,
+			"views": 1452,
+			"so": null,
+			"links": null
+		},
+		"cmd-who": {
+			"langs": 18,
+			"views": 1590,
+			"so": null,
+			"links": null
+		},
+		"cmd-write": {
+			"langs": 13,
+			"views": 1362,
+			"so": null,
+			"links": null
+		},
+		"cmd-yes": {
+			"langs": 21,
+			"views": 8436,
+			"so": null,
+			"links": null
+		},
+		"cat": {
+			"langs": 36,
+			"views": 31254,
+			"so": null,
+			"links": null
+		}
+	}
+}

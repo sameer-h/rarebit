@@ -1,0 +1,352 @@
+{
+	"set": "c-keywords",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"c-auto": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-break": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-case": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-char": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-const": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-continue": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-default": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-do": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-double": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-else": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-enum": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-extern": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-float": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-for": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-goto": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-if": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-inline": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-int": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-long": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-register": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-restrict": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-return": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-short": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-signed": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-sizeof": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-static": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-struct": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-switch": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-typedef": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-union": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-unsigned": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-void": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-volatile": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-while": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-alignas": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-alignof": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-bool": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-constexpr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-static-assert": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-thread-local": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-typeof": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-typeof-unqual": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-atomic": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-bitint": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-complex": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-countof": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-decimal32": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-decimal64": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-decimal128": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-generic": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-imaginary": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-noreturn": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-nullptr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-true": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-false": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-asm": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"c-fortran": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

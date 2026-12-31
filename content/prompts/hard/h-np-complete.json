@@ -1,0 +1,169 @@
+{
+	"id": "h-np-complete",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name an NP-complete problem",
+	"scope": "Problems that English Wikipedia's list of NP-complete problems or Karp's 21 NP-complete problems names and that have an article of their own, in the decision form that is NP-complete (the travelling salesman problem, for one), but not problems known to be in P, problems not known to be in NP, or problems with no article.",
+	"set": "np-complete-problems",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"problem",
+		"puzzle",
+		"game"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "two-sat",
+			"forms": [
+				"2sat",
+				"2-sat",
+				"two sat",
+				"2-satisfiability",
+				"horn sat",
+				"horn satisfiability",
+				"horn-sat"
+			],
+			"reason": "Satisfiability with two literals per clause, or Horn clauses, is solved in polynomial time, so it is in P",
+			"duringPlay": true
+		},
+		{
+			"id": "polynomial-problems",
+			"forms": [
+				"shortest path",
+				"dijkstra",
+				"minimum spanning tree",
+				"spanning tree",
+				"maximum flow",
+				"max flow",
+				"linear programming",
+				"bipartite matching",
+				"primality testing",
+				"chinese postman",
+				"route inspection",
+				"eulerian path",
+				"euler path",
+				"2-coloring",
+				"edge cover",
+				"longest increasing subsequence",
+				"edit distance",
+				"matrix chain multiplication",
+				"graph connectivity",
+				"longest common subsequence",
+				"cycle cover",
+				"sorting"
+			],
+			"reason": "Solvable in polynomial time, so it is in P; NP-complete problems are the ones with no such algorithm known",
+			"duringPlay": true
+		},
+		{
+			"id": "undecidable",
+			"forms": [
+				"halting",
+				"halting problem",
+				"post correspondence",
+				"post correspondence problem",
+				"busy beaver"
+			],
+			"reason": "Undecidable: no algorithm answers it in any amount of time, so it is not in NP at all",
+			"duringPlay": true
+		},
+		{
+			"id": "pspace",
+			"forms": [
+				"qbf",
+				"tqbf",
+				"quantified boolean formula",
+				"quantified boolean formulas",
+				"generalized geography",
+				"generalised geography"
+			],
+			"reason": "Believed harder than NP-complete problems: it is PSPACE-complete, a larger class that contains NP",
+			"duringPlay": true
+		},
+		{
+			"id": "exptime",
+			"forms": [
+				"chess",
+				"generalized chess",
+				"generalised chess",
+				"checkers",
+				"generalized checkers"
+			],
+			"reason": "Played on an n by n board it is EXPTIME-complete, a class thought to be harder than NP-complete",
+			"duringPlay": true
+		},
+		{
+			"id": "unknown-class",
+			"forms": [
+				"integer factorization",
+				"integer factorisation",
+				"factoring",
+				"prime factorization",
+				"prime factorisation",
+				"graph isomorphism",
+				"discrete logarithm"
+			],
+			"reason": "It lies in NP, but nobody has shown it NP-complete or shown it solvable in polynomial time",
+			"duringPlay": true
+		},
+		{
+			"id": "np-hard-optimisation",
+			"forms": [
+				"vehicle routing",
+				"cutting stock",
+				"euclidean tsp",
+				"euclidean travelling salesman",
+				"euclidean traveling salesman"
+			],
+			"reason": "NP-hard, but an optimisation, or not known to be in NP, so not shown NP-complete",
+			"duringPlay": true
+		},
+		{
+			"id": "queens",
+			"forms": [
+				"n-queens",
+				"n queens",
+				"eight queens",
+				"8 queens"
+			],
+			"reason": "Queens on an empty board of any size from 4 up can be placed with no search, though completing a part-filled board is NP-complete",
+			"duringPlay": true
+		},
+		{
+			"id": "complexity-classes",
+			"forms": [
+				"p vs np",
+				"p versus np",
+				"p=np",
+				"p equals np",
+				"np",
+				"np hard",
+				"np-hard",
+				"np complete",
+				"np-complete"
+			],
+			"reason": "A name for a class of problems or for the open question about it, not a single problem inside the class",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"bipartite-dimension"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

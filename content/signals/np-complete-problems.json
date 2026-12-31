@@ -1,0 +1,436 @@
+{
+	"set": "np-complete-problems",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"sat": {
+			"langs": 27,
+			"views": 119484,
+			"so": 292,
+			"links": null
+		},
+		"tsp": {
+			"langs": 42,
+			"views": 253374,
+			"so": 743,
+			"links": null
+		},
+		"graph-coloring": {
+			"langs": 35,
+			"views": 66618,
+			"so": 136,
+			"links": null
+		},
+		"subset-sum": {
+			"langs": 17,
+			"views": 44502,
+			"so": 431,
+			"links": null
+		},
+		"knapsack": {
+			"langs": 32,
+			"views": 136104,
+			"so": 1095,
+			"links": null
+		},
+		"partition-problem": {
+			"langs": 13,
+			"views": 16692,
+			"so": null,
+			"links": null
+		},
+		"three-partition": {
+			"langs": 3,
+			"views": 6912,
+			"so": null,
+			"links": null
+		},
+		"clique": {
+			"langs": 18,
+			"views": 27918,
+			"so": 96,
+			"links": null
+		},
+		"vertex-cover": {
+			"langs": 16,
+			"views": 29226,
+			"so": null,
+			"links": null
+		},
+		"independent-set": {
+			"langs": 23,
+			"views": 31254,
+			"so": null,
+			"links": null
+		},
+		"hamiltonian-path": {
+			"langs": 12,
+			"views": 24924,
+			"so": 26,
+			"links": null
+		},
+		"longest-path": {
+			"langs": 14,
+			"views": 14874,
+			"so": null,
+			"links": null
+		},
+		"dominating-set": {
+			"langs": 14,
+			"views": 18186,
+			"so": null,
+			"links": null
+		},
+		"feedback-vertex-set": {
+			"langs": 8,
+			"views": 4782,
+			"so": null,
+			"links": null
+		},
+		"feedback-arc-set": {
+			"langs": 6,
+			"views": 6672,
+			"so": null,
+			"links": null
+		},
+		"set-cover": {
+			"langs": 14,
+			"views": 33846,
+			"so": null,
+			"links": null
+		},
+		"set-packing": {
+			"langs": 8,
+			"views": 6198,
+			"so": null,
+			"links": null
+		},
+		"exact-cover": {
+			"langs": 6,
+			"views": 16296,
+			"so": null,
+			"links": null
+		},
+		"set-splitting": {
+			"langs": 3,
+			"views": 702,
+			"so": null,
+			"links": null
+		},
+		"three-dimensional-matching": {
+			"langs": 6,
+			"views": 6060,
+			"so": null,
+			"links": null
+		},
+		"bin-packing": {
+			"langs": 12,
+			"views": 63702,
+			"so": 286,
+			"links": null
+		},
+		"steiner-tree": {
+			"langs": 15,
+			"views": 35844,
+			"so": null,
+			"links": null
+		},
+		"max-cut": {
+			"langs": 11,
+			"views": 26172,
+			"so": null,
+			"links": null
+		},
+		"subgraph-isomorphism": {
+			"langs": 10,
+			"views": 8070,
+			"so": null,
+			"links": null
+		},
+		"induced-subgraph-isomorphism": {
+			"langs": 2,
+			"views": 1080,
+			"so": null,
+			"links": null
+		},
+		"integer-programming": {
+			"langs": 20,
+			"views": 62646,
+			"so": null,
+			"links": null
+		},
+		"quadratic-assignment": {
+			"langs": 6,
+			"views": 8376,
+			"so": null,
+			"links": null
+		},
+		"clique-cover": {
+			"langs": 9,
+			"views": 3816,
+			"so": null,
+			"links": null
+		},
+		"graph-partition": {
+			"langs": 9,
+			"views": 9348,
+			"so": null,
+			"links": null
+		},
+		"treewidth": {
+			"langs": 8,
+			"views": 17178,
+			"so": null,
+			"links": null
+		},
+		"pathwidth": {
+			"langs": 7,
+			"views": 4326,
+			"so": null,
+			"links": null
+		},
+		"metric-dimension": {
+			"langs": 1,
+			"views": 2706,
+			"so": null,
+			"links": null
+		},
+		"bipartite-dimension": {
+			"langs": 8,
+			"views": 2166,
+			"so": null,
+			"links": null
+		},
+		"domatic-number": {
+			"langs": 4,
+			"views": 1032,
+			"so": null,
+			"links": null
+		},
+		"graph-homomorphism": {
+			"langs": 12,
+			"views": 8802,
+			"so": null,
+			"links": null
+		},
+		"job-shop": {
+			"langs": 9,
+			"views": 14904,
+			"so": null,
+			"links": null
+		},
+		"open-shop": {
+			"langs": 3,
+			"views": 1986,
+			"so": null,
+			"links": null
+		},
+		"closest-string": {
+			"langs": 4,
+			"views": 1956,
+			"so": null,
+			"links": null
+		},
+		"shortest-common-supersequence": {
+			"langs": 4,
+			"views": 2730,
+			"so": null,
+			"links": null
+		},
+		"minimum-k-cut": {
+			"langs": 4,
+			"views": 3330,
+			"so": null,
+			"links": null
+		},
+		"generalized-assignment": {
+			"langs": 3,
+			"views": 3888,
+			"so": null,
+			"links": null
+		},
+		"modularity-maximization": {
+			"langs": 8,
+			"views": 21942,
+			"so": null,
+			"links": null
+		},
+		"bottleneck-tsp": {
+			"langs": 1,
+			"views": 1416,
+			"so": null,
+			"links": null
+		},
+		"string-graph": {
+			"langs": 3,
+			"views": 1578,
+			"so": null,
+			"links": null
+		},
+		"one-planar": {
+			"langs": 6,
+			"views": 4074,
+			"so": null,
+			"links": null
+		},
+		"sudoku": {
+			"langs": 90,
+			"views": 549414,
+			"so": 1204,
+			"links": null
+		},
+		"minesweeper": {
+			"langs": 39,
+			"views": 245190,
+			"so": 420,
+			"links": null
+		},
+		"nonogram": {
+			"langs": 27,
+			"views": 131388,
+			"so": null,
+			"links": null
+		},
+		"kakuro": {
+			"langs": 33,
+			"views": 32742,
+			"so": null,
+			"links": null
+		},
+		"tetris": {
+			"langs": 89,
+			"views": 633420,
+			"so": null,
+			"links": null
+		},
+		"hashiwokakero": {
+			"langs": 16,
+			"views": 10470,
+			"so": null,
+			"links": null
+		},
+		"light-up": {
+			"langs": 11,
+			"views": 6174,
+			"so": null,
+			"links": null
+		},
+		"masyu": {
+			"langs": 9,
+			"views": 7386,
+			"so": null,
+			"links": null
+		},
+		"slitherlink": {
+			"langs": 14,
+			"views": 16092,
+			"so": null,
+			"links": null
+		},
+		"heyawake": {
+			"langs": 6,
+			"views": 3780,
+			"so": null,
+			"links": null
+		},
+		"fillomino": {
+			"langs": 7,
+			"views": 5904,
+			"so": null,
+			"links": null
+		},
+		"numberlink": {
+			"langs": 6,
+			"views": 7776,
+			"so": null,
+			"links": null
+		},
+		"peg-solitaire": {
+			"langs": 25,
+			"views": 67878,
+			"so": null,
+			"links": null
+		},
+		"samegame": {
+			"langs": 7,
+			"views": 12102,
+			"so": null,
+			"links": null
+		},
+		"freecell": {
+			"langs": 19,
+			"views": 79620,
+			"so": null,
+			"links": null
+		},
+		"mahjong-solitaire": {
+			"langs": 11,
+			"views": 116910,
+			"so": null,
+			"links": null
+		},
+		"battleship": {
+			"langs": 34,
+			"views": 128046,
+			"so": null,
+			"links": null
+		},
+		"edge-matching": {
+			"langs": 2,
+			"views": 6000,
+			"so": null,
+			"links": null
+		},
+		"instant-insanity": {
+			"langs": 4,
+			"views": 8766,
+			"so": null,
+			"links": null
+		},
+		"verbal-arithmetic": {
+			"langs": 18,
+			"views": 12360,
+			"so": null,
+			"links": null
+		},
+		"lemmings": {
+			"langs": 29,
+			"views": 150894,
+			"so": null,
+			"links": null
+		},
+		"kuromasu": {
+			"langs": 7,
+			"views": 3282,
+			"so": null,
+			"links": null
+		},
+		"shakashaka": {
+			"langs": 3,
+			"views": 2286,
+			"so": null,
+			"links": null
+		},
+		"max-sat": {
+			"langs": 3,
+			"views": 6678,
+			"so": null,
+			"links": null
+		},
+		"nae3sat": {
+			"langs": 1,
+			"views": 2478,
+			"so": null,
+			"links": null
+		},
+		"rubiks-cube": {
+			"langs": 98,
+			"views": 475782,
+			"so": null,
+			"links": null
+		}
+	}
+}

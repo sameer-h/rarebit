@@ -1,0 +1,508 @@
+{
+	"set": "email-services",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"gmail": {
+			"langs": 101,
+			"views": 3175482,
+			"so": null,
+			"links": null
+		},
+		"outlook-com": {
+			"langs": 44,
+			"views": 1078086,
+			"so": null,
+			"links": null
+		},
+		"yahoo-mail": {
+			"langs": 32,
+			"views": 808380,
+			"so": null,
+			"links": null
+		},
+		"rocketmail": {
+			"langs": 8,
+			"views": 30768,
+			"so": null,
+			"links": null
+		},
+		"aol-mail": {
+			"langs": 14,
+			"views": 174996,
+			"so": null,
+			"links": null
+		},
+		"proton-mail": {
+			"langs": 31,
+			"views": 346626,
+			"so": null,
+			"links": null
+		},
+		"fastmail": {
+			"langs": 5,
+			"views": 29442,
+			"so": null,
+			"links": null
+		},
+		"gmx-mail": {
+			"langs": 8,
+			"views": 45690,
+			"so": null,
+			"links": null
+		},
+		"mail-com": {
+			"langs": 10,
+			"views": 50934,
+			"so": null,
+			"links": null
+		},
+		"hushmail": {
+			"langs": 7,
+			"views": 8544,
+			"so": null,
+			"links": null
+		},
+		"tuta": {
+			"langs": 23,
+			"views": 107706,
+			"so": null,
+			"links": null
+		},
+		"mailfence": {
+			"langs": 14,
+			"views": 13578,
+			"so": null,
+			"links": null
+		},
+		"posteo": {
+			"langs": 7,
+			"views": 14820,
+			"so": null,
+			"links": null
+		},
+		"hey": {
+			"langs": 3,
+			"views": 11928,
+			"so": null,
+			"links": null
+		},
+		"yandex-mail": {
+			"langs": 13,
+			"views": 30768,
+			"so": null,
+			"links": null
+		},
+		"kolab-now": {
+			"langs": 1,
+			"views": 2958,
+			"so": null,
+			"links": null
+		},
+		"mailo": {
+			"langs": 4,
+			"views": 3114,
+			"so": null,
+			"links": null
+		},
+		"mobileme": {
+			"langs": 23,
+			"views": 24354,
+			"so": null,
+			"links": null
+		},
+		"tor-mail": {
+			"langs": 2,
+			"views": 5904,
+			"so": null,
+			"links": null
+		},
+		"lavabit": {
+			"langs": 16,
+			"views": 18330,
+			"so": null,
+			"links": null
+		},
+		"inbox-by-gmail": {
+			"langs": 20,
+			"views": 95808,
+			"so": null,
+			"links": null
+		},
+		"guerrilla-mail": {
+			"langs": 2,
+			"views": 13554,
+			"so": null,
+			"links": null
+		},
+		"oddpost": {
+			"langs": 1,
+			"views": 1890,
+			"so": null,
+			"links": null
+		},
+		"microsoft-outlook": {
+			"langs": 54,
+			"views": 528210,
+			"so": null,
+			"links": null
+		},
+		"outlook-express": {
+			"langs": 25,
+			"views": 24510,
+			"so": null,
+			"links": null
+		},
+		"windows-live-mail": {
+			"langs": 22,
+			"views": 15294,
+			"so": null,
+			"links": null
+		},
+		"windows-mail": {
+			"langs": 6,
+			"views": 6042,
+			"so": null,
+			"links": null
+		},
+		"apple-mail": {
+			"langs": 22,
+			"views": 37104,
+			"so": null,
+			"links": null
+		},
+		"thunderbird": {
+			"langs": 61,
+			"views": 109794,
+			"so": null,
+			"links": null
+		},
+		"eudora": {
+			"langs": 17,
+			"views": 17220,
+			"so": null,
+			"links": null
+		},
+		"pegasus-mail": {
+			"langs": 7,
+			"views": 6360,
+			"so": null,
+			"links": null
+		},
+		"becky": {
+			"langs": 6,
+			"views": 2184,
+			"so": null,
+			"links": null
+		},
+		"alpine": {
+			"langs": 12,
+			"views": 15042,
+			"so": null,
+			"links": null
+		},
+		"elm": {
+			"langs": 7,
+			"views": 4620,
+			"so": null,
+			"links": null
+		},
+		"evolution": {
+			"langs": 30,
+			"views": 14496,
+			"so": null,
+			"links": null
+		},
+		"kmail": {
+			"langs": 21,
+			"views": 1848,
+			"so": null,
+			"links": null
+		},
+		"claws-mail": {
+			"langs": 16,
+			"views": 11544,
+			"so": null,
+			"links": null
+		},
+		"sylpheed": {
+			"langs": 11,
+			"views": 5718,
+			"so": null,
+			"links": null
+		},
+		"geary": {
+			"langs": 3,
+			"views": 9768,
+			"so": null,
+			"links": null
+		},
+		"mailbird": {
+			"langs": 4,
+			"views": 8310,
+			"so": null,
+			"links": null
+		},
+		"postbox": {
+			"langs": 2,
+			"views": 2610,
+			"so": null,
+			"links": null
+		},
+		"em-client": {
+			"langs": 7,
+			"views": 10890,
+			"so": null,
+			"links": null
+		},
+		"superhuman": {
+			"langs": 1,
+			"views": 17646,
+			"so": null,
+			"links": null
+		},
+		"canary-mail": {
+			"langs": 1,
+			"views": 5898,
+			"so": null,
+			"links": null
+		},
+		"airmail": {
+			"langs": 2,
+			"views": 1572,
+			"so": null,
+			"links": null
+		},
+		"polymail": {
+			"langs": 1,
+			"views": 456,
+			"so": null,
+			"links": null
+		},
+		"spike": {
+			"langs": 2,
+			"views": 6720,
+			"so": null,
+			"links": null
+		},
+		"hiri": {
+			"langs": 1,
+			"views": 1992,
+			"so": null,
+			"links": null
+		},
+		"nylas-mail": {
+			"langs": 1,
+			"views": 2106,
+			"so": null,
+			"links": null
+		},
+		"netscape-mail": {
+			"langs": 3,
+			"views": 2286,
+			"so": null,
+			"links": null
+		},
+		"groupwise": {
+			"langs": 10,
+			"views": 10668,
+			"so": null,
+			"links": null
+		},
+		"hcl-notes": {
+			"langs": 23,
+			"views": 53808,
+			"so": null,
+			"links": null
+		},
+		"entourage": {
+			"langs": 12,
+			"views": 5046,
+			"so": null,
+			"links": null
+		},
+		"foxmail": {
+			"langs": 9,
+			"views": 7650,
+			"so": null,
+			"links": null
+		},
+		"gnus": {
+			"langs": 8,
+			"views": 5316,
+			"so": null,
+			"links": null
+		},
+		"mailx": {
+			"langs": 6,
+			"views": 3024,
+			"so": null,
+			"links": null
+		},
+		"mh": {
+			"langs": 3,
+			"views": 4200,
+			"so": null,
+			"links": null
+		},
+		"k9-mail": {
+			"langs": 13,
+			"views": 11400,
+			"so": null,
+			"links": null
+		},
+		"mulberry": {
+			"langs": 4,
+			"views": 1590,
+			"so": null,
+			"links": null
+		},
+		"incredimail": {
+			"langs": 6,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"postpet": {
+			"langs": 2,
+			"views": 3804,
+			"so": null,
+			"links": null
+		},
+		"turnpike": {
+			"langs": 1,
+			"views": 1254,
+			"so": null,
+			"links": null
+		},
+		"yam": {
+			"langs": 4,
+			"views": 624,
+			"so": null,
+			"links": null
+		},
+		"blitzmail": {
+			"langs": 1,
+			"views": 1662,
+			"so": null,
+			"links": null
+		},
+		"pocomail": {
+			"langs": 4,
+			"views": 858,
+			"so": null,
+			"links": null
+		},
+		"mailpile": {
+			"langs": 4,
+			"views": 2712,
+			"so": null,
+			"links": null
+		},
+		"roundcube": {
+			"langs": 18,
+			"views": 17370,
+			"so": null,
+			"links": null
+		},
+		"squirrelmail": {
+			"langs": 11,
+			"views": 6336,
+			"so": null,
+			"links": null
+		},
+		"claris-emailer": {
+			"langs": 1,
+			"views": 1914,
+			"so": null,
+			"links": null
+		},
+		"balsa": {
+			"langs": 3,
+			"views": 2304,
+			"so": null,
+			"links": null
+		},
+		"trojita": {
+			"langs": 2,
+			"views": 2592,
+			"so": null,
+			"links": null
+		},
+		"windows-messaging": {
+			"langs": 3,
+			"views": 2016,
+			"so": null,
+			"links": null
+		},
+		"mailbox-app": {
+			"langs": 6,
+			"views": 3798,
+			"so": null,
+			"links": null
+		},
+		"microsoft-mail": {
+			"langs": 6,
+			"views": 7356,
+			"so": null,
+			"links": null
+		},
+		"courier": {
+			"langs": 1,
+			"views": 840,
+			"so": null,
+			"links": null
+		},
+		"startmail": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"mailbox-org": {
+			"langs": 2,
+			"views": 3282,
+			"so": null,
+			"links": null
+		},
+		"icloud": {
+			"langs": 49,
+			"views": 362586,
+			"so": null,
+			"links": null
+		},
+		"pine-email-client": {
+			"langs": 15,
+			"views": 14466,
+			"so": null,
+			"links": null
+		},
+		"rediff": {
+			"langs": 21,
+			"views": 97338,
+			"so": null,
+			"links": null
+		},
+		"sparrow": {
+			"langs": 1,
+			"views": 3672,
+			"so": null,
+			"links": null
+		},
+		"mutt": {
+			"langs": 20,
+			"views": 12732,
+			"so": null,
+			"links": null
+		},
+		"bat": {
+			"langs": 12,
+			"views": 20760,
+			"so": null,
+			"links": null
+		}
+	}
+}

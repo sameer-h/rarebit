@@ -1,0 +1,268 @@
+{
+	"set": "script-languages",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"javascript": {
+			"langs": 119,
+			"views": 655872,
+			"so": 2521466,
+			"links": null
+		},
+		"typescript": {
+			"langs": 43,
+			"views": 225096,
+			"so": 234086,
+			"links": null
+		},
+		"postscript": {
+			"langs": 43,
+			"views": 60798,
+			"so": 1090,
+			"links": null
+		},
+		"applescript": {
+			"langs": 30,
+			"views": 27978,
+			"so": 8873,
+			"links": null
+		},
+		"actionscript": {
+			"langs": 42,
+			"views": 32982,
+			"so": 9089,
+			"links": null
+		},
+		"coffeescript": {
+			"langs": 25,
+			"views": 22134,
+			"so": 9703,
+			"links": null
+		},
+		"ecmascript": {
+			"langs": 38,
+			"views": 85068,
+			"so": null,
+			"links": null
+		},
+		"vbscript": {
+			"langs": 37,
+			"views": 35760,
+			"so": 18524,
+			"links": null
+		},
+		"purescript": {
+			"langs": 7,
+			"views": 12168,
+			"so": 608,
+			"links": null
+		},
+		"rescript": {
+			"langs": 1,
+			"views": 3408,
+			"so": 83,
+			"links": null
+		},
+		"assemblyscript": {
+			"langs": 1,
+			"views": 9276,
+			"so": 107,
+			"links": null
+		},
+		"angelscript": {
+			"langs": 5,
+			"views": 12858,
+			"so": 28,
+			"links": null
+		},
+		"cache-objectscript": {
+			"langs": 3,
+			"views": 3132,
+			"so": null,
+			"links": null
+		},
+		"chatscript": {
+			"langs": 1,
+			"views": 1650,
+			"so": null,
+			"links": null
+		},
+		"cfscript": {
+			"langs": 1,
+			"views": 522,
+			"so": null,
+			"links": null
+		},
+		"corbascript": {
+			"langs": 1,
+			"views": 348,
+			"so": null,
+			"links": null
+		},
+		"extendscript": {
+			"langs": 3,
+			"views": 1722,
+			"so": 944,
+			"links": null
+		},
+		"google-apps-script": {
+			"langs": 15,
+			"views": 39402,
+			"so": 55512,
+			"links": null
+		},
+		"javafx-script": {
+			"langs": 9,
+			"views": 1830,
+			"so": null,
+			"links": null
+		},
+		"lotusscript": {
+			"langs": 8,
+			"views": 2466,
+			"so": 1240,
+			"links": null
+		},
+		"miva-script": {
+			"langs": 4,
+			"views": 582,
+			"so": null,
+			"links": null
+		},
+		"newtonscript": {
+			"langs": 4,
+			"views": 3048,
+			"so": null,
+			"links": null
+		},
+		"pascal-script": {
+			"langs": 4,
+			"views": 2406,
+			"so": null,
+			"links": null
+		},
+		"visual-dialogscript": {
+			"langs": 6,
+			"views": 594,
+			"so": null,
+			"links": null
+		},
+		"telescript": {
+			"langs": 4,
+			"views": 6726,
+			"so": null,
+			"links": null
+		},
+		"livescript": {
+			"langs": 5,
+			"views": 3660,
+			"so": 66,
+			"links": null
+		},
+		"wmlscript": {
+			"langs": 8,
+			"views": 894,
+			"so": null,
+			"links": null
+		},
+		"atscript": {
+			"langs": 2,
+			"views": 1380,
+			"so": null,
+			"links": null
+		},
+		"mexscript": {
+			"langs": 1,
+			"views": 342,
+			"so": null,
+			"links": null
+		},
+		"cobolscript": {
+			"langs": 3,
+			"views": 1770,
+			"so": null,
+			"links": null
+		},
+		"clojurescript": {
+			"langs": 1,
+			"views": null,
+			"so": 2320,
+			"links": null
+		},
+		"maxscript": {
+			"langs": 4,
+			"views": null,
+			"so": 299,
+			"links": null
+		},
+		"vim-script": {
+			"langs": 6,
+			"views": 1044,
+			"so": null,
+			"links": null
+		},
+		"unrealscript": {
+			"langs": 11,
+			"views": 2586,
+			"so": 82,
+			"links": null
+		},
+		"nwscript": {
+			"langs": 2,
+			"views": 462,
+			"so": null,
+			"links": null
+		},
+		"gdscript": {
+			"langs": 2,
+			"views": 3540,
+			"so": 1158,
+			"links": null
+		},
+		"brightscript": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"torquescript": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"transcript": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"simscript": {
+			"langs": 5,
+			"views": 3372,
+			"so": 2,
+			"links": null
+		},
+		"golfscript": {
+			"langs": 2,
+			"views": 162,
+			"so": null,
+			"links": 32
+		},
+		"jscript": {
+			"langs": 27,
+			"views": 15822,
+			"so": null,
+			"links": null
+		},
+		"qtscript": {
+			"langs": 6,
+			"views": 2610,
+			"so": null,
+			"links": null
+		}
+	}
+}

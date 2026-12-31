@@ -1,0 +1,23 @@
+[
+	["quick sort", "accept quicksort"],
+	["quick-sort", "accept quicksort"],
+	["QUICKSORT!!", "accept quicksort"],
+	["quick", "accept quicksort"],
+	["the quicksort", "accept quicksort"],
+	["bubble sort algorithm", "accept bubble-sort"],
+	["merge", "accept merge-sort"],
+	["heap", "accept heapsort"],
+	["tim", "accept timsort"],
+	["sort", "no"],
+	["algorithm", "no"],
+	["bogosrt", "ask bogosort"],
+	["bubbel sort", "ask bubble-sort"],
+	["selectoin", "ask selection-sort"],
+	["quicksort or mergesort", "choice"],
+	["binary tree sort", "accept tree-sort"],
+	["binary search", "wrong"],
+	["bst sort", "accept tree-sort"],
+	["binary search tree sort", "accept tree-sort"],
+	["dijkstra", "wrong"],
+	["idk", "no"]
+]

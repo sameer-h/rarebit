@@ -1,0 +1,250 @@
+{
+	"set": "python-keywords",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"python-false": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-none": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-true": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-and": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-as": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-assert": {
+			"langs": null,
+			"views": null,
+			"so": 2744,
+			"links": null
+		},
+		"python-async": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-await": {
+			"langs": null,
+			"views": null,
+			"so": 27613,
+			"links": null
+		},
+		"python-break": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-class": {
+			"langs": null,
+			"views": null,
+			"so": 509,
+			"links": null
+		},
+		"python-continue": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-def": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-del": {
+			"langs": null,
+			"views": null,
+			"so": 323,
+			"links": null
+		},
+		"python-elif": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-else": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-except": {
+			"langs": null,
+			"views": null,
+			"so": 917,
+			"links": null
+		},
+		"python-finally": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-for": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-from": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-global": {
+			"langs": null,
+			"views": null,
+			"so": 4716,
+			"links": null
+		},
+		"python-if": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-import": {
+			"langs": null,
+			"views": null,
+			"so": 6062,
+			"links": null
+		},
+		"python-in": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-is": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-lambda": {
+			"langs": null,
+			"views": null,
+			"so": 30191,
+			"links": null
+		},
+		"python-nonlocal": {
+			"langs": null,
+			"views": null,
+			"so": 70,
+			"links": null
+		},
+		"python-not": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-or": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-pass": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-raise": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-return": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-try": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-while": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-with": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-yield": {
+			"langs": null,
+			"views": null,
+			"so": 1741,
+			"links": null
+		},
+		"python-underscore": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-case": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-match": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-lazy": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"python-type": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,277 @@
+{
+	"id": "s-macos-version",
+	"round": "standard",
+	"track": "past",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a version of macOS by its name",
+	"scope": "A release of Apple's Mac operating system, from Mac OS X Server 1.0 to the newest, that English Wikipedia's macOS version history table names, plus the Public Beta its navigation box lists; a version number alone reaches its release, and older Mac systems, other Apple systems, apps and features do not count.",
+	"set": "macos-versions",
+	"only": null,
+	"help": "A name Apple gave a Mac system release. The word macOS on its own does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"macos-public-beta",
+		"macos-hera"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"macos",
+		"mac os x",
+		"mac os",
+		"os x",
+		"osx",
+		"mac",
+		"apple",
+		"version",
+		"release",
+		"codename",
+		"code name",
+		"name",
+		"os",
+		"v",
+		"10.0",
+		"10.1",
+		"10.2",
+		"10.3",
+		"10.4",
+		"10.5",
+		"10.6",
+		"10.7",
+		"10.8",
+		"10.9",
+		"10.10",
+		"10.11",
+		"10.12",
+		"10.13",
+		"10.14",
+		"10.15",
+		"10",
+		"11",
+		"12",
+		"13",
+		"14",
+		"15",
+		"26",
+		"27"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"cheetah": [
+			"10.0"
+		],
+		"puma": [
+			"10.1"
+		],
+		"jaguar": [
+			"10.2"
+		],
+		"panther": [
+			"10.3",
+			"pantha"
+		],
+		"tiger": [
+			"10.4"
+		],
+		"leopard": [
+			"10.5"
+		],
+		"snow-leopard": [
+			"10.6"
+		],
+		"lion": [
+			"10.7"
+		],
+		"mountain-lion": [
+			"10.8"
+		]
+	},
+	"shown": {
+		"jaguar": {
+			"line": "The first Mac release marketed by its cat name, with Quartz Extreme handing window drawing to the graphics card"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "classic-mac-os",
+			"forms": [
+				"mac os 9",
+				"mac os 8",
+				"system 7",
+				"system 6",
+				"system 1",
+				"classic mac os",
+				"mac os classic",
+				"os 9",
+				"os 8"
+			],
+			"reason": "The Mac's older system from before the NeXT-based one; its releases carry numbers, such as System 7, not names",
+			"duringPlay": true
+		},
+		{
+			"id": "rhapsody",
+			"forms": [
+				"rhapsody"
+			],
+			"reason": "A preview Apple gave only to developers on the way to the new Mac system; it never went on sale as a Mac release",
+			"duringPlay": true
+		},
+		{
+			"id": "underlying-system",
+			"forms": [
+				"nextstep",
+				"openstep",
+				"next step",
+				"darwin",
+				"xnu"
+			],
+			"reason": "The foundation underneath the Mac system, taken from Apple's purchase of NeXT; it is not itself a named Mac release",
+			"duringPlay": true
+		},
+		{
+			"id": "other-apple-systems",
+			"forms": [
+				"ios",
+				"ipados",
+				"watchos",
+				"tvos",
+				"visionos",
+				"iphone os",
+				"ipad os",
+				"audioos",
+				"bridgeos"
+			],
+			"reason": "Apple's system for another kind of device, not the Mac; the answer wanted is a release of the Mac system",
+			"duringPlay": true
+		},
+		{
+			"id": "the-system",
+			"forms": [
+				"macintosh",
+				"macos",
+				"mac os x",
+				"os x",
+				"osx",
+				"mac os",
+				"mac",
+				"apple"
+			],
+			"reason": "The name of the system as a whole; the answer wanted is the name of one release of it",
+			"duringPlay": true
+		},
+		{
+			"id": "features",
+			"forms": [
+				"aqua",
+				"spotlight",
+				"time machine",
+				"dashboard",
+				"safari",
+				"finder",
+				"dock",
+				"expose",
+				"mission control",
+				"launchpad",
+				"stage manager",
+				"liquid glass",
+				"siri",
+				"itunes",
+				"rosetta",
+				"filevault",
+				"airdrop"
+			],
+			"reason": "A feature or app that came with some releases; it is not a release itself",
+			"duringPlay": true
+		},
+		{
+			"id": "mac-computers",
+			"forms": [
+				"imac",
+				"macbook",
+				"macbook air",
+				"macbook pro",
+				"mac mini",
+				"mac pro",
+				"mac studio",
+				"powerbook",
+				"ibook",
+				"emac"
+			],
+			"reason": "A Mac computer, which is the hardware; the answer wanted is a release of the software that runs on it",
+			"duringPlay": true
+		},
+		{
+			"id": "other-systems",
+			"forms": [
+				"windows",
+				"windows xp",
+				"xp",
+				"vista",
+				"ubuntu",
+				"linux",
+				"unix",
+				"android",
+				"chrome os",
+				"solaris"
+			],
+			"reason": "A different operating system, not a release of the Mac one",
+			"duringPlay": true
+		},
+		{
+			"id": "animals-not-used",
+			"forms": [
+				"cougar",
+				"lynx",
+				"bobcat",
+				"ocelot",
+				"cat",
+				"big cat"
+			],
+			"reason": "An animal name, but none of the releases in the version history carries it",
+			"duringPlay": true
+		},
+		{
+			"id": "places-not-used",
+			"forms": [
+				"death valley",
+				"malibu",
+				"napa",
+				"redwood",
+				"joshua tree",
+				"san francisco",
+				"california",
+				"alcatraz",
+				"santa cruz",
+				"half dome",
+				"mammoth",
+				"shasta",
+				"whitney",
+				"carmel",
+				"big bear"
+			],
+			"reason": "A place in California, but none of the releases in the version history carries it",
+			"duringPlay": true
+		},
+		{
+			"id": "bare-version",
+			"forms": [
+				"x",
+				"ten",
+				"10",
+				"10.x",
+				"mac os 10"
+			],
+			"reason": "A number or letter shared by many early releases; type a name, or a version number with its second part",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

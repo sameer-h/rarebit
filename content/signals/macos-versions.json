@@ -1,0 +1,160 @@
+{
+	"set": "macos-versions",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"macos-hera": {
+			"langs": 14,
+			"views": 24486,
+			"so": null,
+			"links": null
+		},
+		"macos-public-beta": {
+			"langs": 19,
+			"views": 14700,
+			"so": null,
+			"links": null
+		},
+		"macos-mavericks": {
+			"langs": 26,
+			"views": 79356,
+			"so": null,
+			"links": null
+		},
+		"macos-yosemite": {
+			"langs": 24,
+			"views": 76212,
+			"so": null,
+			"links": null
+		},
+		"macos-el-capitan": {
+			"langs": 27,
+			"views": 76446,
+			"so": null,
+			"links": null
+		},
+		"macos-sierra": {
+			"langs": 24,
+			"views": 75492,
+			"so": null,
+			"links": null
+		},
+		"macos-high-sierra": {
+			"langs": 22,
+			"views": 95514,
+			"so": null,
+			"links": null
+		},
+		"macos-mojave": {
+			"langs": 21,
+			"views": 95262,
+			"so": null,
+			"links": null
+		},
+		"macos-catalina": {
+			"langs": 23,
+			"views": 157176,
+			"so": null,
+			"links": null
+		},
+		"macos-big-sur": {
+			"langs": 28,
+			"views": 182718,
+			"so": null,
+			"links": null
+		},
+		"macos-monterey": {
+			"langs": 21,
+			"views": 218472,
+			"so": null,
+			"links": null
+		},
+		"macos-ventura": {
+			"langs": 22,
+			"views": 211500,
+			"so": null,
+			"links": null
+		},
+		"macos-sonoma": {
+			"langs": 22,
+			"views": 255438,
+			"so": null,
+			"links": null
+		},
+		"macos-sequoia": {
+			"langs": 19,
+			"views": 415410,
+			"so": null,
+			"links": null
+		},
+		"macos-tahoe": {
+			"langs": 23,
+			"views": 637974,
+			"so": null,
+			"links": null
+		},
+		"macos-golden-gate": {
+			"langs": 13,
+			"views": 218058,
+			"so": null,
+			"links": null
+		},
+		"cheetah": {
+			"langs": 30,
+			"views": 65088,
+			"so": null,
+			"links": null
+		},
+		"puma": {
+			"langs": 29,
+			"views": 34878,
+			"so": null,
+			"links": null
+		},
+		"jaguar": {
+			"langs": 29,
+			"views": 27930,
+			"so": null,
+			"links": null
+		},
+		"panther": {
+			"langs": 27,
+			"views": 41106,
+			"so": null,
+			"links": null
+		},
+		"tiger": {
+			"langs": 28,
+			"views": 70224,
+			"so": null,
+			"links": null
+		},
+		"leopard": {
+			"langs": 31,
+			"views": 81336,
+			"so": null,
+			"links": null
+		},
+		"snow-leopard": {
+			"langs": 30,
+			"views": 105510,
+			"so": null,
+			"links": null
+		},
+		"lion": {
+			"langs": 31,
+			"views": 56742,
+			"so": null,
+			"links": null
+		},
+		"mountain-lion": {
+			"langs": 28,
+			"views": 63300,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,317 @@
+{
+	"id": "s-phone-maker",
+	"round": "standard",
+	"track": "companies",
+	"text": "Name a company that has made mobile phones",
+	"scope": "A company or brand is an answer if it has an article of its own on English Wikipedia that says it makes or made mobile phones, under its own name or one licensed to it, past or present, and it is named in English Wikipedia's list of mobile phone brands by country, is a phone maker named in the article of a company on that list, or is a maker whose phones have articles of their own; phone networks and shops that only sell phones made by others, makers of phone chips or phone software, brands with no article of their own, and companies whose article does not say they made phones do not count.",
+	"set": "phone-makers",
+	"only": null,
+	"help": "Any firm that has made phones, old or new. A phone network does not count.",
+	"affixes": [
+		"company",
+		"companies",
+		"corporation",
+		"corp",
+		"inc",
+		"ltd",
+		"limited",
+		"group",
+		"mobile",
+		"mobiles",
+		"mobility",
+		"phone",
+		"phones",
+		"smartphone",
+		"smartphones",
+		"cell",
+		"cellphone",
+		"handset",
+		"handsets",
+		"electronics",
+		"communications",
+		"technology",
+		"technologies",
+		"maker",
+		"brand"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"apple": [
+			"iphone",
+			"apple iphone"
+		],
+		"samsung": [
+			"galaxy",
+			"samsung galaxy",
+			"samsung mobile",
+			"anycall"
+		],
+		"google": [
+			"pixel",
+			"google pixel",
+			"nexus",
+			"google nexus"
+		],
+		"sony": [
+			"xperia",
+			"sony xperia"
+		],
+		"motorola": [
+			"moto",
+			"motorola mobility",
+			"moto g",
+			"razr"
+		],
+		"microsoft": [
+			"microsoft lumia",
+			"microsoft mobile",
+			"windows phone maker"
+		],
+		"huawei": [
+			"huawei technologies"
+		],
+		"nubia": [
+			"red magic",
+			"redmagic",
+			"nubia red magic"
+		],
+		"nec": [
+			"nec corporation"
+		],
+		"sharp": [
+			"sharp corporation",
+			"aquos"
+		],
+		"siemens": [
+			"siemens mobile"
+		],
+		"panasonic": [
+			"panasonic mobile"
+		],
+		"nokia": [
+			"lumia"
+		],
+		"amazon": [
+			"fire phone",
+			"amazon fire phone"
+		]
+	},
+	"shown": {
+		"iqoo": {
+			"line": "Vivo's sub-brand from 2019, aimed at gaming and speed rather than the camera focus of Vivo's own phones"
+		},
+		"xiaomi": {
+			"line": "Ranked third among the world's phone sellers in 2025, with most handsets running its own HyperOS"
+		},
+		"samsung": {
+			"line": "Its Galaxy phones, from the S series to the foldable Z Flip, made it the world's biggest phone seller from 2012 to 2022"
+		},
+		"apple": {
+			"line": "Sells the iPhone, which Steve Jobs unveiled on 9 January 2007 and which went on sale in the United States that June"
+		},
+		"huawei": {
+			"line": "Was the second-biggest phone maker in the world in 2018, after Samsung"
+		},
+		"google": {
+			"line": "Released the Nexus One in 2010 as its first own-brand Android phone, later replaced by the Pixel line"
+		},
+		"motorola": {
+			"line": "Made the DynaTAC 8000X, approved in 1983 as the first commercial cellular phone, and the RAZR that revived it in the mid-2000s"
+		},
+		"sony": {
+			"line": "Sells Xperia phones, which became its only handset brand after it bought out Ericsson's share in 2012"
+		},
+		"sharp": {
+			"line": "Led Japan's mobile phone market in April 2012"
+		},
+		"nec": {
+			"line": "Its phones pioneered colour displays, 3G, dual screens and camera modules"
+		},
+		"hitachi": {
+			"line": "Its phone business joined Casio's and was then absorbed by NEC's mobile arm"
+		},
+		"sanyo": {
+			"line": "Supplied lots of CDMA phones to the American carrier Sprint PCS and to Canada's Bell Mobility"
+		},
+		"panasonic": {
+			"line": "Counts mobile phones among a huge range of products that also includes fridges and bicycles"
+		},
+		"siemens": {
+			"line": "Sold its mobile phone manufacturing business to BenQ in 2005, which then sold phones under the BenQ-Siemens name"
+		},
+		"microsoft": {
+			"line": "Bought Nokia's devices and services business in April 2014 and renamed it Microsoft Mobile"
+		},
+		"fujitsu": {
+			"line": "Returned to mobile phones in 2011, planning handsets that would run Microsoft's Windows Phone software"
+		},
+		"toshiba": {
+			"line": "Its TG01 was a large touchscreen phone running Windows Mobile on a Snapdragon chip"
+		},
+		"amazon": {
+			"line": "Its Fire Phone, built by Foxconn, launched in 2014 as an AT&T exclusive and was stopped in 2015"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "networks",
+			"forms": [
+				"verizon",
+				"at&t",
+				"att",
+				"vodafone",
+				"sprint",
+				"t-mobile",
+				"t mobile",
+				"ee",
+				"o2",
+				"us cellular",
+				"telstra",
+				"airtel",
+				"three",
+				"jio",
+				"reliance",
+				"reliance jio",
+				"orange",
+				"bell",
+				"yota"
+			],
+			"reason": "A network that sells phones and plans to its customers; the handsets it sells are usually built by other companies",
+			"duringPlay": true
+		},
+		{
+			"id": "phone-software",
+			"forms": [
+				"android",
+				"ios",
+				"symbian",
+				"windows phone",
+				"windows mobile",
+				"harmonyos",
+				"kaios",
+				"sailfish",
+				"tizen",
+				"webos",
+				"bada"
+			],
+			"reason": "Software that runs on phones; it is made by a company, but it is not a company that builds phones",
+			"duringPlay": true
+		},
+		{
+			"id": "phone-chips",
+			"forms": [
+				"snapdragon",
+				"exynos",
+				"mediatek",
+				"tensor",
+				"dimensity",
+				"kirin",
+				"qualcomm"
+			],
+			"reason": "Makes or names the processors inside phones, which other firms build into their handsets",
+			"duringPlay": true
+		},
+		{
+			"id": "shops",
+			"forms": [
+				"best buy",
+				"carphone warehouse",
+				"walmart",
+				"ebay",
+				"gsmarena",
+				"flipkart",
+				"argos"
+			],
+			"reason": "A shop or website that sells or reviews phones made by other companies",
+			"duringPlay": true
+		},
+		{
+			"id": "accessories",
+			"forms": [
+				"otterbox",
+				"anker",
+				"spigen",
+				"belkin",
+				"airpods",
+				"mophie"
+			],
+			"reason": "Makes cases, chargers or headphones for phones, but not the phones",
+			"duringPlay": true
+		},
+		{
+			"id": "apps",
+			"forms": [
+				"facebook",
+				"meta",
+				"whatsapp",
+				"instagram",
+				"tiktok",
+				"snapchat",
+				"twitter",
+				"netflix"
+			],
+			"reason": "Apps and online services that run on phones; none of them builds a phone",
+			"duringPlay": true
+		},
+		{
+			"id": "other-gadgets",
+			"forms": [
+				"fitbit",
+				"gopro",
+				"bose",
+				"jbl",
+				"sennheiser",
+				"garmin watch",
+				"garmin"
+			],
+			"reason": "Makes watches, cameras, navigation or audio gear rather than phones",
+			"duringPlay": true
+		},
+		{
+			"id": "licensors",
+			"forms": [
+				"caterpillar",
+				"cat"
+			],
+			"reason": "Caterpillar, the digger maker, only lent its Cat name to rugged phones that another company built",
+			"duringPlay": true
+		},
+		{
+			"id": "phone-models",
+			"forms": [
+				"3310",
+				"nokia 3310",
+				"yotaphone"
+			],
+			"reason": "A particular phone model rather than the company that makes phones",
+			"duringPlay": true
+		},
+		{
+			"id": "telephone-inventor",
+			"forms": [
+				"alexander graham bell",
+				"graham bell"
+			],
+			"reason": "A person, awarded the first US patent for the telephone in 1876; not a company that has made mobile phones",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"jolla",
+		"sagem",
+		"vertu"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

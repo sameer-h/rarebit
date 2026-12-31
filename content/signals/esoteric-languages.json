@@ -1,0 +1,592 @@
+{
+	"set": "esoteric-languages",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"brainfuck": {
+			"langs": 46,
+			"views": 225570,
+			"so": 211,
+			"links": 1604
+		},
+		"intercal": {
+			"langs": 24,
+			"views": 28944,
+			"so": 3,
+			"links": 70
+		},
+		"malbolge": {
+			"langs": 23,
+			"views": 81858,
+			"so": null,
+			"links": 95
+		},
+		"befunge": {
+			"langs": 21,
+			"views": 16704,
+			"so": 14,
+			"links": 290
+		},
+		"whitespace": {
+			"langs": 22,
+			"views": 47898,
+			"so": 4413,
+			"links": 49
+		},
+		"lolcode": {
+			"langs": 22,
+			"views": 25038,
+			"so": 16,
+			"links": 35
+		},
+		"piet": {
+			"langs": 15,
+			"views": 4842,
+			"so": null,
+			"links": 45
+		},
+		"shakespeare": {
+			"langs": 13,
+			"views": 24246,
+			"so": null,
+			"links": 37
+		},
+		"chef": {
+			"langs": 4,
+			"views": 1422,
+			"so": null,
+			"links": 31
+		},
+		"unlambda": {
+			"langs": 11,
+			"views": 17010,
+			"so": null,
+			"links": 72
+		},
+		"fractran": {
+			"langs": 10,
+			"views": 15864,
+			"so": null,
+			"links": 39
+		},
+		"jsfuck": {
+			"langs": 7,
+			"views": 17826,
+			"so": null,
+			"links": 34
+		},
+		"iota-and-jot": {
+			"langs": 5,
+			"views": 8196,
+			"so": null,
+			"links": 32
+		},
+		"beatnik": {
+			"langs": 1,
+			"views": 3066,
+			"so": null,
+			"links": 12
+		},
+		"leet": {
+			"langs": 2,
+			"views": 2292,
+			"so": null,
+			"links": 5
+		},
+		"bloop-and-floop": {
+			"langs": 2,
+			"views": 5352,
+			"so": null,
+			"links": null
+		},
+		"false": {
+			"langs": 5,
+			"views": null,
+			"so": null,
+			"links": 56
+		},
+		"ook": {
+			"langs": 8,
+			"views": null,
+			"so": null,
+			"links": 31
+		},
+		"velato": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 11
+		},
+		"binary-lambda-calculus": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": 22
+		},
+		"golfscript": {
+			"langs": 2,
+			"views": 162,
+			"so": null,
+			"links": 32
+		},
+		"cjam": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 11
+		},
+		"jelly": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 17
+		},
+		"japt": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 1
+		},
+		"pyth": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 15
+		},
+		"vyxal": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 5
+		},
+		"arnoldc": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 10
+		},
+		"wenyan-lang": {
+			"langs": 3,
+			"views": null,
+			"so": null,
+			"links": 26
+		},
+		"rockstar": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": 21
+		},
+		"hq9-plus": {
+			"langs": 12,
+			"views": null,
+			"so": null,
+			"links": 100
+		},
+		"deadfish": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": 263
+		},
+		"cow": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 15
+		},
+		"thue": {
+			"langs": 4,
+			"views": null,
+			"so": null,
+			"links": 98
+		},
+		"underload": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 118
+		},
+		"whenever": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 9
+		},
+		"hexagony": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 11
+		},
+		"emojicode": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 4
+		},
+		"taxi": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 4
+		},
+		"var-aq": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 5
+		},
+		"folders": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 17
+		},
+		"lenguage": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 15
+		},
+		"binaryfuck": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 13
+		},
+		"aheui": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": 30
+		},
+		"spoon": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": 10
+		},
+		"emmental": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": 29
+		},
+		"glass": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": 16
+		},
+		"argh": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": 12
+		},
+		"lazy-k": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": 34
+		},
+		"05ab1e": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 16
+		},
+		"charcoal": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		},
+		"funciton": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 28
+		},
+		"smallfuck": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 51
+		},
+		"snusp": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 24
+		},
+		"kipple": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 17
+		},
+		"dis": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 9
+		},
+		"wierd": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 17
+		},
+		"boolfuck": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 64
+		},
+		"brainloller": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 18
+		},
+		"cardinal": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 4
+		},
+		"subleq": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 64
+		},
+		"biota": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 9
+		},
+		"smetana": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 17
+		},
+		"unreadable": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 7
+		},
+		"rail": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 2
+		},
+		"labyrinth": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 5
+		},
+		"path": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 18
+		},
+		"bitchanger": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 41
+		},
+		"ork": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 21
+		},
+		"chicken": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 49
+		},
+		"grass-esolang": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 6
+		},
+		"fish": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 77
+		},
+		"alice": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		},
+		"slashalash": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": 29
+		},
+		"retina": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 5
+		},
+		"husk": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 2
+		},
+		"matl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 2
+		},
+		"brachylog": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		},
+		"pip": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 1
+		},
+		"gulf-of-mexico": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 1
+		},
+		"orthogonal": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 4
+		},
+		"eta": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 4
+		},
+		"zombie": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 7
+		},
+		"stuck": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		},
+		"brainfork": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 16
+		},
+		"pbrain": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 16
+		},
+		"whirl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 11
+		},
+		"omgrofl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 4
+		},
+		"mornington-crescent": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		},
+		"cubix": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		},
+		"prelude": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 6
+		},
+		"fugue": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 9
+		},
+		"fission": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 1
+		},
+		"marbelous": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 2
+		},
+		"ouroboros": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 5
+		},
+		"seriously": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 2
+		},
+		"lost": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 2
+		},
+		"wumpus": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": 3
+		}
+	}
+}

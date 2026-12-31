@@ -1,0 +1,339 @@
+{
+	"id": "s-keyboard-layout",
+	"round": "standard",
+	"track": "how",
+	"text": "Name a keyboard layout",
+	"scope": "A named arrangement of letters or other characters on the keys of a keyboard, past or present, that English Wikipedia's article on keyboard layouts names as a layout or that has its own article in its Keyboard layouts category, including the three physical layouts that article names; one key, a kind of keyboard, a typing method or skill and a phone's text entry do not count.",
+	"set": "keyboard-layouts",
+	"only": null,
+	"help": "A named arrangement of keys. A kind of keyboard, like mechanical, does not count.",
+	"affixes": [
+		"layout",
+		"layouts",
+		"keyboard",
+		"keyboards",
+		"keyboard layout",
+		"keymap"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"jcuken": [
+			"russian",
+			"cyrillic",
+			"russian keyboard"
+		],
+		"jis": [
+			"japanese"
+		],
+		"azerty": [
+			"french",
+			"belgian"
+		],
+		"qwerty": [
+			"english",
+			"spanish",
+			"italian",
+			"portuguese",
+			"dutch",
+			"swedish",
+			"nordic",
+			"polish"
+		],
+		"qwertz": [
+			"swiss",
+			"czech"
+		],
+		"inscript": [
+			"hindi",
+			"devanagari"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "keyboard-kinds",
+			"forms": [
+				"mechanical",
+				"membrane",
+				"scissor switch",
+				"ergonomic",
+				"split",
+				"wireless",
+				"gaming",
+				"laptop",
+				"chiclet",
+				"bluetooth",
+				"usb",
+				"optical",
+				"rgb",
+				"backlit"
+			],
+			"reason": "A kind of keyboard, set by how its switches or shape work; a layout is how letters and symbols are arranged on the keys",
+			"duringPlay": true
+		},
+		{
+			"id": "size-classes",
+			"forms": [
+				"tkl",
+				"tenkeyless",
+				"full size",
+				"compact",
+				"60%",
+				"65%",
+				"75%",
+				"80%",
+				"40%",
+				"100%",
+				"sixty percent",
+				"seventy five percent"
+			],
+			"reason": "A size class, named for which keys it leaves out, such as the number pad; it does not say where the letters sit",
+			"duringPlay": true
+		},
+		{
+			"id": "single-keys",
+			"forms": [
+				"shift",
+				"enter",
+				"tab",
+				"space",
+				"space bar",
+				"caps lock",
+				"escape",
+				"backspace",
+				"ctrl",
+				"control",
+				"alt",
+				"altgr",
+				"delete",
+				"function key",
+				"windows key",
+				"command",
+				"option",
+				"fn",
+				"dead key",
+				"compose key",
+				"esc"
+			],
+			"reason": "One key on a keyboard; a layout is the arrangement of letters and symbols across all of them",
+			"duringPlay": true
+		},
+		{
+			"id": "input-methods",
+			"forms": [
+				"pinyin",
+				"wubi",
+				"cangjie",
+				"zhuyin",
+				"bopomofo",
+				"dayi",
+				"telex",
+				"vni",
+				"viqr",
+				"romaji",
+				"input method",
+				"ime",
+				"hanja"
+			],
+			"reason": "A way to type a language by spelling it out or by shape, with software turning keystrokes into characters; it does not set where letters sit",
+			"duringPlay": true
+		},
+		{
+			"id": "phone-text-entry",
+			"forms": [
+				"t9",
+				"multi tap",
+				"multitap",
+				"predictive text",
+				"swype",
+				"swiftkey",
+				"gboard",
+				"emoji",
+				"on screen",
+				"virtual",
+				"touchscreen",
+				"swipe typing",
+				"autocorrect"
+			],
+			"reason": "A way of entering text on a phone or screen by prediction, swiping or an app; it does not decide where letters sit on keys",
+			"duringPlay": true
+		},
+		{
+			"id": "chorded-systems",
+			"forms": [
+				"stenotype",
+				"stenography",
+				"steno",
+				"palantype",
+				"velotype",
+				"plover",
+				"chorded",
+				"chord"
+			],
+			"reason": "A machine or system that types words by pressing several keys at once, as in court reporting and live captions",
+			"duringPlay": true
+		},
+		{
+			"id": "keypads",
+			"forms": [
+				"numpad",
+				"number pad",
+				"numeric keypad",
+				"telephone keypad",
+				"phone keypad",
+				"keypad",
+				"calculator",
+				"10 key",
+				"ten key"
+			],
+			"reason": "A block of number keys, or the keys of a phone; it holds digits rather than an arrangement of the letters",
+			"duringPlay": true
+		},
+		{
+			"id": "shortcuts",
+			"forms": [
+				"wasd",
+				"hotkey",
+				"hotkeys",
+				"shortcut",
+				"shortcuts",
+				"ctrl alt delete",
+				"ctrl c",
+				"copy paste"
+			],
+			"reason": "Key presses that trigger an action in a program or a game; they sit on a layout, they are not one",
+			"duringPlay": true
+		},
+		{
+			"id": "character-codes",
+			"forms": [
+				"ascii",
+				"unicode",
+				"utf 8",
+				"utf-8",
+				"ebcdic",
+				"character set",
+				"charset"
+			],
+			"reason": "A table that gives each character a number; it does not decide which key types it",
+			"duringPlay": true
+		},
+		{
+			"id": "makers-and-models",
+			"forms": [
+				"logitech",
+				"razer",
+				"corsair",
+				"cherry",
+				"cherry mx",
+				"microsoft natural",
+				"kinesis",
+				"kinesis advantage",
+				"ergodox",
+				"moonlander",
+				"model m",
+				"magic keyboard",
+				"hhkb"
+			],
+			"reason": "A make or model of keyboard; any layout can be printed on one, so the maker or model is not itself a layout",
+			"duringPlay": true
+		},
+		{
+			"id": "typing-skills",
+			"forms": [
+				"touch typing",
+				"touch type",
+				"home row",
+				"words per minute",
+				"wpm",
+				"typing test",
+				"typing speed",
+				"typing",
+				"hunt and peck",
+				"hunt and peck typing"
+			],
+			"reason": "A typing skill or a measure of speed; a layout is the arrangement of letters that those skills work on",
+			"duringPlay": true
+		},
+		{
+			"id": "hardware-parts",
+			"forms": [
+				"keycap",
+				"keycaps",
+				"switch",
+				"switches",
+				"pcb",
+				"stabilizer",
+				"stabilizers",
+				"spacebar switch",
+				"firmware",
+				"qmk",
+				"zmk",
+				"kailh"
+			],
+			"reason": "A part of a keyboard's hardware or firmware; layouts are the arrangements of letters those parts carry",
+			"duringPlay": true
+		},
+		{
+			"id": "phone-keyboards",
+			"forms": [
+				"iphone",
+				"iphone keyboard",
+				"android",
+				"android keyboard",
+				"touch keyboard",
+				"touch screen keyboard"
+			],
+			"reason": "The on-screen keys of a phone or tablet; it is an app that shows some layout, and it is not a layout itself",
+			"duringPlay": true
+		},
+		{
+			"id": "computer-systems",
+			"forms": [
+				"mac",
+				"mac keyboard",
+				"apple keyboard",
+				"windows",
+				"windows keyboard",
+				"linux"
+			],
+			"reason": "A computer maker or operating system; every one of them can show any layout, so none of them is a layout",
+			"duringPlay": true
+		},
+		{
+			"id": "text-editors",
+			"forms": [
+				"vim",
+				"emacs"
+			],
+			"reason": "A text editor with its own key commands; those commands run on top of a layout and do not move the letters",
+			"duringPlay": true
+		},
+		{
+			"id": "typewriters",
+			"forms": [
+				"typewriter",
+				"remington",
+				"remington typewriter"
+			],
+			"reason": "A machine, or the company that made it, that printed letters from keys; a layout is the arrangement of those keys, not the machine",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"russian-phonetic",
+		"armenian"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

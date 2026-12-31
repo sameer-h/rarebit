@@ -1,0 +1,158 @@
+{
+	"id": "h-text-editor",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a text editor",
+	"scope": "Programs whose own English Wikipedia article calls them a text editor, source-code editor or line editor, which are also the ones named in its list of text editors, including historical and minor editors; not integrated development environments, word processors, stream filters, or the components that editors are built on.",
+	"set": "text-editors",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"editor",
+		"text editor",
+		"text"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "ide",
+			"forms": [
+				"visual studio code",
+				"vscode",
+				"vs code",
+				"code",
+				"visual studio",
+				"eclipse",
+				"intellij",
+				"intellij idea",
+				"pycharm",
+				"xcode",
+				"android studio",
+				"netbeans",
+				"webstorm",
+				"ide",
+				"integrated development environment",
+				"light table",
+				"texniccenter",
+				"cursor",
+				"code blocks",
+				"codeblocks",
+				"code::blocks",
+				"clion",
+				"vsocde"
+			],
+			"reason": "A full development environment: an editor plus a debugger, build tools and project management, so it is an IDE and not a plain text editor",
+			"duringPlay": true
+		},
+		{
+			"id": "word-processors",
+			"forms": [
+				"microsoft word",
+				"word",
+				"wordpad",
+				"libreoffice writer",
+				"openoffice writer",
+				"google docs",
+				"pages",
+				"wordperfect"
+			],
+			"reason": "A word processor lays out pages with fonts, styles and printing; a text editor works on plain characters with no page layout",
+			"duringPlay": true
+		},
+		{
+			"id": "stream-tools",
+			"forms": [
+				"sed",
+				"awk",
+				"grep",
+				"cat",
+				"stream editor"
+			],
+			"reason": "Command-line tools that search or transform text as it flows through; they never open a file for you to edit by hand",
+			"duringPlay": true
+		},
+		{
+			"id": "scintilla",
+			"forms": [
+				"scintilla"
+			],
+			"reason": "An editing component that other programs embed; many editors are built on it, but it is a library and not an editor you run",
+			"duringPlay": true
+		},
+		{
+			"id": "terminal",
+			"forms": [
+				"terminal",
+				"command line",
+				"shell",
+				"bash",
+				"powershell"
+			],
+			"reason": "A way to type commands to the computer; it runs programs, among them editors, but it does not edit files itself",
+			"duringPlay": true
+		},
+		{
+			"id": "note-apps",
+			"forms": [
+				"onenote",
+				"evernote",
+				"notion",
+				"apple notes",
+				"obsidian",
+				"google keep"
+			],
+			"reason": "Note-taking apps organise, sync and search your notes for you; they are built for keeping notes, not for editing plain-text files",
+			"duringPlay": true
+		},
+		{
+			"id": "emacs-config",
+			"forms": [
+				"spacemacs"
+			],
+			"reason": "A ready-made configuration for GNU Emacs: it sets up the editor with packages and key bindings but is not a separate editor",
+			"duringPlay": true
+		},
+		{
+			"id": "notebooks",
+			"forms": [
+				"jupyter",
+				"jupyter notebook",
+				"google colab",
+				"colab"
+			],
+			"reason": "A notebook mixes runnable code, output and prose in one document; it is an interactive environment, not a plain text editor",
+			"duringPlay": true
+		},
+		{
+			"id": "no-article",
+			"forms": [
+				"helix",
+				"lapce",
+				"notepad2",
+				"editplus"
+			],
+			"reason": "A real editor, but the encyclopedia this game checks its answers against has no article on it, so it is not on this list",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"brief",
+		"epsilon",
+		"teachtext"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

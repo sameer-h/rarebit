@@ -1,0 +1,768 @@
+{
+	"prompt": "h-game-ai",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "deep-blue",
+			"signals": {
+				"panel": 1,
+				"views": 0.978261,
+				"langs": 1,
+				"so": 0.5,
+				"crowd": 1
+			},
+			"composite": 0.930936,
+			"rank": 0,
+			"share": 0.231816,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "alphago",
+			"signals": {
+				"panel": 0.978261,
+				"views": 0.956522,
+				"langs": 0.978261,
+				"so": 0.5,
+				"crowd": 0.978261
+			},
+			"composite": 0.912124,
+			"rank": 1,
+			"share": 0.125581,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "stockfish",
+			"signals": {
+				"panel": 0.934783,
+				"views": 1,
+				"langs": 0.934783,
+				"so": 0.5,
+				"crowd": 0.956522
+			},
+			"composite": 0.904599,
+			"rank": 2,
+			"share": 0.083863,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "watson",
+			"signals": {
+				"panel": 0.956522,
+				"views": 0.913043,
+				"langs": 0.956522,
+				"so": 0.5,
+				"crowd": 0.913043
+			},
+			"composite": 0.884532,
+			"rank": 3,
+			"share": 0.062029,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "alphazero",
+			"signals": {
+				"panel": 0.913043,
+				"views": 0.934783,
+				"langs": 0.913043,
+				"so": 0.5,
+				"crowd": 0.934783
+			},
+			"composite": 0.869231,
+			"rank": 4,
+			"share": 0.048755,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "alphago-zero",
+			"signals": {
+				"panel": 0.891304,
+				"views": 0.826087,
+				"langs": 0.836957,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.799707,
+			"rank": 5,
+			"share": 0.039898,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "openai-five",
+			"signals": {
+				"panel": 0.869565,
+				"views": 0.891304,
+				"langs": 0.782609,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.793562,
+			"rank": 6,
+			"share": 0.033603,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gnu-chess",
+			"signals": {
+				"panel": 0.782609,
+				"views": 0.673913,
+				"langs": 0.891304,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.774247,
+			"rank": 7,
+			"share": 0.028917,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "fritz",
+			"signals": {
+				"panel": 0.804348,
+				"views": 0.717391,
+				"langs": 0.869565,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.772408,
+			"rank": 8,
+			"share": 0.025304,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "chinook",
+			"signals": {
+				"panel": 0.826087,
+				"views": 0.521739,
+				"langs": 0.706522,
+				"so": 0.5,
+				"crowd": 0.891304
+			},
+			"composite": 0.771614,
+			"rank": 9,
+			"share": 0.02244,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "deep-thought",
+			"signals": {
+				"panel": 0.706522,
+				"views": 0.695652,
+				"langs": 0.836957,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.738043,
+			"rank": 10,
+			"share": 0.020119,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "alphastar",
+			"signals": {
+				"panel": 0.847826,
+				"views": 0.869565,
+				"langs": 0.206522,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.703637,
+			"rank": 11,
+			"share": 0.018204,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "leela-zero",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.478261,
+				"langs": 0.554348,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.664548,
+			"rank": 12,
+			"share": 0.016598,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "komodo",
+			"signals": {
+				"panel": 0.630435,
+				"views": 0.73913,
+				"langs": 0.554348,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.659824,
+			"rank": 13,
+			"share": 0.015234,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pluribus",
+			"signals": {
+				"panel": 0.706522,
+				"views": 0.847826,
+				"langs": 0.097826,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.654097,
+			"rank": 14,
+			"share": 0.014062,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "libratus",
+			"signals": {
+				"panel": 0.652174,
+				"views": 0.652174,
+				"langs": 0.413043,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.634615,
+			"rank": 15,
+			"share": 0.013046,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "crafty",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.434783,
+				"langs": 0.782609,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.631898,
+			"rank": 16,
+			"share": 0.012156,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "td-gammon",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.630435,
+				"langs": 0.206522,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.630017,
+			"rank": 17,
+			"share": 0.011372,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "turochamp",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.804348,
+				"langs": 0.663043,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.580184,
+			"rank": 18,
+			"share": 0.010676,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "gnu-go",
+			"signals": {
+				"panel": 0.554348,
+				"views": 0.5,
+				"langs": 0.73913,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.579055,
+			"rank": 19,
+			"share": 0.010054,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "shredder",
+			"signals": {
+				"panel": 0.521739,
+				"views": 0.326087,
+				"langs": 0.782609,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.577759,
+			"rank": 20,
+			"share": 0.009496,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "katago",
+			"signals": {
+				"panel": 0.597826,
+				"views": 0.76087,
+				"langs": 0.413043,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.570945,
+			"rank": 21,
+			"share": 0.008992,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "houdini",
+			"signals": {
+				"panel": 0.597826,
+				"views": 0.608696,
+				"langs": 0.619565,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.544064,
+			"rank": 22,
+			"share": 0.008534,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cepheus",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.543478,
+				"langs": 0.097826,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.532191,
+			"rank": 23,
+			"share": 0.008118,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "samuels-checkers",
+			"signals": {
+				"panel": 0.673913,
+				"views": 0,
+				"langs": 0,
+				"so": 0.5,
+				"crowd": 0.728261
+			},
+			"composite": 0.530435,
+			"rank": 24,
+			"share": 0.007738,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "junior",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.391304,
+				"langs": 0.706522,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.523328,
+			"rank": 25,
+			"share": 0.007389,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "kaissa",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.456522,
+				"langs": 0.663043,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.509699,
+			"rank": 26,
+			"share": 0.007067,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "belle",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.586957,
+				"langs": 0.554348,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.482776,
+			"rank": 27,
+			"share": 0.006771,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mittens",
+			"signals": {
+				"panel": 0.01087,
+				"views": 0.782609,
+				"langs": 0.413043,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.468604,
+			"rank": 28,
+			"share": 0.006496,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "alphago-master",
+			"signals": {
+				"panel": 0.554348,
+				"views": 0.23913,
+				"langs": 0.467391,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.46597,
+			"rank": 29,
+			"share": 0.006242,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hydra-chess",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.282609,
+				"langs": 0.554348,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.448411,
+			"rank": 30,
+			"share": 0.006005,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cray-blitz",
+			"signals": {
+				"panel": 0.184783,
+				"views": 0.347826,
+				"langs": 0.619565,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.445151,
+			"rank": 31,
+			"share": 0.005784,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mac-hack",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.565217,
+				"langs": 0.315217,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.442308,
+			"rank": 32,
+			"share": 0.005577,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "elmo",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.413043,
+				"langs": 0.206522,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.395819,
+			"rank": 33,
+			"share": 0.005384,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "crazy-stone",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.108696,
+				"langs": 0.315217,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.38587,
+			"rank": 34,
+			"share": 0.005202,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "rog-o-matic",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.26087,
+				"langs": 0.206522,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.383528,
+			"rank": 35,
+			"share": 0.005032,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "chiptest",
+			"signals": {
+				"panel": 0.086957,
+				"views": 0.304348,
+				"langs": 0.467391,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.366848,
+			"rank": 36,
+			"share": 0.004871,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "chess-4-7",
+			"signals": {
+				"panel": 0.184783,
+				"views": 0.217391,
+				"langs": 0.315217,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.357776,
+			"rank": 37,
+			"share": 0.00472,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hitech",
+			"signals": {
+				"panel": 0.184783,
+				"views": 0.152174,
+				"langs": 0.315217,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.352508,
+			"rank": 38,
+			"share": 0.004577,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zen",
+			"signals": {
+				"panel": 0.380435,
+				"views": 0.021739,
+				"langs": 0.097826,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.349582,
+			"rank": 39,
+			"share": 0.004441,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rebel",
+			"signals": {
+				"panel": 0.184783,
+				"views": 0.065217,
+				"langs": 0.315217,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.345485,
+			"rank": 40,
+			"share": 0.004313,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "zappa",
+			"signals": {
+				"panel": 0.01087,
+				"views": 0.043478,
+				"langs": 0.5,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.335828,
+			"rank": 41,
+			"share": 0.004192,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "yaneuraou",
+			"signals": {
+				"panel": 0.086957,
+				"views": 0.369565,
+				"langs": 0.097826,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.322366,
+			"rank": 42,
+			"share": 0.004076,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "polaris",
+			"signals": {
+				"panel": 0.184783,
+				"views": 0.130435,
+				"langs": 0.097826,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.321488,
+			"rank": 43,
+			"share": 0.003967,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fine-art",
+			"signals": {
+				"panel": 0.043478,
+				"views": 0.086957,
+				"langs": 0.315217,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.32061,
+			"rank": 44,
+			"share": 0.003862,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "claudico",
+			"signals": {
+				"panel": 0.184783,
+				"views": 0.173913,
+				"langs": 0.021739,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.314758,
+			"rank": 45,
+			"share": 0.003763,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "darkforest",
+			"signals": {
+				"panel": 0.086957,
+				"views": 0.195652,
+				"langs": 0.097826,
+				"so": 0.5,
+				"crowd": 0.282609
+			},
+			"composite": 0.308319,
+			"rank": 46,
+			"share": 0.003668,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

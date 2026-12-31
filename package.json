@@ -1,0 +1,38 @@
+{
+	"name": "rarebit",
+	"private": true,
+	"type": "module",
+	"engines": {
+		"node": ">=26"
+	},
+	"scripts": {
+		"dev": "node tools/generate.ts && vite",
+		"build": "node tools/generate.ts && vite build",
+		"generate": "node tools/generate.ts",
+		"test": "node tools/generate.ts && node --test \"tests/**/*.test.ts\"",
+		"lint": "biome check .",
+		"typecheck": "tsc --noEmit",
+		"smoke": "node tools/smoke.ts",
+		"check": "sh scripts/check",
+		"shots": "node tools/shots.ts",
+		"play": "node tools/play.ts",
+		"stills": "node tools/generate.ts && node tools/scene/stills.ts"
+	},
+	"dependencies": {
+		"@fontsource/departure-mono": "5.2.2",
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.6.11",
+		"@types/node": "26.6.12",
+		"@types/react": "19.3.4",
+		"@types/react-dom": "19.3.0",
+		"@vitejs/plugin-react": "6.3.1",
+		"fast-check": "4.11.0",
+		"node-web-audio-api": "2.3.0",
+		"typescript": "7.0.2",
+		"vite": "8.4.4",
+		"wrangler": "4.176.0"
+	}
+}

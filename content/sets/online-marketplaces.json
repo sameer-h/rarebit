@@ -1,0 +1,1437 @@
+{
+	"id": "online-marketplaces",
+	"title": "Online marketplaces and shopping sites",
+	"rule": "curated",
+	"scope": "A website or app where the public can buy goods, new, used or handmade, past or present, in any country, which its own English Wikipedia article calls an online marketplace, an online retailer, an e-commerce company or platform, an online auction or classified ads site, or which Wikipedia's list of online marketplaces or its list of the largest Internet companies names as one of those; sites that sell services such as a stay, a ride or a job, shops that only have a chain of stores, stores for apps and downloads, tools and payment services that shops use, price comparison sites and social networks do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "ebay",
+			"label": "eBay",
+			"wikidata": "Q58024",
+			"aliases": [
+				"ebya",
+				"eBay Motors"
+			],
+			"explain": {
+				"standard": "Lets people sell through auctions or at a fixed Buy It Now price, and takes a commission from the seller when something sells"
+			},
+			"link": "https://en.wikipedia.org/wiki/EBay",
+			"lookup": {
+				"wiki": "EBay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1995
+			}
+		},
+		{
+			"id": "etsy",
+			"label": "Etsy",
+			"wikidata": "Q1353939",
+			"aliases": [
+				"etsey"
+			],
+			"explain": {
+				"standard": "Focuses on handmade and vintage goods and craft supplies, and only counts an item as vintage if it is at least 20 years old"
+			},
+			"link": "https://en.wikipedia.org/wiki/Etsy",
+			"lookup": {
+				"wiki": "Etsy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "alibaba",
+			"label": "Alibaba",
+			"wikidata": "Q1359568",
+			"aliases": [
+				"Alibaba.com",
+				"Alibaba Group"
+			],
+			"explain": {
+				"standard": "Chinese company whose sites link shoppers, businesses and private sellers, so it sells to consumers and to other firms"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alibaba_Group",
+			"lookup": {
+				"wiki": "Alibaba Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		},
+		{
+			"id": "aliexpress",
+			"label": "AliExpress",
+			"wikidata": "Q29904317",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets small businesses, mostly in China, sell straight to shoppers in other countries, a bit like eBay with independent sellers"
+			},
+			"link": "https://en.wikipedia.org/wiki/AliExpress",
+			"lookup": {
+				"wiki": "AliExpress"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2010
+			}
+		},
+		{
+			"id": "taobao",
+			"label": "Taobao",
+			"wikidata": "Q2117484",
+			"aliases": [],
+			"explain": {
+				"standard": "China's big shopping platform run by Alibaba, whose web address was registered in 2003; Tmall began as its mall for brands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Taobao",
+			"lookup": {
+				"wiki": "Taobao"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2003
+			}
+		},
+		{
+			"id": "tmall",
+			"label": "Tmall",
+			"wikidata": "Q2829108",
+			"aliases": [
+				"Taobao Mall"
+			],
+			"explain": {
+				"standard": "Chinese site where brands sell brand-name goods straight to shoppers; it began as Taobao Mall before being split off"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tmall",
+			"lookup": {
+				"wiki": "Tmall"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "jd-com",
+			"label": "JD.com",
+			"wikidata": "Q3598926",
+			"aliases": [
+				"Jingdong",
+				"360buy",
+				"JD"
+			],
+			"explain": {
+				"standard": "Chinese online retailer once called 360buy, and one of the two giant shopping sites in China alongside Tmall"
+			},
+			"link": "https://en.wikipedia.org/wiki/JD.com",
+			"lookup": {
+				"wiki": "JD.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1998
+			}
+		},
+		{
+			"id": "pinduoduo",
+			"label": "Pinduoduo",
+			"wikidata": "Q47015652",
+			"aliases": [
+				"PDD"
+			],
+			"explain": {
+				"standard": "Chinese shopping site built around farm produce; the group behind it later started Temu"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pinduoduo",
+			"lookup": {
+				"wiki": "Pinduoduo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2015
+			}
+		},
+		{
+			"id": "temu",
+			"label": "Temu",
+			"wikidata": "Q114258161",
+			"aliases": [],
+			"explain": {
+				"standard": "Sells heavily discounted goods that mostly ship direct from China, from the group that also owns Pinduoduo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Temu",
+			"lookup": {
+				"wiki": "Temu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2022
+			}
+		},
+		{
+			"id": "shein",
+			"label": "Shein",
+			"wikidata": "Q107377209",
+			"aliases": [],
+			"explain": {
+				"standard": "Fast-fashion site that sells mainly women's clothes, plus shoes, bags, cosmetics and accessories, to Europe, the Americas and Australia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shein",
+			"lookup": {
+				"wiki": "Shein"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2008
+			}
+		},
+		{
+			"id": "wish-shopping",
+			"label": "Wish",
+			"wikidata": "Q47796826",
+			"aliases": [],
+			"explain": {
+				"standard": "American shopping platform whose cofounders were Piotr Szulczewski and Danny Zhang"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wish_(company)",
+			"lookup": {
+				"wiki": "Wish (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2010
+			}
+		},
+		{
+			"id": "flipkart",
+			"label": "Flipkart",
+			"wikidata": "Q1381966",
+			"aliases": [],
+			"explain": {
+				"standard": "Indian online shop based in Bengaluru that bought the fashion site Myntra in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flipkart",
+			"lookup": {
+				"wiki": "Flipkart"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2007
+			}
+		},
+		{
+			"id": "myntra",
+			"label": "Myntra",
+			"wikidata": "Q6947830",
+			"aliases": [],
+			"explain": {
+				"standard": "Indian fashion site that began in 2007 selling personalised gifts, before Flipkart bought it in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Myntra",
+			"lookup": {
+				"wiki": "Myntra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2007
+			}
+		},
+		{
+			"id": "snapdeal",
+			"label": "Snapdeal",
+			"wikidata": "Q7547283",
+			"aliases": [],
+			"explain": {
+				"standard": "Indian online shop from New Delhi that Kunal Bahl and Rohit Bansal began in February 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Snapdeal",
+			"lookup": {
+				"wiki": "Snapdeal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2010
+			}
+		},
+		{
+			"id": "rakuten",
+			"label": "Rakuten",
+			"wikidata": "Q973054",
+			"aliases": [
+				"Rakuten Ichiba"
+			],
+			"explain": {
+				"standard": "Japanese company whose web services grew out of its online mall Rakuten Ichiba, begun by Hiroshi Mikitani"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rakuten",
+			"lookup": {
+				"wiki": "Rakuten"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1997
+			}
+		},
+		{
+			"id": "mercari",
+			"label": "Mercari",
+			"wikidata": "Q21019721",
+			"aliases": [],
+			"explain": {
+				"standard": "Phone app where people sell things to each other; Japan got it first, in July 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mercari",
+			"lookup": {
+				"wiki": "Mercari"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2013
+			}
+		},
+		{
+			"id": "mercadolibre",
+			"label": "MercadoLibre",
+			"wikidata": "Q950419",
+			"aliases": [
+				"Mercado Livre"
+			],
+			"explain": {
+				"standard": "Its name means free market; it runs shopping and auction sites, and in 2016 was Latin America's most visited shopping site"
+			},
+			"link": "https://en.wikipedia.org/wiki/MercadoLibre",
+			"lookup": {
+				"wiki": "MercadoLibre"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "coupang",
+			"label": "Coupang",
+			"wikidata": "Q12620655",
+			"aliases": [],
+			"explain": {
+				"standard": "Korean start-up of 2010 by Bom Kim that now also delivers food and streams video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coupang",
+			"lookup": {
+				"wiki": "Coupang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2010
+			}
+		},
+		{
+			"id": "wayfair",
+			"label": "Wayfair",
+			"wikidata": "Q3540193",
+			"aliases": [],
+			"explain": {
+				"standard": "Home goods and furniture seller online, once named CSN Stores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wayfair",
+			"lookup": {
+				"wiki": "Wayfair"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2002
+			}
+		},
+		{
+			"id": "zalando",
+			"label": "Zalando",
+			"wikidata": "Q136570",
+			"aliases": [],
+			"explain": {
+				"standard": "Berlin online seller of fashion, beauty and shoes that two founders started in 2008 with money from three investors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zalando",
+			"lookup": {
+				"wiki": "Zalando"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2008
+			}
+		},
+		{
+			"id": "newegg",
+			"label": "Newegg",
+			"wikidata": "Q10856243",
+			"aliases": [],
+			"explain": {
+				"standard": "Online shop for computer parts and gadgets, popular with people who build their own PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Newegg",
+			"lookup": {
+				"wiki": "Newegg"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2001
+			}
+		},
+		{
+			"id": "chewy",
+			"label": "Chewy",
+			"wikidata": "Q28130158",
+			"aliases": [],
+			"explain": {
+				"standard": "Online pet shop that sells pet food and supplies from its base in Florida"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chewy_(company)",
+			"lookup": {
+				"wiki": "Chewy (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2011
+			}
+		},
+		{
+			"id": "lazada",
+			"label": "Lazada",
+			"wikidata": "Q18712406",
+			"aliases": [],
+			"explain": {
+				"standard": "Southeast Asian online shopping company that already had over 10,000 outside sellers on its site by 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lazada",
+			"lookup": {
+				"wiki": "Lazada"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "shopee",
+			"label": "Shopee",
+			"wikidata": "Q54863641",
+			"aliases": [],
+			"explain": {
+				"standard": "Singapore-based company that runs online shopping mainly across Southeast Asia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shopee",
+			"lookup": {
+				"wiki": "Shopee"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "jumia",
+			"label": "Jumia",
+			"wikidata": "Q17061030",
+			"aliases": [],
+			"explain": {
+				"standard": "Online marketplace across Africa that also runs its own parcel delivery and payment services"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jumia",
+			"lookup": {
+				"wiki": "Jumia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "trendyol",
+			"label": "Trendyol",
+			"wikidata": "Q20473304",
+			"aliases": [],
+			"explain": {
+				"standard": "Turkish shopping platform based in Istanbul that three co-founders started in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trendyol",
+			"lookup": {
+				"wiki": "Trendyol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2010
+			}
+		},
+		{
+			"id": "gumtree",
+			"label": "Gumtree",
+			"wikidata": "Q5618258",
+			"aliases": [],
+			"explain": {
+				"standard": "British classified ads site where adverts are free or paid depending on the category"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gumtree",
+			"lookup": {
+				"wiki": "Gumtree"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2000
+			}
+		},
+		{
+			"id": "craigslist",
+			"label": "Craigslist",
+			"wikidata": "Q788500",
+			"aliases": [],
+			"explain": {
+				"standard": "Classified ads site with sections for jobs, housing and things for sale, run by a private company of the same name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Craigslist",
+			"lookup": {
+				"wiki": "Craigslist"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1995
+			}
+		},
+		{
+			"id": "kijiji",
+			"label": "Kijiji",
+			"wikidata": "Q1741191",
+			"aliases": [],
+			"explain": {
+				"standard": "Canadian classified ads site that began in 2005 as an eBay business, set up under Marktplaats"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kijiji",
+			"lookup": {
+				"wiki": "Kijiji"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2005
+			}
+		},
+		{
+			"id": "facebook-marketplace",
+			"label": "Facebook Marketplace",
+			"wikidata": "Q125983698",
+			"aliases": [
+				"FB Marketplace"
+			],
+			"explain": {
+				"standard": "Facebook's first Marketplace for classified ads closed in 2014; a new one launched in 2016 as buy-and-sell Groups grew"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_Facebook_features#Marketplace",
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "offerup",
+			"label": "OfferUp",
+			"wikidata": "Q22907444",
+			"aliases": [],
+			"explain": {
+				"standard": "Phone-first app for selling things locally and handing them over in person, begun as a rival to Craigslist"
+			},
+			"link": "https://en.wikipedia.org/wiki/OfferUp",
+			"lookup": {
+				"wiki": "OfferUp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "poshmark",
+			"label": "Poshmark",
+			"wikidata": "Q17051868",
+			"aliases": [
+				"Posh"
+			],
+			"explain": {
+				"standard": "Social marketplace for fashion, home goods and electronics, new or second-hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Poshmark",
+			"lookup": {
+				"wiki": "Poshmark"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "depop",
+			"label": "Depop",
+			"wikidata": "Q24900594",
+			"aliases": [],
+			"explain": {
+				"standard": "London-based app that mixes a social media feed with buying and selling second-hand and vintage clothes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Depop",
+			"lookup": {
+				"wiki": "Depop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "vinted",
+			"label": "Vinted",
+			"wikidata": "Q11935495",
+			"aliases": [],
+			"explain": {
+				"standard": "Lithuanian marketplace for pre-owned fashion, with the stated aim of making second-hand the first choice"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vinted",
+			"lookup": {
+				"wiki": "Vinted"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2008
+			}
+		},
+		{
+			"id": "thredup",
+			"label": "ThredUp",
+			"wikidata": "Q105751519",
+			"aliases": [],
+			"explain": {
+				"standard": "American online resale shop for second-hand clothes, shoes and accessories"
+			},
+			"link": "https://en.wikipedia.org/wiki/ThredUp",
+			"lookup": {
+				"wiki": "ThredUp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2009
+			}
+		},
+		{
+			"id": "the-realreal",
+			"label": "The RealReal",
+			"wikidata": "Q65090792",
+			"aliases": [
+				"RealReal"
+			],
+			"explain": {
+				"standard": "Sells luxury goods that experts authenticate first; Julie Wainwright started it in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_RealReal",
+			"lookup": {
+				"wiki": "The RealReal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2011
+			}
+		},
+		{
+			"id": "stockx",
+			"label": "StockX",
+			"wikidata": "Q55775893",
+			"aliases": [],
+			"explain": {
+				"standard": "Marketplace mainly for sneakers that opened up to games consoles, phones and computer parts in November 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/StockX",
+			"lookup": {
+				"wiki": "StockX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2015
+			}
+		},
+		{
+			"id": "reverb",
+			"label": "Reverb",
+			"wikidata": "Q17078301",
+			"aliases": [],
+			"explain": {
+				"standard": "Online home for guitars, amps and other instruments, new or used, where roughly 85 percent of staff are musicians"
+			},
+			"link": "https://en.wikipedia.org/wiki/Reverb.com",
+			"lookup": {
+				"wiki": "Reverb.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2013
+			}
+		},
+		{
+			"id": "zazzle",
+			"label": "Zazzle",
+			"wikidata": "Q8067635",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets designers and customers create their own products, made by independent manufacturers, using images licensed from brands such as Disney"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zazzle",
+			"lookup": {
+				"wiki": "Zazzle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "redbubble",
+			"label": "Redbubble",
+			"wikidata": "Q7303547",
+			"aliases": [],
+			"explain": {
+				"standard": "Print-on-demand marketplace that puts artists' uploaded artwork onto products, founded in Melbourne"
+			},
+			"link": "https://en.wikipedia.org/wiki/Redbubble",
+			"lookup": {
+				"wiki": "Redbubble"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2006
+			}
+		},
+		{
+			"id": "cafepress",
+			"label": "CafePress",
+			"wikidata": "Q5017084",
+			"aliases": [],
+			"explain": {
+				"standard": "Online retailer of printed clothing, mugs and gifts that took a Webby Award for commerce in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/CafePress",
+			"lookup": {
+				"wiki": "CafePress"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "leboncoin",
+			"label": "Leboncoin",
+			"wikidata": "Q3228701",
+			"aliases": [],
+			"explain": {
+				"standard": "French classified ads site founded in 2006 by the Norwegian group Schibsted, free for private sellers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leboncoin",
+			"lookup": {
+				"wiki": "Leboncoin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2006
+			}
+		},
+		{
+			"id": "wallapop",
+			"label": "Wallapop",
+			"wikidata": "Q24129272",
+			"aliases": [],
+			"explain": {
+				"standard": "Spanish app for trading used goods, founded in 2014 and compared to Craigslist"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wallapop",
+			"lookup": {
+				"wiki": "Wallapop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2014
+			}
+		},
+		{
+			"id": "olx",
+			"label": "OLX",
+			"wikidata": "Q1948478",
+			"aliases": [],
+			"explain": {
+				"standard": "Its name began as OnLine eXchange in 2006, a classified ads and marketplace brand"
+			},
+			"link": "https://en.wikipedia.org/wiki/OLX",
+			"lookup": {
+				"wiki": "OLX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2006
+			}
+		},
+		{
+			"id": "catawiki",
+			"label": "Catawiki",
+			"wikidata": "Q2805487",
+			"aliases": [],
+			"explain": {
+				"standard": "Weekly online auctions of collectables such as comic books, model trains, coins and watches since 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Catawiki",
+			"lookup": {
+				"wiki": "Catawiki"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2008
+			}
+		},
+		{
+			"id": "trade-me",
+			"label": "Trade Me",
+			"wikidata": "Q7831908",
+			"aliases": [],
+			"explain": {
+				"standard": "New Zealand auction and classifieds site that founder Sam Morgan started in 1999 and sold in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trade_Me",
+			"lookup": {
+				"wiki": "Trade Me"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		},
+		{
+			"id": "abebooks",
+			"label": "AbeBooks",
+			"wikidata": "Q318128",
+			"aliases": [],
+			"explain": {
+				"standard": "Marketplace for secondhand, rare and no-longer-printed books from sellers in more than 50 countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/AbeBooks",
+			"lookup": {
+				"wiki": "AbeBooks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1996
+			}
+		},
+		{
+			"id": "groupon",
+			"label": "Groupon",
+			"wikidata": "Q852787",
+			"aliases": [],
+			"explain": {
+				"standard": "Connects local merchants with shoppers through discounted deals on activities, travel and goods"
+			},
+			"link": "https://en.wikipedia.org/wiki/Groupon",
+			"lookup": {
+				"wiki": "Groupon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "zappos",
+			"label": "Zappos",
+			"wikidata": "Q147505",
+			"aliases": [],
+			"explain": {
+				"standard": "Began as Shoesite.com in 1999, selling shoes online, before it became a clothing seller too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zappos",
+			"lookup": {
+				"wiki": "Zappos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		},
+		{
+			"id": "woot",
+			"label": "Woot",
+			"wikidata": "Q1663991",
+			"aliases": [],
+			"explain": {
+				"standard": "At first its main site sold a single marked-down item a day, often computer gear"
+			},
+			"link": "https://en.wikipedia.org/wiki/Woot",
+			"lookup": {
+				"wiki": "Woot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2004
+			}
+		},
+		{
+			"id": "pets-com",
+			"label": "Pets.com",
+			"wikidata": "Q7179252",
+			"aliases": [],
+			"explain": {
+				"standard": "Dot-com pet supplies shop, open from 1998 to 2000, famous for its sock puppet mascot and a Super Bowl ad"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pets.com",
+			"lookup": {
+				"wiki": "Pets.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1998
+			}
+		},
+		{
+			"id": "boo-com",
+			"label": "Boo.com",
+			"wikidata": "Q283833",
+			"aliases": [],
+			"explain": {
+				"standard": "Short-lived British online business from 1998, begun by the Swedes who earlier made the Bokus.com bookstore"
+			},
+			"link": "https://en.wikipedia.org/wiki/Boo.com",
+			"lookup": {
+				"wiki": "Boo.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1998
+			}
+		},
+		{
+			"id": "jet-com",
+			"label": "Jet.com",
+			"wikidata": "Q22079907",
+			"aliases": [],
+			"explain": {
+				"standard": "American online retailer begun by Marc Lore and partners in 2014, opened to shoppers in July 2015 and part of Walmart from 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jet.com",
+			"lookup": {
+				"wiki": "Jet.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2015
+			}
+		},
+		{
+			"id": "wildberries",
+			"label": "Wildberries",
+			"wikidata": "Q24933714",
+			"aliases": [],
+			"explain": {
+				"standard": "Russian online retailer started in 2004 by Tatyana Kim that also serves several former Soviet republics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wildberries",
+			"lookup": {
+				"wiki": "Wildberries"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2004
+			}
+		},
+		{
+			"id": "ozon",
+			"label": "Ozon",
+			"wikidata": "Q2365235",
+			"aliases": [],
+			"explain": {
+				"standard": "Russian site that started as a bookstore in 1998 and was nicknamed the Amazon of Russia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ozon",
+			"lookup": {
+				"wiki": "Ozon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1998
+			}
+		},
+		{
+			"id": "tokopedia",
+			"label": "Tokopedia",
+			"wikidata": "Q12521890",
+			"aliases": [],
+			"explain": {
+				"standard": "Indonesian shopping site that merged with the ride-hailing firm Gojek in May 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tokopedia",
+			"lookup": {
+				"wiki": "Tokopedia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {}
+		},
+		{
+			"id": "asos",
+			"label": "ASOS",
+			"wikidata": "Q211951",
+			"aliases": [],
+			"explain": {
+				"standard": "British fashion website that sells over 850 other brands next to its own clothes and ships to 196 countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/ASOS_plc",
+			"lookup": {
+				"wiki": "ASOS plc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2000
+			}
+		},
+		{
+			"id": "bol",
+			"label": "Bol",
+			"wikidata": "Q609913",
+			"aliases": [],
+			"explain": {
+				"standard": "Dutch shop that began as Bertelsmann's online bookstore, built to take on Amazon, and later opened up to outside sellers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bol.com",
+			"lookup": {
+				"wiki": "Bol.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		},
+		{
+			"id": "cdiscount",
+			"label": "Cdiscount",
+			"wikidata": "Q2943530",
+			"aliases": [],
+			"explain": {
+				"standard": "French shop started by three brothers in 1998 and owned by the Casino supermarket group since 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cdiscount",
+			"lookup": {
+				"wiki": "Cdiscount"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1998
+			}
+		},
+		{
+			"id": "dhgate",
+			"label": "DHgate",
+			"wikidata": "Q5205077",
+			"aliases": [],
+			"explain": {
+				"standard": "Chinese wholesale site whose name nods to Dunhuang, a stop on the old Silk Road"
+			},
+			"link": "https://en.wikipedia.org/wiki/DHgate.com",
+			"lookup": {
+				"wiki": "DHgate.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2004
+			}
+		},
+		{
+			"id": "carousell",
+			"label": "Carousell",
+			"wikidata": "Q22907073",
+			"aliases": [],
+			"explain": {
+				"standard": "Phone app from Singapore for buying and selling used goods, started by three co-founders in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Carousell_(company)",
+			"lookup": {
+				"wiki": "Carousell (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2012
+			}
+		},
+		{
+			"id": "joom",
+			"label": "Joom",
+			"wikidata": "Q60851537",
+			"aliases": [],
+			"explain": {
+				"standard": "Shop and app selling goods from Asia and Europe, launched in Riga and now run from Lisbon"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joom",
+			"lookup": {
+				"wiki": "Joom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2016
+			}
+		},
+		{
+			"id": "allegro",
+			"label": "Allegro",
+			"wikidata": "Q58014",
+			"aliases": [],
+			"explain": {
+				"standard": "Poland's biggest online marketplace, which began in 1999 as an auction site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Allegro_(website)",
+			"lookup": {
+				"wiki": "Allegro (website)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		},
+		{
+			"id": "thriftbooks",
+			"label": "ThriftBooks",
+			"wikidata": "Q7798135",
+			"aliases": [],
+			"explain": {
+				"standard": "Seller of used books, discs and video games whose founders wrote software to list thousands of titles a day"
+			},
+			"link": "https://en.wikipedia.org/wiki/ThriftBooks",
+			"lookup": {
+				"wiki": "ThriftBooks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2003
+			}
+		},
+		{
+			"id": "bookshop-org",
+			"label": "Bookshop.org",
+			"wikidata": "Q96373794",
+			"aliases": [],
+			"explain": {
+				"standard": "Online bookseller launched in 2020 with the stated aim of financially supporting local independent bookstores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bookshop_(company)",
+			"lookup": {
+				"wiki": "Bookshop (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2020
+			}
+		},
+		{
+			"id": "carscom",
+			"label": "Cars.com",
+			"wikidata": "Q5046846",
+			"aliases": [],
+			"explain": {
+				"standard": "American car-listings site whose web address fetched $872 million from a buyer in 2014, the priciest domain name on record"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cars.com",
+			"lookup": {
+				"wiki": "Cars.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1998
+			}
+		},
+		{
+			"id": "carvana",
+			"label": "Carvana",
+			"wikidata": "Q16247191",
+			"aliases": [],
+			"explain": {
+				"standard": "Online used-car seller that opened its first car vending machine in 2013, a year after it was founded"
+			},
+			"link": "https://en.wikipedia.org/wiki/Carvana",
+			"lookup": {
+				"wiki": "Carvana"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2012
+			}
+		},
+		{
+			"id": "half-com",
+			"label": "Half.com",
+			"wikidata": "Q5641633",
+			"aliases": [],
+			"explain": {
+				"standard": "Fixed-price site for used books and discs that paid an Oregon town to rename itself after it for a year"
+			},
+			"link": "https://en.wikipedia.org/wiki/Half.com",
+			"lookup": {
+				"wiki": "Half.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		},
+		{
+			"id": "autotrader-com",
+			"label": "Autotrader.com",
+			"wikidata": "Q4826084",
+			"aliases": [
+				"Autotrader"
+			],
+			"explain": {
+				"standard": "Puts cars from dealers and from private owners, new and used, side by side on one site"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autotrader.com",
+			"lookup": {
+				"wiki": "Autotrader.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1997
+			}
+		},
+		{
+			"id": "gumroad",
+			"label": "Gumroad",
+			"wikidata": "Q11221981",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets creators sell their own products straight to their audience, with no shop of their own to build"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gumroad",
+			"lookup": {
+				"wiki": "Gumroad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 2011
+			}
+		},
+		{
+			"id": "overstock",
+			"label": "Overstock.com",
+			"wikidata": "Q3301958",
+			"aliases": [
+				"Overstock"
+			],
+			"explain": {
+				"standard": "Sold closeout furniture, home decor and bedding online for over 20 years before the brand gave way to the Bed Bath & Beyond name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bed_Bath_&_Beyond_(2023–present)",
+			"lookup": {
+				"wiki": "Bed Bath & Beyond (2023–present)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"facts": {
+				"year": 1999
+			}
+		}
+	],
+	"also": [
+		"amazon"
+	]
+}

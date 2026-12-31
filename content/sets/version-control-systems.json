@@ -1,0 +1,985 @@
+{
+	"id": "version-control-systems",
+	"title": "Version control systems",
+	"rule": "curated",
+	"scope": "Named, published software whose own job is to record and manage the history of changes to files (version, revision or source control), centralised or distributed, free or proprietary, current or discontinued, together with the larger configuration-management and lifecycle suites that the list of version-control software counts among them; not hosting sites, web front ends, desktop clients or editor plugins that sit on top of one, nor file-sync, backup or build-only tools.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "git",
+			"label": "Git",
+			"wikidata": "Q186055",
+			"aliases": [
+				"Git SCM",
+				"Gitt",
+				"Giit",
+				"Gti",
+				"Git 2"
+			],
+			"explain": {
+				"hard": "Linus Torvalds began it in April 2005 after the Linux kernel lost its free BitKeeper licence; every clone holds the full history"
+			},
+			"link": "https://en.wikipedia.org/wiki/Git",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Git",
+				"so": "git"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "subversion",
+			"label": "Subversion",
+			"wikidata": "Q46794",
+			"aliases": [
+				"SVN",
+				"Apache Subversion",
+				"SVN 1.9",
+				"Subversion 1.14",
+				"SVN 1.14"
+			],
+			"explain": {
+				"hard": "Started by CollabNet in 2000 as a CVS successor that fixed its bugs; GCC kept its code in it from 2006 to 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Subversion",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Apache Subversion",
+				"so": "svn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mercurial",
+			"label": "Mercurial",
+			"wikidata": "Q476543",
+			"aliases": [
+				"hg"
+			],
+			"explain": {
+				"hard": "Olivia Mackall announced it in April 2005 as a BitKeeper replacement for the kernel; its command hg is the symbol for mercury"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mercurial",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Mercurial",
+				"so": "mercurial"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cvs",
+			"label": "CVS",
+			"wikidata": "Q467252",
+			"aliases": [
+				"Concurrent Versions System",
+				"Concurrent Versioning System",
+				"CVS 1.11"
+			],
+			"explain": {
+				"hard": "Dick Grune released it in 1986 as a front end to RCS, adding tracking across a whole project and a client-server model"
+			},
+			"link": "https://en.wikipedia.org/wiki/Concurrent_Versions_System",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Concurrent Versions System",
+				"so": "cvs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rcs",
+			"label": "RCS",
+			"wikidata": "Q705851",
+			"aliases": [
+				"Revision Control System"
+			],
+			"explain": {
+				"hard": "Walter Tichy's 1982 tool keeps the newest revision whole and older ones as reverse deltas, so recent versions come back fastest"
+			},
+			"link": "https://en.wikipedia.org/wiki/Revision_Control_System",
+			"facts": {
+				"year": 1982
+			},
+			"lookup": {
+				"wiki": "Revision Control System",
+				"so": "rcs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sccs",
+			"label": "SCCS",
+			"wikidata": "Q2141501",
+			"aliases": [
+				"Source Code Control System"
+			],
+			"explain": {
+				"hard": "Marc Rochkind wrote it at Bell Labs in 1972; it stores history as interleaved deltas and stamps the sccsid string into source"
+			},
+			"link": "https://en.wikipedia.org/wiki/Source_Code_Control_System",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "Source Code Control System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bazaar",
+			"label": "Bazaar",
+			"wikidata": "Q812656",
+			"aliases": [
+				"bzr",
+				"GNU Bazaar",
+				"Bazaar-NG"
+			],
+			"explain": {
+				"hard": "Python-written system once sponsored by Canonical, it joined the GNU Project in 2008; its last release came in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Bazaar",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU Bazaar",
+				"so": "bazaar"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "darcs",
+			"label": "Darcs",
+			"wikidata": "Q204377",
+			"aliases": [],
+			"explain": {
+				"hard": "David Roundy's system treats a repository as a set of patches it can reorder, and its name is a recursive acronym"
+			},
+			"link": "https://en.wikipedia.org/wiki/Darcs",
+			"facts": {},
+			"lookup": {
+				"wiki": "Darcs",
+				"so": "darcs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "perforce",
+			"label": "Perforce",
+			"wikidata": "Q1681038",
+			"aliases": [
+				"P4",
+				"Helix Core",
+				"Perforce Helix",
+				"Perforce Helix Core",
+				"Perforce P4",
+				"Pefroce"
+			],
+			"explain": {
+				"hard": "Once sold as Helix Core, now P4: a central store of file versions for huge codebases that can also present its content as Git repositories"
+			},
+			"link": "https://en.wikipedia.org/wiki/Perforce#P4",
+			"facts": {},
+			"lookup": {
+				"so": "perforce"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bitkeeper",
+			"label": "BitKeeper",
+			"wikidata": "Q878697",
+			"aliases": [
+				"BK"
+			],
+			"explain": {
+				"hard": "Proprietary tool that the Linux kernel used from 2002 until its free licence was pulled in 2005; it was open-sourced in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/BitKeeper",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "BitKeeper",
+				"so": "bitkeeper"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fossil",
+			"label": "Fossil",
+			"wikidata": "Q1439431",
+			"aliases": [
+				"Fossil SCM"
+			],
+			"explain": {
+				"hard": "D. Richard Hipp built it for SQLite; it keeps history in an SQLite database and bundles a wiki, bug tracker and web interface"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fossil_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fossil (software)",
+				"so": "fossil"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "monotone",
+			"label": "Monotone",
+			"wikidata": "Q1813297",
+			"aliases": [],
+			"explain": {
+				"hard": "Leans on SHA-1 hashes and RSA signatures to guard history; Torvalds called it the most viable BitKeeper alternative, then wrote Git"
+			},
+			"link": "https://en.wikipedia.org/wiki/Monotone_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Monotone (software)",
+				"so": "monotone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gnu-arch",
+			"label": "GNU Arch",
+			"wikidata": "Q1187993",
+			"aliases": [
+				"Arch",
+				"tla"
+			],
+			"explain": {
+				"hard": "An early distributed system from the GNU Project, deprecated since 2009 with Bazaar named as its replacement"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_arch",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNU arch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pijul",
+			"label": "Pijul",
+			"wikidata": "Q63313646",
+			"aliases": [],
+			"explain": {
+				"hard": "Rust-written, begun in 2015 and inspired by Darcs, it takes its name from a bird, the groove-billed ani, and builds on a theory of patches"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_version-control_software#Active",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jujutsu",
+			"label": "Jujutsu",
+			"wikidata": "Q134006612",
+			"aliases": [
+				"jj"
+			],
+			"explain": {
+				"hard": "Git-compatible system where the working copy is always a commit and history rewrites rebase automatically; begun at Google in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jujutsu_(version_control_software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Jujutsu (version control software)",
+				"so": "jujutsu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "unity-version-control",
+			"label": "Unity Version Control",
+			"wikidata": "Q5403883",
+			"aliases": [
+				"Plastic SCM",
+				"Plastic",
+				"Unity VCS"
+			],
+			"explain": {
+				"hard": "Códice Software's commercial system, once called Plastic SCM, built for heavy branching and usable centralised or distributed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unity_Version_Control",
+			"facts": {},
+			"lookup": {
+				"wiki": "Unity Version Control"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clearcase",
+			"label": "ClearCase",
+			"wikidata": "Q593863",
+			"aliases": [
+				"IBM ClearCase",
+				"Rational ClearCase",
+				"IBM DevOps Code ClearCase",
+				"IBM Rational ClearCase"
+			],
+			"explain": {
+				"hard": "IBM's configuration management family versions directories too, and shows the right file versions through a virtual file system"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_DevOps_Code_ClearCase",
+			"facts": {},
+			"lookup": {
+				"wiki": "IBM DevOps Code ClearCase",
+				"so": "clearcase"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "visual-sourcesafe",
+			"label": "Visual SourceSafe",
+			"wikidata": "Q1542670",
+			"aliases": [
+				"VSS",
+				"SourceSafe",
+				"Microsoft SourceSafe"
+			],
+			"explain": {
+				"hard": "Microsoft's small-team tool grew from One Tree Software's product, bought in 1994; its final release came in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Visual_SourceSafe",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft Visual SourceSafe",
+				"so": "visual-sourcesafe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tfvc",
+			"label": "Team Foundation Version Control",
+			"wikidata": null,
+			"aliases": [
+				"TFVC",
+				"TFS",
+				"TFS Server",
+				"TFS 2015",
+				"TFS 2013",
+				"TFS 2017",
+				"TFS 2018",
+				"Team Foundation Server",
+				"Azure DevOps Server",
+				"TFS 2010",
+				"TFS 2012",
+				"Azure DevOps Server 2019"
+			],
+			"explain": {
+				"hard": "Microsoft's centralised system inside Team Foundation Server, now Azure DevOps Server, where Git is offered beside it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Azure_DevOps_Server#Source_control",
+			"facts": {},
+			"lookup": {
+				"so": "tfs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "starteam",
+			"label": "StarTeam",
+			"wikidata": "Q7600567",
+			"aliases": [],
+			"explain": {
+				"hard": "Also stores requirements, tasks and discussions beside the files; Starbase made it, then Borland, Micro Focus and OpenText owned it"
+			},
+			"link": "https://en.wikipedia.org/wiki/StarTeam",
+			"facts": {},
+			"lookup": {
+				"wiki": "StarTeam",
+				"so": "starteam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "accurev",
+			"label": "AccuRev",
+			"wikidata": "Q4672895",
+			"aliases": [
+				"AccuRev SCM"
+			],
+			"explain": {
+				"hard": "Centralised system organised around streams, a hierarchy in which child streams inherit changes from their parents; first released 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/AccuRev_SCM",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "AccuRev SCM",
+				"so": "accurev"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pvcs",
+			"label": "PVCS",
+			"wikidata": "Q3359906",
+			"aliases": [
+				"PVCS Version Manager",
+				"Polytron Version Control System"
+			],
+			"explain": {
+				"hard": "Don Kinzer's 1985 tool, first called Polytron Version Control System, works by locking files rather than merging by default"
+			},
+			"link": "https://en.wikipedia.org/wiki/PVCS",
+			"facts": {
+				"year": 1985
+			},
+			"lookup": {
+				"wiki": "PVCS",
+				"so": "pvcs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cvsnt",
+			"label": "CVSNT",
+			"wikidata": "Q5014778",
+			"aliases": [],
+			"explain": {
+				"hard": "CVS-compatible system with Windows support and per-file access lists; so common in commercial shops that people simply called it CVS"
+			},
+			"link": "https://en.wikipedia.org/wiki/CVSNT",
+			"facts": {},
+			"lookup": {
+				"wiki": "CVSNT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "code-coop",
+			"label": "Code Co-op",
+			"wikidata": "Q5140021",
+			"aliases": [],
+			"explain": {
+				"hard": "Peer-to-peer system by Reliable Software that swaps differential scripts between replicas, even by e-mail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Code_Co-op",
+			"facts": {},
+			"lookup": {
+				"wiki": "Code Co-op"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "breezy",
+			"label": "Breezy",
+			"wikidata": "Q48852367",
+			"aliases": [
+				"brz"
+			],
+			"explain": {
+				"hard": "A fork of Bazaar that adds Python 3 and Git support and folds many plugins into the core"
+			},
+			"link": "https://en.wikipedia.org/wiki/Breezy_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Breezy (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dimensions-cm",
+			"label": "Dimensions CM",
+			"wikidata": "Q22907820",
+			"aliases": [
+				"Dimensions",
+				"PVCS Dimensions"
+			],
+			"explain": {
+				"hard": "Bundles revision control with change, build and release management, and since 2014 adds code review and continuous integration"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dimensions_CM",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dimensions CM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rational-synergy",
+			"label": "Rational Synergy",
+			"wikidata": "Q2132780",
+			"aliases": [
+				"Synergy",
+				"IBM Synergy",
+				"Telelogic Synergy"
+			],
+			"explain": {
+				"hard": "Configuration management for source, documents and built binaries, which also holds the repository of its Rational Change tool; begun 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rational_Synergy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rational Synergy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "surround-scm",
+			"label": "Surround SCM",
+			"wikidata": "Q7646899",
+			"aliases": [
+				"Surround"
+			],
+			"explain": {
+				"hard": "Seapine's client-server tool, now owned by Perforce, where users submit changed files together as changelists"
+			},
+			"link": "https://en.wikipedia.org/wiki/Surround_SCM",
+			"facts": {},
+			"lookup": {
+				"wiki": "Surround SCM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sourcegear-vault",
+			"label": "SourceGear Vault",
+			"wikidata": "Q4052619",
+			"aliases": [
+				"Vault",
+				"Vault by SourceGear"
+			],
+			"explain": {
+				"hard": "Commercial replacement for Visual SourceSafe that keeps its data in SQL Server and commits changes atomically"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vault_(version_control_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vault (version control system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "piper",
+			"label": "Piper",
+			"wikidata": "Q131176969",
+			"aliases": [
+				"Google Piper"
+			],
+			"explain": {
+				"hard": "Google's in-house centralised system, built after one Perforce instance stopped scaling; it ran on Bigtable, later Spanner"
+			},
+			"link": "https://en.wikipedia.org/wiki/Piper_(source_control_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Piper (source control system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-delta",
+			"label": "Microsoft Delta",
+			"wikidata": "Q141403602",
+			"aliases": [
+				"MS Delta"
+			],
+			"explain": {
+				"hard": "Microsoft's 1993 commercial tool grew out of its internal SLM and was dropped in 1994 once it owned SourceSafe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Delta",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Microsoft Delta"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panvalet",
+			"label": "Panvalet",
+			"wikidata": "Q17073931",
+			"aliases": [
+				"CA-Panvalet"
+			],
+			"explain": {
+				"hard": "Pansophic's 1969 mainframe tool replaced decks of punched cards as the place where program source was kept"
+			},
+			"link": "https://en.wikipedia.org/wiki/Panvalet",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "Panvalet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "librarian",
+			"label": "The Librarian",
+			"wikidata": "Q121879183",
+			"aliases": [
+				"Librarian",
+				"CA-Librarian"
+			],
+			"explain": {
+				"hard": "Mainframe system from Applied Data Research that kept a punched-card model in its interface; sold at thousands of IBM sites"
+			},
+			"link": "https://en.wikipedia.org/wiki/The_Librarian_(version_control_system)",
+			"facts": {},
+			"lookup": {
+				"wiki": "The Librarian (version control system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ca-harvest",
+			"label": "CA Harvest",
+			"wikidata": "Q5008948",
+			"aliases": [
+				"Harvest",
+				"CCC/Harvest",
+				"CA Harvest Software Change Manager"
+			],
+			"explain": {
+				"hard": "A change-management tool descended from CCC, first built for a defence contractor to manage the parts of an aircraft engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/CA_Harvest_Software_Change_Manager",
+			"facts": {},
+			"lookup": {
+				"wiki": "CA Harvest Software Change Manager"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cmvc",
+			"label": "CMVC",
+			"wikidata": "Q4040968",
+			"aliases": [
+				"Configuration Management Version Control",
+				"IBM CMVC"
+			],
+			"explain": {
+				"hard": "IBM's client-server configuration and change management package; a relational database held tracking data, SCCS or PVCS each file's history"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Configuration_Management_Version_Control",
+			"facts": {},
+			"lookup": {
+				"wiki": "IBM Configuration Management Version Control"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "teamware",
+			"label": "TeamWare",
+			"wikidata": "Q4050380",
+			"aliases": [
+				"Sun TeamWare",
+				"Forte TeamWare",
+				"Sun WorkShop TeamWare"
+			],
+			"explain": {
+				"hard": "Sun's distributed system from 1993 held the Solaris and Java sources until they moved to newer tools such as Mercurial"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sun_WorkShop_TeamWare",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Sun WorkShop TeamWare"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qvcs",
+			"label": "QVCS",
+			"wikidata": "Q4047730",
+			"aliases": [
+				"Quma Version Control System"
+			],
+			"explain": {
+				"hard": "Began in 1991 as Amiga command-line utilities; made freeware in 2012, with its enterprise edition open-sourced in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/QVCS",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "QVCS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dcvs",
+			"label": "DCVS",
+			"wikidata": "Q5283114",
+			"aliases": [
+				"Distributed Concurrent Versions System"
+			],
+			"explain": {
+				"hard": "A CVS variant that mirrors the repository across sites with an extended CVSup, aimed at geographically spread teams"
+			},
+			"link": "https://en.wikipedia.org/wiki/Distributed_Concurrent_Versions_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "Distributed Concurrent Versions System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dsee",
+			"label": "DSEE",
+			"wikidata": null,
+			"aliases": [
+				"Domain Software Engineering Environment"
+			],
+			"explain": {
+				"hard": "Apollo's revision control system, pronounced dizzy, inspired IBM's ClearCase"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apollo_Computer#History",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vesta",
+			"label": "Vesta",
+			"wikidata": "Q7923369",
+			"aliases": [],
+			"explain": {
+				"hard": "DEC research centre's configuration management system: builds see only inputs under revision control, and file accesses reveal dependencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vesta_(software_configuration_management)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Vesta (software configuration management)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "autodesk-vault",
+			"label": "Autodesk Vault",
+			"wikidata": "Q4826246",
+			"aliases": [],
+			"explain": {
+				"hard": "Autodesk's data manager for CAD teams; it keeps version control over design files such as Inventor and DWG, and Word and Excel documents"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autodesk_Vault",
+			"facts": {},
+			"lookup": {
+				"wiki": "Autodesk Vault"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ptc-integrity",
+			"label": "PTC Integrity",
+			"wikidata": "Q6716457",
+			"aliases": [
+				"Integrity",
+				"MKS Integrity",
+				"PTC Integrity Lifecycle Manager"
+			],
+			"explain": {
+				"hard": "Lifecycle platform around a single repository, once sold as MKS Source; PTC acquired MKS in 2011 and rebranded it Windchill in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/PTC_Integrity",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "PTC Integrity"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "razor",
+			"label": "Razor",
+			"wikidata": "Q17069307",
+			"aliases": [],
+			"explain": {
+				"hard": "Visible Systems' suite that bundles version control with issue tracking, release management and process support"
+			},
+			"link": "https://en.wikipedia.org/wiki/Razor_(configuration_management)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Razor (configuration management)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cades",
+			"label": "CADES",
+			"wikidata": "Q5008552",
+			"aliases": [],
+			"explain": {
+				"hard": "ICL's system, built on an IDMS database for VME/B, managed the whole software lifecycle, not just code modules; conceived in 1970"
+			},
+			"link": "https://en.wikipedia.org/wiki/CADES",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "CADES"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

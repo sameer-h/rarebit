@@ -1,0 +1,739 @@
+{
+	"id": "script-languages",
+	"title": "Programming languages named ...Script",
+	"rule": "curated",
+	"scope": "A programming language whose name ends in the letters script (a space before it does not matter), with an article or a section of an article on English Wikipedia, or named in its list of programming languages; a script file, a shell, an interpreter or a runtime is not one.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "javascript",
+			"label": "JavaScript",
+			"wikidata": "Q2005",
+			"aliases": [
+				"JS"
+			],
+			"explain": {
+				"hard": "Written by Brendan Eich at Netscape in 1995; it first shipped in a Navigator beta as LiveScript and was renamed for the official release"
+			},
+			"link": "https://en.wikipedia.org/wiki/JavaScript",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "JavaScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "typescript",
+			"label": "TypeScript",
+			"wikidata": "Q978185",
+			"aliases": [
+				"TS"
+			],
+			"explain": {
+				"hard": "Adds optional static type annotations on top of JavaScript, then transpiles back down to plain JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/TypeScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "TypeScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "postscript",
+			"label": "PostScript",
+			"wikidata": "Q218170",
+			"aliases": [],
+			"explain": {
+				"hard": "A stack-based language that printers run; Apple's 1985 LaserWriter launched it, and Adobe earned a royalty on each sale"
+			},
+			"link": "https://en.wikipedia.org/wiki/PostScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "PostScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "applescript",
+			"label": "AppleScript",
+			"wikidata": "Q129137",
+			"aliases": [],
+			"explain": {
+				"hard": "Steers Mac applications from scripts, and its name covers the language, a script written in it and the macOS architecture beneath"
+			},
+			"link": "https://en.wikipedia.org/wiki/AppleScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "AppleScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "actionscript",
+			"label": "ActionScript",
+			"wikidata": "Q234657",
+			"aliases": [],
+			"explain": {
+				"hard": "Built to script Flash animations; version 3.0 moved to a rewritten virtual machine and ran up to ten times faster than before"
+			},
+			"link": "https://en.wikipedia.org/wiki/ActionScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "ActionScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coffeescript",
+			"label": "CoffeeScript",
+			"wikidata": "Q1106819",
+			"aliases": [],
+			"explain": {
+				"hard": "First committed in 2009 as \"the mystery language\" with a Ruby compiler, which by 2010 had been rewritten in CoffeeScript itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/CoffeeScript",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "CoffeeScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ecmascript",
+			"label": "ECMAScript",
+			"wikidata": "Q259138",
+			"aliases": [
+				"ES5",
+				"ES6"
+			],
+			"explain": {
+				"hard": "The standard behind JavaScript, published as ECMA-262; its name was a compromise between Netscape and Microsoft"
+			},
+			"link": "https://en.wikipedia.org/wiki/ECMAScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "ECMAScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vbscript",
+			"label": "VBScript",
+			"wikidata": "Q13743",
+			"aliases": [
+				"Visual Basic Script",
+				"Visual Basic Scripting Edition",
+				"VBS"
+			],
+			"explain": {
+				"hard": "Installed by default on every desktop Windows since 98 and run by Windows Script Host or IIS; Microsoft deprecated it in 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/VBScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "VBScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "purescript",
+			"label": "PureScript",
+			"wikidata": "Q65082796",
+			"aliases": [],
+			"explain": {
+				"hard": "Haskell-like syntax but strict evaluation; Phil Freeman began it in 2013 after finding other Haskell-to-JavaScript efforts lacking"
+			},
+			"link": "https://en.wikipedia.org/wiki/PureScript",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "PureScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rescript",
+			"label": "ReScript",
+			"wikidata": "Q116885321",
+			"aliases": [],
+			"explain": {
+				"hard": "Grew out of Bloomberg's BuckleScript, which compiled OCaml to JavaScript, and was renamed in 2020 as its syntax drifted toward JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/ReScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "ReScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "assemblyscript",
+			"label": "AssemblyScript",
+			"wikidata": "Q105690185",
+			"aliases": [],
+			"explain": {
+				"hard": "Takes TypeScript-like syntax and adds static types so code can be compiled ahead of time to WebAssembly"
+			},
+			"link": "https://en.wikipedia.org/wiki/AssemblyScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "AssemblyScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "angelscript",
+			"label": "AngelScript",
+			"wikidata": "Q2366",
+			"aliases": [],
+			"explain": {
+				"hard": "A compiled scripting language aimed at games, written by Andreas Jönsson of AngelCode"
+			},
+			"link": "https://en.wikipedia.org/wiki/AngelScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "AngelScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cache-objectscript",
+			"label": "Caché ObjectScript",
+			"wikidata": "Q5016025",
+			"aliases": [
+				"ObjectScript"
+			],
+			"explain": {
+				"hard": "A superset of MUMPS that adds objects, macros and embedded SQL, so old MUMPS routines run unchanged on InterSystems' Caché"
+			},
+			"link": "https://en.wikipedia.org/wiki/Caché_ObjectScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "Caché ObjectScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chatscript",
+			"label": "ChatScript",
+			"wikidata": "Q30692761",
+			"aliases": [],
+			"explain": {
+				"hard": "A chatbot dialogue engine and language by Bruce Wilcox, released in 2011; its bot Suzette won the 2010 Loebner Prize"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChatScript",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "ChatScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cfscript",
+			"label": "CFScript",
+			"wikidata": "Q5010855",
+			"aliases": [],
+			"explain": {
+				"hard": "JavaScript-like syntax inside ColdFusion's CFML, which some developers prefer to tags for its lower visual and typographical overhead"
+			},
+			"link": "https://en.wikipedia.org/wiki/CFScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "CFScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "corbascript",
+			"label": "CorbaScript",
+			"wikidata": "Q5169707",
+			"aliases": [],
+			"explain": {
+				"hard": "Scripts calls to CORBA objects through their dynamic invocation interface, and can also be used to write CORBA servers"
+			},
+			"link": "https://en.wikipedia.org/wiki/CorbaScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "CorbaScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "extendscript",
+			"label": "ExtendScript",
+			"wikidata": "Q16976350",
+			"aliases": [],
+			"explain": {
+				"hard": "Adobe's ECMAScript 3 dialect, bundled with Creative Suite to automate batch jobs in Photoshop, InDesign and After Effects"
+			},
+			"link": "https://en.wikipedia.org/wiki/ExtendScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "ExtendScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-apps-script",
+			"label": "Google Apps Script",
+			"wikidata": "Q5583799",
+			"aliases": [
+				"Apps Script"
+			],
+			"explain": {
+				"hard": "Started as a side project of Google Sheets developer Mike Harm; it now automates apps across Google Workspace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Apps_Script",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Apps Script"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "javafx-script",
+			"label": "JavaFX Script",
+			"wikidata": "Q609804",
+			"aliases": [],
+			"explain": {
+				"hard": "Sun's language for rich desktop and mobile interfaces; it began life as F3, short for \"Form Follows Function\""
+			},
+			"link": "https://en.wikipedia.org/wiki/JavaFX_Script",
+			"facts": {},
+			"lookup": {
+				"wiki": "JavaFX Script"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lotusscript",
+			"label": "LotusScript",
+			"wikidata": "Q3260092",
+			"aliases": [],
+			"explain": {
+				"hard": "A Visual Basic-like language for Lotus Notes (from release 4.0 on), with built-in classes for Notes databases and documents"
+			},
+			"link": "https://en.wikipedia.org/wiki/LotusScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "LotusScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "miva-script",
+			"label": "MIVA Script",
+			"wikidata": "Q3026464",
+			"aliases": [],
+			"explain": {
+				"hard": "A proprietary e-commerce scripting language that many web hosts supported, though far less widely used than the big web languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/MIVA_Script",
+			"facts": {},
+			"lookup": {
+				"wiki": "MIVA Script"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "newtonscript",
+			"label": "NewtonScript",
+			"wikidata": "Q1577753",
+			"aliases": [],
+			"explain": {
+				"hard": "Prototype-based language for Apple's Newton, shaped by Self even though Self and Dylan were both passed over; Walter Smith led the team"
+			},
+			"link": "https://en.wikipedia.org/wiki/NewtonScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "NewtonScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pascal-script",
+			"label": "Pascal Script",
+			"wikidata": "Q16616746",
+			"aliases": [],
+			"explain": {
+				"hard": "A Pascal-based scripting language whose free engine compiles it to byte code and interprets that; Lazarus has bundled it since 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pascal_Script",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pascal Script"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "visual-dialogscript",
+			"label": "Visual DialogScript",
+			"wikidata": "Q2715148",
+			"aliases": [
+				"VDS"
+			],
+			"explain": {
+				"hard": "A Windows language with batch-file-like syntax: 26 user variables named %A to %Z, and dialog windows built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Visual_DialogScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "Visual DialogScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telescript",
+			"label": "Telescript",
+			"wikidata": "Q18388455",
+			"aliases": [],
+			"explain": {
+				"hard": "General Magic's agent-oriented language: High Telescript was compiled down to Low Telescript and run by engines on host computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telescript_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Telescript (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "livescript",
+			"label": "LiveScript",
+			"wikidata": "Q16963446",
+			"aliases": [],
+			"explain": {
+				"hard": "A functional language that transpiles to JavaScript, made by CoffeeScript's creator Jeremy Ashkenas with Satoshi Muramaki and others"
+			},
+			"link": "https://en.wikipedia.org/wiki/LiveScript_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "LiveScript (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wmlscript",
+			"label": "WMLScript",
+			"wikidata": "Q924660",
+			"aliases": [],
+			"explain": {
+				"hard": "A dialect of JavaScript for WAP phone pages, published in 1998 to sit alongside WML"
+			},
+			"link": "https://en.wikipedia.org/wiki/WMLScript",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "WMLScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atscript",
+			"label": "AtScript",
+			"wikidata": "Q25312693",
+			"aliases": [],
+			"explain": {
+				"hard": "Proposed in 2014 as the language that Angular 2 would be written in, then dropped when TypeScript 1.5 took on its features"
+			},
+			"link": "https://en.wikipedia.org/wiki/AtScript",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "AtScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mexscript",
+			"label": "MexScript",
+			"wikidata": "Q6825695",
+			"aliases": [],
+			"explain": {
+				"hard": "The scripting language of game archive extractors such as MultiEx Commander; its dialect QuickBMS spread it further"
+			},
+			"link": "https://en.wikipedia.org/wiki/MexScript",
+			"facts": {},
+			"lookup": {
+				"wiki": "MexScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cobolscript",
+			"label": "CobolScript",
+			"wikidata": "Q3681874",
+			"aliases": [],
+			"explain": {
+				"hard": "Web-enabled COBOL made by Deskware in 1999 for businesses stuck with legacy COBOL programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/CobolScript",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "CobolScript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clojurescript",
+			"label": "ClojureScript",
+			"wikidata": "Q21659868",
+			"aliases": [],
+			"explain": {
+				"hard": "Clojure that compiles to ECMAScript 2017 instead of running on Java; ClojureCLR is its sibling for .NET"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clojure#Alternative_platforms",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maxscript",
+			"label": "MAXScript",
+			"wikidata": "Q3651101",
+			"aliases": [],
+			"explain": {
+				"hard": "Built into 3ds Max to automate chores, and plugin modules can be written entirely in it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autodesk_3ds_Max#MAXScript",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vim-script",
+			"label": "Vim script",
+			"wikidata": "Q7931258",
+			"aliases": [
+				"VimL"
+			],
+			"explain": {
+				"hard": "Vim's built-in language, grown from vi's ex commands; lists and dictionaries came with Vim 7 and lambdas with 8.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vim_(text_editor)#Vim_script",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "unrealscript",
+			"label": "UnrealScript",
+			"wikidata": "Q1191442",
+			"aliases": [
+				"UScript"
+			],
+			"explain": {
+				"hard": "Tim Sweeney's Java-like game language for Unreal Engine, removed with Unreal Engine 4, and without method overloading"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unreal_Engine#UnrealScript",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nwscript",
+			"label": "NWScript",
+			"wikidata": "Q584620",
+			"aliases": [],
+			"explain": {
+				"hard": "A C-based language for building Neverwinter Nights quests, cut scenes and conversations in the Aurora toolset"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neverwinter_Nights_(2002_video_game)#Custom_content",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gdscript",
+			"label": "GDScript",
+			"wikidata": "Q28942599",
+			"aliases": [],
+			"explain": {
+				"hard": "Godot's own Python-like language, chosen over Python, Lua and Squirrel for tighter editor integration"
+			},
+			"link": "https://en.wikipedia.org/wiki/Godot_(game_engine)#Scripting",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brightscript",
+			"label": "BrightScript",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "The language Roku channels are written in, which its maker calls unique yet close to Visual Basic and JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/Roku#Service_creation_for_Roku_Player",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "torquescript",
+			"label": "TorqueScript",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A C++-like language built specifically for the Torque engine, also known as TS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Torque_3D#Original_Torque_Game_Engine",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "transcript",
+			"label": "Transcript (LiveCode)",
+			"wikidata": null,
+			"aliases": [
+				"Transcript",
+				"LiveCode Transcript"
+			],
+			"explain": {
+				"hard": "LiveCode's English-like, dynamically typed language, written so casual programmers can read it"
+			},
+			"link": "https://en.wikipedia.org/wiki/LiveCode#Description",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"simscript",
+		"golfscript",
+		"jscript",
+		"qtscript"
+	]
+}

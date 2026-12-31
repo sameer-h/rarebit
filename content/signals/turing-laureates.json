@@ -1,0 +1,415 @@
+{
+	"set": "turing-laureates",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"alan-perlis": {
+			"langs": 40,
+			"views": 12594,
+			"so": null
+		},
+		"maurice-wilkes": {
+			"langs": 41,
+			"views": 11244,
+			"so": null
+		},
+		"richard-hamming": {
+			"langs": 38,
+			"views": 35700,
+			"so": null
+		},
+		"marvin-minsky": {
+			"langs": 58,
+			"views": 183558,
+			"so": null
+		},
+		"james-wilkinson": {
+			"langs": 32,
+			"views": 4818,
+			"so": null
+		},
+		"john-mccarthy": {
+			"langs": 64,
+			"views": 205584,
+			"so": null
+		},
+		"edsger-dijkstra": {
+			"langs": 69,
+			"views": 163488,
+			"so": null
+		},
+		"charles-bachman": {
+			"langs": 38,
+			"views": 6216,
+			"so": null
+		},
+		"donald-knuth": {
+			"langs": 81,
+			"views": 192558,
+			"so": null
+		},
+		"allen-newell": {
+			"langs": 35,
+			"views": 23064,
+			"so": null
+		},
+		"herbert-simon": {
+			"langs": 63,
+			"views": 108900,
+			"so": null
+		},
+		"michael-rabin": {
+			"langs": 31,
+			"views": 13932,
+			"so": null
+		},
+		"dana-scott": {
+			"langs": 36,
+			"views": 17982,
+			"so": null
+		},
+		"john-backus": {
+			"langs": 53,
+			"views": 29454,
+			"so": null
+		},
+		"robert-floyd": {
+			"langs": 30,
+			"views": 26514,
+			"so": null
+		},
+		"kenneth-iverson": {
+			"langs": 32,
+			"views": 11580,
+			"so": null
+		},
+		"tony-hoare": {
+			"langs": 45,
+			"views": 57588,
+			"so": null
+		},
+		"edgar-codd": {
+			"langs": 47,
+			"views": 41598,
+			"so": null
+		},
+		"stephen-cook": {
+			"langs": 35,
+			"views": 21318,
+			"so": null
+		},
+		"dennis-ritchie": {
+			"langs": 84,
+			"views": 204972,
+			"so": null
+		},
+		"ken-thompson": {
+			"langs": 58,
+			"views": 157464,
+			"so": null
+		},
+		"niklaus-wirth": {
+			"langs": 54,
+			"views": 41634,
+			"so": null
+		},
+		"richard-karp": {
+			"langs": 36,
+			"views": 15696,
+			"so": null
+		},
+		"john-hopcroft": {
+			"langs": 30,
+			"views": 12354,
+			"so": null
+		},
+		"robert-tarjan": {
+			"langs": 28,
+			"views": 18270,
+			"so": null
+		},
+		"john-cocke": {
+			"langs": 29,
+			"views": 4914,
+			"so": null
+		},
+		"ivan-sutherland": {
+			"langs": 37,
+			"views": 29856,
+			"so": null
+		},
+		"william-kahan": {
+			"langs": 33,
+			"views": 11130,
+			"so": null
+		},
+		"fernando-corbato": {
+			"langs": 32,
+			"views": 6624,
+			"so": null
+		},
+		"robin-milner": {
+			"langs": 30,
+			"views": 7794,
+			"so": null
+		},
+		"butler-lampson": {
+			"langs": 30,
+			"views": 7836,
+			"so": null
+		},
+		"juris-hartmanis": {
+			"langs": 36,
+			"views": 4200,
+			"so": null
+		},
+		"richard-stearns": {
+			"langs": 28,
+			"views": 2514,
+			"so": null
+		},
+		"edward-feigenbaum": {
+			"langs": 28,
+			"views": 10884,
+			"so": null
+		},
+		"raj-reddy": {
+			"langs": 33,
+			"views": 37548,
+			"so": null
+		},
+		"manuel-blum": {
+			"langs": 33,
+			"views": 27294,
+			"so": null
+		},
+		"amir-pnueli": {
+			"langs": 30,
+			"views": 5040,
+			"so": null
+		},
+		"douglas-engelbart": {
+			"langs": 69,
+			"views": 57540,
+			"so": null
+		},
+		"jim-gray": {
+			"langs": 31,
+			"views": 21342,
+			"so": null
+		},
+		"fred-brooks": {
+			"langs": 39,
+			"views": 23478,
+			"so": null
+		},
+		"andrew-yao": {
+			"langs": 29,
+			"views": 25710,
+			"so": null
+		},
+		"ole-johan-dahl": {
+			"langs": 39,
+			"views": 7194,
+			"so": null
+		},
+		"kristen-nygaard": {
+			"langs": 33,
+			"views": 13944,
+			"so": null
+		},
+		"leonard-adleman": {
+			"langs": 34,
+			"views": 27174,
+			"so": null
+		},
+		"ron-rivest": {
+			"langs": 37,
+			"views": 39774,
+			"so": null
+		},
+		"adi-shamir": {
+			"langs": 40,
+			"views": 48198,
+			"so": null
+		},
+		"alan-kay": {
+			"langs": 39,
+			"views": 64260,
+			"so": null
+		},
+		"vint-cerf": {
+			"langs": 50,
+			"views": 226962,
+			"so": null
+		},
+		"robert-kahn": {
+			"langs": 39,
+			"views": 29952,
+			"so": null
+		},
+		"peter-naur": {
+			"langs": 43,
+			"views": 10302,
+			"so": null
+		},
+		"frances-allen": {
+			"langs": 45,
+			"views": 11070,
+			"so": null
+		},
+		"edmund-clarke": {
+			"langs": 24,
+			"views": 3522,
+			"so": null
+		},
+		"allen-emerson": {
+			"langs": 26,
+			"views": 2712,
+			"so": null
+		},
+		"joseph-sifakis": {
+			"langs": 26,
+			"views": 5298,
+			"so": null
+		},
+		"barbara-liskov": {
+			"langs": 48,
+			"views": 42888,
+			"so": null
+		},
+		"charles-thacker": {
+			"langs": 26,
+			"views": 4200,
+			"so": null
+		},
+		"leslie-valiant": {
+			"langs": 25,
+			"views": 13530,
+			"so": null
+		},
+		"judea-pearl": {
+			"langs": 34,
+			"views": 73206,
+			"so": null
+		},
+		"shafi-goldwasser": {
+			"langs": 42,
+			"views": 31464,
+			"so": null
+		},
+		"silvio-micali": {
+			"langs": 25,
+			"views": 13584,
+			"so": null
+		},
+		"leslie-lamport": {
+			"langs": 41,
+			"views": 65820,
+			"so": null
+		},
+		"michael-stonebraker": {
+			"langs": 22,
+			"views": 30426,
+			"so": null
+		},
+		"whitfield-diffie": {
+			"langs": 33,
+			"views": 27408,
+			"so": null
+		},
+		"martin-hellman": {
+			"langs": 32,
+			"views": 20892,
+			"so": null
+		},
+		"tim-berners-lee": {
+			"langs": 149,
+			"views": 673560,
+			"so": null
+		},
+		"john-hennessy": {
+			"langs": 27,
+			"views": 122544,
+			"so": null
+		},
+		"david-patterson": {
+			"langs": 24,
+			"views": 26082,
+			"so": null
+		},
+		"yoshua-bengio": {
+			"langs": 33,
+			"views": 215352,
+			"so": null
+		},
+		"geoffrey-hinton": {
+			"langs": 67,
+			"views": 701310,
+			"so": null
+		},
+		"yann-lecun": {
+			"langs": 38,
+			"views": 420684,
+			"so": null
+		},
+		"ed-catmull": {
+			"langs": 31,
+			"views": 77748,
+			"so": null
+		},
+		"pat-hanrahan": {
+			"langs": 22,
+			"views": 12498,
+			"so": null
+		},
+		"alfred-aho": {
+			"langs": 34,
+			"views": 15612,
+			"so": null
+		},
+		"jeffrey-ullman": {
+			"langs": 28,
+			"views": 14040,
+			"so": null
+		},
+		"jack-dongarra": {
+			"langs": 24,
+			"views": 13320,
+			"so": null
+		},
+		"robert-metcalfe": {
+			"langs": 47,
+			"views": 41796,
+			"so": null
+		},
+		"avi-wigderson": {
+			"langs": 33,
+			"views": 23208,
+			"so": null
+		},
+		"andrew-barto": {
+			"langs": 19,
+			"views": 16824,
+			"so": null
+		},
+		"richard-sutton": {
+			"langs": 20,
+			"views": 81552,
+			"so": null
+		},
+		"charles-bennett": {
+			"langs": 23,
+			"views": 24678,
+			"so": null
+		},
+		"gilles-brassard": {
+			"langs": 23,
+			"views": 21456,
+			"so": null
+		}
+	}
+}

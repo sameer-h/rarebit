@@ -1,0 +1,747 @@
+{
+	"prompt": "s-display-tech",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "lcd",
+			"signals": {
+				"panel": 1,
+				"views": 0.958333,
+				"langs": 1,
+				"crowd": 0.979167
+			},
+			"composite": 0.989855,
+			"rank": 0,
+			"share": 0.29398,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "oled",
+			"signals": {
+				"panel": 0.979167,
+				"views": 0.979167,
+				"langs": 0.9375,
+				"crowd": 1
+			},
+			"composite": 0.984149,
+			"rank": 1,
+			"share": 0.14379,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "crt",
+			"signals": {
+				"panel": 0.9375,
+				"views": 1,
+				"langs": 0.979167,
+				"crowd": 0.916667
+			},
+			"composite": 0.967029,
+			"rank": 2,
+			"share": 0.089774,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "plasma",
+			"signals": {
+				"panel": 0.916667,
+				"views": 0.9375,
+				"langs": 0.958333,
+				"crowd": 0.9375
+			},
+			"composite": 0.941214,
+			"rank": 3,
+			"share": 0.063146,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "led-display",
+			"signals": {
+				"panel": 0.958333,
+				"views": 0.729167,
+				"langs": 0.802083,
+				"crowd": 0.958333
+			},
+			"composite": 0.904438,
+			"rank": 4,
+			"share": 0.04768,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "amoled",
+			"signals": {
+				"panel": 0.875,
+				"views": 0.895833,
+				"langs": 0.895833,
+				"crowd": 0.875
+			},
+			"composite": 0.886957,
+			"rank": 5,
+			"share": 0.037737,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "e-paper",
+			"signals": {
+				"panel": 0.84375,
+				"views": 0.854167,
+				"langs": 0.916667,
+				"crowd": 0.875
+			},
+			"composite": 0.881793,
+			"rank": 6,
+			"share": 0.030886,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "qled",
+			"signals": {
+				"panel": 0.895833,
+				"views": 0.875,
+				"langs": 0.635417,
+				"crowd": 0.875
+			},
+			"composite": 0.857156,
+			"rank": 7,
+			"share": 0.025921,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ips",
+			"signals": {
+				"panel": 0.84375,
+				"views": 0.645833,
+				"langs": 0.708333,
+				"crowd": 0.833333
+			},
+			"composite": 0.795245,
+			"rank": 8,
+			"share": 0.022184,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tft-lcd",
+			"signals": {
+				"panel": 0.770833,
+				"views": 0.8125,
+				"langs": 0.770833,
+				"crowd": 0.770833
+			},
+			"composite": 0.789674,
+			"rank": 9,
+			"share": 0.019283,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "seven-segment",
+			"signals": {
+				"panel": 0.791667,
+				"views": 0.833333,
+				"langs": 0.854167,
+				"crowd": 0.572917
+			},
+			"composite": 0.78442,
+			"rank": 10,
+			"share": 0.016977,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "led-backlit-lcd",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.6875,
+				"langs": 0.833333,
+				"crowd": 0.770833
+			},
+			"composite": 0.779438,
+			"rank": 11,
+			"share": 0.015107,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nixie-tube",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.916667,
+				"langs": 0.875,
+				"crowd": 0.572917
+			},
+			"composite": 0.754982,
+			"rank": 12,
+			"share": 0.013564,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "microled",
+			"signals": {
+				"panel": 0.708333,
+				"views": 0.791667,
+				"langs": 0.5,
+				"crowd": 0.8125
+			},
+			"composite": 0.745924,
+			"rank": 13,
+			"share": 0.012272,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dlp",
+			"signals": {
+				"panel": 0.614583,
+				"views": 0.666667,
+				"langs": 0.802083,
+				"crowd": 0.572917
+			},
+			"composite": 0.693976,
+			"rank": 14,
+			"share": 0.011178,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "head-mounted-display",
+			"signals": {
+				"panel": 0.614583,
+				"views": 0.625,
+				"langs": 0.75,
+				"crowd": 0.572917
+			},
+			"composite": 0.66567,
+			"rank": 15,
+			"share": 0.010242,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "vfd",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.75,
+				"langs": 0.729167,
+				"crowd": 0.71875
+			},
+			"composite": 0.655525,
+			"rank": 16,
+			"share": 0.009432,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "holographic-display",
+			"signals": {
+				"panel": 0.729167,
+				"views": 0.416667,
+				"langs": 0.34375,
+				"crowd": 0.71875
+			},
+			"composite": 0.63279,
+			"rank": 17,
+			"share": 0.008726,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dot-matrix",
+			"signals": {
+				"panel": 0.666667,
+				"views": 0.520833,
+				"langs": 0.572917,
+				"crowd": 0.572917
+			},
+			"composite": 0.615942,
+			"rank": 18,
+			"share": 0.008106,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "split-flap",
+			"signals": {
+				"panel": 0.5625,
+				"views": 0.770833,
+				"langs": 0.572917,
+				"crowd": 0.21875
+			},
+			"composite": 0.595199,
+			"rank": 19,
+			"share": 0.007558,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "3d-display",
+			"signals": {
+				"panel": 0.8125,
+				"views": 0.395833,
+				"langs": 0.4375,
+				"crowd": 0.21875
+			},
+			"composite": 0.595018,
+			"rank": 20,
+			"share": 0.00707,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rear-projection",
+			"signals": {
+				"panel": 0.614583,
+				"views": 0.708333,
+				"langs": 0.572917,
+				"crowd": 0.21875
+			},
+			"composite": 0.57962,
+			"rank": 21,
+			"share": 0.006634,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "laser-tv",
+			"signals": {
+				"panel": 0.53125,
+				"views": 0.229167,
+				"langs": 0.677083,
+				"crowd": 0.572917
+			},
+			"composite": 0.554393,
+			"rank": 22,
+			"share": 0.006242,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mini-led",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0,
+				"langs": 0,
+				"crowd": 0.770833
+			},
+			"composite": 0.539402,
+			"rank": 23,
+			"share": 0.005889,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "autostereoscopic",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.604167,
+				"langs": 0.635417,
+				"crowd": 0.21875
+			},
+			"composite": 0.496241,
+			"rank": 24,
+			"share": 0.005568,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lcos",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.354167,
+				"langs": 0.520833,
+				"crowd": 0.572917
+			},
+			"composite": 0.490172,
+			"rank": 25,
+			"share": 0.005276,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "tn",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.458333,
+				"langs": 0.34375,
+				"crowd": 0.572917
+			},
+			"composite": 0.484466,
+			"rank": 26,
+			"share": 0.005009,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "flexible-display",
+			"signals": {
+				"panel": 0.614583,
+				"views": 0.375,
+				"langs": 0.4375,
+				"crowd": 0.21875
+			},
+			"composite": 0.484284,
+			"rank": 27,
+			"share": 0.004765,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eld",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.333333,
+				"langs": 0.34375,
+				"crowd": 0.572917
+			},
+			"composite": 0.465444,
+			"rank": 28,
+			"share": 0.00454,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fed",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.3125,
+				"langs": 0.677083,
+				"crowd": 0.572917
+			},
+			"composite": 0.460553,
+			"rank": 29,
+			"share": 0.004333,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sed-display",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.5625,
+				"langs": 0.572917,
+				"crowd": 0.572917
+			},
+			"composite": 0.454665,
+			"rank": 30,
+			"share": 0.004142,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "volumetric-display",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.583333,
+				"langs": 0.21875,
+				"crowd": 0.21875
+			},
+			"composite": 0.426721,
+			"rank": 31,
+			"share": 0.003965,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "sixteen-segment",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.541667,
+				"langs": 0.34375,
+				"crowd": 0.21875
+			},
+			"composite": 0.423098,
+			"rank": 32,
+			"share": 0.0038,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "flip-disc",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.5,
+				"langs": 0.479167,
+				"crowd": 0.21875
+			},
+			"composite": 0.420743,
+			"rank": 33,
+			"share": 0.003647,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "see-through-display",
+			"signals": {
+				"panel": 0.5,
+				"views": 0.4375,
+				"langs": 0.135417,
+				"crowd": 0.21875
+			},
+			"composite": 0.394746,
+			"rank": 34,
+			"share": 0.003504,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "va",
+			"signals": {
+				"panel": 0.395833,
+				"views": 0.020833,
+				"langs": 0.135417,
+				"crowd": 0.572917
+			},
+			"composite": 0.392527,
+			"rank": 35,
+			"share": 0.00337,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fourteen-segment",
+			"signals": {
+				"panel": 0.270833,
+				"views": 0.479167,
+				"langs": 0.34375,
+				"crowd": 0.21875
+			},
+			"composite": 0.364402,
+			"rank": 36,
+			"share": 0.003245,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "virtual-retinal-display",
+			"signals": {
+				"panel": 0.270833,
+				"views": 0.291667,
+				"langs": 0.4375,
+				"crowd": 0.21875
+			},
+			"composite": 0.334783,
+			"rank": 37,
+			"share": 0.003128,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "nine-segment",
+			"signals": {
+				"panel": 0.21875,
+				"views": 0.25,
+				"langs": 0.25,
+				"crowd": 0.21875
+			},
+			"composite": 0.236685,
+			"rank": 38,
+			"share": 0.003017,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "imod",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.1875,
+				"langs": 0.34375,
+				"crowd": 0.21875
+			},
+			"composite": 0.236277,
+			"rank": 39,
+			"share": 0.002913,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "eidophor",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.270833,
+				"langs": 0.270833,
+				"crowd": 0.21875
+			},
+			"composite": 0.218207,
+			"rank": 40,
+			"share": 0.002816,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fiber-optic-display",
+			"signals": {
+				"panel": 0.270833,
+				"views": 0.041667,
+				"langs": 0.0625,
+				"crowd": 0.21875
+			},
+			"composite": 0.201087,
+			"rank": 41,
+			"share": 0.002723,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fog-display",
+			"signals": {
+				"panel": 0.21875,
+				"views": 0.145833,
+				"langs": 0.03125,
+				"crowd": 0.21875
+			},
+			"composite": 0.184828,
+			"rank": 42,
+			"share": 0.002636,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gyricon",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.166667,
+				"langs": 0.135417,
+				"crowd": 0.21875
+			},
+			"composite": 0.170245,
+			"rank": 43,
+			"share": 0.002554,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "blue-phase-lcd",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.0625,
+				"langs": 0.21875,
+				"crowd": 0.21875
+			},
+			"composite": 0.164538,
+			"rank": 44,
+			"share": 0.002475,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eight-segment",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.208333,
+				"langs": 0.03125,
+				"crowd": 0.21875
+			},
+			"composite": 0.163904,
+			"rank": 45,
+			"share": 0.002401,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "flcd",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.125,
+				"langs": 0.135417,
+				"crowd": 0.21875
+			},
+			"composite": 0.163904,
+			"rank": 46,
+			"share": 0.002331,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lec",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.104167,
+				"langs": 0.135417,
+				"crowd": 0.21875
+			},
+			"composite": 0.160734,
+			"rank": 47,
+			"share": 0.002264,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "lightguide",
+			"signals": {
+				"panel": 0.09375,
+				"views": 0.083333,
+				"langs": 0.135417,
+				"crowd": 0.21875
+			},
+			"composite": 0.157563,
+			"rank": 48,
+			"share": 0.0022,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

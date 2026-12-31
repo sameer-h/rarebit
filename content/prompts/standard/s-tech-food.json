@@ -1,0 +1,307 @@
+{
+	"id": "s-tech-food",
+	"round": "standard",
+	"track": "words",
+	"text": "Name a tech term or product that is also a food or drink",
+	"scope": "A food or drink's name is an answer when a piece of technology goes by that word or has it as one of its words, as Cookie, Spam, Java, Raspberry Pi and Android's Oreo do, and English Wikipedia describes it in an article or a section of one. A dish, sweet, fruit, spice or drink of any kind counts, and a plural is the same answer. A name that only hides a food inside another word, a mascot, a company and a food with no technology of that name do not count.",
+	"set": "tech-foods",
+	"only": null,
+	"help": "A tech thing named like a food or drink, even a spice. A mascot does not.",
+	"affixes": [
+		"language",
+		"programming",
+		"program",
+		"software",
+		"computer",
+		"app",
+		"library",
+		"tool",
+		"framework",
+		"os",
+		"linux",
+		"google",
+		"android",
+		"tech",
+		"term",
+		"product",
+		"firmware",
+		"algorithm",
+		"apple",
+		"mac",
+		"macos",
+		"desktop"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"linux-mint": [
+			"Mint",
+			"Mint Linux"
+		],
+		"peppermint-os": [
+			"Peppermint",
+			"Peppermint Linux"
+		]
+	},
+	"shown": {
+		"apple": {
+			"line": "Maker of the Macintosh; its first computer, the Apple I, was a ready-built board rather than a kit"
+		},
+		"wine-compatibility-layer": {
+			"line": "Runs Windows programs on Linux, macOS and similar systems by supplying the Windows interfaces they call, rather than emulating a PC"
+		},
+		"potato": {
+			"line": "A Debian release from August 2000 that added the OpenSSH security tool, the Postfix mail server and the OpenLDAP directory service"
+		},
+		"coffeescript": {
+			"line": "A language that compiles to JavaScript with shorter syntax borrowed from Ruby and Python; its compiler was later rewritten in itself"
+		},
+		"linux-mint": {
+			"line": "A desktop Linux built on Ubuntu, with its own Cinnamon desktop by default and a second edition built on Debian instead"
+		},
+		"peppermint-os": {
+			"line": "A light Linux for newcomers that uses the Xfce desktop and is built on Debian and Devuan, after earlier years on Ubuntu"
+		},
+		"cupcake": {
+			"line": "Added a new on-screen keyboard and home-screen widgets, a step away from the physical keyboard of the HTC Dream"
+		},
+		"pie": {
+			"line": "The last release named after a sweet; it added swipe gestures in place of buttons and Digital Wellbeing, aimed at curbing phone overuse"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "plain-food",
+			"forms": [
+				"burger",
+				"burgers",
+				"hamburger",
+				"hamburgers",
+				"taco",
+				"tacos",
+				"sushi",
+				"pasta",
+				"noodle",
+				"noodles",
+				"bread",
+				"rice",
+				"potatoes",
+				"tomatoes",
+				"apple pie",
+				"coconut",
+				"grape",
+				"grapes",
+				"blueberry",
+				"blueberries",
+				"pineapple",
+				"peach",
+				"kiwi",
+				"plum",
+				"wasabi",
+				"honey",
+				"nutella",
+				"cheddar",
+				"gouda",
+				"salsa",
+				"date"
+			],
+			"reason": "A real food, but this list has found no piece of technology that goes by this name",
+			"duringPlay": true
+		},
+		{
+			"id": "plain-drink",
+			"forms": [
+				"coffee",
+				"beer",
+				"milk",
+				"juice",
+				"pepsi",
+				"coca cola",
+				"coke",
+				"cola",
+				"fanta",
+				"lemonade",
+				"water",
+				"wine glass",
+				"soda",
+				"boba"
+			],
+			"reason": "A real drink, but this list has found no piece of technology that goes by this name",
+			"duringPlay": true
+		},
+		{
+			"id": "sweets",
+			"forms": [
+				"chocolate",
+				"candy",
+				"muffin",
+				"muffins",
+				"bagel",
+				"bagels",
+				"pretzel",
+				"brownie",
+				"brownies",
+				"waffle",
+				"waffles",
+				"pancake",
+				"pancakes",
+				"sundae",
+				"gum"
+			],
+			"reason": "A real treat, but this list has found no piece of technology that goes by this name",
+			"duringPlay": true
+		},
+		{
+			"id": "generic-food",
+			"forms": [
+				"food",
+				"foods",
+				"drink",
+				"drinks",
+				"fruit",
+				"fruits",
+				"vegetable",
+				"vegetables",
+				"meat",
+				"dessert",
+				"desserts",
+				"snack",
+				"snacks",
+				"beverage",
+				"dish",
+				"meal"
+			],
+			"reason": "That names a whole group; the question wants one particular food or drink that a tech thing also carries",
+			"duringPlay": true
+		},
+		{
+			"id": "real-tech-no-article",
+			"forms": [
+				"hot dog stand",
+				"chocolate doom",
+				"crouton",
+				"chai",
+				"latte",
+				"espresso"
+			],
+			"reason": "A real piece of technology goes by this name, but the encyclopedia this game checks its answers against has no article on it",
+			"duringPlay": true
+		},
+		{
+			"id": "mascots",
+			"forms": [
+				"tux",
+				"duke",
+				"ferris",
+				"octocat",
+				"hexley",
+				"konqi",
+				"wilber",
+				"bsd daemon",
+				"bugdroid",
+				"android robot",
+				"linux mascot",
+				"elephpant"
+			],
+			"reason": "A cartoon character that stands for a product; the product has its own name, and the character is not the thing itself",
+			"duringPlay": true
+		},
+		{
+			"id": "fruit-companies",
+			"forms": [
+				"cherry",
+				"cherry mx",
+				"orange telecom",
+				"blackberry limited",
+				"apple music",
+				"apple pay",
+				"apple tv"
+			],
+			"reason": "A real company, key switch or Apple service whose name matches a fruit, but it is not a piece of tech that this list holds",
+			"duringPlay": true
+		},
+		{
+			"id": "not-food-named",
+			"forms": [
+				"bluetooth",
+				"ruby",
+				"swift",
+				"fedora",
+				"ubuntu",
+				"chrome",
+				"firefox",
+				"safari",
+				"android",
+				"windows",
+				"slack",
+				"bing",
+				"pixel",
+				"mozilla",
+				"tumblr",
+				"dropbox",
+				"prime",
+				"nest",
+				"gmail",
+				"alexa",
+				"siri",
+				"zoom",
+				"cortana",
+				"wifi",
+				"cloud",
+				"doge",
+				"kodi",
+				"tomcat",
+				"chatgpt",
+				"byte",
+				"nibble",
+				"chip",
+				"chips"
+			],
+			"reason": "A real piece of technology, but its name comes from something other than a food or drink",
+			"duringPlay": true
+		},
+		{
+			"id": "virus-words",
+			"forms": [
+				"virus",
+				"worm",
+				"trojan",
+				"trojan horse"
+			],
+			"reason": "A kind of malicious program, named after a germ, an animal or a legend, not a food or drink",
+			"duringPlay": true
+		},
+		{
+			"id": "not-tech",
+			"forms": [
+				"candy crush",
+				"fortune cookie",
+				"hot dog",
+				"happy meal",
+				"pizza hut",
+				"fruit ninja",
+				"cookie clicker"
+			],
+			"reason": "A real food, restaurant or game, but not a piece of technology with a food's name",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"pickle",
+		"beautiful-soup",
+		"onion-routing"
+	],
+	"picks": [],
+	"overrides": [],
+	"panelOnly": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

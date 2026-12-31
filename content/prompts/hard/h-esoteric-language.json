@@ -1,0 +1,214 @@
+{
+	"id": "h-esoteric-language",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name an esoteric programming language",
+	"scope": "A programming language made as a joke, puzzle, code-golf entry, proof of concept or work of art, to test the limits of language design and not for everyday work, and described by an article or a section of one on English Wikipedia, or by a page on the Esolang wiki.",
+	"set": "esoteric-languages",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"language",
+		"lang",
+		"programming",
+		"esoteric",
+		"esolang"
+	],
+	"typos": true,
+	"exact": [
+		"lenguage"
+	],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "array-languages",
+			"forms": [
+				"apl",
+				"j",
+				"k",
+				"perl",
+				"awk",
+				"regex",
+				"regular expressions",
+				"sed",
+				"bqn",
+				"uiua",
+				"q",
+				"kona"
+			],
+			"reason": "Known for dense, cryptic-looking code, but made for real data, numerical or text-processing work, not as a joke or puzzle",
+			"duringPlay": true
+		},
+		{
+			"id": "golfing-languages",
+			"forms": [
+				"code golf",
+				"golf",
+				"code-golf"
+			],
+			"reason": "A contest to solve a task in the fewest characters; it is a game, and the languages made for it are named separately",
+			"duringPlay": true
+		},
+		{
+			"id": "practical-oddities",
+			"forms": [
+				"javascript",
+				"js",
+				"php",
+				"bash"
+			],
+			"reason": "Famous for quirks or hard-to-read code, but built and used to get real work done, which esoteric languages are not",
+			"duringPlay": true
+		},
+		{
+			"id": "unusual-paradigms",
+			"forms": [
+				"lisp",
+				"haskell",
+				"prolog",
+				"forth",
+				"scheme",
+				"erlang",
+				"smalltalk",
+				"ocaml",
+				"clojure"
+			],
+			"reason": "An unusual way of thinking about programs, but made for real software; esoteric languages are made for play or puzzles",
+			"duringPlay": true
+		},
+		{
+			"id": "lambda-calculus",
+			"forms": [
+				"lambda",
+				"lambda calculus",
+				"lambda calc",
+				"λ calculus",
+				"ski",
+				"ski calculus",
+				"combinatory logic",
+				"turing machine",
+				"turing tarpit",
+				"tarpit"
+			],
+			"reason": "A mathematical model of computing, or a name for a kind of language; it is a concept, not one language to name",
+			"duringPlay": true
+		},
+		{
+			"id": "block-languages",
+			"forms": [
+				"scratch",
+				"blockly",
+				"labview"
+			],
+			"reason": "Playful or visual, but made to teach or to get work done, not as a joke or puzzle",
+			"duringPlay": true
+		},
+		{
+			"id": "mainstream-languages",
+			"forms": [
+				"python",
+				"c++",
+				"c",
+				"java",
+				"rust",
+				"ruby",
+				"go",
+				"swift",
+				"c#",
+				"kotlin",
+				"typescript",
+				"r",
+				"matlab",
+				"lua",
+				"basic",
+				"logo",
+				"raku",
+				"perl 6",
+				"golang",
+				"elisp",
+				"emacs lisp",
+				"csharp",
+				"c sharp",
+				"c plus plus",
+				"pascal",
+				"julia",
+				"scala",
+				"dart"
+			],
+			"reason": "A general-purpose language made for real software or to teach programming, not as a joke, puzzle or art piece",
+			"duringPlay": true
+		},
+		{
+			"id": "old-workhorses",
+			"forms": [
+				"cobol",
+				"fortran",
+				"assembly",
+				"machine code"
+			],
+			"reason": "Hard going for modern eyes, but built for business, science or direct work on the hardware, which esoteric languages are not",
+			"duringPlay": true
+		},
+		{
+			"id": "spreadsheets",
+			"forms": [
+				"excel",
+				"google sheets",
+				"spreadsheet"
+			],
+			"reason": "A spreadsheet for everyday number work; it can compute, but it was made for the office, not as a language to program in",
+			"duringPlay": true
+		},
+		{
+			"id": "cellular-automata",
+			"forms": [
+				"rule 110",
+				"rule110",
+				"game of life",
+				"conway's game of life",
+				"cellular automaton",
+				"cellular automata",
+				"langton's ant",
+				"minecraft redstone",
+				"redstone"
+			],
+			"reason": "A system of simple rules, or a game's circuitry, that can be made to compute; it was not made as a language to write programs in",
+			"duringPlay": true
+		},
+		{
+			"id": "markup-and-query",
+			"forms": [
+				"sql",
+				"html",
+				"css",
+				"latex",
+				"tex",
+				"markdown",
+				"xml",
+				"json",
+				"yaml"
+			],
+			"reason": "Made to query data, lay out pages or format documents rather than as a language for programs, though some of them can compute anyway",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"taxi",
+		"retina"
+	],
+	"picks": [
+		"ook",
+		"arnoldc"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"links"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,1547 @@
+{
+	"id": "windows-versions",
+	"title": "Windows versions",
+	"rule": "curated",
+	"scope": "A release of Microsoft Windows that has an article of its own on English Wikipedia, from Windows 1.0 to the newest, for personal computers, servers, phones or small devices; Windows 10 and 11 count once each. An edition (Home, Pro), a service pack, a regional version or a release described only inside another release's article is another name for that release, not an answer of its own. A family's name typed alone (Windows NT, Windows Server, Windows Phone, Windows Mobile, 9x) is credited to the first release of that family. A code name that never became a product, an internal version number and any program called Windows are not versions.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "windows-1-0",
+			"label": "Windows 1.0",
+			"wikidata": "Q58378",
+			"aliases": [
+				"1.0",
+				"1",
+				"Win 1",
+				"Windows 1",
+				"Windows 1.01",
+				"Interface Manager"
+			],
+			"explain": {
+				"standard": "Microsoft's first Windows, from 1985; it ran on top of MS-DOS and set its windows side by side as tiles, never overlapping"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_1.0",
+			"facts": {
+				"year": 1985
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 1.0"
+			}
+		},
+		{
+			"id": "windows-2-0",
+			"label": "Windows 2.0",
+			"wikidata": "Q485021",
+			"aliases": [
+				"2.0",
+				"2",
+				"Win 2",
+				"Windows 2",
+				"Windows 2.03",
+				"2.03"
+			],
+			"explain": {
+				"standard": "Let windows overlap and be resized, unlike 1.0, and added desktop icons and keyboard shortcuts, in 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_2.0",
+			"facts": {
+				"year": 1987
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 2.0"
+			}
+		},
+		{
+			"id": "windows-2-1",
+			"label": "Windows 2.1",
+			"wikidata": "Q1209367",
+			"aliases": [
+				"2.1",
+				"Win 2.1",
+				"Windows/386",
+				"Windows/286",
+				"Windows 2.11",
+				"2.11"
+			],
+			"explain": {
+				"standard": "Came in two builds, one of them called Windows/386, and is noted as the first Windows that needed a hard disk drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_2.1",
+			"facts": {
+				"year": 1988
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 2.1"
+			}
+		},
+		{
+			"id": "windows-3-0",
+			"label": "Windows 3.0",
+			"wikidata": "Q491546",
+			"aliases": [
+				"3.0",
+				"3.00",
+				"Win 3.0",
+				"Windows 3.00"
+			],
+			"explain": {
+				"standard": "Swapped the old list of file names for icons you click to start programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_3.0",
+			"facts": {
+				"year": 1990
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 3.0"
+			}
+		},
+		{
+			"id": "windows-3-1",
+			"label": "Windows 3.1",
+			"wikidata": "Q495432",
+			"aliases": [
+				"3.1",
+				"3.10",
+				"3",
+				"Win 3",
+				"Windows 3",
+				"Win 3.1",
+				"31",
+				"Windows for Workgroups",
+				"Windows for Workgroups 3.11",
+				"Windows for Workgroups 3.1",
+				"3.1 for Workgroups",
+				"Windows 3.11",
+				"3.11",
+				"Win 3.11",
+				"WFW",
+				"WFW 3.11",
+				"Workgroups",
+				"3.2",
+				"Win 3.2"
+			],
+			"explain": {
+				"standard": "Added TrueType fonts and screensavers, and was the last 16-bit Windows; its Workgroups version was the first with built-in networking"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_3.1",
+			"facts": {
+				"year": 1992
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 3.1"
+			}
+		},
+		{
+			"id": "windows-nt-3-1",
+			"label": "Windows NT 3.1",
+			"wikidata": "Q748319",
+			"aliases": [
+				"NT 3.1",
+				"WinNT 3.1",
+				"NT OS/2"
+			],
+			"explain": {
+				"standard": "The first Windows NT, the business line: Microsoft's first 32-bit Windows, numbered 3.1 so that it would feel familiar to buyers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_NT_3.1",
+			"facts": {
+				"year": 1993
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows NT 3.1"
+			}
+		},
+		{
+			"id": "windows-nt-3-5",
+			"label": "Windows NT 3.5",
+			"wikidata": "Q771202",
+			"aliases": [
+				"NT 3.5",
+				"WinNT 3.5",
+				"Daytona",
+				"NT 3.5 Service Pack 1",
+				"NT 3.5 Service Pack 2",
+				"NT 3.5 Service Pack 3"
+			],
+			"explain": {
+				"standard": "Codenamed Daytona after the race track, since making NT faster was a main goal; it also allowed long file names"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_NT_3.5",
+			"facts": {
+				"year": 1994
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows NT 3.5"
+			}
+		},
+		{
+			"id": "windows-nt-3-51",
+			"label": "Windows NT 3.51",
+			"wikidata": "Q858368",
+			"aliases": [
+				"NT 3.51",
+				"WinNT 3.51",
+				"NT 3.51 Service Pack 1",
+				"NT 3.51 Service Pack 2",
+				"NT 3.51 Service Pack 3",
+				"NT 3.51 Service Pack 4",
+				"NT 3.51 Service Pack 5"
+			],
+			"explain": {
+				"standard": "Let NT computers work with Windows 95 machines, which arrived three months later; inside Microsoft it was called the PowerPC release"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_NT_3.51",
+			"facts": {
+				"year": 1995
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows NT 3.51"
+			}
+		},
+		{
+			"id": "windows-nt-4-0",
+			"label": "Windows NT 4.0",
+			"wikidata": "Q488978",
+			"aliases": [
+				"NT 4.0",
+				"NT 4",
+				"WinNT 4.0",
+				"Windows NT 4",
+				"Win NT 4",
+				"NT 4 Service Pack 1",
+				"NT 4 Service Pack 2",
+				"NT 4 Service Pack 3",
+				"NT 4 Service Pack 4",
+				"NT 4 Service Pack 5",
+				"NT 4 Service Pack 6",
+				"NT 4.0 Service Pack 1",
+				"NT 4.0 Service Pack 2",
+				"NT 4.0 Service Pack 3",
+				"NT 4.0 Service Pack 4",
+				"NT 4.0 Service Pack 5",
+				"NT 4.0 Service Pack 6",
+				"NT 4 SP 6"
+			],
+			"explain": {
+				"standard": "Gave the business line the Windows 95 look, with its Start menu and taskbar, and added the Task Manager"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_NT_4.0",
+			"facts": {
+				"year": 1996
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows NT 4.0"
+			}
+		},
+		{
+			"id": "windows-95",
+			"label": "Windows 95",
+			"wikidata": "Q83370",
+			"aliases": [
+				"95",
+				"Win 95",
+				"Chicago",
+				"W95",
+				"Ninety five",
+				"95 OSR2",
+				"OSR2",
+				"95 Service Pack 1",
+				"Windows 9x",
+				"Win9x",
+				"9x"
+			],
+			"explain": {
+				"standard": "Began the 9x line with the Start menu, the taskbar and file names of up to 255 characters, and a launch that drew enormous hype"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_95",
+			"facts": {
+				"year": 1995
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 95"
+			}
+		},
+		{
+			"id": "windows-98",
+			"label": "Windows 98",
+			"wikidata": "Q483132",
+			"aliases": [
+				"98",
+				"Win 98",
+				"Memphis",
+				"W98",
+				"Ninety eight",
+				"98 SE",
+				"Win 98 SE",
+				"Windows 98 SE",
+				"Windows 98 Second Edition",
+				"98 Second Edition",
+				"98 2nd Edition"
+			],
+			"explain": {
+				"standard": "Wove the web into the desktop and improved USB and DVD support; it also brought Windows Update and Disk Cleanup"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_98",
+			"facts": {
+				"year": 1998
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 98"
+			}
+		},
+		{
+			"id": "windows-me",
+			"label": "Windows Me",
+			"wikidata": "Q484892",
+			"aliases": [
+				"Me",
+				"Win Me",
+				"Millennium",
+				"Windows Millennium",
+				"Windows Millennium Edition",
+				"Millennium Edition"
+			],
+			"explain": {
+				"standard": "The last Windows of the 95 and 98 kind, with System Restore to undo a bad install; XP was later praised as steadier than it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Me",
+			"facts": {
+				"year": 2000
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Me"
+			}
+		},
+		{
+			"id": "windows-2000",
+			"label": "Windows 2000",
+			"wikidata": "Q483881",
+			"aliases": [
+				"2000",
+				"Win 2000",
+				"Win2k",
+				"W2k",
+				"Windows 2000 Advanced Server",
+				"2k",
+				"Windows 2k",
+				"Windows NT 5.0",
+				"NT 5.0",
+				"2000 Professional",
+				"2000 Server",
+				"Server 2000",
+				"Two thousand",
+				"2000 Service Pack 1",
+				"2000 Service Pack 2",
+				"2000 Service Pack 3",
+				"2000 Service Pack 4",
+				"2000 SP 1",
+				"2000 SP 2",
+				"2000 SP 3",
+				"2000 SP 4"
+			],
+			"explain": {
+				"standard": "The sturdy business system that followed NT 4.0; one textbook calls it the most reliable Microsoft had shipped to that point"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_2000",
+			"facts": {
+				"year": 2000
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 2000"
+			}
+		},
+		{
+			"id": "windows-xp",
+			"label": "Windows XP",
+			"wikidata": "Q11248",
+			"aliases": [
+				"XP",
+				"Win XP",
+				"Windows eXPerience",
+				"Whistler",
+				"XP Embedded",
+				"XPe",
+				"Windows XPe",
+				"XP 64",
+				"XP 64 bit",
+				"XP Media Center",
+				"XP Tablet",
+				"XP Tablet PC",
+				"XP Starter",
+				"WinXP Home",
+				"WinXP Pro",
+				"WinXP Professional",
+				"XP Service Pack 1",
+				"XP Service Pack 2",
+				"XP Service Pack 3",
+				"XP SP 1",
+				"XP SP 2",
+				"XP SP 3",
+				"XP Home",
+				"XP Pro",
+				"XP Professional",
+				"XP x64",
+				"XP Professional x64",
+				"XP Tablet PC Edition",
+				"XP Media Center Edition",
+				"XP Home Edition",
+				"XP Professional Edition",
+				"WXP"
+			],
+			"explain": {
+				"standard": "Merged the home and business lines in 2001 and was praised as faster and steadier than Windows Me; support lasted until April 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_XP",
+			"facts": {
+				"year": 2001
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows XP"
+			}
+		},
+		{
+			"id": "windows-vista",
+			"label": "Windows Vista",
+			"wikidata": "Q11230",
+			"aliases": [
+				"Vista",
+				"Win Vista",
+				"Longhorn",
+				"Windows Longhorn",
+				"Vista Ultimate",
+				"Vista Home Premium",
+				"Vista Business",
+				"Vista Home Basic",
+				"Vista Enterprise",
+				"Vista Home",
+				"Vista 64",
+				"Vista 64 bit",
+				"Vista Starter",
+				"Vista Service Pack 1",
+				"Vista Service Pack 2",
+				"Vista SP 1",
+				"Vista SP 2"
+			],
+			"explain": {
+				"standard": "The first Windows sold as a download, with the glassy Aero look; criticised as slow, it followed XP after what was then the longest gap yet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Vista",
+			"facts": {
+				"year": 2007
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Vista"
+			}
+		},
+		{
+			"id": "windows-7",
+			"label": "Windows 7",
+			"wikidata": "Q11215",
+			"aliases": [
+				"7",
+				"Win 7",
+				"Seven",
+				"Windows Seven",
+				"7 Ultimate",
+				"7 Home Premium",
+				"7 Professional",
+				"7 Starter",
+				"7 Enterprise",
+				"7 Home Basic",
+				"7 Pro",
+				"7 Home",
+				"W7",
+				"7 64 bit",
+				"7 Service Pack 1",
+				"7 SP 1",
+				"Thin PC",
+				"Windows Thin PC"
+			],
+			"explain": {
+				"standard": "The 2009 follow-up to Vista, which sold faster than any operating system before it; over 630 million copies were sold in all"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_7",
+			"facts": {
+				"year": 2009
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 7"
+			}
+		},
+		{
+			"id": "windows-8",
+			"label": "Windows 8",
+			"wikidata": "Q5046",
+			"aliases": [
+				"8",
+				"Win 8",
+				"Eight",
+				"Windows Eight",
+				"8 Pro",
+				"8 Enterprise",
+				"W8"
+			],
+			"explain": {
+				"standard": "Built for touch screens around a full-screen Start screen of tiles, an idea borrowed from Windows Phone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_8",
+			"facts": {
+				"year": 2012
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 8"
+			}
+		},
+		{
+			"id": "windows-8-1",
+			"label": "Windows 8.1",
+			"wikidata": "Q3569290",
+			"aliases": [
+				"8.1",
+				"Win 8.1",
+				"Windows Blue",
+				"8.1 Pro"
+			],
+			"explain": {
+				"standard": "Answered complaints about its predecessor by bringing back a visible Start button and letting PCs open on the desktop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_8.1",
+			"facts": {
+				"year": 2013
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 8.1"
+			}
+		},
+		{
+			"id": "windows-10",
+			"label": "Windows 10",
+			"wikidata": "Q18168774",
+			"aliases": [
+				"10",
+				"Win 10",
+				"Ten",
+				"Windows Ten",
+				"Threshold",
+				"10 Home",
+				"10 Pro",
+				"10 Enterprise",
+				"10 Education",
+				"10 IoT",
+				"10 S",
+				"10 S mode",
+				"W10",
+				"10 Pro N",
+				"10 Insider",
+				"10 Preview",
+				"10 Team"
+			],
+			"explain": {
+				"standard": "Brought back the Start menu in 2015 as a free upgrade for owners of 7 and 8, and then kept changing through free updates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_10",
+			"facts": {
+				"year": 2015
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 10"
+			}
+		},
+		{
+			"id": "windows-11",
+			"label": "Windows 11",
+			"wikidata": "Q107269746",
+			"aliases": [
+				"11",
+				"Win 11",
+				"Eleven",
+				"Windows Eleven",
+				"Sun Valley",
+				"11 Home",
+				"11 Pro",
+				"11 Enterprise",
+				"11 Education",
+				"11 SE",
+				"11 S mode",
+				"W11",
+				"11 IoT",
+				"11 Insider"
+			],
+			"explain": {
+				"standard": "Needs a security chip called TPM 2.0 and fairly recent processors, which shut out many older PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_11",
+			"facts": {
+				"year": 2021
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 11"
+			}
+		},
+		{
+			"id": "windows-rt",
+			"label": "Windows RT",
+			"wikidata": "Q17424",
+			"aliases": [
+				"RT",
+				"Win RT",
+				"Windows RT 8.1",
+				"Windows 8 RT"
+			],
+			"explain": {
+				"standard": "A version of Windows 8 for low-power ARM chips, sold only preinstalled, such as on Microsoft's own Surface tablet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_RT",
+			"facts": {
+				"year": 2012
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows RT"
+			}
+		},
+		{
+			"id": "windows-fundamentals-for-legacy-pcs",
+			"label": "Windows Fundamentals for Legacy PCs",
+			"wikidata": "Q719171",
+			"aliases": [
+				"WinFLP",
+				"Windows FLP",
+				"FLP",
+				"Windows Fundamentals",
+				"Eiger"
+			],
+			"explain": {
+				"standard": "A cut-down Windows XP from 2006 for old, weak PCs, built to lean on a bigger server computer for the heavy work"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Fundamentals_for_Legacy_PCs",
+			"facts": {
+				"year": 2006
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Fundamentals for Legacy PCs"
+			}
+		},
+		{
+			"id": "windows-server-2003",
+			"label": "Windows Server 2003",
+			"wikidata": "Q11246",
+			"aliases": [
+				"Server 2003",
+				"2003",
+				"2k3",
+				"Windows 2k3",
+				"Win2k3",
+				"W2k3",
+				"Windows 2003",
+				"Windows .NET Server",
+				"Whistler Server",
+				"Windows Server",
+				"Server",
+				"Server 2003 R2",
+				"2003 R2",
+				"Windows 2003 R2",
+				"Server 2003 Service Pack 1",
+				"Server 2003 Service Pack 2"
+			],
+			"explain": {
+				"standard": "Went through several names, including .NET Server, before becoming the first new version sold under the Windows Server name"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2003",
+			"facts": {
+				"year": 2003
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2003"
+			}
+		},
+		{
+			"id": "windows-server-2008",
+			"label": "Windows Server 2008",
+			"wikidata": "Q11233",
+			"aliases": [
+				"Server 2008",
+				"2008",
+				"2k8",
+				"Windows 2008",
+				"Longhorn Server",
+				"Server 2008 Service Pack 1",
+				"Server 2008 Service Pack 2",
+				"Server 2008 SP 1",
+				"Server 2008 SP 2",
+				"Win2k8",
+				"W2k8"
+			],
+			"explain": {
+				"standard": "The first Windows Server with Hyper-V, Microsoft's tool for running several virtual computers on one machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2008",
+			"facts": {
+				"year": 2008
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2008"
+			}
+		},
+		{
+			"id": "windows-server-2008-r2",
+			"label": "Windows Server 2008 R2",
+			"wikidata": "Q11226",
+			"aliases": [
+				"Server 2008 R2",
+				"2008 R2",
+				"Windows 2008 R2",
+				"Windows Server 7",
+				"Server 2008 R2 Service Pack 1"
+			],
+			"explain": {
+				"standard": "The first Microsoft server system to run only on 64-bit processors, released alongside the desktop Windows built on the same code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2008_R2",
+			"facts": {
+				"year": 2009
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2008 R2"
+			}
+		},
+		{
+			"id": "windows-server-2012",
+			"label": "Windows Server 2012",
+			"wikidata": "Q11222",
+			"aliases": [
+				"Server 2012",
+				"2012",
+				"Windows 2012",
+				"Windows Server 8",
+				"Win2k12",
+				"2k12"
+			],
+			"explain": {
+				"standard": "Introduced the ReFS file system and a new Hyper-V, and kept the tile interface of Windows 8 that many found odd on a server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2012",
+			"facts": {
+				"year": 2012
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2012"
+			}
+		},
+		{
+			"id": "windows-server-2012-r2",
+			"label": "Windows Server 2012 R2",
+			"wikidata": "Q15222398",
+			"aliases": [
+				"Server 2012 R2",
+				"2012 R2",
+				"Windows 2012 R2",
+				"Windows Server Blue"
+			],
+			"explain": {
+				"standard": "Moved the most-used files onto the fastest drives automatically, and was the last server release to carry the R2 suffix"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2012_R2",
+			"facts": {
+				"year": 2013
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2012 R2"
+			}
+		},
+		{
+			"id": "windows-server-2016",
+			"label": "Windows Server 2016",
+			"wikidata": "Q19754851",
+			"aliases": [
+				"Server 2016",
+				"2016",
+				"Windows 2016",
+				"Win2k16",
+				"2k16"
+			],
+			"explain": {
+				"standard": "Added Nano Server, a stripped-down edition with no desktop that is managed from another computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2016",
+			"facts": {
+				"year": 2016
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2016"
+			}
+		},
+		{
+			"id": "windows-server-2019",
+			"label": "Windows Server 2019",
+			"wikidata": "Q50911826",
+			"aliases": [
+				"Server 2019",
+				"2019",
+				"Windows 2019",
+				"Win2k19",
+				"2k19"
+			],
+			"explain": {
+				"standard": "The second server release built on Windows 10, it came in October 2018 with Windows Admin Center, a tool for managing servers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2019",
+			"facts": {
+				"year": 2018
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2019"
+			}
+		},
+		{
+			"id": "windows-server-2022",
+			"label": "Windows Server 2022",
+			"wikidata": "Q106039330",
+			"aliases": [
+				"Server 2022",
+				"2022",
+				"Windows 2022",
+				"Win2k22",
+				"2k22"
+			],
+			"explain": {
+				"standard": "Came out in August 2021 with tighter security, such as encrypted file sharing and TPM 2.0 boot checks, and links to Microsoft's Azure cloud"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2022",
+			"facts": {
+				"year": 2021
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2022"
+			}
+		},
+		{
+			"id": "windows-server-2025",
+			"label": "Windows Server 2025",
+			"wikidata": "Q124368037",
+			"aliases": [
+				"Server 2025",
+				"2025",
+				"Windows 2025",
+				"2k25"
+			],
+			"explain": {
+				"standard": "Released in November 2024 on the Windows 11 code, it can be upgraded to a new release through Windows Update and bought by subscription"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_2025",
+			"facts": {
+				"year": 2024
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server 2025"
+			}
+		},
+		{
+			"id": "windows-home-server",
+			"label": "Windows Home Server",
+			"wikidata": "Q33499",
+			"aliases": [
+				"WHS",
+				"Home Server",
+				"Quattro"
+			],
+			"explain": {
+				"standard": "Backs up as many as ten home PCs to one machine, storing a file that appears on several of them only once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Home_Server",
+			"facts": {
+				"year": 2007
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Home Server"
+			}
+		},
+		{
+			"id": "windows-home-server-2011",
+			"label": "Windows Home Server 2011",
+			"wikidata": "Q1665888",
+			"aliases": [
+				"WHS 2011",
+				"Home Server 2011",
+				"Vail"
+			],
+			"explain": {
+				"standard": "The last Home Server, codenamed Vail; it offered shared files, automatic PC backups and remote access"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Home_Server_2011",
+			"facts": {
+				"year": 2011
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Home Server 2011"
+			}
+		},
+		{
+			"id": "windows-small-business-server",
+			"label": "Windows Small Business Server",
+			"wikidata": "Q1347061",
+			"aliases": [
+				"Small Business Server",
+				"SBS",
+				"Windows SBS",
+				"Windows Server Essentials",
+				"Server Essentials",
+				"BackOffice Small Business Server"
+			],
+			"explain": {
+				"standard": "A bundle of Windows server software with email and sharing tools for small firms, sold from 1997; Essentials suits up to 25 users"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Server_Essentials",
+			"facts": {
+				"year": 1997
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Server Essentials"
+			}
+		},
+		{
+			"id": "windows-essential-business-server",
+			"label": "Windows Essential Business Server",
+			"wikidata": "Q961486",
+			"aliases": [
+				"Essential Business Server",
+				"EBS",
+				"Windows EBS",
+				"Windows Essential Business Server 2008"
+			],
+			"explain": {
+				"standard": "A 2008 server bundle for mid-size firms, built from three Windows Server machines plus email and security software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Essential_Business_Server_2008",
+			"facts": {
+				"year": 2008
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Essential Business Server 2008"
+			}
+		},
+		{
+			"id": "windows-hpc-server-2008",
+			"label": "Windows HPC Server 2008",
+			"wikidata": "Q2744208",
+			"aliases": [
+				"HPC Server 2008",
+				"Windows HPC Server",
+				"HPC Server",
+				"Windows HPC"
+			],
+			"explain": {
+				"standard": "Ran a Shanghai supercomputer that ranked 11th fastest in the world in 2008; Windows has since dropped off the list of the 500 fastest"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_HPC_Server_2008",
+			"facts": {
+				"year": 2008
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows HPC Server 2008"
+			}
+		},
+		{
+			"id": "windows-multipoint-server",
+			"label": "Windows MultiPoint Server",
+			"wikidata": "Q1322298",
+			"aliases": [
+				"MultiPoint Server",
+				"Windows MultiPoint",
+				"WMS"
+			],
+			"explain": {
+				"standard": "Let several people, each with their own monitor, keyboard and mouse, share one computer at the same time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_MultiPoint_Server",
+			"facts": {
+				"year": 2010
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows MultiPoint Server"
+			}
+		},
+		{
+			"id": "pocket-pc-2000",
+			"label": "Pocket PC 2000",
+			"wikidata": "Q21043341",
+			"aliases": [
+				"Windows Pocket PC 2000"
+			],
+			"explain": {
+				"standard": "The first of the Windows Mobile family, from 2000; it ran on Windows CE 3.0 and still ran programs from the older Palm-size PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pocket_PC_2000",
+			"facts": {
+				"year": 2000
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Pocket PC 2000"
+			}
+		},
+		{
+			"id": "pocket-pc-2002",
+			"label": "Pocket PC 2002",
+			"wikidata": "Q7206413",
+			"aliases": [
+				"Windows Pocket PC 2002",
+				"Merlin"
+			],
+			"explain": {
+				"standard": "Made in 2001 to look like the new Windows XP, and also ran Pocket PC phones, handheld organisers with a mobile phone built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pocket_PC_2002",
+			"facts": {
+				"year": 2001
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Pocket PC 2002"
+			}
+		},
+		{
+			"id": "windows-mobile-2003",
+			"label": "Windows Mobile 2003",
+			"wikidata": "Q8024430",
+			"aliases": [
+				"WM2003",
+				"Pocket PC 2003",
+				"Windows Pocket PC 2003",
+				"Windows Mobile 2003 for Pocket PC",
+				"Windows Mobile 2003 SE",
+				"Mobile 2003 SE",
+				"Ozone"
+			],
+			"explain": {
+				"standard": "The first Microsoft mobile system to be called Windows Mobile; it came in June 2003 and was built on Windows CE 4.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Mobile_2003",
+			"facts": {
+				"year": 2003
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Mobile 2003"
+			}
+		},
+		{
+			"id": "windows-mobile-5-0",
+			"label": "Windows Mobile 5.0",
+			"wikidata": "Q8024431",
+			"aliases": [
+				"Windows Mobile 5",
+				"WM5",
+				"WM 5.0",
+				"Magneto"
+			],
+			"explain": {
+				"standard": "Saved data to flash memory as well as RAM, so a handheld no longer lost it when the power ran out, and its battery lasted longer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Mobile_5.0",
+			"facts": {
+				"year": 2005
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Mobile 5.0"
+			}
+		},
+		{
+			"id": "windows-mobile-6-0",
+			"label": "Windows Mobile 6.0",
+			"wikidata": "Q4163181",
+			"aliases": [
+				"Windows Mobile 6",
+				"WM6",
+				"Crossbow",
+				"Windows Mobile 6 Standard",
+				"Windows Mobile 6 Professional",
+				"Windows Mobile 6 Classic"
+			],
+			"explain": {
+				"standard": "Came in 2007 in three versions: Standard for smartphones, Professional for Pocket PCs with a phone, and Classic for those without one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Mobile_6.0",
+			"facts": {
+				"year": 2007
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Mobile 6.0"
+			}
+		},
+		{
+			"id": "windows-mobile-6-1",
+			"label": "Windows Mobile 6.1",
+			"wikidata": "Q8024432",
+			"aliases": [
+				"WM6.1"
+			],
+			"explain": {
+				"standard": "A 2008 update that gave the Standard version a new home screen of horizontal tiles which expand when clicked"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Mobile_6.1",
+			"facts": {
+				"year": 2008
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Mobile 6.1"
+			}
+		},
+		{
+			"id": "windows-mobile-6-5",
+			"label": "Windows Mobile 6.5",
+			"wikidata": "Q8024433",
+			"aliases": [
+				"WM6.5",
+				"Windows Mobile 6.5.1",
+				"Windows Mobile 6.5.3",
+				"Windows Mobile 6.5.5"
+			],
+			"explain": {
+				"standard": "The last big Windows Mobile, a 2009 stopgap with a new look and an improved web browser, replaced by Windows Phone 7 in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Mobile_6.5",
+			"facts": {
+				"year": 2009
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Mobile 6.5"
+			}
+		},
+		{
+			"id": "windows-phone-7",
+			"label": "Windows Phone 7",
+			"wikidata": "Q1854343",
+			"aliases": [
+				"WP7",
+				"Windows Phone",
+				"Windows Phone 7.5",
+				"Windows Phone 7.8",
+				"Windows Phone 7.0",
+				"Windows Phone 7 Series",
+				"Mango"
+			],
+			"explain": {
+				"standard": "The first Windows Phone, in 2010: a total overhaul with a flat tile look that could not run apps made for the old Windows Mobile"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Phone_7",
+			"facts": {
+				"year": 2010
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Phone 7"
+			}
+		},
+		{
+			"id": "windows-phone-8",
+			"label": "Windows Phone 8",
+			"wikidata": "Q34825",
+			"aliases": [
+				"WP8",
+				"Windows Phone 8.0"
+			],
+			"explain": {
+				"standard": "Moved phones onto the same core as Windows 8 and took its number, the first phone version closely matched to a desktop release"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Phone_8",
+			"facts": {
+				"year": 2012
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Phone 8"
+			}
+		},
+		{
+			"id": "windows-phone-8-1",
+			"label": "Windows Phone 8.1",
+			"wikidata": "Q15282750",
+			"aliases": [
+				"WP8.1",
+				"Windows Phone Blue"
+			],
+			"explain": {
+				"standard": "Added Cortana, a voice assistant whose name was taken from Microsoft's Halo games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Phone_8.1",
+			"facts": {
+				"year": 2014
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Phone 8.1"
+			}
+		},
+		{
+			"id": "windows-10-mobile",
+			"label": "Windows 10 Mobile",
+			"wikidata": "Q18845397",
+			"aliases": [
+				"Windows Phone 10",
+				"W10M",
+				"10 Mobile Enterprise"
+			],
+			"explain": {
+				"standard": "Its Continuum feature let a phone connect to a screen and act like a small desktop PC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_10_Mobile",
+			"facts": {
+				"year": 2016
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows 10 Mobile"
+			}
+		},
+		{
+			"id": "windows-ce",
+			"label": "Windows CE",
+			"wikidata": "Q488244",
+			"aliases": [
+				"WinCE",
+				"CE",
+				"Windows Embedded CE",
+				"Windows Embedded Compact",
+				"Windows CE .NET",
+				"Windows Embedded Compact 2013",
+				"Embedded Compact 2013",
+				"Compact 2013",
+				"Windows CE 8.0",
+				"CE 8.0",
+				"Windows CE 8",
+				"CE 8",
+				"Windows CE 1.0",
+				"CE 1.0",
+				"Windows CE 1.01",
+				"Windows CE 1.0a",
+				"CE 1",
+				"Windows CE 2.0",
+				"CE 2.0",
+				"Windows CE 2.01",
+				"Windows CE 2.02",
+				"Windows CE 2.10",
+				"Windows CE 2.1",
+				"Windows CE 2.11",
+				"Windows CE 2.12",
+				"CE 2",
+				"Windows CE 3.0",
+				"CE 3.0",
+				"CE 3",
+				"Windows CE 4.0",
+				"CE 4.0",
+				"Windows CE 4.1",
+				"Windows CE 4.2",
+				"CE 4.2",
+				"CE 4"
+			],
+			"explain": {
+				"standard": "The first Windows CE, from 1996: a Windows-like system trimmed down for handhelds; later ones ran in cars and some Dreamcast games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_CE",
+			"facts": {
+				"year": 1996
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows CE"
+			}
+		},
+		{
+			"id": "windows-ce-5-0",
+			"label": "Windows CE 5.0",
+			"wikidata": "Q2427309",
+			"aliases": [
+				"CE 5.0",
+				"WinCE 5.0",
+				"Windows CE 5"
+			],
+			"explain": {
+				"standard": "In 2004 it became Microsoft's most open system: gadget makers could change it right down to its core without sharing their changes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_CE_5.0",
+			"facts": {
+				"year": 2004
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows CE 5.0"
+			}
+		},
+		{
+			"id": "windows-embedded-ce-6-0",
+			"label": "Windows Embedded CE 6.0",
+			"wikidata": "Q1152115",
+			"aliases": [
+				"CE 6.0",
+				"Windows CE 6.0",
+				"Windows CE 6",
+				"Embedded CE 6"
+			],
+			"explain": {
+				"standard": "Raised the limit from 32 programs running at once to 32,768, and gave each one 2 GB of memory instead of 32 MB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Embedded_CE_6.0",
+			"facts": {
+				"year": 2006
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Embedded CE 6.0"
+			}
+		},
+		{
+			"id": "windows-embedded-compact-7",
+			"label": "Windows Embedded Compact 7",
+			"wikidata": "Q1087636",
+			"aliases": [
+				"Compact 7",
+				"Windows CE 7",
+				"Windows CE 7.0",
+				"CE 7.0",
+				"Windows Embedded CE 7.0",
+				"Windows Embedded Compact 7.0"
+			],
+			"explain": {
+				"standard": "Lent features to Windows Phone 7, which was mostly built on the release before it, and added touch and gesture input in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Embedded_Compact_7",
+			"facts": {
+				"year": 2011
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Embedded Compact 7"
+			}
+		},
+		{
+			"id": "windows-embedded-industry",
+			"label": "Windows Embedded Industry",
+			"wikidata": "Q3277228",
+			"aliases": [
+				"Embedded Industry",
+				"Windows Embedded POSReady",
+				"POSReady",
+				"WEPOS",
+				"Windows Embedded for Point of Service",
+				"POSReady 2009"
+			],
+			"explain": {
+				"standard": "Ran cash registers and cash machines; its XP-based POSReady 2009 got official security fixes until 2019, years after XP itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Embedded_Industry",
+			"facts": {
+				"year": 2005
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			],
+			"lookup": {
+				"wiki": "Windows Embedded Industry"
+			}
+		}
+	],
+	"also": []
+}

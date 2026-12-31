@@ -1,0 +1,328 @@
+{
+	"set": "windows-versions",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"windows-1-0": {
+			"langs": 65,
+			"views": 146070,
+			"so": null,
+			"links": null
+		},
+		"windows-2-0": {
+			"langs": 58,
+			"views": 73566,
+			"so": null,
+			"links": null
+		},
+		"windows-2-1": {
+			"langs": 31,
+			"views": 56958,
+			"so": null,
+			"links": null
+		},
+		"windows-3-0": {
+			"langs": 45,
+			"views": 101424,
+			"so": null,
+			"links": null
+		},
+		"windows-3-1": {
+			"langs": 23,
+			"views": 169380,
+			"so": null,
+			"links": null
+		},
+		"windows-nt-3-1": {
+			"langs": 37,
+			"views": 72186,
+			"so": null,
+			"links": null
+		},
+		"windows-nt-3-5": {
+			"langs": 30,
+			"views": 34914,
+			"so": null,
+			"links": null
+		},
+		"windows-nt-3-51": {
+			"langs": 29,
+			"views": 44970,
+			"so": null,
+			"links": null
+		},
+		"windows-nt-4-0": {
+			"langs": 48,
+			"views": 103974,
+			"so": null,
+			"links": null
+		},
+		"windows-95": {
+			"langs": 79,
+			"views": 282108,
+			"so": null,
+			"links": null
+		},
+		"windows-98": {
+			"langs": 76,
+			"views": 180084,
+			"so": null,
+			"links": null
+		},
+		"windows-me": {
+			"langs": 67,
+			"views": 161250,
+			"so": null,
+			"links": null
+		},
+		"windows-2000": {
+			"langs": 72,
+			"views": 174540,
+			"so": null,
+			"links": null
+		},
+		"windows-xp": {
+			"langs": 92,
+			"views": 465054,
+			"so": null,
+			"links": null
+		},
+		"windows-vista": {
+			"langs": 89,
+			"views": 306606,
+			"so": null,
+			"links": null
+		},
+		"windows-7": {
+			"langs": 99,
+			"views": 436596,
+			"so": null,
+			"links": null
+		},
+		"windows-8": {
+			"langs": 86,
+			"views": 233160,
+			"so": null,
+			"links": null
+		},
+		"windows-8-1": {
+			"langs": 55,
+			"views": 170160,
+			"so": null,
+			"links": null
+		},
+		"windows-10": {
+			"langs": 95,
+			"views": 492876,
+			"so": null,
+			"links": null
+		},
+		"windows-11": {
+			"langs": 84,
+			"views": 778344,
+			"so": null,
+			"links": null
+		},
+		"windows-rt": {
+			"langs": 32,
+			"views": 32100,
+			"so": null,
+			"links": null
+		},
+		"windows-fundamentals-for-legacy-pcs": {
+			"langs": 33,
+			"views": 13422,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2003": {
+			"langs": 53,
+			"views": 47574,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2008": {
+			"langs": 47,
+			"views": 36888,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2008-r2": {
+			"langs": 29,
+			"views": 35424,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2012": {
+			"langs": 38,
+			"views": 36090,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2012-r2": {
+			"langs": 18,
+			"views": 29526,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2016": {
+			"langs": 31,
+			"views": 57870,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2019": {
+			"langs": 27,
+			"views": 58326,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2022": {
+			"langs": 27,
+			"views": 65322,
+			"so": null,
+			"links": null
+		},
+		"windows-server-2025": {
+			"langs": 19,
+			"views": 104982,
+			"so": null,
+			"links": null
+		},
+		"windows-home-server": {
+			"langs": 34,
+			"views": 11808,
+			"so": null,
+			"links": null
+		},
+		"windows-home-server-2011": {
+			"langs": 17,
+			"views": 8778,
+			"so": null,
+			"links": null
+		},
+		"windows-small-business-server": {
+			"langs": 16,
+			"views": 11034,
+			"so": null,
+			"links": null
+		},
+		"windows-essential-business-server": {
+			"langs": 15,
+			"views": 1356,
+			"so": null,
+			"links": null
+		},
+		"windows-hpc-server-2008": {
+			"langs": 14,
+			"views": 2112,
+			"so": null,
+			"links": null
+		},
+		"windows-multipoint-server": {
+			"langs": 14,
+			"views": 4518,
+			"so": null,
+			"links": null
+		},
+		"pocket-pc-2000": {
+			"langs": 11,
+			"views": 12618,
+			"so": null,
+			"links": null
+		},
+		"pocket-pc-2002": {
+			"langs": 8,
+			"views": 10860,
+			"so": null,
+			"links": null
+		},
+		"windows-mobile-2003": {
+			"langs": 8,
+			"views": 12732,
+			"so": null,
+			"links": null
+		},
+		"windows-mobile-5-0": {
+			"langs": 8,
+			"views": 12564,
+			"so": null,
+			"links": null
+		},
+		"windows-mobile-6-0": {
+			"langs": 9,
+			"views": 12078,
+			"so": null,
+			"links": null
+		},
+		"windows-mobile-6-1": {
+			"langs": 6,
+			"views": 12156,
+			"so": null,
+			"links": null
+		},
+		"windows-mobile-6-5": {
+			"langs": 8,
+			"views": 18798,
+			"so": null,
+			"links": null
+		},
+		"windows-phone-7": {
+			"langs": 24,
+			"views": 39414,
+			"so": null,
+			"links": null
+		},
+		"windows-phone-8": {
+			"langs": 33,
+			"views": 26982,
+			"so": null,
+			"links": null
+		},
+		"windows-phone-8-1": {
+			"langs": 24,
+			"views": 28200,
+			"so": null,
+			"links": null
+		},
+		"windows-10-mobile": {
+			"langs": 42,
+			"views": 67230,
+			"so": null,
+			"links": null
+		},
+		"windows-ce": {
+			"langs": 39,
+			"views": 69762,
+			"so": null,
+			"links": null
+		},
+		"windows-ce-5-0": {
+			"langs": 13,
+			"views": 8268,
+			"so": null,
+			"links": null
+		},
+		"windows-embedded-ce-6-0": {
+			"langs": 16,
+			"views": 10098,
+			"so": null,
+			"links": null
+		},
+		"windows-embedded-compact-7": {
+			"langs": 13,
+			"views": 10512,
+			"so": null,
+			"links": null
+		},
+		"windows-embedded-industry": {
+			"langs": 12,
+			"views": 12810,
+			"so": null,
+			"links": null
+		}
+	}
+}

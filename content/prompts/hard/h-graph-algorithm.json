@@ -1,0 +1,343 @@
+{
+	"id": "h-graph-algorithm",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name a graph algorithm",
+	"scope": "A named, published algorithm that takes a graph of nodes and edges as its input, including searches, shortest paths, spanning trees, flows, matchings, colouring and drawing methods.",
+	"set": "graph-algorithms",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"algorithm",
+		"algo",
+		"search",
+		"method",
+		"test",
+		"heuristic"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [
+		"edmonds"
+	],
+	"invalid": [
+		{
+			"id": "travelling-salesman-problem",
+			"forms": [
+				"travelling salesman problem",
+				"traveling salesman problem",
+				"travelling salesman",
+				"traveling salesman",
+				"tsp",
+				"salesman problem"
+			],
+			"reason": "Asks for the shortest tour that visits every city once; it names a problem, and each way of solving it has its own name",
+			"duringPlay": true
+		},
+		{
+			"id": "shortest-path-problem",
+			"forms": [
+				"shortest path",
+				"shortest paths",
+				"shortest path problem",
+				"pathfinding",
+				"path finding"
+			],
+			"reason": "The task of finding the least-cost route between nodes; it names the problem, and each method for it has its own name",
+			"duringPlay": true
+		},
+		{
+			"id": "minimum-spanning-tree",
+			"forms": [
+				"spanning tree",
+				"minimum spanning tree",
+				"minimal spanning tree",
+				"mst",
+				"spanning tree problem"
+			],
+			"reason": "A tree that links every node, in its minimum kind with the lightest total weight; it is the result sought, and named algorithms find it",
+			"duringPlay": true
+		},
+		{
+			"id": "network-flow",
+			"forms": [
+				"maximum flow",
+				"max flow",
+				"network flow",
+				"max-flow min-cut",
+				"max flow min cut",
+				"min cut",
+				"minimum cut",
+				"flow network"
+			],
+			"reason": "Pushing the most flow through a network with capacities, the smallest cut that matches it, and the network itself; not procedures",
+			"duringPlay": true
+		},
+		{
+			"id": "adjacency-list",
+			"forms": [
+				"adjacency list",
+				"adjacency matrix",
+				"incidence matrix",
+				"edge list"
+			],
+			"reason": "A way of storing a graph in memory, as lists or a grid; it holds the graph and does not process it",
+			"duringPlay": true
+		},
+		{
+			"id": "disjoint-set",
+			"forms": [
+				"union find",
+				"disjoint set",
+				"disjoint set union",
+				"dsu",
+				"union-find"
+			],
+			"reason": "A structure that tracks which items share a group and merges groups quickly; algorithms use it, but it is a data structure",
+			"duringPlay": true
+		},
+		{
+			"id": "priority-queue",
+			"forms": [
+				"priority queue",
+				"heap",
+				"binary heap",
+				"fibonacci heap",
+				"min heap"
+			],
+			"reason": "Structures that hand back the smallest item first; many graph algorithms lean on one, but it is a data structure, not an algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "graph-traversal",
+			"forms": [
+				"graph traversal",
+				"graph search",
+				"graph",
+				"graph algorithm",
+				"tree search",
+				"traversal",
+				"tree traversal",
+				"graph traversal algorithm"
+			],
+			"reason": "A general name for visiting the nodes of a graph or tree, covering many separate procedures; the answer has to be one named procedure",
+			"duringPlay": true
+		},
+		{
+			"id": "graph-colouring",
+			"forms": [
+				"graph coloring",
+				"graph colouring",
+				"vertex coloring",
+				"chromatic number",
+				"four color theorem",
+				"coloring"
+			],
+			"reason": "Giving neighbouring nodes different colours with few colours, the least number needed, and a theorem on it; not a procedure",
+			"duringPlay": true
+		},
+		{
+			"id": "minimax",
+			"forms": [
+				"minimax",
+				"alpha beta pruning",
+				"alpha-beta",
+				"alpha beta",
+				"game tree search",
+				"monte carlo tree search",
+				"mcts"
+			],
+			"reason": "Chooses moves in a game by searching a tree of positions, or prunes such a search; it belongs to game playing, not to processing graphs",
+			"duringPlay": true
+		},
+		{
+			"id": "design-techniques",
+			"forms": [
+				"backtracking",
+				"brute force",
+				"dynamic programming",
+				"greedy",
+				"greedy algorithm",
+				"divide and conquer",
+				"recursion"
+			],
+			"reason": "A general way of designing algorithms that many named ones are built on; the answer has to be a specific named algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "cycle-finding",
+			"forms": [
+				"floyd cycle detection",
+				"floyd's cycle finding",
+				"floyd cycle finding",
+				"tortoise and hare",
+				"brent's algorithm",
+				"brent",
+				"floyd's tortoise and hare",
+				"floyds tortoise and hare",
+				"tortoise hare"
+			],
+			"reason": "Spots a repeat in a sequence of values or a linked list with two pointers and constant memory, rather than searching a general graph",
+			"duringPlay": true
+		},
+		{
+			"id": "graph-neural-network",
+			"forms": [
+				"graph neural network",
+				"gnn",
+				"graph convolutional network"
+			],
+			"reason": "A learned model that passes messages between connected nodes; it is trained on graphs, but it is a machine-learning model",
+			"duringPlay": true
+		},
+		{
+			"id": "euler-path",
+			"forms": [
+				"eulerian path",
+				"euler path",
+				"hamiltonian path",
+				"hamiltonian cycle",
+				"euler circuit",
+				"eulerian circuit",
+				"eulerian cycle"
+			],
+			"reason": "A route that uses every edge, or every node, exactly once; it is a property a graph may have, and named algorithms find such routes",
+			"duringPlay": true
+		},
+		{
+			"id": "graph-isomorphism",
+			"forms": [
+				"graph isomorphism",
+				"subgraph isomorphism",
+				"isomorphism"
+			],
+			"reason": "The question of whether two graphs match once nodes are renamed, or one sits inside another; problems that named tests attack",
+			"duringPlay": true
+		},
+		{
+			"id": "graph-problems",
+			"forms": [
+				"centrality",
+				"betweenness centrality",
+				"clique",
+				"maximum clique",
+				"vertex cover",
+				"independent set",
+				"dominating set",
+				"bipartite matching",
+				"maximum matching",
+				"perfect matching",
+				"connected components",
+				"community detection",
+				"strongly connected components",
+				"scc",
+				"chinese postman problem"
+			],
+			"reason": "A property of a graph or a question asked of it; named algorithms compute or solve it, but the name itself is not one",
+			"duringPlay": true
+		},
+		{
+			"id": "data-structures",
+			"forms": [
+				"binary tree",
+				"linked list",
+				"hash map",
+				"hash table",
+				"trie",
+				"stack",
+				"queue",
+				"array",
+				"tree"
+			],
+			"reason": "A way of organising data in memory; graph algorithms work on such structures, but a structure is not an algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "sorting-and-searching",
+			"forms": [
+				"quicksort",
+				"merge sort",
+				"heap sort",
+				"heapsort",
+				"bubble sort",
+				"insertion sort",
+				"selection sort",
+				"binary search",
+				"linear search"
+			],
+			"reason": "Sorts a list by value or looks a value up in one; it works on a sequence of items, not on a graph of nodes and edges",
+			"duringPlay": true
+		},
+		{
+			"id": "other-methods",
+			"forms": [
+				"hill climbing",
+				"simulated annealing",
+				"genetic algorithm",
+				"gradient descent",
+				"knapsack",
+				"huffman coding",
+				"kadane's",
+				"kadanes",
+				"random walk"
+			],
+			"reason": "A method from optimisation, compression or machine learning, or a random process; none needs a graph of nodes and edges as input",
+			"duringPlay": true
+		},
+		{
+			"id": "cycle-detection",
+			"forms": [
+				"cycle detection",
+				"cycle finding",
+				"detect cycle",
+				"finding cycles"
+			],
+			"reason": "The task of finding a loop in a graph or in a sequence; it names the problem, and each way of doing it has its own name",
+			"duringPlay": true
+		},
+		{
+			"id": "nearest-neighbour-lookup",
+			"forms": [
+				"nearest neighbor search",
+				"nearest neighbour search",
+				"k nearest neighbors",
+				"k-nearest neighbors",
+				"k nearest neighbours",
+				"knn",
+				"nearest neighbor search algorithm",
+				"nearest neighbour search algorithm"
+			],
+			"reason": "Finds the stored points closest to a query point, as in classification; it works on points in space, not on a graph",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"warnsdorff",
+		"fleury"
+	],
+	"picks": [
+		"topological-sorting"
+	],
+	"overrides": [
+		{
+			"id": "pagerank",
+			"level": 2,
+			"reason": "Views and language editions put it among the top six, but players asked for a graph algorithm seldom give a web-ranking method: 3 of 300 simulated inputs, and two panel runs named it a pick"
+		},
+		{
+			"id": "kahn",
+			"level": 3,
+			"reason": "It has no article or item of its own, so views and editions count as zero, yet it is how most developers learn topological order: 3 of 300 simulated inputs, as many as iterative deepening and more than Dinic's"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

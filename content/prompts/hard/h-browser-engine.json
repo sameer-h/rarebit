@@ -1,0 +1,216 @@
+{
+	"id": "h-browser-engine",
+	"round": "hard",
+	"track": "networks",
+	"text": "Name a browser engine or JavaScript engine",
+	"scope": "A software engine that draws web pages or runs JavaScript, past or present, which English Wikipedia's Comparison of browser engines or List of JavaScript engines names or whose own article calls it one; the browsers that use them are not answers.",
+	"set": "browser-engines",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"engine",
+		"browser",
+		"javascript",
+		"js",
+		"layout",
+		"rendering"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"gecko": [
+			"Mozilla Gecko",
+			"Firefox Gecko"
+		],
+		"v8": [
+			"Google V8"
+		],
+		"presto": [
+			"Opera Presto"
+		],
+		"khtml": [
+			"KDE KHTML"
+		],
+		"trident": [
+			"IE Trident",
+			"Internet Explorer Trident"
+		],
+		"webkit": [
+			"Apple WebKit",
+			"Safari WebKit"
+		],
+		"spidermonkey": [
+			"Mozilla SpiderMonkey"
+		],
+		"blink": [
+			"Chromium Blink",
+			"Google Blink"
+		]
+	},
+	"shown": {
+		"netsurf": {
+			"line": "Layout engine written for the small NetSurf browser, which runs its JavaScript through the Duktape engine"
+		},
+		"netfront": {
+			"line": "Access's engine for the Dreamcast, PSP and early PS3 browsers as well as its own NetFront browser"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "web-browsers",
+			"forms": [
+				"chrome",
+				"google chrome",
+				"firefox",
+				"safari",
+				"edge",
+				"microsoft edge",
+				"opera",
+				"internet explorer",
+				"ie",
+				"brave",
+				"vivaldi",
+				"ladybird",
+				"samsung internet",
+				"pale moon",
+				"opera mini",
+				"mozilla firefox",
+				"internet explorer 11",
+				"ie6",
+				"ie11",
+				"k-meleon",
+				"basilisk",
+				"konqueror",
+				"netscape navigator"
+			],
+			"reason": "An app people browse with; it relies on an engine to draw pages, and that engine is what the prompt asks for",
+			"duringPlay": true
+		},
+		{
+			"id": "chromium",
+			"forms": [
+				"chromium"
+			],
+			"reason": "An open-source browser project that many browsers are built on; the engine is one part inside it",
+			"duringPlay": true
+		},
+		{
+			"id": "runtimes",
+			"forms": [
+				"node",
+				"node.js",
+				"nodejs",
+				"deno",
+				"bun",
+				"electron",
+				"cef",
+				"react native"
+			],
+			"reason": "A runtime or framework built around an engine made elsewhere; it is not itself an engine",
+			"duringPlay": true
+		},
+		{
+			"id": "languages-standards",
+			"forms": [
+				"javascript",
+				"ecmascript",
+				"typescript",
+				"html",
+				"css",
+				"webassembly",
+				"wasm",
+				"dom"
+			],
+			"reason": "A language, format or standard that engines implement or run; it is not itself an engine",
+			"duringPlay": true
+		},
+		{
+			"id": "companies",
+			"forms": [
+				"mozilla",
+				"apple",
+				"google",
+				"microsoft",
+				"netscape",
+				"opera software"
+			],
+			"reason": "A company or foundation that builds engines; the prompt wants the engine's own name",
+			"duringPlay": true
+		},
+		{
+			"id": "game-engines",
+			"forms": [
+				"unreal",
+				"unity",
+				"godot",
+				"source",
+				"game"
+			],
+			"reason": "Game engines draw game worlds, not web pages, and run no scripts of a web page",
+			"duringPlay": true
+		},
+		{
+			"id": "search-engines",
+			"forms": [
+				"search",
+				"google search",
+				"bing",
+				"elasticsearch"
+			],
+			"reason": "A search engine looks things up for you; it neither draws web pages nor runs JavaScript",
+			"duringPlay": true
+		},
+		{
+			"id": "engine-parts",
+			"forms": [
+				"turbofan",
+				"ignition",
+				"sparkplug",
+				"maglev",
+				"crankshaft",
+				"tracemonkey",
+				"ionmonkey",
+				"jagermonkey",
+				"odinmonkey",
+				"squirrelfish",
+				"webrender",
+				"stylo",
+				"skia",
+				"angle"
+			],
+			"reason": "A compiler, interpreter or drawing component inside an engine; the engine around it is what counts",
+			"duringPlay": true
+		},
+		{
+			"id": "virtual-machines",
+			"forms": [
+				"jvm",
+				"java virtual machine",
+				"clr",
+				"llvm",
+				"jit",
+				"interpreter",
+				"compiler"
+			],
+			"reason": "A virtual machine or compiler technique used for many languages; it is not itself a page or JavaScript engine",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"mariner",
+		"otto"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

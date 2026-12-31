@@ -1,0 +1,1652 @@
+{
+	"id": "default-ports",
+	"title": "Default port numbers",
+	"rule": "curated",
+	"scope": "A TCP or UDP port number that English Wikipedia's list of TCP and UDP port numbers marks as assigned by IANA and in use for a protocol or server program in common use that has an article of its own: from 0 to 1023, the ports of such protocols, and above 1023, those of widely deployed database, VPN, remote-desktop, messaging and version-control servers in its Registered ports table.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "port-7",
+			"label": "7 (Echo)",
+			"wikidata": null,
+			"aliases": [
+				"7",
+				"Echo Protocol"
+			],
+			"explain": {
+				"hard": "Whatever you send it comes straight back; Jon Postel defined it in 1983 for testing and measuring IP networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Echo_Protocol",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Echo Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-9",
+			"label": "9 (Discard)",
+			"wikidata": null,
+			"aliases": [
+				"9",
+				"Discard Protocol"
+			],
+			"explain": {
+				"hard": "Throws away every byte it is sent and answers nothing, which is why UDP is usually the transport chosen for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Discard_Protocol",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Discard Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-13",
+			"label": "13 (Daytime)",
+			"wikidata": null,
+			"aliases": [
+				"13",
+				"Daytime Protocol"
+			],
+			"explain": {
+				"hard": "Answers with the date and time as ASCII text in no fixed layout, a 1983 service meant for testing and measurement"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daytime_Protocol",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Daytime Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-17",
+			"label": "17 (QOTD)",
+			"wikidata": null,
+			"aliases": [
+				"17",
+				"QOTD",
+				"Quote of the Day"
+			],
+			"explain": {
+				"hard": "Returns a quotation on request; the idea predated its 1983 specification, as mainframe admins had broadcast a daily quote"
+			},
+			"link": "https://en.wikipedia.org/wiki/QOTD",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "QOTD"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-19",
+			"label": "19 (CHARGEN)",
+			"wikidata": null,
+			"aliases": [
+				"19",
+				"CHARGEN",
+				"Character Generator",
+				"Character Generator Protocol"
+			],
+			"explain": {
+				"hard": "On TCP it streams arbitrary characters as soon as you connect and stops only when you hang up; flaws in the design invite misuse"
+			},
+			"link": "https://en.wikipedia.org/wiki/Character_Generator_Protocol",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Character Generator Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-20",
+			"label": "20 (FTP data)",
+			"wikidata": null,
+			"aliases": [
+				"20",
+				"FTP data",
+				"FTP data transfer"
+			],
+			"explain": {
+				"hard": "The port FTP uses to carry the files themselves, while commands and replies travel on a separate control connection"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-21",
+			"label": "21 (FTP)",
+			"wikidata": null,
+			"aliases": [
+				"21",
+				"FTP",
+				"File Transfer Protocol",
+				"FTP control"
+			],
+			"explain": {
+				"hard": "Carries the commands and sign-in of a file transfer, often in plain text, while the files move over a second connection"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_Transfer_Protocol",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "File Transfer Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-22",
+			"label": "22 (SSH)",
+			"wikidata": null,
+			"aliases": [
+				"22",
+				"SSH",
+				"Secure Shell",
+				"SFTP",
+				"SCP"
+			],
+			"explain": {
+				"hard": "Built in 1995 after a password-sniffing attack on a university network, and numbered to sit between telnet's port and FTP's"
+			},
+			"link": "https://en.wikipedia.org/wiki/SSH",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "SSH"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-23",
+			"label": "23 (Telnet)",
+			"wikidata": null,
+			"aliases": [
+				"23",
+				"Telnet"
+			],
+			"explain": {
+				"hard": "Opens a virtual terminal on a remote machine with nothing encrypted; the version wrapped in TLS or SSL uses 992 instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telnet",
+			"facts": {},
+			"lookup": {
+				"wiki": "Telnet"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-25",
+			"label": "25 (SMTP)",
+			"wikidata": null,
+			"aliases": [
+				"25",
+				"SMTP",
+				"Simple Mail Transfer Protocol"
+			],
+			"explain": {
+				"hard": "Where mail servers hand messages to each other; user-level clients usually submit outgoing mail on 465 or 587 instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "Simple Mail Transfer Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-37",
+			"label": "37 (Time)",
+			"wikidata": null,
+			"aliases": [
+				"37",
+				"Time Protocol"
+			],
+			"explain": {
+				"hard": "Replies with a binary count of seconds since 1900, then closes; because it is 32 bits it rolls over in February 2036"
+			},
+			"link": "https://en.wikipedia.org/wiki/Time_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Time Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-43",
+			"label": "43 (WHOIS)",
+			"wikidata": null,
+			"aliases": [
+				"43",
+				"WHOIS"
+			],
+			"explain": {
+				"hard": "Answers queries about who registered a domain name, an IP address block or an autonomous system, in human-readable text"
+			},
+			"link": "https://en.wikipedia.org/wiki/WHOIS",
+			"facts": {},
+			"lookup": {
+				"wiki": "WHOIS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-53",
+			"label": "53 (DNS)",
+			"wikidata": null,
+			"aliases": [
+				"53",
+				"DNS",
+				"Domain Name System"
+			],
+			"explain": {
+				"hard": "Turns names people remember into numeric addresses; Paul Mockapetris developed it in 1983, and it answers over both UDP and TCP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Domain_Name_System",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Domain Name System"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-67",
+			"label": "67 (DHCP server)",
+			"wikidata": null,
+			"aliases": [
+				"67",
+				"DHCP",
+				"DHCP server",
+				"BOOTP",
+				"BOOTP server",
+				"Dynamic Host Configuration Protocol"
+			],
+			"explain": {
+				"hard": "Where a DHCP server listens for address requests, using the same pair of ports as the older BOOTP it grew out of"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dynamic_Host_Configuration_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dynamic Host Configuration Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-68",
+			"label": "68 (DHCP client)",
+			"wikidata": null,
+			"aliases": [
+				"68",
+				"DHCP client",
+				"BOOTP client"
+			],
+			"explain": {
+				"hard": "Where a DHCP client listens for the server's reply, just as BOOTP clients did before it"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-69",
+			"label": "69 (TFTP)",
+			"wikidata": null,
+			"aliases": [
+				"69",
+				"TFTP",
+				"Trivial File Transfer Protocol"
+			],
+			"explain": {
+				"hard": "File transfer cut down to fit on UDP, with no listing, deleting or sign-in; a main use is loading boot images onto machines as they start"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trivial_File_Transfer_Protocol",
+			"facts": {
+				"year": 1981
+			},
+			"lookup": {
+				"wiki": "Trivial File Transfer Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-70",
+			"label": "70 (Gopher)",
+			"wikidata": null,
+			"aliases": [
+				"70",
+				"Gopher"
+			],
+			"explain": {
+				"hard": "Menu-driven way to find and fetch documents that the web eventually displaced"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gopher_(protocol)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gopher (protocol)"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-79",
+			"label": "79 (Finger)",
+			"wikidata": null,
+			"aliases": [
+				"79",
+				"Finger"
+			],
+			"explain": {
+				"hard": "Reports who is logged in on a machine and how to reach a person there; the finger program behind it dates from 1971"
+			},
+			"link": "https://en.wikipedia.org/wiki/Finger_(protocol)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Finger (protocol)"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-80",
+			"label": "80 (HTTP)",
+			"wikidata": null,
+			"aliases": [
+				"eighty",
+				"80",
+				"HTTP",
+				"Hypertext Transfer Protocol"
+			],
+			"explain": {
+				"hard": "The usual port for unencrypted web traffic, with 443 for the encrypted kind"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTP"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-88",
+			"label": "88 (Kerberos)",
+			"wikidata": null,
+			"aliases": [
+				"88",
+				"Kerberos"
+			],
+			"explain": {
+				"hard": "Hands out tickets so two machines on an untrusted network can prove their identity to each other; MIT built it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kerberos_(protocol)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kerberos (protocol)"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-110",
+			"label": "110 (POP3)",
+			"wikidata": null,
+			"aliases": [
+				"110",
+				"POP3",
+				"POP",
+				"Post Office Protocol"
+			],
+			"explain": {
+				"hard": "Downloads mail from a server to a client; its TLS-protected twin sits on 995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Post_Office_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Post Office Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-111",
+			"label": "111 (Sun RPC)",
+			"wikidata": null,
+			"aliases": [
+				"111",
+				"Sun RPC",
+				"ONC RPC",
+				"rpcbind",
+				"portmapper"
+			],
+			"explain": {
+				"hard": "Where rpcbind answers which port a given RPC service is on; Sun Microsystems made this system for its Network File System"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sun_RPC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sun RPC"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-119",
+			"label": "119 (NNTP)",
+			"wikidata": null,
+			"aliases": [
+				"119",
+				"NNTP",
+				"Network News Transfer Protocol"
+			],
+			"explain": {
+				"hard": "Moves Usenet articles between news servers and lets readers fetch and post them; RFC 977 by Kantor and Lapsley dates from 1986"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_News_Transfer_Protocol",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Network News Transfer Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-123",
+			"label": "123 (NTP)",
+			"wikidata": null,
+			"aliases": [
+				"123",
+				"NTP",
+				"Network Time Protocol"
+			],
+			"explain": {
+				"hard": "Keeps clocks in step across networks whose delays vary, and has run since before 1985; David Mills designed it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_Time_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Network Time Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-137",
+			"label": "137 (NetBIOS name service)",
+			"wikidata": null,
+			"aliases": [
+				"137",
+				"NetBIOS name service",
+				"NetBIOS name",
+				"NBNS"
+			],
+			"explain": {
+				"hard": "Registers and resolves NetBIOS names over UDP; the 16th byte of a name says what kind of resource it stands for"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-138",
+			"label": "138 (NetBIOS datagram)",
+			"wikidata": null,
+			"aliases": [
+				"138",
+				"NetBIOS datagram",
+				"NetBIOS datagram service"
+			],
+			"explain": {
+				"hard": "Carries NetBIOS datagrams, the connectionless mode where the application must do its own error recovery"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-139",
+			"label": "139 (NetBIOS)",
+			"wikidata": null,
+			"aliases": [
+				"139",
+				"NetBIOS",
+				"NetBIOS session",
+				"NetBIOS session service"
+			],
+			"explain": {
+				"hard": "Carries NetBIOS sessions, the mode that sets up a connection and recovers from errors for the application"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetBIOS",
+			"facts": {},
+			"lookup": {
+				"wiki": "NetBIOS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-143",
+			"label": "143 (IMAP)",
+			"wikidata": null,
+			"aliases": [
+				"143",
+				"IMAP",
+				"Internet Message Access Protocol"
+			],
+			"explain": {
+				"hard": "Manages a mailbox in place, so mail stays on the server and several clients can see the same folders until you delete it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Message Access Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-161",
+			"label": "161 (SNMP)",
+			"wikidata": null,
+			"aliases": [
+				"161",
+				"SNMP",
+				"Simple Network Management Protocol"
+			],
+			"explain": {
+				"hard": "Collects information from routers, switches, printers and other managed devices, and can change their settings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Network_Management_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Simple Network Management Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-162",
+			"label": "162 (SNMP trap)",
+			"wikidata": null,
+			"aliases": [
+				"162",
+				"SNMP trap",
+				"trap"
+			],
+			"explain": {
+				"hard": "Receives traps, the unsolicited messages an agent sends to report a significant event to its manager"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-179",
+			"label": "179 (BGP)",
+			"wikidata": null,
+			"aliases": [
+				"179",
+				"BGP",
+				"Border Gateway Protocol"
+			],
+			"explain": {
+				"hard": "Peers open a TCP session here to trade routes between autonomous systems; among routing protocols, BGP alone rides on TCP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Border_Gateway_Protocol",
+			"facts": {
+				"year": 1989
+			},
+			"lookup": {
+				"wiki": "Border Gateway Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-194",
+			"label": "194 (IRC, registered)",
+			"wikidata": null,
+			"aliases": [
+				"194",
+				"IRC IANA",
+				"IRC registered"
+			],
+			"explain": {
+				"hard": "Assigned to IRC on request, though in practice chat servers run on 6667 and nearby ports to avoid needing root privileges"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-389",
+			"label": "389 (LDAP)",
+			"wikidata": null,
+			"aliases": [
+				"389",
+				"LDAP",
+				"Lightweight Directory Access Protocol"
+			],
+			"explain": {
+				"hard": "Searches and updates a directory of people and resources, built on the model of the X.500 directory standard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lightweight_Directory_Access_Protocol",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Lightweight Directory Access Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-443",
+			"label": "443 (HTTPS)",
+			"wikidata": null,
+			"aliases": [
+				"443",
+				"HTTPS",
+				"Hypertext Transfer Protocol Secure"
+			],
+			"explain": {
+				"hard": "Ordinary web requests wrapped in TLS, or formerly SSL, so that everything on the wire is encrypted"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTPS",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTPS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-445",
+			"label": "445 (SMB)",
+			"wikidata": null,
+			"aliases": [
+				"445",
+				"SMB",
+				"Server Message Block",
+				"CIFS",
+				"Microsoft-DS"
+			],
+			"explain": {
+				"hard": "File and printer sharing straight over TCP, used by Windows since Windows 2000 as direct host SMB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Server_Message_Block",
+			"facts": {},
+			"lookup": {
+				"wiki": "Server Message Block"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-465",
+			"label": "465 (SMTPS)",
+			"wikidata": null,
+			"aliases": [
+				"465",
+				"SMTPS",
+				"SMTP over TLS",
+				"SMTP secure"
+			],
+			"explain": {
+				"hard": "One of the two ports where mail clients hand outgoing messages to their own server, the other being 587"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Registered_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-500",
+			"label": "500 (IKE)",
+			"wikidata": null,
+			"aliases": [
+				"500",
+				"IKE",
+				"ISAKMP",
+				"Internet Key Exchange"
+			],
+			"explain": {
+				"hard": "Carries the four to six UDP packets that set up an IPsec security association"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Key_Exchange",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Key Exchange"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-514",
+			"label": "514 (Syslog)",
+			"wikidata": null,
+			"aliases": [
+				"514",
+				"Syslog"
+			],
+			"explain": {
+				"hard": "The historic port for UDP log messages from many devices to one collector; TCP with TLS is on 6514 instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Syslog",
+			"facts": {},
+			"lookup": {
+				"wiki": "Syslog"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-515",
+			"label": "515 (LPD)",
+			"wikidata": null,
+			"aliases": [
+				"515",
+				"LPD",
+				"LPR",
+				"Line Printer Daemon"
+			],
+			"explain": {
+				"hard": "Accepts print jobs sent to a remote printer; the first implementation came from the Berkeley printing system in BSD UNIX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Line_Printer_Daemon_protocol",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Line Printer Daemon protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-520",
+			"label": "520 (RIP)",
+			"wikidata": null,
+			"aliases": [
+				"520",
+				"RIP",
+				"Routing Information Protocol"
+			],
+			"explain": {
+				"hard": "Routers swap hop counts here, and a route may not be longer than 15 hops"
+			},
+			"link": "https://en.wikipedia.org/wiki/Routing_Information_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Routing Information Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-554",
+			"label": "554 (RTSP)",
+			"wikidata": null,
+			"aliases": [
+				"554",
+				"RTSP",
+				"Real Time Streaming Protocol"
+			],
+			"explain": {
+				"hard": "Controls playback of streaming media; RealNetworks, Netscape and Columbia University developed it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Real-Time_Streaming_Protocol",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Real-Time Streaming Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-587",
+			"label": "587 (SMTP submission)",
+			"wikidata": null,
+			"aliases": [
+				"587",
+				"SMTP submission",
+				"mail submission",
+				"submission"
+			],
+			"explain": {
+				"hard": "Where authenticated mail clients submit messages for their server to relay, as opposed to server-to-server delivery on 25"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Registered_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-631",
+			"label": "631 (IPP)",
+			"wikidata": null,
+			"aliases": [
+				"631",
+				"IPP",
+				"Internet Printing Protocol"
+			],
+			"explain": {
+				"hard": "Lets a client send print jobs to a printer, ask about its status and cancel individual jobs, over a network or USB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Printing_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Printing Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-636",
+			"label": "636 (LDAPS)",
+			"wikidata": null,
+			"aliases": [
+				"636",
+				"LDAPS",
+				"LDAP over TLS",
+				"LDAP over SSL"
+			],
+			"explain": {
+				"hard": "The TLS-wrapped counterpart of plain LDAP on port 389"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-853",
+			"label": "853 (DNS over TLS)",
+			"wikidata": null,
+			"aliases": [
+				"853",
+				"DNS over TLS",
+				"DoT"
+			],
+			"explain": {
+				"hard": "Wraps DNS queries and answers in TLS so that eavesdroppers and man-in-the-middle attackers cannot read or alter them"
+			},
+			"link": "https://en.wikipedia.org/wiki/DNS_over_TLS",
+			"facts": {},
+			"lookup": {
+				"wiki": "DNS over TLS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-873",
+			"label": "873 (rsync)",
+			"wikidata": null,
+			"aliases": [
+				"873",
+				"rsync"
+			],
+			"explain": {
+				"hard": "Brings file trees in step by comparing modification times and sizes, skipping unchanged files; Tridgell and Mackerras wrote the original"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rsync",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rsync"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-989",
+			"label": "989 (FTPS data)",
+			"wikidata": null,
+			"aliases": [
+				"989",
+				"FTPS data",
+				"FTP over TLS data"
+			],
+			"explain": {
+				"hard": "Carries the file data of implicit FTPS, the secured form of FTP"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-990",
+			"label": "990 (FTPS)",
+			"wikidata": null,
+			"aliases": [
+				"990",
+				"FTPS",
+				"FTP over TLS",
+				"FTP over SSL",
+				"FTPS control"
+			],
+			"explain": {
+				"hard": "Carries the control channel of implicit FTPS, FTP wrapped in TLS or formerly SSL"
+			},
+			"link": "https://en.wikipedia.org/wiki/FTPS",
+			"facts": {},
+			"lookup": {
+				"wiki": "FTPS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-993",
+			"label": "993 (IMAPS)",
+			"wikidata": null,
+			"aliases": [
+				"993",
+				"IMAPS",
+				"IMAP over TLS",
+				"IMAP over SSL"
+			],
+			"explain": {
+				"hard": "IMAP carried inside SSL or TLS, so mail is read over an encrypted connection instead of the plain one on 143"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-995",
+			"label": "995 (POP3S)",
+			"wikidata": null,
+			"aliases": [
+				"995",
+				"POP3S",
+				"POP over TLS",
+				"POP3 over TLS",
+				"POP3 over SSL"
+			],
+			"explain": {
+				"hard": "POP3 carried inside TLS or SSL, where the plain version stays unencrypted"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Well-known_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1080",
+			"label": "1080 (SOCKS)",
+			"wikidata": null,
+			"aliases": [
+				"1080",
+				"SOCKS",
+				"SOCKS proxy",
+				"SOCKS5"
+			],
+			"explain": {
+				"hard": "A server here proxies a client's TCP connections to any address and can forward UDP packets too"
+			},
+			"link": "https://en.wikipedia.org/wiki/SOCKS",
+			"facts": {},
+			"lookup": {
+				"wiki": "SOCKS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1194",
+			"label": "1194 (OpenVPN)",
+			"wikidata": null,
+			"aliases": [
+				"1194",
+				"OpenVPN"
+			],
+			"explain": {
+				"hard": "Builds VPN tunnels as layer-3 IP (TUN) or layer-2 Ethernet (TAP) interfaces; James Yonan wrote the original"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenVPN",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenVPN"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1414",
+			"label": "1414 (IBM MQ)",
+			"wikidata": null,
+			"aliases": [
+				"1414",
+				"IBM MQ",
+				"MQ",
+				"MQSeries",
+				"WebSphere MQ"
+			],
+			"explain": {
+				"hard": "Message-queuing middleware that IBM launched in 1993 as MQSeries and renamed WebSphere MQ in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_MQ",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "IBM MQ"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1433",
+			"label": "1433 (SQL Server)",
+			"wikidata": null,
+			"aliases": [
+				"1433",
+				"SQL Server",
+				"Microsoft SQL Server",
+				"MSSQL"
+			],
+			"explain": {
+				"hard": "Microsoft's relational database server, which stores and retrieves data for other applications on the same or another computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_SQL_Server",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft SQL Server"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1723",
+			"label": "1723 (PPTP)",
+			"wikidata": null,
+			"aliases": [
+				"1723",
+				"PPTP",
+				"Point-to-Point Tunneling Protocol"
+			],
+			"explain": {
+				"hard": "A control connection that sets up a GRE tunnel for a VPN, a method now considered obsolete and weak in security"
+			},
+			"link": "https://en.wikipedia.org/wiki/Point-to-Point_Tunneling_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Point-to-Point Tunneling Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1812",
+			"label": "1812 (RADIUS)",
+			"wikidata": null,
+			"aliases": [
+				"1812",
+				"RADIUS"
+			],
+			"explain": {
+				"hard": "Authenticates people who connect to a network service; Livingston Enterprises developed it in 1991"
+			},
+			"link": "https://en.wikipedia.org/wiki/RADIUS",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "RADIUS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1883",
+			"label": "1883 (MQTT)",
+			"wikidata": null,
+			"aliases": [
+				"1883",
+				"MQTT"
+			],
+			"explain": {
+				"hard": "Unencrypted port of a lightweight publish-subscribe protocol for devices with little bandwidth; the encrypted one is 8883"
+			},
+			"link": "https://en.wikipedia.org/wiki/MQTT",
+			"facts": {},
+			"lookup": {
+				"wiki": "MQTT"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-1900",
+			"label": "1900 (SSDP)",
+			"wikidata": null,
+			"aliases": [
+				"1900",
+				"SSDP",
+				"Simple Service Discovery Protocol"
+			],
+			"explain": {
+				"hard": "Devices announce themselves by multicast to this UDP port, with no DHCP or DNS server needed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simple_Service_Discovery_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Simple Service Discovery Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-2049",
+			"label": "2049 (NFS)",
+			"wikidata": null,
+			"aliases": [
+				"2049",
+				"NFS",
+				"Network File System"
+			],
+			"explain": {
+				"hard": "The fixed port WebNFS used so that a client could skip the portmapper and mount steps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Network_File_System",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Network File System"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-3306",
+			"label": "3306 (MySQL)",
+			"wikidata": null,
+			"aliases": [
+				"3306",
+				"MySQL"
+			],
+			"explain": {
+				"hard": "A free relational database in C and C++, begun in 1994 with mSQL's API because its creators found mSQL too slow"
+			},
+			"link": "https://en.wikipedia.org/wiki/MySQL",
+			"facts": {},
+			"lookup": {
+				"wiki": "MySQL"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-3389",
+			"label": "3389 (RDP)",
+			"wikidata": null,
+			"aliases": [
+				"3389",
+				"RDP",
+				"Remote Desktop",
+				"Remote Desktop Protocol"
+			],
+			"explain": {
+				"hard": "Microsoft's proprietary protocol for controlling another computer through its graphical interface; both TCP and UDP listen here by default"
+			},
+			"link": "https://en.wikipedia.org/wiki/Remote_Desktop_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Remote Desktop Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-3478",
+			"label": "3478 (STUN)",
+			"wikidata": null,
+			"aliases": [
+				"3478",
+				"STUN"
+			],
+			"explain": {
+				"hard": "Helps an app behind a NAT gateway work out how to reach its peers; the TLS variant uses 5349"
+			},
+			"link": "https://en.wikipedia.org/wiki/STUN",
+			"facts": {},
+			"lookup": {
+				"wiki": "STUN"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-3690",
+			"label": "3690 (Subversion)",
+			"wikidata": null,
+			"aliases": [
+				"3690",
+				"Subversion",
+				"SVN",
+				"svn protocol"
+			],
+			"explain": {
+				"hard": "Subversion's own plain-text protocol over TCP, the alternative to tunneling over SSH with svn+ssh"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Subversion",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Subversion"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5060",
+			"label": "5060 (SIP)",
+			"wikidata": null,
+			"aliases": [
+				"5060",
+				"SIP",
+				"Session Initiation Protocol"
+			],
+			"explain": {
+				"hard": "Starts, changes and ends voice, video and messaging sessions; 5061 is its TLS-encrypted sibling"
+			},
+			"link": "https://en.wikipedia.org/wiki/Session_Initiation_Protocol",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Session Initiation Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5222",
+			"label": "5222 (XMPP)",
+			"wikidata": null,
+			"aliases": [
+				"5222",
+				"XMPP",
+				"Jabber"
+			],
+			"explain": {
+				"hard": "Client connections for XML-based instant messaging with presence; servers talk to each other on 5269"
+			},
+			"link": "https://en.wikipedia.org/wiki/XMPP",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "XMPP"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5353",
+			"label": "5353 (mDNS)",
+			"wikidata": null,
+			"aliases": [
+				"5353",
+				"mDNS",
+				"Multicast DNS"
+			],
+			"explain": {
+				"hard": "Resolves host names on a small network without a local name server, using the packet formats of ordinary DNS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multicast_DNS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multicast DNS"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5432",
+			"label": "5432 (PostgreSQL)",
+			"wikidata": null,
+			"aliases": [
+				"5432",
+				"PostgreSQL",
+				"Postgres"
+			],
+			"explain": {
+				"hard": "A free relational database that stresses extensibility and compliance with SQL"
+			},
+			"link": "https://en.wikipedia.org/wiki/PostgreSQL",
+			"facts": {},
+			"lookup": {
+				"wiki": "PostgreSQL"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5672",
+			"label": "5672 (AMQP)",
+			"wikidata": null,
+			"aliases": [
+				"5672",
+				"RabbitMQ",
+				"RabbitMQ 5672",
+				"AMQP",
+				"Advanced Message Queuing Protocol"
+			],
+			"explain": {
+				"hard": "Open standard for message-oriented middleware, with queuing, routing and reliability as its defining features"
+			},
+			"link": "https://en.wikipedia.org/wiki/Advanced_Message_Queuing_Protocol",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Advanced Message Queuing Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5683",
+			"label": "5683 (CoAP)",
+			"wikidata": null,
+			"aliases": [
+				"5683",
+				"CoAP",
+				"Constrained Application Protocol"
+			],
+			"explain": {
+				"hard": "Web-style requests over UDP for constrained devices, defined in RFC 7252"
+			},
+			"link": "https://en.wikipedia.org/wiki/Constrained_Application_Protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Constrained Application Protocol"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5900",
+			"label": "5900 (VNC)",
+			"wikidata": null,
+			"aliases": [
+				"5900",
+				"VNC",
+				"RFB",
+				"Remote Framebuffer"
+			],
+			"explain": {
+				"hard": "A viewer connects here, and the number is 5900 plus the display number, so display :1 sits on 5901"
+			},
+			"link": "https://en.wikipedia.org/wiki/VNC",
+			"facts": {},
+			"lookup": {
+				"wiki": "VNC"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-5984",
+			"label": "5984 (CouchDB)",
+			"wikidata": null,
+			"aliases": [
+				"5984",
+				"CouchDB"
+			],
+			"explain": {
+				"hard": "A document-oriented NoSQL database written in Erlang that is spoken to over HTTP, so curl is enough to create one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_CouchDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache CouchDB"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-6379",
+			"label": "6379 (Redis)",
+			"wikidata": null,
+			"aliases": [
+				"6379",
+				"Redis"
+			],
+			"explain": {
+				"hard": "An in-memory key-value store used as a cache and message broker, written by Salvatore Sanfilippo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Redis",
+			"facts": {},
+			"lookup": {
+				"wiki": "Redis"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-6667",
+			"label": "6667 (IRC)",
+			"wikidata": null,
+			"aliases": [
+				"6667",
+				"IRC",
+				"IRC chat",
+				"6665",
+				"6666",
+				"6668",
+				"6669"
+			],
+			"explain": {
+				"hard": "Where IRC chat servers usually run, in a range of nearby numbers, so the software need not start as root"
+			},
+			"link": "https://en.wikipedia.org/wiki/IRC",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "IRC"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-8080",
+			"label": "8080 (HTTP alternate)",
+			"wikidata": null,
+			"aliases": [
+				"8080",
+				"HTTP alternate",
+				"HTTP alt"
+			],
+			"explain": {
+				"hard": "A second port for HTTP; unlike the similar alternative 8008, this one is assigned by IANA"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_TCP_and_UDP_port_numbers#Registered_ports",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-9418",
+			"label": "9418 (Git)",
+			"wikidata": null,
+			"aliases": [
+				"9418",
+				"Git",
+				"git protocol",
+				"git daemon"
+			],
+			"explain": {
+				"hard": "Served by git daemon, a simple TCP server that ships with Git for sharing repositories"
+			},
+			"link": "https://en.wikipedia.org/wiki/Git",
+			"facts": {},
+			"lookup": {
+				"wiki": "Git"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port-502",
+			"label": "502 (Modbus)",
+			"wikidata": null,
+			"aliases": [
+				"502",
+				"Modbus",
+				"Modbus TCP"
+			],
+			"explain": {
+				"hard": "Modbus TCP connects here, and skips a checksum because the lower layers already protect the data"
+			},
+			"link": "https://en.wikipedia.org/wiki/Modbus",
+			"facts": {},
+			"lookup": {
+				"wiki": "Modbus"
+			},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

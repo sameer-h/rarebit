@@ -1,0 +1,628 @@
+{
+	"set": "p-protocols",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"http": {
+			"langs": 90,
+			"views": 425658,
+			"so": 67883,
+			"links": null
+		},
+		"tcp": {
+			"langs": 73,
+			"views": 326520,
+			"so": 23685,
+			"links": null
+		},
+		"udp": {
+			"langs": 59,
+			"views": 186912,
+			"so": 10649,
+			"links": null
+		},
+		"ftp": {
+			"langs": 83,
+			"views": 173526,
+			"so": 14011,
+			"links": null
+		},
+		"smtp": {
+			"langs": 61,
+			"views": 140508,
+			"so": 11962,
+			"links": null
+		},
+		"internet-protocol": {
+			"langs": 80,
+			"views": 149184,
+			"so": null,
+			"links": null
+		},
+		"pop": {
+			"langs": 35,
+			"views": 42534,
+			"so": 935,
+			"links": null
+		},
+		"imap": {
+			"langs": 54,
+			"views": 66540,
+			"so": 4519,
+			"links": null
+		},
+		"snmp": {
+			"langs": 44,
+			"views": 110892,
+			"so": 2341,
+			"links": null
+		},
+		"ntp": {
+			"langs": 40,
+			"views": 686832,
+			"so": 673,
+			"links": null
+		},
+		"rip": {
+			"langs": 42,
+			"views": 27486,
+			"so": null,
+			"links": null
+		},
+		"bgp": {
+			"langs": 41,
+			"views": 128916,
+			"so": 127,
+			"links": null
+		},
+		"arp": {
+			"langs": 49,
+			"views": 135228,
+			"so": 592,
+			"links": null
+		},
+		"dhcp": {
+			"langs": 56,
+			"views": 186516,
+			"so": 770,
+			"links": null
+		},
+		"bootp": {
+			"langs": 22,
+			"views": 12108,
+			"so": null,
+			"links": null
+		},
+		"icmp": {
+			"langs": 46,
+			"views": 142032,
+			"so": 595,
+			"links": null
+		},
+		"igmp": {
+			"langs": 32,
+			"views": 32772,
+			"so": null,
+			"links": null
+		},
+		"sip": {
+			"langs": 45,
+			"views": 100896,
+			"so": 2815,
+			"links": null
+		},
+		"rtp": {
+			"langs": 37,
+			"views": 67044,
+			"so": 1418,
+			"links": null
+		},
+		"rtsp": {
+			"langs": 27,
+			"views": 49074,
+			"so": 2451,
+			"links": null
+		},
+		"rtcp": {
+			"langs": 20,
+			"views": 9804,
+			"so": null,
+			"links": null
+		},
+		"sctp": {
+			"langs": 26,
+			"views": 42072,
+			"so": 226,
+			"links": null
+		},
+		"dccp": {
+			"langs": 22,
+			"views": 8790,
+			"so": null,
+			"links": null
+		},
+		"tftp": {
+			"langs": 30,
+			"views": 36132,
+			"so": 207,
+			"links": null
+		},
+		"sftp": {
+			"langs": 25,
+			"views": 80754,
+			"so": 5157,
+			"links": null
+		},
+		"scp": {
+			"langs": 25,
+			"views": 26166,
+			"so": 1849,
+			"links": null
+		},
+		"ldap": {
+			"langs": 44,
+			"views": 111420,
+			"so": 11607,
+			"links": null
+		},
+		"serial-line-internet-protocol": {
+			"langs": 20,
+			"views": 16158,
+			"so": null,
+			"links": null
+		},
+		"point-to-point-protocol": {
+			"langs": 39,
+			"views": 227850,
+			"so": 144,
+			"links": null
+		},
+		"pptp": {
+			"langs": 22,
+			"views": 18936,
+			"so": 85,
+			"links": null
+		},
+		"l2tp": {
+			"langs": 20,
+			"views": 23490,
+			"so": 57,
+			"links": null
+		},
+		"egp": {
+			"langs": 15,
+			"views": 4794,
+			"so": null,
+			"links": null
+		},
+		"rdp": {
+			"langs": 22,
+			"views": 69468,
+			"so": 1195,
+			"links": null
+		},
+		"reliable-data-protocol": {
+			"langs": 2,
+			"views": 2472,
+			"so": null,
+			"links": null
+		},
+		"rsvp": {
+			"langs": 19,
+			"views": 7662,
+			"so": null,
+			"links": null
+		},
+		"vrrp": {
+			"langs": 12,
+			"views": 22332,
+			"so": null,
+			"links": null
+		},
+		"hsrp": {
+			"langs": 11,
+			"views": 7458,
+			"so": null,
+			"links": null
+		},
+		"glbp": {
+			"langs": 5,
+			"views": 2070,
+			"so": null,
+			"links": null
+		},
+		"lldp": {
+			"langs": 10,
+			"views": 39312,
+			"so": null,
+			"links": null
+		},
+		"cdp": {
+			"langs": 17,
+			"views": 6066,
+			"so": null,
+			"links": null
+		},
+		"ndp": {
+			"langs": 21,
+			"views": 37164,
+			"so": null,
+			"links": null
+		},
+		"stp": {
+			"langs": 32,
+			"views": 92118,
+			"so": null,
+			"links": null
+		},
+		"vtp": {
+			"langs": 12,
+			"views": 6864,
+			"so": null,
+			"links": null
+		},
+		"dtp": {
+			"langs": 9,
+			"views": 2856,
+			"so": null,
+			"links": null
+		},
+		"nntp": {
+			"langs": 39,
+			"views": 15270,
+			"so": null,
+			"links": null
+		},
+		"xmpp": {
+			"langs": 43,
+			"views": 66720,
+			"so": 5897,
+			"links": null
+		},
+		"smpp": {
+			"langs": 12,
+			"views": 7158,
+			"so": null,
+			"links": null
+		},
+		"ssdp": {
+			"langs": 11,
+			"views": 28320,
+			"so": null,
+			"links": null
+		},
+		"upnp": {
+			"langs": 27,
+			"views": 1692,
+			"so": null,
+			"links": null
+		},
+		"wap": {
+			"langs": 43,
+			"views": 43518,
+			"so": null,
+			"links": null
+		},
+		"coap": {
+			"langs": 12,
+			"views": 24846,
+			"so": 233,
+			"links": null
+		},
+		"amqp": {
+			"langs": 15,
+			"views": 37866,
+			"so": 2521,
+			"links": null
+		},
+		"stomp": {
+			"langs": 8,
+			"views": 7926,
+			"so": 1437,
+			"links": null
+		},
+		"icap": {
+			"langs": 7,
+			"views": 7008,
+			"so": null,
+			"links": null
+		},
+		"wccp": {
+			"langs": 5,
+			"views": 2178,
+			"so": null,
+			"links": null
+		},
+		"chap": {
+			"langs": 23,
+			"views": 7440,
+			"so": null,
+			"links": null
+		},
+		"pap": {
+			"langs": 22,
+			"views": 4824,
+			"so": null,
+			"links": null
+		},
+		"eap": {
+			"langs": 21,
+			"views": 26934,
+			"so": null,
+			"links": null
+		},
+		"peap": {
+			"langs": 5,
+			"views": 8448,
+			"so": null,
+			"links": null
+		},
+		"lcp": {
+			"langs": 12,
+			"views": 3024,
+			"so": null,
+			"links": null
+		},
+		"ipcp": {
+			"langs": 9,
+			"views": 2364,
+			"so": null,
+			"links": null
+		},
+		"ldp": {
+			"langs": 5,
+			"views": 4326,
+			"so": null,
+			"links": null
+		},
+		"hip": {
+			"langs": 11,
+			"views": 3402,
+			"so": null,
+			"links": null
+		},
+		"rtmp": {
+			"langs": 14,
+			"views": 25350,
+			"so": 1663,
+			"links": null
+		},
+		"ptp": {
+			"langs": 17,
+			"views": 92292,
+			"so": null,
+			"links": null
+		},
+		"isakmp": {
+			"langs": 7,
+			"views": 6456,
+			"so": null,
+			"links": null
+		},
+		"ipp": {
+			"langs": 12,
+			"views": 25530,
+			"so": null,
+			"links": null
+		},
+		"slp": {
+			"langs": 9,
+			"views": 5328,
+			"so": null,
+			"links": null
+		},
+		"port-control-protocol": {
+			"langs": 4,
+			"views": 12324,
+			"so": null,
+			"links": null
+		},
+		"nat-pmp": {
+			"langs": 10,
+			"views": 11070,
+			"so": null,
+			"links": null
+		},
+		"sap": {
+			"langs": 7,
+			"views": 2556,
+			"so": null,
+			"links": null
+		},
+		"srtp": {
+			"langs": 11,
+			"views": 14928,
+			"so": null,
+			"links": null
+		},
+		"mgcp": {
+			"langs": 19,
+			"views": 3990,
+			"so": null,
+			"links": null
+		},
+		"sdp": {
+			"langs": 16,
+			"views": 24738,
+			"so": null,
+			"links": null
+		},
+		"hmp": {
+			"langs": 2,
+			"views": 342,
+			"so": null,
+			"links": null
+		},
+		"ggp": {
+			"langs": 2,
+			"views": 900,
+			"so": null,
+			"links": null
+		},
+		"xtp": {
+			"langs": 2,
+			"views": 1032,
+			"so": null,
+			"links": null
+		},
+		"igrp": {
+			"langs": 17,
+			"views": 2466,
+			"so": null,
+			"links": null
+		},
+		"cmip": {
+			"langs": 7,
+			"views": 1260,
+			"so": null,
+			"links": null
+		},
+		"epp": {
+			"langs": 12,
+			"views": 5088,
+			"so": null,
+			"links": null
+		},
+		"lmtp": {
+			"langs": 9,
+			"views": 4434,
+			"so": null,
+			"links": null
+		},
+		"msnp": {
+			"langs": 9,
+			"views": 2970,
+			"so": null,
+			"links": null
+		},
+		"icp": {
+			"langs": 5,
+			"views": 1440,
+			"so": null,
+			"links": null
+		},
+		"gtp": {
+			"langs": 15,
+			"views": 13752,
+			"so": null,
+			"links": null
+		},
+		"9p": {
+			"langs": 10,
+			"views": 29712,
+			"so": null,
+			"links": null
+		},
+		"afp": {
+			"langs": 16,
+			"views": 13092,
+			"so": null,
+			"links": null
+		},
+		"mrcp": {
+			"langs": 5,
+			"views": 1092,
+			"so": null,
+			"links": null
+		},
+		"fxp": {
+			"langs": 10,
+			"views": 3666,
+			"so": null,
+			"links": null
+		},
+		"ocsp": {
+			"langs": 16,
+			"views": 30492,
+			"so": null,
+			"links": null
+		},
+		"scep": {
+			"langs": 7,
+			"views": 11484,
+			"so": null,
+			"links": null
+		},
+		"cmp": {
+			"langs": 6,
+			"views": 6846,
+			"so": null,
+			"links": null
+		},
+		"rdap": {
+			"langs": 9,
+			"views": 14922,
+			"so": null,
+			"links": null
+		},
+		"rudp": {
+			"langs": 9,
+			"views": 5736,
+			"so": null,
+			"links": null
+		},
+		"utp": {
+			"langs": 10,
+			"views": 10830,
+			"so": null,
+			"links": null
+		},
+		"dvmrp": {
+			"langs": 7,
+			"views": 1116,
+			"so": null,
+			"links": null
+		},
+		"msdp": {
+			"langs": 3,
+			"views": 1776,
+			"so": null,
+			"links": null
+		},
+		"msp": {
+			"langs": 4,
+			"views": 1458,
+			"so": null,
+			"links": null
+		},
+		"ltp": {
+			"langs": 2,
+			"views": 2358,
+			"so": null,
+			"links": null
+		},
+		"soap": {
+			"langs": 42,
+			"views": 83328,
+			"so": 27004,
+			"links": null
+		},
+		"sstp": {
+			"langs": 9,
+			"views": 11010,
+			"so": null,
+			"links": null
+		},
+		"eigrp": {
+			"langs": 25,
+			"views": 15558,
+			"so": null,
+			"links": null
+		},
+		"rarp": {
+			"langs": 27,
+			"views": 5286,
+			"so": null,
+			"links": null
+		},
+		"esp": {
+			"langs": 5,
+			"views": 1206,
+			"so": null,
+			"links": null
+		}
+	}
+}

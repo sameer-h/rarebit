@@ -1,0 +1,290 @@
+{
+	"id": "h-recursive-acronym",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a recursive acronym",
+	"scope": "A name, whatever kind of thing it names, for which a readable article gives an expansion that contains the name itself, or one of a pair of names that expand to each other, whether the expansion is official, adopted afterwards, unofficial or only a joke the article reports.",
+	"set": "recursive-acronyms",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"recursive",
+		"acronym",
+		"backronym",
+		"project",
+		"language",
+		"software",
+		"program",
+		"tool",
+		"editor",
+		"library",
+		"kernel"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"darcs": [
+			"Darcs Advanced Revision Control System"
+		],
+		"ati": [
+			"ATI Technologies Inc."
+		]
+	},
+	"shown": {
+		"ati": {
+			"label": "ATI"
+		}
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "nano",
+			"forms": [
+				"nano",
+				"gnu nano",
+				"nano's another editor",
+				"nanos another editor"
+			],
+			"reason": "Its name comes from the SI system of prefixes, not from a phrase, so the name holds no expansion",
+			"duringPlay": true
+		},
+		{
+			"id": "gnu-expansions",
+			"forms": [
+				"gimp",
+				"gnome",
+				"gnu image manipulation program",
+				"gnu network object model environment",
+				"gnu privacy guard",
+				"gpg"
+			],
+			"reason": "The expansion starts with the word GNU, a different name, so it points to another project rather than back to itself",
+			"duringPlay": true
+		},
+		{
+			"id": "tla",
+			"forms": [
+				"tla",
+				"three letter acronym",
+				"three-letter acronym",
+				"tlas"
+			],
+			"reason": "Spells out as \"three-letter acronym\", which describes itself but does not contain TLA, so it is self-describing rather than recursive",
+			"duringPlay": true
+		},
+		{
+			"id": "owl",
+			"forms": [
+				"owl",
+				"web ontology language"
+			],
+			"reason": "Chosen because it is easy to say, suits a logo and suggests wisdom; \"Web Ontology Language\" does not contain OWL",
+			"duringPlay": true
+		},
+		{
+			"id": "redundant",
+			"forms": [
+				"atm machine",
+				"pin number",
+				"hiv virus",
+				"lcd display",
+				"ras syndrome",
+				"isbn number"
+			],
+			"reason": "Repeats its last word after the letters, which is redundant-acronym syndrome; the full name never contains the acronym itself",
+			"duringPlay": true
+		},
+		{
+			"id": "perl",
+			"forms": [
+				"perl",
+				"practical extraction and report language",
+				"pathologically eclectic rubbish lister"
+			],
+			"reason": "Not officially an acronym; expansions such as \"Practical Extraction and Report Language\" came afterwards and do not repeat the name",
+			"duringPlay": true
+		},
+		{
+			"id": "twain",
+			"forms": [
+				"twain",
+				"technology without an interesting name"
+			],
+			"reason": "The name was not an acronym; a contest for an expansion drew \"Technology Without an Interesting Name\", which does not repeat it",
+			"duringPlay": true
+		},
+		{
+			"id": "ordinary-acronyms",
+			"forms": [
+				"nasa",
+				"scuba",
+				"laser",
+				"radar",
+				"ascii",
+				"html",
+				"http",
+				"sql",
+				"usb",
+				"json",
+				"xml",
+				"css",
+				"gif",
+				"jpeg",
+				"dns",
+				"gpu",
+				"cpu",
+				"ram",
+				"bios",
+				"lamp",
+				"lamp stack",
+				"soap",
+				"rest",
+				"odbc",
+				"jdbc"
+			],
+			"reason": "An ordinary acronym: each letter stands for another word, and none of the words is the acronym itself",
+			"duringPlay": true
+		},
+		{
+			"id": "unix",
+			"forms": [
+				"unix",
+				"unics",
+				"multics"
+			],
+			"reason": "Began as Unics, \"Uniplexed Information and Computing Service\", a pun on Multics; neither name repeats itself",
+			"duringPlay": true
+		},
+		{
+			"id": "linux",
+			"forms": [
+				"linux",
+				"freax",
+				"lunix",
+				"linus",
+				"linux is not unix"
+			],
+			"reason": "A server administrator named it Linux, though Torvalds had wanted \"Freax\"; no expansion of the name is part of that story",
+			"duringPlay": true
+		},
+		{
+			"id": "curl",
+			"forms": [
+				"curl",
+				"libcurl",
+				"curl url request library"
+			],
+			"reason": "Its article gives the name as \"Client and URL\" and states no recursive expansion, for the name or for any longer form",
+			"duringPlay": true
+		},
+		{
+			"id": "vim",
+			"forms": [
+				"vim",
+				"vi improved",
+				"vi imitation"
+			],
+			"reason": "Its expansion \"Vi IMproved\" points back to vi, an older editor, rather than to Vim itself",
+			"duringPlay": true
+		},
+		{
+			"id": "awk",
+			"forms": [
+				"awk"
+			],
+			"reason": "Named from the surnames of its three authors, Aho, Weinberger and Kernighan, not from words that repeat the name",
+			"duringPlay": true
+		},
+		{
+			"id": "lisp",
+			"forms": [
+				"lisp"
+			],
+			"reason": "Short for \"list processing\"; the words it comes from are not the name itself",
+			"duringPlay": true
+		},
+		{
+			"id": "kodi",
+			"forms": [
+				"kodi"
+			],
+			"reason": "The media centre's current name, chosen in 2014; the name itself repeats nothing",
+			"duringPlay": true
+		},
+		{
+			"id": "rar",
+			"forms": [
+				"rar",
+				"winrar"
+			],
+			"reason": "Stands for Roshal Archive, after its developer Eugene Roshal; the name does not repeat itself",
+			"duringPlay": true
+		},
+		{
+			"id": "bing",
+			"forms": [
+				"bing",
+				"bing is not google",
+				"bing search"
+			],
+			"reason": "Microsoft's search engine, whose name was chosen through focus groups to recall the sound of discovery",
+			"duringPlay": true
+		},
+		{
+			"id": "xfce",
+			"forms": [
+				"xfce",
+				"xfce desktop"
+			],
+			"reason": "Once short for \"XForms Common Environment\", which does not repeat the name; the letters no longer stand for anything",
+			"duringPlay": true
+		},
+		{
+			"id": "vlc",
+			"forms": [
+				"vlc",
+				"videolan client"
+			],
+			"reason": "Once short for \"VideoLAN Client\", which does not repeat the name; the player is now just called VLC media player",
+			"duringPlay": true
+		},
+		{
+			"id": "kde",
+			"forms": [
+				"kde",
+				"k desktop environment"
+			],
+			"reason": "Was expanded as \"K Desktop Environment\", which does not repeat the name; the expansion was dropped in 2009",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"tint",
+		"sparks-pseudo-language",
+		"ept-zanzibar"
+	],
+	"picks": [
+		"png-format"
+	],
+	"overrides": [
+		{
+			"id": "gnu-project",
+			"level": 1,
+			"reason": "GNU was typed 50 times in 300 simulated inputs, more than any answer, and the panel put 128 of 500 players on it across five runs; its panel, views and editions scores are 1.0, 0.96 and 0.99 and only its Stack Overflow score, 0.375, holds its composite at 0.884"
+		},
+		{
+			"id": "emacs",
+			"level": 2,
+			"reason": "Emacs was typed 0 times in 300 simulated inputs and is in none of the five panel crowds; its composite of 0.91 comes from four high scores that measure its fame as an editor, not its use as a recursive acronym"
+		}
+	],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

@@ -1,0 +1,852 @@
+{
+	"prompt": "h-jvm-language",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "kotlin",
+			"signals": {
+				"panel": 1,
+				"views": 0.784314,
+				"langs": 0.803922,
+				"so": 0.921569,
+				"crowd": 1
+			},
+			"composite": 0.945626,
+			"rank": 0,
+			"share": 0.227928,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "scala",
+			"signals": {
+				"panel": 0.960784,
+				"views": 0.72549,
+				"langs": 0.72549,
+				"so": 0.941176,
+				"crowd": 0.960784
+			},
+			"composite": 0.907466,
+			"rank": 1,
+			"share": 0.123475,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "php-language",
+			"signals": {
+				"panel": 0.823529,
+				"views": 0.901961,
+				"langs": 0.980392,
+				"so": 1,
+				"crowd": 0.539216
+			},
+			"composite": 0.88175,
+			"rank": 2,
+			"share": 0.082456,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "java",
+			"signals": {
+				"panel": 0.980392,
+				"views": 0.941176,
+				"langs": 1,
+				"so": 0.156863,
+				"crowd": 0.980392
+			},
+			"composite": 0.874887,
+			"rank": 3,
+			"share": 0.060989,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ruby",
+			"signals": {
+				"panel": 0.882353,
+				"views": 0.843137,
+				"langs": 0.901961,
+				"so": 0.960784,
+				"crowd": 0.539216
+			},
+			"composite": 0.860483,
+			"rank": 4,
+			"share": 0.047937,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "groovy",
+			"signals": {
+				"panel": 0.901961,
+				"views": 0.627451,
+				"langs": 0.647059,
+				"so": 0.862745,
+				"crowd": 0.941176
+			},
+			"composite": 0.858296,
+			"rank": 5,
+			"share": 0.039229,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "clojure",
+			"signals": {
+				"panel": 0.862745,
+				"views": 0.686275,
+				"langs": 0.666667,
+				"so": 0.843137,
+				"crowd": 0.921569
+			},
+			"composite": 0.846606,
+			"rank": 6,
+			"share": 0.033039,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python",
+			"signals": {
+				"panel": 0.941176,
+				"views": 1,
+				"langs": 0.960784,
+				"so": 0.156863,
+				"crowd": 0.852941
+			},
+			"composite": 0.84638,
+			"rank": 7,
+			"share": 0.028432,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "r-language",
+			"signals": {
+				"panel": 0.72549,
+				"views": 0.960784,
+				"langs": 0.833333,
+				"so": 0.980392,
+				"crowd": 0.539216
+			},
+			"composite": 0.839706,
+			"rank": 8,
+			"share": 0.024879,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "javascript",
+			"signals": {
+				"panel": 0.921569,
+				"views": 0.980392,
+				"langs": 0.941176,
+				"so": 0.156863,
+				"crowd": 0.852941
+			},
+			"composite": 0.832579,
+			"rank": 9,
+			"share": 0.022064,
+			"auto": 2,
+			"flags": [
+				"pick?"
+			],
+			"level": 2
+		},
+		{
+			"id": "go",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.921569,
+				"langs": 0.862745,
+				"so": 0.901961,
+				"crowd": 0.539216
+			},
+			"composite": 0.827074,
+			"rank": 10,
+			"share": 0.019782,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "haskell",
+			"signals": {
+				"panel": 0.764706,
+				"views": 0.803922,
+				"langs": 0.784314,
+				"so": 0.882353,
+				"crowd": 0.794118
+			},
+			"composite": 0.826395,
+			"rank": 11,
+			"share": 0.017898,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jython",
+			"signals": {
+				"panel": 0.843137,
+				"views": 0.490196,
+				"langs": 0.568627,
+				"so": 0.686275,
+				"crowd": 0.892157
+			},
+			"composite": 0.779186,
+			"rank": 12,
+			"share": 0.016319,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "scheme",
+			"signals": {
+				"panel": 0.686275,
+				"views": 0.705882,
+				"langs": 0.764706,
+				"so": 0.803922,
+				"crowd": 0.715686
+			},
+			"composite": 0.754299,
+			"rank": 13,
+			"share": 0.014978,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "jruby",
+			"signals": {
+				"panel": 0.784314,
+				"views": 0.27451,
+				"langs": 0.431373,
+				"so": 0.705882,
+				"crowd": 0.892157
+			},
+			"composite": 0.734842,
+			"rank": 14,
+			"share": 0.013826,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "pascal",
+			"signals": {
+				"panel": 0.656863,
+				"views": 0.862745,
+				"langs": 0.921569,
+				"so": 0.666667,
+				"crowd": 0.205882
+			},
+			"composite": 0.717006,
+			"rank": 15,
+			"share": 0.012827,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "cobol",
+			"signals": {
+				"panel": 0.72549,
+				"views": 0.882353,
+				"langs": 0.882353,
+				"so": 0.607843,
+				"crowd": 0.205882
+			},
+			"composite": 0.706561,
+			"rank": 16,
+			"share": 0.011953,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "prolog",
+			"signals": {
+				"panel": 0.72549,
+				"views": 0.745098,
+				"langs": 0.833333,
+				"so": 0.823529,
+				"crowd": 0.205882
+			},
+			"composite": 0.703205,
+			"rank": 17,
+			"share": 0.011182,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "smalltalk",
+			"signals": {
+				"panel": 0.617647,
+				"views": 0.764706,
+				"langs": 0.745098,
+				"so": 0.588235,
+				"crowd": 0.715686
+			},
+			"composite": 0.702677,
+			"rank": 18,
+			"share": 0.010497,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "processing",
+			"signals": {
+				"panel": 0.617647,
+				"views": 0.568627,
+				"langs": 0.598039,
+				"so": 0.764706,
+				"crowd": 0.715686
+			},
+			"composite": 0.690799,
+			"rank": 19,
+			"share": 0.009886,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ocaml",
+			"signals": {
+				"panel": 0.568627,
+				"views": 0.823529,
+				"langs": 0.705882,
+				"so": 0.784314,
+				"crowd": 0.205882
+			},
+			"composite": 0.6546,
+			"rank": 20,
+			"share": 0.009336,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "ceylon",
+			"signals": {
+				"panel": 0.588235,
+				"views": 0.333333,
+				"langs": 0.509804,
+				"so": 0.431373,
+				"crowd": 0.823529
+			},
+			"composite": 0.64457,
+			"rank": 21,
+			"share": 0.008841,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "common-lisp",
+			"signals": {
+				"panel": 0.656863,
+				"views": 0.666667,
+				"langs": 0.627451,
+				"so": 0.745098,
+				"crowd": 0.205882
+			},
+			"composite": 0.619193,
+			"rank": 22,
+			"share": 0.008391,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "beanshell",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.294118,
+				"langs": 0.401961,
+				"so": 0.54902,
+				"crowd": 0.794118
+			},
+			"composite": 0.601433,
+			"rank": 23,
+			"share": 0.007982,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "haxe",
+			"signals": {
+				"panel": 0.529412,
+				"views": 0.54902,
+				"langs": 0.529412,
+				"so": 0.568627,
+				"crowd": 0.539216
+			},
+			"composite": 0.549623,
+			"rank": 24,
+			"share": 0.007608,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "standard-ml",
+			"signals": {
+				"panel": 0.54902,
+				"views": 0.647059,
+				"langs": 0.54902,
+				"so": 0.647059,
+				"crowd": 0.205882
+			},
+			"composite": 0.544118,
+			"rank": 25,
+			"share": 0.007265,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "netlogo",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.411765,
+				"langs": 0.460784,
+				"so": 0.72549,
+				"crowd": 0.205882
+			},
+			"composite": 0.526998,
+			"rank": 26,
+			"share": 0.006949,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "xtend",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.156863,
+				"langs": 0.254902,
+				"so": 0.490196,
+				"crowd": 0.715686
+			},
+			"composite": 0.526433,
+			"rank": 27,
+			"share": 0.006657,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fantom",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.215686,
+				"langs": 0.362745,
+				"so": 0.392157,
+				"crowd": 0.715686
+			},
+			"composite": 0.512179,
+			"rank": 28,
+			"share": 0.006387,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gosu",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.392157,
+				"langs": 0.166667,
+				"so": 0.45098,
+				"crowd": 0.715686
+			},
+			"composite": 0.507956,
+			"rank": 29,
+			"share": 0.006137,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "raku",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.588235,
+				"langs": 0.490196,
+				"so": 0.627451,
+				"crowd": 0.205882
+			},
+			"composite": 0.502602,
+			"rank": 30,
+			"share": 0.005904,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "simula",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.607843,
+				"langs": 0.686275,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.484879,
+			"rank": 31,
+			"share": 0.005687,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rexx",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.529412,
+				"langs": 0.598039,
+				"so": 0.470588,
+				"crowd": 0.205882
+			},
+			"composite": 0.482428,
+			"rank": 32,
+			"share": 0.005483,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cfml",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.431373,
+				"langs": 0.333333,
+				"so": 0.529412,
+				"crowd": 0.205882
+			},
+			"composite": 0.426207,
+			"rank": 33,
+			"share": 0.005293,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "oxygene",
+			"signals": {
+				"panel": 0.22549,
+				"views": 0.313725,
+				"langs": 0.362745,
+				"so": 0.411765,
+				"crowd": 0.539216
+			},
+			"composite": 0.420965,
+			"rank": 34,
+			"share": 0.005115,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "x10",
+			"signals": {
+				"panel": 0.27451,
+				"views": 0.176471,
+				"langs": 0.294118,
+				"so": 0.352941,
+				"crowd": 0.539216
+			},
+			"composite": 0.401961,
+			"rank": 35,
+			"share": 0.004947,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fortress",
+			"signals": {
+				"panel": 0.333333,
+				"views": 0.352941,
+				"langs": 0.294118,
+				"so": 0.156863,
+				"crowd": 0.539216
+			},
+			"composite": 0.400905,
+			"rank": 36,
+			"share": 0.004789,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ballerina",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.372549,
+				"langs": 0.22549,
+				"so": 0.509804,
+				"crowd": 0.205882
+			},
+			"composite": 0.398416,
+			"rank": 37,
+			"share": 0.00464,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mercury",
+			"signals": {
+				"panel": 0.27451,
+				"views": 0.470588,
+				"langs": 0.460784,
+				"so": 0.372549,
+				"crowd": 0.205882
+			},
+			"composite": 0.376357,
+			"rank": 38,
+			"share": 0.0045,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "pizza",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.196078,
+				"langs": 0.22549,
+				"so": 0.156863,
+				"crowd": 0.539216
+			},
+			"composite": 0.332805,
+			"rank": 39,
+			"share": 0.004367,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "golo",
+			"signals": {
+				"panel": 0.22549,
+				"views": 0.039216,
+				"langs": 0.039216,
+				"so": 0.156863,
+				"crowd": 0.539216
+			},
+			"composite": 0.320928,
+			"rank": 40,
+			"share": 0.004241,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "e-language",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.509804,
+				"langs": 0.401961,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.319231,
+			"rank": 41,
+			"share": 0.004121,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 8
+		},
+		{
+			"id": "pnuts",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.019608,
+				"langs": 0.166667,
+				"so": 0.156863,
+				"crowd": 0.539216
+			},
+			"composite": 0.310633,
+			"rank": 42,
+			"share": 0.004008,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mirah",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.058824,
+				"langs": 0.039216,
+				"so": 0.156863,
+				"crowd": 0.539216
+			},
+			"composite": 0.296644,
+			"rank": 43,
+			"share": 0.0039,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "joy",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.45098,
+				"langs": 0.294118,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.282315,
+			"rank": 44,
+			"share": 0.003797,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "netrexx",
+			"signals": {
+				"panel": 0.196078,
+				"views": 0.098039,
+				"langs": 0.107843,
+				"so": 0.333333,
+				"crowd": 0.205882
+			},
+			"composite": 0.237519,
+			"rank": 45,
+			"share": 0.0037,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "flix",
+			"signals": {
+				"panel": 0.27451,
+				"views": 0.235294,
+				"langs": 0.039216,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.212745,
+			"rank": 46,
+			"share": 0.003606,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "noop",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.254902,
+				"langs": 0.166667,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.190498,
+			"rank": 47,
+			"share": 0.003517,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "whiley",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.117647,
+				"langs": 0.166667,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.164706,
+			"rank": 48,
+			"share": 0.003432,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "join-java",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.137255,
+				"langs": 0.107843,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.158371,
+			"rank": 49,
+			"share": 0.003351,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "rascal",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0.078431,
+				"langs": 0.039216,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.144382,
+			"rank": 50,
+			"share": 0.003273,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ateji-px",
+			"signals": {
+				"panel": 0.088235,
+				"views": 0,
+				"langs": 0.039216,
+				"so": 0.156863,
+				"crowd": 0.205882
+			},
+			"composite": 0.138047,
+			"rank": 51,
+			"share": 0.003198,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

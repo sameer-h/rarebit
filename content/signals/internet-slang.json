@@ -1,0 +1,364 @@
+{
+	"set": "internet-slang",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"lol": {
+			"langs": 58,
+			"views": 529146,
+			"so": null,
+			"links": null
+		},
+		"lmao": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"rofl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"brb": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"btw": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"omg": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"idk": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"imo": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"imho": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"tldr": {
+			"langs": 22,
+			"views": 106608,
+			"so": null,
+			"links": null
+		},
+		"afk": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fyi": {
+			"langs": 11,
+			"views": 19104,
+			"so": null,
+			"links": null
+		},
+		"asap": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"irl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ttyl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"smh": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"yolo": {
+			"langs": null,
+			"views": 38832,
+			"so": null,
+			"links": null
+		},
+		"wtf": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"stfu": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"rtfm": {
+			"langs": 21,
+			"views": 58092,
+			"so": null,
+			"links": null
+		},
+		"nsfw": {
+			"langs": 31,
+			"views": 225642,
+			"so": null,
+			"links": null
+		},
+		"nsfl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sfw": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"op": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"iirc": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"afaik": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ftw": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gg": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"bff": {
+			"langs": 11,
+			"views": 51042,
+			"so": null,
+			"links": null
+		},
+		"tmi": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"np": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"nvm": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"jk": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ikr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ily": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"omw": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"wyd": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ianal": {
+			"langs": 3,
+			"views": 7590,
+			"so": null,
+			"links": null
+		},
+		"tinla": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fomo": {
+			"langs": 36,
+			"views": 158820,
+			"so": null,
+			"links": null
+		},
+		"asl": {
+			"langs": 1,
+			"views": 14130,
+			"so": null,
+			"links": null
+		},
+		"yoyow": {
+			"langs": 1,
+			"views": 426,
+			"so": null,
+			"links": null
+		},
+		"tba": {
+			"langs": 22,
+			"views": 58032,
+			"so": null,
+			"links": null
+		},
+		"kiss": {
+			"langs": 37,
+			"views": 192612,
+			"so": null,
+			"links": null
+		},
+		"tbh": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"icymi": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"fwiw": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"cul8r": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"lmgtfy": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"thx": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"plz": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"l8r": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gr8": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ur": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"b4": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ttfn": {
+			"langs": 1,
+			"views": 14592,
+			"so": null,
+			"links": null
+		},
+		"xoxo": {
+			"langs": 14,
+			"views": 61128,
+			"so": null,
+			"links": null
+		},
+		"idc": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ootd": {
+			"langs": 4,
+			"views": 15840,
+			"so": null,
+			"links": null
+		}
+	}
+}

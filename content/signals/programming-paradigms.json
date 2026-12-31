@@ -1,0 +1,340 @@
+{
+	"set": "programming-paradigms",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"imperative": {
+			"langs": 48,
+			"views": 81312,
+			"so": null,
+			"links": null
+		},
+		"procedural": {
+			"langs": 38,
+			"views": 48528,
+			"so": null,
+			"links": null
+		},
+		"structured": {
+			"langs": 51,
+			"views": 43578,
+			"so": null,
+			"links": null
+		},
+		"object-oriented": {
+			"langs": 83,
+			"views": 309420,
+			"so": null,
+			"links": null
+		},
+		"class-based": {
+			"langs": 54,
+			"views": 26292,
+			"so": null,
+			"links": null
+		},
+		"object-based": {
+			"langs": 12,
+			"views": 2682,
+			"so": null,
+			"links": null
+		},
+		"prototype-based": {
+			"langs": 24,
+			"views": 17718,
+			"so": null,
+			"links": null
+		},
+		"dci": {
+			"langs": 4,
+			"views": 3732,
+			"so": null,
+			"links": null
+		},
+		"declarative": {
+			"langs": 36,
+			"views": 60696,
+			"so": null,
+			"links": null
+		},
+		"functional": {
+			"langs": 57,
+			"views": 160656,
+			"so": null,
+			"links": null
+		},
+		"purely-functional": {
+			"langs": 7,
+			"views": 18456,
+			"so": null,
+			"links": null
+		},
+		"logic": {
+			"langs": 38,
+			"views": 41622,
+			"so": null,
+			"links": null
+		},
+		"reactive": {
+			"langs": 13,
+			"views": 29520,
+			"so": null,
+			"links": null
+		},
+		"functional-reactive": {
+			"langs": 3,
+			"views": 14154,
+			"so": null,
+			"links": null
+		},
+		"concurrent": {
+			"langs": 25,
+			"views": 22278,
+			"so": null,
+			"links": null
+		},
+		"actor": {
+			"langs": 11,
+			"views": 74256,
+			"so": null,
+			"links": null
+		},
+		"constraint": {
+			"langs": 20,
+			"views": 29220,
+			"so": null,
+			"links": null
+		},
+		"dataflow": {
+			"langs": 11,
+			"views": 22956,
+			"so": null,
+			"links": null
+		},
+		"distributed": {
+			"langs": 57,
+			"views": 74196,
+			"so": null,
+			"links": null
+		},
+		"generic": {
+			"langs": 32,
+			"views": 28254,
+			"so": null,
+			"links": null
+		},
+		"metaprogramming": {
+			"langs": 31,
+			"views": 31086,
+			"so": null,
+			"links": null
+		},
+		"template-metaprogramming": {
+			"langs": 14,
+			"views": 19260,
+			"so": null,
+			"links": null
+		},
+		"reflective": {
+			"langs": 26,
+			"views": 39204,
+			"so": null,
+			"links": null
+		},
+		"pipeline": {
+			"langs": 15,
+			"views": 12954,
+			"so": null,
+			"links": null
+		},
+		"rule-based": {
+			"langs": 11,
+			"views": 14706,
+			"so": null,
+			"links": null
+		},
+		"visual": {
+			"langs": 31,
+			"views": 45390,
+			"so": null,
+			"links": null
+		},
+		"symbolic": {
+			"langs": 8,
+			"views": 5136,
+			"so": null,
+			"links": null
+		},
+		"differentiable": {
+			"langs": 11,
+			"views": 14646,
+			"so": null,
+			"links": null
+		},
+		"literate": {
+			"langs": 18,
+			"views": 56154,
+			"so": null,
+			"links": null
+		},
+		"event-driven": {
+			"langs": 30,
+			"views": 25938,
+			"so": null,
+			"links": null
+		},
+		"array": {
+			"langs": 17,
+			"views": 21492,
+			"so": null,
+			"links": null
+		},
+		"aspect-oriented": {
+			"langs": 30,
+			"views": 49188,
+			"so": null,
+			"links": null
+		},
+		"automata-based": {
+			"langs": 10,
+			"views": 4290,
+			"so": null,
+			"links": null
+		},
+		"flow-based": {
+			"langs": 8,
+			"views": 13104,
+			"so": null,
+			"links": null
+		},
+		"modular": {
+			"langs": 30,
+			"views": 28464,
+			"so": null,
+			"links": null
+		},
+		"stack-oriented": {
+			"langs": 6,
+			"views": 10758,
+			"so": null,
+			"links": null
+		},
+		"tacit": {
+			"langs": 9,
+			"views": 13470,
+			"so": null,
+			"links": null
+		},
+		"probabilistic": {
+			"langs": 9,
+			"views": 10932,
+			"so": null,
+			"links": null
+		},
+		"process-oriented": {
+			"langs": 4,
+			"views": 1764,
+			"so": null,
+			"links": null
+		},
+		"agent-oriented": {
+			"langs": 16,
+			"views": 8052,
+			"so": null,
+			"links": null
+		},
+		"subject-oriented": {
+			"langs": 4,
+			"views": 2652,
+			"so": null,
+			"links": null
+		},
+		"language-oriented": {
+			"langs": 6,
+			"views": 3924,
+			"so": null,
+			"links": null
+		},
+		"total-functional": {
+			"langs": 4,
+			"views": 6696,
+			"so": null,
+			"links": null
+		},
+		"data-driven": {
+			"langs": 9,
+			"views": 12900,
+			"so": null,
+			"links": null
+		},
+		"non-structured": {
+			"langs": 11,
+			"views": 3090,
+			"so": null,
+			"links": null
+		},
+		"service-oriented": {
+			"langs": 2,
+			"views": 1968,
+			"so": null,
+			"links": null
+		},
+		"functional-logic": {
+			"langs": 7,
+			"views": 2052,
+			"so": null,
+			"links": null
+		},
+		"data-oriented": {
+			"langs": 4,
+			"views": 28578,
+			"so": null,
+			"links": null
+		},
+		"parallel": {
+			"langs": 57,
+			"views": 66636,
+			"so": null,
+			"links": null
+		},
+		"choreographic": {
+			"langs": 2,
+			"views": 3822,
+			"so": null,
+			"links": null
+		},
+		"multitier": {
+			"langs": 2,
+			"views": 888,
+			"so": null,
+			"links": null
+		},
+		"macroprogramming": {
+			"langs": 2,
+			"views": 984,
+			"so": null,
+			"links": null
+		},
+		"set-theoretic": {
+			"langs": 4,
+			"views": 1116,
+			"so": null,
+			"links": null
+		},
+		"function-level": {
+			"langs": 9,
+			"views": 3768,
+			"so": null,
+			"links": null
+		},
+		"feature-oriented": {
+			"langs": 5,
+			"views": 2088,
+			"so": null,
+			"links": null
+		}
+	}
+}

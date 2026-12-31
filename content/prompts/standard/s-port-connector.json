@@ -1,0 +1,279 @@
+{
+	"id": "s-port-connector",
+	"round": "standard",
+	"track": "gadgets",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a plug, port or connector on a computer or phone",
+	"scope": "A named type of plug, socket or port that a cable, card or accessory attaches to on a computer, phone, tablet, display or drive, past or present, that English Wikipedia's article calls a connector, port, jack, plug or socket, or that its list of computer connectors or of audio and video connectors names; wireless links, cable grades and signal formats do not count.",
+	"set": "port-connectors",
+	"only": null,
+	"help": "A plug, port or socket for linking devices. A wireless link does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"atari-joystick-port",
+		"mhl",
+		"mini-din"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"port",
+		"plug",
+		"connector",
+		"jack",
+		"socket",
+		"cable",
+		"input",
+		"output",
+		"type"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "wireless-links",
+			"forms": [
+				"wifi",
+				"wi fi",
+				"bluetooth",
+				"nfc",
+				"airdrop",
+				"airplay",
+				"qi",
+				"wireless",
+				"infrared",
+				"irda",
+				"cellular",
+				"5g",
+				"lte",
+				"wireless charging"
+			],
+			"reason": "A wireless link carries its signal through the air, so there is no plug or socket to connect",
+			"duringPlay": true
+		},
+		{
+			"id": "cable-grades",
+			"forms": [
+				"cat5",
+				"cat 5",
+				"cat5e",
+				"cat 5e",
+				"cat6",
+				"cat 6",
+				"cat7",
+				"cat 7",
+				"twisted pair",
+				"coaxial",
+				"coax",
+				"fibre optic",
+				"fiber optic",
+				"optical fibre",
+				"optical fiber",
+				"power cable",
+				"power cord"
+			],
+			"reason": "A kind of wire, or a grade of it, rather than the plug fitted on its end",
+			"duringPlay": true
+		},
+		{
+			"id": "flash-drives",
+			"forms": [
+				"flash drive",
+				"usb flash drive",
+				"usb stick",
+				"thumb drive",
+				"pen drive",
+				"memory stick"
+			],
+			"reason": "A small storage device that you plug in; it is the thing being attached, not the socket it goes into",
+			"duringPlay": true
+		},
+		{
+			"id": "memory-cards",
+			"forms": [
+				"sd card",
+				"micro sd",
+				"microsd",
+				"memory card",
+				"sim card",
+				"compact flash"
+			],
+			"reason": "A removable card for storage or a phone line; it is the card itself, not the socket that holds it",
+			"duringPlay": true
+		},
+		{
+			"id": "adapters",
+			"forms": [
+				"adapter",
+				"adaptor",
+				"dongle",
+				"charger",
+				"power adapter",
+				"hub",
+				"usb hub",
+				"docking station",
+				"splitter",
+				"extension cord",
+				"ac adapter"
+			],
+			"reason": "An accessory that sits between a cable and a socket, so it is not a plug or socket on the machine itself",
+			"duringPlay": true
+		},
+		{
+			"id": "signal-formats",
+			"forms": [
+				"composite video",
+				"component video",
+				"composite",
+				"component",
+				"rgb",
+				"spdif",
+				"s/pdif",
+				"analog",
+				"digital",
+				"analogue"
+			],
+			"reason": "Names a way of sending a picture or sound signal; several different plugs can carry the same signal",
+			"duringPlay": true
+		},
+		{
+			"id": "midi-standard",
+			"forms": [
+				"midi"
+			],
+			"reason": "A standard for sending music-note messages between instruments and computers; it describes the messages, not a plug",
+			"duringPlay": true
+		},
+		{
+			"id": "chip-buses",
+			"forms": [
+				"i2c",
+				"spi",
+				"uart",
+				"pci",
+				"pcie",
+				"pci express",
+				"agp",
+				"isa",
+				"expansion slot",
+				"bus"
+			],
+			"reason": "A standard for how chips or add-in cards talk to each other; it sets the signals, not a named plug or socket",
+			"duringPlay": true
+		},
+		{
+			"id": "inside-parts",
+			"forms": [
+				"motherboard",
+				"cpu",
+				"gpu",
+				"ram",
+				"graphics card",
+				"sound card",
+				"hard drive",
+				"hdd",
+				"ssd",
+				"battery"
+			],
+			"reason": "A part inside a computer rather than a plug or socket for attaching a device; chips sit in sockets of their own",
+			"duringPlay": true
+		},
+		{
+			"id": "lock-slot",
+			"forms": [
+				"kensington lock",
+				"kensington slot",
+				"security slot",
+				"padlock",
+				"kensington"
+			],
+			"reason": "A slot for an anti-theft lock; it holds a cable lock and carries no signal or power",
+			"duringPlay": true
+		},
+		{
+			"id": "pro-audio-and-tv",
+			"forms": [
+				"xlr",
+				"speakon",
+				"banana",
+				"banana plug",
+				"f connector",
+				"coax f",
+				"antenna",
+				"aerial"
+			],
+			"reason": "A real connector, but one made for stage and studio sound, speakers or television aerials, not found on computers or phones",
+			"duringPlay": true
+		},
+		{
+			"id": "devices-and-controls",
+			"forms": [
+				"keyboard",
+				"mouse",
+				"monitor",
+				"speaker",
+				"microphone",
+				"mic",
+				"camera",
+				"screen",
+				"power button",
+				"volume button",
+				"mute switch",
+				"modem",
+				"gps"
+			],
+			"reason": "A device or control rather than a socket; the plug it uses has a name of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "card-and-memory-slots",
+			"forms": [
+				"sd slot",
+				"sd card slot",
+				"sim tray",
+				"sim slot",
+				"card reader",
+				"ram slot",
+				"dimm",
+				"dimm slot"
+			],
+			"reason": "A slot for a card or memory module rather than a named plug or port standard",
+			"duringPlay": true
+		},
+		{
+			"id": "power-and-charging-roles",
+			"forms": [
+				"power",
+				"power port",
+				"power jack",
+				"charging port",
+				"charging"
+			],
+			"reason": "Power and charging sockets differ from one device to the next, and each kind has its own name; the role alone is not an answer",
+			"duringPlay": true
+		},
+		{
+			"id": "roles-sizes-wirings",
+			"forms": [
+				"audio out",
+				"network port",
+				"1/4 inch",
+				"trrs",
+				"otg",
+				"usb otg",
+				"dial up"
+			],
+			"reason": "A job, a size, a wiring layout or a feature rather than a named plug or port",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

@@ -1,0 +1,142 @@
+{
+	"batches": [
+		{
+			"from": "2026-12-19",
+			"days": [
+				{
+					"id": "pilot-b",
+					"standard": [
+						"s-search-engine",
+						"s-keyboard-key",
+						"s-android-dessert",
+						"s-malware-type",
+						"s-tech-founder",
+						"s-lowercase-i"
+					],
+					"hard": [
+						"h-graph-algorithm",
+						"h-html-element",
+						"h-unix-signal",
+						"h-esoteric-language",
+						"h-early-computer",
+						"h-language-named-person"
+					]
+				},
+				{
+					"id": "pilot-a",
+					"standard": [
+						"s-web-browser",
+						"s-games-console",
+						"s-windows-version",
+						"s-data-unit",
+						"s-chip-company",
+						"s-tech-animal"
+					],
+					"hard": [
+						"h-sorting-algorithm",
+						"h-early-language",
+						"h-version-control",
+						"h-http-status",
+						"h-turing-laureate",
+						"h-recursive-acronym"
+					]
+				},
+				{
+					"id": "pilot-c",
+					"standard": [
+						"s-email-service",
+						"s-port-connector",
+						"s-macos-version",
+						"s-power-of-two",
+						"s-security-company",
+						"s-internet-slang"
+					],
+					"hard": [
+						"h-design-pattern",
+						"h-python-keyword",
+						"h-unix-shell",
+						"h-dns-record",
+						"h-supercomputer",
+						"h-debian-codename"
+					]
+				},
+				{
+					"id": "pilot-d",
+					"standard": [
+						"s-ai-assistant",
+						"s-pc-part",
+						"s-iphone-model",
+						"s-image-format",
+						"s-payment-service",
+						"s-cyber-word"
+					],
+					"hard": [
+						"h-hash-function",
+						"h-paradigm",
+						"h-text-editor",
+						"h-browser-engine",
+						"h-eponymous-law",
+						"h-single-letter-language"
+					]
+				},
+				{
+					"id": "pilot-e",
+					"standard": [
+						"s-online-marketplace",
+						"s-storage-medium",
+						"s-computer-virus",
+						"s-display-tech",
+						"s-mobile-carrier",
+						"s-ware-word"
+					],
+					"hard": [
+						"h-complexity-class",
+						"h-c-keyword",
+						"h-package-manager",
+						"h-default-port",
+						"h-microprocessor",
+						"h-script-language"
+					]
+				},
+				{
+					"id": "pilot-f",
+					"standard": [
+						"s-streaming-service",
+						"s-peripheral",
+						"s-home-computer",
+						"s-wireless-tech",
+						"s-phone-maker",
+						"s-tech-food"
+					],
+					"hard": [
+						"h-data-structure",
+						"h-markup-language",
+						"h-file-system",
+						"h-js-framework",
+						"h-game-ai",
+						"h-db-name"
+					]
+				},
+				{
+					"id": "pilot-g",
+					"standard": [
+						"s-social-network",
+						"s-computer-type",
+						"s-computer-film",
+						"s-keyboard-layout",
+						"s-video-game-company",
+						"s-system-font"
+					],
+					"hard": [
+						"h-np-complete",
+						"h-jvm-language",
+						"h-linux-distro",
+						"h-protocol-p",
+						"h-language-creator",
+						"h-unix-word-command"
+					]
+				}
+			]
+		}
+	]
+}

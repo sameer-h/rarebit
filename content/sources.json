@@ -1,0 +1,38 @@
+[
+	{
+		"id": "wikidata",
+		"name": "Wikidata",
+		"url": "https://www.wikidata.org/",
+		"licence": "CC0-1.0",
+		"attribution": "",
+		"version": "live",
+		"retrieved": "2026-12-18"
+	},
+	{
+		"id": "wikipedia-en",
+		"name": "English Wikipedia",
+		"url": "https://en.wikipedia.org/",
+		"licence": "CC-BY-SA-4.0",
+		"attribution": "English Wikipedia contributors, CC BY-SA 4.0; used to decide membership and check facts, never copied",
+		"version": "live",
+		"retrieved": "2026-12-18"
+	},
+	{
+		"id": "stackoverflow",
+		"name": "Stack Overflow tag counts",
+		"url": "https://api.stackexchange.com/",
+		"licence": "Stack Exchange API terms; tag counts only",
+		"attribution": "Tag counts from the Stack Exchange API",
+		"version": "live",
+		"retrieved": "2026-12-18"
+	},
+	{
+		"id": "esolang",
+		"name": "Esolang wiki",
+		"url": "https://esolangs.org/",
+		"licence": "CC0-1.0",
+		"attribution": "",
+		"version": "live",
+		"retrieved": "2026-12-18"
+	}
+]

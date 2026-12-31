@@ -1,0 +1,653 @@
+{
+	"rows": [
+		{
+			"row": 1,
+			"prompt": "languages",
+			"input": "c",
+			"kind": "accept",
+			"ids": ["c"]
+		},
+		{
+			"row": 2,
+			"prompt": "languages",
+			"input": "C++",
+			"kind": "accept",
+			"ids": ["cpp"]
+		},
+		{
+			"row": 2,
+			"prompt": "languages",
+			"input": "c ++",
+			"kind": "accept",
+			"ids": ["cpp"]
+		},
+		{
+			"row": 2,
+			"prompt": "languages",
+			"input": "cpp",
+			"kind": "accept",
+			"ids": ["cpp"]
+		},
+		{
+			"row": 3,
+			"prompt": "languages",
+			"input": "C#",
+			"kind": "accept",
+			"ids": ["csharp"]
+		},
+		{
+			"row": 3,
+			"prompt": "languages",
+			"input": "c sharp",
+			"kind": "accept",
+			"ids": ["csharp"]
+		},
+		{
+			"row": 4,
+			"prompt": "languages",
+			"input": "c+",
+			"kind": "confirm",
+			"ids": ["cpp"]
+		},
+		{
+			"row": 4,
+			"prompt": "languages",
+			"input": "c--",
+			"kind": "reject"
+		},
+		{
+			"row": 5,
+			"prompt": "languages",
+			"input": "C/C++",
+			"kind": "ambiguous",
+			"ids": ["c", "cpp"]
+		},
+		{
+			"row": 5,
+			"prompt": "languages",
+			"input": "java and javascript",
+			"kind": "ambiguous",
+			"ids": ["java", "javascript"]
+		},
+		{
+			"row": 6,
+			"prompt": "languages",
+			"input": "java",
+			"kind": "accept",
+			"ids": ["java"]
+		},
+		{
+			"row": 6,
+			"prompt": "languages",
+			"input": "java script",
+			"kind": "accept",
+			"ids": ["javascript"]
+		},
+		{
+			"row": 7,
+			"prompt": "languages",
+			"input": "javascrpit",
+			"kind": "confirm",
+			"ids": ["javascript"]
+		},
+		{
+			"row": 7,
+			"prompt": "languages",
+			"input": "pyhton",
+			"kind": "confirm",
+			"ids": ["python"]
+		},
+		{
+			"row": 8,
+			"prompt": "languages",
+			"input": "html",
+			"kind": "invalid",
+			"ids": ["html"]
+		},
+		{
+			"row": 8,
+			"prompt": "languages",
+			"input": "htlm",
+			"kind": "reject"
+		},
+		{
+			"row": 9,
+			"prompt": "languages",
+			"input": "go",
+			"kind": "accept",
+			"ids": ["go"]
+		},
+		{
+			"row": 9,
+			"prompt": "languages",
+			"input": "io",
+			"kind": "reject"
+		},
+		{
+			"row": 9,
+			"prompt": "languages",
+			"input": "ago",
+			"kind": "reject"
+		},
+		{
+			"row": 10,
+			"prompt": "languages",
+			"input": "the go programming language",
+			"kind": "accept",
+			"ids": ["go"]
+		},
+		{
+			"row": 11,
+			"prompt": "languages",
+			"input": "closure",
+			"kind": "confirm",
+			"ids": ["clojure"]
+		},
+		{
+			"row": 11,
+			"prompt": "languages",
+			"input": "schema",
+			"kind": "reject"
+		},
+		{
+			"row": 12,
+			"prompt": "languages",
+			"input": "Ｐｙｔｈｏｎ",
+			"kind": "accept",
+			"ids": ["python"]
+		},
+		{
+			"row": 12,
+			"prompt": "languages",
+			"input": "pythons",
+			"kind": "confirm",
+			"ids": ["python"]
+		},
+		{
+			"row": 13,
+			"prompt": "unix",
+			"input": "ls",
+			"kind": "accept",
+			"ids": ["ls"]
+		},
+		{
+			"row": 13,
+			"prompt": "unix",
+			"input": "ps",
+			"kind": "accept",
+			"ids": ["ps"]
+		},
+		{
+			"row": 13,
+			"prompt": "unix",
+			"input": "lss",
+			"kind": "reject"
+		},
+		{
+			"row": 13,
+			"prompt": "unix",
+			"input": "grpe",
+			"kind": "reject"
+		},
+		{
+			"row": 14,
+			"prompt": "unix",
+			"input": "chmdo",
+			"kind": "confirm",
+			"ids": ["chmod"]
+		},
+		{
+			"row": 14,
+			"prompt": "unix",
+			"input": "chmon",
+			"kind": "confirm",
+			"ids": ["chmod"]
+		},
+		{
+			"row": 15,
+			"prompt": "unix",
+			"input": "ggrep",
+			"kind": "reject"
+		},
+		{
+			"row": 16,
+			"prompt": "lists-files",
+			"input": "ps",
+			"kind": "reject"
+		},
+		{
+			"row": 17,
+			"prompt": "sorting",
+			"input": "quick sort",
+			"kind": "accept",
+			"ids": ["quicksort"]
+		},
+		{
+			"row": 17,
+			"prompt": "sorting",
+			"input": "quick-sort",
+			"kind": "accept",
+			"ids": ["quicksort"]
+		},
+		{
+			"row": 17,
+			"prompt": "sorting",
+			"input": "QUICKSORT!!",
+			"kind": "accept",
+			"ids": ["quicksort"]
+		},
+		{
+			"row": 17,
+			"prompt": "sorting",
+			"input": "quick",
+			"kind": "accept",
+			"ids": ["quicksort"]
+		},
+		{
+			"row": 17,
+			"prompt": "sorting",
+			"input": "the quicksort",
+			"kind": "accept",
+			"ids": ["quicksort"]
+		},
+		{
+			"row": 18,
+			"prompt": "sorting",
+			"input": "bubble sort algorithm",
+			"kind": "accept",
+			"ids": ["bubble-sort"]
+		},
+		{
+			"row": 18,
+			"prompt": "sorting",
+			"input": "merge",
+			"kind": "accept",
+			"ids": ["merge-sort"]
+		},
+		{
+			"row": 18,
+			"prompt": "sorting",
+			"input": "heap",
+			"kind": "accept",
+			"ids": ["heapsort"]
+		},
+		{
+			"row": 18,
+			"prompt": "sorting",
+			"input": "tim",
+			"kind": "accept",
+			"ids": ["timsort"]
+		},
+		{
+			"row": 19,
+			"prompt": "sorting",
+			"input": "sort",
+			"kind": "reject"
+		},
+		{
+			"row": 19,
+			"prompt": "sorting",
+			"input": "algorithm",
+			"kind": "reject"
+		},
+		{
+			"row": 20,
+			"prompt": "sorting",
+			"input": "bogosrt",
+			"kind": "confirm",
+			"ids": ["bogosort"]
+		},
+		{
+			"row": 20,
+			"prompt": "sorting",
+			"input": "bubbel sort",
+			"kind": "confirm",
+			"ids": ["bubble-sort"]
+		},
+		{
+			"row": 20,
+			"prompt": "sorting",
+			"input": "selectoin",
+			"kind": "confirm",
+			"ids": ["selection-sort"]
+		},
+		{
+			"row": 21,
+			"prompt": "sorting",
+			"input": "quicksort or mergesort",
+			"kind": "ambiguous",
+			"ids": ["merge-sort", "quicksort"]
+		},
+		{
+			"row": 22,
+			"prompt": "graph",
+			"input": "Dijkstra's",
+			"kind": "accept",
+			"ids": ["dijkstra"]
+		},
+		{
+			"row": 22,
+			"prompt": "graph",
+			"input": "dijkstras",
+			"kind": "accept",
+			"ids": ["dijkstra"]
+		},
+		{
+			"row": 22,
+			"prompt": "graph",
+			"input": "dijkstra",
+			"kind": "accept",
+			"ids": ["dijkstra"]
+		},
+		{
+			"row": 22,
+			"prompt": "graph",
+			"input": "dijkstra’s algorithm",
+			"kind": "accept",
+			"ids": ["dijkstra"]
+		},
+		{
+			"row": 23,
+			"prompt": "graph",
+			"input": "djikstra",
+			"kind": "confirm",
+			"ids": ["dijkstra"]
+		},
+		{
+			"row": 24,
+			"prompt": "graph",
+			"input": "A*",
+			"kind": "accept",
+			"ids": ["a-star"]
+		},
+		{
+			"row": 24,
+			"prompt": "graph",
+			"input": "a star",
+			"kind": "accept",
+			"ids": ["a-star"]
+		},
+		{
+			"row": 24,
+			"prompt": "graph",
+			"input": "A-star",
+			"kind": "accept",
+			"ids": ["a-star"]
+		},
+		{
+			"row": 24,
+			"prompt": "graph",
+			"input": "a",
+			"kind": "reject"
+		},
+		{
+			"row": 25,
+			"prompt": "graph",
+			"input": "bellman ford",
+			"kind": "accept",
+			"ids": ["bellman-ford"]
+		},
+		{
+			"row": 25,
+			"prompt": "graph",
+			"input": "Bellman–Ford",
+			"kind": "accept",
+			"ids": ["bellman-ford"]
+		},
+		{
+			"row": 25,
+			"prompt": "graph",
+			"input": "bellman - ford",
+			"kind": "accept",
+			"ids": ["bellman-ford"]
+		},
+		{
+			"row": 25,
+			"prompt": "graph",
+			"input": "bellman",
+			"kind": "confirm",
+			"ids": ["bellman-ford"]
+		},
+		{
+			"row": 26,
+			"prompt": "graph",
+			"input": "bfs",
+			"kind": "accept",
+			"ids": ["bfs"]
+		},
+		{
+			"row": 26,
+			"prompt": "graph",
+			"input": "bgs",
+			"kind": "reject"
+		},
+		{
+			"row": 26,
+			"prompt": "graph",
+			"input": "khan",
+			"kind": "reject"
+		},
+		{
+			"row": 27,
+			"prompt": "http",
+			"input": "404",
+			"kind": "accept",
+			"ids": ["404"]
+		},
+		{
+			"row": 27,
+			"prompt": "http",
+			"input": "not found",
+			"kind": "accept",
+			"ids": ["404"]
+		},
+		{
+			"row": 27,
+			"prompt": "http",
+			"input": "404 not found",
+			"kind": "accept",
+			"ids": ["404"]
+		},
+		{
+			"row": 27,
+			"prompt": "http",
+			"input": "error 404",
+			"kind": "accept",
+			"ids": ["404"]
+		},
+		{
+			"row": 28,
+			"prompt": "http",
+			"input": "4044",
+			"kind": "reject"
+		},
+		{
+			"row": 28,
+			"prompt": "http",
+			"input": "405",
+			"kind": "accept",
+			"ids": ["405"]
+		},
+		{
+			"row": 28,
+			"prompt": "http",
+			"input": "404 forbidden",
+			"kind": "ambiguous",
+			"ids": ["403", "404"]
+		},
+		{
+			"row": 29,
+			"prompt": "http",
+			"input": "teapot",
+			"kind": "accept",
+			"ids": ["418"]
+		},
+		{
+			"row": 29,
+			"prompt": "http",
+			"input": "I'm a teapot",
+			"kind": "accept",
+			"ids": ["418"]
+		},
+		{
+			"row": 30,
+			"prompt": "hashes",
+			"input": "sha1",
+			"kind": "accept",
+			"ids": ["sha-1"]
+		},
+		{
+			"row": 30,
+			"prompt": "hashes",
+			"input": "sha-1",
+			"kind": "accept",
+			"ids": ["sha-1"]
+		},
+		{
+			"row": 30,
+			"prompt": "hashes",
+			"input": "SHA 1",
+			"kind": "accept",
+			"ids": ["sha-1"]
+		},
+		{
+			"row": 30,
+			"prompt": "hashes",
+			"input": "sha257",
+			"kind": "reject"
+		},
+		{
+			"row": 30,
+			"prompt": "hashes",
+			"input": "blake4",
+			"kind": "reject"
+		},
+		{
+			"row": 30,
+			"prompt": "hashes",
+			"input": "blake",
+			"kind": "reject"
+		},
+		{
+			"row": 31,
+			"prompt": "hashes",
+			"input": "bcrpyt",
+			"kind": "confirm",
+			"ids": ["bcrypt"]
+		},
+		{
+			"row": 31,
+			"prompt": "hashes",
+			"input": "ccrypt",
+			"kind": "reject"
+		},
+		{
+			"row": 32,
+			"prompt": "git",
+			"input": "stase",
+			"kind": "ambiguous",
+			"ids": ["stage", "stash"]
+		},
+		{
+			"row": 32,
+			"prompt": "git",
+			"input": "git push",
+			"kind": "accept",
+			"ids": ["push"]
+		},
+		{
+			"row": 32,
+			"prompt": "git",
+			"input": "pusl",
+			"kind": "reject"
+		},
+		{
+			"row": 33,
+			"prompt": "structures",
+			"input": "lifo",
+			"kind": "accept",
+			"ids": ["stack"]
+		},
+		{
+			"row": 33,
+			"prompt": "structures",
+			"input": "kifo",
+			"kind": "reject"
+		},
+		{
+			"row": 33,
+			"prompt": "structures",
+			"input": "tre",
+			"kind": "reject"
+		},
+		{
+			"row": 33,
+			"prompt": "structures",
+			"input": "tries",
+			"kind": "confirm",
+			"ids": ["trie"]
+		},
+		{
+			"row": 34,
+			"prompt": "structures",
+			"input": "b tree",
+			"kind": "accept",
+			"ids": ["b-tree"]
+		},
+		{
+			"row": 34,
+			"prompt": "structures",
+			"input": "b+tree",
+			"kind": "accept",
+			"ids": ["b-plus-tree"]
+		},
+		{
+			"row": 34,
+			"prompt": "structures",
+			"input": "b plus tree",
+			"kind": "accept",
+			"ids": ["b-plus-tree"]
+		},
+		{
+			"row": 34,
+			"prompt": "structures",
+			"input": "binary tre",
+			"kind": "confirm",
+			"ids": ["binary-tree"]
+		},
+		{
+			"row": 34,
+			"prompt": "structures",
+			"input": "link list",
+			"kind": "confirm",
+			"ids": ["linked-list"]
+		}
+	],
+	"keys": [
+		{
+			"a": ".NET",
+			"b": "dot net",
+			"same": true
+		},
+		{
+			"a": "node.js",
+			"b": "node js",
+			"same": true
+		},
+		{
+			"a": "O(n^2)",
+			"b": "O(n²)",
+			"same": true
+		},
+		{
+			"a": "x86-64",
+			"b": "x86_64",
+			"same": true
+		},
+		{
+			"a": "HTTP/1.1",
+			"b": "http11",
+			"same": false
+		}
+	]
+}

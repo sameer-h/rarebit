@@ -1,0 +1,1894 @@
+{
+	"id": "system-fonts",
+	"title": "Fonts that come with Windows or macOS",
+	"rule": "curated",
+	"scope": "Counts as a font if it has an article of its own on English Wikipedia (or a section of one that names it) and English Wikipedia's list of typefaces included with Microsoft Windows, its list of typefaces included with macOS, or the box of Windows or macOS typefaces at the foot of a typeface article, names it; a family counts once under its best-known name, and a font sold or shipped only with Office, a Linux or Android system or a website, a type style, a file format, a designer and a maker do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "arial",
+			"label": "Arial",
+			"wikidata": "Q653123",
+			"aliases": [
+				"Arial Narrow",
+				"Arial Rounded MT Bold"
+			],
+			"explain": {
+				"standard": "Drawn in 1982 to match Helvetica's letter widths, so a document can swap between the two; it ships with every Windows after 3.1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arial",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arial"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arial-unicode-ms",
+			"label": "Arial Unicode MS",
+			"wikidata": "Q2361299",
+			"aliases": [],
+			"explain": {
+				"standard": "Arial with enough glyphs added to cover a large part of Unicode 2.1, which swells the font file to 22 megabytes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arial_Unicode_MS",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arial Unicode MS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aptos",
+			"label": "Aptos",
+			"wikidata": "Q115923023",
+			"aliases": [
+				"Aptos Display"
+			],
+			"explain": {
+				"standard": "Steve Matteson's sans-serif, chosen in 2023 to replace Calibri as Office's default font; it began life as Bierstadt, after a Colorado peak"
+			},
+			"link": "https://en.wikipedia.org/wiki/Aptos_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Aptos (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "calibri",
+			"label": "Calibri",
+			"wikidata": "Q246937",
+			"aliases": [
+				"Calibri Light"
+			],
+			"explain": {
+				"standard": "Lucas de Groot's rounded sans-serif, which took over from Times New Roman as Word's default font in Office 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Calibri",
+			"facts": {},
+			"lookup": {
+				"wiki": "Calibri"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "candara",
+			"label": "Candara",
+			"wikidata": "Q1032931",
+			"aliases": [],
+			"explain": {
+				"standard": "A soft humanist sans-serif by Gary Munch, one of the Vista fonts whose names all start with C to suit ClearType"
+			},
+			"link": "https://en.wikipedia.org/wiki/Candara",
+			"facts": {},
+			"lookup": {
+				"wiki": "Candara"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "century-gothic",
+			"label": "Century Gothic",
+			"wikidata": "Q472836",
+			"aliases": [],
+			"explain": {
+				"standard": "Redrawn from Monotype's Twentieth Century, a Futura copy, so it fits ITC Avant Garde's spacing; it exists only as a digital font"
+			},
+			"link": "https://en.wikipedia.org/wiki/Century_Gothic",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Century Gothic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "corbel",
+			"label": "Corbel",
+			"wikidata": "Q246157",
+			"aliases": [],
+			"explain": {
+				"standard": "Jeremy Tankard's humanist sans-serif, another C-named Vista font made to look clean with ClearType's screen smoothing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Corbel_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Corbel (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "franklin-gothic",
+			"label": "Franklin Gothic",
+			"wikidata": "Q1424804",
+			"aliases": [
+				"Franklin Gothic Medium"
+			],
+			"explain": {
+				"standard": "A large family of plain, heavy sans-serifs from Morris Fuller Benton at American Type Founders in the early 1900s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Franklin_Gothic",
+			"facts": {},
+			"lookup": {
+				"wiki": "Franklin Gothic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lucida-sans-unicode",
+			"label": "Lucida Sans Unicode",
+			"wikidata": "Q713566",
+			"aliases": [],
+			"explain": {
+				"standard": "A Lucida sans-serif widened to carry the common characters of Unicode 1.0, including Greek, Cyrillic and Hebrew"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lucida_Sans_Unicode",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lucida Sans Unicode"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "news-gothic",
+			"label": "News Gothic",
+			"wikidata": "Q7019371",
+			"aliases": [
+				"News Gothic MT"
+			],
+			"explain": {
+				"standard": "Morris Fuller Benton's lighter cousin of Franklin Gothic, put out by American Type Founders in 1908"
+			},
+			"link": "https://en.wikipedia.org/wiki/News_Gothic",
+			"facts": {
+				"year": 1908
+			},
+			"lookup": {
+				"wiki": "News Gothic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "segoe",
+			"label": "Segoe",
+			"wikidata": "Q97189",
+			"aliases": [
+				"Segoe UI"
+			],
+			"explain": {
+				"standard": "Microsoft's house typeface: it sits in the company's logos and marketing, and its Segoe UI cut runs the text of many Microsoft apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segoe",
+			"facts": {},
+			"lookup": {
+				"wiki": "Segoe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tahoma",
+			"label": "Tahoma",
+			"wikidata": "Q910757",
+			"aliases": [],
+			"explain": {
+				"standard": "Matthew Carter drew it for Microsoft, which first handed it out with Office 97 alongside his Verdana"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tahoma_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tahoma (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trebuchet-ms",
+			"label": "Trebuchet MS",
+			"wikidata": "Q1631297",
+			"aliases": [
+				"Trebuchet"
+			],
+			"explain": {
+				"standard": "Vincent Connare's friendly 1996 sans-serif; the default look of Windows XP set its window titles in it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trebuchet_MS",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Trebuchet MS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "verdana",
+			"label": "Verdana",
+			"wikidata": "Q610791",
+			"aliases": [],
+			"explain": {
+				"standard": "Matthew Carter's wide, open screen font; its name comes from 'verdant', meaning green"
+			},
+			"link": "https://en.wikipedia.org/wiki/Verdana",
+			"facts": {},
+			"lookup": {
+				"wiki": "Verdana"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "calisto-mt",
+			"label": "Calisto MT",
+			"wikidata": "Q5021404",
+			"aliases": [
+				"Calisto"
+			],
+			"explain": {
+				"standard": "An old-style serif drawn for Monotype in 1986 by the British typographer Ron Carpenter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Calisto_MT",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Calisto MT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cambria",
+			"label": "Cambria",
+			"wikidata": "Q2300682",
+			"aliases": [
+				"Cambria Math"
+			],
+			"explain": {
+				"standard": "A sturdy serif by Dutch designer Jelle Bosma, made in 2004 to read well in small print and on screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cambria_(typeface)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Cambria (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "constantia",
+			"label": "Constantia",
+			"wikidata": "Q245923",
+			"aliases": [],
+			"explain": {
+				"standard": "John Hudson's serif, which takes cues from Eric Gill's Perpetua; work began in 2003 and it came out in 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/Constantia_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Constantia (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "georgia",
+			"label": "Georgia",
+			"wikidata": "Q246141",
+			"aliases": [],
+			"explain": {
+				"standard": "Matthew Carter's 1993 serif for Microsoft, made to stay elegant and legible on low-resolution screens and in small print"
+			},
+			"link": "https://en.wikipedia.org/wiki/Georgia_(typeface)",
+			"facts": {
+				"year": 1993
+			},
+			"lookup": {
+				"wiki": "Georgia (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lucida",
+			"label": "Lucida",
+			"wikidata": "Q267249",
+			"aliases": [
+				"Lucida Sans",
+				"Lucida Handwriting"
+			],
+			"explain": {
+				"standard": "Charles Bigelow and Kris Holmes drew this family to stay readable small or on rough screens; its name comes from 'lucid'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lucida",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Lucida"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "palatino",
+			"label": "Palatino",
+			"wikidata": "Q1093499",
+			"aliases": [
+				"Palatino Linotype"
+			],
+			"explain": {
+				"standard": "Hermann Zapf's open, flowing serif from 1949; Microsoft ships Linotype's version in every Windows since 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palatino",
+			"facts": {
+				"year": 1949
+			},
+			"lookup": {
+				"wiki": "Palatino"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "times-new-roman",
+			"label": "Times New Roman",
+			"wikidata": "Q213048",
+			"aliases": [
+				"Times",
+				"TNR"
+			],
+			"explain": {
+				"standard": "Conceived by Stanley Morison for The Times of London in 1931; it was Word's default font until Office 2007 swapped in Calibri"
+			},
+			"link": "https://en.wikipedia.org/wiki/Times_New_Roman",
+			"facts": {
+				"year": 1931
+			},
+			"lookup": {
+				"wiki": "Times New Roman"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bauhaus-93",
+			"label": "Bauhaus 93",
+			"wikidata": "Q4873486",
+			"aliases": [
+				"Bauhaus"
+			],
+			"explain": {
+				"standard": "Draws on Herbert Bayer's experimental Universal alphabet of 1925 and the look of the Bauhaus school"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bauhaus_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bauhaus (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "broadway",
+			"label": "Broadway",
+			"wikidata": "Q2012494",
+			"aliases": [],
+			"explain": {
+				"standard": "A showy Art Deco face of fat, high-contrast capitals that nods to the glamour of 1920s Hollywood"
+			},
+			"link": "https://en.wikipedia.org/wiki/Broadway_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Broadway (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "comic-sans",
+			"label": "Comic Sans",
+			"wikidata": "Q868492",
+			"aliases": [
+				"Comic Sans MS"
+			],
+			"explain": {
+				"standard": "Vincent Connare's 1994 comic-book lettering, made to give Microsoft software the casual tone of speech bubbles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Comic_Sans",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Comic Sans"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cooper-black",
+			"label": "Cooper Black",
+			"wikidata": "Q3311696",
+			"aliases": [],
+			"explain": {
+				"standard": "A very fat serif from 1922, drawn by Oswald Cooper as the heaviest weight of his Cooper Old Style"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cooper_Black",
+			"facts": {
+				"year": 1922
+			},
+			"lookup": {
+				"wiki": "Cooper Black"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "copperplate-gothic",
+			"label": "Copperplate Gothic",
+			"wikidata": "Q5168849",
+			"aliases": [
+				"Copperplate"
+			],
+			"explain": {
+				"standard": "Frederic Goudy drew it for American Type Founders, which began producing it in 1901"
+			},
+			"link": "https://en.wikipedia.org/wiki/Copperplate_Gothic",
+			"facts": {
+				"year": 1901
+			},
+			"lookup": {
+				"wiki": "Copperplate Gothic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freestyle-script",
+			"label": "Freestyle Script",
+			"wikidata": "Q45807000",
+			"aliases": [],
+			"explain": {
+				"standard": "A loose handwriting script by Colin Brignall and Martin Wait for Letraset, with a bold added in 1986"
+			},
+			"link": "https://en.wikipedia.org/wiki/Freestyle_Script",
+			"facts": {},
+			"lookup": {
+				"wiki": "Freestyle Script"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gabriola",
+			"label": "Gabriola",
+			"wikidata": "Q16993899",
+			"aliases": [],
+			"explain": {
+				"standard": "John Hudson's flourished display font for Microsoft, named after an island off the coast of British Columbia"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gabriola_(typeface)",
+			"facts": {
+				"namedAfter": "Gabriola Island"
+			},
+			"lookup": {
+				"wiki": "Gabriola (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harlow-solid",
+			"label": "Harlow Solid",
+			"wikidata": "Q28454917",
+			"aliases": [
+				"Harlow",
+				"Harlow Solid Italic"
+			],
+			"explain": {
+				"standard": "Colin Brignall's display face for Letraset, inspired by the Streamline Moderne lettering of the 1930s and 1940s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harlow_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Harlow (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "impact",
+			"label": "Impact",
+			"wikidata": "Q246115",
+			"aliases": [],
+			"explain": {
+				"standard": "Geoffrey Lee's heavy 1965 sans-serif from Sheffield's Stephenson Blake foundry, in Windows since 98"
+			},
+			"link": "https://en.wikipedia.org/wiki/Impact_(typeface)",
+			"facts": {
+				"year": 1965
+			},
+			"lookup": {
+				"wiki": "Impact (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "westminster",
+			"label": "Westminster",
+			"wikidata": "Q16948503",
+			"aliases": [],
+			"explain": {
+				"standard": "A display face shaped like the numbers printed on bank cheques for machines to read, drawn by Leo Maggs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Westminster_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Westminster (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cascadia-code",
+			"label": "Cascadia Code",
+			"wikidata": "Q76436242",
+			"aliases": [
+				"Cascadia Mono"
+			],
+			"explain": {
+				"standard": "A free coding font made for Windows Terminal and included in Windows 11; it swaps common character combinations for single ligature shapes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cascadia_Code",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cascadia Code"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "consolas",
+			"label": "Consolas",
+			"wikidata": "Q1127456",
+			"aliases": [],
+			"explain": {
+				"standard": "Lucas de Groot's monospaced font, meant to replace Courier New, and its zero carries a slash, unlike the other Vista fonts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Consolas",
+			"facts": {},
+			"lookup": {
+				"wiki": "Consolas"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "courier-new",
+			"label": "Courier New",
+			"wikidata": "Q515301",
+			"aliases": [
+				"Courier"
+			],
+			"explain": {
+				"standard": "Typewriter-style letters of equal width, drawn by Howard Kettler for IBM in the 1950s and free for anyone to copy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Courier_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Courier (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fixedsys",
+			"label": "Fixedsys",
+			"wikidata": "Q920050",
+			"aliases": [],
+			"explain": {
+				"standard": "The oldest font in Windows: the blocky face the first two versions used for system text, then just called System"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fixedsys",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fixedsys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminal",
+			"label": "Terminal",
+			"wikidata": "Q765466",
+			"aliases": [],
+			"explain": {
+				"standard": "A small bitmap font with slashed zeros that mimics MS-DOS text; the Command Prompt used it up to Windows 7"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminal_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Terminal (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ocr-a",
+			"label": "OCR-A",
+			"wikidata": "Q682579",
+			"aliases": [
+				"OCR A Extended"
+			],
+			"explain": {
+				"standard": "Simple thick strokes let early character-reading machines and people both read this 1966 font"
+			},
+			"link": "https://en.wikipedia.org/wiki/OCR-A",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "OCR-A"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-sans-serif",
+			"label": "Microsoft Sans Serif",
+			"wikidata": "Q1881903",
+			"aliases": [
+				"MS Sans Serif"
+			],
+			"explain": {
+				"standard": "A scalable TrueType version of the bitmap MS Sans Serif, drawn to match it and shipped from Windows 2000; it resembles Arial"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Sans_Serif",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft Sans Serif"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ebrima",
+			"label": "Ebrima",
+			"wikidata": "Q5332057",
+			"aliases": [],
+			"explain": {
+				"standard": "Microsoft's font for African writing systems, added in Windows 7, with a Latin alphabet based on Segoe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ebrima_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ebrima (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nyala",
+			"label": "Nyala",
+			"wikidata": "Q7070815",
+			"aliases": [],
+			"explain": {
+				"standard": "A font for Latin and Ethiopic script based on Sylfaen and named after the mountain nyala"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nyala_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nyala (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sylfaen",
+			"label": "Sylfaen",
+			"wikidata": "Q1892757",
+			"aliases": [],
+			"explain": {
+				"standard": "A multi-script serif by John Hudson and Geraldine Wade whose name is Welsh for 'foundation'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sylfaen_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sylfaen (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marlett",
+			"label": "Marlett",
+			"wikidata": "Q6771774",
+			"aliases": [],
+			"explain": {
+				"standard": "Windows draws its close, minimise and maximise buttons from the glyphs of this icon font, in use since Windows 95"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marlett",
+			"facts": {},
+			"lookup": {
+				"wiki": "Marlett"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "symbol",
+			"label": "Symbol",
+			"wikidata": "Q187829",
+			"aliases": [],
+			"explain": {
+				"standard": "Holds the Greek alphabet and common maths signs; it was among the four fonts built into every PostScript printer, from the 1985 LaserWriter"
+			},
+			"link": "https://en.wikipedia.org/wiki/Symbol_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Symbol (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webdings",
+			"label": "Webdings",
+			"wikidata": "Q1815347",
+			"aliases": [],
+			"explain": {
+				"standard": "A set of little pictures instead of letters, shipped with Internet Explorer 4 in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Webdings",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Webdings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wingdings",
+			"label": "Wingdings",
+			"wikidata": "Q958410",
+			"aliases": [],
+			"explain": {
+				"standard": "Microsoft's 1990 pictograph font, turning typed letters into arrows, stars and other symbols built from Lucida Icons"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wingdings",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Wingdings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "euphemia",
+			"label": "Euphemia",
+			"wikidata": "Q17002578",
+			"aliases": [
+				"Euphemia UCAS"
+			],
+			"explain": {
+				"standard": "A sans-serif made for the syllabic scripts of Canada's Indigenous languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Euphemia_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Euphemia (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-yahei",
+			"label": "Microsoft YaHei",
+			"wikidata": "Q873367",
+			"aliases": [
+				"YaHei"
+			],
+			"explain": {
+				"standard": "A clean Chinese sans-serif made by Founder Electronics and Monotype for Microsoft, with characters drawn by designer Li Qi"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_YaHei",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft YaHei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-jhenghei",
+			"label": "Microsoft JhengHei",
+			"wikidata": "Q870930",
+			"aliases": [
+				"JhengHei"
+			],
+			"explain": {
+				"standard": "Windows' Traditional Chinese sans-serif, following the standard forms set by Taiwan's Ministry of Education"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_JhengHei",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microsoft JhengHei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dotum",
+			"label": "Dotum",
+			"wikidata": "Q3336008",
+			"aliases": [],
+			"explain": {
+				"standard": "A Korean sans-serif whose Latin letters look like Helvetica, supplied with Windows from Vista"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dotum",
+			"facts": {},
+			"lookup": {
+				"wiki": "Dotum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "malgun-gothic",
+			"label": "Malgun Gothic",
+			"wikidata": "Q3281059",
+			"aliases": [],
+			"explain": {
+				"standard": "Sandoll Communications' Korean sans-serif, which took over from Dotum and Gulim as Windows' default Korean font from Vista"
+			},
+			"link": "https://en.wikipedia.org/wiki/Malgun_Gothic",
+			"facts": {},
+			"lookup": {
+				"wiki": "Malgun Gothic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "meiryo",
+			"label": "Meiryo",
+			"wikidata": "Q873380",
+			"aliases": [],
+			"explain": {
+				"standard": "A Japanese sans-serif that replaced MS Gothic as the default Japanese system font from Windows Vista"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meiryo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Meiryo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nirmala-ui",
+			"label": "Nirmala UI",
+			"wikidata": "Q19858353",
+			"aliases": [
+				"Nirmala"
+			],
+			"explain": {
+				"standard": "Tiro Typeworks' interface font for the scripts of India, brought in with Windows 8"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nirmala_UI",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nirmala UI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "american-typewriter",
+			"label": "American Typewriter",
+			"wikidata": "Q4745296",
+			"aliases": [],
+			"explain": {
+				"standard": "A 1974 slab serif based on typewriter lettering, though its letters vary in width unlike a real typewriter's"
+			},
+			"link": "https://en.wikipedia.org/wiki/American_Typewriter",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "American Typewriter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "athelas",
+			"label": "Athelas",
+			"wikidata": "Q28441321",
+			"aliases": [],
+			"explain": {
+				"standard": "A serif for book text from TypeTogether; its name is a healing herb from Tolkien's Middle-earth books"
+			},
+			"link": "https://en.wikipedia.org/wiki/Athelas_(typeface)",
+			"facts": {
+				"year": 2008,
+				"namedAfter": "a healing herb in The Lord of the Rings"
+			},
+			"lookup": {
+				"wiki": "Athelas (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "baskerville",
+			"label": "Baskerville",
+			"wikidata": "Q768857",
+			"aliases": [],
+			"explain": {
+				"standard": "John Baskerville's 1757 refinement of old-style type, cut in metal by John Handy in Birmingham"
+			},
+			"link": "https://en.wikipedia.org/wiki/Baskerville",
+			"facts": {
+				"year": 1757
+			},
+			"lookup": {
+				"wiki": "Baskerville"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cochin",
+			"label": "Cochin",
+			"wikidata": "Q5139303",
+			"aliases": [],
+			"explain": {
+				"standard": "Georges Peignot's 1912 serif, modelled on 18th-century engravings by the artist whose name it carries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cochin_(typeface)",
+			"facts": {
+				"year": 1912,
+				"namedAfter": "Charles-Nicolas Cochin"
+			},
+			"lookup": {
+				"wiki": "Cochin (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charter",
+			"label": "Charter",
+			"wikidata": "Q1067806",
+			"aliases": [
+				"Bitstream Charter"
+			],
+			"explain": {
+				"standard": "Matthew Carter's 1987 serif for Bitstream, based on the 18th-century letters of Pierre-Simon Fournier"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bitstream_Charter",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "Bitstream Charter"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bodoni",
+			"label": "Bodoni",
+			"wikidata": "Q833029",
+			"aliases": [
+				"Bodoni 72"
+			],
+			"explain": {
+				"standard": "Serif faces with extreme thick-and-thin contrast, drawn from the late 1700s by Giambattista Bodoni and revived many times since"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bodoni",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bodoni"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "didot",
+			"label": "Didot",
+			"wikidata": "Q933861",
+			"aliases": [],
+			"explain": {
+				"standard": "A group of sharply contrasting Didone serifs that take their name from a French dynasty of printers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Didot_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Didot (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hoefler-text",
+			"label": "Hoefler Text",
+			"wikidata": "Q1622796",
+			"aliases": [],
+			"explain": {
+				"standard": "Jonathan Hoefler's serif that Apple released in 1991 to show off its new type technologies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hoefler_Text",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Hoefler Text"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iowan-old-style",
+			"label": "Iowan Old Style",
+			"wikidata": "Q24964238",
+			"aliases": [],
+			"explain": {
+				"standard": "John Downer's old-style serif, released by Bitstream in 1991"
+			},
+			"link": "https://en.wikipedia.org/wiki/Iowan_Old_Style",
+			"facts": {
+				"year": 1991
+			},
+			"lookup": {
+				"wiki": "Iowan Old Style"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stix-fonts",
+			"label": "STIX Fonts",
+			"wikidata": "Q7394748",
+			"aliases": [
+				"STIX"
+			],
+			"explain": {
+				"standard": "Open-source maths symbols and alphabets sponsored by science publishers so papers can be typeset; Apple has shipped it since OS X Lion"
+			},
+			"link": "https://en.wikipedia.org/wiki/STIX_Fonts_project",
+			"facts": {},
+			"lookup": {
+				"wiki": "STIX Fonts project"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockwell",
+			"label": "Rockwell",
+			"wikidata": "Q830067",
+			"aliases": [],
+			"explain": {
+				"standard": "Monotype's 1934 slab serif of even stroke weight, with a serif on top of the capital A"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockwell_(typeface)",
+			"facts": {
+				"year": 1934
+			},
+			"lookup": {
+				"wiki": "Rockwell (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "avenir",
+			"label": "Avenir",
+			"wikidata": "Q505337",
+			"aliases": [
+				"Avenir Next",
+				"Avenir Book"
+			],
+			"explain": {
+				"standard": "Adrian Frutiger's geometric sans-serif for Linotype, released in 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Avenir_(typeface)",
+			"facts": {
+				"year": 1988
+			},
+			"lookup": {
+				"wiki": "Avenir (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "futura",
+			"label": "Futura",
+			"wikidata": "Q247686",
+			"aliases": [],
+			"explain": {
+				"standard": "Paul Renner's 1927 geometric sans-serif, built from circles and straight lines in the spirit of the Bauhaus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Futura_(typeface)",
+			"facts": {
+				"year": 1927
+			},
+			"lookup": {
+				"wiki": "Futura (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "geneva",
+			"label": "Geneva",
+			"wikidata": "Q622571",
+			"aliases": [],
+			"explain": {
+				"standard": "Susan Kare's sans-serif, one of the oldest fonts on Macintosh systems, which began as a bitmap font"
+			},
+			"link": "https://en.wikipedia.org/wiki/Geneva_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Geneva (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gill-sans",
+			"label": "Gill Sans",
+			"wikidata": "Q255886",
+			"aliases": [],
+			"explain": {
+				"standard": "Eric Gill's 1928 sans-serif, based on Edward Johnston's lettering for the London Underground"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gill_Sans",
+			"facts": {
+				"year": 1928
+			},
+			"lookup": {
+				"wiki": "Gill Sans"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "graphik",
+			"label": "Graphik",
+			"wikidata": "Q29365095",
+			"aliases": [],
+			"explain": {
+				"standard": "Christian Schwartz's 2009 sans-serif, of which eighteen styles come with macOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graphik",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Graphik"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "helvetica",
+			"label": "Helvetica",
+			"wikidata": "Q504745",
+			"aliases": [
+				"Helvetica Neue",
+				"Neue Helvetica"
+			],
+			"explain": {
+				"standard": "The Swiss sans-serif Max Miedinger drew in the 1950s, first named Neue Haas Grotesk"
+			},
+			"link": "https://en.wikipedia.org/wiki/Helvetica",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "Helvetica"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lucida-grande",
+			"label": "Lucida Grande",
+			"wikidata": "Q2560024",
+			"aliases": [],
+			"explain": {
+				"standard": "The Lucida face behind the menus and windows of Mac OS X and macOS from 2000 to 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lucida_Grande",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lucida Grande"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "myriad",
+			"label": "Myriad",
+			"wikidata": "Q246119",
+			"aliases": [
+				"Myriad Pro"
+			],
+			"explain": {
+				"standard": "Robert Slimbach and Carol Twombly's neutral, all-purpose sans-serif for Adobe, and Apple's corporate font from 2002 to 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Myriad_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Myriad (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "noto",
+			"label": "Noto",
+			"wikidata": "Q16948181",
+			"aliases": [
+				"Noto Sans",
+				"Noto Serif"
+			],
+			"explain": {
+				"standard": "A free family of over a hundred fonts built to cover all the scripts in Unicode"
+			},
+			"link": "https://en.wikipedia.org/wiki/Noto_fonts",
+			"facts": {},
+			"lookup": {
+				"wiki": "Noto fonts"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pt-sans",
+			"label": "PT Sans",
+			"wikidata": "Q206584",
+			"aliases": [
+				"PT Serif",
+				"PT Mono",
+				"PT Fonts"
+			],
+			"explain": {
+				"standard": "Free fonts made to mark 300 years since Peter the Great's spelling reform, covering the Cyrillic of Russia's minority languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/PT_Fonts",
+			"facts": {},
+			"lookup": {
+				"wiki": "PT Fonts"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "optima",
+			"label": "Optima",
+			"wikidata": "Q1091875",
+			"aliases": [],
+			"explain": {
+				"standard": "Hermann Zapf's humanist sans-serif of 1958, from the Stempel foundry in Frankfurt"
+			},
+			"link": "https://en.wikipedia.org/wiki/Optima",
+			"facts": {
+				"year": 1958
+			},
+			"lookup": {
+				"wiki": "Optima"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "san-francisco",
+			"label": "San Francisco",
+			"wikidata": "Q18628928",
+			"aliases": [
+				"SF Pro",
+				"SF Mono",
+				"SF Compact"
+			],
+			"explain": {
+				"standard": "Apple's own typeface, shown to developers in 2014, drawing on both Helvetica and FF DIN"
+			},
+			"link": "https://en.wikipedia.org/wiki/San_Francisco_(sans-serif_typeface)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "San Francisco (sans-serif typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seravek",
+			"label": "Seravek",
+			"wikidata": "Q28127167",
+			"aliases": [],
+			"explain": {
+				"standard": "Eric Olson's 2007 humanist sans-serif, with an italic that follows handwriting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seravek",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Seravek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "skia",
+			"label": "Skia",
+			"wikidata": "Q7534970",
+			"aliases": [],
+			"explain": {
+				"standard": "Matthew Carter's 1994 Apple font; its name is Greek for 'shadow', after the stone-carved letters that inspired it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Skia_(typeface)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Skia (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "andale-mono",
+			"label": "Andale Mono",
+			"wikidata": "Q489678",
+			"aliases": [],
+			"explain": {
+				"standard": "Steve Matteson's monospaced font for terminals and coding, first made for an Apple and IBM project called Taligent"
+			},
+			"link": "https://en.wikipedia.org/wiki/Andalé_Mono",
+			"facts": {},
+			"lookup": {
+				"wiki": "Andalé Mono"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "menlo",
+			"label": "Menlo",
+			"wikidata": "Q6817145",
+			"aliases": [],
+			"explain": {
+				"standard": "The coding font that took over from Monaco in Mac OS X Snow Leopard, based on the open-source Bitstream Vera"
+			},
+			"link": "https://en.wikipedia.org/wiki/Menlo_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Menlo (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "monaco",
+			"label": "Monaco",
+			"wikidata": "Q246407",
+			"aliases": [],
+			"explain": {
+				"standard": "A coding font on every Macintosh since 1984, with a zero and a letter O that are easy to tell apart"
+			},
+			"link": "https://en.wikipedia.org/wiki/Monaco_(typeface)",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Monaco (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brush-script",
+			"label": "Brush Script",
+			"wikidata": "Q2178998",
+			"aliases": [
+				"Brush Script MT"
+			],
+			"explain": {
+				"standard": "Robert E. Smith's 1942 connected script, meant to look like strokes of an ink brush"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brush_Script",
+			"facts": {
+				"year": 1942
+			},
+			"lookup": {
+				"wiki": "Brush Script"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "papyrus",
+			"label": "Papyrus",
+			"wikidata": "Q4816790",
+			"aliases": [],
+			"explain": {
+				"standard": "Chris Costello's rough-edged 1983 face for Letraset, meant to look as if written on papyrus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Papyrus_(typeface)",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Papyrus (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zapfino",
+			"label": "Zapfino",
+			"wikidata": "Q147359",
+			"aliases": [],
+			"explain": {
+				"standard": "Hermann Zapf's 1998 calligraphy font, built on an alphabet he penned in 1944 and rich in ligatures"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zapfino",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Zapfino"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-color-emoji",
+			"label": "Apple Color Emoji",
+			"wikidata": "Q4781145",
+			"aliases": [
+				"Emoji font"
+			],
+			"explain": {
+				"standard": "The full-colour font Apple devices use to draw emoji characters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Color_Emoji",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apple Color Emoji"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zapf-dingbats",
+			"label": "Zapf Dingbats",
+			"wikidata": "Q8066397",
+			"aliases": [
+				"ITC Zapf Dingbats",
+				"Dingbats"
+			],
+			"explain": {
+				"standard": "Hermann Zapf's 1978 collection of ornaments and symbols, picked from over 1,200 of his sketches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zapf_Dingbats",
+			"facts": {
+				"year": 1978
+			},
+			"lookup": {
+				"wiki": "Zapf Dingbats"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chicago",
+			"label": "Chicago",
+			"wikidata": "Q1071816",
+			"aliases": [],
+			"explain": {
+				"standard": "Susan Kare's Mac interface font from 1984 to 1997, also seen on early iPods"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chicago_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chicago (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "charcoal-font",
+			"label": "Charcoal",
+			"wikidata": "Q2340303",
+			"aliases": [],
+			"explain": {
+				"standard": "David Berlow's menu font for Mac OS 8 and 9, which replaced Chicago"
+			},
+			"link": "https://en.wikipedia.org/wiki/Charcoal_(typeface)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Charcoal (typeface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hiragino",
+			"label": "Hiragino",
+			"wikidata": "Q4399673",
+			"aliases": [],
+			"explain": {
+				"standard": "A family of Japanese typefaces, from serif Mincho to round Maru Gothic, sold since 1993 and built into Apple systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hiragino",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hiragino"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zapf-chancery",
+			"label": "Zapf Chancery",
+			"wikidata": "Q5974730",
+			"aliases": [
+				"ITC Zapf Chancery"
+			],
+			"explain": {
+				"standard": "Hermann Zapf's calligraphic script, one of three of his typefaces shipped with Mac OS"
+			},
+			"link": "https://en.wikipedia.org/wiki/ITC_Zapf_Chancery",
+			"facts": {},
+			"lookup": {
+				"wiki": "ITC Zapf Chancery"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "book-antiqua",
+			"label": "Book Antiqua",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Monotype's near-copy of Palatino; Microsoft kept it in Office because too many documents already used it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palatino#Book_Antiqua",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "segoe-print",
+			"label": "Segoe Print",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A handwriting font modelled on a Monotype employee's own writing; Windows Movie Maker used it for titles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segoe#Other_Segoe_fonts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "segoe-script",
+			"label": "Segoe Script",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Modelled on the same person's handwriting as Segoe Print but with the long strokes of joined-up cursive"
+			},
+			"link": "https://en.wikipedia.org/wiki/Segoe#Other_Segoe_fonts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lucida-console",
+			"label": "Lucida Console",
+			"wikidata": "Q114084792",
+			"aliases": [],
+			"explain": {
+				"standard": "Notepad's default font from Windows 2000 to 7, which also drew the text of the infamous blue crash screen from XP to 7"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lucida#Lucida_Console",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arial-black",
+			"label": "Arial Black",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A very heavy Arial whose thickness traces back to a pixel design where bold meant doubling strokes from one pixel to two"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arial#Arial_variants",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bahnschrift",
+			"label": "Bahnschrift",
+			"wikidata": "Q56297967",
+			"aliases": [],
+			"explain": {
+				"standard": "Microsoft's first variable font, released in 2016 as a rebuild of the German DIN 1451 signage lettering, with weights that slide smoothly"
+			},
+			"link": "https://en.wikipedia.org/wiki/DIN_1451#Commercial",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "big-caslon",
+			"label": "Big Caslon",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Matthew Carter's 1994 look at the giant display sizes of Caslon type, meant for use at 18 points and above"
+			},
+			"link": "https://en.wikipedia.org/wiki/Caslon#Big_Caslon_(1994)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

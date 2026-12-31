@@ -1,0 +1,276 @@
+{
+	"id": "s-storage-medium",
+	"round": "standard",
+	"track": "gadgets",
+	"text": "Name a way computers have stored data",
+	"scope": "A named kind of storage medium, drive or memory that a computer has used to keep data, from punched cards and tape to disks, optical discs, flash and memory chips; a service, a file system or format, a way of arranging many drives, a unit of data and a card or label made for payments or sound and video alone do not count.",
+	"set": "storage-media",
+	"only": null,
+	"help": "Anything that has held a computer's data. A file format or app does not count.",
+	"affixes": [
+		"storage",
+		"device",
+		"devices",
+		"medium",
+		"media",
+		"data",
+		"computer",
+		"computers",
+		"digital",
+		"electronic"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"hard-disk-drive": [
+			"External hard drive",
+			"Winchester drive"
+		],
+		"ssd": [
+			"SSD drive",
+			"Solid state disk",
+			"Solid state drive",
+			"M.2",
+			"M.2 SSD"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "cloud-storage",
+			"forms": [
+				"cloud",
+				"the cloud",
+				"cloud storage",
+				"google drive",
+				"dropbox",
+				"icloud",
+				"onedrive",
+				"aws s3",
+				"s3"
+			],
+			"reason": "A service that keeps your files on other people's computers, reached over the internet; it is a place to keep data, not hardware",
+			"duringPlay": true
+		},
+		{
+			"id": "arrays-and-servers",
+			"forms": [
+				"raid",
+				"nas",
+				"san",
+				"network attached storage",
+				"storage area network",
+				"disk array",
+				"server",
+				"file server",
+				"data center",
+				"data centre"
+			],
+			"reason": "A way of grouping drives, or a box or network that holds many of them; it arranges storage rather than being a kind of medium",
+			"duringPlay": true
+		},
+		{
+			"id": "file-systems",
+			"forms": [
+				"ntfs",
+				"fat",
+				"fat32",
+				"exfat",
+				"ext4",
+				"apfs",
+				"hfs",
+				"file system",
+				"filesystem"
+			],
+			"reason": "A set of rules for laying out files on a device; it decides how data is organised, not what it is kept on",
+			"duringPlay": true
+		},
+		{
+			"id": "archive-formats",
+			"forms": [
+				"zip file",
+				"zipfile",
+				"rar",
+				"7z",
+				"tar",
+				"archive",
+				"compression"
+			],
+			"reason": "A way of packing files into one smaller file; it changes how data is written down, not where it is kept",
+			"duringPlay": true
+		},
+		{
+			"id": "databases",
+			"forms": [
+				"database",
+				"databases",
+				"sql",
+				"mysql",
+				"nosql",
+				"spreadsheet",
+				"excel",
+				"data lake",
+				"data warehouse"
+			],
+			"reason": "Software that organises records so they can be searched and updated; the records still have to sit on some device",
+			"duringPlay": true
+		},
+		{
+			"id": "card-and-label-codes",
+			"forms": [
+				"magnetic stripe",
+				"mag stripe",
+				"magstripe",
+				"credit card",
+				"barcode",
+				"qr code",
+				"rfid",
+				"nfc",
+				"smart card",
+				"sim card",
+				"sim",
+				"sim cards"
+			],
+			"reason": "Marks, stripes, chips or tags that a scanner or phone reads for small codes such as an account number; not a computer's own storage",
+			"duringPlay": true
+		},
+		{
+			"id": "sound-and-video-formats",
+			"forms": [
+				"vhs",
+				"betamax",
+				"laserdisc",
+				"laser disc",
+				"vinyl",
+				"record",
+				"gramophone",
+				"8 track",
+				"eight track"
+			],
+			"reason": "Formats made for sound or video; they were not built to hold a computer's data",
+			"duringPlay": true
+		},
+		{
+			"id": "whole-idea",
+			"forms": [
+				"memory",
+				"computer memory",
+				"storage",
+				"data storage",
+				"disk",
+				"disc",
+				"disk drive",
+				"drive",
+				"storage device",
+				"memory device",
+				"external drive",
+				"media"
+			],
+			"reason": "These words name the whole idea of keeping data; the answer wanted is one particular kind of medium or device",
+			"duringPlay": true
+		},
+		{
+			"id": "whole-machines",
+			"forms": [
+				"computer",
+				"laptop",
+				"pc",
+				"desktop",
+				"phone",
+				"smartphone",
+				"iphone",
+				"tablet",
+				"mainframe"
+			],
+			"reason": "A whole machine, which holds storage inside it; the answer wanted is one kind of part or medium",
+			"duringPlay": true
+		},
+		{
+			"id": "swap-and-buffers",
+			"forms": [
+				"virtual memory",
+				"swap",
+				"swap space",
+				"pagefile",
+				"buffer",
+				"stack",
+				"heap"
+			],
+			"reason": "Tricks software uses to borrow space or smooth the flow of data; they use storage rather than being a kind of it",
+			"duringPlay": true
+		},
+		{
+			"id": "units-and-binary",
+			"forms": [
+				"bit",
+				"bits",
+				"byte",
+				"bytes",
+				"kilobyte",
+				"megabyte",
+				"gigabyte",
+				"terabyte",
+				"binary",
+				"zeros and ones",
+				"0s and 1s"
+			],
+			"reason": "Ways to write or count data; they say how much or how it is written, not where it is kept",
+			"duringPlay": true
+		},
+		{
+			"id": "makers",
+			"forms": [
+				"seagate",
+				"western digital",
+				"wd",
+				"sandisk",
+				"samsung",
+				"kingston",
+				"crucial",
+				"toshiba",
+				"micron",
+				"intel",
+				"ibm",
+				"sony",
+				"iomega",
+				"maxtor",
+				"hitachi"
+			],
+			"reason": "A company that makes storage products; the answer wanted is one kind of medium or device, not a maker",
+			"duringPlay": true
+		},
+		{
+			"id": "before-computers",
+			"forms": [
+				"microfiche",
+				"microfilm",
+				"stone tablet",
+				"stone tablets",
+				"clay tablet",
+				"clay tablets",
+				"abacus",
+				"paper",
+				"the internet",
+				"internet"
+			],
+			"reason": "Other ways of keeping records or counting, or a network; none is the particular medium or device a computer keeps its data on",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"commodore-datasette",
+		"williams-tube",
+		"core-rope-memory"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

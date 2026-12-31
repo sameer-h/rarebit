@@ -1,0 +1,292 @@
+{
+	"set": "peripherals",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"keyboard": {
+			"langs": 130,
+			"views": 177786,
+			"so": null,
+			"links": null
+		},
+		"touchpad": {
+			"langs": 45,
+			"views": 41202,
+			"so": null,
+			"links": null
+		},
+		"trackball": {
+			"langs": 37,
+			"views": 36084,
+			"so": null,
+			"links": null
+		},
+		"joystick": {
+			"langs": 61,
+			"views": 54294,
+			"so": null,
+			"links": null
+		},
+		"gamepad": {
+			"langs": 41,
+			"views": 34854,
+			"so": null,
+			"links": null
+		},
+		"racing-wheel": {
+			"langs": 17,
+			"views": 7026,
+			"so": null,
+			"links": null
+		},
+		"graphics-tablet": {
+			"langs": 49,
+			"views": 36444,
+			"so": null,
+			"links": null
+		},
+		"stylus": {
+			"langs": 26,
+			"views": 19554,
+			"so": null,
+			"links": null
+		},
+		"light-pen": {
+			"langs": 41,
+			"views": 18312,
+			"so": null,
+			"links": null
+		},
+		"touchscreen": {
+			"langs": 81,
+			"views": 118722,
+			"so": null,
+			"links": null
+		},
+		"scanner": {
+			"langs": 84,
+			"views": 79272,
+			"so": null,
+			"links": null
+		},
+		"barcode-reader": {
+			"langs": 34,
+			"views": 27102,
+			"so": null,
+			"links": null
+		},
+		"3d-scanner": {
+			"langs": 23,
+			"views": 8382,
+			"so": null,
+			"links": null
+		},
+		"fingerprint-scanner": {
+			"langs": 19,
+			"views": 13848,
+			"so": null,
+			"links": null
+		},
+		"webcam": {
+			"langs": 73,
+			"views": 99048,
+			"so": null,
+			"links": null
+		},
+		"microphone": {
+			"langs": 106,
+			"views": 164718,
+			"so": null,
+			"links": null
+		},
+		"digital-camera": {
+			"langs": 72,
+			"views": 113790,
+			"so": null,
+			"links": null
+		},
+		"eye-tracker": {
+			"langs": 24,
+			"views": 25272,
+			"so": null,
+			"links": null
+		},
+		"midi-controller": {
+			"langs": 11,
+			"views": 15984,
+			"so": null,
+			"links": null
+		},
+		"numeric-keypad": {
+			"langs": 20,
+			"views": 33144,
+			"so": null,
+			"links": null
+		},
+		"card-reader": {
+			"langs": 22,
+			"views": 9414,
+			"so": null,
+			"links": null
+		},
+		"vr-headset": {
+			"langs": 28,
+			"views": 66432,
+			"so": null,
+			"links": null
+		},
+		"printer": {
+			"langs": 111,
+			"views": 66186,
+			"so": null,
+			"links": null
+		},
+		"3d-printer": {
+			"langs": 18,
+			"views": 7644,
+			"so": null,
+			"links": null
+		},
+		"plotter": {
+			"langs": 48,
+			"views": 28584,
+			"so": null,
+			"links": null
+		},
+		"inkjet-printer": {
+			"langs": 39,
+			"views": 6744,
+			"so": null,
+			"links": null
+		},
+		"laser-printer": {
+			"langs": 47,
+			"views": 9156,
+			"so": null,
+			"links": null
+		},
+		"dot-matrix-printer": {
+			"langs": 33,
+			"views": 41790,
+			"so": null,
+			"links": null
+		},
+		"thermal-printer": {
+			"langs": 9,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"label-printer": {
+			"langs": 12,
+			"views": 6084,
+			"so": null,
+			"links": null
+		},
+		"multifunction-printer": {
+			"langs": 28,
+			"views": 9354,
+			"so": null,
+			"links": null
+		},
+		"speakers": {
+			"langs": 25,
+			"views": 13680,
+			"so": null,
+			"links": null
+		},
+		"headphones": {
+			"langs": 66,
+			"views": 114042,
+			"so": null,
+			"links": null
+		},
+		"headset": {
+			"langs": 24,
+			"views": 9582,
+			"so": null,
+			"links": null
+		},
+		"projector": {
+			"langs": 40,
+			"views": 14946,
+			"so": null,
+			"links": null
+		},
+		"external-hard-drive": {
+			"langs": 6,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"modem": {
+			"langs": 81,
+			"views": 116640,
+			"so": null,
+			"links": null
+		},
+		"router": {
+			"langs": 90,
+			"views": 89454,
+			"so": null,
+			"links": null
+		},
+		"usb-hub": {
+			"langs": 28,
+			"views": 15786,
+			"so": null,
+			"links": null
+		},
+		"docking-station": {
+			"langs": 22,
+			"views": 14562,
+			"so": null,
+			"links": null
+		},
+		"kvm-switch": {
+			"langs": 34,
+			"views": 57744,
+			"so": null,
+			"links": null
+		},
+		"digital-pen": {
+			"langs": 19,
+			"views": 10206,
+			"so": null,
+			"links": null
+		},
+		"mouse": {
+			"langs": 138,
+			"views": 200280,
+			"so": null,
+			"links": null
+		},
+		"monitor": {
+			"langs": 103,
+			"views": 119760,
+			"so": null,
+			"links": null
+		},
+		"usb-flash-drive": {
+			"langs": 85,
+			"views": 156048,
+			"so": null,
+			"links": null
+		},
+		"memory-card": {
+			"langs": 63,
+			"views": 37482,
+			"so": null,
+			"links": null
+		},
+		"sd-card": {
+			"langs": 43,
+			"views": 262974,
+			"so": null,
+			"links": null
+		}
+	}
+}

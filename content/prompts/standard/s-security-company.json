@@ -1,0 +1,218 @@
+{
+	"id": "s-security-company",
+	"round": "standard",
+	"track": "companies",
+	"text": "Name an antivirus or computer security company",
+	"scope": "A company whose own article calls it a cybersecurity, computer security, internet security or antivirus company, or a maker of security software, old or new; a single product or brand does not count.",
+	"set": "security-companies",
+	"only": null,
+	"help": "A firm that makes antivirus or security software. A product alone does not count.",
+	"affixes": [
+		"company",
+		"companies",
+		"corporation",
+		"corp",
+		"inc",
+		"incorporated",
+		"ltd",
+		"limited",
+		"llc",
+		"co",
+		"group",
+		"holdings",
+		"plc",
+		"software",
+		"security",
+		"cybersecurity",
+		"antivirus",
+		"anti-virus",
+		"internet",
+		"technologies",
+		"technology",
+		"networks",
+		"labs",
+		"lab",
+		"systems",
+		"solutions",
+		"ag",
+		"gmbh"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "windows-defender",
+			"forms": [
+				"microsoft defender",
+				"windows defender",
+				"defender",
+				"microsoft security essentials",
+				"windows security",
+				"windows firewall",
+				"mse"
+			],
+			"reason": "The protection built into Windows; it is a feature of an operating system, not a company that sells security",
+			"duringPlay": true
+		},
+		{
+			"id": "open-source-scanners",
+			"forms": [
+				"clamav",
+				"clam av",
+				"clamwin",
+				"clamtk"
+			],
+			"reason": "A free, open-source virus scanner; it is a program that anyone can use, not a company",
+			"duringPlay": true
+		},
+		{
+			"id": "testing-sites",
+			"forms": [
+				"virustotal",
+				"virus total",
+				"av-test",
+				"av test",
+				"av-comparatives",
+				"av comparatives"
+			],
+			"reason": "A site or lab that checks files with other makers' antivirus programs or tests them; it does not make one itself",
+			"duringPlay": true
+		},
+		{
+			"id": "network-gear",
+			"forms": [
+				"cisco",
+				"cisco systems",
+				"juniper",
+				"juniper networks",
+				"cisco talos",
+				"talos"
+			],
+			"reason": "Makes routers, switches and other network equipment, or is part of such a firm; security is only one part of what it sells",
+			"duringPlay": true
+		},
+		{
+			"id": "web-delivery",
+			"forms": [
+				"cloudflare",
+				"akamai"
+			],
+			"reason": "Runs a network of servers that delivers websites faster; security is one of several services it adds on",
+			"duringPlay": true
+		},
+		{
+			"id": "privacy-tools",
+			"forms": [
+				"nordvpn",
+				"expressvpn",
+				"surfshark",
+				"proton vpn",
+				"lastpass",
+				"1password",
+				"bitwarden",
+				"dashlane"
+			],
+			"reason": "A tool for private browsing or for storing passwords; it protects accounts but does not scan for viruses",
+			"duringPlay": true
+		},
+		{
+			"id": "physical-security",
+			"forms": [
+				"adt",
+				"brinks",
+				"brink's",
+				"simplisafe",
+				"vivint",
+				"alarm.com"
+			],
+			"reason": "Guards homes and buildings with alarms and locks, not computers",
+			"duringPlay": true
+		},
+		{
+			"id": "kinds-of-protection",
+			"forms": [
+				"firewall",
+				"vpn",
+				"ransomware",
+				"spyware",
+				"malware",
+				"virus",
+				"trojan",
+				"computer virus",
+				"cybersecurity"
+			],
+			"reason": "A kind of protection or of threat; the question asks for a company that sells software against it",
+			"duringPlay": true
+		},
+		{
+			"id": "cleaning-tools",
+			"forms": [
+				"ccleaner",
+				"mackeeper",
+				"pckeeper",
+				"glary utilities",
+				"clean master"
+			],
+			"reason": "A tool mainly for tidying and speeding up a computer; cleaning is not the same as protecting it from attack",
+			"duringPlay": true
+		},
+		{
+			"id": "general-tech",
+			"forms": [
+				"microsoft",
+				"apple",
+				"google",
+				"dell",
+				"ibm",
+				"hp",
+				"hewlett-packard",
+				"oracle",
+				"tencent",
+				"kingsoft",
+				"palantir",
+				"splunk"
+			],
+			"reason": "A large technology company known mainly for other things; security is only one part of what it sells, or is not its business",
+			"duringPlay": true
+		},
+		{
+			"id": "identity-and-privacy",
+			"forms": [
+				"okta",
+				"proton",
+				"protonmail"
+			],
+			"reason": "Sells sign-in and identity services, or private email, rather than antivirus or attack-protection software",
+			"duringPlay": true
+		},
+		{
+			"id": "people-and-groups",
+			"forms": [
+				"snowden",
+				"edward snowden",
+				"anonymous"
+			],
+			"reason": "A person or a loose hacker collective, not a company that makes security software",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"absolute-security",
+		"pc-tools"
+	],
+	"picks": [
+		"avg"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

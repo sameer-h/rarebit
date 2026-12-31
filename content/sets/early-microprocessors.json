@@ -1,0 +1,2095 @@
+{
+	"id": "early-microprocessors",
+	"title": "Microprocessors released before 1990",
+	"rule": "curated",
+	"scope": "A microprocessor, meaning a computer's central processing unit built on one chip or on a few chips sold together as one design, that has an article of its own on English Wikipedia (or a section of one) calling it a microprocessor or a CPU, or that English Wikipedia's chronology of microprocessors names, and that was introduced, released or first used in 1989 or earlier; microcontrollers, maths coprocessors, bit-slice parts, designs never sold, whole instruction-set families, computers and companies do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "intel-4004",
+			"label": "Intel 4004",
+			"wikidata": "Q205509",
+			"aliases": [
+				"4004",
+				"i4004",
+				"Intel 4004 CPU"
+			],
+			"explain": {
+				"hard": "Intel's first CPU, a four-bit chip built for a Busicom calculator and priced at 60 dollars"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_4004",
+			"facts": {
+				"year": 1971,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 4004"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-4040",
+			"label": "Intel 4040",
+			"wikidata": "Q330255",
+			"aliases": [
+				"4040"
+			],
+			"explain": {
+				"hard": "Second four-bit chip from Intel, with 3,000 transistors and about 62,000 instructions a second"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_4040",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 4040"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-8008",
+			"label": "Intel 8008",
+			"wikidata": "Q319509",
+			"aliases": [
+				"8008",
+				"i8008"
+			],
+			"explain": {
+				"hard": "Designed by Computer Terminal Corporation for a terminal, then sold by Intel to others after Seiko wanted it for a calculator"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_8008",
+			"facts": {
+				"year": 1972,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 8008"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-8080",
+			"label": "Intel 8080",
+			"wikidata": "Q324610",
+			"aliases": [
+				"8080",
+				"i8080"
+			],
+			"explain": {
+				"hard": "Not binary compatible with the 8008 it replaced, it became popular enough to help start the microcomputer industry"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_8080",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 8080"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-8085",
+			"label": "Intel 8085",
+			"wikidata": "Q468451",
+			"aliases": [
+				"8085",
+				"i8085"
+			],
+			"explain": {
+				"hard": "Intel's last 8-bit processor, binary compatible with the 8080 but running from a single +5 volt supply"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_8085",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 8085"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-8086",
+			"label": "Intel 8086",
+			"wikidata": "Q207539",
+			"aliases": [
+				"8086",
+				"i8086"
+			],
+			"explain": {
+				"hard": "Set up the x86 instruction set, which every later generation extended while keeping backward compatibility"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_8086",
+			"facts": {
+				"year": 1978,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 8086"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-8088",
+			"label": "Intel 8088",
+			"wikidata": "Q657808",
+			"aliases": [
+				"8088",
+				"i8088"
+			],
+			"explain": {
+				"hard": "A cheaper 8086: same 16-bit registers and software, but only eight data lines to the outside, and it ran the first IBM PC"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_8088",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 8088"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-80186",
+			"label": "Intel 80186",
+			"wikidata": "Q725524",
+			"aliases": [
+				"80186",
+				"i80186",
+				"Intel 80188",
+				"80188"
+			],
+			"explain": {
+				"hard": "An enhanced 8086 with extra instructions and system peripherals on the chip, so it also served as a microcontroller"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_80186",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 80186"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intel-80286",
+			"label": "Intel 80286",
+			"wikidata": "Q622888",
+			"aliases": [
+				"80286",
+				"286",
+				"i80286",
+				"i286",
+				"Intel 286"
+			],
+			"explain": {
+				"hard": "The second x86 generation, which introduced protected mode and could address 16 MB, yet still ran 8086 programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intel_80286",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intel 80286"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mos-6502",
+			"label": "MOS Technology 6502",
+			"wikidata": "Q255528",
+			"aliases": [
+				"6502",
+				"MOS 6502",
+				"Chuck Peddle 6502",
+				"6502A"
+			],
+			"explain": {
+				"hard": "Built by Chuck Peddle's team, ex-Motorola 6800 designers, as a simpler and cheaper redesign that made chips affordable for computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOS_Technology_6502",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MOS Technology 6502"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mos-6507",
+			"label": "MOS Technology 6507",
+			"wikidata": "Q1196571",
+			"aliases": [
+				"6507",
+				"MOS 6507"
+			],
+			"explain": {
+				"hard": "A 6502 squeezed into a 28-pin package by cutting the address bus to 13 bits, which made it cheaper to build in"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOS_Technology_6507",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MOS Technology 6507"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mos-6510",
+			"label": "MOS Technology 6510",
+			"wikidata": "Q378246",
+			"aliases": [
+				"6510",
+				"MOS 6510",
+				"C64 CPU"
+			],
+			"explain": {
+				"hard": "A tweaked 6502 whose best-known job was inside the Commodore 64; it also turned up in a Seagate disk drive"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOS_Technology_6510",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MOS Technology 6510"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mos-8502",
+			"label": "MOS Technology 8502",
+			"wikidata": "Q918409",
+			"aliases": [
+				"8502",
+				"MOS 8502"
+			],
+			"explain": {
+				"hard": "An HMOS successor to the C64 chip that let the Commodore 128 run its clock twice as fast, with a few limits"
+			},
+			"link": "https://en.wikipedia.org/wiki/MOS_Technology_8502",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MOS Technology 8502"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "csg-65ce02",
+			"label": "CSG 65CE02",
+			"wikidata": "Q2458570",
+			"aliases": [
+				"65CE02",
+				"CSG 65CE02 CPU",
+				"Commodore 65CE02"
+			],
+			"explain": {
+				"hard": "Commodore Semiconductor Group's 8/16-bit extension of the CMOS 65C02, itself a Western Design Center upgrade of the 6502"
+			},
+			"link": "https://en.wikipedia.org/wiki/CSG_65CE02",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "CSG 65CE02"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wdc-65c02",
+			"label": "WDC 65C02",
+			"wikidata": "Q1323895",
+			"aliases": [
+				"65C02",
+				"R65C02",
+				"Western Design Center 65C02"
+			],
+			"explain": {
+				"hard": "A CMOS 6502 that draws 10 to 20 times less power at the same clock speed, and has even run implanted medical devices"
+			},
+			"link": "https://en.wikipedia.org/wiki/WDC_65C02",
+			"facts": {
+				"year": 1983,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "WDC 65C02"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wdc-65c816",
+			"label": "WDC 65C816",
+			"wikidata": "Q512020",
+			"aliases": [
+				"65C816",
+				"65816",
+				"W65C816S",
+				"WDC 65816"
+			],
+			"explain": {
+				"hard": "The 16-bit descendant of the 6502, found in the Apple IIGS and, modified, inside the Super Nintendo console"
+			},
+			"link": "https://en.wikipedia.org/wiki/WDC_65C816",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "WDC 65C816"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ricoh-2a03",
+			"label": "Ricoh 2A03",
+			"wikidata": "Q1125051",
+			"aliases": [
+				"2A03",
+				"RP2A03",
+				"NES CPU"
+			],
+			"explain": {
+				"hard": "Ricoh built it for the Nintendo Entertainment System, and two Nintendo arcade games also borrowed it as a sound chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ricoh_2A03",
+			"facts": {
+				"year": 1983,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Ricoh 2A03"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hudson-huc6280",
+			"label": "Hudson Soft HuC6280",
+			"wikidata": "Q1323830",
+			"aliases": [
+				"HuC6280",
+				"Hudson HuC6280",
+				"TurboGrafx-16 CPU"
+			],
+			"explain": {
+				"hard": "Hudson Soft's souped-up WDC 65C02, made by Seiko Epson and NEC for the TurboGrafx-16 console"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hudson_Soft_HuC6280",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hudson Soft HuC6280"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zilog-z80",
+			"label": "Zilog Z80",
+			"wikidata": "Q203315",
+			"aliases": [
+				"Z80",
+				"Z80A"
+			],
+			"explain": {
+				"hard": "Could run Intel 8080 software yet added a shadow register set, two index registers and block copy and search instructions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zilog_Z80",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zilog Z80"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zilog-z8000",
+			"label": "Zilog Z8000",
+			"wikidata": "Q203283",
+			"aliases": [
+				"Z8000",
+				"Z8001",
+				"Z8002"
+			],
+			"explain": {
+				"hard": "Zilog's 16-bit design came as two chips that differed only in address bus width, the 23-bit Z8001 and the 16-bit Z8002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zilog_Z8000",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zilog Z8000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zilog-z180",
+			"label": "Zilog Z180",
+			"wikidata": "Q1851918",
+			"aliases": [
+				"Z180",
+				"Z80180",
+				"Zilog Z80180"
+			],
+			"explain": {
+				"hard": "A Z80 successor with a memory management unit reaching 1 MB, and it can be set to behave as the Hitachi HD64180"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zilog_Z180",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zilog Z180"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zilog-z280",
+			"label": "Zilog Z280",
+			"wikidata": "Q2720838",
+			"aliases": [
+				"Z280"
+			],
+			"explain": {
+				"hard": "A 16-bit enhancement of the Z80 that absorbed ideas from the abandoned Z800 project and was a commercial failure"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zilog_Z280",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zilog Z280"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hitachi-hd64180",
+			"label": "Hitachi HD64180",
+			"wikidata": "Q1970058",
+			"aliases": [
+				"HD64180",
+				"64180",
+				"Z64180",
+				"Super Z80"
+			],
+			"explain": {
+				"hard": "A Z80-style chip with a memory management unit and built-in peripherals; Zilog licensed it and sold it as the Z64180"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hitachi_HD64180",
+			"facts": {
+				"year": 1985,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hitachi HD64180"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hitachi-6309",
+			"label": "Hitachi 6309",
+			"wikidata": "Q3491676",
+			"aliases": [
+				"6309",
+				"HD6309"
+			],
+			"explain": {
+				"hard": "Hitachi's CMOS take on the Motorola 6809, first marketed as a low-power part with its many internal improvements unmentioned"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hitachi_6309",
+			"facts": {
+				"year": 1985,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Hitachi 6309"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-6800",
+			"label": "Motorola 6800",
+			"wikidata": "Q1126648",
+			"aliases": [
+				"6800",
+				"MC6800",
+				"M6800"
+			],
+			"explain": {
+				"hard": "Ran from a single five-volt supply when most rivals needed three, and came with its own serial and parallel interface chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_6800",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 6800"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-6809",
+			"label": "Motorola 6809",
+			"wikidata": "Q1545600",
+			"aliases": [
+				"6809",
+				"MC6809"
+			],
+			"explain": {
+				"hard": "Designed by Terry Ritter and Joel Boney, an 8-bit chip with hardware multiplication, 16-bit arithmetic and position-independent code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_6809",
+			"facts": {
+				"year": 1978,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 6809"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-68000",
+			"label": "Motorola 68000",
+			"wikidata": "Q667808",
+			"aliases": [
+				"68000",
+				"MC68000",
+				"M68000",
+				"68k",
+				"Motorola 68k",
+				"m68k"
+			],
+			"explain": {
+				"hard": "A 16/32-bit chip: 32-bit registers and instructions, but a 16-bit data bus and a 24-bit address bus"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_68000",
+			"facts": {
+				"year": 1979,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 68000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-68008",
+			"label": "Motorola 68008",
+			"wikidata": "Q1351277",
+			"aliases": [
+				"68008",
+				"MC68008"
+			],
+			"explain": {
+				"hard": "A 68000 given an 8-bit data bus and a smaller address bus of 20 or 22 lines, to suit cheaper systems with little memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_68008",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 68008"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-68010",
+			"label": "Motorola 68010",
+			"wikidata": "Q1024934",
+			"aliases": [
+				"68010",
+				"MC68010",
+				"68012",
+				"MC68012"
+			],
+			"explain": {
+				"hard": "Added virtual memory support and a loop mode that sped up small loops to the 68000; the 68012 variant had 84 pins"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_68010",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 68010"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-68020",
+			"label": "Motorola 68020",
+			"wikidata": "Q916240",
+			"aliases": [
+				"68020",
+				"MC68020",
+				"020"
+			],
+			"explain": {
+				"hard": "A 32-bit chip of the 68000 line, usually pronounced oh-two-oh, with a lower-cost 68EC020 version"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_68020",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 68020"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-68030",
+			"label": "Motorola 68030",
+			"wikidata": "Q378761",
+			"aliases": [
+				"68030",
+				"MC68030",
+				"030"
+			],
+			"explain": {
+				"hard": "Took the 68020 and put a memory management unit plus 256-byte instruction and data caches on the chip, with floating point still outside"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_68030",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 68030"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-88100",
+			"label": "Motorola 88100",
+			"wikidata": "Q949254",
+			"aliases": [
+				"88100",
+				"MC88100"
+			],
+			"explain": {
+				"hard": "Motorola's RISC chip, the first implementation of its 88000 instruction set, announced in 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_88100",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola 88100"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "motorola-mc14500",
+			"label": "Motorola MC14500",
+			"wikidata": "Q2501404",
+			"aliases": [
+				"MC14500",
+				"14500",
+				"MC14500B"
+			],
+			"explain": {
+				"hard": "A one-bit CMOS chip for simple industrial control that drew 5 microamps and cost 7.58 dollars in lots of 100"
+			},
+			"link": "https://en.wikipedia.org/wiki/Motorola_MC14500",
+			"facts": {
+				"year": 1977,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Motorola MC14500"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rca-1802",
+			"label": "RCA 1802",
+			"wikidata": "Q917228",
+			"aliases": [
+				"1802",
+				"CDP1802",
+				"COSMAC"
+			],
+			"explain": {
+				"hard": "The first CMOS microprocessor, which began as a two-chip CDP1801 before being merged into one chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/RCA_1802",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "RCA 1802"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sc-mp",
+			"label": "National Semiconductor SC/MP",
+			"wikidata": "Q1457100",
+			"aliases": [
+				"SC/MP",
+				"INS8060",
+				"Simple Cost-effective Micro Processor",
+				"National SC/MP"
+			],
+			"explain": {
+				"hard": "Its bus-sharing signals let several processors share one memory, and it needed few support chips"
+			},
+			"link": "https://en.wikipedia.org/wiki/National_Semiconductor_SC/MP",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "National Semiconductor SC/MP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "imp-16",
+			"label": "IMP-16",
+			"wikidata": "Q1060555",
+			"aliases": [
+				"National IMP-16"
+			],
+			"explain": {
+				"hard": "Reached 16 bits in 1973 by teaming four 4-bit register-and-ALU slices with one control chip, as the earliest multi-chip 16-bit design"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMP-16",
+			"facts": {
+				"year": 1973,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IMP-16"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pace",
+			"label": "National Semiconductor PACE",
+			"wikidata": "Q1215797",
+			"aliases": [
+				"PACE",
+				"IPC-16A",
+				"IPC-16A PACE",
+				"INS8900"
+			],
+			"explain": {
+				"hard": "A one-chip rework of the five-chip IMP-16, announced in late 1974 as a first for the commercial market, with a byte mode for ASCII text"
+			},
+			"link": "https://en.wikipedia.org/wiki/National_Semiconductor_PACE",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "National Semiconductor PACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockwell-pps-4",
+			"label": "Rockwell PPS-4",
+			"wikidata": "Q65243882",
+			"aliases": [
+				"PPS-4"
+			],
+			"explain": {
+				"hard": "Rockwell's 4-bit chip, found in calculators, games and toys; hardly remembered now, yet updated versions ran into the 1980s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockwell_PPS-4",
+			"facts": {
+				"year": 1972,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rockwell PPS-4"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rockwell-pps-8",
+			"label": "Rockwell PPS-8",
+			"wikidata": "Q131620590",
+			"aliases": [
+				"PPS-8"
+			],
+			"explain": {
+				"hard": "An 8-bit chip whose unusual design Adam Osborne called more powerful than rivals but one of the hardest to understand"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rockwell_PPS-8",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rockwell PPS-8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "signetics-2650",
+			"label": "Signetics 2650",
+			"wikidata": "Q1132453",
+			"aliases": [
+				"2650",
+				"Philips 2650"
+			],
+			"explain": {
+				"hard": "Adam Osborne judged it the most like a minicomputer of its day, but its missing features and awkward memory access kept it niche"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signetics_2650",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Signetics 2650"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "signetics-8x300",
+			"label": "Signetics 8X300",
+			"wikidata": "Q5653080",
+			"aliases": [
+				"8X300",
+				"SMS 300"
+			],
+			"explain": {
+				"hard": "Developed by Scientific Micro Systems but made only by Signetics, which bought the rights in 1978 and renamed it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signetics_8X300",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Signetics 8X300"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tms9900",
+			"label": "TMS9900",
+			"wikidata": "Q767710",
+			"aliases": [
+				"TI 9900",
+				"Texas Instruments TMS9900"
+			],
+			"explain": {
+				"hard": "Put the TI-990 minicomputer's architecture onto a single 16-bit chip, first for the low end of that line"
+			},
+			"link": "https://en.wikipedia.org/wiki/TMS9900",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TMS9900"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "four-phase-al1",
+			"label": "Four-Phase Systems AL1",
+			"wikidata": "Q135067683",
+			"aliases": [
+				"AL1",
+				"Four-Phase AL1"
+			],
+			"explain": {
+				"hard": "Used only inside Four-Phase's own minicomputer and never sold separately, yet widely reported as predating the 4004 by a year"
+			},
+			"link": "https://en.wikipedia.org/wiki/Four-Phase_Systems_AL1",
+			"facts": {
+				"year": 1971,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Four-Phase Systems AL1"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ea-9002",
+			"label": "Electronic Arrays 9002",
+			"wikidata": "Q54929250",
+			"aliases": [
+				"9002",
+				"EA9002",
+				"Electronic Arrays EA9002"
+			],
+			"explain": {
+				"hard": "Packed 64 bytes of RAM into a 28-pin 8-bit chip, cheaper to use than the 6502 or Z80 and a microcontroller by today's terms"
+			},
+			"link": "https://en.wikipedia.org/wiki/Electronic_Arrays_9002",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Electronic Arrays 9002"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mostek-5065",
+			"label": "Mostek 5065",
+			"wikidata": "Q115821856",
+			"aliases": [
+				"5065",
+				"MK5065",
+				"Mostek MK5065"
+			],
+			"explain": {
+				"hard": "Began as a Motorola design for an Olivetti calculator, with three register sets for switching to an interrupt handler in one cycle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mostek_5065",
+			"facts": {
+				"year": 1974,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mostek 5065"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mcp-1600",
+			"label": "MCP-1600",
+			"wikidata": "Q4019178",
+			"aliases": [
+				"Western Digital MCP-1600"
+			],
+			"explain": {
+				"hard": "A multi-chip 16-bit set whose different microcode gave it the PDP-11-like LSI-11 and the Pascal MicroEngine"
+			},
+			"link": "https://en.wikipedia.org/wiki/MCP-1600",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MCP-1600"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wd16",
+			"label": "WD16",
+			"wikidata": "Q115827944",
+			"aliases": [
+				"Western Digital WD16"
+			],
+			"explain": {
+				"hard": "Western Digital's 1976 16-bit processor built on the MCP-1600 set, with its own microcode and instruction set"
+			},
+			"link": "https://en.wikipedia.org/wiki/WD16",
+			"facts": {
+				"year": 1976,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "WD16"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intersil-6100",
+			"label": "Intersil 6100",
+			"wikidata": "Q4041529",
+			"aliases": [
+				"6100",
+				"IM6100",
+				"HM-6100",
+				"Harris HM-6100"
+			],
+			"explain": {
+				"hard": "Squeezed the instruction set of DEC's 12-bit PDP-8 onto one chip, earning the nickname CMOS-PDP8"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intersil_6100",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Intersil 6100"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bellmac-8",
+			"label": "BELLMAC-8",
+			"wikidata": "Q118905693",
+			"aliases": [
+				"MAC-8",
+				"WE212"
+			],
+			"explain": {
+				"hard": "Bell Labs' 8-bit CMOS chip, made by Western Electric as the WE212 and found only inside AT&T's own products such as the 4ESS switch"
+			},
+			"link": "https://en.wikipedia.org/wiki/BELLMAC-8",
+			"facts": {
+				"year": 1977,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "BELLMAC-8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nec-v20",
+			"label": "NEC V20",
+			"wikidata": "Q1369202",
+			"aliases": [
+				"V20",
+				"NEC V30",
+				"V30",
+				"uPD70108"
+			],
+			"explain": {
+				"hard": "A drop-in replacement for the Intel 8088 that also understood the 80188 instruction set plus extensions of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/NEC_V20",
+			"facts": {
+				"year": 1982,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "NEC V20"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nec-v60",
+			"label": "NEC V60",
+			"wikidata": "Q6953434",
+			"aliases": [
+				"V60",
+				"NEC V70",
+				"V70"
+			],
+			"explain": {
+				"hard": "NEC's CISC chip of 1986, followed by the V70 in 1987 and later by its V800 line"
+			},
+			"link": "https://en.wikipedia.org/wiki/NEC_V60",
+			"facts": {
+				"year": 1986,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "NEC V60"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mips-r2000",
+			"label": "MIPS R2000",
+			"wikidata": "Q248998",
+			"aliases": [
+				"R2000",
+				"MIPS R2000 CPU"
+			],
+			"explain": {
+				"hard": "An early commercial RISC chipset, beaten to market only by IBM's RT PC, that went up against the VAX and the 68020"
+			},
+			"link": "https://en.wikipedia.org/wiki/R2000_microprocessor",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "R2000 microprocessor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mips-r3000",
+			"label": "MIPS R3000",
+			"wikidata": "Q1243971",
+			"aliases": [
+				"R3000",
+				"MIPS R3000 CPU"
+			],
+			"explain": {
+				"hard": "The 1988 follow-up that replaced the R2000 as MIPS's top chip, clocked at 20, 25 and 33 MHz"
+			},
+			"link": "https://en.wikipedia.org/wiki/R3000",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "R3000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stanford-mips",
+			"label": "Stanford MIPS",
+			"wikidata": "Q30671663",
+			"aliases": [
+				"Stanford MIPS CPU"
+			],
+			"explain": {
+				"hard": "John Hennessy's Stanford RISC research project; the name stands for no interlocked pipeline stages in the processor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stanford_MIPS",
+			"facts": {
+				"year": 1981,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Stanford MIPS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mips-x",
+			"label": "MIPS-X",
+			"wikidata": "Q3841338",
+			"aliases": [],
+			"explain": {
+				"hard": "A DARPA-backed RISC chip from the Stanford MIPS team, never sold as a workstation CPU but used in video chips from IIT"
+			},
+			"link": "https://en.wikipedia.org/wiki/MIPS-X",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MIPS-X"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-romp",
+			"label": "IBM ROMP",
+			"wikidata": "Q858314",
+			"aliases": [
+				"ROMP",
+				"Research OPD Miniprocessor",
+				"IBM 032"
+			],
+			"explain": {
+				"hard": "A RISC chip begun in the late 1970s for office equipment, whose first commercial home was the RT PC of January 1986"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_ROMP",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "IBM ROMP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fujitsu-mb86900",
+			"label": "Fujitsu MB86900",
+			"wikidata": "Q3435006",
+			"aliases": [
+				"MB86900",
+				"Fujitsu SPARC MB86900"
+			],
+			"explain": {
+				"hard": "The first implementation of Sun's SPARC architecture, used in the Sun-4 workstation from 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/MB86900",
+			"facts": {
+				"year": 1986,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "MB86900"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clipper",
+			"label": "Clipper",
+			"wikidata": "Q304443",
+			"aliases": [
+				"Fairchild Clipper",
+				"Intergraph Clipper",
+				"Clipper architecture"
+			],
+			"explain": {
+				"hard": "A Fairchild 32-bit RISC-like design with little market success, whose main user was Intergraph, which bought the division in 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clipper_architecture",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Clipper architecture"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "harris-rtx-2000",
+			"label": "Harris RTX 2000",
+			"wikidata": "Q7277908",
+			"aliases": [
+				"RTX 2000",
+				"RTX 2010"
+			],
+			"explain": {
+				"hard": "A 16-bit stack-machine chip for real-time work, programmed mainly in Forth, with radiation-hardened versions flown on spacecraft"
+			},
+			"link": "https://en.wikipedia.org/wiki/Harris_RTX_2000",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Harris RTX 2000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kr580vm80a",
+			"label": "KR580VM80A",
+			"wikidata": "Q1381151",
+			"aliases": [
+				"KR580IK80A",
+				"K580IK80",
+				"580VM80A"
+			],
+			"explain": {
+				"hard": "A Soviet clone of the Intel 8080 whose pin layout matched Intel's, first seen in the SM1800 computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/KR580VM80A",
+			"facts": {
+				"year": 1979,
+				"country": "SU"
+			},
+			"lookup": {
+				"wiki": "KR580VM80A"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "k1810vm86",
+			"label": "K1810VM86",
+			"wikidata": "Q1717522",
+			"aliases": [
+				"K1810VM86M",
+				"1810VM86"
+			],
+			"explain": {
+				"hard": "A Soviet clone of the Intel 8086 that was both binary and pin compatible, developed between 1982 and 1985"
+			},
+			"link": "https://en.wikipedia.org/wiki/K1810VM86",
+			"facts": {
+				"country": "SU"
+			},
+			"lookup": {
+				"wiki": "K1810VM86"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "u880",
+			"label": "U880",
+			"wikidata": "Q1751334",
+			"aliases": [
+				"VEB U880",
+				"East German Z80"
+			],
+			"explain": {
+				"hard": "East Germany's unlicensed Z80 clone, which copied even the Z80's illegal opcodes and its bugs"
+			},
+			"link": "https://en.wikipedia.org/wiki/U880",
+			"facts": {
+				"year": 1980,
+				"country": "DD"
+			},
+			"lookup": {
+				"wiki": "U880"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mmn80cpu",
+			"label": "MMN80CPU",
+			"wikidata": "Q2602839",
+			"aliases": [
+				"Microelectronica MMN80CPU"
+			],
+			"explain": {
+				"hard": "A Romanian Z80A clone with an odd quirk: right after reset it drives M1 low so a PIO controller can be reset without extra logic"
+			},
+			"link": "https://en.wikipedia.org/wiki/MMN80CPU",
+			"facts": {
+				"year": 1988,
+				"country": "RO"
+			},
+			"lookup": {
+				"wiki": "MMN80CPU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "1801-series",
+			"label": "1801 series CPU",
+			"wikidata": "Q4029292",
+			"aliases": [
+				"1801",
+				"K1801",
+				"Elektronika 1801"
+			],
+			"explain": {
+				"hard": "Soviet 16-bit chips that ran PDP-11 programs, popular in embedded and military gear and in the Elektronika BK home computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/1801_series_CPU",
+			"facts": {
+				"year": 1980,
+				"country": "SU"
+			},
+			"lookup": {
+				"wiki": "1801 series CPU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "am9080",
+			"label": "AMD Am9080",
+			"wikidata": "Q1196777",
+			"aliases": [
+				"Am9080",
+				"9080",
+				"AMD 8080",
+				"AMD 9080"
+			],
+			"explain": {
+				"hard": "An unlicensed AMD copy of the Intel 8080, reverse engineered from photographs of a pre-production chip"
+			},
+			"link": "https://en.wikipedia.org/wiki/AMD_Am9080",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AMD Am9080"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rigel",
+			"label": "Rigel",
+			"wikidata": "Q7333392",
+			"aliases": [
+				"DEC Rigel",
+				"VAX Rigel"
+			],
+			"explain": {
+				"hard": "A DEC chip set for the VAX instruction set, introduced with the VAX 6000 Model 400 in 1989"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rigel_(microprocessor)",
+			"facts": {
+				"year": 1989,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Rigel (microprocessor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hp-saturn",
+			"label": "HP Saturn",
+			"wikidata": "Q1565835",
+			"aliases": [
+				"Saturn",
+				"Saturn CPU",
+				"HP Saturn CPU"
+			],
+			"explain": {
+				"hard": "A 4-bit HP processor family made for the HP-71B handheld and then calculators, until an ARM chip running an emulator replaced it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HP_Saturn",
+			"facts": {
+				"year": 1984,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "HP Saturn"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hp-focus",
+			"label": "HP FOCUS",
+			"wikidata": "Q498335",
+			"aliases": [
+				"FOCUS",
+				"Hewlett-Packard FOCUS"
+			],
+			"explain": {
+				"hard": "HP's 1982 chip was fully 32-bit on a single die, when rival 32-bit designs were multi-chip bit-slice sets or mixed 16/32-bit parts"
+			},
+			"link": "https://en.wikipedia.org/wiki/HP_Focus",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "HP Focus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bellmac-32",
+			"label": "Bellmac 32",
+			"wikidata": "Q4134782",
+			"aliases": [
+				"WE 32000",
+				"WE32100"
+			],
+			"explain": {
+				"hard": "Bell Labs' 1980 CMOS design, which moved a full 32 bits per clock tick and used domino circuits to gain speed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bellmac_32",
+			"facts": {
+				"year": 1980,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Bellmac 32"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dec-t-11",
+			"label": "DEC T-11",
+			"wikidata": "Q5204791",
+			"aliases": [
+				"T-11",
+				"DCT11",
+				"DC310"
+			],
+			"explain": {
+				"hard": "DEC's first single-chip microprocessor, a PDP-11 on one chip codenamed Tiny and sold openly from 1982"
+			},
+			"link": "https://en.wikipedia.org/wiki/DEC_T-11",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "DEC T-11"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microvax-78032",
+			"label": "MicroVAX 78032",
+			"wikidata": "Q545320",
+			"aliases": [
+				"78032",
+				"MicroVAX II chip",
+				"MicroVAX II"
+			],
+			"explain": {
+				"hard": "A cut-down VAX on one chip, used from 1985 in the MicroVAX II, whose integer speed was close to the 1977 VAX minicomputer's"
+			},
+			"link": "https://en.wikipedia.org/wiki/MicroVAX_78032",
+			"facts": {
+				"year": 1985,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MicroVAX 78032"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cvax",
+			"label": "CVAX",
+			"wikidata": "Q5014756",
+			"aliases": [
+				"CVAX 78034",
+				"78034"
+			],
+			"explain": {
+				"hard": "A DEC chipset for the VAX architecture with a separate floating-point chip, in systems that appeared in late 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/CVAX",
+			"facts": {
+				"year": 1987,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "CVAX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fairchild-f8",
+			"label": "Fairchild F8",
+			"wikidata": "Q2253011",
+			"aliases": [
+				"F8",
+				"F3850",
+				"Fairchild 3850"
+			],
+			"explain": {
+				"hard": "Sold as a set of four chips: the CPU held the ALU and scratchpad, while another chip held program ROM and decoded instructions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fairchild_F8",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fairchild F8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fairchild-9440",
+			"label": "Fairchild 9440",
+			"wikidata": "Q16519569",
+			"aliases": [
+				"9440",
+				"F9440",
+				"MICROFLAME",
+				"uFLAME"
+			],
+			"explain": {
+				"hard": "Nicknamed MICROFLAME, a single-chip 16-bit version of the Data General Nova 2 instruction set in a 40-pin package"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fairchild_9440",
+			"facts": {
+				"year": 1977,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Fairchild 9440"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ferranti-f100-l",
+			"label": "Ferranti F100-L",
+			"wikidata": "Q104856787",
+			"aliases": [
+				"F100-L",
+				"Ferranti F100",
+				"F100"
+			],
+			"explain": {
+				"hard": "Ferranti's bipolar, radiation-hardened chip for military use, the earliest 16-bit design to originate in Europe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ferranti_F100-L",
+			"facts": {
+				"year": 1976,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Ferranti F100-L"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gi-cp1600",
+			"label": "General Instrument CP1600",
+			"wikidata": "Q663715",
+			"aliases": [
+				"CP1600",
+				"GI CP1600"
+			],
+			"explain": {
+				"hard": "A 16-bit chip from General Instrument and Honeywell whose design strongly resembles the PDP-11"
+			},
+			"link": "https://en.wikipedia.org/wiki/General_Instrument_CP1600",
+			"facts": {
+				"year": 1975,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "General Instrument CP1600"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "transputer",
+			"label": "Transputer",
+			"wikidata": "Q776861",
+			"aliases": [
+				"Inmos Transputer",
+				"T414",
+				"T800"
+			],
+			"explain": {
+				"hard": "Inmos chips with built-in memory and serial links to talk to other transputers, made for parallel computing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Transputer",
+			"facts": {
+				"year": 1984,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Transputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tms34010",
+			"label": "TMS34010",
+			"wikidata": "Q12058183",
+			"aliases": [
+				"34010",
+				"TI TMS34010"
+			],
+			"explain": {
+				"hard": "A processor with graphics-oriented instructions that Texas Instruments released in 1986, first used in the arcade game Narc"
+			},
+			"link": "https://en.wikipedia.org/wiki/TMS34010",
+			"facts": {
+				"year": 1986,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "TMS34010"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ns32000",
+			"label": "NS32000",
+			"wikidata": "Q1789318",
+			"aliases": [
+				"32016",
+				"NS32016",
+				"16032",
+				"NS32032",
+				"National Semiconductor 32000",
+				"National Semiconductor NS32016"
+			],
+			"explain": {
+				"hard": "National Semiconductor's 32-bit family, announced in 1981 and briefly called the 16032, which sold little against the 68000"
+			},
+			"link": "https://en.wikipedia.org/wiki/NS32000",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "NS32000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ncr-32",
+			"label": "NCR/32",
+			"wikidata": "Q121279746",
+			"aliases": [],
+			"explain": {
+				"hard": "NCR's early-1980s 32-bit chip set, noted for being externally microprogrammable"
+			},
+			"link": "https://en.wikipedia.org/wiki/NCR/32",
+			"facts": {
+				"year": 1982,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "NCR/32"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "am29000",
+			"label": "AMD Am29000",
+			"wikidata": "Q294839",
+			"aliases": [
+				"Am29000",
+				"29k",
+				"AMD 29k",
+				"29000"
+			],
+			"explain": {
+				"hard": "AMD's RISC chip, built on Berkeley RISC ideas, which turned up in many laser printers"
+			},
+			"link": "https://en.wikipedia.org/wiki/AMD_Am29000",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AMD Am29000"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apollo-prism",
+			"label": "Apollo PRISM",
+			"wikidata": "Q2044580",
+			"aliases": [
+				"PRISM",
+				"Apollo DN10000 CPU"
+			],
+			"explain": {
+				"hard": "Apollo's CPU for the DN10000 workstation, for a time the fastest microprocessor around, dropped when HP bought Apollo in 1989"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apollo_PRISM",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apollo PRISM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "capricorn",
+			"label": "Capricorn",
+			"wikidata": "Q5036251",
+			"aliases": [
+				"HP Capricorn",
+				"Capricorn CPU"
+			],
+			"explain": {
+				"hard": "HP built this family of microprocessors for its Series 80 scientific machines, debuting in the HP-85 BASIC desktop of January 1980"
+			},
+			"link": "https://en.wikipedia.org/wiki/Capricorn_(microprocessor)",
+			"facts": {
+				"year": 1980,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Capricorn (microprocessor)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arm1",
+			"label": "ARM1",
+			"wikidata": null,
+			"aliases": [
+				"Acorn ARM1"
+			],
+			"explain": {
+				"hard": "Acorn's first ARM silicon, a 6 MHz part that worked on the first samples tested on 26 April 1985"
+			},
+			"link": "https://en.wikipedia.org/wiki/ARM_architecture_family#ARM1",
+			"facts": {
+				"year": 1985,
+				"country": "GB"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arm2",
+			"label": "ARM2",
+			"wikidata": null,
+			"aliases": [
+				"Acorn ARM2"
+			],
+			"explain": {
+				"hard": "Added a Booth multiplier and a fast interrupt mode to ARM1, and powered the Acorn Archimedes models launched in 1987"
+			},
+			"link": "https://en.wikipedia.org/wiki/ARM_architecture_family#ARM2",
+			"facts": {
+				"year": 1986,
+				"country": "GB"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"i386",
+		"i486",
+		"i860",
+		"i960",
+		"iapx-432"
+	]
+}

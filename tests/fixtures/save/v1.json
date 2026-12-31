@@ -1,0 +1,6 @@
+{
+	"rb.settings": "{\"sound\":\"on\",\"music\":0.5,\"effects\":1,\"crt\":true,\"fastReveals\":true}",
+	"rb.meta": "{\"v\":1}",
+	"rb.active.standard": "{\"v\":1,\"round\":\"standard\",\"day\":20800,\"relaxed\":false,\"prompts\":[{\"id\":\"p1\",\"words\":4},{\"id\":\"p2\",\"words\":4}],\"results\":[],\"phase\":\"live\",\"live\":{\"timer\":{\"anchor\":{\"wall\":1000000,\"mono\":5000,\"session\":\"s1\"},\"base\":0},\"readMs\":3000,\"typedAt\":null,\"bonusMs\":0,\"explained\":false,\"hinted\":false,\"draft\":\"py\",\"pending\":null},\"rejected\":[],\"seq\":0,\"closed\":false}",
+	"rb.history.hard": "[{\"day\":20801,\"total\":11,\"bits\":[1,0,2,0,0,8],\"ids\":[\"a0\",null,\"a2\",null,null,\"a5\"],\"corrected\":[false,false,false,false,false,false],\"relaxed\":false,\"closed\":false},{\"day\":20802,\"total\":8,\"bits\":[3,3,0,0,1,1],\"ids\":[\"a0\",\"a1\",null,null,\"a4\",\"a5\"],\"corrected\":[false,false,false,false,false,false],\"relaxed\":false,\"closed\":false}]"
+}

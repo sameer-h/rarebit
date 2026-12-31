@@ -1,0 +1,550 @@
+{
+	"set": "early-microprocessors",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"intel-4004": {
+			"langs": 48,
+			"views": 117936,
+			"so": null,
+			"links": null
+		},
+		"intel-4040": {
+			"langs": 30,
+			"views": 14352,
+			"so": null,
+			"links": null
+		},
+		"intel-8008": {
+			"langs": 35,
+			"views": 43536,
+			"so": null,
+			"links": null
+		},
+		"intel-8080": {
+			"langs": 41,
+			"views": 82368,
+			"so": null,
+			"links": null
+		},
+		"intel-8085": {
+			"langs": 33,
+			"views": 42426,
+			"so": null,
+			"links": null
+		},
+		"intel-8086": {
+			"langs": 40,
+			"views": 106422,
+			"so": null,
+			"links": null
+		},
+		"intel-8088": {
+			"langs": 29,
+			"views": 51612,
+			"so": null,
+			"links": null
+		},
+		"intel-80186": {
+			"langs": 26,
+			"views": 27792,
+			"so": null,
+			"links": null
+		},
+		"intel-80286": {
+			"langs": 32,
+			"views": 58764,
+			"so": null,
+			"links": null
+		},
+		"mos-6502": {
+			"langs": 35,
+			"views": 136422,
+			"so": null,
+			"links": null
+		},
+		"mos-6507": {
+			"langs": 14,
+			"views": 9846,
+			"so": null,
+			"links": null
+		},
+		"mos-6510": {
+			"langs": 16,
+			"views": 20454,
+			"so": null,
+			"links": null
+		},
+		"mos-8502": {
+			"langs": 7,
+			"views": 6048,
+			"so": null,
+			"links": null
+		},
+		"csg-65ce02": {
+			"langs": 6,
+			"views": 4902,
+			"so": null,
+			"links": null
+		},
+		"wdc-65c02": {
+			"langs": 13,
+			"views": 21882,
+			"so": null,
+			"links": null
+		},
+		"wdc-65c816": {
+			"langs": 17,
+			"views": 26592,
+			"so": null,
+			"links": null
+		},
+		"ricoh-2a03": {
+			"langs": 14,
+			"views": 27384,
+			"so": null,
+			"links": null
+		},
+		"hudson-huc6280": {
+			"langs": 11,
+			"views": 6546,
+			"so": null,
+			"links": null
+		},
+		"zilog-z80": {
+			"langs": 41,
+			"views": 129630,
+			"so": null,
+			"links": null
+		},
+		"zilog-z8000": {
+			"langs": 13,
+			"views": 12138,
+			"so": null,
+			"links": null
+		},
+		"zilog-z180": {
+			"langs": 11,
+			"views": 8676,
+			"so": null,
+			"links": null
+		},
+		"zilog-z280": {
+			"langs": 9,
+			"views": 5076,
+			"so": null,
+			"links": null
+		},
+		"hitachi-hd64180": {
+			"langs": 8,
+			"views": 3504,
+			"so": null,
+			"links": null
+		},
+		"hitachi-6309": {
+			"langs": 5,
+			"views": 5322,
+			"so": null,
+			"links": null
+		},
+		"motorola-6800": {
+			"langs": 25,
+			"views": 35268,
+			"so": null,
+			"links": null
+		},
+		"motorola-6809": {
+			"langs": 19,
+			"views": 23280,
+			"so": null,
+			"links": null
+		},
+		"motorola-68000": {
+			"langs": 24,
+			"views": 114072,
+			"so": null,
+			"links": null
+		},
+		"motorola-68008": {
+			"langs": 15,
+			"views": 5388,
+			"so": null,
+			"links": null
+		},
+		"motorola-68010": {
+			"langs": 13,
+			"views": 14388,
+			"so": null,
+			"links": null
+		},
+		"motorola-68020": {
+			"langs": 19,
+			"views": 21390,
+			"so": null,
+			"links": null
+		},
+		"motorola-68030": {
+			"langs": 17,
+			"views": 22488,
+			"so": null,
+			"links": null
+		},
+		"motorola-88100": {
+			"langs": 6,
+			"views": 1368,
+			"so": null,
+			"links": null
+		},
+		"motorola-mc14500": {
+			"langs": 8,
+			"views": 4146,
+			"so": null,
+			"links": null
+		},
+		"rca-1802": {
+			"langs": 11,
+			"views": 18276,
+			"so": null,
+			"links": null
+		},
+		"sc-mp": {
+			"langs": 9,
+			"views": 4008,
+			"so": null,
+			"links": null
+		},
+		"imp-16": {
+			"langs": 6,
+			"views": 1866,
+			"so": null,
+			"links": null
+		},
+		"pace": {
+			"langs": 5,
+			"views": 1884,
+			"so": null,
+			"links": null
+		},
+		"rockwell-pps-4": {
+			"langs": 3,
+			"views": 1860,
+			"so": null,
+			"links": null
+		},
+		"rockwell-pps-8": {
+			"langs": 1,
+			"views": 810,
+			"so": null,
+			"links": null
+		},
+		"signetics-2650": {
+			"langs": 6,
+			"views": 6426,
+			"so": null,
+			"links": null
+		},
+		"signetics-8x300": {
+			"langs": 2,
+			"views": 2214,
+			"so": null,
+			"links": null
+		},
+		"tms9900": {
+			"langs": 8,
+			"views": 11424,
+			"so": null,
+			"links": null
+		},
+		"four-phase-al1": {
+			"langs": 1,
+			"views": 4248,
+			"so": null,
+			"links": null
+		},
+		"ea-9002": {
+			"langs": 1,
+			"views": 666,
+			"so": null,
+			"links": null
+		},
+		"mostek-5065": {
+			"langs": 1,
+			"views": 1548,
+			"so": null,
+			"links": null
+		},
+		"mcp-1600": {
+			"langs": 5,
+			"views": 2130,
+			"so": null,
+			"links": null
+		},
+		"wd16": {
+			"langs": 1,
+			"views": 1710,
+			"so": null,
+			"links": null
+		},
+		"intersil-6100": {
+			"langs": 6,
+			"views": 3936,
+			"so": null,
+			"links": null
+		},
+		"bellmac-8": {
+			"langs": 1,
+			"views": 666,
+			"so": null,
+			"links": null
+		},
+		"nec-v20": {
+			"langs": 12,
+			"views": 15864,
+			"so": null,
+			"links": null
+		},
+		"nec-v60": {
+			"langs": 3,
+			"views": 7278,
+			"so": null,
+			"links": null
+		},
+		"mips-r2000": {
+			"langs": 7,
+			"views": 2910,
+			"so": null,
+			"links": null
+		},
+		"mips-r3000": {
+			"langs": 8,
+			"views": 20124,
+			"so": null,
+			"links": null
+		},
+		"stanford-mips": {
+			"langs": 6,
+			"views": 4056,
+			"so": null,
+			"links": null
+		},
+		"mips-x": {
+			"langs": 6,
+			"views": 1260,
+			"so": null,
+			"links": null
+		},
+		"ibm-romp": {
+			"langs": 7,
+			"views": 2880,
+			"so": null,
+			"links": null
+		},
+		"fujitsu-mb86900": {
+			"langs": 5,
+			"views": 1194,
+			"so": null,
+			"links": null
+		},
+		"clipper": {
+			"langs": 5,
+			"views": 13476,
+			"so": null,
+			"links": null
+		},
+		"harris-rtx-2000": {
+			"langs": 4,
+			"views": 2142,
+			"so": null,
+			"links": null
+		},
+		"kr580vm80a": {
+			"langs": 6,
+			"views": 4794,
+			"so": null,
+			"links": null
+		},
+		"k1810vm86": {
+			"langs": 7,
+			"views": 3774,
+			"so": null,
+			"links": null
+		},
+		"u880": {
+			"langs": 9,
+			"views": 4344,
+			"so": null,
+			"links": null
+		},
+		"mmn80cpu": {
+			"langs": 5,
+			"views": 588,
+			"so": null,
+			"links": null
+		},
+		"1801-series": {
+			"langs": 4,
+			"views": 4836,
+			"so": null,
+			"links": null
+		},
+		"am9080": {
+			"langs": 14,
+			"views": 2970,
+			"so": null,
+			"links": null
+		},
+		"rigel": {
+			"langs": 2,
+			"views": 1068,
+			"so": null,
+			"links": null
+		},
+		"hp-saturn": {
+			"langs": 7,
+			"views": 3978,
+			"so": null,
+			"links": null
+		},
+		"hp-focus": {
+			"langs": 7,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"bellmac-32": {
+			"langs": 4,
+			"views": 3804,
+			"so": null,
+			"links": null
+		},
+		"dec-t-11": {
+			"langs": 4,
+			"views": 2340,
+			"so": null,
+			"links": null
+		},
+		"microvax-78032": {
+			"langs": 3,
+			"views": 1662,
+			"so": null,
+			"links": null
+		},
+		"cvax": {
+			"langs": 3,
+			"views": 1596,
+			"so": null,
+			"links": null
+		},
+		"fairchild-f8": {
+			"langs": 8,
+			"views": 7872,
+			"so": null,
+			"links": null
+		},
+		"fairchild-9440": {
+			"langs": 2,
+			"views": 1590,
+			"so": null,
+			"links": null
+		},
+		"ferranti-f100-l": {
+			"langs": 1,
+			"views": 1452,
+			"so": null,
+			"links": null
+		},
+		"gi-cp1600": {
+			"langs": 6,
+			"views": 7092,
+			"so": null,
+			"links": null
+		},
+		"transputer": {
+			"langs": 13,
+			"views": 20592,
+			"so": null,
+			"links": null
+		},
+		"tms34010": {
+			"langs": 6,
+			"views": 8160,
+			"so": null,
+			"links": null
+		},
+		"ns32000": {
+			"langs": 10,
+			"views": 5526,
+			"so": null,
+			"links": null
+		},
+		"ncr-32": {
+			"langs": 1,
+			"views": 816,
+			"so": null,
+			"links": null
+		},
+		"am29000": {
+			"langs": 14,
+			"views": 5802,
+			"so": null,
+			"links": null
+		},
+		"apollo-prism": {
+			"langs": 5,
+			"views": 2256,
+			"so": null,
+			"links": null
+		},
+		"capricorn": {
+			"langs": 3,
+			"views": 1614,
+			"so": null,
+			"links": null
+		},
+		"arm1": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"arm2": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"i386": {
+			"langs": 40,
+			"views": 85344,
+			"so": null,
+			"links": null
+		},
+		"i486": {
+			"langs": 31,
+			"views": 96582,
+			"so": null,
+			"links": null
+		},
+		"i860": {
+			"langs": 17,
+			"views": 17232,
+			"so": null,
+			"links": null
+		},
+		"i960": {
+			"langs": 17,
+			"views": 15690,
+			"so": null,
+			"links": null
+		},
+		"iapx-432": {
+			"langs": 15,
+			"views": 16746,
+			"so": null,
+			"links": null
+		}
+	}
+}

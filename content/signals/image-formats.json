@@ -1,0 +1,232 @@
+{
+	"set": "image-formats",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"jpeg": {
+			"langs": 67,
+			"views": 238878,
+			"so": null,
+			"links": null
+		},
+		"gif": {
+			"langs": 70,
+			"views": 320472,
+			"so": null,
+			"links": null
+		},
+		"apng": {
+			"langs": 21,
+			"views": 35364,
+			"so": null,
+			"links": null
+		},
+		"jpeg-2000": {
+			"langs": 23,
+			"views": 46716,
+			"so": null,
+			"links": null
+		},
+		"webp": {
+			"langs": 30,
+			"views": 136578,
+			"so": null,
+			"links": null
+		},
+		"heif": {
+			"langs": 16,
+			"views": 109098,
+			"so": null,
+			"links": null
+		},
+		"avif": {
+			"langs": 17,
+			"views": 82194,
+			"so": null,
+			"links": null
+		},
+		"jpeg-xl": {
+			"langs": 19,
+			"views": 88626,
+			"so": null,
+			"links": null
+		},
+		"jpeg-xr": {
+			"langs": 20,
+			"views": 12660,
+			"so": null,
+			"links": null
+		},
+		"jfif": {
+			"langs": 9,
+			"views": 37470,
+			"so": null,
+			"links": null
+		},
+		"tiff": {
+			"langs": 42,
+			"views": 104778,
+			"so": null,
+			"links": null
+		},
+		"bmp": {
+			"langs": 40,
+			"views": 116802,
+			"so": null,
+			"links": null
+		},
+		"netpbm": {
+			"langs": 5,
+			"views": 41508,
+			"so": null,
+			"links": null
+		},
+		"psd": {
+			"langs": 9,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"xcf": {
+			"langs": 17,
+			"views": 9960,
+			"so": null,
+			"links": null
+		},
+		"bpg": {
+			"langs": 10,
+			"views": 6264,
+			"so": null,
+			"links": null
+		},
+		"fits": {
+			"langs": 17,
+			"views": 17790,
+			"so": null,
+			"links": null
+		},
+		"flif": {
+			"langs": 8,
+			"views": 4656,
+			"so": null,
+			"links": null
+		},
+		"ico": {
+			"langs": 18,
+			"views": 35352,
+			"so": null,
+			"links": null
+		},
+		"icns": {
+			"langs": 4,
+			"views": 8262,
+			"so": null,
+			"links": null
+		},
+		"ilbm": {
+			"langs": 7,
+			"views": 3366,
+			"so": null,
+			"links": null
+		},
+		"pcx": {
+			"langs": 21,
+			"views": 8238,
+			"so": null,
+			"links": null
+		},
+		"pgf": {
+			"langs": 8,
+			"views": 2802,
+			"so": null,
+			"links": null
+		},
+		"tga": {
+			"langs": 19,
+			"views": 25056,
+			"so": null,
+			"links": null
+		},
+		"qoi": {
+			"langs": 6,
+			"views": 12552,
+			"so": null,
+			"links": null
+		},
+		"openexr": {
+			"langs": 19,
+			"views": 14088,
+			"so": null,
+			"links": null
+		},
+		"raw": {
+			"langs": 28,
+			"views": 65640,
+			"so": null,
+			"links": null
+		},
+		"svg": {
+			"langs": 68,
+			"views": 176592,
+			"so": null,
+			"links": null
+		},
+		"ai": {
+			"langs": 55,
+			"views": 157050,
+			"so": null,
+			"links": null
+		},
+		"cdr": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"cgm": {
+			"langs": 13,
+			"views": 4560,
+			"so": null,
+			"links": null
+		},
+		"wmf": {
+			"langs": 18,
+			"views": 14820,
+			"so": null,
+			"links": null
+		},
+		"vml": {
+			"langs": 12,
+			"views": 5538,
+			"so": null,
+			"links": null
+		},
+		"dng": {
+			"langs": 18,
+			"views": 18636,
+			"so": null,
+			"links": null
+		},
+		"eps": {
+			"langs": 25,
+			"views": 17448,
+			"so": null,
+			"links": null
+		},
+		"pict": {
+			"langs": 10,
+			"views": 3666,
+			"so": null,
+			"links": null
+		},
+		"png-format": {
+			"langs": 60,
+			"views": 216774,
+			"so": null,
+			"links": null
+		}
+	}
+}

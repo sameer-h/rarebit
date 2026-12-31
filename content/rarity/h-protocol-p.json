@@ -1,0 +1,1668 @@
+{
+	"prompt": "h-protocol-p",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "http",
+			"signals": {
+				"panel": 1,
+				"views": 0.990196,
+				"langs": 1,
+				"so": 1,
+				"crowd": 1
+			},
+			"composite": 0.999208,
+			"rank": 0,
+			"share": 0.206141,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "tcp",
+			"signals": {
+				"panel": 0.990196,
+				"views": 0.980392,
+				"langs": 0.970588,
+				"so": 0.980392,
+				"crowd": 0.980392
+			},
+			"composite": 0.983861,
+			"rank": 1,
+			"share": 0.111673,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ftp",
+			"signals": {
+				"panel": 0.980392,
+				"views": 0.941176,
+				"langs": 0.990196,
+				"so": 0.970588,
+				"crowd": 0.95098
+			},
+			"composite": 0.975415,
+			"rank": 2,
+			"share": 0.074575,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "smtp",
+			"signals": {
+				"panel": 0.970588,
+				"views": 0.911765,
+				"langs": 0.960784,
+				"so": 0.960784,
+				"crowd": 0.990196
+			},
+			"composite": 0.972247,
+			"rank": 3,
+			"share": 0.055159,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "udp",
+			"signals": {
+				"panel": 0.960784,
+				"views": 0.960784,
+				"langs": 0.95098,
+				"so": 0.941176,
+				"crowd": 0.965686
+			},
+			"composite": 0.959087,
+			"rank": 4,
+			"share": 0.043355,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "dhcp",
+			"signals": {
+				"panel": 0.941176,
+				"views": 0.95098,
+				"langs": 0.941176,
+				"so": 0.803922,
+				"crowd": 0.901961
+			},
+			"composite": 0.920098,
+			"rank": 5,
+			"share": 0.03548,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "imap",
+			"signals": {
+				"panel": 0.911765,
+				"views": 0.784314,
+				"langs": 0.931373,
+				"so": 0.911765,
+				"crowd": 0.941176
+			},
+			"composite": 0.917685,
+			"rank": 6,
+			"share": 0.029881,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ldap",
+			"signals": {
+				"panel": 0.852941,
+				"views": 0.882353,
+				"langs": 0.887255,
+				"so": 0.95098,
+				"crowd": 0.901961
+			},
+			"composite": 0.910464,
+			"rank": 7,
+			"share": 0.025714,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ntp",
+			"signals": {
+				"panel": 0.887255,
+				"views": 1,
+				"langs": 0.823529,
+				"so": 0.794118,
+				"crowd": 0.862745
+			},
+			"composite": 0.905109,
+			"rank": 8,
+			"share": 0.022501,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "arp",
+			"signals": {
+				"panel": 0.931373,
+				"views": 0.901961,
+				"langs": 0.921569,
+				"so": 0.77451,
+				"crowd": 0.901961
+			},
+			"composite": 0.90181,
+			"rank": 9,
+			"share": 0.019955,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "icmp",
+			"signals": {
+				"panel": 0.921569,
+				"views": 0.921569,
+				"langs": 0.911765,
+				"so": 0.784314,
+				"crowd": 0.901961
+			},
+			"composite": 0.898605,
+			"rank": 10,
+			"share": 0.017891,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "internet-protocol",
+			"signals": {
+				"panel": 0.95098,
+				"views": 0.931373,
+				"langs": 0.980392,
+				"so": 0.348039,
+				"crowd": 0.965686
+			},
+			"composite": 0.88339,
+			"rank": 11,
+			"share": 0.016188,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "snmp",
+			"signals": {
+				"panel": 0.872549,
+				"views": 0.872549,
+				"langs": 0.887255,
+				"so": 0.872549,
+				"crowd": 0.862745
+			},
+			"composite": 0.877357,
+			"rank": 12,
+			"share": 0.01476,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "soap",
+			"signals": {
+				"panel": 0.764706,
+				"views": 0.833333,
+				"langs": 0.848039,
+				"so": 0.990196,
+				"crowd": 0.745098
+			},
+			"composite": 0.876301,
+			"rank": 13,
+			"share": 0.013547,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "pop",
+			"signals": {
+				"panel": 0.901961,
+				"views": 0.754902,
+				"langs": 0.784314,
+				"so": 0.813725,
+				"crowd": 0.931373
+			},
+			"composite": 0.875943,
+			"rank": 14,
+			"share": 0.012505,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sip",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.862745,
+				"langs": 0.901961,
+				"so": 0.901961,
+				"crowd": 0.833333
+			},
+			"composite": 0.869231,
+			"rank": 15,
+			"share": 0.011601,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sftp",
+			"signals": {
+				"panel": 0.862745,
+				"views": 0.823529,
+				"langs": 0.696078,
+				"so": 0.921569,
+				"crowd": 0.901961
+			},
+			"composite": 0.869042,
+			"rank": 16,
+			"share": 0.01081,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "xmpp",
+			"signals": {
+				"panel": 0.730392,
+				"views": 0.794118,
+				"langs": 0.867647,
+				"so": 0.931373,
+				"crowd": 0.794118
+			},
+			"composite": 0.851659,
+			"rank": 17,
+			"share": 0.010113,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bgp",
+			"signals": {
+				"panel": 0.887255,
+				"views": 0.892157,
+				"langs": 0.833333,
+				"so": 0.72549,
+				"crowd": 0.833333
+			},
+			"composite": 0.851376,
+			"rank": 18,
+			"share": 0.009494,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "point-to-point-protocol",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.970588,
+				"langs": 0.808824,
+				"so": 0.735294,
+				"crowd": 0.607843
+			},
+			"composite": 0.82713,
+			"rank": 19,
+			"share": 0.008941,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "rtsp",
+			"signals": {
+				"panel": 0.764706,
+				"views": 0.77451,
+				"langs": 0.735294,
+				"so": 0.882353,
+				"crowd": 0.794118
+			},
+			"composite": 0.817421,
+			"rank": 20,
+			"share": 0.008444,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tftp",
+			"signals": {
+				"panel": 0.838235,
+				"views": 0.705882,
+				"langs": 0.754902,
+				"so": 0.745098,
+				"crowd": 0.862745
+			},
+			"composite": 0.815102,
+			"rank": 21,
+			"share": 0.007996,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rtp",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.803922,
+				"langs": 0.794118,
+				"so": 0.833333,
+				"crowd": 0.794118
+			},
+			"composite": 0.813801,
+			"rank": 22,
+			"share": 0.007589,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rdp",
+			"signals": {
+				"panel": 0.838235,
+				"views": 0.813725,
+				"langs": 0.647059,
+				"so": 0.823529,
+				"crowd": 0.607843
+			},
+			"composite": 0.771324,
+			"rank": 23,
+			"share": 0.007219,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rip",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.656863,
+				"langs": 0.848039,
+				"so": 0.348039,
+				"crowd": 0.833333
+			},
+			"composite": 0.7546,
+			"rank": 24,
+			"share": 0.006881,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "sctp",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.745098,
+				"langs": 0.715686,
+				"so": 0.754902,
+				"crowd": 0.794118
+			},
+			"composite": 0.751225,
+			"rank": 25,
+			"share": 0.00657,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "amqp",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.72549,
+				"langs": 0.480392,
+				"so": 0.892157,
+				"crowd": 0.607843
+			},
+			"composite": 0.735765,
+			"rank": 26,
+			"share": 0.006285,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "stp",
+			"signals": {
+				"panel": 0.764706,
+				"views": 0.843137,
+				"langs": 0.769608,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.713801,
+			"rank": 27,
+			"share": 0.006021,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "scp",
+			"signals": {
+				"panel": 0.803922,
+				"views": 0.637255,
+				"langs": 0.696078,
+				"so": 0.862745,
+				"crowd": 0.245098
+			},
+			"composite": 0.711237,
+			"rank": 28,
+			"share": 0.005777,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "coap",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.607843,
+				"langs": 0.421569,
+				"so": 0.764706,
+				"crowd": 0.794118
+			},
+			"composite": 0.701867,
+			"rank": 29,
+			"share": 0.00555,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "l2tp",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.588235,
+				"langs": 0.588235,
+				"so": 0.705882,
+				"crowd": 0.745098
+			},
+			"composite": 0.692176,
+			"rank": 30,
+			"share": 0.00534,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "igmp",
+			"signals": {
+				"panel": 0.730392,
+				"views": 0.696078,
+				"langs": 0.769608,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.673397,
+			"rank": 31,
+			"share": 0.005143,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pptp",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.568627,
+				"langs": 0.647059,
+				"so": 0.715686,
+				"crowd": 0.607843
+			},
+			"composite": 0.668835,
+			"rank": 32,
+			"share": 0.004959,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wap",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.764706,
+				"langs": 0.867647,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.651867,
+			"rank": 33,
+			"share": 0.004787,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nntp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.539216,
+				"langs": 0.808824,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.642666,
+			"rank": 34,
+			"share": 0.004626,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rtmp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.617647,
+				"langs": 0.460784,
+				"so": 0.852941,
+				"crowd": 0.245098
+			},
+			"composite": 0.624755,
+			"rank": 35,
+			"share": 0.004474,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ptp",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.852941,
+				"langs": 0.539216,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.61037,
+			"rank": 36,
+			"share": 0.004331,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "ndp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.715686,
+				"langs": 0.612745,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.602583,
+			"rank": 37,
+			"share": 0.004197,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "afp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.5,
+				"langs": 0.509804,
+				"so": 0.348039,
+				"crowd": 0.745098
+			},
+			"composite": 0.6023,
+			"rank": 38,
+			"share": 0.00407,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rsvp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.392157,
+				"langs": 0.563725,
+				"so": 0.348039,
+				"crowd": 0.745098
+			},
+			"composite": 0.600848,
+			"rank": 39,
+			"share": 0.003949,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eigrp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.54902,
+				"langs": 0.696078,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.594457,
+			"rank": 40,
+			"share": 0.003835,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rarp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.284314,
+				"langs": 0.735294,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.590121,
+			"rank": 41,
+			"share": 0.003727,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "eap",
+			"signals": {
+				"panel": 0.730392,
+				"views": 0.647059,
+				"langs": 0.612745,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.57796,
+			"rank": 42,
+			"share": 0.003625,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "ssdp",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.666667,
+				"langs": 0.367647,
+				"so": 0.348039,
+				"crowd": 0.745098
+			},
+			"composite": 0.577225,
+			"rank": 43,
+			"share": 0.003527,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lldp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.735294,
+				"langs": 0.323529,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.571116,
+			"rank": 44,
+			"share": 0.003434,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "bootp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.480392,
+				"langs": 0.647059,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.567609,
+			"rank": 45,
+			"share": 0.003346,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "upnp",
+			"signals": {
+				"panel": 0.730392,
+				"views": 0.088235,
+				"langs": 0.735294,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.550792,
+			"rank": 46,
+			"share": 0.003262,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "stomp",
+			"signals": {
+				"panel": 0.421569,
+				"views": 0.401961,
+				"langs": 0.215686,
+				"so": 0.843137,
+				"crowd": 0.245098
+			},
+			"composite": 0.546983,
+			"rank": 47,
+			"share": 0.003181,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rtcp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.431373,
+				"langs": 0.588235,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.543967,
+			"rank": 48,
+			"share": 0.003104,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "serial-line-internet-protocol",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.558824,
+				"langs": 0.588235,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.53486,
+			"rank": 49,
+			"share": 0.003031,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vrrp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.578431,
+				"langs": 0.421569,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.533409,
+			"rank": 50,
+			"share": 0.00296,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "dccp",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.421569,
+				"langs": 0.647059,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.532372,
+			"rank": 51,
+			"share": 0.002893,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ocsp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.686275,
+				"langs": 0.509804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.518929,
+			"rank": 52,
+			"share": 0.002828,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "chap",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.372549,
+				"langs": 0.676471,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.513084,
+			"rank": 53,
+			"share": 0.002766,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hsrp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.382353,
+				"langs": 0.367647,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.510313,
+			"rank": 54,
+			"share": 0.002706,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pap",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.264706,
+				"langs": 0.647059,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.491591,
+			"rank": 55,
+			"share": 0.002649,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "esp",
+			"signals": {
+				"panel": 0.671569,
+				"views": 0.04902,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.491554,
+			"rank": 56,
+			"share": 0.002593,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "egp",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.254902,
+				"langs": 0.480392,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.48471,
+			"rank": 57,
+			"share": 0.00254,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "igrp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.147059,
+				"langs": 0.539216,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.469137,
+			"rank": 58,
+			"share": 0.002489,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ipp",
+			"signals": {
+				"panel": 0.441176,
+				"views": 0.627451,
+				"langs": 0.421569,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.465253,
+			"rank": 59,
+			"share": 0.00244,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "sdp",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.598039,
+				"langs": 0.509804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.454845,
+			"rank": 60,
+			"share": 0.002392,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cdp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.313725,
+				"langs": 0.539216,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.450151,
+			"rank": 61,
+			"share": 0.002346,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "9p",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.676471,
+				"langs": 0.323529,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.444853,
+			"rank": 62,
+			"share": 0.002302,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "srtp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.529412,
+				"langs": 0.367647,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.444476,
+			"rank": 63,
+			"share": 0.002259,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "vtp",
+			"signals": {
+				"panel": 0.544118,
+				"views": 0.343137,
+				"langs": 0.421569,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.436689,
+			"rank": 64,
+			"share": 0.002218,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ldp",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.235294,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.432975,
+			"rank": 65,
+			"share": 0.002178,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sstp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.45098,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.426508,
+			"rank": 66,
+			"share": 0.002139,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gtp",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.509804,
+				"langs": 0.480392,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.417289,
+			"rank": 67,
+			"share": 0.002102,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mgcp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.22549,
+				"langs": 0.563725,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.406938,
+			"rank": 68,
+			"share": 0.002066,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "msdp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.098039,
+				"langs": 0.04902,
+				"so": 0.348039,
+				"crowd": 0.607843
+			},
+			"composite": 0.369627,
+			"rank": 69,
+			"share": 0.002031,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "utp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.441176,
+				"langs": 0.323529,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.35526,
+			"rank": 70,
+			"share": 0.001997,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "rdap",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.519608,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.346983,
+			"rank": 71,
+			"share": 0.001964,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "lcp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.196078,
+				"langs": 0.421569,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.342779,
+			"rank": 72,
+			"share": 0.001932,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nat-pmp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.460784,
+				"langs": 0.323529,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.333164,
+			"rank": 73,
+			"share": 0.001901,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "smpp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.362745,
+				"langs": 0.421569,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.326678,
+			"rank": 74,
+			"share": 0.00187,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "isakmp",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.323529,
+				"langs": 0.181373,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.323756,
+			"rank": 75,
+			"share": 0.001841,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "epp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.27451,
+				"langs": 0.421569,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.319551,
+			"rank": 76,
+			"share": 0.001813,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "scep",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.470588,
+				"langs": 0.181373,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.31776,
+			"rank": 77,
+			"share": 0.001785,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "peap",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.411765,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.315026,
+			"rank": 78,
+			"share": 0.001758,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sap",
+			"signals": {
+				"panel": 0.382353,
+				"views": 0.166667,
+				"langs": 0.181373,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.311086,
+			"rank": 79,
+			"share": 0.001732,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "port-control-protocol",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.490196,
+				"langs": 0.063725,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.309389,
+			"rank": 80,
+			"share": 0.001706,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "slp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.294118,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.306863,
+			"rank": 81,
+			"share": 0.001682,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hip",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.205882,
+				"langs": 0.367647,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.290573,
+			"rank": 82,
+			"share": 0.001657,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fxp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.215686,
+				"langs": 0.323529,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.279544,
+			"rank": 83,
+			"share": 0.001634,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "rudp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.303922,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.278092,
+			"rank": 84,
+			"share": 0.001611,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dvmrp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.039216,
+				"langs": 0.181373,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.275716,
+			"rank": 85,
+			"share": 0.001589,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lmtp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.245098,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.273341,
+			"rank": 86,
+			"share": 0.001567,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "msnp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.186275,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.26859,
+			"rank": 87,
+			"share": 0.001546,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "icp",
+			"signals": {
+				"panel": 0.303922,
+				"views": 0.068627,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.268194,
+			"rank": 88,
+			"share": 0.001525,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dtp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.176471,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.267798,
+			"rank": 89,
+			"share": 0.001505,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cmp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.333333,
+				"langs": 0.147059,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.26529,
+			"rank": 90,
+			"share": 0.001485,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ipcp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.137255,
+				"langs": 0.259804,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.26463,
+			"rank": 91,
+			"share": 0.001466,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "icap",
+			"signals": {
+				"panel": 0.019608,
+				"views": 0.352941,
+				"langs": 0.181373,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.248944,
+			"rank": 92,
+			"share": 0.001447,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cmip",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.058824,
+				"langs": 0.181373,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.247738,
+			"rank": 93,
+			"share": 0.001429,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wccp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.117647,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.24259,
+			"rank": 94,
+			"share": 0.001411,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "glbp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.107843,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.241799,
+			"rank": 95,
+			"share": 0.001393,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mrcp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.029412,
+				"langs": 0.107843,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.235464,
+			"rank": 96,
+			"share": 0.001376,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "msp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.078431,
+				"langs": 0.063725,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.233484,
+			"rank": 97,
+			"share": 0.001359,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ltp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.127451,
+				"langs": 0.019608,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.231505,
+			"rank": 98,
+			"share": 0.001343,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xtp",
+			"signals": {
+				"panel": 0.147059,
+				"views": 0.019608,
+				"langs": 0.019608,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.222794,
+			"rank": 99,
+			"share": 0.001327,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "reliable-data-protocol",
+			"signals": {
+				"panel": 0,
+				"views": 0.156863,
+				"langs": 0.019608,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.206165,
+			"rank": 100,
+			"share": 0.001311,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ggp",
+			"signals": {
+				"panel": 0.019608,
+				"views": 0.009804,
+				"langs": 0.019608,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.197983,
+			"rank": 101,
+			"share": 0.001296,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hmp",
+			"signals": {
+				"panel": 0.019608,
+				"views": 0,
+				"langs": 0.019608,
+				"so": 0.348039,
+				"crowd": 0.245098
+			},
+			"composite": 0.197191,
+			"rank": 102,
+			"share": 0.001281,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

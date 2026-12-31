@@ -1,0 +1,882 @@
+{
+	"id": "c-keywords",
+	"title": "C keywords",
+	"rule": "list",
+	"scope": "The 57 keywords of the C standard that English Wikipedia's article on C syntax tables, newer spellings included, with _Imaginary from its article on C, and its two conditionally-supported extensions asm and fortran; each underscore spelling that C23 renamed (_Bool, _Alignas, _Alignof, _Static_assert, _Thread_local) counts with its new name, and no preprocessor directive, library name or keyword of another language.",
+	"sources": [
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "c-auto",
+			"label": "auto",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Names the storage class every local variable already has, so it was redundant until C23 let it infer a type from an initialiser"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Storage_class",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-break",
+			"label": "break",
+			"wikidata": null,
+			"aliases": [
+				"brake"
+			],
+			"explain": {
+				"hard": "Ends the enclosing loop or switch, and in a switch it is what stops execution running on into the next case label"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Jump_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-case",
+			"label": "case",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Labels one branch of a switch; each value must be unique within it, and C29 adds ranges written with an ellipsis"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Switch_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-char",
+			"label": "char",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Always exactly one byte, yet its own type apart from signed char and unsigned char, so plain char may be signed or unsigned"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-const",
+			"label": "const",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Belongs to the type, not the object, so const int* x and int* const x declare two different things"
+			},
+			"link": "https://en.wikipedia.org/wiki/Const_(computer_programming)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-continue",
+			"label": "continue",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Jumps to the loop-continuation point, which in a for loop is the update expression and not the test"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Jump_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-default",
+			"label": "default",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Catches every switch value that no case label matches, and a switch may carry at most one of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Switch_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-do",
+			"label": "do",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Starts a loop that tests after each pass, so its body always runs at least once, unlike a while loop"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Iteration_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-double",
+			"label": "double",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Under IEEE 754 it carries 53 bits of precision, about 15.9 decimal digits, where float has 24 bits and about 7.2"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Floating-point_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-else",
+			"label": "else",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Always pairs with the nearest unmatched if, so braces are what make it bind to an outer one instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Selection_statements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-enum",
+			"label": "enum",
+			"wikidata": null,
+			"aliases": [
+				"enmu"
+			],
+			"explain": {
+				"hard": "Its constants are ints counting up from zero unless set by hand, and C23 lets a declaration name the underlying type"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Enumerated_type",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-extern",
+			"label": "extern",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Says an object's storage is defined elsewhere, in another block or compilation unit, and is redundant on a function declaration"
+			},
+			"link": "https://en.wikipedia.org/wiki/Extern",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-float",
+			"label": "float",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Its 24 bits of precision give about 7.2 decimal digits, and its 8-bit exponent reaches about 10 to the power 38, in IEEE 754 form"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Floating-point_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-for",
+			"label": "for",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Any of its three expressions may be omitted, an empty test makes an infinite loop, and C99 allows a declaration first"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Iteration_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-goto",
+			"label": "goto",
+			"wikidata": null,
+			"aliases": [
+				"gotto"
+			],
+			"explain": {
+				"hard": "Jumps to a label inside the same function, and GCC adds a unary && to take a label's address and build a jump table"
+			},
+			"link": "https://en.wikipedia.org/wiki/Goto",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-if",
+			"label": "if",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Runs its statement whenever the expression is non-zero, so any integer counts as a condition and not only a boolean"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Selection_statements",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-inline",
+			"label": "inline",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A hint rather than an order: the compiler may still decline to inline the call, and K&R C and C89 lacked the word"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inline_function",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-int",
+			"label": "int",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Its width varies between translators, often the platform's natural word size, with 16 bits as the guaranteed minimum"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-long",
+			"label": "long",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "K&R C added long int in 1978; the standard now guarantees at least 32 bits, and 64 for the long long of 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-register",
+			"label": "register",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Hints that a variable belongs in a CPU register, forbids taking its address, and is now largely ignored by compilers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Register_(keyword)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-restrict",
+			"label": "restrict",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A C99 pointer hint that no other pointer reaches the same object, so the compiler may vectorise; breaking it is undefined behaviour"
+			},
+			"link": "https://en.wikipedia.org/wiki/Restrict",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-return",
+			"label": "return",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Reaching the end of main acts as return 0, a rule no other function gets, even without a return statement"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Jump_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-short",
+			"label": "short",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Needs only 16 bits at minimum, and signed short int is just a longer spelling of the same type"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-signed",
+			"label": "signed",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Assumed by default for integer types except char; since C23 signed integers must use two's complement"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-sizeof",
+			"label": "sizeof",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "An operator rather than a function, measuring in units of char, so sizeof(char) is always 1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sizeof",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-static",
+			"label": "static",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps a variable alive for the whole program and limits its scope to a block or file; B had no such keyword"
+			},
+			"link": "https://en.wikipedia.org/wiki/Static_(keyword)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-struct",
+			"label": "struct",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Whole-struct assignment and functions returning structs were added by compilers such as PCC after the first K&R book"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_(programming_language)#K&R_C",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-switch",
+			"label": "switch",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Falls through from one case to the next unless a break stops it, and Duff's device exploits case labels buried in inner blocks"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Switch_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-typedef",
+			"label": "typedef",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Gives an existing type another name instead of making a new one, which is how names such as size_t and time_t are written"
+			},
+			"link": "https://en.wikipedia.org/wiki/Typedef",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-union",
+			"label": "union",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Its members overlap in memory, so it is as large as its biggest member plus padding and holds one value at a time"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Union",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-unsigned",
+			"label": "unsigned",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Combines with width words, so the suffix lu on a literal like 12lu makes it an unsigned long"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-void",
+			"label": "void",
+			"wikidata": null,
+			"aliases": [
+				"viod",
+				"voide"
+			],
+			"explain": {
+				"hard": "Marks a function returning nothing; void f() once left arguments unspecified, while void f(void) meant none until C23 equated them"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Entry_point",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-volatile",
+			"label": "volatile",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Tells the compiler not to drop apparently redundant reads or writes, as for memory-mapped I/O or values shared with a signal handler"
+			},
+			"link": "https://en.wikipedia.org/wiki/Volatile_(computer_programming)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-while",
+			"label": "while",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Tests its condition before each pass, so the body can run zero times; the for loop is explained in terms of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Iteration_statement",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-alignas",
+			"label": "alignas",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "C11's _Alignas set an object's alignment; C23 made alignas the keyword and demoted the underscore form to an alternative spelling"
+			},
+			"link": "https://en.wikipedia.org/wiki/C11_(C_standard_revision)#Changes_from_C99",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-alignof",
+			"label": "alignof",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Arrived as the _Alignof operator in C11, beside _Alignas and aligned_alloc(); C23 added the plain spelling and kept the old one"
+			},
+			"link": "https://en.wikipedia.org/wiki/C11_(C_standard_revision)#Changes_from_C99",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-bool",
+			"label": "bool",
+			"wikidata": null,
+			"aliases": [
+				"bol"
+			],
+			"explain": {
+				"hard": "C99 added _Bool with a bool macro in <stdbool.h>; C23 made bool a real keyword and deprecated that header"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Integer_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-constexpr",
+			"label": "constexpr",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A stronger const for C23 objects: the value has to be known when compiling, safer than the macro constants it replaces"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Type_qualifiers",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-static-assert",
+			"label": "static_assert",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Checks a condition at translation time, later than #if and #error, once types are known; C11 spelled it _Static_assert"
+			},
+			"link": "https://en.wikipedia.org/wiki/C11_(C_standard_revision)#Changes_from_C99",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-thread-local",
+			"label": "thread_local",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Gives each thread its own copy of a variable and combines with static or extern; before C23 it was _Thread_local"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Storage_class",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-typeof",
+			"label": "typeof",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Standard only from C23, it yields an expression's static type, handy for macros that need a temporary of unknown type"
+			},
+			"link": "https://en.wikipedia.org/wiki/Typeof",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-typeof-unqual",
+			"label": "typeof_unqual",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Works like typeof but strips const, volatile, restrict and atomic qualification from the type it reports; added in C23"
+			},
+			"link": "https://en.wikipedia.org/wiki/Typeof",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-atomic",
+			"label": "_Atomic",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Marks a type as atomic for C11's multithreading support; its header <stdatomic.h> is a conditional feature implementations may omit"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_standard_library#Header_files",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-bitint",
+			"label": "_BitInt",
+			"wikidata": null,
+			"aliases": [
+				"_BitInt(N)"
+			],
+			"explain": {
+				"hard": "Declares an integer of exactly N bits, with wb and uwb suffixes, so 6uwb is an unsigned _BitInt(3)"
+			},
+			"link": "https://en.wikipedia.org/wiki/C23_(C_standard_revision)#Types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-complex",
+			"label": "_Complex",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Added in C99 as float _Complex, double _Complex and long double _Complex; <complex.h> offers complex as a shorter name"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_data_types#Main_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-countof",
+			"label": "_Countof",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Added in the C29 working draft: an operator giving an array's element count, with a countof macro in <stdcountof.h>"
+			},
+			"link": "https://en.wikipedia.org/wiki/C29_(C_standard_revision)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-decimal32",
+			"label": "_Decimal32",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Smallest of the three decimal (not binary) floating types that C23 added, and optional for implementations"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Floating-point_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-decimal64",
+			"label": "_Decimal64",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Middle of C23's decimal floating types, whose names carry their bit widths; an implementation may omit all three"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Floating-point_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-decimal128",
+			"label": "_Decimal128",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Widest decimal floating type, added in C23; decimal here means base ten, where float and double use binary"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Floating-point_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-generic",
+			"label": "_Generic",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Picks one of several expressions by the type of its argument, which C23 used to make strchr keep the const of its input"
+			},
+			"link": "https://en.wikipedia.org/wiki/Const_(computer_programming)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-imaginary",
+			"label": "_Imaginary",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Its imaginary types began in a non-binding annex of C99, joined the language in C11, and lost this keyword in C29"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_data_types#Main_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-noreturn",
+			"label": "_Noreturn",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A C11 function specifier, deprecated in C23 in favour of the [[noreturn]] attribute, with <stdnoreturn.h> as its header"
+			},
+			"link": "https://en.wikipedia.org/wiki/C23_(C_standard_revision)#C++_compatibility",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-nullptr",
+			"label": "nullptr",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A type-safe null pointer of type nullptr_t, taken into C23 from C++11, so code need not lean on the NULL macro"
+			},
+			"link": "https://en.wikipedia.org/wiki/Null_pointer",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-true",
+			"label": "true",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "A macro from <stdbool.h> since C99, then a built-in value in C23, which left that header obsolescent"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Boolean_type",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-false",
+			"label": "false",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Zero is the only value that converts to it; its macro in <stdbool.h> became a real keyword in C23"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_data_types",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-asm",
+			"label": "asm",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Marks inline assembly; the standard files it as a conditionally-supported extension, not as a core keyword"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Reserved_keywords",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c-fortran",
+			"label": "fortran",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Denotes external Fortran linkage, so C code can declare a function written in Fortran; it too is a conditionally-supported extension"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_syntax#Reserved_keywords",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

@@ -1,0 +1,442 @@
+{
+	"set": "online-marketplaces",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"ebay": {
+			"langs": 90,
+			"views": 846138,
+			"so": null,
+			"links": null
+		},
+		"etsy": {
+			"langs": 26,
+			"views": 255528,
+			"so": null,
+			"links": null
+		},
+		"alibaba": {
+			"langs": 69,
+			"views": 464718,
+			"so": null,
+			"links": null
+		},
+		"aliexpress": {
+			"langs": 48,
+			"views": 219354,
+			"so": null,
+			"links": null
+		},
+		"taobao": {
+			"langs": 32,
+			"views": 128640,
+			"so": null,
+			"links": null
+		},
+		"tmall": {
+			"langs": 21,
+			"views": 25986,
+			"so": null,
+			"links": null
+		},
+		"jd-com": {
+			"langs": 27,
+			"views": 174804,
+			"so": null,
+			"links": null
+		},
+		"pinduoduo": {
+			"langs": 23,
+			"views": 180642,
+			"so": null,
+			"links": null
+		},
+		"temu": {
+			"langs": 49,
+			"views": 517746,
+			"so": null,
+			"links": null
+		},
+		"shein": {
+			"langs": 40,
+			"views": 434724,
+			"so": null,
+			"links": null
+		},
+		"wish-shopping": {
+			"langs": 18,
+			"views": 47748,
+			"so": null,
+			"links": null
+		},
+		"flipkart": {
+			"langs": 35,
+			"views": 522606,
+			"so": null,
+			"links": null
+		},
+		"myntra": {
+			"langs": 4,
+			"views": 130464,
+			"so": null,
+			"links": null
+		},
+		"snapdeal": {
+			"langs": 11,
+			"views": 72288,
+			"so": null,
+			"links": null
+		},
+		"rakuten": {
+			"langs": 37,
+			"views": 275346,
+			"so": null,
+			"links": null
+		},
+		"mercari": {
+			"langs": 7,
+			"views": 60192,
+			"so": null,
+			"links": null
+		},
+		"mercadolibre": {
+			"langs": 17,
+			"views": 42804,
+			"so": null,
+			"links": null
+		},
+		"coupang": {
+			"langs": 18,
+			"views": 142980,
+			"so": null,
+			"links": null
+		},
+		"wayfair": {
+			"langs": 8,
+			"views": 130566,
+			"so": null,
+			"links": null
+		},
+		"zalando": {
+			"langs": 25,
+			"views": 66420,
+			"so": null,
+			"links": null
+		},
+		"newegg": {
+			"langs": 7,
+			"views": 45966,
+			"so": null,
+			"links": null
+		},
+		"chewy": {
+			"langs": 4,
+			"views": 111330,
+			"so": null,
+			"links": null
+		},
+		"lazada": {
+			"langs": 19,
+			"views": 57912,
+			"so": null,
+			"links": null
+		},
+		"shopee": {
+			"langs": 20,
+			"views": 156894,
+			"so": null,
+			"links": null
+		},
+		"jumia": {
+			"langs": 8,
+			"views": 30984,
+			"so": null,
+			"links": null
+		},
+		"trendyol": {
+			"langs": 10,
+			"views": 50124,
+			"so": null,
+			"links": null
+		},
+		"gumtree": {
+			"langs": 6,
+			"views": 34536,
+			"so": null,
+			"links": null
+		},
+		"craigslist": {
+			"langs": 31,
+			"views": 342540,
+			"so": null,
+			"links": null
+		},
+		"kijiji": {
+			"langs": 9,
+			"views": 41934,
+			"so": null,
+			"links": null
+		},
+		"facebook-marketplace": {
+			"langs": 2,
+			"views": 1422,
+			"so": null,
+			"links": null
+		},
+		"offerup": {
+			"langs": 2,
+			"views": 21264,
+			"so": null,
+			"links": null
+		},
+		"poshmark": {
+			"langs": 3,
+			"views": 40740,
+			"so": null,
+			"links": null
+		},
+		"depop": {
+			"langs": 4,
+			"views": 85140,
+			"so": null,
+			"links": null
+		},
+		"vinted": {
+			"langs": 20,
+			"views": 209562,
+			"so": null,
+			"links": null
+		},
+		"thredup": {
+			"langs": 2,
+			"views": 11532,
+			"so": null,
+			"links": null
+		},
+		"the-realreal": {
+			"langs": 1,
+			"views": 32364,
+			"so": null,
+			"links": null
+		},
+		"stockx": {
+			"langs": 4,
+			"views": 44970,
+			"so": null,
+			"links": null
+		},
+		"reverb": {
+			"langs": 3,
+			"views": 16872,
+			"so": null,
+			"links": null
+		},
+		"zazzle": {
+			"langs": 3,
+			"views": 13008,
+			"so": null,
+			"links": null
+		},
+		"redbubble": {
+			"langs": 5,
+			"views": 28248,
+			"so": null,
+			"links": null
+		},
+		"cafepress": {
+			"langs": 2,
+			"views": 6144,
+			"so": null,
+			"links": null
+		},
+		"leboncoin": {
+			"langs": 6,
+			"views": 14970,
+			"so": null,
+			"links": null
+		},
+		"wallapop": {
+			"langs": 8,
+			"views": 9906,
+			"so": null,
+			"links": null
+		},
+		"olx": {
+			"langs": 27,
+			"views": 92748,
+			"so": null,
+			"links": null
+		},
+		"catawiki": {
+			"langs": 6,
+			"views": 17910,
+			"so": null,
+			"links": null
+		},
+		"trade-me": {
+			"langs": 2,
+			"views": 26178,
+			"so": null,
+			"links": null
+		},
+		"abebooks": {
+			"langs": 13,
+			"views": 49032,
+			"so": null,
+			"links": null
+		},
+		"groupon": {
+			"langs": 27,
+			"views": 84750,
+			"so": null,
+			"links": null
+		},
+		"zappos": {
+			"langs": 13,
+			"views": 75402,
+			"so": null,
+			"links": null
+		},
+		"woot": {
+			"langs": 9,
+			"views": 32826,
+			"so": null,
+			"links": null
+		},
+		"pets-com": {
+			"langs": 4,
+			"views": 116400,
+			"so": null,
+			"links": null
+		},
+		"boo-com": {
+			"langs": 7,
+			"views": 25218,
+			"so": null,
+			"links": null
+		},
+		"jet-com": {
+			"langs": 1,
+			"views": 26106,
+			"so": null,
+			"links": null
+		},
+		"wildberries": {
+			"langs": 31,
+			"views": 151602,
+			"so": null,
+			"links": null
+		},
+		"ozon": {
+			"langs": 19,
+			"views": 89988,
+			"so": null,
+			"links": null
+		},
+		"tokopedia": {
+			"langs": 13,
+			"views": 34602,
+			"so": null,
+			"links": null
+		},
+		"asos": {
+			"langs": 17,
+			"views": 14838,
+			"so": null,
+			"links": null
+		},
+		"bol": {
+			"langs": 6,
+			"views": 22122,
+			"so": null,
+			"links": null
+		},
+		"cdiscount": {
+			"langs": 5,
+			"views": 6564,
+			"so": null,
+			"links": null
+		},
+		"dhgate": {
+			"langs": 6,
+			"views": 43776,
+			"so": null,
+			"links": null
+		},
+		"carousell": {
+			"langs": 6,
+			"views": 19110,
+			"so": null,
+			"links": null
+		},
+		"joom": {
+			"langs": 13,
+			"views": 29406,
+			"so": null,
+			"links": null
+		},
+		"allegro": {
+			"langs": 13,
+			"views": 23868,
+			"so": null,
+			"links": null
+		},
+		"thriftbooks": {
+			"langs": 1,
+			"views": 25770,
+			"so": null,
+			"links": null
+		},
+		"bookshop-org": {
+			"langs": 1,
+			"views": 11556,
+			"so": null,
+			"links": null
+		},
+		"carscom": {
+			"langs": 1,
+			"views": 18150,
+			"so": null,
+			"links": null
+		},
+		"carvana": {
+			"langs": 8,
+			"views": 94818,
+			"so": null,
+			"links": null
+		},
+		"half-com": {
+			"langs": 3,
+			"views": 7380,
+			"so": null,
+			"links": null
+		},
+		"autotrader-com": {
+			"langs": 1,
+			"views": 28104,
+			"so": null,
+			"links": null
+		},
+		"gumroad": {
+			"langs": 4,
+			"views": 40260,
+			"so": null,
+			"links": null
+		},
+		"overstock": {
+			"langs": 7,
+			"views": 17142,
+			"so": null,
+			"links": null
+		},
+		"amazon": {
+			"langs": 117,
+			"views": 2090010,
+			"so": null,
+			"links": null
+		}
+	}
+}

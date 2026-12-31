@@ -1,0 +1,186 @@
+{
+	"id": "s-computer-film",
+	"round": "standard",
+	"track": "past",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a film or TV series about computers, hackers or AI",
+	"scope": "A film or TV series about computers, hacking or artificial intelligence that has an English Wikipedia article and is named in English Wikipedia's list of films about computers (under any heading but documentaries) or held by its categories of films or television series about artificial intelligence or about computing, or one whose own article opens by calling its story about computers, hacking or an AI; also a later film in a series whose first film qualifies if the list of artificial intelligence films marks it as a computer or program. Documentaries, characters, books and games do not count.",
+	"set": "computer-films",
+	"only": null,
+	"help": "A film or TV series about computers or hacking. A documentary does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"alphaville",
+		"desk-set",
+		"colossus-the-forbin-project"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"the",
+		"film",
+		"movie",
+		"series",
+		"tv",
+		"show"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "documentaries",
+			"forms": [
+				"triumph of the nerds",
+				"citizenfour",
+				"the internets own boy",
+				"we are legion",
+				"revolution os",
+				"lo and behold",
+				"zero days",
+				"hackers wizards of the electronic age",
+				"computer chronicles",
+				"the great hack",
+				"the social dilemma",
+				"coded bias",
+				"alphago",
+				"code 2600",
+				"downloaded",
+				"the code"
+			],
+			"reason": "A documentary about real people and events; documentaries do not count, only made-up stories and dramatised ones",
+			"duringPlay": true
+		},
+		{
+			"id": "ai-characters",
+			"forms": [
+				"hal 9000",
+				"hal",
+				"skynet",
+				"wopr",
+				"joshua",
+				"jarvis",
+				"gerty",
+				"agent smith",
+				"kitt",
+				"r2d2",
+				"star wars r2d2"
+			],
+			"reason": "A fictional computer or robot character; the question wants the film or series that character is in, not the character",
+			"duringPlay": true
+		},
+		{
+			"id": "black-mirror",
+			"forms": [
+				"black mirror",
+				"black mirrior",
+				"black mirrror"
+			],
+			"reason": "An anthology of separate, unconnected stories about technology, not a single story about computers or hacking",
+			"duringPlay": true
+		},
+		{
+			"id": "video-games",
+			"forms": [
+				"watch dogs",
+				"the sims",
+				"cyberpunk 2077",
+				"deus ex",
+				"portal",
+				"minecraft"
+			],
+			"reason": "A video game; this list is for films and TV series",
+			"duringPlay": true
+		},
+		{
+			"id": "novels",
+			"forms": [
+				"neuromancer",
+				"snow crash",
+				"do androids dream of electric sheep",
+				"i robot book",
+				"the cuckoos egg"
+			],
+			"reason": "A novel or book; this list is for films and TV series made from the screen",
+			"duringPlay": true
+		},
+		{
+			"id": "real-ai-programs",
+			"forms": [
+				"clippy",
+				"siri",
+				"alexa",
+				"chatgpt",
+				"deep blue",
+				"hello world"
+			],
+			"reason": "A real program, assistant or chess computer; the question wants a film or series about computers or hacking",
+			"duringPlay": true
+		},
+		{
+			"id": "tech-backdrop",
+			"forms": [
+				"disclosure",
+				"the internship",
+				"office space",
+				"the circle",
+				"hidden figures"
+			],
+			"reason": "A film set in the technology world or around computing work, where the computers are the backdrop and not what the story turns on",
+			"duringPlay": true
+		},
+		{
+			"id": "franchises",
+			"forms": [
+				"star trek",
+				"star trek tng",
+				"star wars",
+				"doctor who",
+				"red dwarf"
+			],
+			"reason": "A whole science-fiction franchise with much besides computers; the question wants one film or series about computers or hacking",
+			"duringPlay": true
+		},
+		{
+			"id": "other-tv",
+			"forms": [
+				"the big bang theory",
+				"big bang theory",
+				"numb3rs",
+				"mindhunter",
+				"severance",
+				"chuck"
+			],
+			"reason": "A TV series, but its story is about physicists, mathematicians, spies, profilers or office workers rather than computers or hacking",
+			"duringPlay": true
+		},
+		{
+			"id": "other-films",
+			"forms": [
+				"real genius",
+				"zoolander",
+				"gattaca",
+				"idiocracy",
+				"elysium",
+				"primer",
+				"cube",
+				"jurassic park",
+				"independence day",
+				"oblivion",
+				"big hero 6",
+				"minority report",
+				"jurassic park its a unix system"
+			],
+			"reason": "A film with science-fiction ideas, but its story is not about computers or hacking",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

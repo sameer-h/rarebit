@@ -1,0 +1,304 @@
+{
+	"set": "display-technologies",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"lcd": {
+			"langs": 76,
+			"views": 172644,
+			"so": null,
+			"links": null
+		},
+		"tft-lcd": {
+			"langs": 22,
+			"views": 49062,
+			"so": null,
+			"links": null
+		},
+		"ips": {
+			"langs": 18,
+			"views": 23994,
+			"so": null,
+			"links": null
+		},
+		"tn": {
+			"langs": 8,
+			"views": 12672,
+			"so": null,
+			"links": null
+		},
+		"va": {
+			"langs": 3,
+			"views": 180,
+			"so": null,
+			"links": null
+		},
+		"led-backlit-lcd": {
+			"langs": 25,
+			"views": 25794,
+			"so": null,
+			"links": null
+		},
+		"mini-led": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"oled": {
+			"langs": 48,
+			"views": 194814,
+			"so": null,
+			"links": null
+		},
+		"amoled": {
+			"langs": 31,
+			"views": 70164,
+			"so": null,
+			"links": null
+		},
+		"qled": {
+			"langs": 16,
+			"views": 57096,
+			"so": null,
+			"links": null
+		},
+		"microled": {
+			"langs": 13,
+			"views": 44658,
+			"so": null,
+			"links": null
+		},
+		"led-display": {
+			"langs": 23,
+			"views": 32052,
+			"so": null,
+			"links": null
+		},
+		"crt": {
+			"langs": 62,
+			"views": 253674,
+			"so": null,
+			"links": null
+		},
+		"plasma": {
+			"langs": 50,
+			"views": 96240,
+			"so": null,
+			"links": null
+		},
+		"e-paper": {
+			"langs": 44,
+			"views": 54210,
+			"so": null,
+			"links": null
+		},
+		"dlp": {
+			"langs": 23,
+			"views": 25374,
+			"so": null,
+			"links": null
+		},
+		"lcos": {
+			"langs": 14,
+			"views": 10002,
+			"so": null,
+			"links": null
+		},
+		"eidophor": {
+			"langs": 7,
+			"views": 6750,
+			"so": null,
+			"links": null
+		},
+		"eld": {
+			"langs": 8,
+			"views": 9630,
+			"so": null,
+			"links": null
+		},
+		"vfd": {
+			"langs": 19,
+			"views": 39372,
+			"so": null,
+			"links": null
+		},
+		"nixie-tube": {
+			"langs": 28,
+			"views": 75828,
+			"so": null,
+			"links": null
+		},
+		"seven-segment": {
+			"langs": 27,
+			"views": 53634,
+			"so": null,
+			"links": null
+		},
+		"fourteen-segment": {
+			"langs": 8,
+			"views": 13230,
+			"so": null,
+			"links": null
+		},
+		"sixteen-segment": {
+			"langs": 8,
+			"views": 15876,
+			"so": null,
+			"links": null
+		},
+		"eight-segment": {
+			"langs": 1,
+			"views": 4812,
+			"so": null,
+			"links": null
+		},
+		"nine-segment": {
+			"langs": 6,
+			"views": 6336,
+			"so": null,
+			"links": null
+		},
+		"dot-matrix": {
+			"langs": 15,
+			"views": 15810,
+			"so": null,
+			"links": null
+		},
+		"split-flap": {
+			"langs": 15,
+			"views": 40860,
+			"so": null,
+			"links": null
+		},
+		"flip-disc": {
+			"langs": 12,
+			"views": 14610,
+			"so": null,
+			"links": null
+		},
+		"fed": {
+			"langs": 17,
+			"views": 8838,
+			"so": null,
+			"links": null
+		},
+		"sed-display": {
+			"langs": 15,
+			"views": 16122,
+			"so": null,
+			"links": null
+		},
+		"laser-tv": {
+			"langs": 17,
+			"views": 5616,
+			"so": null,
+			"links": null
+		},
+		"flcd": {
+			"langs": 3,
+			"views": 2688,
+			"so": null,
+			"links": null
+		},
+		"blue-phase-lcd": {
+			"langs": 4,
+			"views": 1512,
+			"so": null,
+			"links": null
+		},
+		"imod": {
+			"langs": 8,
+			"views": 4350,
+			"so": null,
+			"links": null
+		},
+		"fiber-optic-display": {
+			"langs": 2,
+			"views": 798,
+			"so": null,
+			"links": null
+		},
+		"lightguide": {
+			"langs": 3,
+			"views": 2052,
+			"so": null,
+			"links": null
+		},
+		"lec": {
+			"langs": 3,
+			"views": 2460,
+			"so": null,
+			"links": null
+		},
+		"gyricon": {
+			"langs": 3,
+			"views": 2862,
+			"so": null,
+			"links": null
+		},
+		"holographic-display": {
+			"langs": 8,
+			"views": 11160,
+			"so": null,
+			"links": null
+		},
+		"volumetric-display": {
+			"langs": 4,
+			"views": 16914,
+			"so": null,
+			"links": null
+		},
+		"autostereoscopic": {
+			"langs": 16,
+			"views": 20346,
+			"so": null,
+			"links": null
+		},
+		"3d-display": {
+			"langs": 11,
+			"views": 10746,
+			"so": null,
+			"links": null
+		},
+		"fog-display": {
+			"langs": 1,
+			"views": 2724,
+			"so": null,
+			"links": null
+		},
+		"virtual-retinal-display": {
+			"langs": 11,
+			"views": 8598,
+			"so": null,
+			"links": null
+		},
+		"head-mounted-display": {
+			"langs": 20,
+			"views": 20646,
+			"so": null,
+			"links": null
+		},
+		"rear-projection": {
+			"langs": 15,
+			"views": 31722,
+			"so": null,
+			"links": null
+		},
+		"flexible-display": {
+			"langs": 11,
+			"views": 10278,
+			"so": null,
+			"links": null
+		},
+		"see-through-display": {
+			"langs": 3,
+			"views": 11814,
+			"so": null,
+			"links": null
+		}
+	}
+}

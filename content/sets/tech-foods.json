@@ -1,0 +1,918 @@
+{
+	"id": "tech-foods",
+	"title": "Tech terms that are also foods or drinks",
+	"rule": "curated",
+	"scope": "A food or drink's name is an answer when a piece of technology goes by that word or has it as one of its words, as Cookie, Spam, Java, Raspberry Pi and Android's Oreo do, and English Wikipedia describes it in an article or a section of one. A dish, sweet, fruit, spice or drink of any kind counts, and a plural is the same answer. A name that only hides a food inside another word, a mascot, a company and a food with no technology of that name do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "cookie",
+			"label": "Cookie",
+			"wikidata": "Q178995",
+			"aliases": [
+				"Cookies",
+				"Browser cookie",
+				"Web cookie"
+			],
+			"explain": {
+				"standard": "A small note a website leaves in your browser so it remembers you; a Unix term, magic cookie, gave it its name"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTTP_cookie",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTTP cookie"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spam",
+			"label": "Spam",
+			"wikidata": "Q13512320",
+			"aliases": [
+				"Spam email",
+				"Spamming",
+				"Spam mail"
+			],
+			"explain": {
+				"standard": "Junk email sent in bulk; the word comes from a Monty Python sketch that repeats the name of a tinned meat over and over"
+			},
+			"link": "https://en.wikipedia.org/wiki/Email_spam",
+			"facts": {},
+			"lookup": {
+				"wiki": "Email spam"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "java",
+			"label": "Java",
+			"wikidata": "Q251",
+			"aliases": [],
+			"explain": {
+				"standard": "A programming language first called Oak, then Green, and finally named after a kind of Indonesian coffee"
+			},
+			"link": "https://en.wikipedia.org/wiki/Java_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Java (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "raspberry-pi-computer",
+			"label": "Raspberry Pi",
+			"wikidata": "Q245",
+			"aliases": [
+				"RPi",
+				"Raspberry Pi board"
+			],
+			"explain": {
+				"standard": "A family of tiny computers built on one circuit board; its name pairs old fruit-named computer firms with a nod to Python"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raspberry_Pi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Raspberry Pi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blackberry",
+			"label": "BlackBerry",
+			"wikidata": "Q171819",
+			"aliases": [
+				"Blackberries",
+				"BlackBerry phone",
+				"RIM BlackBerry"
+			],
+			"explain": {
+				"standard": "Email devices whose keyboard buttons looked like the little bumps of a blackberry, which gave the brand its name"
+			},
+			"link": "https://en.wikipedia.org/wiki/BlackBerry",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "BlackBerry"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pickle",
+			"label": "Pickle",
+			"wikidata": null,
+			"aliases": [
+				"Pickles",
+				"Python pickle",
+				"Pickling"
+			],
+			"explain": {
+				"standard": "Python's built-in way to turn an object into bytes and back; loading it from a source you do not trust is unsafe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Serialization#Python",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hash-function",
+			"label": "Hash",
+			"wikidata": "Q183427",
+			"aliases": [
+				"Hash function",
+				"Hashing",
+				"Hash functions"
+			],
+			"explain": {
+				"standard": "Turns data of any size into a short fixed-size value, so a table can find an item without searching the whole list"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hash_function",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hash function"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spaghetti-code",
+			"label": "Spaghetti code",
+			"wikidata": "Q1047561",
+			"aliases": [
+				"Spaghetti"
+			],
+			"explain": {
+				"standard": "Source code so tangled, often through heavy use of goto jumps, that following its flow is like following cooked pasta"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spaghetti_code",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spaghetti code"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cocoa",
+			"label": "Cocoa",
+			"wikidata": "Q1051988",
+			"aliases": [
+				"Cocoa API"
+			],
+			"explain": {
+				"standard": "Apple's toolkit for building Mac apps; the name first belonged to a children's project meant as Java for kids"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cocoa_(API)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cocoa (API)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mocha-framework",
+			"label": "Mocha",
+			"wikidata": "Q18346290",
+			"aliases": [],
+			"explain": {
+				"standard": "A test framework for JavaScript programs on Node.js that also runs in a browser and works with any assertion library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mocha_(JavaScript_framework)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mocha (JavaScript framework)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tea",
+			"label": "TEA",
+			"wikidata": "Q1595597",
+			"aliases": [
+				"Tiny Encryption Algorithm"
+			],
+			"explain": {
+				"standard": "A block cipher so simple it takes a few lines of code; a weakness in it was used to hack the Xbox console"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tiny_Encryption_Algorithm",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "Tiny Encryption Algorithm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "homebrew",
+			"label": "Homebrew",
+			"wikidata": "Q11223506",
+			"aliases": [
+				"Brew"
+			],
+			"explain": {
+				"standard": "A package manager for macOS whose features follow a beer theme, with taps for sources and bottles for ready-built packages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Homebrew_(package_manager)",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Homebrew (package manager)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tomato",
+			"label": "Tomato",
+			"wikidata": "Q250918",
+			"aliases": [
+				"Tomato firmware"
+			],
+			"explain": {
+				"standard": "Community-made replacement software for home routers with Broadcom chips, forked and modified by many groups over the years"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tomato_(firmware)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tomato (firmware)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cucumber",
+			"label": "Cucumber",
+			"wikidata": "Q5192416",
+			"aliases": [
+				"Cucumber BDD"
+			],
+			"explain": {
+				"standard": "A testing tool where how software should behave is written in plain-language Gherkin text that non-programmers can read"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cucumber_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cucumber (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "celery",
+			"label": "Celery",
+			"wikidata": "Q5057824",
+			"aliases": [
+				"Celery task queue"
+			],
+			"explain": {
+				"standard": "A Python tool that lets a program hand slow jobs to background workers through a queue of messages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Celery_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Celery (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cinnamon",
+			"label": "Cinnamon",
+			"wikidata": "Q1092551",
+			"aliases": [
+				"Cinnamon desktop"
+			],
+			"explain": {
+				"standard": "A Linux desktop that Linux Mint built after GNOME 3 dropped the traditional layout, finished as its own project in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cinnamon_(desktop_environment)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "Cinnamon (desktop environment)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sugar",
+			"label": "Sugar",
+			"wikidata": "Q620707",
+			"aliases": [
+				"Sugar desktop",
+				"Sugar OLPC"
+			],
+			"explain": {
+				"standard": "A learning desktop for children, made for the One Laptop per Child XO-1 laptop and later looked after by Sugar Labs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sugar_(desktop_environment)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sugar (desktop environment)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "salt",
+			"label": "Salt",
+			"wikidata": "Q1500258",
+			"aliases": [
+				"Salting"
+			],
+			"explain": {
+				"standard": "Random extra data mixed into a password before it is scrambled, so ready-made lookup tables help an attacker far less"
+			},
+			"link": "https://en.wikipedia.org/wiki/Salt_(cryptography)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Salt (cryptography)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pepper-cryptography",
+			"label": "Pepper (cryptography)",
+			"wikidata": "Q22907699",
+			"aliases": [
+				"Pepper",
+				"Pepper hashing",
+				"Password pepper"
+			],
+			"explain": {
+				"standard": "A secret value mixed into a password before it is hashed, kept away from the stored hashes, unlike a salt"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pepper_(cryptography)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pepper (cryptography)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pepper-robot",
+			"label": "Pepper (robot)",
+			"wikidata": "Q17190252",
+			"aliases": [
+				"Softbank Pepper"
+			],
+			"explain": {
+				"standard": "A person-shaped robot that reads feelings from faces and voices; SoftBank introduced it in Tokyo in June 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pepper_(robot)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Pepper (robot)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "honeypot",
+			"label": "Honeypot",
+			"wikidata": "Q911932",
+			"aliases": [
+				"Honeypots"
+			],
+			"explain": {
+				"standard": "A decoy system left open to attackers, so defenders can study how they attack and draw them away from real machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Honeypot_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Honeypot (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pie-chart",
+			"label": "Pie chart",
+			"wikidata": "Q273404",
+			"aliases": [
+				"Pie charts",
+				"Pie graph"
+			],
+			"explain": {
+				"standard": "A circle sliced like a pie to show shares of a whole; the earliest known ones are credited to William Playfair in 1801"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pie_chart",
+			"facts": {
+				"year": 1801
+			},
+			"lookup": {
+				"wiki": "Pie chart"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cheese",
+			"label": "Cheese",
+			"wikidata": "Q673698",
+			"aliases": [
+				"Cheese webcam"
+			],
+			"explain": {
+				"standard": "The GNOME desktop's old webcam app for photos and video with effects, which began as a 2007 Google Summer of Code project"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cheese_(software)",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Cheese (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "breadcrumb",
+			"label": "Breadcrumb",
+			"wikidata": "Q846205",
+			"aliases": [
+				"Breadcrumbs",
+				"Breadcrumb trail",
+				"Breadcrumb navigation"
+			],
+			"explain": {
+				"standard": "A trail of clickable page names that shows where you are on a site, named after the crumbs Hansel and Gretel dropped"
+			},
+			"link": "https://en.wikipedia.org/wiki/Breadcrumb_navigation",
+			"facts": {},
+			"lookup": {
+				"wiki": "Breadcrumb navigation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "banana-pi",
+			"label": "Banana Pi",
+			"wikidata": "Q16837517",
+			"aliases": [],
+			"explain": {
+				"standard": "A line of tiny one-board computers from China's SINOVOIP and its spin-off BiPai"
+			},
+			"link": "https://en.wikipedia.org/wiki/Banana_Pi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Banana Pi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orange-pi",
+			"label": "Orange Pi",
+			"wikidata": "Q22770856",
+			"aliases": [],
+			"explain": {
+				"standard": "A series of low-cost single-board computers designed and made by Shenzhen Xunlong Software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orange_Pi",
+			"facts": {},
+			"lookup": {
+				"wiki": "Orange Pi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clementine",
+			"label": "Clementine",
+			"wikidata": "Q1100372",
+			"aliases": [
+				"Clementine player",
+				"Clementine music player"
+			],
+			"explain": {
+				"standard": "A music player that began life as Tangerine, named after a Led Zeppelin song, until a name clash forced the change"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clementine_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Clementine (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apricot",
+			"label": "Apricot",
+			"wikidata": "Q2858969",
+			"aliases": [
+				"Apricot PC",
+				"ACT Apricot"
+			],
+			"explain": {
+				"standard": "A British computer firm whose 1983 Apricot PC was among the first to use small 3.5-inch floppy disks in place of 5.25-inch ones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apricot_Computers",
+			"facts": {
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Apricot Computers"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pear",
+			"label": "PEAR",
+			"wikidata": "Q568694",
+			"aliases": [
+				"PHP PEAR"
+			],
+			"explain": {
+				"standard": "A repository of reusable PHP code, started in 1999 so programmers would not rewrite the same common jobs"
+			},
+			"link": "https://en.wikipedia.org/wiki/PEAR",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "PEAR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bento",
+			"label": "Bento",
+			"wikidata": "Q1982971",
+			"aliases": [
+				"Bento database",
+				"FileMaker Bento"
+			],
+			"explain": {
+				"standard": "A Mac database from FileMaker built around ready-made templates; the company ended it in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bento_(database)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Bento (database)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "onion-routing",
+			"label": "Onion routing",
+			"wikidata": "Q392095",
+			"aliases": [
+				"Onion router",
+				"Onion network"
+			],
+			"explain": {
+				"standard": "Wraps a message in one layer of encryption per relay, the idea underneath the Tor network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Onion_routing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Onion routing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beautiful-soup",
+			"label": "Beautiful Soup",
+			"wikidata": "Q2893296",
+			"aliases": [],
+			"explain": {
+				"standard": "A Python tool for pulling data out of messy web pages; its name nods to tag soup, the term for badly built HTML"
+			},
+			"link": "https://en.wikipedia.org/wiki/Beautiful_Soup_(HTML_parser)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Beautiful Soup (HTML parser)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cobbler",
+			"label": "Cobbler",
+			"wikidata": "Q5138807",
+			"aliases": [
+				"Cobbler server"
+			],
+			"explain": {
+				"standard": "A Linux server that automates installing operating systems over a network; it began at Red Hat"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cobbler_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Cobbler (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "easter-egg",
+			"label": "Easter egg",
+			"wikidata": "Q330574",
+			"aliases": [
+				"Software easter egg"
+			],
+			"explain": {
+				"standard": "A secret message or feature hidden in software; the name began with a hidden credit in Atari's 1980 game Adventure"
+			},
+			"link": "https://en.wikipedia.org/wiki/Easter_egg_(media)",
+			"facts": {
+				"year": 1980
+			},
+			"lookup": {
+				"wiki": "Easter egg (media)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "port",
+			"label": "Port",
+			"wikidata": "Q858321",
+			"aliases": [
+				"Network port",
+				"Ports",
+				"TCP port"
+			],
+			"explain": {
+				"standard": "A numbered doorway on a computer where network traffic is delivered; the numbers run from 0 to 65535"
+			},
+			"link": "https://en.wikipedia.org/wiki/Port_(computer_networking)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Port (computer networking)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kebab-case",
+			"label": "Kebab case",
+			"wikidata": null,
+			"aliases": [
+				"Kebab",
+				"Dash case",
+				"Spinal case",
+				"Lisp case"
+			],
+			"explain": {
+				"standard": "Writing words joined by hyphens, like my-file-name; the dashes look like a skewer through a kebab"
+			},
+			"link": "https://en.wikipedia.org/wiki/Letter_case#Kebab_case",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marmalade",
+			"label": "Marmalade",
+			"wikidata": "Q6772066",
+			"aliases": [
+				"Marmalade SDK"
+			],
+			"explain": {
+				"standard": "A kit for building a game or app once and shipping it to Android, iOS and other systems; it has been discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marmalade_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Marmalade (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "strawberry-perl",
+			"label": "Strawberry Perl",
+			"wikidata": "Q7622469",
+			"aliases": [
+				"Strawberry"
+			],
+			"explain": {
+				"standard": "A Perl for Windows that ships with a ready-to-use C compiler, so modules that need compiling install without extra setup"
+			},
+			"link": "https://en.wikipedia.org/wiki/Strawberry_Perl",
+			"facts": {},
+			"lookup": {
+				"wiki": "Strawberry Perl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pizza-box",
+			"label": "Pizza box",
+			"wikidata": "Q289038",
+			"aliases": [
+				"Pizza box case"
+			],
+			"explain": {
+				"standard": "A wide, flat computer case 4 to 10 cm tall, named for pizza delivery boxes; stacked in racks, it suited data centers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pizza-box_form_factor",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pizza-box form factor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mango",
+			"label": "Mango",
+			"wikidata": "Q2426245",
+			"aliases": [
+				"Mango software"
+			],
+			"explain": {
+				"standard": "Non-commercial software, written in Java, for viewing, editing and measuring 3D medical scans"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mango_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mango (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "toast",
+			"label": "Toast",
+			"wikidata": "Q5941019",
+			"aliases": [
+				"Roxio Toast"
+			],
+			"explain": {
+				"standard": "A Mac program for burning discs; the name puns on that word, meaning to write data onto a disc with a laser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Roxio_Toast",
+			"facts": {},
+			"lookup": {
+				"wiki": "Roxio Toast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sagemath",
+			"label": "Sage",
+			"wikidata": "Q1165184",
+			"aliases": [
+				"SageMath"
+			],
+			"explain": {
+				"standard": "Maths software first released in 2005, covering algebra, graph theory and number theory"
+			},
+			"link": "https://en.wikipedia.org/wiki/SageMath",
+			"facts": {},
+			"lookup": {
+				"wiki": "SageMath"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"apple",
+		"wine-compatibility-layer",
+		"potato",
+		"coffeescript",
+		"cupcake",
+		"donut",
+		"eclair",
+		"froyo",
+		"gingerbread",
+		"honeycomb",
+		"ice-cream-sandwich",
+		"jelly-bean",
+		"kitkat",
+		"lollipop",
+		"marshmallow",
+		"nougat",
+		"oreo",
+		"pie",
+		"quince-tart",
+		"red-velvet-cake",
+		"snow-cone",
+		"tiramisu",
+		"upside-down-cake",
+		"vanilla-ice-cream",
+		"baklava",
+		"cinnamon-bun",
+		"linux-mint",
+		"peppermint-os"
+	]
+}

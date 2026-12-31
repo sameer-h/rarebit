@@ -1,0 +1,2828 @@
+{
+	"prompt": "s-tech-animal",
+	"revision": 2,
+	"answers": [
+		{
+			"id": "python",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 0.989305
+			},
+			"composite": 0.998238,
+			"rank": 0,
+			"share": 0.263416,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "mouse",
+			"signals": {
+				"panel": 0.995,
+				"views": 0.973262,
+				"langs": 1
+			},
+			"composite": 0.992848,
+			"rank": 1,
+			"share": 0.128841,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "firefox",
+			"signals": {
+				"panel": 0.985,
+				"views": 0.994652,
+				"langs": 0.994652
+			},
+			"composite": 0.991473,
+			"rank": 2,
+			"share": 0.080441,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "ram",
+			"signals": {
+				"panel": 0.975
+			},
+			"composite": 0.975,
+			"rank": 3,
+			"share": 0.056581,
+			"auto": 1,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "bug",
+			"signals": {
+				"panel": 0.99,
+				"views": 0.887701,
+				"langs": 0.962567
+			},
+			"composite": 0.96442,
+			"rank": 4,
+			"share": 0.042723,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "worm",
+			"signals": {
+				"panel": 0.95,
+				"views": 0.941176,
+				"langs": 0.967914
+			},
+			"composite": 0.956508,
+			"rank": 5,
+			"share": 0.033814,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "swift",
+			"signals": {
+				"panel": 0.925,
+				"views": 0.967914,
+				"langs": 0.951872
+			},
+			"composite": 0.951136,
+			"rank": 6,
+			"share": 0.027675,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "snow-leopard",
+			"signals": {
+				"panel": 0.97,
+				"views": 0.935829,
+				"langs": 0.874332
+			},
+			"composite": 0.947208,
+			"rank": 7,
+			"share": 0.023227,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gnu-project",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.983957,
+				"langs": 0.97861
+			},
+			"composite": 0.946361,
+			"rank": 8,
+			"share": 0.019877,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gorilla",
+			"signals": {
+				"panel": 0.96,
+				"views": 0.925134,
+				"langs": 0.874332
+			},
+			"composite": 0.938712,
+			"rank": 9,
+			"share": 0.017278,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "llama",
+			"signals": {
+				"panel": 0.92,
+				"views": 0.97861,
+				"langs": 0.834225
+			},
+			"composite": 0.935522,
+			"rank": 10,
+			"share": 0.015212,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "drone",
+			"signals": {
+				"panel": 0.935
+			},
+			"composite": 0.935,
+			"rank": 11,
+			"share": 0.013536,
+			"auto": 2,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "leopard",
+			"signals": {
+				"panel": 0.94,
+				"views": 0.903743,
+				"langs": 0.885027
+			},
+			"composite": 0.923481,
+			"rank": 12,
+			"share": 0.012154,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gopher",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.951872,
+				"langs": 0.919786
+			},
+			"composite": 0.920441,
+			"rank": 13,
+			"share": 0.010997,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tiger",
+			"signals": {
+				"panel": 0.945,
+				"views": 0.893048,
+				"langs": 0.852941
+			},
+			"composite": 0.919141,
+			"rank": 14,
+			"share": 0.010016,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "mountain-lion",
+			"signals": {
+				"panel": 0.955,
+				"views": 0.860963,
+				"langs": 0.852941
+			},
+			"composite": 0.91883,
+			"rank": 15,
+			"share": 0.009177,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "jaguar",
+			"signals": {
+				"panel": 0.98,
+				"views": 0.770053,
+				"langs": 0.86631
+			},
+			"composite": 0.91805,
+			"rank": 16,
+			"share": 0.008451,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "puma",
+			"signals": {
+				"panel": 0.915
+			},
+			"composite": 0.915,
+			"rank": 17,
+			"share": 0.007819,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "monitor",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.946524,
+				"langs": 0.983957
+			},
+			"composite": 0.899182,
+			"rank": 18,
+			"share": 0.007263,
+			"auto": 3,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "trojan-horse",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.957219,
+				"langs": 0.973262
+			},
+			"composite": 0.896414,
+			"rank": 19,
+			"share": 0.006772,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "duck",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.914439,
+				"langs": 0.818182
+			},
+			"composite": 0.884769,
+			"rank": 20,
+			"share": 0.006335,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cat",
+			"signals": {
+				"panel": 0.91,
+				"views": 0.775401,
+				"langs": 0.914439
+			},
+			"composite": 0.884351,
+			"rank": 21,
+			"share": 0.005944,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lynx",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.882353,
+				"langs": 0.930481
+			},
+			"composite": 0.882532,
+			"rank": 22,
+			"share": 0.005593,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "tomcat",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.839572,
+				"langs": 0.895722
+			},
+			"composite": 0.876512,
+			"rank": 23,
+			"share": 0.005276,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gecko",
+			"signals": {
+				"panel": 0.78,
+				"views": 0.909091,
+				"langs": 0.930481
+			},
+			"composite": 0.876507,
+			"rank": 24,
+			"share": 0.004989,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "penguin",
+			"signals": {
+				"panel": 0.965,
+				"views": 0.71123,
+				"langs": 0.735294
+			},
+			"composite": 0.874919,
+			"rank": 25,
+			"share": 0.004727,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "cheetah",
+			"signals": {
+				"panel": 0.8725
+			},
+			"composite": 0.8725,
+			"rank": 26,
+			"share": 0.004489,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "spider",
+			"signals": {
+				"panel": 0.8725
+			},
+			"composite": 0.8725,
+			"rank": 27,
+			"share": 0.00427,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "gentoo",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.962567,
+				"langs": 0.957219
+			},
+			"composite": 0.871076,
+			"rank": 28,
+			"share": 0.004068,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "panda",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.877005,
+				"langs": 0.802139
+			},
+			"composite": 0.86319,
+			"rank": 29,
+			"share": 0.003883,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dolphin",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.871658,
+				"langs": 0.778075
+			},
+			"composite": 0.856774,
+			"rank": 30,
+			"share": 0.003711,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "lion",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.850267,
+				"langs": 0.885027
+			},
+			"composite": 0.854803,
+			"rank": 31,
+			"share": 0.003552,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "panther",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.812834,
+				"langs": 0.834225
+			},
+			"composite": 0.853912,
+			"rank": 32,
+			"share": 0.003405,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "puppy",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.84492,
+				"langs": 0.930481
+			},
+			"composite": 0.853413,
+			"rank": 33,
+			"share": 0.003268,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "firefly",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.823529,
+				"langs": 0.762032
+			},
+			"composite": 0.844223,
+			"rank": 34,
+			"share": 0.003139,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "pointer",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.834225,
+				"langs": 0.946524
+			},
+			"composite": 0.838078,
+			"rank": 35,
+			"share": 0.00302,
+			"auto": 3,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "squid",
+			"signals": {
+				"panel": 0.78,
+				"views": 0.743316,
+				"langs": 0.903743
+			},
+			"composite": 0.829952,
+			"rank": 36,
+			"share": 0.002908,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "falcon",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.737968,
+				"langs": 0.770053
+			},
+			"composite": 0.827929,
+			"rank": 37,
+			"share": 0.002802,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "dragonfly",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.828877,
+				"langs": 0.909091
+			},
+			"composite": 0.819582,
+			"rank": 38,
+			"share": 0.002704,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "camel",
+			"signals": {
+				"panel": 0.93,
+				"views": 0.620321,
+				"langs": 0.636364
+			},
+			"composite": 0.817879,
+			"rank": 39,
+			"share": 0.002611,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "shiba-inu",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.791444,
+				"langs": 0.791444
+			},
+			"composite": 0.80627,
+			"rank": 40,
+			"share": 0.002523,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "peacock",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.989305,
+				"langs": 0.895722
+			},
+			"composite": 0.799532,
+			"rank": 41,
+			"share": 0.00244,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "snake",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.807487,
+				"langs": 0.451872
+			},
+			"composite": 0.789835,
+			"rank": 42,
+			"share": 0.002362,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ant",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.604278,
+				"langs": 0.852941
+			},
+			"composite": 0.789248,
+			"rank": 43,
+			"share": 0.002288,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "monkey",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.780749,
+				"langs": 0.601604
+			},
+			"composite": 0.772801,
+			"rank": 44,
+			"share": 0.002218,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "turtle",
+			"signals": {
+				"panel": 0.78,
+				"views": 0.759358,
+				"langs": 0.735294
+			},
+			"composite": 0.768387,
+			"rank": 45,
+			"share": 0.002151,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "roadrunner",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.572193,
+				"langs": 0.818182
+			},
+			"composite": 0.745077,
+			"rank": 46,
+			"share": 0.002088,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "parrot",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.518717,
+				"langs": 0.716578
+			},
+			"composite": 0.73779,
+			"rank": 47,
+			"share": 0.002028,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mamba",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.818182,
+				"langs": 0.572193
+			},
+			"composite": 0.734618,
+			"rank": 48,
+			"share": 0.001971,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "eagle",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.705882,
+				"langs": 0.697861
+			},
+			"composite": 0.732329,
+			"rank": 49,
+			"share": 0.001917,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "oyster",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.86631,
+				"langs": 0.852941
+			},
+			"composite": 0.730265,
+			"rank": 50,
+			"share": 0.001865,
+			"auto": 4,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "fox",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.465241,
+				"langs": 0.497326
+			},
+			"composite": 0.726859,
+			"rank": 51,
+			"share": 0.001815,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fish-shell",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.73262,
+				"langs": 0.751337
+			},
+			"composite": 0.726455,
+			"rank": 52,
+			"share": 0.001768,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cobra",
+			"signals": {
+				"panel": 0.78,
+				"views": 0.550802,
+				"langs": 0.660428
+			},
+			"composite": 0.713118,
+			"rank": 53,
+			"share": 0.001723,
+			"auto": 4,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "ape",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.930481,
+				"langs": 0.540107
+			},
+			"composite": 0.711202,
+			"rank": 54,
+			"share": 0.001679,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "rhino",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.57754,
+				"langs": 0.716578
+			},
+			"composite": 0.708989,
+			"rank": 55,
+			"share": 0.001638,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "poodle",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.721925,
+				"langs": 0.697861
+			},
+			"composite": 0.706622,
+			"rank": 56,
+			"share": 0.001598,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bat",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.727273,
+				"langs": 0.679144
+			},
+			"composite": 0.706244,
+			"rank": 57,
+			"share": 0.00156,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "stingray",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.919786,
+				"langs": 0.540107
+			},
+			"composite": 0.705792,
+			"rank": 58,
+			"share": 0.001524,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "blowfish",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.786096,
+				"langs": 0.834225
+			},
+			"composite": 0.701042,
+			"rank": 59,
+			"share": 0.001488,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "anaconda",
+			"signals": {
+				"panel": 0.8725,
+				"views": 0.112299,
+				"langs": 0.762032
+			},
+			"composite": 0.697793,
+			"rank": 60,
+			"share": 0.001455,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "adder",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.898396,
+				"langs": 0.941176
+			},
+			"composite": 0.693981,
+			"rank": 61,
+			"share": 0.001422,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "rabbit",
+			"signals": {
+				"panel": 0.6875
+			},
+			"composite": 0.6875,
+			"rank": 62,
+			"share": 0.001391,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "orca",
+			"signals": {
+				"panel": 0.75,
+				"views": 0.470588,
+				"langs": 0.679144
+			},
+			"composite": 0.680804,
+			"rank": 63,
+			"share": 0.001361,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "grasshopper",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.716578,
+				"langs": 0.540107
+			},
+			"composite": 0.677933,
+			"rank": 64,
+			"share": 0.001332,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "squirrel",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.652406,
+				"langs": 0.601604
+			},
+			"composite": 0.666127,
+			"rank": 65,
+			"share": 0.001304,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bobcat",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.540107,
+				"langs": 0.697861
+			},
+			"composite": 0.661969,
+			"rank": 66,
+			"share": 0.001277,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mantis",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.748663,
+				"langs": 0.751337
+			},
+			"composite": 0.654817,
+			"rank": 67,
+			"share": 0.001251,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mutt",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.657754,
+				"langs": 0.786096
+			},
+			"composite": 0.652253,
+			"rank": 68,
+			"share": 0.001226,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bison",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.668449,
+				"langs": 0.778075
+			},
+			"composite": 0.650727,
+			"rank": 69,
+			"share": 0.001201,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hydra",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.609626,
+				"langs": 0.497326
+			},
+			"composite": 0.640144,
+			"rank": 70,
+			"share": 0.001178,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sidewinder",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.764706,
+				"langs": 0.497326
+			},
+			"composite": 0.620293,
+			"rank": 71,
+			"share": 0.001155,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "kiwi",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.304813,
+				"langs": 0.262032
+			},
+			"composite": 0.618884,
+			"rank": 72,
+			"share": 0.001133,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ladybird",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.855615,
+				"langs": 0.679144
+			},
+			"composite": 0.616347,
+			"rank": 73,
+			"share": 0.001112,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "tetra",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.802139,
+				"langs": 0.802139
+			},
+			"composite": 0.609552,
+			"rank": 74,
+			"share": 0.001092,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "basilisk",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.754011,
+				"langs": 0.451872
+			},
+			"composite": 0.607396,
+			"rank": 75,
+			"share": 0.001072,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "otter",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.663102,
+				"langs": 0.601604
+			},
+			"composite": 0.586069,
+			"rank": 76,
+			"share": 0.001052,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pike",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.459893,
+				"langs": 0.716578
+			},
+			"composite": 0.579211,
+			"rank": 77,
+			"share": 0.001034,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "toad",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.647059,
+				"langs": 0.601604
+			},
+			"composite": 0.577953,
+			"rank": 78,
+			"share": 0.001015,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hummingbird",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.641711,
+				"langs": 0.601604
+			},
+			"composite": 0.575248,
+			"rank": 79,
+			"share": 0.000998,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "naver-whale",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.55615,
+				"langs": 0.660428
+			},
+			"composite": 0.572936,
+			"rank": 80,
+			"share": 0.000981,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pigeon",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.379679,
+				"langs": 0.371658
+			},
+			"composite": 0.572104,
+			"rank": 81,
+			"share": 0.000964,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "remote-access-trojan",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.524064,
+				"langs": 0.660428
+			},
+			"composite": 0.56633,
+			"rank": 82,
+			"share": 0.000948,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "butterfly",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.299465,
+				"langs": 0.406417
+			},
+			"composite": 0.561314,
+			"rank": 83,
+			"share": 0.000932,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "seahorse",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.486631,
+				"langs": 0.660428
+			},
+			"composite": 0.558623,
+			"rank": 84,
+			"share": 0.000917,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "octopus",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.385027,
+				"langs": 0.262032
+			},
+			"composite": 0.555149,
+			"rank": 85,
+			"share": 0.000902,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ostrich",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.684492,
+				"langs": 0.735294
+			},
+			"composite": 0.554267,
+			"rank": 86,
+			"share": 0.000888,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "canary",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.554147,
+			"rank": 87,
+			"share": 0.000874,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mustang",
+			"signals": {
+				"panel": 0.815,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.554147,
+			"rank": 88,
+			"share": 0.00086,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "puffin",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.673797,
+				"langs": 0.735294
+			},
+			"composite": 0.552065,
+			"rank": 89,
+			"share": 0.000847,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hamster",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.636364,
+				"langs": 0.451872
+			},
+			"composite": 0.54788,
+			"rank": 90,
+			"share": 0.000834,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pig",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.561497,
+				"langs": 0.601604
+			},
+			"composite": 0.546701,
+			"rank": 91,
+			"share": 0.000821,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "barracuda",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.631016,
+				"langs": 0.406417
+			},
+			"composite": 0.537689,
+			"rank": 92,
+			"share": 0.000809,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "jellyfish",
+			"signals": {
+				"panel": 0.78,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.532118,
+			"rank": 93,
+			"share": 0.000797,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lark",
+			"signals": {
+				"panel": 0.1425,
+				"views": 0.796791,
+				"langs": 0.497326
+			},
+			"composite": 0.531936,
+			"rank": 94,
+			"share": 0.000786,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "cuckoo",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.700535,
+				"langs": 0.636364
+			},
+			"composite": 0.530848,
+			"rank": 95,
+			"share": 0.000774,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 8
+		},
+		{
+			"id": "weka",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.68984,
+				"langs": 0.802139
+			},
+			"composite": 0.527961,
+			"rank": 96,
+			"share": 0.000763,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "chicken-scheme",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.566845,
+				"langs": 0.540107
+			},
+			"composite": 0.527245,
+			"rank": 97,
+			"share": 0.000752,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "condor",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.588235,
+				"langs": 0.406417
+			},
+			"composite": 0.516047,
+			"rank": 98,
+			"share": 0.000742,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sunbird",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.582888,
+				"langs": 0.818182
+			},
+			"composite": 0.513397,
+			"rank": 99,
+			"share": 0.000731,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "chinchilla",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.679144,
+				"langs": 0.572193
+			},
+			"composite": 0.509458,
+			"rank": 100,
+			"share": 0.000721,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "aardvark",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.513369,
+				"langs": 0.540107
+			},
+			"composite": 0.508214,
+			"rank": 101,
+			"share": 0.000711,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "impala",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.438503,
+				"langs": 0.572193
+			},
+			"composite": 0.507711,
+			"rank": 102,
+			"share": 0.000702,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gnat",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.59893,
+				"langs": 0.636364
+			},
+			"composite": 0.490678,
+			"rank": 103,
+			"share": 0.000692,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gnu-zebra",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.42246,
+				"langs": 0.540107
+			},
+			"composite": 0.489497,
+			"rank": 104,
+			"share": 0.000683,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "scorpion",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.26738,
+				"langs": 0.601604
+			},
+			"composite": 0.486147,
+			"rank": 105,
+			"share": 0.000674,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "meerkat",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.497326,
+				"langs": 0.497326
+			},
+			"composite": 0.485031,
+			"rank": 106,
+			"share": 0.000666,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "suricata",
+			"signals": {
+				"panel": 0.12,
+				"views": 0.695187,
+				"langs": 0.540107
+			},
+			"composite": 0.480171,
+			"rank": 107,
+			"share": 0.000657,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "urchin",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.625668,
+				"langs": 0.540107
+			},
+			"composite": 0.47712,
+			"rank": 108,
+			"share": 0.000649,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "drake",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.473897,
+			"rank": 109,
+			"share": 0.00064,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hedgehog",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.473897,
+			"rank": 110,
+			"share": 0.000632,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "shark",
+			"signals": {
+				"panel": 0.6875,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.473897,
+			"rank": 111,
+			"share": 0.000625,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pony",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.545455,
+				"langs": 0.262032
+			},
+			"composite": 0.470623,
+			"rank": 112,
+			"share": 0.000617,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "asp",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 113,
+			"share": 0.000609,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "axolotl",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 114,
+			"share": 0.000602,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "carp",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 115,
+			"share": 0.000595,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "copy-on-write",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 116,
+			"share": 0.000588,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "dove",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 117,
+			"share": 0.000581,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nautilus",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 118,
+			"share": 0.000574,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "owl",
+			"signals": {
+				"panel": 0.46
+			},
+			"composite": 0.46,
+			"rank": 119,
+			"share": 0.000567,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "vicuna",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.475936,
+				"langs": 0.406417
+			},
+			"composite": 0.459236,
+			"rank": 120,
+			"share": 0.000561,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "mule",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.454545,
+				"langs": 0.451872
+			},
+			"composite": 0.457538,
+			"rank": 121,
+			"share": 0.000554,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "nightingale",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.406417,
+				"langs": 0.636364
+			},
+			"composite": 0.451043,
+			"rank": 122,
+			"share": 0.000548,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "armadillo",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.427807,
+				"langs": 0.406417
+			},
+			"composite": 0.444547,
+			"rank": 123,
+			"share": 0.000542,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gazelle",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.280749,
+				"langs": 0.497326
+			},
+			"composite": 0.440441,
+			"rank": 124,
+			"share": 0.000536,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "heron",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.593583,
+				"langs": 0.406417
+			},
+			"composite": 0.438869,
+			"rank": 125,
+			"share": 0.00053,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "bear",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.481283,
+				"langs": 0.262032
+			},
+			"composite": 0.43816,
+			"rank": 126,
+			"share": 0.000524,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pug",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.326203,
+				"langs": 0.451872
+			},
+			"composite": 0.431115,
+			"rank": 127,
+			"share": 0.000518,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "frog",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.320856,
+				"langs": 0.451872
+			},
+			"composite": 0.430014,
+			"rank": 128,
+			"share": 0.000513,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "osprey",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.411765,
+				"langs": 0.328877
+			},
+			"composite": 0.428472,
+			"rank": 129,
+			"share": 0.000507,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "boa",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.36631,
+				"langs": 0.371658
+			},
+			"composite": 0.42616,
+			"rank": 130,
+			"share": 0.000502,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "weasel",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.502674,
+				"langs": 0.540107
+			},
+			"composite": 0.42613,
+			"rank": 131,
+			"share": 0.000497,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "sparrow",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.449198,
+				"langs": 0.262032
+			},
+			"composite": 0.42517,
+			"rank": 132,
+			"share": 0.000491,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "seal",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.294118,
+				"langs": 0.451872
+			},
+			"composite": 0.424509,
+			"rank": 133,
+			"share": 0.000486,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "capybara",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.433155,
+				"langs": 0.262032
+			},
+			"composite": 0.421867,
+			"rank": 134,
+			"share": 0.000481,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mongoose",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.374332,
+				"langs": 0.328877
+			},
+			"composite": 0.420766,
+			"rank": 135,
+			"share": 0.000476,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "chipmunk",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.36631,
+				"langs": 0.328877
+			},
+			"composite": 0.419114,
+			"rank": 136,
+			"share": 0.000472,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "wildcat",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.417112,
+				"langs": 0.262032
+			},
+			"composite": 0.418564,
+			"rank": 137,
+			"share": 0.000467,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "marlin",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.529412,
+				"langs": 0.451872
+			},
+			"composite": 0.413893,
+			"rank": 138,
+			"share": 0.000462,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "lemur",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.336898,
+				"langs": 0.328877
+			},
+			"composite": 0.413059,
+			"rank": 139,
+			"share": 0.000458,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "krait",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.352941,
+				"langs": 0.697861
+			},
+			"composite": 0.410141,
+			"rank": 140,
+			"share": 0.000453,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "terrapin",
+			"signals": {
+				"panel": 0.12,
+				"views": 0.614973,
+				"langs": 0.328877
+			},
+			"composite": 0.404802,
+			"rank": 141,
+			"share": 0.000449,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "salmon",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.262032,
+				"langs": 0.371658
+			},
+			"composite": 0.404691,
+			"rank": 142,
+			"share": 0.000444,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "crab",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.256684,
+				"langs": 0.371658
+			},
+			"composite": 0.40359,
+			"rank": 143,
+			"share": 0.00044,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "husky",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.312834,
+				"langs": 0.262032
+			},
+			"composite": 0.397095,
+			"rank": 144,
+			"share": 0.000436,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mosquito",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.245989,
+				"langs": 0.328877
+			},
+			"composite": 0.394342,
+			"rank": 145,
+			"share": 0.000432,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "bonobo",
+			"signals": {
+				"panel": 0.0975,
+				"views": 0.312834,
+				"langs": 0.636364
+			},
+			"composite": 0.392247,
+			"rank": 146,
+			"share": 0.000427,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "chameleon",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.235294,
+				"langs": 0.328877
+			},
+			"composite": 0.39214,
+			"rank": 147,
+			"share": 0.000423,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "slug",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.240642,
+				"langs": 0.262032
+			},
+			"composite": 0.382232,
+			"rank": 148,
+			"share": 0.000419,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "alpaca",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.229947,
+				"langs": 0.262032
+			},
+			"composite": 0.38003,
+			"rank": 149,
+			"share": 0.000416,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tamarin",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.40107,
+				"langs": 0.601604
+			},
+			"composite": 0.375319,
+			"rank": 150,
+			"share": 0.000412,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "newt",
+			"signals": {
+				"panel": 0.1425,
+				"views": 0.491979,
+				"langs": 0.371658
+			},
+			"composite": 0.357039,
+			"rank": 151,
+			"share": 0.000408,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "jackrabbit",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.358289,
+				"langs": 0.451872
+			},
+			"composite": 0.3554,
+			"rank": 152,
+			"share": 0.000404,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "kea",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.534759,
+				"langs": 0.406417
+			},
+			"composite": 0.350641,
+			"rank": 153,
+			"share": 0.000401,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "buck",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.44385,
+				"langs": 0.328877
+			},
+			"composite": 0.350351,
+			"rank": 154,
+			"share": 0.000397,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mongrel",
+			"signals": {
+				"panel": 0.1425,
+				"views": 0.342246,
+				"langs": 0.497326
+			},
+			"composite": 0.348514,
+			"rank": 155,
+			"share": 0.000393,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "beagle",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 156,
+			"share": 0.00039,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fennec",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 157,
+			"share": 0.000386,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gibbon",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 158,
+			"share": 0.000383,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hippo",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 159,
+			"share": 0.00038,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kestrel",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 160,
+			"share": 0.000376,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "koala",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 161,
+			"share": 0.000373,
+			"auto": 7,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "lobster",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 162,
+			"share": 0.00037,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "merlin",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 163,
+			"share": 0.000367,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "narwhal",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 164,
+			"share": 0.000364,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ocelot",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 165,
+			"share": 0.000361,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pangolin",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 166,
+			"share": 0.000358,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "possum",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 167,
+			"share": 0.000355,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "raccoon",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 168,
+			"share": 0.000352,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "walrus",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 169,
+			"share": 0.000349,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "yak",
+			"signals": {
+				"panel": 0.46,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.330706,
+			"rank": 170,
+			"share": 0.000346,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cassowary",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.508021,
+				"langs": 0.262032
+			},
+			"composite": 0.313334,
+			"rank": 171,
+			"share": 0.000343,
+			"auto": 7,
+			"flags": [
+				"pick?"
+			],
+			"level": 7
+		},
+		{
+			"id": "moose",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.28877,
+				"langs": 0.371658
+			},
+			"composite": 0.303811,
+			"rank": 172,
+			"share": 0.000341,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kudu",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.390374,
+				"langs": 0.451872
+			},
+			"composite": 0.303535,
+			"rank": 173,
+			"share": 0.000338,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "finch",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.347594,
+				"langs": 0.328877
+			},
+			"composite": 0.301656,
+			"rank": 174,
+			"share": 0.000335,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "starling",
+			"signals": {
+				"panel": 0.1425,
+				"views": 0.395722,
+				"langs": 0.328877
+			},
+			"composite": 0.301298,
+			"rank": 175,
+			"share": 0.000332,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "wombat",
+			"signals": {
+				"panel": 0.1425,
+				"views": 0.331551,
+				"langs": 0.262032
+			},
+			"composite": 0.257825,
+			"rank": 176,
+			"share": 0.00033,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hare",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.272727,
+				"langs": 0.262032
+			},
+			"composite": 0.252773,
+			"rank": 177,
+			"share": 0.000327,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "colt",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.251337,
+				"langs": 0.262032
+			},
+			"composite": 0.245161,
+			"rank": 178,
+			"share": 0.000325,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ox",
+			"signals": {
+				"panel": 0.1425,
+				"views": 0.280749,
+				"langs": 0.262032
+			},
+			"composite": 0.232125,
+			"rank": 179,
+			"share": 0.000322,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "badger",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.178074,
+			"rank": 180,
+			"share": 0.00032,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "beaver",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.178074,
+			"rank": 181,
+			"share": 0.000317,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "dingo",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.178074,
+			"rank": 182,
+			"share": 0.000315,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fawn",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.178074,
+			"rank": 183,
+			"share": 0.000312,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "salamander",
+			"signals": {
+				"panel": 0.2175,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.178074,
+			"rank": 184,
+			"share": 0.00031,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ibex",
+			"signals": {
+				"panel": 0.12,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.116706,
+			"rank": 185,
+			"share": 0.000308,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cuttlefish",
+			"signals": {
+				"panel": 0.0975,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.106984,
+			"rank": 186,
+			"share": 0.000305,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "oriole",
+			"signals": {
+				"panel": 0.0975,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.106984,
+			"rank": 187,
+			"share": 0.000303,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "quetzal",
+			"signals": {
+				"panel": 0.0975,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.106984,
+			"rank": 188,
+			"share": 0.000301,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ringtail",
+			"signals": {
+				"panel": 0.0975,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.106984,
+			"rank": 189,
+			"share": 0.000299,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "warthog",
+			"signals": {
+				"panel": 0.0975,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.106984,
+			"rank": 190,
+			"share": 0.000297,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "eft",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 191,
+			"share": 0.000294,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "ermine",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 192,
+			"share": 0.000292,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "fossa",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 193,
+			"share": 0.00029,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "indri",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 194,
+			"share": 0.000288,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "numbat",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 195,
+			"share": 0.000286,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "quokka",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 196,
+			"share": 0.000284,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tahr",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 197,
+			"share": 0.000282,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vervet",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 198,
+			"share": 0.00028,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "xerus",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 199,
+			"share": 0.000278,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "zapus",
+			"signals": {
+				"panel": 0.04,
+				"views": 0.112299,
+				"langs": 0.109626
+			},
+			"composite": 0.088043,
+			"rank": 200,
+			"share": 0.000276,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

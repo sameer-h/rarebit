@@ -1,0 +1,1720 @@
+{
+	"id": "complexity-classes",
+	"title": "Complexity classes",
+	"rule": "curated",
+	"scope": "Complexity classes named in English Wikipedia's list of complexity classes or its category of complexity classes, including families written with a parameter (DTIME, NSPACE) and NP-complete and NP-hard, which that list names as classes of problems; whole hierarchies, individual problems and algorithms are not classes",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "p",
+			"label": "P",
+			"wikidata": "Q846354",
+			"aliases": [
+				"PTIME",
+				"Polynomial time"
+			],
+			"explain": {
+				"hard": "Everything a deterministic machine solves in polynomial time; Cobham's thesis takes it as the rule of thumb for 'efficiently solvable'"
+			},
+			"link": "https://en.wikipedia.org/wiki/P_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "P (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-class",
+			"label": "NP",
+			"wikidata": "Q628036",
+			"aliases": [
+				"Nondeterministic polynomial time",
+				"NP problem",
+				"NP problems"
+			],
+			"explain": {
+				"hard": "Problems whose yes-answers have proofs a deterministic machine can check in polynomial time; whether it equals P is the great open question"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-complete",
+			"label": "NP-complete",
+			"wikidata": "Q215206",
+			"aliases": [
+				"NPC",
+				"NP-completeness",
+				"NP-complete problem",
+				"NP-complete problems"
+			],
+			"explain": {
+				"hard": "The hardest problems in NP: Cook and Levin showed satisfiability is one, and in 1972 Karp proved many other problems are too"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP-completeness",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP-completeness"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-hard",
+			"label": "NP-hard",
+			"wikidata": "Q1137554",
+			"aliases": [
+				"NP-hardness",
+				"NP-hard problem",
+				"NP-hard problems"
+			],
+			"explain": {
+				"hard": "At least as hard as every problem in NP without having to be in it; a fast algorithm for one would make all of NP fast"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP-hardness",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP-hardness"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "co-np",
+			"label": "co-NP",
+			"wikidata": "Q955748",
+			"aliases": [],
+			"explain": {
+				"hard": "Problems whose no-answers have short checkable proofs; integer factorization is a natural problem known to sit in both it and NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Co-NP",
+			"facts": {},
+			"lookup": {
+				"wiki": "Co-NP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "co-np-complete",
+			"label": "co-NP-complete",
+			"wikidata": "Q1142354",
+			"aliases": [
+				"coNPC"
+			],
+			"explain": {
+				"hard": "Every co-NP problem reduces to one of these with only polynomial overhead, so a fast solution to one would speed up all of co-NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Co-NP-complete",
+			"facts": {},
+			"lookup": {
+				"wiki": "Co-NP-complete"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "p-complete",
+			"label": "P-complete",
+			"wikidata": "Q905789",
+			"aliases": [],
+			"explain": {
+				"hard": "The hardest problems in P to speed up on parallel computers, since every other problem in P reduces to them"
+			},
+			"link": "https://en.wikipedia.org/wiki/P-complete",
+			"facts": {},
+			"lookup": {
+				"wiki": "P-complete"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pspace",
+			"label": "PSPACE",
+			"wikidata": "Q500716",
+			"aliases": [
+				"NPSPACE",
+				"Polynomial space"
+			],
+			"explain": {
+				"hard": "Polynomial memory is enough; by Savitch's theorem nondeterminism adds no power here, so NPSPACE is the same class"
+			},
+			"link": "https://en.wikipedia.org/wiki/PSPACE",
+			"facts": {},
+			"lookup": {
+				"wiki": "PSPACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pspace-complete",
+			"label": "PSPACE-complete",
+			"wikidata": "Q905967",
+			"aliases": [],
+			"explain": {
+				"hard": "The hardest problems in PSPACE; deciding quantified Boolean formulas is the standard one, and many puzzles and games are in it"
+			},
+			"link": "https://en.wikipedia.org/wiki/PSPACE-complete",
+			"facts": {},
+			"lookup": {
+				"wiki": "PSPACE-complete"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exptime",
+			"label": "EXPTIME",
+			"wikidata": "Q1276570",
+			"aliases": [
+				"EXP",
+				"DEXPTIME",
+				"Exponential time"
+			],
+			"explain": {
+				"hard": "Exponential-time problems; the time hierarchy theorem proves P is strictly inside it, unlike the P versus NP question"
+			},
+			"link": "https://en.wikipedia.org/wiki/EXPTIME",
+			"facts": {},
+			"lookup": {
+				"wiki": "EXPTIME"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexptime",
+			"label": "NEXPTIME",
+			"wikidata": "Q1575791",
+			"aliases": [
+				"NEXP"
+			],
+			"explain": {
+				"hard": "The nondeterministic twin of EXPTIME, and the time hierarchy theorem shows NP is strictly smaller than it"
+			},
+			"link": "https://en.wikipedia.org/wiki/NEXPTIME",
+			"facts": {},
+			"lookup": {
+				"wiki": "NEXPTIME"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "2-exptime",
+			"label": "2-EXPTIME",
+			"wikidata": "Q10844267",
+			"aliases": [
+				"2-EXP",
+				"Doubly exponential time"
+			],
+			"explain": {
+				"hard": "Solvable in time 2 to the 2 to a polynomial of the input size, a doubly exponential bound; EXPSPACE sits inside it"
+			},
+			"link": "https://en.wikipedia.org/wiki/2-EXPTIME",
+			"facts": {},
+			"lookup": {
+				"wiki": "2-EXPTIME"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "expspace",
+			"label": "EXPSPACE",
+			"wikidata": "Q1141985",
+			"aliases": [
+				"NEXPSPACE",
+				"Exponential space"
+			],
+			"explain": {
+				"hard": "Exponential memory on a deterministic machine; Savitch's theorem makes its nondeterministic version NEXPSPACE the same class"
+			},
+			"link": "https://en.wikipedia.org/wiki/EXPSPACE",
+			"facts": {},
+			"lookup": {
+				"wiki": "EXPSPACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "e",
+			"label": "E",
+			"wikidata": "Q1276623",
+			"aliases": [],
+			"explain": {
+				"hard": "Exponential time with only a linear exponent, 2 to the O(n), which makes it the same as DTIME(2^O(n))"
+			},
+			"link": "https://en.wikipedia.org/wiki/E_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "E (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ne",
+			"label": "NE",
+			"wikidata": "Q6953653",
+			"aliases": [],
+			"explain": {
+				"hard": "Nondeterministic time 2 to the O(n); it sits inside NEXPTIME, where the exponent may be any polynomial"
+			},
+			"link": "https://en.wikipedia.org/wiki/NE_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "NE (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "espace",
+			"label": "ESPACE",
+			"wikidata": "Q3298658",
+			"aliases": [],
+			"explain": {
+				"hard": "Deterministic space 2 to the O(n); EXPSPACE is the wider class that lets the exponent be any polynomial"
+			},
+			"link": "https://en.wikipedia.org/wiki/ESPACE",
+			"facts": {},
+			"lookup": {
+				"wiki": "ESPACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "l",
+			"label": "L",
+			"wikidata": "Q1192782",
+			"aliases": [
+				"LOGSPACE",
+				"LSPACE",
+				"logarithmic space"
+			],
+			"explain": {
+				"hard": "Logarithmic working memory, enough for a few pointers into a read-only input, which still covers many basic algorithms"
+			},
+			"link": "https://en.wikipedia.org/wiki/L_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "L (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nl",
+			"label": "NL",
+			"wikidata": "Q12857599",
+			"aliases": [
+				"NLOGSPACE",
+				"NLSPACE"
+			],
+			"explain": {
+				"hard": "Logarithmic memory with nondeterminism; st-connectivity and 2-satisfiability are complete for it, and it equals its complement class co-NL"
+			},
+			"link": "https://en.wikipedia.org/wiki/NL_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "NL (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nl-complete",
+			"label": "NL-complete",
+			"wikidata": "Q6954626",
+			"aliases": [],
+			"explain": {
+				"hard": "The most expressive problems in NL, the ones that decide whether NL collapses to L"
+			},
+			"link": "https://en.wikipedia.org/wiki/NL-complete",
+			"facts": {},
+			"lookup": {
+				"wiki": "NL-complete"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sl",
+			"label": "SL",
+			"wikidata": "Q6138961",
+			"aliases": [
+				"Symmetric logspace"
+			],
+			"explain": {
+				"hard": "Log-space problems about paths in undirected graphs; Reingold showed in 2004 that it equals L, using expander graphs"
+			},
+			"link": "https://en.wikipedia.org/wiki/SL_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "SL (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rl",
+			"label": "RL",
+			"wikidata": "Q579152",
+			"aliases": [
+				"RLP"
+			],
+			"explain": {
+				"hard": "Randomized log-space algorithms that may miss a true instance but never accept a false one"
+			},
+			"link": "https://en.wikipedia.org/wiki/RL_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "RL (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bpl",
+			"label": "BPL",
+			"wikidata": "Q4836264",
+			"aliases": [
+				"BPLP"
+			],
+			"explain": {
+				"hard": "Randomized log-space algorithms that may err in either direction, named by analogy with BPP"
+			},
+			"link": "https://en.wikipedia.org/wiki/BPL_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "BPL (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pl",
+			"label": "PL",
+			"wikidata": "Q22907784",
+			"aliases": [
+				"Probabilistic L"
+			],
+			"explain": {
+				"hard": "Randomized log-space machines accepting with probability over one half, the same as an unbounded-time unbounded-error machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/PL_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "PL (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "logcfl",
+			"label": "LOGCFL",
+			"wikidata": "Q448600",
+			"aliases": [],
+			"explain": {
+				"hard": "Whatever turns into a question about a context-free grammar using only logarithmic memory; it lies between NL and AC1"
+			},
+			"link": "https://en.wikipedia.org/wiki/LOGCFL",
+			"facts": {},
+			"lookup": {
+				"wiki": "LOGCFL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fl",
+			"label": "FL",
+			"wikidata": "Q5426585",
+			"aliases": [],
+			"explain": {
+				"hard": "The function-problem version of L: a log-space machine that writes its answer on a separate write-only tape"
+			},
+			"link": "https://en.wikipedia.org/wiki/FL_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "FL (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bpp",
+			"label": "BPP",
+			"wikidata": "Q796890",
+			"aliases": [
+				"Bounded-error probabilistic polynomial time"
+			],
+			"explain": {
+				"hard": "Randomized polynomial-time algorithms wrong at most a third of the time, one of the largest classes with practical algorithms"
+			},
+			"link": "https://en.wikipedia.org/wiki/BPP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "BPP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bqp",
+			"label": "BQP",
+			"wikidata": "Q601325",
+			"aliases": [
+				"Bounded-error quantum polynomial time"
+			],
+			"explain": {
+				"hard": "Polynomial time on a quantum computer with error at most 1/3; integer factorization via Shor's algorithm lies in it"
+			},
+			"link": "https://en.wikipedia.org/wiki/BQP",
+			"facts": {},
+			"lookup": {
+				"wiki": "BQP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rp",
+			"label": "RP",
+			"wikidata": "Q1190846",
+			"aliases": [
+				"Randomized polynomial time"
+			],
+			"explain": {
+				"hard": "Random-coin algorithms that never accept a false instance but may miss a true one; the class sits between P and NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/RP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "RP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "co-rp",
+			"label": "co-RP",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "The mirror of RP: it may wrongly accept but never wrongly rejects; polynomial identity testing is a natural member"
+			},
+			"link": "https://en.wikipedia.org/wiki/RP_(complexity)#Related_complexity_classes",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zpp",
+			"label": "ZPP",
+			"wikidata": "Q136355",
+			"aliases": [
+				"Zero-error probabilistic polynomial time"
+			],
+			"explain": {
+				"hard": "Las Vegas algorithms: always correct, polynomial time on average; it equals the intersection of RP and co-RP"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZPP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "ZPP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pp",
+			"label": "PP",
+			"wikidata": "Q1563053",
+			"aliases": [
+				"PPT",
+				"Probabilistic polynomial time"
+			],
+			"explain": {
+				"hard": "Polynomial time with error below 1/2, defined by Gill in 1977; Aaronson proved PostBQP equals it"
+			},
+			"link": "https://en.wikipedia.org/wiki/PP_(complexity)",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "PP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "postbqp",
+			"label": "PostBQP",
+			"wikidata": "Q7233606",
+			"aliases": [],
+			"explain": {
+				"hard": "Quantum polynomial time with postselection; Scott Aaronson proved it equals the classical class PP"
+			},
+			"link": "https://en.wikipedia.org/wiki/PostBQP",
+			"facts": {},
+			"lookup": {
+				"wiki": "PostBQP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "awpp",
+			"label": "AWPP",
+			"wikidata": "Q4655144",
+			"aliases": [
+				"Almost wide PP"
+			],
+			"explain": {
+				"hard": "Almost wide probabilistic polynomial time, contained in PP and defined through GapP functions; it turns up in quantum computing"
+			},
+			"link": "https://en.wikipedia.org/wiki/AWPP",
+			"facts": {},
+			"lookup": {
+				"wiki": "AWPP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qma",
+			"label": "QMA",
+			"wikidata": "Q4047721",
+			"aliases": [
+				"Quantum Merlin-Arthur"
+			],
+			"explain": {
+				"hard": "The quantum analogue of NP: a short quantum state can persuade a polynomial-time quantum checker of any yes-instance"
+			},
+			"link": "https://en.wikipedia.org/wiki/QMA",
+			"facts": {},
+			"lookup": {
+				"wiki": "QMA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qip",
+			"label": "QIP",
+			"wikidata": "Q7265462",
+			"aliases": [],
+			"explain": {
+				"hard": "Quantum interactive proofs, shown in 2009 to equal IP and so to equal PSPACE"
+			},
+			"link": "https://en.wikipedia.org/wiki/QIP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "QIP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ip",
+			"label": "IP",
+			"wikidata": "Q5973158",
+			"aliases": [
+				"Interactive polynomial time"
+			],
+			"explain": {
+				"hard": "Solvable through interactive proofs; shown equal to PSPACE, a famous result whose proof does not relativize"
+			},
+			"link": "https://en.wikipedia.org/wiki/IP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "IP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "am",
+			"label": "AM",
+			"wikidata": "Q4800823",
+			"aliases": [
+				"Arthur-Merlin"
+			],
+			"explain": {
+				"hard": "Arthur-Merlin proofs with public coins; Goldwasser and Sipser showed private coins add no power over them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arthur–Merlin_protocol",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arthur–Merlin protocol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ma",
+			"label": "MA",
+			"wikidata": null,
+			"aliases": [
+				"Merlin-Arthur"
+			],
+			"explain": {
+				"hard": "Played by Merlin, an all-powerful but untrusted prover, and Arthur, a randomized checker; NP in P/poly would make it equal to AM"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arthur–Merlin_protocol#MA",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pcp",
+			"label": "PCP",
+			"wikidata": "Q841495",
+			"aliases": [
+				"Probabilistically checkable proofs"
+			],
+			"explain": {
+				"hard": "Proofs a verifier samples at a handful of random places; the PCP theorem says logarithmic randomness and constant reads suffice for NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Probabilistically_checkable_proof",
+			"facts": {},
+			"lookup": {
+				"wiki": "Probabilistically checkable proof"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "s2p",
+			"label": "S2P",
+			"wikidata": "Q7388242",
+			"aliases": [
+				"SP2"
+			],
+			"explain": {
+				"hard": "A class lying between levels one and two of the polynomial hierarchy, defined by a fast check on a pair of competing proofs"
+			},
+			"link": "https://en.wikipedia.org/wiki/S2P_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "S2P (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ph",
+			"label": "PH",
+			"wikidata": "Q2103021",
+			"aliases": [
+				"Polynomial hierarchy"
+			],
+			"explain": {
+				"hard": "The union of the polynomial hierarchy's levels, which generalizes NP and co-NP; Toda's theorem places it inside P with a #P oracle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polynomial_hierarchy",
+			"facts": {},
+			"lookup": {
+				"wiki": "Polynomial hierarchy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "up",
+			"label": "UP",
+			"wikidata": "Q906584",
+			"aliases": [
+				"Unambiguous polynomial time"
+			],
+			"explain": {
+				"hard": "Like NP but each yes-instance has exactly one accepting path, which places it between P and NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/UP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "UP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sharp-p",
+			"label": "#P",
+			"wikidata": "Q1322138",
+			"aliases": [
+				"Number P",
+				"Hash P"
+			],
+			"explain": {
+				"hard": "Counts accepting paths instead of answering yes or no; Valiant defined it in 1979 while studying the matrix permanent"
+			},
+			"link": "https://en.wikipedia.org/wiki/♯P",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "♯P"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sharp-p-complete",
+			"label": "#P-complete",
+			"wikidata": "Q841545",
+			"aliases": [],
+			"explain": {
+				"hard": "Counting problems as hard as everything in #P; Valiant proved that computing the permanent of a matrix is one"
+			},
+			"link": "https://en.wikipedia.org/wiki/♯P-complete",
+			"facts": {},
+			"lookup": {
+				"wiki": "♯P-complete"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parity-p",
+			"label": "Parity P",
+			"wikidata": "Q7137529",
+			"aliases": [
+				"Oplus P",
+				"XOR P"
+			],
+			"explain": {
+				"hard": "Asks whether the number of accepting paths is odd; Papadimitriou and Zachos defined it in 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parity_P",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Parity P"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fp",
+			"label": "FP",
+			"wikidata": "Q970152",
+			"aliases": [],
+			"explain": {
+				"hard": "The function-problem version of P: adding two numbers is in it, while only the yes/no question about the sum is in P"
+			},
+			"link": "https://en.wikipedia.org/wiki/FP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "FP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fnp",
+			"label": "FNP",
+			"wikidata": "Q2898287",
+			"aliases": [],
+			"explain": {
+				"hard": "The function-problem extension of NP; technically a class of binary relations, so the name is slightly misleading"
+			},
+			"link": "https://en.wikipedia.org/wiki/FNP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "FNP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tfnp",
+			"label": "TFNP",
+			"wikidata": "Q2898181",
+			"aliases": [],
+			"explain": {
+				"hard": "Search problems that always have an answer that is quick to check, sorted into subclasses by why an answer must exist"
+			},
+			"link": "https://en.wikipedia.org/wiki/TFNP",
+			"facts": {},
+			"lookup": {
+				"wiki": "TFNP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fpt",
+			"label": "FPT",
+			"wikidata": "Q136345019",
+			"aliases": [
+				"Fixed-parameter tractable"
+			],
+			"explain": {
+				"hard": "Problems solved in time f(k) times a polynomial in the input size, so only the parameter k feeds the blow-up; vertex cover is one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parameterized_complexity#FPT",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xp",
+			"label": "XP",
+			"wikidata": "Q136345009",
+			"aliases": [],
+			"explain": {
+				"hard": "Parameterized problems solvable in time n to the f(k); it strictly contains FPT, shown by diagonalization"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parameterized_complexity#XP",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apx",
+			"label": "APX",
+			"wikidata": "Q4653447",
+			"aliases": [],
+			"explain": {
+				"hard": "Optimization problems with polynomial-time algorithms that land within a fixed constant factor of the best answer"
+			},
+			"link": "https://en.wikipedia.org/wiki/APX",
+			"facts": {},
+			"lookup": {
+				"wiki": "APX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ptas",
+			"label": "PTAS",
+			"wikidata": "Q843550",
+			"aliases": [
+				"Polynomial-time approximation scheme"
+			],
+			"explain": {
+				"hard": "A family of algorithms that gets within any chosen factor of optimal in polynomial time for each fixed factor; a subclass of APX"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polynomial-time_approximation_scheme",
+			"facts": {},
+			"lookup": {
+				"wiki": "Polynomial-time approximation scheme"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nc",
+			"label": "NC",
+			"wikidata": "Q1141840",
+			"aliases": [
+				"Nick's class"
+			],
+			"explain": {
+				"hard": "Nick's class, named by Stephen Cook for Nick Pippenger: polylogarithmic time on a polynomial number of parallel processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/NC_(complexity)",
+			"facts": {
+				"namedAfter": "Nick Pippenger"
+			},
+			"lookup": {
+				"wiki": "NC (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ac",
+			"label": "AC",
+			"wikidata": "Q182336",
+			"aliases": [
+				"Alternating circuits"
+			],
+			"explain": {
+				"hard": "A ladder of circuit classes ACi, using polynomially many AND and OR gates that take any number of inputs, at growing depth"
+			},
+			"link": "https://en.wikipedia.org/wiki/AC_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "AC (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ac0",
+			"label": "AC0",
+			"wikidata": "Q287954",
+			"aliases": [],
+			"explain": {
+				"hard": "Constant-depth polynomial-size circuits with unlimited fan-in; parity is beyond them, a 1984 result of Furst, Saxe and Sipser"
+			},
+			"link": "https://en.wikipedia.org/wiki/AC0",
+			"facts": {},
+			"lookup": {
+				"wiki": "AC0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "acc0",
+			"label": "ACC0",
+			"wikidata": "Q4650523",
+			"aliases": [
+				"ACC"
+			],
+			"explain": {
+				"hard": "AC0 with the extra power to count residues of a fixed modulus; the letters stand for AC with counters"
+			},
+			"link": "https://en.wikipedia.org/wiki/ACC0",
+			"facts": {},
+			"lookup": {
+				"wiki": "ACC0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tc0",
+			"label": "TC0",
+			"wikidata": "Q7669602",
+			"aliases": [
+				"Threshold circuits"
+			],
+			"explain": {
+				"hard": "Constant-depth circuits that may also use majority gates; strictly larger than AC0"
+			},
+			"link": "https://en.wikipedia.org/wiki/TC0",
+			"facts": {},
+			"lookup": {
+				"wiki": "TC0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tc",
+			"label": "TC",
+			"wikidata": "Q2383779",
+			"aliases": [],
+			"explain": {
+				"hard": "A ladder of threshold-circuit classes TCi with majority gates, whose first rung is TC0"
+			},
+			"link": "https://en.wikipedia.org/wiki/TC_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "TC (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "p-poly",
+			"label": "P/poly",
+			"wikidata": "Q7117817",
+			"aliases": [],
+			"explain": {
+				"hard": "Polynomial time given an advice string that depends only on input length; NP inside it would collapse PH to its second level"
+			},
+			"link": "https://en.wikipedia.org/wiki/P/poly",
+			"facts": {},
+			"lookup": {
+				"wiki": "P/poly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "l-poly",
+			"label": "L/poly",
+			"wikidata": "Q6456811",
+			"aliases": [],
+			"explain": {
+				"hard": "Logarithmic memory plus a polynomial-length hint tailored to each input length, the non-uniform cousin of L"
+			},
+			"link": "https://en.wikipedia.org/wiki/L/poly",
+			"facts": {},
+			"lookup": {
+				"wiki": "L/poly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-poly",
+			"label": "NP/poly",
+			"wikidata": "Q60792186",
+			"aliases": [],
+			"explain": {
+				"hard": "The non-uniform, advice-taking analogue of NP, matching what P/poly is for P"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP/poly",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP/poly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "polyl",
+			"label": "polyL",
+			"wikidata": "Q7226108",
+			"aliases": [
+				"Polylogarithmic space"
+			],
+			"explain": {
+				"hard": "Problems solved on a deterministic machine using memory polylogarithmic in the input size"
+			},
+			"link": "https://en.wikipedia.org/wiki/PolyL",
+			"facts": {},
+			"lookup": {
+				"wiki": "PolyL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sc",
+			"label": "SC",
+			"wikidata": "Q7389363",
+			"aliases": [
+				"Steve's class"
+			],
+			"explain": {
+				"hard": "Steve's class, after Stephen Cook: polynomial time and polylogarithmic space achieved by one single algorithm"
+			},
+			"link": "https://en.wikipedia.org/wiki/SC_(complexity)",
+			"facts": {
+				"namedAfter": "Stephen Cook"
+			},
+			"lookup": {
+				"wiki": "SC (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "r",
+			"label": "R",
+			"wikidata": "Q1063293",
+			"aliases": [
+				"Recursive languages",
+				"Decidable"
+			],
+			"explain": {
+				"hard": "Problems a Turing machine can always decide, the recursive languages; it is exactly the overlap of RE and its mirror class co-RE"
+			},
+			"link": "https://en.wikipedia.org/wiki/R_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "R (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "re",
+			"label": "RE",
+			"wikidata": "Q905621",
+			"aliases": [
+				"Recursively enumerable",
+				"Semidecidable"
+			],
+			"explain": {
+				"hard": "Yes-answers can be confirmed in finite time but a no may never come; the halting problem is a standard example"
+			},
+			"link": "https://en.wikipedia.org/wiki/RE_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "RE (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elementary",
+			"label": "ELEMENTARY",
+			"wikidata": "Q131314504",
+			"aliases": [
+				"Elementary recursive"
+			],
+			"explain": {
+				"hard": "Time bounded by a tower of exponentials of fixed height, equivalently by an elementary recursive function"
+			},
+			"link": "https://en.wikipedia.org/wiki/ELEMENTARY",
+			"facts": {},
+			"lookup": {
+				"wiki": "ELEMENTARY"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nonelementary",
+			"label": "NONELEMENTARY",
+			"wikidata": "Q6954914",
+			"aliases": [
+				"Nonelementary problem"
+			],
+			"explain": {
+				"hard": "Everything outside ELEMENTARY: no algorithm has time bounded by a tower of exponentials of fixed height"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nonelementary_problem",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nonelementary problem"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pr",
+			"label": "PR",
+			"wikidata": "Q841343",
+			"aliases": [
+				"Primitive recursive"
+			],
+			"explain": {
+				"hard": "Decidable in time bounded by a primitive recursive function, a range that includes tetration"
+			},
+			"link": "https://en.wikipedia.org/wiki/PR_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "PR (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dlin",
+			"label": "DLIN",
+			"wikidata": "Q123366998",
+			"aliases": [],
+			"explain": {
+				"hard": "Linear time on a deterministic multitape Turing machine, known to be a different class from NLIN"
+			},
+			"link": "https://en.wikipedia.org/wiki/DLIN",
+			"facts": {},
+			"lookup": {
+				"wiki": "DLIN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nlin",
+			"label": "NLIN",
+			"wikidata": "Q122941806",
+			"aliases": [],
+			"explain": {
+				"hard": "Linear time with nondeterminism: unlike the P versus NP puzzle, here it is known to differ from the deterministic DLIN"
+			},
+			"link": "https://en.wikipedia.org/wiki/NLIN",
+			"facts": {},
+			"lookup": {
+				"wiki": "NLIN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dtime",
+			"label": "DTIME",
+			"wikidata": "Q1155831",
+			"aliases": [
+				"DTIME(f(n))"
+			],
+			"explain": {
+				"hard": "Deterministic time as a resource: DTIME(f(n)) is what a deterministic machine solves in O(f(n)) steps, and P is the union over polynomials"
+			},
+			"link": "https://en.wikipedia.org/wiki/DTIME",
+			"facts": {},
+			"lookup": {
+				"wiki": "DTIME"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ntime",
+			"label": "NTIME",
+			"wikidata": "Q1933581",
+			"aliases": [
+				"NTIME(f(n))"
+			],
+			"explain": {
+				"hard": "The same time budget for a nondeterministic machine, so NTIME(f(n)) collects problems it solves in O(f(n)) steps"
+			},
+			"link": "https://en.wikipedia.org/wiki/NTIME",
+			"facts": {},
+			"lookup": {
+				"wiki": "NTIME"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dspace",
+			"label": "DSPACE",
+			"wikidata": "Q1155722",
+			"aliases": [
+				"DSPACE(f(n))"
+			],
+			"explain": {
+				"hard": "Memory as the resource: what a deterministic machine solves in O(f(n)) space; by the space hierarchy theorem, more space buys more"
+			},
+			"link": "https://en.wikipedia.org/wiki/DSPACE",
+			"facts": {},
+			"lookup": {
+				"wiki": "DSPACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nspace",
+			"label": "NSPACE",
+			"wikidata": "Q1756295",
+			"aliases": [
+				"NSPACE(f(n))"
+			],
+			"explain": {
+				"hard": "The memory budget for a nondeterministic machine; Savitch's theorem removes the nondeterminism at the price of squaring the space"
+			},
+			"link": "https://en.wikipedia.org/wiki/NSPACE",
+			"facts": {},
+			"lookup": {
+				"wiki": "NSPACE"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ppad",
+			"label": "PPAD",
+			"wikidata": "Q7120085",
+			"aliases": [],
+			"explain": {
+				"hard": "Total search problems guaranteed by a parity argument on directed graphs; computing a Nash equilibrium is complete for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/PPAD_(complexity)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "PPAD (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ppa",
+			"label": "PPA",
+			"wikidata": "Q7120092",
+			"aliases": [
+				"Polynomial parity argument"
+			],
+			"explain": {
+				"hard": "Search problems guaranteed to have an answer by the handshaking lemma, introduced by Papadimitriou in 1994"
+			},
+			"link": "https://en.wikipedia.org/wiki/PPA_(complexity)",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "PPA (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ppp",
+			"label": "PPP",
+			"wikidata": "Q7120193",
+			"aliases": [],
+			"explain": {
+				"hard": "Search problems the pigeonhole principle guarantees an answer to; tied to cryptography via hash collisions and one-way permutations"
+			},
+			"link": "https://en.wikipedia.org/wiki/PPP_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "PPP (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pls",
+			"label": "PLS",
+			"wikidata": "Q7119675",
+			"aliases": [
+				"Polynomial local search"
+			],
+			"explain": {
+				"hard": "Polynomial local search: finding a locally best solution when checking one's neighbours is cheap but the global best is hard"
+			},
+			"link": "https://en.wikipedia.org/wiki/PLS_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "PLS (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cc",
+			"label": "CC",
+			"wikidata": "Q5009755",
+			"aliases": [
+				"Comparator circuits"
+			],
+			"explain": {
+				"hard": "Problems decided by polynomial-size comparator circuits, whose gates each take two bits and output their minimum and maximum"
+			},
+			"link": "https://en.wikipedia.org/wiki/CC_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "CC (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-easy",
+			"label": "NP-easy",
+			"wikidata": "Q505373",
+			"aliases": [],
+			"explain": {
+				"hard": "Function problems solvable in polynomial time with a deterministic machine that may ask an oracle for NP decision problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP-easy",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP-easy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-equivalent",
+			"label": "NP-equivalent",
+			"wikidata": "Q1961336",
+			"aliases": [],
+			"explain": {
+				"hard": "The function-problem counterpart of NP-complete: the problems that are NP-easy and NP-hard at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP-equivalent",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP-equivalent"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "np-intermediate",
+			"label": "NP-intermediate",
+			"wikidata": "Q1130846",
+			"aliases": [
+				"NPI"
+			],
+			"explain": {
+				"hard": "Problems in NP that fall in neither camp, not in P and not NP-complete; Ladner's 1975 theorem says they exist unless P equals NP"
+			},
+			"link": "https://en.wikipedia.org/wiki/NP-intermediate",
+			"facts": {},
+			"lookup": {
+				"wiki": "NP-intermediate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gi",
+			"label": "GI",
+			"wikidata": "Q110988202",
+			"aliases": [],
+			"explain": {
+				"hard": "Problems that reduce to graph isomorphism; Babai announced a quasi-polynomial algorithm for that problem in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Graph_isomorphism_problem#Complexity_class_GI",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lh",
+			"label": "LH",
+			"wikidata": "Q6458573",
+			"aliases": [
+				"Logarithmic time hierarchy"
+			],
+			"explain": {
+				"hard": "Logarithmic time on an alternating machine with few alternations; it equals first-order logic and FO-uniform AC0"
+			},
+			"link": "https://en.wikipedia.org/wiki/LH_(complexity)",
+			"facts": {},
+			"lookup": {
+				"wiki": "LH (complexity)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zpl",
+			"label": "ZPL",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Randomized log-space algorithms whose answer is always right, with logarithmic space on average"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_complexity_classes",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gapl",
+			"label": "GapL",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Problems that reduce in log space to computing the integer determinant of a matrix"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_complexity_classes",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nespace",
+			"label": "NESPACE",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "The nondeterministic counterpart of ESPACE: exponential space with a linear exponent"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_complexity_classes",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "p-np-oracle",
+			"label": "P^NP",
+			"wikidata": null,
+			"aliases": [
+				"Delta2P"
+			],
+			"explain": {
+				"hard": "Polynomial time with a free oracle for any problem in NP; also written as the second Delta class of the polynomial hierarchy"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_complexity_classes",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

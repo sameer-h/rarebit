@@ -1,0 +1,538 @@
+{
+	"set": "complexity-classes",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"p": {
+			"langs": 28,
+			"views": 22200,
+			"so": null,
+			"links": null
+		},
+		"np-class": {
+			"langs": 32,
+			"views": 88476,
+			"so": null,
+			"links": null
+		},
+		"np-complete": {
+			"langs": 32,
+			"views": 98226,
+			"so": null,
+			"links": null
+		},
+		"np-hard": {
+			"langs": 25,
+			"views": 117090,
+			"so": null,
+			"links": null
+		},
+		"co-np": {
+			"langs": 18,
+			"views": 14994,
+			"so": null,
+			"links": null
+		},
+		"co-np-complete": {
+			"langs": 11,
+			"views": 7050,
+			"so": null,
+			"links": null
+		},
+		"p-complete": {
+			"langs": 7,
+			"views": 7308,
+			"so": null,
+			"links": null
+		},
+		"pspace": {
+			"langs": 22,
+			"views": 22704,
+			"so": null,
+			"links": null
+		},
+		"pspace-complete": {
+			"langs": 7,
+			"views": 14388,
+			"so": null,
+			"links": null
+		},
+		"exptime": {
+			"langs": 16,
+			"views": 14436,
+			"so": null,
+			"links": null
+		},
+		"nexptime": {
+			"langs": 11,
+			"views": 5154,
+			"so": null,
+			"links": null
+		},
+		"2-exptime": {
+			"langs": 6,
+			"views": 2868,
+			"so": null,
+			"links": null
+		},
+		"expspace": {
+			"langs": 12,
+			"views": 6630,
+			"so": null,
+			"links": null
+		},
+		"e": {
+			"langs": 9,
+			"views": 1458,
+			"so": null,
+			"links": null
+		},
+		"ne": {
+			"langs": 4,
+			"views": 666,
+			"so": null,
+			"links": null
+		},
+		"espace": {
+			"langs": 4,
+			"views": 570,
+			"so": null,
+			"links": null
+		},
+		"l": {
+			"langs": 16,
+			"views": 9552,
+			"so": null,
+			"links": null
+		},
+		"nl": {
+			"langs": 19,
+			"views": 10554,
+			"so": null,
+			"links": null
+		},
+		"nl-complete": {
+			"langs": 3,
+			"views": 2172,
+			"so": null,
+			"links": null
+		},
+		"sl": {
+			"langs": 6,
+			"views": 2778,
+			"so": null,
+			"links": null
+		},
+		"rl": {
+			"langs": 5,
+			"views": 1518,
+			"so": null,
+			"links": null
+		},
+		"bpl": {
+			"langs": 3,
+			"views": 888,
+			"so": null,
+			"links": null
+		},
+		"pl": {
+			"langs": 2,
+			"views": 864,
+			"so": null,
+			"links": null
+		},
+		"logcfl": {
+			"langs": 5,
+			"views": 660,
+			"so": null,
+			"links": null
+		},
+		"fl": {
+			"langs": 1,
+			"views": 558,
+			"so": null,
+			"links": null
+		},
+		"bpp": {
+			"langs": 16,
+			"views": 16494,
+			"so": null,
+			"links": null
+		},
+		"bqp": {
+			"langs": 13,
+			"views": 21780,
+			"so": null,
+			"links": null
+		},
+		"rp": {
+			"langs": 15,
+			"views": 7200,
+			"so": null,
+			"links": null
+		},
+		"co-rp": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"zpp": {
+			"langs": 13,
+			"views": 5970,
+			"so": null,
+			"links": null
+		},
+		"pp": {
+			"langs": 13,
+			"views": 20118,
+			"so": null,
+			"links": null
+		},
+		"postbqp": {
+			"langs": 3,
+			"views": 2244,
+			"so": null,
+			"links": null
+		},
+		"awpp": {
+			"langs": 2,
+			"views": 672,
+			"so": null,
+			"links": null
+		},
+		"qma": {
+			"langs": 7,
+			"views": 9198,
+			"so": null,
+			"links": null
+		},
+		"qip": {
+			"langs": 2,
+			"views": 1506,
+			"so": null,
+			"links": null
+		},
+		"ip": {
+			"langs": 6,
+			"views": 5868,
+			"so": null,
+			"links": null
+		},
+		"am": {
+			"langs": 6,
+			"views": 6954,
+			"so": null,
+			"links": null
+		},
+		"ma": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pcp": {
+			"langs": 8,
+			"views": 5934,
+			"so": null,
+			"links": null
+		},
+		"s2p": {
+			"langs": 2,
+			"views": 1470,
+			"so": null,
+			"links": null
+		},
+		"ph": {
+			"langs": 15,
+			"views": 14034,
+			"so": null,
+			"links": null
+		},
+		"up": {
+			"langs": 9,
+			"views": 1842,
+			"so": null,
+			"links": null
+		},
+		"sharp-p": {
+			"langs": 13,
+			"views": 8790,
+			"so": null,
+			"links": null
+		},
+		"sharp-p-complete": {
+			"langs": 7,
+			"views": 8862,
+			"so": null,
+			"links": null
+		},
+		"parity-p": {
+			"langs": 2,
+			"views": 3912,
+			"so": null,
+			"links": null
+		},
+		"fp": {
+			"langs": 7,
+			"views": 3120,
+			"so": null,
+			"links": null
+		},
+		"fnp": {
+			"langs": 3,
+			"views": 2616,
+			"so": null,
+			"links": null
+		},
+		"tfnp": {
+			"langs": 5,
+			"views": 3216,
+			"so": null,
+			"links": null
+		},
+		"fpt": {
+			"langs": 1,
+			"views": 42,
+			"so": null,
+			"links": null
+		},
+		"xp": {
+			"langs": 1,
+			"views": 48,
+			"so": null,
+			"links": null
+		},
+		"apx": {
+			"langs": 7,
+			"views": 8778,
+			"so": null,
+			"links": null
+		},
+		"ptas": {
+			"langs": 13,
+			"views": 7578,
+			"so": null,
+			"links": null
+		},
+		"nc": {
+			"langs": 14,
+			"views": 13230,
+			"so": null,
+			"links": null
+		},
+		"ac": {
+			"langs": 7,
+			"views": 2178,
+			"so": null,
+			"links": null
+		},
+		"ac0": {
+			"langs": 9,
+			"views": 5808,
+			"so": null,
+			"links": null
+		},
+		"acc0": {
+			"langs": 5,
+			"views": 1914,
+			"so": null,
+			"links": null
+		},
+		"tc0": {
+			"langs": 4,
+			"views": 5850,
+			"so": null,
+			"links": null
+		},
+		"tc": {
+			"langs": 4,
+			"views": 1974,
+			"so": null,
+			"links": null
+		},
+		"p-poly": {
+			"langs": 6,
+			"views": 6846,
+			"so": null,
+			"links": null
+		},
+		"l-poly": {
+			"langs": 2,
+			"views": 492,
+			"so": null,
+			"links": null
+		},
+		"np-poly": {
+			"langs": 1,
+			"views": 732,
+			"so": null,
+			"links": null
+		},
+		"polyl": {
+			"langs": 4,
+			"views": 774,
+			"so": null,
+			"links": null
+		},
+		"sc": {
+			"langs": 6,
+			"views": 1044,
+			"so": null,
+			"links": null
+		},
+		"r": {
+			"langs": 9,
+			"views": 2148,
+			"so": null,
+			"links": null
+		},
+		"re": {
+			"langs": 10,
+			"views": 6150,
+			"so": null,
+			"links": null
+		},
+		"elementary": {
+			"langs": 2,
+			"views": 3168,
+			"so": null,
+			"links": null
+		},
+		"nonelementary": {
+			"langs": 2,
+			"views": 1518,
+			"so": null,
+			"links": null
+		},
+		"pr": {
+			"langs": 8,
+			"views": 1668,
+			"so": null,
+			"links": null
+		},
+		"dlin": {
+			"langs": 1,
+			"views": 846,
+			"so": null,
+			"links": null
+		},
+		"nlin": {
+			"langs": 1,
+			"views": 798,
+			"so": null,
+			"links": null
+		},
+		"dtime": {
+			"langs": 13,
+			"views": 3372,
+			"so": null,
+			"links": null
+		},
+		"ntime": {
+			"langs": 11,
+			"views": 2220,
+			"so": null,
+			"links": null
+		},
+		"dspace": {
+			"langs": 10,
+			"views": 2460,
+			"so": null,
+			"links": null
+		},
+		"nspace": {
+			"langs": 10,
+			"views": 1794,
+			"so": null,
+			"links": null
+		},
+		"ppad": {
+			"langs": 4,
+			"views": 5610,
+			"so": null,
+			"links": null
+		},
+		"ppa": {
+			"langs": 3,
+			"views": 1212,
+			"so": null,
+			"links": null
+		},
+		"ppp": {
+			"langs": 2,
+			"views": 1710,
+			"so": null,
+			"links": null
+		},
+		"pls": {
+			"langs": 3,
+			"views": 4092,
+			"so": null,
+			"links": null
+		},
+		"cc": {
+			"langs": 4,
+			"views": 1260,
+			"so": null,
+			"links": null
+		},
+		"np-easy": {
+			"langs": 5,
+			"views": 1380,
+			"so": null,
+			"links": null
+		},
+		"np-equivalent": {
+			"langs": 4,
+			"views": 894,
+			"so": null,
+			"links": null
+		},
+		"np-intermediate": {
+			"langs": 6,
+			"views": 7716,
+			"so": null,
+			"links": null
+		},
+		"gi": {
+			"langs": 1,
+			"views": 78,
+			"so": null,
+			"links": null
+		},
+		"lh": {
+			"langs": 2,
+			"views": 492,
+			"so": null,
+			"links": null
+		},
+		"zpl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gapl": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"nespace": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"p-np-oracle": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

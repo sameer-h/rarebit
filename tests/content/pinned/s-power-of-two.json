@@ -1,0 +1,20 @@
+[
+	["1024", "accept two-1024"],
+	["1,024", "accept two-1024"],
+	["2^10", "accept two-1024"],
+	["two to the tenth", "accept two-1024"],
+	["2 to the 10th", "accept two-1024"],
+	["2**3", "accept two-8"],
+	["256", "accept two-256"],
+	["256 bytes", "accept two-256"],
+	["sixteen", "accept two-16"],
+	["1 048 576", "accept two-1048576"],
+	["2^20", "accept two-1048576"],
+	["65536", "accept two-65536"],
+	["1", "accept two-1"],
+	["one", "accept two-1"],
+	["two", "accept two-2"],
+	["1000", "wrong"],
+	["255", "wrong"],
+	["idk", "no"]
+]

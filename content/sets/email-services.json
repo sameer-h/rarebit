@@ -1,0 +1,1651 @@
+{
+	"id": "email-services",
+	"title": "Email services and programs",
+	"rule": "curated",
+	"scope": "A webmail or mail provider, or a program for reading and sending email, past or present, in any country, which its own English Wikipedia article calls an email service, a webmail service or an email client, or which Wikipedia's comparisons of webmail providers or of email clients name; not mail servers, mailing-list tools, bulk-mailing services, chat apps, or browsers and office suites that only include a mail feature.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "gmail",
+			"label": "Gmail",
+			"wikidata": "Q9334",
+			"aliases": [
+				"Google Mail"
+			],
+			"explain": {
+				"standard": "Google's free email, opened in 2004 as a \"beta\" test that was not called finished until 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gmail",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Gmail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "outlook-com",
+			"label": "Outlook.com",
+			"wikidata": "Q219136",
+			"aliases": [
+				"Hotmail",
+				"MSN Hotmail",
+				"Windows Live Hotmail",
+				"Outlook Mail",
+				"Outlook web mail"
+			],
+			"explain": {
+				"standard": "Microsoft's free mail service, which took over from the Hotmail name in 2013 and can also be read in other email programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Outlook.com",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Outlook.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yahoo-mail",
+			"label": "Yahoo Mail",
+			"wikidata": "Q868165",
+			"aliases": [
+				"Ymail",
+				"Yahoo Email"
+			],
+			"explain": {
+				"standard": "Yahoo's web mail, which can also pull in your other email accounts and be read in other mail programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yahoo_Mail",
+			"facts": {},
+			"lookup": {
+				"wiki": "Yahoo Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rocketmail",
+			"label": "RocketMail",
+			"wikidata": "Q591565",
+			"aliases": [],
+			"explain": {
+				"standard": "One of the first big free web mail services, it raced Hotmail for first place before Yahoo bought its maker in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/RocketMail",
+			"facts": {},
+			"lookup": {
+				"wiki": "RocketMail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aol-mail",
+			"label": "AOL Mail",
+			"wikidata": "Q1144220",
+			"aliases": [
+				"AOL Email",
+				"AIM Mail",
+				"AOL Mail on the Web",
+				"NetMail"
+			],
+			"explain": {
+				"standard": "AOL's email, whose web version began as NetMail in 1997 and which opened free to non-subscribers in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/AOL_Mail",
+			"facts": {},
+			"lookup": {
+				"wiki": "AOL Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "proton-mail",
+			"label": "Proton Mail",
+			"wikidata": "Q17355735",
+			"aliases": [
+				"Proton"
+			],
+			"explain": {
+				"standard": "Email that is scrambled end to end, launched in 2014 and run from Geneva in Switzerland"
+			},
+			"link": "https://en.wikipedia.org/wiki/Proton_Mail",
+			"facts": {
+				"year": 2014,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Proton Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fastmail",
+			"label": "Fastmail",
+			"wikidata": "Q1006504",
+			"aliases": [],
+			"explain": {
+				"standard": "A paid email service from Melbourne that also bought the email service Pobox in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fastmail",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Fastmail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gmx-mail",
+			"label": "GMX Mail",
+			"wikidata": "Q353410",
+			"aliases": [
+				"GMX",
+				"GMX.com"
+			],
+			"explain": {
+				"standard": "A free, advert-funded email service founded in Germany in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/GMX_Mail",
+			"facts": {
+				"year": 1997,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "GMX Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mail-com",
+			"label": "Mail.com",
+			"wikidata": "Q6735675",
+			"aliases": [
+				"mail dot com"
+			],
+			"explain": {
+				"standard": "A web portal and email service from Philadelphia that offers addresses on over 100 domain names, such as professions and places"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mail.com",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mail.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hushmail",
+			"label": "Hushmail",
+			"wikidata": "Q5949310",
+			"aliases": [],
+			"explain": {
+				"standard": "Web mail built on the OpenPGP standard, which scrambles messages when both sides have public keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hushmail",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hushmail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tuta",
+			"label": "Tuta",
+			"wikidata": "Q21659489",
+			"aliases": [
+				"Tutanota",
+				"Tuta Mail",
+				"Tutanota Mail"
+			],
+			"explain": {
+				"standard": "Encrypted email from Germany that used to be called Tutanota and also has a calendar"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tuta_(email)",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Tuta (email)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailfence",
+			"label": "Mailfence",
+			"wikidata": "Q28127375",
+			"aliases": [],
+			"explain": {
+				"standard": "A Belgian email service that signs and scrambles messages with OpenPGP, launched in November 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailfence",
+			"facts": {
+				"year": 2013,
+				"country": "BE"
+			},
+			"lookup": {
+				"wiki": "Mailfence"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "posteo",
+			"label": "Posteo",
+			"wikidata": "Q15840850",
+			"aliases": [],
+			"explain": {
+				"standard": "A paid email service from Berlin that drew attention after the 2013 surveillance leaks for its security and its few personal-data demands"
+			},
+			"link": "https://en.wikipedia.org/wiki/Posteo",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Posteo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hey",
+			"label": "HEY",
+			"wikidata": "Q96943023",
+			"aliases": [
+				"Hey.com",
+				"Hey Mail"
+			],
+			"explain": {
+				"standard": "A paid email service put out by the company 37signals in the middle of 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hey_(email_service)",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Hey (email service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yandex-mail",
+			"label": "Yandex Mail",
+			"wikidata": "Q4537996",
+			"aliases": [
+				"Yandex Email"
+			],
+			"explain": {
+				"standard": "A free email service from the Russian company Yandex, started in 2000, with built-in spam filtering and an email translator"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yandex_Mail",
+			"facts": {
+				"year": 2000,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Yandex Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kolab-now",
+			"label": "Kolab Now",
+			"wikidata": "Q16931773",
+			"aliases": [
+				"MyKolab",
+				"Kolab"
+			],
+			"explain": {
+				"standard": "A web email and teamwork service built wholly on free software, once named MyKolab"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kolab_Now",
+			"facts": {},
+			"lookup": {
+				"wiki": "Kolab Now"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailo",
+			"label": "Mailo",
+			"wikidata": "Q27962322",
+			"aliases": [],
+			"explain": {
+				"standard": "A web mail service from France, created and run by a company called Mail Object in Val-de-Marne"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailo_(webmail_service)",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Mailo (webmail service)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mobileme",
+			"label": "MobileMe",
+			"wikidata": "Q844446",
+			"aliases": [
+				".Mac",
+				"iTools"
+			],
+			"explain": {
+				"standard": "Apple's paid online service, once called .Mac, that gave members a @me.com address until it closed in June 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/MobileMe",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "MobileMe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tor-mail",
+			"label": "Tor Mail",
+			"wikidata": "Q14680287",
+			"aliases": [],
+			"explain": {
+				"standard": "An anonymous mail service hidden inside the Tor network; it vanished in August 2013 when the FBI raided Freedom Hosting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tor_Mail",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tor Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lavabit",
+			"label": "Lavabit",
+			"wikidata": "Q4042660",
+			"aliases": [],
+			"explain": {
+				"standard": "Encrypted web mail founded in 2004 that stopped service in 2013 after being ordered to hand over its secure-connection keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lavabit",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Lavabit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inbox-by-gmail",
+			"label": "Inbox by Gmail",
+			"wikidata": "Q18357313",
+			"aliases": [
+				"Google Inbox"
+			],
+			"explain": {
+				"standard": "A Google mail service shown by invitation in 2014, opened to everyone in 2015 and shut down in April 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inbox_by_Gmail",
+			"facts": {
+				"year": 2014,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Inbox by Gmail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "guerrilla-mail",
+			"label": "Guerrilla Mail",
+			"wikidata": "Q18636373",
+			"aliases": [],
+			"explain": {
+				"standard": "A free throwaway-address service, started in 2006, that hands each visitor a random email address on arrival"
+			},
+			"link": "https://en.wikipedia.org/wiki/Guerrilla_Mail",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Guerrilla Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oddpost",
+			"label": "Oddpost",
+			"wikidata": "Q7077519",
+			"aliases": [],
+			"explain": {
+				"standard": "A paid web mail service from 2002 that used JavaScript to feel like a desktop program, an early use of Ajax in web mail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oddpost",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Oddpost"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-outlook",
+			"label": "Microsoft Outlook",
+			"wikidata": "Q80911",
+			"aliases": [
+				"Outlook",
+				"MS Outlook",
+				"Office Outlook",
+				"Outlook 365",
+				"Outlook for Windows"
+			],
+			"explain": {
+				"standard": "Microsoft's mail, calendar and contacts program, part of Microsoft 365 and popular for business email"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microsoft Outlook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "outlook-express",
+			"label": "Outlook Express",
+			"wikidata": "Q850109",
+			"aliases": [
+				"Microsoft Internet Mail and News"
+			],
+			"explain": {
+				"standard": "A mail and newsgroup reader that came with Internet Explorer 3 to 6 and with Windows from 98 to Server 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/Outlook_Express",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Outlook Express"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "windows-live-mail",
+			"label": "Windows Live Mail",
+			"wikidata": "Q186894",
+			"aliases": [
+				"Live Mail"
+			],
+			"explain": {
+				"standard": "Microsoft's free desktop mail program for Windows 7, successor to Windows Mail and so to Outlook Express"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Live_Mail",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Windows Live Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "windows-mail",
+			"label": "Windows Mail",
+			"wikidata": "Q70254876",
+			"aliases": [
+				"Mail for Windows",
+				"Windows 10 Mail",
+				"Windows Vista Mail"
+			],
+			"explain": {
+				"standard": "The mail program built into Windows from Vista on, which took over from Outlook Express and was later succeeded by the new Outlook"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mail_(Windows)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mail (Windows)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-mail",
+			"label": "Apple Mail",
+			"wikidata": "Q212211",
+			"aliases": [
+				"Mail app",
+				"macOS Mail",
+				"iOS Mail",
+				"iPhone Mail"
+			],
+			"explain": {
+				"standard": "Apple's own mail app, which grew out of NeXTMail after Apple bought NeXT in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Mail",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thunderbird",
+			"label": "Thunderbird",
+			"wikidata": "Q483604",
+			"aliases": [
+				"Mozilla Thunderbird",
+				"Thunderbird Mail"
+			],
+			"explain": {
+				"standard": "Mozilla's free mail program, which also reads news feeds and chat and has a calendar built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mozilla_Thunderbird",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mozilla Thunderbird"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eudora",
+			"label": "Eudora",
+			"wikidata": "Q371656",
+			"aliases": [
+				"Eudora Mail",
+				"Qualcomm Eudora"
+			],
+			"explain": {
+				"standard": "Steve Dorner wrote it at the University of Illinois in 1988 and named it for the author Eudora Welty, after one of her short stories"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eudora_(email_client)",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Eudora (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pegasus-mail",
+			"label": "Pegasus Mail",
+			"wikidata": "Q1639942",
+			"aliases": [
+				"Pegasus"
+			],
+			"explain": {
+				"standard": "David Harris's mail program, first released in 1990 for NetWare networks and now supported only on Windows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pegasus_Mail",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "Pegasus Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "becky",
+			"label": "Becky!",
+			"wikidata": "Q837949",
+			"aliases": [
+				"Becky Internet Mail",
+				"Becky Mail"
+			],
+			"explain": {
+				"standard": "A Windows mail program from RimArts in Japan, first released in 1996 and rewritten for version 2 in 2004"
+			},
+			"link": "https://en.wikipedia.org/wiki/Becky!",
+			"facts": {
+				"year": 1996,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Becky!"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alpine",
+			"label": "Alpine",
+			"wikidata": "Q1819542",
+			"aliases": [
+				"Alpine mail",
+				"Alpine Message System"
+			],
+			"explain": {
+				"standard": "A rewrite of Pine that adds Unicode support and comes with its own small editor, Pico"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alpine_(email_client)",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Alpine (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elm",
+			"label": "Elm",
+			"wikidata": "Q1332651",
+			"aliases": [
+				"Elm mail",
+				"ELM email"
+			],
+			"explain": {
+				"standard": "A text-based Unix mail program, first released in 1986, whose name is short for ELectronic Mail"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elm_(email_client)",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Elm (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "evolution",
+			"label": "Evolution",
+			"wikidata": "Q336251",
+			"aliases": [
+				"GNOME Evolution",
+				"Evolution mail"
+			],
+			"explain": {
+				"standard": "The GNOME desktop's own mail, calendar and contacts program, laid out much like Microsoft Outlook"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNOME_Evolution",
+			"facts": {},
+			"lookup": {
+				"wiki": "GNOME Evolution"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kmail",
+			"label": "KMail",
+			"wikidata": "Q260852",
+			"aliases": [
+				"Kontact",
+				"KDE Mail"
+			],
+			"explain": {
+				"standard": "KDE's mail program, which can sign and encrypt messages with OpenPGP and colours checked ones green"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kontact#Cryptographic_support",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "claws-mail",
+			"label": "Claws Mail",
+			"wikidata": "Q1099163",
+			"aliases": [
+				"Claws"
+			],
+			"explain": {
+				"standard": "A lightweight, highly configurable open-source mail program that can read HTML mail but never writes it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Claws_Mail",
+			"facts": {},
+			"lookup": {
+				"wiki": "Claws Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sylpheed",
+			"label": "Sylpheed",
+			"wikidata": "Q2141006",
+			"aliases": [],
+			"explain": {
+				"standard": "An open-source mail and news program for Linux and BSD that stresses easy set-up and keeps mail in the MH layout"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sylpheed",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sylpheed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "geary",
+			"label": "Geary",
+			"wikidata": "Q20715678",
+			"aliases": [
+				"Geary mail"
+			],
+			"explain": {
+				"standard": "A mail program from the Yorba Foundation, built to win people back from web mail with something faster and easier"
+			},
+			"link": "https://en.wikipedia.org/wiki/Geary_(e-mail_client)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Geary (e-mail client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailbird",
+			"label": "Mailbird",
+			"wikidata": "Q17042522",
+			"aliases": [],
+			"explain": {
+				"standard": "A mail program for Windows and Mac sold by subscription, with a free version as well"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailbird",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mailbird"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "postbox",
+			"label": "Postbox",
+			"wikidata": "Q25203737",
+			"aliases": [
+				"Postbox mail"
+			],
+			"explain": {
+				"standard": "A desktop mail program for Windows and Mac, built by former Mozilla developers, that debuted at TechCrunch 50 in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Postbox_(email_client)",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Postbox (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "em-client",
+			"label": "eM Client",
+			"wikidata": "Q5323650",
+			"aliases": [],
+			"explain": {
+				"standard": "A mail program for Windows and Mac that first came out in 2007 and added phone versions in 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/EM_Client",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "EM Client"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "superhuman",
+			"label": "Superhuman",
+			"wikidata": "Q117018182",
+			"aliases": [
+				"Superhuman mail"
+			],
+			"explain": {
+				"standard": "A subscription email app built around keyboard shortcuts, started by Rahul Vohra in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Superhuman_(email_client)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Superhuman (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "canary-mail",
+			"label": "Canary Mail",
+			"wikidata": "Q118903941",
+			"aliases": [
+				"Canary"
+			],
+			"explain": {
+				"standard": "A mail app from Mailr Tech that started on Mac and iPhone in 2016 and later added tools built on language models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Canary_Mail",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Canary Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "airmail",
+			"label": "Airmail",
+			"wikidata": "Q22906259",
+			"aliases": [
+				"Airmail mail"
+			],
+			"explain": {
+				"standard": "An email app for iPhone and Mac from the Italian company Bloop, which began as a rework of Sparrow"
+			},
+			"link": "https://en.wikipedia.org/wiki/Airmail_(email_client)",
+			"facts": {
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Airmail (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "polymail",
+			"label": "Polymail",
+			"wikidata": "Q28401433",
+			"aliases": [],
+			"explain": {
+				"standard": "A mail app known for a clean look and extra tools on top of Gmail, released in July 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polymail",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Polymail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "spike",
+			"label": "Spike",
+			"wikidata": "Q81761573",
+			"aliases": [
+				"Spike mail"
+			],
+			"explain": {
+				"standard": "A mail app that shows email as a chat-style conversation, on phones, desktops and the web"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spike_(application)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spike (application)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hiri",
+			"label": "Hiri",
+			"wikidata": "Q39069937",
+			"aliases": [],
+			"explain": {
+				"standard": "A business-minded desktop mail program built as an alternative to Outlook and Thunderbird"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hiri_(email_client)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hiri (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nylas-mail",
+			"label": "Nylas Mail",
+			"wikidata": "Q28401676",
+			"aliases": [
+				"Nylas N1",
+				"Nylas"
+			],
+			"explain": {
+				"standard": "An open-source desktop mail program known for extensions written by its users, earlier called Nylas N1"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nylas_Mail",
+			"facts": {},
+			"lookup": {
+				"wiki": "Nylas Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netscape-mail",
+			"label": "Netscape Mail",
+			"wikidata": "Q7000318",
+			"aliases": [
+				"Netscape Messenger",
+				"Netscape Mail and Newsgroups"
+			],
+			"explain": {
+				"standard": "The mail and news half of Netscape's suites from version 2.0 to 7.2, bundled with the browser until the 4.x series split them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netscape_Mail_%26_Newsgroups",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Netscape Mail & Newsgroups"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "groupwise",
+			"label": "GroupWise",
+			"wikidata": "Q128926",
+			"aliases": [
+				"Novell GroupWise",
+				"Micro Focus GroupWise"
+			],
+			"explain": {
+				"standard": "A workplace messaging platform, now from OpenText, that bundles email, calendar, chat and document management"
+			},
+			"link": "https://en.wikipedia.org/wiki/GroupWise",
+			"facts": {},
+			"lookup": {
+				"wiki": "GroupWise"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hcl-notes",
+			"label": "HCL Notes",
+			"wikidata": "Q60198",
+			"aliases": [
+				"Lotus Notes",
+				"IBM Notes",
+				"IBM Lotus Notes"
+			],
+			"explain": {
+				"standard": "A workplace platform whose Notes client handles email, calendars and forums; its server half is called Domino"
+			},
+			"link": "https://en.wikipedia.org/wiki/HCL_Notes",
+			"facts": {},
+			"lookup": {
+				"wiki": "HCL Notes"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "entourage",
+			"label": "Microsoft Entourage",
+			"wikidata": "Q2104904",
+			"aliases": [
+				"Entourage"
+			],
+			"explain": {
+				"standard": "Microsoft's mail and organiser for the old Mac OS, first shipped with Microsoft Office 2001 in October 2000"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Entourage",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microsoft Entourage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "foxmail",
+			"label": "Foxmail",
+			"wikidata": "Q2718098",
+			"aliases": [],
+			"explain": {
+				"standard": "A free mail program written by Allen Zhang and bought by Tencent in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Foxmail",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Foxmail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnus",
+			"label": "Gnus",
+			"wikidata": "Q1533310",
+			"aliases": [
+				"Gnus Network User Services"
+			],
+			"explain": {
+				"standard": "A mail and news reader that runs inside the Emacs editor and can read RSS feeds too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gnus",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gnus"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailx",
+			"label": "mailx",
+			"wikidata": "Q1772780",
+			"aliases": [
+				"Berkeley Mail",
+				"bsd mail"
+			],
+			"explain": {
+				"standard": "A command-line mail tool for Unix, standardised by POSIX, whose commands look like those of the ed editor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailx",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mailx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mh",
+			"label": "MH",
+			"wikidata": "Q1881476",
+			"aliases": [
+				"nmh",
+				"MH Message Handling System"
+			],
+			"explain": {
+				"standard": "A mail system made of many small command-line programs, run from the shell, instead of one big program"
+			},
+			"link": "https://en.wikipedia.org/wiki/MH_Message_Handling_System",
+			"facts": {},
+			"lookup": {
+				"wiki": "MH Message Handling System"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "k9-mail",
+			"label": "K-9 Mail",
+			"wikidata": "Q14565723",
+			"aliases": [
+				"K9",
+				"Thunderbird for Android",
+				"Thunderbird Mobile"
+			],
+			"explain": {
+				"standard": "An open-source Android mail app named after K9, the robot dog from Doctor Who"
+			},
+			"link": "https://en.wikipedia.org/wiki/K-9_Mail",
+			"facts": {},
+			"lookup": {
+				"wiki": "K-9 Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mulberry",
+			"label": "Mulberry",
+			"wikidata": "Q1952075",
+			"aliases": [
+				"Mulberry mail"
+			],
+			"explain": {
+				"standard": "A mail program sold by Cyrusoft from about 1995 until the company went bankrupt in 2005, later open-sourced"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mulberry_(email_client)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mulberry (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "incredimail",
+			"label": "IncrediMail",
+			"wikidata": "Q1660996",
+			"aliases": [],
+			"explain": {
+				"standard": "A free mail program that let people decorate messages with moving pictures, sounds, backdrops and smiley faces"
+			},
+			"link": "https://en.wikipedia.org/wiki/Perion_Network#1999–2011:_IncrediMail",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "postpet",
+			"label": "PostPet",
+			"wikidata": "Q11239812",
+			"aliases": [
+				"Posupe"
+			],
+			"explain": {
+				"standard": "A Japanese program, released in 1997, where a virtual pet delivers your email"
+			},
+			"link": "https://en.wikipedia.org/wiki/PostPet",
+			"facts": {
+				"year": 1997,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PostPet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turnpike",
+			"label": "Turnpike",
+			"wikidata": "Q7856092",
+			"aliases": [],
+			"explain": {
+				"standard": "A British mail and news program for Windows that first appeared in 1995 and was bought by Demon Internet that same year"
+			},
+			"link": "https://en.wikipedia.org/wiki/Turnpike_(software)",
+			"facts": {
+				"year": 1995,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Turnpike (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yam",
+			"label": "YAM",
+			"wikidata": "Q2600208",
+			"aliases": [
+				"Yet Another Mailer"
+			],
+			"explain": {
+				"standard": "A mail program for the Amiga, written by Marcel Beck, with support for PGP and OpenSSL"
+			},
+			"link": "https://en.wikipedia.org/wiki/YAM_(software)",
+			"facts": {},
+			"lookup": {
+				"wiki": "YAM (software)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blitzmail",
+			"label": "BlitzMail",
+			"wikidata": "Q4926942",
+			"aliases": [],
+			"explain": {
+				"standard": "Dartmouth College's own email system until 2011, so familiar there that students still say \"blitz\" for email"
+			},
+			"link": "https://en.wikipedia.org/wiki/BlitzMail",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "BlitzMail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pocomail",
+			"label": "Pocomail",
+			"wikidata": "Q441948",
+			"aliases": [],
+			"explain": {
+				"standard": "A Windows mail program from 1999 that used its own scripting language, PocoScript, instead of JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pocomail",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Pocomail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailpile",
+			"label": "Mailpile",
+			"wikidata": "Q17068148",
+			"aliases": [],
+			"explain": {
+				"standard": "A privacy-minded open-source mail program that runs on your own computer as a local website"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailpile",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mailpile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "roundcube",
+			"label": "Roundcube",
+			"wikidata": "Q1769269",
+			"aliases": [],
+			"explain": {
+				"standard": "A web-based mail program written in PHP that uses Ajax throughout its screens"
+			},
+			"link": "https://en.wikipedia.org/wiki/Roundcube",
+			"facts": {},
+			"lookup": {
+				"wiki": "Roundcube"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "squirrelmail",
+			"label": "SquirrelMail",
+			"wikidata": "Q1752969",
+			"aliases": [],
+			"explain": {
+				"standard": "A web mail program in PHP that reads mail over IMAP and sends through SMTP"
+			},
+			"link": "https://en.wikipedia.org/wiki/SquirrelMail",
+			"facts": {},
+			"lookup": {
+				"wiki": "SquirrelMail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "claris-emailer",
+			"label": "Claris Emailer",
+			"wikidata": "Q16988301",
+			"aliases": [
+				"Emailer"
+			],
+			"explain": {
+				"standard": "A classic Mac mail program from Fog City Software, bought by Apple's Claris, that could also fetch from AOL and CompuServe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Claris_Emailer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Claris Emailer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "balsa",
+			"label": "Balsa",
+			"wikidata": "Q401995",
+			"aliases": [
+				"Balsa mail"
+			],
+			"explain": {
+				"standard": "A lightweight mail program for the GNOME desktop, written in C"
+			},
+			"link": "https://en.wikipedia.org/wiki/Balsa_(email_client)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Balsa (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trojita",
+			"label": "Trojitá",
+			"wikidata": "Q7845142",
+			"aliases": [],
+			"explain": {
+				"standard": "A fast mail program written with the Qt library that sticks closely to open standards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Troji%C3%A1",
+			"facts": {},
+			"lookup": {
+				"wiki": "Trojitá"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "windows-messaging",
+			"label": "Windows Messaging",
+			"wikidata": "Q8024429",
+			"aliases": [
+				"Microsoft Exchange Client",
+				"Windows Inbox"
+			],
+			"explain": {
+				"standard": "The mail program that came with Windows 95, 98 and NT 4.0, first called Microsoft Exchange Client"
+			},
+			"link": "https://en.wikipedia.org/wiki/Windows_Messaging",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Windows Messaging"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailbox-app",
+			"label": "Mailbox",
+			"wikidata": "Q5635466",
+			"aliases": [
+				"Mailbox app",
+				"Orchestra Mailbox"
+			],
+			"explain": {
+				"standard": "A mobile mail app with swipe-to-sort and snoozing that had a 380,000-person waiting list before its 2013 launch"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailbox_(application)",
+			"facts": {
+				"year": 2013,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Mailbox (application)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-mail",
+			"label": "Microsoft Mail",
+			"wikidata": "Q6840172",
+			"aliases": [
+				"MS Mail"
+			],
+			"explain": {
+				"standard": "The name of several early Microsoft email products for office networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Mail",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microsoft Mail"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "courier",
+			"label": "Courier",
+			"wikidata": "Q5178135",
+			"aliases": [
+				"Calypso"
+			],
+			"explain": {
+				"standard": "A Windows mail program that began in 1996 under the name Calypso"
+			},
+			"link": "https://en.wikipedia.org/wiki/Courier_(email_client)",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Courier (email client)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "startmail",
+			"label": "StartMail",
+			"wikidata": "Q130218203",
+			"aliases": [],
+			"explain": {
+				"standard": "A privacy-minded email service founded in 2014 by Startpage's chief executive, with disposable and permanent aliases for each account"
+			},
+			"link": "https://en.wikipedia.org/wiki/Startpage#StartMail",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mailbox-org",
+			"label": "mailbox.org",
+			"wikidata": "Q23787498",
+			"aliases": [],
+			"explain": {
+				"standard": "A paid, encrypted German mail service that grew out of JPBerlin, an ad-free provider operating since 1989"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mailbox_(email)",
+			"facts": {
+				"year": 2014,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Mailbox (email)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"icloud",
+		"pine-email-client",
+		"rediff",
+		"sparrow",
+		"mutt",
+		"bat"
+	]
+}

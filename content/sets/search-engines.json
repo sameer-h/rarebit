@@ -1,0 +1,2218 @@
+{
+	"id": "search-engines",
+	"title": "Search engines",
+	"rule": "curated",
+	"scope": "A service that searches the internet for you, open to the public, past or present, in any country or language, which its own English Wikipedia article calls a search engine or metasearch engine or which Wikipedia's list of search engines names, down to the earliest tools that searched file archives and menus; engines for one kind of thing, one site or one server, prototypes never opened to the public, directories and portals that article and list do not name as search engines, chatbots, voice assistants, software a site uses for its own search, and the search box of a shop, video site or encyclopedia do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "google-search",
+			"label": "Google Search",
+			"wikidata": "Q9366",
+			"aliases": [
+				"Boogle",
+				"Googling",
+				"Googled",
+				"Google it",
+				"To google",
+				"google.co.uk",
+				"google.de",
+				"google.fr",
+				"google.ca",
+				"google.com.au",
+				"google.co.in",
+				"google.es",
+				"google.nl",
+				"google.com.br",
+				"google.co.jp",
+				"google.co.id",
+				"google.com.pk",
+				"google.ru",
+				"google.com.mx",
+				"google.com.ng",
+				"google.com.eg",
+				"google.com.ph",
+				"google.com.bd",
+				"google.com.vn",
+				"google.com.tr",
+				"google.co.th",
+				"google.co.za",
+				"google.co.kr",
+				"google.com.co",
+				"google.com.ar",
+				"google.iq",
+				"google.dz",
+				"google.com.mm"
+			],
+			"explain": {
+				"standard": "Ranked pages by how many other pages link to them, in a Stanford research project nicknamed BackRub before it was Google"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Search",
+			"facts": {},
+			"lookup": {
+				"wiki": "Google Search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bing",
+			"label": "Bing",
+			"wikidata": "Q182496",
+			"aliases": [
+				"Microsoft Bing",
+				"MSN Search",
+				"Live Search",
+				"Windows Live Search",
+				"bing.co.uk",
+				"bing.de",
+				"bing.fr",
+				"bing.ca",
+				"bing.com.au",
+				"bing.co.in",
+				"bing.es",
+				"bing.it",
+				"bing.com.br",
+				"bing.cn"
+			],
+			"explain": {
+				"standard": "Microsoft's search engine; it went by MSN Search and then Live Search before it became Bing in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Bing",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Microsoft Bing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yahoo-search",
+			"label": "Yahoo Search",
+			"wikidata": "Q2308171",
+			"aliases": [
+				"yahoo.co.uk",
+				"yahoo.fr",
+				"yahoo.de",
+				"yahoo.ca",
+				"yahoo.com.au",
+				"yahoo.co.in",
+				"yahoo.es",
+				"yahoo.it",
+				"yahoo.com.br",
+				"yahoo.com.mx"
+			],
+			"explain": {
+				"standard": "Began as a search of Yahoo's hand-built directory; a 2009 deal with Microsoft had Bing generate its results"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yahoo_Search",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Yahoo Search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "duckduckgo-search",
+			"label": "DuckDuckGo",
+			"wikidata": "Q12805",
+			"aliases": [
+				"DDG"
+			],
+			"explain": {
+				"standard": "Its name nods to the kids' game duck, duck, goose, and it limits how much personal information it keeps about searches"
+			},
+			"link": "https://en.wikipedia.org/wiki/DuckDuckGo",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "DuckDuckGo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "baidu",
+			"label": "Baidu",
+			"wikidata": "Q14772",
+			"aliases": [],
+			"explain": {
+				"standard": "Its founder Robin Li built an earlier engine, RankDex, in 1996; the name means 'hundred times' in Chinese"
+			},
+			"link": "https://en.wikipedia.org/wiki/Baidu",
+			"facts": {
+				"year": 2000,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Baidu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yandex",
+			"label": "Yandex",
+			"wikidata": "Q6349938",
+			"aliases": [
+				"Yandex.ru",
+				"yandex.by",
+				"yandex.kz",
+				"yandex.ua",
+				"yandex.uz",
+				"yandex.com.tr",
+				"yandex.az",
+				"yandex.md",
+				"yandex.kg",
+				"yandex.tj",
+				"yandex.ge"
+			],
+			"explain": {
+				"standard": "In January 2015 just over half of all search traffic in Russia went through it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yandex_Search",
+			"facts": {
+				"year": 1997,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Yandex Search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ask",
+			"label": "Ask.com",
+			"wikidata": "Q847564",
+			"aliases": [
+				"Ask Jeeves",
+				"Ask",
+				"ask.co.uk",
+				"ask.de",
+				"ask.fr",
+				"ask.es",
+				"ask.it",
+				"ask.nl",
+				"ask.com.br",
+				"ask.com.au",
+				"ask.ca",
+				"ask.co.in"
+			],
+			"explain": {
+				"standard": "Began as the question-answering site Ask Jeeves, became a web search engine, and closed in May 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ask.com",
+			"facts": {
+				"year": 1997,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ask.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ecosia",
+			"label": "Ecosia",
+			"wikidata": "Q1282139",
+			"aliases": [
+				"Ecosia.org"
+			],
+			"explain": {
+				"standard": "Spends its profits on environmental goals; from 2019 to 2021 it put 80% of its advertising profits into tree planting"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ecosia",
+			"facts": {
+				"year": 2009,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Ecosia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brave-search",
+			"label": "Brave Search",
+			"wikidata": "Q107355971",
+			"aliases": [
+				"Brave Web Search",
+				"Search.brave.com"
+			],
+			"explain": {
+				"standard": "Runs on its own index of the web; the Brave browser made it the default in the US, UK, Canada, France and Germany in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Brave_Search",
+			"facts": {
+				"year": 2022,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Brave Search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qwant",
+			"label": "Qwant",
+			"wikidata": "Q14657870",
+			"aliases": [],
+			"explain": {
+				"standard": "A French engine that says it does not track users or sell their data, with a separate version for children aged 6 to 12"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qwant",
+			"facts": {
+				"year": 2013,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Qwant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "startpage",
+			"label": "Startpage",
+			"wikidata": "Q2333295",
+			"aliases": [
+				"Ixquick"
+			],
+			"explain": {
+				"standard": "Gets Google and Bing results for you without storing your searches, and was Tor Browser's default engine until 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Startpage",
+			"facts": {
+				"year": 1998,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Startpage"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kagi",
+			"label": "Kagi",
+			"wikidata": "Q123819301",
+			"aliases": [],
+			"explain": {
+				"standard": "Its name is the Japanese word for 'key'; you pay a subscription instead of seeing ads"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kagi",
+			"facts": {
+				"year": 2018,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Kagi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mojeek",
+			"label": "Mojeek",
+			"wikidata": "Q60747299",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in 2004 as one man's project run from his bedroom, and by 2006 had a privacy policy that ruled out tracking users"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mojeek",
+			"facts": {
+				"year": 2004,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Mojeek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swisscows",
+			"label": "Swisscows",
+			"wikidata": "Q22937452",
+			"aliases": [],
+			"explain": {
+				"standard": "Calls itself family-friendly, leaving out explicit results, and says its servers sit in data centres under the Swiss Alps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swisscows",
+			"facts": {
+				"year": 2014,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Swisscows"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "you-com",
+			"label": "You.com",
+			"wikidata": "Q111598768",
+			"aliases": [],
+			"explain": {
+				"standard": "Opened to the public in beta in November 2021, on an address that Salesforce's founder had bought in 1996"
+			},
+			"link": "https://en.wikipedia.org/wiki/You.com",
+			"facts": {
+				"year": 2021,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "You.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yep",
+			"label": "Yep",
+			"wikidata": "Q137785600",
+			"aliases": [],
+			"explain": {
+				"standard": "Based in Singapore and launched in June 2022, it promised to share its revenue with the creators of the pages it shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yep_(search_engine)",
+			"facts": {
+				"year": 2022,
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "Yep (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "perplexity",
+			"label": "Perplexity",
+			"wikidata": "Q124333951",
+			"aliases": [
+				"Perplexity AI"
+			],
+			"explain": {
+				"standard": "Answers a question in its own words and cites the sources it used, rather than only listing links"
+			},
+			"link": "https://en.wikipedia.org/wiki/Perplexity_AI",
+			"facts": {
+				"year": 2022,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Perplexity AI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sogou",
+			"label": "Sogou",
+			"wikidata": "Q7554565",
+			"aliases": [],
+			"explain": {
+				"standard": "Its name means 'search dog' in Chinese; it began as the search team of Sohu and is now owned by Tencent"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sogou",
+			"facts": {
+				"year": 2004,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Sogou"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "naver",
+			"label": "Naver",
+			"wikidata": "Q485639",
+			"aliases": [],
+			"explain": {
+				"standard": "Korea's first web company to write search software of its own; the name joins 'navigate' and '-er'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Naver",
+			"facts": {
+				"year": 1999,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Naver"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "seznam",
+			"label": "Seznam",
+			"wikidata": "Q3490485",
+			"aliases": [
+				"Seznam.cz"
+			],
+			"explain": {
+				"standard": "Its name is Czech for 'list'; it started in 1996 as a directory of websites that you could also search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Seznam.cz",
+			"facts": {
+				"year": 1996,
+				"country": "CZ"
+			},
+			"lookup": {
+				"wiki": "Seznam.cz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "youdao",
+			"label": "Youdao",
+			"wikidata": "Q8057730",
+			"aliases": [],
+			"explain": {
+				"standard": "NetEase's search engine from 2007, which also looks up Chinese-to-English dictionary entries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Youdao",
+			"facts": {
+				"year": 2007,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Youdao"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shenma",
+			"label": "Shenma",
+			"wikidata": "Q48816502",
+			"aliases": [],
+			"explain": {
+				"standard": "Alibaba and UCWeb launched it in 2014 with phones in mind; its Chinese name literally means 'god horse search'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shenma",
+			"facts": {
+				"year": 2014,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Shenma"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "soso",
+			"label": "Soso",
+			"wikidata": "Q3491353",
+			"aliases": [],
+			"explain": {
+				"standard": "Tencent's engine; after Tencent invested in Sogou in 2013, Soso stopped and its address was sent to Sogou"
+			},
+			"link": "https://en.wikipedia.org/wiki/Soso_(search_engine)",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Soso (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panguso",
+			"label": "Panguso",
+			"wikidata": "Q2049449",
+			"aliases": [
+				"ChinaSo"
+			],
+			"explain": {
+				"standard": "Backed by China's state news agency and China Mobile, it launched in 2011 and merged with Jike in 2014 to form ChinaSo"
+			},
+			"link": "https://en.wikipedia.org/wiki/Panguso",
+			"facts": {
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Panguso"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "petal-search",
+			"label": "Petal Search",
+			"wikidata": "Q104399280",
+			"aliases": [],
+			"explain": {
+				"standard": "Huawei built a web engine of its own after US sanctions cut its phones off from Google services; it closed in 2023, the app stayed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Petal_Search",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Petal Search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "goo",
+			"label": "Goo",
+			"wikidata": "Q249044",
+			"aliases": [],
+			"explain": {
+				"standard": "Its name stands for a hope that the 'global network' would grow without end; an NTT company runs it, with results from Google"
+			},
+			"link": "https://en.wikipedia.org/wiki/Goo_(search_engine)",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Goo (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rambler",
+			"label": "Rambler",
+			"wikidata": "Q1758666",
+			"aliases": [],
+			"explain": {
+				"standard": "Launched in 1996 as a Russian search engine and web portal, and later bought by the bank Sberbank"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rambler_(portal)",
+			"facts": {
+				"year": 1996,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Rambler (portal)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "search-ch",
+			"label": "Search.ch",
+			"wikidata": "Q3953586",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets you limit a search to one Swiss canton or city, and mostly looks at sites ending in .ch and .li"
+			},
+			"link": "https://en.wikipedia.org/wiki/Search.ch",
+			"facts": {
+				"year": 1995,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "Search.ch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "najdi-si",
+			"label": "Najdi.si",
+			"wikidata": "Q6959945",
+			"aliases": [
+				"Najdi"
+			],
+			"explain": {
+				"standard": "Slovenia's search engine and portal, created by the company Interseek using search technology that company built itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/Najdi.si",
+			"facts": {
+				"country": "SI"
+			},
+			"lookup": {
+				"wiki": "Najdi.si"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leit-is",
+			"label": "Leit.is",
+			"wikidata": "Q6520332",
+			"aliases": [
+				"Leit"
+			],
+			"explain": {
+				"standard": "Launched in 1999 on Infoseek's technology, it could search within one website or list the pages that link to it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Leit.is",
+			"facts": {
+				"year": 1999,
+				"country": "IS"
+			},
+			"lookup": {
+				"wiki": "Leit.is"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "egerin",
+			"label": "Egerin",
+			"wikidata": "Q15542871",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded to give Kurdish speakers an engine in their own language, with web, video, image and news search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Egerin",
+			"facts": {},
+			"lookup": {
+				"wiki": "Egerin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parsijoo",
+			"label": "Parsijoo",
+			"wikidata": "Q13578421",
+			"aliases": [],
+			"explain": {
+				"standard": "Started in 2010 with web search alone, then added image, music, news and map services for Persian speakers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parsijoo",
+			"facts": {
+				"year": 2010,
+				"country": "IR"
+			},
+			"lookup": {
+				"wiki": "Parsijoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pipilika",
+			"label": "Pipilika",
+			"wikidata": "Q11504686",
+			"aliases": [],
+			"explain": {
+				"standard": "A thesis project by students at Shahjalal University for Bengali speakers; launched in 2013, shut down in 2021 for lack of funding"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pipilika",
+			"facts": {
+				"year": 2013,
+				"country": "BD"
+			},
+			"lookup": {
+				"wiki": "Pipilika"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sesam",
+			"label": "Sesam",
+			"wikidata": "Q2557092",
+			"aliases": [],
+			"explain": {
+				"standard": "Schibsted's Scandinavian engine, strong on news: you could search every article published since 1983"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sesam_(search_engine)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Sesam (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fireball",
+			"label": "Fireball",
+			"wikidata": "Q1418850",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1996 and once Germany's leading engine, it faded under Lycos Europe and came back in 2016 with a focus on privacy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fireball_(search_engine)",
+			"facts": {
+				"year": 1996,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Fireball (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "guruji",
+			"label": "Guruji.com",
+			"wikidata": "Q142576449",
+			"aliases": [],
+			"explain": {
+				"standard": "An Indian engine founded by two graduates of the Indian Institutes of Technology, with backing from Sequoia Capital"
+			},
+			"link": "https://en.wikipedia.org/wiki/Guruji.com",
+			"facts": {
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Guruji.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sputnik",
+			"label": "Sputnik",
+			"wikidata": "Q16944961",
+			"aliases": [],
+			"explain": {
+				"standard": "Rostelecom's engine aimed at local services; in its launch week it had just 0.01% of Russian search traffic"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sputnik_(search_engine)",
+			"facts": {
+				"year": 2014,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Sputnik (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lycos",
+			"label": "Lycos",
+			"wikidata": "Q854520",
+			"aliases": [],
+			"explain": {
+				"standard": "Named after the wolf spiders; it floated on NASDAQ in April 1996, the same month as Yahoo and Excite"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lycos",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Lycos"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "altavista",
+			"label": "AltaVista",
+			"wikidata": "Q433505",
+			"aliases": [],
+			"explain": {
+				"standard": "A Palo Alto engine launched in December 1995, bought by Yahoo in 2003, with its address redirected to Yahoo in 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/AltaVista",
+			"facts": {
+				"year": 1995,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "AltaVista"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alltheweb",
+			"label": "AlltheWeb",
+			"wikidata": "Q659134",
+			"aliases": [],
+			"explain": {
+				"standard": "Grew out of a Norwegian doctoral thesis on searching FTP sites, and was shut down by Yahoo in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/AlltheWeb",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "AlltheWeb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "infoseek",
+			"label": "Infoseek",
+			"wikidata": "Q3150870",
+			"aliases": [],
+			"explain": {
+				"standard": "Disney bought it in 1999 and merged it with its own sites to form the Go.com portal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Infoseek",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Infoseek"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hotbot",
+			"label": "HotBot",
+			"wikidata": "Q1630663",
+			"aliases": [],
+			"explain": {
+				"standard": "Launched in 1996 by the magazine Wired's web arm on Inktomi's index, and by 2026 it had become a chat assistant site"
+			},
+			"link": "https://en.wikipedia.org/wiki/HotBot",
+			"facts": {
+				"year": 1996,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "HotBot"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webcrawler",
+			"label": "WebCrawler",
+			"wikidata": "Q2553325",
+			"aliases": [],
+			"explain": {
+				"standard": "Begun in 1994 by Brian Pinkerton, it searched the full text of pages; AOL bought it in 1995 and Excite bought it from AOL in 1997"
+			},
+			"link": "https://en.wikipedia.org/wiki/WebCrawler",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "WebCrawler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "excite",
+			"label": "Excite",
+			"wikidata": "Q1383534",
+			"aliases": [],
+			"explain": {
+				"standard": "Bought WebCrawler from AOL and became AOL's exclusive search engine, then Netscape's homepage engine in 1998; shut down in 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/Excite_(web_portal)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Excite (web portal)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "exalead",
+			"label": "Exalead",
+			"wikidata": "Q775931",
+			"aliases": [],
+			"explain": {
+				"standard": "A French engine founded in 2000 by two men who had worked on AltaVista; Dassault Systèmes bought it in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Exalead",
+			"facts": {
+				"year": 2000,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Exalead"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dogpile",
+			"label": "Dogpile",
+			"wikidata": "Q3595363",
+			"aliases": [],
+			"explain": {
+				"standard": "Asks other engines such as Google, Yahoo and Bing at once and shows their results together"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dogpile",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "Dogpile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metacrawler",
+			"label": "MetaCrawler",
+			"wikidata": "Q4116845",
+			"aliases": [],
+			"explain": {
+				"standard": "Created by Erik Selberg as a metasearch engine, and now a trademark of the company InfoSpace"
+			},
+			"link": "https://en.wikipedia.org/wiki/MetaCrawler",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "MetaCrawler"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "info-com",
+			"label": "Info.com",
+			"wikidata": "Q6030342",
+			"aliases": [],
+			"explain": {
+				"standard": "Pooled answers from several big engines at once, with phone-book listings too, and launched in 2004 with $8 million of backing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Info.com",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Info.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "metager",
+			"label": "MetaGer",
+			"wikidata": "Q1924645",
+			"aliases": [],
+			"explain": {
+				"standard": "Sends your question to as many as 50 other engines and combines the answers; a German non-profit and a university host it"
+			},
+			"link": "https://en.wikipedia.org/wiki/MetaGer",
+			"facts": {
+				"year": 1996,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "MetaGer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "searxng",
+			"label": "SearXNG",
+			"wikidata": "Q107341994",
+			"aliases": [],
+			"explain": {
+				"standard": "Anyone can run a copy of this free metasearch engine, which sends your query to dozens of others without tracking you"
+			},
+			"link": "https://en.wikipedia.org/wiki/SearXNG",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "SearXNG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "searx",
+			"label": "Searx",
+			"wikidata": "Q17639196",
+			"aliases": [],
+			"explain": {
+				"standard": "Discontinued: it asked other engines for you without passing on your address or search history, and blocked their tracking cookies"
+			},
+			"link": "https://en.wikipedia.org/wiki/Searx",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Searx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yippy",
+			"label": "Yippy",
+			"wikidata": "Q3572298",
+			"aliases": [
+				"Clusty",
+				"Vivisimo"
+			],
+			"explain": {
+				"standard": "Began in 2004 as Clusty, a metasearch engine that sorted its results into clusters of related pages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yippy",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Yippy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kartoo",
+			"label": "Kartoo",
+			"wikidata": "Q837492",
+			"aliases": [],
+			"explain": {
+				"standard": "Showed results as a map of linked blobs instead of a list; it closed in January 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kartoo",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Kartoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "teoma",
+			"label": "Teoma",
+			"wikidata": "Q2066625",
+			"aliases": [],
+			"explain": {
+				"standard": "Named for the Scottish Gaelic word for 'expert', it began at Rutgers University and was folded into Ask in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Teoma",
+			"facts": {
+				"year": 2001,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Teoma"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aliweb",
+			"label": "ALIWEB",
+			"wikidata": "Q3595591",
+			"aliases": [],
+			"explain": {
+				"standard": "Martijn Koster announced it in November 1993, then presented it at CERN in 1994 to the first World Wide Web conference"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALIWEB",
+			"facts": {
+				"year": 1994
+			},
+			"lookup": {
+				"wiki": "ALIWEB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jumpstation",
+			"label": "JumpStation",
+			"wikidata": "Q6311071",
+			"aliases": [],
+			"explain": {
+				"standard": "Made in Scotland in 1993 by Jonathon Fletcher, the first to work like today's engines: a program found pages and you searched by keyword"
+			},
+			"link": "https://en.wikipedia.org/wiki/JumpStation",
+			"facts": {
+				"year": 1993,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "JumpStation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "web-worm",
+			"label": "World Wide Web Worm",
+			"wikidata": "Q8035282",
+			"aliases": [
+				"WWWW",
+				"Web Worm"
+			],
+			"explain": {
+				"standard": "Oliver McBryan's 1993 Colorado project indexed the text of links to a page, not just the page itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/World_Wide_Web_Worm",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "World Wide Web Worm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "w3catalog",
+			"label": "W3Catalog",
+			"wikidata": "Q7946197",
+			"aliases": [],
+			"explain": {
+				"standard": "Did not crawl: it mirrored hand-kept lists of web pages and let you search them; released in 1993 at the University of Geneva"
+			},
+			"link": "https://en.wikipedia.org/wiki/W3Catalog",
+			"facts": {
+				"year": 1993,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "W3Catalog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "archie",
+			"label": "Archie",
+			"wikidata": "Q633739",
+			"aliases": [],
+			"explain": {
+				"standard": "Listed the names of files held on public file servers, so you could find where to download them; first written at McGill University in 1990"
+			},
+			"link": "https://en.wikipedia.org/wiki/Archie_(search_engine)",
+			"facts": {
+				"year": 1990,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Archie (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "veronica",
+			"label": "Veronica",
+			"wikidata": "Q672424",
+			"aliases": [],
+			"explain": {
+				"standard": "Named after Veronica Lodge of the Archie comics, a nod to the Archie search engine; it searched Gopher, a text-menu network before the web"
+			},
+			"link": "https://en.wikipedia.org/wiki/Veronica_(search_engine)",
+			"facts": {
+				"year": 1992,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Veronica (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blekko",
+			"label": "Blekko",
+			"wikidata": "Q883722",
+			"aliases": [],
+			"explain": {
+				"standard": "Let you narrow a search with 'slashtags' and was bought by IBM in March 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blekko",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Blekko"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cuil",
+			"label": "Cuil",
+			"wikidata": "Q815722",
+			"aliases": [],
+			"explain": {
+				"standard": "Said its index of about 120 billion pages was larger than any rival's; it went live in 2008 and shut down in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cuil",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Cuil"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gigablast",
+			"label": "Gigablast",
+			"wikidata": "Q3105449",
+			"aliases": [],
+			"explain": {
+				"standard": "A free, open-source engine kept going largely by one developer, Matt Wells, until it went offline without warning in April 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gigablast",
+			"facts": {
+				"year": 2002,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Gigablast"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neeva",
+			"label": "Neeva",
+			"wikidata": "Q115328909",
+			"aliases": [],
+			"explain": {
+				"standard": "A privacy-focused engine with AI answers that closed in June 2023 after Snowflake bought it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neeva",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Neeva"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hakia",
+			"label": "Hakia",
+			"wikidata": "Q2908235",
+			"aliases": [],
+			"explain": {
+				"standard": "Tried to understand what a question meant instead of matching keywords; it launched in 2004 and stopped in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hakia",
+			"facts": {
+				"year": 2004,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Hakia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "searchme",
+			"label": "SearchMe",
+			"wikidata": "Q7441617",
+			"aliases": [],
+			"explain": {
+				"standard": "Showed results as flip-through snapshots of pages, in the style of album covers in iTunes"
+			},
+			"link": "https://en.wikipedia.org/wiki/SearchMe",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "SearchMe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wikia-search",
+			"label": "Wikia Search",
+			"wikidata": "Q1075624",
+			"aliases": [],
+			"explain": {
+				"standard": "Wikia's open-source rival to Google, shut in 2009 after only about 10,000 users a month"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wikia_Search",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Wikia Search"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "volunia",
+			"label": "Volunia",
+			"wikidata": "Q11166089",
+			"aliases": [],
+			"explain": {
+				"standard": "Went live in June 2012 six days after its creator said he had been shut out of the project, and ceased in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Volunia",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Volunia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lexxe",
+			"label": "Lexxe",
+			"wikidata": "Q3831452",
+			"aliases": [],
+			"explain": {
+				"standard": "Let you search for a kind of thing, such as 'price' or 'color', and get examples such as $5.95 or red"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lexxe",
+			"facts": {
+				"year": 2005,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Lexxe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blackle",
+			"label": "Blackle",
+			"wikidata": "Q880870",
+			"aliases": [],
+			"explain": {
+				"standard": "Shows Google's results on a black background and says that saves energy, though that claim is disputed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blackle",
+			"facts": {
+				"year": 2007,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Blackle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kiddle",
+			"label": "Kiddle",
+			"wikidata": "Q65091304",
+			"aliases": [],
+			"explain": {
+				"standard": "A child-safe search that filters Google's results; news articles and blogs have mistaken it for a Google product"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kiddle_(search_engine)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Kiddle (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kidrex",
+			"label": "KidRex",
+			"wikidata": "Q13156605",
+			"aliases": [],
+			"explain": {
+				"standard": "Launched in 2008 with crayon-style drawings and blocked social media sites; Time listed it among 2013's top 50 websites"
+			},
+			"link": "https://en.wikipedia.org/wiki/KidRex",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "KidRex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "million-short",
+			"label": "Million Short",
+			"wikidata": "Q21233187",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets you hide the million most popular sites from your results to find what sits beneath them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Million_Short",
+			"facts": {
+				"year": 2012,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Million Short"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "forestle",
+			"label": "Forestle",
+			"wikidata": "Q1136516",
+			"aliases": [],
+			"explain": {
+				"standard": "An eco-minded engine from 2008 that gave ad income to rainforest conservation; it was discontinued in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Forestle",
+			"facts": {
+				"year": 2008,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Forestle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ecocho",
+			"label": "Ecocho",
+			"wikidata": "Q1448367",
+			"aliases": [],
+			"explain": {
+				"standard": "Launched in 2008 and promised to give 70% of its revenue to carbon offset credits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ecocho",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Ecocho"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cliqz",
+			"label": "Cliqz",
+			"wikidata": "Q26819127",
+			"aliases": [],
+			"explain": {
+				"standard": "A browser maker's search engine with its own index, shown as suggestions in the address bar of its Firefox-based browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cliqz",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Cliqz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "presearch",
+			"label": "Presearch",
+			"wikidata": "Q134488211",
+			"aliases": [],
+			"explain": {
+				"standard": "Spread searches over a network of independently run computers and kept them private; it ran from 2017 to 2026"
+			},
+			"link": "https://en.wikipedia.org/wiki/Presearch_(search_engine)",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Presearch (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yacy",
+			"label": "YaCy",
+			"wikidata": "Q1759675",
+			"aliases": [],
+			"explain": {
+				"standard": "Has no central server: each volunteer's computer reads web pages and shares what it finds with the others"
+			},
+			"link": "https://en.wikipedia.org/wiki/YaCy",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "YaCy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "marginalia",
+			"label": "Marginalia",
+			"wikidata": "Q138685230",
+			"aliases": [
+				"Marginalia Search"
+			],
+			"explain": {
+				"standard": "An independent engine by the Swedish engineer Viktor Löfgren that favours text-heavy, non-commercial sites"
+			},
+			"link": "https://en.wikipedia.org/wiki/Marginalia_(search_engine)",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "Marginalia (search engine)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yahoo-japan",
+			"label": "Yahoo Japan",
+			"wikidata": "Q1146428",
+			"aliases": [
+				"Yahoo.co.jp"
+			],
+			"explain": {
+				"standard": "Went live in 1996; its search first used Goo's technology, then Yahoo's own, and from 2010 Google's"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yahoo_Japan",
+			"facts": {
+				"year": 1996,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Yahoo Japan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "walla",
+			"label": "Walla!",
+			"wikidata": "Q2573130",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in 1995 as a directory of websites, it later added news and mail; the search on its portal runs on Google"
+			},
+			"link": "https://en.wikipedia.org/wiki/Walla!_Communications",
+			"facts": {
+				"country": "IL"
+			},
+			"lookup": {
+				"wiki": "Walla! Communications"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nate",
+			"label": "Nate",
+			"wikidata": "Q493129",
+			"aliases": [],
+			"explain": {
+				"standard": "A South Korean portal with the NateOn chat program and the Cyworld social site, bought in 2003; it is also classed as a search engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nate_(web_portal)",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Nate (web portal)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "daum",
+			"label": "Daum",
+			"wikidata": "Q493104",
+			"aliases": [],
+			"explain": {
+				"standard": "A South Korean portal for free email, news, maps and comics, begun as Hanmail in 1997; it is among the sites named as Korean search engines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Daum_(web_portal)",
+			"facts": {
+				"year": 1995,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Daum (web portal)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rediff",
+			"label": "Rediff.com",
+			"wikidata": "Q140676",
+			"aliases": [
+				"Rediff"
+			],
+			"explain": {
+				"standard": "An Indian website for news, entertainment and shopping, founded in 1996; a table of the world's search engines lists it for India"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rediff.com",
+			"facts": {
+				"year": 1996,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Rediff.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aol-search",
+			"label": "AOL Search",
+			"wikidata": null,
+			"aliases": [
+				"AOL",
+				"NetFind"
+			],
+			"explain": {
+				"standard": "Renamed from NetFind in 1999; that engine, launched in 1997 after AOL's deal with Excite, was based on Excite's"
+			},
+			"link": "https://en.wikipedia.org/wiki/AOL#1991–1999:_Internet_age",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "go-com",
+			"label": "Go.com",
+			"wikidata": "Q3109525",
+			"aliases": [
+				"Go Network"
+			],
+			"explain": {
+				"standard": "Disney's portal made from Infoseek; in 2001 it dropped its own search for GoTo.com's results, and by 2013 it was a landing page"
+			},
+			"link": "https://en.wikipedia.org/wiki/Go.com",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Go.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "empas",
+			"label": "Empas",
+			"wikidata": "Q493114",
+			"aliases": [],
+			"explain": {
+				"standard": "Named from 'e-media' and 'compass'; it was South Korea's second most popular portal in 2000 and 2001, and merged into Nate in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Empas",
+			"facts": {
+				"year": 1998,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Empas"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yooz",
+			"label": "Yooz",
+			"wikidata": "Q19815546",
+			"aliases": [
+				"Yooz.ir"
+			],
+			"explain": {
+				"standard": "Its name is Persian for cheetah; Iran's communications ministry claimed it could handle a billion Persian pages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yooz",
+			"facts": {
+				"country": "IR"
+			},
+			"lookup": {
+				"wiki": "Yooz"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yongzin",
+			"label": "Yongzin",
+			"wikidata": "Q52189361",
+			"aliases": [],
+			"explain": {
+				"standard": "Made for the Tibetan language and launched in 2016 for 23 million yuan; its name is a Tibetan word meaning 'teacher'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Yongzin",
+			"facts": {
+				"year": 2016,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Yongzin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ahmia",
+			"label": "Ahmia",
+			"wikidata": "Q18693938",
+			"aliases": [],
+			"explain": {
+				"standard": "Searches the hidden 'onion' sites of the Tor network from an ordinary web address; one developer made it in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ahmia",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Ahmia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wisenut",
+			"label": "WiseNut",
+			"wikidata": "Q8027432",
+			"aliases": [],
+			"explain": {
+				"standard": "Launched in September 2001 and grouped results automatically with a feature called WiseGuide; it never grew big"
+			},
+			"link": "https://en.wikipedia.org/wiki/WiseNut",
+			"facts": {
+				"year": 2001,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "WiseNut"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "viewzi",
+			"label": "Viewzi",
+			"wikidata": "Q7928838",
+			"aliases": [],
+			"explain": {
+				"standard": "Showed each search in one of over 16 'views', such as an album view with cover art; it closed in December 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Viewzi",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Viewzi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ms-dewey",
+			"label": "Ms. Dewey",
+			"wikidata": "Q2894122",
+			"aliases": [
+				"Miss Dewey"
+			],
+			"explain": {
+				"standard": "Microsoft's 2006 experiment in which an on-screen actress commented on your search words as an interface to Live Search"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ms._Dewey",
+			"facts": {
+				"year": 2006,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Ms. Dewey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "leapfish",
+			"label": "LeapFish",
+			"wikidata": "Q6509894",
+			"aliases": [],
+			"explain": {
+				"standard": "A metasearch site launched in November 2008 that put Google, Yahoo and Live Search results on one page"
+			},
+			"link": "https://en.wikipedia.org/wiki/LeapFish",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "LeapFish"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "accoona",
+			"label": "Accoona",
+			"wikidata": "Q1165626",
+			"aliases": [],
+			"explain": {
+				"standard": "Claimed to understand searches with artificial intelligence; in 2005 its toolbar played chess against a grandmaster"
+			},
+			"link": "https://en.wikipedia.org/wiki/Accoona",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Accoona"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "a9",
+			"label": "A9.com",
+			"wikidata": "Q280457",
+			"aliases": [
+				"A9"
+			],
+			"explain": {
+				"standard": "Amazon's search subsidiary, whose site came down in 2019; its name is A plus nine letters, standing for 'algorithms'"
+			},
+			"link": "https://en.wikipedia.org/wiki/A9.com",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "A9.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inktomi",
+			"label": "Inktomi",
+			"wikidata": "Q927118",
+			"aliases": [],
+			"explain": {
+				"standard": "Grew out of a Berkeley search project in 1996; HotBot was the first engine to use its technology, and Yahoo later bought it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Inktomi",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Inktomi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "northern-light",
+			"label": "Northern Light",
+			"wikidata": "Q7058639",
+			"aliases": [
+				"Northern Light Search"
+			],
+			"explain": {
+				"standard": "Ran a public search engine from 1996 to 2002 that organized results by classification, then turned to search for businesses"
+			},
+			"link": "https://en.wikipedia.org/wiki/Northern_Light_Group",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Northern Light Group"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coc-coc-search",
+			"label": "Cốc Cốc Search",
+			"wikidata": "Q14822068",
+			"aliases": [],
+			"explain": {
+				"standard": "Run by the Vietnamese company behind the Cốc Cốc browser, founded in 2008 with the goal of leading search in Vietnam"
+			},
+			"link": "https://en.wikipedia.org/wiki/C%E1%BB%91c_C%E1%BB%91c",
+			"facts": {
+				"country": "VN"
+			},
+			"lookup": {
+				"wiki": "Cốc Cốc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "360-search",
+			"label": "360 Search",
+			"wikidata": "Q7267707",
+			"aliases": [
+				"Haosou"
+			],
+			"explain": {
+				"standard": "Qihoo 360 launched it in 2012 as so.com to take on Baidu, and renamed it Haosou, 'good search', in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qihoo_360",
+			"facts": {
+				"year": 2012,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Qihoo 360"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "genspark",
+			"label": "Genspark",
+			"wikidata": "Q134863562",
+			"aliases": [],
+			"explain": {
+				"standard": "Released in June 2024; its 'Sparkpages' gather and summarise what its AI finds for a search into a page you can share"
+			},
+			"link": "https://en.wikipedia.org/wiki/Genspark",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "Genspark"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [],
+	"apart": {
+		"coc-coc-search": "The search engine is a separate product of the company whose browser the item describes: a service that finds pages, not the browser people install"
+	}
+}

@@ -1,0 +1,1207 @@
+{
+	"id": "port-connectors",
+	"title": "Plugs, ports and connectors",
+	"rule": "curated",
+	"scope": "A named type of plug, socket or port that a cable, card or accessory attaches to on a computer, phone, tablet, display or drive, past or present, that an English Wikipedia article calls a connector, port, jack, plug or socket, or that its list of computer connectors or of audio and video connectors names; wireless links, cable grades and signal formats are not members.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "usb",
+			"label": "USB",
+			"wikidata": "Q42378",
+			"aliases": [
+				"Universal Serial Bus",
+				"USB 2",
+				"USB 2.0",
+				"USB 3",
+				"USB 3.0",
+				"UBS"
+			],
+			"explain": {
+				"standard": "Carries data and power between computers and many other kinds of electronics through one family of plugs and sockets"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB",
+			"facts": {},
+			"lookup": {
+				"wiki": "USB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "usb-c",
+			"label": "USB-C",
+			"wikidata": "Q20026619",
+			"aliases": [
+				"Type-C",
+				"USB Type-C",
+				"USB4"
+			],
+			"explain": {
+				"standard": "Fits either way up, and after a 2022 European Union law on charging ports, the iPhone 15 became the first iPhone to use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB-C",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "USB-C"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "usb-a",
+			"label": "USB-A",
+			"wikidata": "Q133868351",
+			"aliases": [
+				"USB Type-A",
+				"Type-A",
+				"Standard USB"
+			],
+			"explain": {
+				"standard": "The wide, thin rectangular plug at the host end of a USB cable, about 12 mm across and 4.5 mm thick"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB_hardware#Standard_connectors",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "micro-usb",
+			"label": "Micro-USB",
+			"wikidata": "Q1931429",
+			"aliases": [
+				"USB Micro-B",
+				"Micro-B"
+			],
+			"explain": {
+				"standard": "In 2009 several phone makers in Europe agreed to standardise on it for charging, replacing about thirty proprietary chargers"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB_hardware#Micro_connectors",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-usb",
+			"label": "Mini-USB",
+			"wikidata": "Q16578670",
+			"aliases": [
+				"USB Mini-B",
+				"Mini-B"
+			],
+			"explain": {
+				"standard": "Arrived in spring 2000 alongside the second USB version, and went into small gadgets such as digital cameras"
+			},
+			"link": "https://en.wikipedia.org/wiki/USB_hardware#Mini_connectors",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lightning",
+			"label": "Lightning",
+			"wikidata": "Q129052",
+			"aliases": [
+				"Apple Lightning",
+				"Lightning port"
+			],
+			"explain": {
+				"standard": "Eight pins and reversible, it replaced the 30-pin dock connector on the iPhone 5 in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lightning_(connector)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Lightning (connector)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-30-pin",
+			"label": "30-pin dock connector",
+			"wikidata": "Q3271837",
+			"aliases": [
+				"Apple dock connector",
+				"Dock connector",
+				"30 pin"
+			],
+			"explain": {
+				"standard": "Appeared with the third-generation iPod classic in 2003, and at first carried USB, FireWire and line-level sound out"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dock_connector#30-pin_dock_connector",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hdmi",
+			"label": "HDMI",
+			"wikidata": "Q184292",
+			"aliases": [
+				"High-Definition Multimedia Interface",
+				"HDMI A",
+				"HMDI",
+				"HDIM"
+			],
+			"explain": {
+				"standard": "One cable that carries both uncompressed video and digital sound, joining TVs, consoles and computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/HDMI",
+			"facts": {},
+			"lookup": {
+				"wiki": "HDMI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-hdmi",
+			"label": "Mini-HDMI",
+			"wikidata": "Q91510312",
+			"aliases": [
+				"HDMI Type C",
+				"Type C HDMI",
+				"HDMI mini"
+			],
+			"explain": {
+				"standard": "Added with HDMI 1.3 in 2006 for portable devices, and found on most camcorders and many digital cameras"
+			},
+			"link": "https://en.wikipedia.org/wiki/HDMI#Connectors",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "micro-hdmi",
+			"label": "Micro-HDMI",
+			"wikidata": "Q91510314",
+			"aliases": [
+				"HDMI Type D",
+				"Type D HDMI",
+				"HDMI micro"
+			],
+			"explain": {
+				"standard": "The smallest HDMI plug, just 6.4 mm wide, used on some tablets"
+			},
+			"link": "https://en.wikipedia.org/wiki/HDMI#Connectors",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "displayport",
+			"label": "DisplayPort",
+			"wikidata": "Q753452",
+			"aliases": [
+				"DP"
+			],
+			"explain": {
+				"standard": "Made by the VESA standards group to link a computer to a monitor, and it can also carry sound and USB data"
+			},
+			"link": "https://en.wikipedia.org/wiki/DisplayPort",
+			"facts": {},
+			"lookup": {
+				"wiki": "DisplayPort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-displayport",
+			"label": "Mini DisplayPort",
+			"wikidata": "Q2634810",
+			"aliases": [
+				"mDP",
+				"Mini DP"
+			],
+			"explain": {
+				"standard": "A shrunken DisplayPort whose plug the first two versions of Thunderbolt borrowed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mini_DisplayPort",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mini DisplayPort"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dvi",
+			"label": "DVI",
+			"wikidata": "Q337765",
+			"aliases": [
+				"Digital Visual Interface",
+				"DVI-D",
+				"DVI-I"
+			],
+			"explain": {
+				"standard": "Built so that a computer could send uncompressed digital video to a monitor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Digital_Visual_Interface",
+			"facts": {},
+			"lookup": {
+				"wiki": "Digital Visual Interface"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-dvi",
+			"label": "Mini-DVI",
+			"wikidata": "Q1936780",
+			"aliases": [],
+			"explain": {
+				"standard": "Sized between full DVI and Micro-DVI, Apple used it on a small PowerBook G4, Intel iMacs and the 2009 Mac mini"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mini-DVI",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mini-DVI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "micro-dvi",
+			"label": "Micro-DVI",
+			"wikidata": "Q667196",
+			"aliases": [],
+			"explain": {
+				"standard": "A tiny Apple video socket that debuted on the first MacBook Air, released in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Micro-DVI",
+			"facts": {
+				"year": 2008
+			},
+			"lookup": {
+				"wiki": "Micro-DVI"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-display-connector",
+			"label": "Apple Display Connector",
+			"wikidata": "Q621238",
+			"aliases": [
+				"ADC",
+				"Apple ADC"
+			],
+			"explain": {
+				"standard": "Put video, USB and power for a monitor into one cable, but only on certain Apple displays"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Display_Connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apple Display Connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dms-59",
+			"label": "DMS-59",
+			"wikidata": "Q1154569",
+			"aliases": [],
+			"explain": {
+				"standard": "Squeezes two monitor outputs onto one socket on a video card, split apart by a Y-shaped cable"
+			},
+			"link": "https://en.wikipedia.org/wiki/DMS-59",
+			"facts": {},
+			"lookup": {
+				"wiki": "DMS-59"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vga",
+			"label": "VGA",
+			"wikidata": "Q539719",
+			"aliases": [
+				"VGA connector",
+				"D-sub 15",
+				"DB-15",
+				"HD-15",
+				"Video Graphics Array"
+			],
+			"explain": {
+				"standard": "A 15-pin socket that began with IBM's PS/2 line of 1987, then sat on nearly every PC, monitor and projector"
+			},
+			"link": "https://en.wikipedia.org/wiki/VGA_connector",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "VGA connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-vga",
+			"label": "Mini-VGA",
+			"wikidata": "Q587390",
+			"aliases": [],
+			"explain": {
+				"standard": "Apple, HP and Asus each used the name for a different small video socket, and none of them fit each other"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mini-VGA",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mini-VGA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "db13w3",
+			"label": "DB13W3",
+			"wikidata": "Q595385",
+			"aliases": [
+				"13W3"
+			],
+			"explain": {
+				"standard": "The W stands for workstation: high-end graphics workstations used this video connector from the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/DB13W3",
+			"facts": {},
+			"lookup": {
+				"wiki": "DB13W3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thunderbolt",
+			"label": "Thunderbolt",
+			"wikidata": "Q329003",
+			"aliases": [
+				"Light Peak",
+				"Thunderbolt 3",
+				"Thunderbolt 4",
+				"TB3"
+			],
+			"explain": {
+				"standard": "Announced by Apple and Intel in February 2011 as the successor to Mini DisplayPort, and first marketed as Light Peak"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thunderbolt_(interface)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Thunderbolt (interface)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "firewire",
+			"label": "FireWire",
+			"wikidata": "Q181693",
+			"aliases": [
+				"IEEE 1394",
+				"1394",
+				"i.LINK",
+				"Lynx"
+			],
+			"explain": {
+				"standard": "Apple called it FireWire, Sony i.LINK and Texas Instruments Lynx, and the IEEE adopted the same standard as 1394"
+			},
+			"link": "https://en.wikipedia.org/wiki/FireWire",
+			"facts": {},
+			"lookup": {
+				"wiki": "FireWire"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ethernet",
+			"label": "Ethernet",
+			"wikidata": "Q79984",
+			"aliases": [
+				"Ethernet port",
+				"LAN port",
+				"LAN"
+			],
+			"explain": {
+				"standard": "Sold commercially from 1980 and standardised in 1983, it is the wired network link a cable plugs into"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ethernet",
+			"facts": {
+				"year": 1980
+			},
+			"lookup": {
+				"wiki": "Ethernet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rj45",
+			"label": "RJ45",
+			"wikidata": "Q1650302",
+			"aliases": [
+				"8P8C"
+			],
+			"explain": {
+				"standard": "The name most people give the Ethernet plug, though a true RJ45 is a different, keyed plug that cannot fit an Ethernet port"
+			},
+			"link": "https://en.wikipedia.org/wiki/Registered_jack#RJ45",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rj11",
+			"label": "RJ11",
+			"wikidata": "Q2488884",
+			"aliases": [
+				"6P2C"
+			],
+			"explain": {
+				"standard": "A six-position telephone plug with two wires in use, though cords sold as RJ11 often carry four"
+			},
+			"link": "https://en.wikipedia.org/wiki/Registered_jack#RJ11",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telephone-jack",
+			"label": "Telephone jack",
+			"wikidata": "Q956085",
+			"aliases": [
+				"Phone socket",
+				"Landline socket",
+				"Telephone socket",
+				"Telephone plug"
+			],
+			"explain": {
+				"standard": "Wall sockets for telephones differ from country to country, and the American RJ11 is listed as by far the most common"
+			},
+			"link": "https://en.wikipedia.org/wiki/Telephone_jack_and_plug",
+			"facts": {},
+			"lookup": {
+				"wiki": "Telephone jack and plug"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "headphone-jack",
+			"label": "Headphone jack",
+			"wikidata": "Q394226",
+			"aliases": [
+				"Audio jack",
+				"3.5mm",
+				"3.5mm jack",
+				"Aux",
+				"Aux port",
+				"Quarter inch jack",
+				"6.35mm",
+				"2.5mm",
+				"TRS",
+				"Phone connector",
+				"Headset jack",
+				"Earphone jack",
+				"Earphones"
+			],
+			"explain": {
+				"standard": "Dates from the late 1800s, when it patched calls through telephone switchboards, and it still joins headphones, speakers and microphones"
+			},
+			"link": "https://en.wikipedia.org/wiki/Phone_connector_(audio)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Phone connector (audio)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "toslink",
+			"label": "TOSLINK",
+			"wikidata": "Q1410364",
+			"aliases": [
+				"Optical audio",
+				"Optical port",
+				"Optical out",
+				"S/PDIF optical"
+			],
+			"explain": {
+				"standard": "Sends digital sound from a device to a receiver through optical fibre, and is often just called optical audio"
+			},
+			"link": "https://en.wikipedia.org/wiki/TOSLINK",
+			"facts": {},
+			"lookup": {
+				"wiki": "TOSLINK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rca",
+			"label": "RCA",
+			"wikidata": "Q399653",
+			"aliases": [
+				"Phono",
+				"Phono connector",
+				"RCA jack",
+				"Red white yellow"
+			],
+			"explain": {
+				"standard": "Takes its name from a radio company that brought out the design in the 1930s, and it still joins pairs of audio and video leads"
+			},
+			"link": "https://en.wikipedia.org/wiki/RCA_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "RCA connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "s-video",
+			"label": "S-Video",
+			"wikidata": "Q727477",
+			"aliases": [
+				"Super Video"
+			],
+			"explain": {
+				"standard": "Sends brightness and colour on two separate channels, which avoids the dot crawl that composite video can show"
+			},
+			"link": "https://en.wikipedia.org/wiki/S-Video",
+			"facts": {},
+			"lookup": {
+				"wiki": "S-Video"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scart",
+			"label": "SCART",
+			"wikidata": "Q831468",
+			"aliases": [
+				"Peritel",
+				"Euroconector"
+			],
+			"explain": {
+				"standard": "Named after the French trade association behind the 21-pin audio-video socket it created in the mid-1970s"
+			},
+			"link": "https://en.wikipedia.org/wiki/SCART",
+			"facts": {},
+			"lookup": {
+				"wiki": "SCART"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bnc",
+			"label": "BNC",
+			"wikidata": "Q906097",
+			"aliases": [
+				"BNC connector"
+			],
+			"explain": {
+				"standard": "A twist-to-lock plug: two lugs on the socket slide into slots in the plug's shell"
+			},
+			"link": "https://en.wikipedia.org/wiki/BNC_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "BNC connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ps2",
+			"label": "PS/2",
+			"wikidata": "Q847473",
+			"aliases": [
+				"PS/2 port"
+			],
+			"explain": {
+				"standard": "Named after IBM's Personal System/2 of 1987, it replaced the serial mouse socket and the bigger DIN keyboard socket"
+			},
+			"link": "https://en.wikipedia.org/wiki/PS/2_port",
+			"facts": {
+				"year": 1987
+			},
+			"lookup": {
+				"wiki": "PS/2 port"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "serial-port",
+			"label": "Serial port",
+			"wikidata": "Q385390",
+			"aliases": [
+				"RS-232",
+				"COM port",
+				"Com1",
+				"Serial"
+			],
+			"explain": {
+				"standard": "Sends data one bit at a time, which is how modems, terminals and early peripherals linked to PCs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Serial_port",
+			"facts": {},
+			"lookup": {
+				"wiki": "Serial port"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parallel-port",
+			"label": "Parallel port",
+			"wikidata": "Q190440",
+			"aliases": [
+				"LPT",
+				"LPT port",
+				"Parallel",
+				"Centronics"
+			],
+			"explain": {
+				"standard": "Sends several bits at once; the IBM PC put a 25-pin socket on the computer and a 36-pin Centronics plug on the printer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parallel_port",
+			"facts": {},
+			"lookup": {
+				"wiki": "Parallel port"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "de-9",
+			"label": "DE-9",
+			"wikidata": "Q2696918",
+			"aliases": [
+				"DB-9",
+				"D-sub 9",
+				"9-pin D-sub"
+			],
+			"explain": {
+				"standard": "Often sold as a DB-9, a mislabel: the B means a larger shell, and the 9-pin serial plug on PCs has the smaller E size"
+			},
+			"link": "https://en.wikipedia.org/wiki/D-subminiature#DE-9",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "db-25",
+			"label": "DB-25",
+			"wikidata": "Q73276874",
+			"aliases": [
+				"D-sub 25",
+				"25-pin D-sub"
+			],
+			"explain": {
+				"standard": "Where the first IBM PCs put their serial and parallel ports, until serial moved to the smaller nine-pin plug"
+			},
+			"link": "https://en.wikipedia.org/wiki/D-subminiature#DB-25",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "d-sub",
+			"label": "D-subminiature",
+			"wikidata": "Q1045191",
+			"aliases": [
+				"D-sub",
+				"D shaped connector"
+			],
+			"explain": {
+				"standard": "Named for its D-shaped metal shield, it was among the smallest connectors on personal computers when it appeared"
+			},
+			"link": "https://en.wikipedia.org/wiki/D-subminiature",
+			"facts": {},
+			"lookup": {
+				"wiki": "D-subminiature"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "game-port",
+			"label": "Game port",
+			"wikidata": "Q1127054",
+			"aliases": [
+				"Joystick port"
+			],
+			"explain": {
+				"standard": "Where a joystick plugged into PCs in the 1980s and 1990s, and sometimes a MIDI device, until USB made it obsolete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Game_port",
+			"facts": {},
+			"lookup": {
+				"wiki": "Game port"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atari-joystick-port",
+			"label": "Atari joystick port",
+			"wikidata": "Q22906508",
+			"aliases": [
+				"Atari port",
+				"Joystick port Atari",
+				"Commodore joystick port"
+			],
+			"explain": {
+				"standard": "Made for the Atari 2600 in 1977, then reused by the Commodore 64, the Atari ST and some Sega consoles"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atari_joystick_port",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "Atari joystick port"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "din",
+			"label": "DIN",
+			"wikidata": "Q1133767",
+			"aliases": [
+				"DIN connector",
+				"DIN plug",
+				"5-pin DIN"
+			],
+			"explain": {
+				"standard": "Standardised by Germany's national standards body in the 1950s, first with three pins for mono sound"
+			},
+			"link": "https://en.wikipedia.org/wiki/DIN_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "DIN connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-din",
+			"label": "Mini-DIN",
+			"wikidata": "Q1359217",
+			"aliases": [],
+			"explain": {
+				"standard": "A smaller cousin of the DIN plug; its six-pin form was the PS/2 keyboard and mouse plug and its four-pin form carries S-video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mini-DIN_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mini-DIN connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sata",
+			"label": "SATA",
+			"wikidata": "Q188639",
+			"aliases": [
+				"Serial ATA",
+				"SATA cable",
+				"SATA port"
+			],
+			"explain": {
+				"standard": "Announced in 2000 as the successor to Parallel ATA, it joins a computer to hard disks, disc drives and SSDs"
+			},
+			"link": "https://en.wikipedia.org/wiki/SATA",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "SATA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "esata",
+			"label": "eSATA",
+			"wikidata": "Q15052114",
+			"aliases": [
+				"External SATA"
+			],
+			"explain": {
+				"standard": "Made physically incompatible with internal SATA on purpose, to meet the tougher demands of use outside the case"
+			},
+			"link": "https://en.wikipedia.org/wiki/ESATA",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "ESATA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m2",
+			"label": "M.2",
+			"wikidata": "Q15528609",
+			"aliases": [
+				"NGFF",
+				"M.2 slot",
+				"M.2 SSD slot"
+			],
+			"explain": {
+				"standard": "Formerly called the Next Generation Form Factor, it replaced mSATA and Mini PCIe for small solid-state drives"
+			},
+			"link": "https://en.wikipedia.org/wiki/M.2",
+			"facts": {},
+			"lookup": {
+				"wiki": "M.2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "parallel-ata",
+			"label": "Parallel ATA",
+			"wikidata": "Q230360",
+			"aliases": [
+				"PATA",
+				"IDE",
+				"IDE cable",
+				"ATA",
+				"EIDE"
+			],
+			"explain": {
+				"standard": "Western Digital and Compaq developed it in 1986 for hard drives, and it is also known as IDE"
+			},
+			"link": "https://en.wikipedia.org/wiki/Parallel_ATA",
+			"facts": {
+				"year": 1986
+			},
+			"lookup": {
+				"wiki": "Parallel ATA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scsi",
+			"label": "SCSI connector",
+			"wikidata": "Q7389317",
+			"aliases": [
+				"SCSI",
+				"SCSI port"
+			],
+			"explain": {
+				"standard": "SCSI had a large variety of connectors, chosen by makers for size, cost or convenience"
+			},
+			"link": "https://en.wikipedia.org/wiki/SCSI_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "SCSI connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "molex",
+			"label": "Molex connector",
+			"wikidata": "Q2354861",
+			"aliases": [
+				"Molex",
+				"Molex plug",
+				"4-pin Molex"
+			],
+			"explain": {
+				"standard": "The four-position power plug for floppy drives, hard drives and other PC parts, in use until SATA drives arrived"
+			},
+			"link": "https://en.wikipedia.org/wiki/Molex_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "Molex connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "berg",
+			"label": "Berg connector",
+			"wikidata": "Q16951277",
+			"aliases": [
+				"Berg",
+				"Floppy power connector",
+				"Floppy drive power connector"
+			],
+			"explain": {
+				"standard": "A four-pin power plug with 2.50 mm spacing, made for 3½-inch floppy disk drives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Berg_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "Berg connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "magsafe",
+			"label": "MagSafe",
+			"wikidata": "Q1329193",
+			"aliases": [
+				"MagSafe charger",
+				"MagSafe 2",
+				"MagSafe 3"
+			],
+			"explain": {
+				"standard": "A power plug that attaches to a MacBook Air or Pro with magnets"
+			},
+			"link": "https://en.wikipedia.org/wiki/MagSafe",
+			"facts": {},
+			"lookup": {
+				"wiki": "MagSafe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "barrel-connector",
+			"label": "Barrel connector",
+			"wikidata": "Q879965",
+			"aliases": [
+				"Coaxial power connector",
+				"Tip connector",
+				"Concentric barrel connector",
+				"Barrel plug"
+			],
+			"explain": {
+				"standard": "Small round power plugs, also called tip connectors, made in a huge range of sizes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Coaxial_power_connector",
+			"facts": {},
+			"lookup": {
+				"wiki": "Coaxial power connector"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iec-60320",
+			"label": "IEC 60320",
+			"wikidata": "Q134156",
+			"aliases": [
+				"IEC connector",
+				"Kettle lead",
+				"C13",
+				"C14",
+				"Figure 8 connector"
+			],
+			"explain": {
+				"standard": "Its C13 plug is on the cord that feeds many computer power supplies and monitors, and is nicknamed the kettle lead"
+			},
+			"link": "https://en.wikipedia.org/wiki/IEC_60320",
+			"facts": {},
+			"lookup": {
+				"wiki": "IEC 60320"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pop-port",
+			"label": "Pop-Port",
+			"wikidata": "Q1722062",
+			"aliases": [
+				"Nokia Pop-Port",
+				"Nokia connector"
+			],
+			"explain": {
+				"standard": "Nokia's socket for accessories and data syncing, with thirteen contacts, standardised across its phones in 2002"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nokia_Pop-Port",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Nokia Pop-Port"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xjack",
+			"label": "XJACK",
+			"wikidata": "Q8042248",
+			"aliases": [],
+			"explain": {
+				"standard": "A connector that slid out of a laptop PC card when needed and retracted back into it for storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/XJACK",
+			"facts": {},
+			"lookup": {
+				"wiki": "XJACK"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mhl",
+			"label": "MHL",
+			"wikidata": "Q1507731",
+			"aliases": [
+				"Mobile High-Definition Link"
+			],
+			"explain": {
+				"standard": "Let a phone send video to a TV through its existing Micro-USB socket, so no extra video connector was needed"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mobile_High-Definition_Link",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mobile High-Definition Link"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

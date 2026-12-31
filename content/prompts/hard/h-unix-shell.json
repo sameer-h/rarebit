@@ -1,0 +1,197 @@
+{
+	"id": "h-unix-shell",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a Unix shell",
+	"scope": "A command-line shell that English Wikipedia's article calls a Unix shell, or that one of its lists of Unix shells names, including shell modes and forks with their own entry there.",
+	"set": "unix-shells",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"shell",
+		"shells",
+		"unix",
+		"the"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"bourne-shell": [
+			"POSIX shell"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "terminal-emulators",
+			"forms": [
+				"terminal",
+				"xterm",
+				"iterm",
+				"iterm2",
+				"gnome terminal",
+				"konsole",
+				"alacritty",
+				"kitty",
+				"windows terminal",
+				"terminal emulator",
+				"tty"
+			],
+			"reason": "A window that hosts a shell and passes keystrokes to it; the shell inside does the interpreting, so it is the terminal that does not count",
+			"duringPlay": true
+		},
+		{
+			"id": "remote-login",
+			"forms": [
+				"ssh",
+				"secure",
+				"openssh",
+				"telnet",
+				"rsh",
+				"remote",
+				"putty",
+				"mosh"
+			],
+			"reason": "A way to reach a shell on another machine over a network; it carries your keystrokes but does not interpret commands itself",
+			"duringPlay": true
+		},
+		{
+			"id": "windows-shells",
+			"forms": [
+				"cmd",
+				"cmd.exe",
+				"command prompt",
+				"command.com",
+				"4dos",
+				"dcl"
+			],
+			"reason": "A command-line interpreter from DOS, OS/2, Windows or VMS; a shell, but one from outside the Unix family",
+			"duringPlay": true
+		},
+		{
+			"id": "operating-systems",
+			"forms": [
+				"unix",
+				"linux",
+				"macos",
+				"bsd",
+				"kernel"
+			],
+			"reason": "An operating system, or the core of one, that shells run on; the shell is the program that reads your commands, not the system underneath",
+			"duringPlay": true
+		},
+		{
+			"id": "multiplexers",
+			"forms": [
+				"tmux",
+				"screen",
+				"gnu screen",
+				"byobu",
+				"zellij"
+			],
+			"reason": "Keeps several terminal sessions in one window and lets them survive a dropped connection; it hosts shells but is not one",
+			"duringPlay": true
+		},
+		{
+			"id": "graphical-shells",
+			"forms": [
+				"gnome",
+				"gnome shell",
+				"kde",
+				"plasma",
+				"explorer",
+				"finder",
+				"phosh",
+				"desktop",
+				"gui"
+			],
+			"reason": "A graphical desktop interface to an operating system; it is a shell in the broad sense but not a command-line Unix one",
+			"duringPlay": true
+		},
+		{
+			"id": "commands",
+			"forms": [
+				"ls",
+				"cd",
+				"grep",
+				"cat",
+				"echo",
+				"sudo",
+				"awk",
+				"sed",
+				"man",
+				"pwd",
+				"chmod"
+			],
+			"reason": "A program or built-in command typed at a shell prompt; the shell is what runs it",
+			"duringPlay": true
+		},
+		{
+			"id": "editors",
+			"forms": [
+				"vim",
+				"vi",
+				"emacs",
+				"nano",
+				"ed"
+			],
+			"reason": "A text editor run from a shell prompt; it edits files and does not interpret commands",
+			"duringPlay": true
+		},
+		{
+			"id": "repls",
+			"forms": [
+				"python",
+				"ipython",
+				"node",
+				"irb",
+				"repl",
+				"jshell"
+			],
+			"reason": "A language interpreter or interactive prompt for one language; it runs that language's code, not the system's commands",
+			"duringPlay": true
+		},
+		{
+			"id": "toolkits",
+			"forms": [
+				"busybox",
+				"coreutils",
+				"toybox",
+				"ohmyzsh",
+				"oh my zsh",
+				"starship",
+				"powerline"
+			],
+			"reason": "A bundle of commands or an add-on for a shell's prompt and settings; it works alongside a shell rather than being one",
+			"duringPlay": true
+		},
+		{
+			"id": "scripts",
+			"forms": [
+				"script",
+				"shell script",
+				"shebang",
+				"batch",
+				"bat"
+			],
+			"reason": "A file of commands for a shell to run; a shell is the program that reads it",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"pwb-shell",
+		"stand-alone-shell"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

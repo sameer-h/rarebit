@@ -1,0 +1,1616 @@
+{
+	"id": "keyboard-layouts",
+	"title": "Keyboard layouts",
+	"rule": "curated",
+	"scope": "A named arrangement of letters or other characters on the keys of a keyboard, past or present, that English Wikipedia's article on keyboard layouts names as a layout (QWERTY, Dvorak and Colemak, the national and script layouts, the touchscreen layouts) or that has its own article in its Keyboard layouts category, with the three physical layouts that article names, ANSI, ISO and JIS; a single key, a kind of keyboard, a typing method, a typing skill and a phone's text entry do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "qwerty",
+			"label": "QWERTY",
+			"wikidata": "Q253",
+			"aliases": [
+				"wqerty",
+				"US International",
+				"US Intl"
+			],
+			"explain": {
+				"standard": "Named for the first six letters on its top row, it is by far the most widespread layout in use and the only one not tied to one region"
+			},
+			"link": "https://en.wikipedia.org/wiki/QWERTY",
+			"facts": {},
+			"lookup": {
+				"wiki": "QWERTY"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "azerty",
+			"label": "AZERTY",
+			"wikidata": "Q149023",
+			"aliases": [
+				"aziery"
+			],
+			"explain": {
+				"standard": "Used in France and Belgium; it swaps A with Q and Z with W compared with QWERTY, and moves M next to L"
+			},
+			"link": "https://en.wikipedia.org/wiki/AZERTY",
+			"facts": {},
+			"lookup": {
+				"wiki": "AZERTY"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qwertz",
+			"label": "QWERTZ",
+			"wikidata": "Q149289",
+			"aliases": [],
+			"explain": {
+				"standard": "Swaps Y and Z compared with QWERTY and puts letters like Ä, Ö and Ü where brackets sit; normal in Germany, Austria and Switzerland"
+			},
+			"link": "https://en.wikipedia.org/wiki/QWERTZ",
+			"facts": {},
+			"lookup": {
+				"wiki": "QWERTZ"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qzerty",
+			"label": "QZERTY",
+			"wikidata": "Q118780758",
+			"aliases": [],
+			"explain": {
+				"standard": "The traditional typewriter layout of Italy, with Z and W swapped; Apple used it on its early Italian keyboards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#QZERTY",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dvorak",
+			"label": "Dvorak",
+			"wikidata": "Q203071",
+			"aliases": [
+				"Dvorak Simplified Keyboard",
+				"Simplified Keyboard",
+				"dorvak",
+				"Dvorak left handed",
+				"Dvorak right handed",
+				"Dvorak programmer",
+				"Programmer Dvorak"
+			],
+			"explain": {
+				"standard": "Patented in 1936 to cut finger travel by putting the commonest English letters on the home row; one small study found a 4% speed gain"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dvorak_keyboard_layout",
+			"facts": {
+				"year": 1936,
+				"country": "US",
+				"namedAfter": "August Dvorak"
+			},
+			"lookup": {
+				"wiki": "Dvorak keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colemak",
+			"label": "Colemak",
+			"wikidata": "Q1188948",
+			"aliases": [
+				"colmek"
+			],
+			"explain": {
+				"standard": "Changes only 17 key positions from QWERTY and keeps familiar shortcuts such as copy and paste; named for its inventor, Shai Coleman"
+			},
+			"link": "https://en.wikipedia.org/wiki/Colemak",
+			"facts": {
+				"year": 2006,
+				"namedAfter": "Shai Coleman"
+			},
+			"lookup": {
+				"wiki": "Colemak"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "colemak-dh",
+			"label": "Colemak-DH",
+			"wikidata": null,
+			"aliases": [
+				"Colemak Mod-DH"
+			],
+			"explain": {
+				"standard": "A Colemak spin-off that eases the awkward sideways reach of the index fingers to the D and H keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Colemak",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "workman",
+			"label": "Workman",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Built on the idea that each finger prefers to curl or stretch its own way, so the bottom row is not simply the hardest to reach"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Workman",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "norman",
+			"label": "Norman",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Like Workman it deprioritises the centre columns, but it gives more of the work to the right hand, assumed to be the more capable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minimak",
+			"label": "Minimak",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Comes in versions that change only four, six, eight or twelve QWERTY keys, to keep typing skills mostly intact"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Qwpr",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qwpr",
+			"label": "Qwpr",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Changes only 11 QWERTY keys and turns Caps Lock into a punctuation shift that also reaches arrow keys and 15 dead keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Qwpr",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asset",
+			"label": "Asset",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A 2006 layout that changes 15 QWERTY keys, trading closeness to QWERTY against better ergonomics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "beakl",
+			"label": "BEAKL",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Proposed in 2016 on the premise that pinkies are weak, so it keeps common letters in a home block under the three strongest fingers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "engram",
+			"label": "Engram",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Appeared in 2021 and was reworked in 2025; it clusters the six commonest punctuation marks in the middle columns"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mtgap",
+			"label": "MTGAP",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Claimed in 2018 to have the lowest finger travel of any layout on a standard keyboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arensito",
+			"label": "Arensito",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Ranked in 2018 as needing the least finger travel on an ergonomic keyboard, just ahead of MTGAP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "semimak",
+			"label": "Semimak",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A 2020s favourite on typing practice sites; several typists, its creator among them, have typed over 200 words a minute on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Other_English_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "canary-layout",
+			"label": "Canary",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A newer layout inspired by Colemak and its modifications, built with computer-driven optimisation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Colemak",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "miryoku",
+			"label": "Miryoku",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Colemak-DH reworked for split ergonomic keyboards, with modifier keys on the home row and six thumb keys doing extra work"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Colemak",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neo",
+			"label": "Neo",
+			"wikidata": "Q15027315",
+			"aliases": [
+				"Neo2"
+			],
+			"explain": {
+				"standard": "Made in 2004 by a German users group, it stacks six layers of characters, with Greek letters on the fifth and maths symbols on the sixth"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neo_(keyboard_layout)",
+			"facts": {
+				"year": 2004,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Neo (keyboard layout)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bepo",
+			"label": "BÉPO",
+			"wikidata": "Q3030580",
+			"aliases": [],
+			"explain": {
+				"standard": "A French layout built by its user community with the commonest letters on the home row; a version entered a French standard in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/BÉPO",
+			"facts": {},
+			"lookup": {
+				"wiki": "BÉPO"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dvorak-fr",
+			"label": "Dvorak-fr",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A Dvorak-like layout for French, published in 2002, that puts the quotation marks « » directly on the keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Dvorak-fr",
+			"facts": {
+				"year": 2002,
+				"country": "FR"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maltron",
+			"label": "Maltron",
+			"wikidata": null,
+			"aliases": [
+				"Malt"
+			],
+			"explain": {
+				"standard": "Made for the moulded ergonomic keyboards of the firm Maltron; its flat-keyboard version moved the E key to the bottom row"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Layout_design_and_configuration",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plum",
+			"label": "PLUM",
+			"wikidata": "Q7119677",
+			"aliases": [
+				"PLUM keyboard"
+			],
+			"explain": {
+				"standard": "Set its keys in a neat square grid, unlike the zigzag rows of a typewriter, and used its own letter order"
+			},
+			"link": "https://en.wikipedia.org/wiki/PLUM_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "PLUM keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sholes-second",
+			"label": "Sholes's second layout",
+			"wikidata": null,
+			"aliases": [
+				"Sholes second layout",
+				"Sholes 1896"
+			],
+			"explain": {
+				"standard": "QWERTY's inventor patented this alternative in 1896, with every vowel on the right-hand home row"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Sholes'_2nd_Layout",
+			"facts": {
+				"year": 1896,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blickensderfer",
+			"label": "Blickensderfer",
+			"wikidata": "Q838525",
+			"aliases": [
+				"DHIATENSOR",
+				"Blickensderfer layout"
+			],
+			"explain": {
+				"standard": "Typed on a three-row typewriter from 1892 whose home row was, unusually, the bottom one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Blickensderfer",
+			"facts": {
+				"year": 1892
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alphabetical",
+			"label": "Alphabetical layout",
+			"wikidata": null,
+			"aliases": [
+				"ABC",
+				"ABCDEF",
+				"ABC layout",
+				"Alphabetic"
+			],
+			"explain": {
+				"standard": "Puts letters in plain alphabet order; the ABCDEF version was used by the French Minitel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Alphabetical_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fitaly",
+			"label": "FITALY",
+			"wikidata": "Q5425971",
+			"aliases": [],
+			"explain": {
+				"standard": "Built for typing with a stylus, with the commonest letters closest to the centre; named after the letters in its second row"
+			},
+			"link": "https://en.wikipedia.org/wiki/FITALY",
+			"facts": {},
+			"lookup": {
+				"wiki": "FITALY"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "messagease",
+			"label": "MessagEase",
+			"wikidata": "Q21041331",
+			"aliases": [],
+			"explain": {
+				"standard": "A 3x3 grid for touchscreens where tapping or swiping a key in one of eight directions reaches every letter and symbol"
+			},
+			"link": "https://en.wikipedia.org/wiki/MessagEase",
+			"facts": {},
+			"lookup": {
+				"wiki": "MessagEase"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kalq",
+			"label": "KALQ",
+			"wikidata": "Q16998076",
+			"aliases": [
+				"KALQ keyboard"
+			],
+			"explain": {
+				"standard": "A split layout for typing with both thumbs on a touchscreen, reported to give up to a 34% speed increase"
+			},
+			"link": "https://en.wikipedia.org/wiki/KALQ_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "KALQ keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "asetniop",
+			"label": "ASETNIOP",
+			"wikidata": "Q19872652",
+			"aliases": [],
+			"explain": {
+				"standard": "Made for tablets, it reads ten input points, eight of which sit on the middle row of letters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Mobile_devices",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atomik",
+			"label": "ATOMIK",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "Designed by IBM for stylus use, with a mathematical method used to minimise the movement needed to spell English words"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Mobile_devices",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gkos",
+			"label": "GKOS",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"standard": "A chorded layout for phones in which the thumbs press one or two keys at once on two pads at the sides of the screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Mobile_devices",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "typewise-honeycomb",
+			"label": "Honeycomb layout",
+			"wikidata": null,
+			"aliases": [
+				"Typewise",
+				"Hexagon",
+				"Typewise honeycomb"
+			],
+			"explain": {
+				"standard": "Hexagon-shaped keys for smartphones, made with ETH Zurich in 2015; swiping up replaces Shift and swiping left replaces Backspace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Hexagon",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sky",
+			"label": "SKY",
+			"wikidata": "Q11243559",
+			"aliases": [],
+			"explain": {
+				"standard": "A Latin-letter layout for typing Japanese from 1987, named for the S, K and Y keys under the left hand's home row"
+			},
+			"link": "https://en.wikipedia.org/wiki/SKY_(keyboard_layout)",
+			"facts": {
+				"year": 1987,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "SKY (keyboard layout)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eurkey",
+			"label": "EurKEY",
+			"wikidata": "Q101640293",
+			"aliases": [],
+			"explain": {
+				"standard": "Aimed at Europeans, programmers and translators, it is free software and works on Windows, Mac and Linux"
+			},
+			"link": "https://en.wikipedia.org/wiki/EurKEY",
+			"facts": {},
+			"lookup": {
+				"wiki": "EurKEY"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jcuken",
+			"label": "JCUKEN",
+			"wikidata": "Q2635166",
+			"aliases": [
+				"ЙЦУКЕН"
+			],
+			"explain": {
+				"standard": "The main Russian layout since 1953, when it replaced JIUKEN; in its Windows version a comma needs the Shift key"
+			},
+			"link": "https://en.wikipedia.org/wiki/JCUKEN",
+			"facts": {
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "JCUKEN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "russian-phonetic",
+			"label": "Russian phonetic layout",
+			"wikidata": null,
+			"aliases": [
+				"YaShERT",
+				"YaZhERT",
+				"YaWERT",
+				"Russian phonetic",
+				"homophonic"
+			],
+			"explain": {
+				"standard": "Puts Russian letters on the QWERTY key they sound like; the earliest known version was built for the PLATO teaching system in the 1970s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Russian_QWERTY/QWERTZ-based_phonetic_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ukrainian",
+			"label": "Ukrainian layout",
+			"wikidata": null,
+			"aliases": [
+				"Ukrainian"
+			],
+			"explain": {
+				"standard": "Windows added an improved version that fixed the letter Ґ and the apostrophe the Russian-based original left out"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Ukrainian",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bulgarian-bds",
+			"label": "Bulgarian BDS layout",
+			"wikidata": null,
+			"aliases": [
+				"BDS",
+				"BDS 5237",
+				"Bulgarian"
+			],
+			"explain": {
+				"standard": "Defined by a 1978 standard that gives the Bulgarian letters used most, О, Н, Т and А, to the strongest fingers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Bulgarian",
+			"facts": {
+				"year": 1978,
+				"country": "BG"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "serbian-cyrillic",
+			"label": "Serbian Cyrillic layout",
+			"wikidata": null,
+			"aliases": [
+				"Serbian"
+			],
+			"explain": {
+				"standard": "A rare non-Latin layout built on QWERTZ, which lets Serbian typists swap between Cyrillic and Latin on the same keys"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Serbian_(Cyrillic)",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "greek",
+			"label": "Greek layout",
+			"wikidata": null,
+			"aliases": [
+				"Greek",
+				"Greek keyboard"
+			],
+			"explain": {
+				"standard": "Puts each Greek letter on the QWERTY key it sounds or looks like, with the word-final sigma where W sits"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Greek",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "armenian",
+			"label": "Armenian layout",
+			"wikidata": null,
+			"aliases": [
+				"Armenian"
+			],
+			"explain": {
+				"standard": "Armenian letters mostly share the key of their Latin match, and Western and Eastern Armenian use different layouts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Armenian",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "georgian",
+			"label": "Georgian layout",
+			"wikidata": "Q5548079",
+			"aliases": [
+				"Georgian",
+				"Georgian keyboard"
+			],
+			"explain": {
+				"standard": "Most letters share a key with their Latin match, so typists in Georgia, where keycaps are Latin, learn it blindly"
+			},
+			"link": "https://en.wikipedia.org/wiki/Georgian_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Georgian keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hebrew",
+			"label": "Hebrew layout",
+			"wikidata": "Q5695925",
+			"aliases": [
+				"Hebrew",
+				"Hebrew keyboard"
+			],
+			"explain": {
+				"standard": "Hebrew letters share keys with a US layout, and its paired brackets are in the reverse order of other left-to-right layouts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hebrew_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hebrew keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arabic",
+			"label": "Arabic layout",
+			"wikidata": "Q4115695",
+			"aliases": [
+				"Arabic",
+				"Arabic keyboard"
+			],
+			"explain": {
+				"standard": "Microsoft built the common version from the classic Arabic typewriter layout, while Apple keyboards use a different one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Arabic_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Arabic keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "intellark",
+			"label": "Intellark",
+			"wikidata": "Q4783417",
+			"aliases": [],
+			"explain": {
+				"standard": "A patented Arabic layout from a Canadian company, built so QWERTY typists can type Arabic intuitively"
+			},
+			"link": "https://en.wikipedia.org/wiki/Intellark",
+			"facts": {},
+			"lookup": {
+				"wiki": "Intellark"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "urdu",
+			"label": "Urdu layout",
+			"wikidata": "Q7214043",
+			"aliases": [
+				"Urdu",
+				"Urdu keyboard"
+			],
+			"explain": {
+				"standard": "Has changed since the first Urdu typewriter of 1911; many people now prefer a phonetic layout that echoes Latin letters"
+			},
+			"link": "https://en.wikipedia.org/wiki/Urdu_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Urdu keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jawi",
+			"label": "Jawi layout",
+			"wikidata": "Q15917472",
+			"aliases": [
+				"Jawi",
+				"Jawi keyboard"
+			],
+			"explain": {
+				"standard": "A Windows layout for the Jawi script, based on a standard approved in 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jawi_keyboard",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Jawi keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tifinagh",
+			"label": "Tifinagh layout",
+			"wikidata": null,
+			"aliases": [
+				"Tifinagh"
+			],
+			"explain": {
+				"standard": "Morocco's national layout for Tamazight, made by the institute IRCAM and shipped with Linux and Windows 8"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Tifinagh",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "inscript",
+			"label": "InScript",
+			"wikidata": "Q924434",
+			"aliases": [
+				"InScript keyboard"
+			],
+			"explain": {
+				"standard": "India's standard layout for 12 scripts, built so that someone who types one can type the others, since their letter order matches"
+			},
+			"link": "https://en.wikipedia.org/wiki/InScript_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "InScript keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tamil-99",
+			"label": "Tamil 99",
+			"wikidata": "Q7681243",
+			"aliases": [
+				"Tamil",
+				"Tamil keyboard"
+			],
+			"explain": {
+				"standard": "Approved by government order in June 1999 for typing Tamil on an ordinary QWERTY keyboard, one consonant then one vowel at a time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tamil_99",
+			"facts": {
+				"year": 1999,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Tamil 99"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sinhala",
+			"label": "Sinhala layout",
+			"wikidata": "Q7524314",
+			"aliases": [
+				"Sinhala",
+				"Sinhala keyboard",
+				"Wijesekara"
+			],
+			"explain": {
+				"standard": "Based on the Wijesekara typewriter for Sinhala; a second style, Singlish, types Latin letters and converts them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sinhala_input_methods",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sinhala input methods"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "khmer",
+			"label": "Khmer layout",
+			"wikidata": "Q112913315",
+			"aliases": [
+				"Khmer",
+				"Khmer keyboard"
+			],
+			"explain": {
+				"standard": "Matched to QWERTY where it can, so the letter ល sits on the L key, which eases learning in either direction"
+			},
+			"link": "https://en.wikipedia.org/wiki/Khmer_keyboard",
+			"facts": {},
+			"lookup": {
+				"wiki": "Khmer keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dzongkha",
+			"label": "Dzongkha layout",
+			"wikidata": "Q5320018",
+			"aliases": [
+				"Dzongkha",
+				"Dzongkha keyboard"
+			],
+			"explain": {
+				"standard": "Bhutan's standard for typing Dzongkha and classical Tibetan, set by its government in 2000 and updated in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dzongkha_keyboard_layout",
+			"facts": {
+				"year": 2000,
+				"country": "BT"
+			},
+			"lookup": {
+				"wiki": "Dzongkha keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thai-kedmanee",
+			"label": "Thai Kedmanee",
+			"wikidata": "Q25537224",
+			"aliases": [
+				"Kedmanee",
+				"Thai",
+				"Ketmanee"
+			],
+			"explain": {
+				"standard": "The standard Thai layout, named in the 1970s after its supposed designer to tell it from the newer Pattachote"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thai_Kedmanee_keyboard_layout",
+			"facts": {
+				"country": "TH"
+			},
+			"lookup": {
+				"wiki": "Thai Kedmanee keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thai-pattachote",
+			"label": "Thai Pattachote",
+			"wikidata": "Q13026295",
+			"aliases": [
+				"Pattachote"
+			],
+			"explain": {
+				"standard": "Invented after research showed Kedmanee leans heavily on the right hand and little finger"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thai_Pattachote_keyboard_layout",
+			"facts": {
+				"country": "TH"
+			},
+			"lookup": {
+				"wiki": "Thai Pattachote keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dubeolsik",
+			"label": "Dubeolsik",
+			"wikidata": "Q12593680",
+			"aliases": [
+				"Korean",
+				"Hangul"
+			],
+			"explain": {
+				"standard": "South Korea's national standard since 1983, with consonants on the left side and vowels on the right"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Dubeolsik",
+			"facts": {
+				"year": 1983,
+				"country": "KR"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sebeolsik-390",
+			"label": "Sebeolsik 390",
+			"wikidata": null,
+			"aliases": [
+				"Sebeolsik"
+			],
+			"explain": {
+				"standard": "A 1990 Korean three-set layout from Kong Byung Woo's typewriter work that keeps most QWERTY symbols available"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Sebeolsik",
+			"facts": {
+				"year": 1990,
+				"country": "KR"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sebeolsik-final",
+			"label": "Sebeolsik Final",
+			"wikidata": null,
+			"aliases": [
+				"Sebeolsik 3 final"
+			],
+			"explain": {
+				"standard": "The last Korean three-set layout by Kong Byung Woo, with every consonant cluster on a key of its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Sebeolsik",
+			"facts": {
+				"country": "KR"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thumb-shift",
+			"label": "Thumb-shift",
+			"wikidata": "Q7798791",
+			"aliases": [
+				"NICOLA",
+				"Oyayubi Shifuto"
+			],
+			"explain": {
+				"standard": "Fujitsu's late-1970s Japanese design, where two thumb keys in place of the space bar change what each letter key types"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thumb-shift_keyboard",
+			"facts": {
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "Thumb-shift keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jis",
+			"label": "JIS",
+			"wikidata": "Q11225840",
+			"aliases": [
+				"JIS X 6002"
+			],
+			"explain": {
+				"standard": "Japan's standard keyboard shape, from JIS X 6002-1980, which prints Japanese kana beside a QWERTY-style layout"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Physical_layouts",
+			"facts": {
+				"year": 1980,
+				"country": "JP"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ansi",
+			"label": "ANSI",
+			"wikidata": null,
+			"aliases": [
+				"ANSI-INCITS 154-1988"
+			],
+			"explain": {
+				"standard": "The physical keyboard shape named for the United States standard ANSI-INCITS 154-1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Physical_layouts",
+			"facts": {
+				"year": 1988,
+				"country": "US"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iso",
+			"label": "ISO",
+			"wikidata": null,
+			"aliases": [
+				"ISO/IEC 9995-2",
+				"ISO 9995"
+			],
+			"explain": {
+				"standard": "The shape used throughout Europe, where French, German and UK keyboards look different only because their keys carry other legends"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Physical_layouts",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "us-uk",
+			"label": "US and UK layouts",
+			"wikidata": "Q4971270",
+			"aliases": [
+				"US",
+				"UK",
+				"American",
+				"British",
+				"British and American",
+				"US keyboard",
+				"UK keyboard",
+				"US layout",
+				"UK layout"
+			],
+			"explain": {
+				"standard": "Two QWERTY layouts, the US one and the UK one defined in BS 4822; people in the UK need the £ and € signs far more often"
+			},
+			"link": "https://en.wikipedia.org/wiki/British_and_American_keyboards",
+			"facts": {},
+			"lookup": {
+				"wiki": "British and American keyboards"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "csa",
+			"label": "CSA keyboard",
+			"wikidata": "Q4650738",
+			"aliases": [
+				"ACNOR",
+				"Canadian",
+				"CSA"
+			],
+			"explain": {
+				"standard": "Canada's official layout for English and French, often called ACNOR, and published as standard Z243.200-92"
+			},
+			"link": "https://en.wikipedia.org/wiki/CSA_keyboard",
+			"facts": {
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "CSA keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "german",
+			"label": "German layout",
+			"wikidata": "Q16994052",
+			"aliases": [
+				"German",
+				"German keyboard",
+				"DIN 2137",
+				"T1"
+			],
+			"explain": {
+				"standard": "The commonest of the QWERTZ layouts, used in Austria and Germany and called T1 in the standard DIN 2137"
+			},
+			"link": "https://en.wikipedia.org/wiki/German_keyboard_layout",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "German keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "german-extended",
+			"label": "German extended layout",
+			"wikidata": "Q97380885",
+			"aliases": [
+				"German extended",
+				"E1"
+			],
+			"explain": {
+				"standard": "Extends the German layout to reach every accent of the Latin-script languages of Europe, plus arrows and bullet points"
+			},
+			"link": "https://en.wikipedia.org/wiki/German_extended_keyboard_layout",
+			"facts": {
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "German extended keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "icelandic",
+			"label": "Icelandic layout",
+			"wikidata": "Q16996503",
+			"aliases": [
+				"Icelandic",
+				"Icelandic keyboard"
+			],
+			"explain": {
+				"standard": "A national layout from the standard ÍST 125, with dedicated keys for Þ, Ð, Æ and Ö"
+			},
+			"link": "https://en.wikipedia.org/wiki/Icelandic_keyboard_layout",
+			"facts": {
+				"country": "IS"
+			},
+			"lookup": {
+				"wiki": "Icelandic keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "romanian",
+			"label": "Romanian layout",
+			"wikidata": "Q7362613",
+			"aliases": [
+				"Romanian",
+				"Romanian keyboard"
+			],
+			"explain": {
+				"standard": "Set by Romania's 2004 national standard, which defines two layouts for the language, a main one and an alternative"
+			},
+			"link": "https://en.wikipedia.org/wiki/Romanian_keyboard_layout",
+			"facts": {
+				"year": 2004,
+				"country": "RO"
+			},
+			"lookup": {
+				"wiki": "Romanian keyboard layout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tastiera-shqip",
+			"label": "Tastiera shqip",
+			"wikidata": "Q7687731",
+			"aliases": [
+				"Tastiera Shqip DK",
+				"Albanian",
+				"Albanian keyboard"
+			],
+			"explain": {
+				"standard": "An Albanian layout studied by the teams at Pasioni and Albword, free to download for personal use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tastiera_shqip",
+			"facts": {
+				"country": "AL"
+			},
+			"lookup": {
+				"wiki": "Tastiera shqip"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hcesar",
+			"label": "HCESAR",
+			"wikidata": "Q3773969",
+			"aliases": [],
+			"explain": {
+				"standard": "A Portuguese typewriter layout set by government decree in 1937, with vowels placed by an inverted vowel diagram"
+			},
+			"link": "https://en.wikipedia.org/wiki/HCESAR",
+			"facts": {
+				"year": 1937,
+				"country": "PT"
+			},
+			"lookup": {
+				"wiki": "HCESAR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turkish-f",
+			"label": "Turkish F-keyboard",
+			"wikidata": "Q20472049",
+			"aliases": [
+				"F-keyboard",
+				"Turkish F"
+			],
+			"explain": {
+				"standard": "Designed in 1955 around Turkish letter frequency, yet most Turkish computers still use the modified QWERTY Q-keyboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Turkish_F-keyboard",
+			"facts": {
+				"year": 1955,
+				"country": "TR"
+			},
+			"lookup": {
+				"wiki": "Turkish F-keyboard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ugjrmv",
+			"label": "ŪGJRMV",
+			"wikidata": null,
+			"aliases": [
+				"Latvian ergonomic",
+				"Ergonomic layout"
+			],
+			"explain": {
+				"standard": "Once Latvia's national keyboard, designed for Latvian; only two letters sit where QWERTY has them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#%C5%AAGJRMV",
+			"facts": {
+				"country": "LV"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "awerty",
+			"label": "ÄWERTY",
+			"wikidata": null,
+			"aliases": [
+				"Turkmen"
+			],
+			"explain": {
+				"standard": "The Turkmen layout, where Ä replaces Q, so C, Q, V and X cannot be typed at all"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#%C3%84WERTY_(Turkmen)",
+			"facts": {
+				"country": "TM"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "azerty-lithuanian",
+			"label": "ĄŽERTY (Lithuanian)",
+			"wikidata": null,
+			"aliases": [
+				"Lithuanian"
+			],
+			"explain": {
+				"standard": "The Lithuanian standard LST 1582, which puts Ą, Ž and Ū where Q, W and X sit on a QWERTY keyboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#%C4%84%C5%BDERTY_(Lithuanian)",
+			"facts": {
+				"country": "LT"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "azerbaijani-querty",
+			"label": "QÜERTY",
+			"wikidata": null,
+			"aliases": [
+				"Azerbaijani"
+			],
+			"explain": {
+				"standard": "The Azerbaijani layout, where Ü takes the place of W, so W cannot be typed at all"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#Q%C3%9CERTY_(Azerbaijani)",
+			"facts": {
+				"country": "AZ"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pusud",
+			"label": "PÜŞUD",
+			"wikidata": null,
+			"aliases": [
+				"PUSHUD"
+			],
+			"explain": {
+				"standard": "A 2010 layout designed by the Azerbaijan National Academy of Sciences, completely different from the QÜERTY most people use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#P%C3%9C%C5%9EUD_(Azerbaijani)",
+			"facts": {
+				"year": 2010,
+				"country": "AZ"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sami-extended",
+			"label": "Sámi Extended",
+			"wikidata": null,
+			"aliases": [
+				"Sámi"
+			],
+			"explain": {
+				"standard": "Gives the Sámi letters Á, Š, Č and Ŧ the places of Q, W, X and Y; those four move to AltGr"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_layout#S%C3%A1mi_Extended",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

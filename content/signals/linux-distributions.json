@@ -1,0 +1,622 @@
+{
+	"set": "linux-distributions",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"ubuntu": {
+			"langs": 157,
+			"views": 475626,
+			"so": 60336,
+			"links": null
+		},
+		"debian": {
+			"langs": 94,
+			"views": 402216,
+			"so": 10166,
+			"links": null
+		},
+		"fedora": {
+			"langs": 77,
+			"views": 279366,
+			"so": 2735,
+			"links": null
+		},
+		"linux-mint": {
+			"langs": 75,
+			"views": 307680,
+			"so": 1575,
+			"links": null
+		},
+		"kubuntu": {
+			"langs": 61,
+			"views": 57624,
+			"so": null,
+			"links": null
+		},
+		"arch-linux": {
+			"langs": 64,
+			"views": 277332,
+			"so": 1689,
+			"links": null
+		},
+		"chromeos": {
+			"langs": 58,
+			"views": 246504,
+			"so": null,
+			"links": null
+		},
+		"slackware": {
+			"langs": 56,
+			"views": 130824,
+			"so": 86,
+			"links": null
+		},
+		"knoppix": {
+			"langs": 53,
+			"views": 29874,
+			"so": null,
+			"links": null
+		},
+		"mandriva-linux": {
+			"langs": 52,
+			"views": 36372,
+			"so": null,
+			"links": null
+		},
+		"opensuse": {
+			"langs": 49,
+			"views": 170334,
+			"so": 798,
+			"links": null
+		},
+		"kali-linux": {
+			"langs": 50,
+			"views": 155616,
+			"so": 236,
+			"links": null
+		},
+		"lubuntu": {
+			"langs": 49,
+			"views": 61446,
+			"so": null,
+			"links": null
+		},
+		"xubuntu": {
+			"langs": 47,
+			"views": 37266,
+			"so": null,
+			"links": null
+		},
+		"red-hat-linux": {
+			"langs": 47,
+			"views": 74022,
+			"so": null,
+			"links": null
+		},
+		"manjaro": {
+			"langs": 45,
+			"views": 74208,
+			"so": 408,
+			"links": null
+		},
+		"centos": {
+			"langs": 44,
+			"views": 97938,
+			"so": 12201,
+			"links": null
+		},
+		"elementary-os": {
+			"langs": 43,
+			"views": 49386,
+			"so": 59,
+			"links": null
+		},
+		"red-hat-enterprise-linux": {
+			"langs": 42,
+			"views": 180672,
+			"so": 1754,
+			"links": null
+		},
+		"deepin": {
+			"langs": 42,
+			"views": 34650,
+			"so": null,
+			"links": null
+		},
+		"firefox-os": {
+			"langs": 41,
+			"views": 41334,
+			"so": null,
+			"links": null
+		},
+		"damn-small-linux": {
+			"langs": 40,
+			"views": 25206,
+			"so": null,
+			"links": null
+		},
+		"edubuntu": {
+			"langs": 39,
+			"views": 12630,
+			"so": null,
+			"links": null
+		},
+		"slitaz": {
+			"langs": 38,
+			"views": 9072,
+			"so": null,
+			"links": null
+		},
+		"zorin-os": {
+			"langs": 37,
+			"views": 144510,
+			"so": null,
+			"links": null
+		},
+		"pclinuxos": {
+			"langs": 35,
+			"views": 23772,
+			"so": null,
+			"links": null
+		},
+		"red-star-os": {
+			"langs": 35,
+			"views": 127716,
+			"so": null,
+			"links": null
+		},
+		"trisquel": {
+			"langs": 33,
+			"views": 18858,
+			"so": null,
+			"links": null
+		},
+		"meego": {
+			"langs": 34,
+			"views": 34596,
+			"so": null,
+			"links": null
+		},
+		"steamos": {
+			"langs": 34,
+			"views": 246228,
+			"so": null,
+			"links": null
+		},
+		"ubuntu-studio": {
+			"langs": 32,
+			"views": 15222,
+			"so": null,
+			"links": null
+		},
+		"maemo": {
+			"langs": 33,
+			"views": 22986,
+			"so": null,
+			"links": null
+		},
+		"slax": {
+			"langs": 33,
+			"views": 10146,
+			"so": null,
+			"links": null
+		},
+		"backtrack": {
+			"langs": 32,
+			"views": 13692,
+			"so": null,
+			"links": null
+		},
+		"tails": {
+			"langs": 31,
+			"views": 140196,
+			"so": null,
+			"links": null
+		},
+		"sabayon-linux": {
+			"langs": 30,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"mageia": {
+			"langs": 30,
+			"views": 21702,
+			"so": null,
+			"links": null
+		},
+		"openwrt": {
+			"langs": 29,
+			"views": 127476,
+			"so": 936,
+			"links": null
+		},
+		"ubuntu-touch": {
+			"langs": 30,
+			"views": 58278,
+			"so": null,
+			"links": null
+		},
+		"ubuntu-mate": {
+			"langs": 30,
+			"views": 14202,
+			"so": null,
+			"links": null
+		},
+		"chromiumos": {
+			"langs": 28,
+			"views": 47418,
+			"so": 48,
+			"links": null
+		},
+		"tiny-core-linux": {
+			"langs": 26,
+			"views": 48348,
+			"so": null,
+			"links": null
+		},
+		"solus": {
+			"langs": 28,
+			"views": 23256,
+			"so": null,
+			"links": null
+		},
+		"gnewsense": {
+			"langs": 27,
+			"views": 5034,
+			"so": null,
+			"links": null
+		},
+		"raspberry-pi-os": {
+			"langs": 27,
+			"views": 99630,
+			"so": 2937,
+			"links": null
+		},
+		"ubuntu-kylin": {
+			"langs": 27,
+			"views": 17460,
+			"so": null,
+			"links": null
+		},
+		"linux-lite": {
+			"langs": 27,
+			"views": 22062,
+			"so": null,
+			"links": null
+		},
+		"kaios": {
+			"langs": 27,
+			"views": 76152,
+			"so": null,
+			"links": null
+		},
+		"xandros": {
+			"langs": 26,
+			"views": 9588,
+			"so": null,
+			"links": null
+		},
+		"scientific-linux": {
+			"langs": 26,
+			"views": 11256,
+			"so": null,
+			"links": null
+		},
+		"sailfish-os": {
+			"langs": 26,
+			"views": 87726,
+			"so": null,
+			"links": null
+		},
+		"alpine-linux": {
+			"langs": 25,
+			"views": 123654,
+			"so": 1872,
+			"links": null
+		},
+		"oracle-linux": {
+			"langs": 25,
+			"views": 61230,
+			"so": null,
+			"links": null
+		},
+		"zenwalk": {
+			"langs": 25,
+			"views": 6138,
+			"so": null,
+			"links": null
+		},
+		"mepis": {
+			"langs": 25,
+			"views": 7644,
+			"so": null,
+			"links": null
+		},
+		"void-linux": {
+			"langs": 25,
+			"views": 74172,
+			"so": null,
+			"links": null
+		},
+		"parrot-os": {
+			"langs": 25,
+			"views": 132,
+			"so": null,
+			"links": null
+		},
+		"mx-linux": {
+			"langs": 24,
+			"views": 53196,
+			"so": null,
+			"links": null
+		},
+		"bodhi-linux": {
+			"langs": 24,
+			"views": 18384,
+			"so": null,
+			"links": null
+		},
+		"pardus": {
+			"langs": 23,
+			"views": 13356,
+			"so": null,
+			"links": null
+		},
+		"antix": {
+			"langs": 24,
+			"views": 56676,
+			"so": null,
+			"links": null
+		},
+		"endeavouros": {
+			"langs": 24,
+			"views": 58770,
+			"so": null,
+			"links": null
+		},
+		"pop-os": {
+			"langs": 24,
+			"views": 124782,
+			"so": null,
+			"links": null
+		},
+		"yellow-dog-linux": {
+			"langs": 23,
+			"views": 15414,
+			"so": null,
+			"links": null
+		},
+		"parabola": {
+			"langs": 23,
+			"views": 14472,
+			"so": null,
+			"links": null
+		},
+		"qubes-os": {
+			"langs": 22,
+			"views": 74904,
+			"so": null,
+			"links": null
+		},
+		"nixos": {
+			"langs": 23,
+			"views": 204522,
+			"so": 585,
+			"links": null
+		},
+		"kde-neon": {
+			"langs": 23,
+			"views": 29148,
+			"so": null,
+			"links": null
+		},
+		"crunchbang-linux": {
+			"langs": 22,
+			"views": 8676,
+			"so": null,
+			"links": null
+		},
+		"gos": {
+			"langs": 22,
+			"views": 5502,
+			"so": null,
+			"links": null
+		},
+		"gobuntu": {
+			"langs": 22,
+			"views": 3846,
+			"so": null,
+			"links": null
+		},
+		"moblin": {
+			"langs": 22,
+			"views": 5796,
+			"so": null,
+			"links": null
+		},
+		"rocky-linux": {
+			"langs": 22,
+			"views": 91782,
+			"so": null,
+			"links": null
+		},
+		"red-flag-linux": {
+			"langs": 21,
+			"views": 8622,
+			"so": null,
+			"links": null
+		},
+		"elive": {
+			"langs": 20,
+			"views": 5004,
+			"so": null,
+			"links": null
+		},
+		"dreamlinux": {
+			"langs": 20,
+			"views": 1704,
+			"so": null,
+			"links": null
+		},
+		"antergos": {
+			"langs": 20,
+			"views": 8844,
+			"so": null,
+			"links": null
+		},
+		"devuan": {
+			"langs": 20,
+			"views": 37980,
+			"so": null,
+			"links": null
+		},
+		"almalinux": {
+			"langs": 20,
+			"views": 72984,
+			"so": null,
+			"links": null
+		},
+		"dd-wrt": {
+			"langs": 19,
+			"views": 21732,
+			"so": null,
+			"links": null
+		},
+		"suse-linux-enterprise": {
+			"langs": 19,
+			"views": 50802,
+			"so": 511,
+			"links": null
+		},
+		"sparkylinux": {
+			"langs": 18,
+			"views": 9462,
+			"so": null,
+			"links": null
+		},
+		"garuda-linux": {
+			"langs": 19,
+			"views": 29058,
+			"so": null,
+			"links": null
+		},
+		"ubuntu-budgie": {
+			"langs": 19,
+			"views": 10248,
+			"so": null,
+			"links": null
+		},
+		"blackarch": {
+			"langs": 19,
+			"views": 18390,
+			"so": null,
+			"links": null
+		},
+		"nura": {
+			"langs": 19,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"asahi-linux": {
+			"langs": 19,
+			"views": 63624,
+			"so": null,
+			"links": null
+		},
+		"ututo": {
+			"langs": 18,
+			"views": 3330,
+			"so": null,
+			"links": null
+		},
+		"softlanding-linux-system": {
+			"langs": 18,
+			"views": 18108,
+			"so": null,
+			"links": null
+		},
+		"whonix": {
+			"langs": 18,
+			"views": 35760,
+			"so": null,
+			"links": null
+		},
+		"peppermint-os": {
+			"langs": 18,
+			"views": 16446,
+			"so": null,
+			"links": null
+		},
+		"ubuntu-gnome": {
+			"langs": 18,
+			"views": 9024,
+			"so": null,
+			"links": null
+		},
+		"astra-linux": {
+			"langs": 17,
+			"views": 47082,
+			"so": null,
+			"links": null
+		},
+		"systemrescue": {
+			"langs": 17,
+			"views": 11334,
+			"so": null,
+			"links": null
+		},
+		"blag-linux-and-gnu": {
+			"langs": 17,
+			"views": 2496,
+			"so": null,
+			"links": null
+		},
+		"archbang": {
+			"langs": 17,
+			"views": 8976,
+			"so": null,
+			"links": null
+		},
+		"nova": {
+			"langs": 17,
+			"views": 9942,
+			"so": null,
+			"links": null
+		},
+		"crux": {
+			"langs": 17,
+			"views": 26682,
+			"so": null,
+			"links": null
+		},
+		"chakra-linux": {
+			"langs": 17,
+			"views": 2982,
+			"so": null,
+			"links": null
+		},
+		"cachyos": {
+			"langs": 17,
+			"views": 55854,
+			"so": null,
+			"links": null
+		},
+		"gentoo": {
+			"langs": 58,
+			"views": 139488,
+			"so": null,
+			"links": null
+		},
+		"puppy": {
+			"langs": 41,
+			"views": 52134,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,322 @@
+{
+	"set": "browser-engines",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"webkit": {
+			"langs": 39,
+			"views": 109020,
+			"so": 7420,
+			"links": null
+		},
+		"blink": {
+			"langs": 27,
+			"views": 67248,
+			"so": null,
+			"links": null
+		},
+		"servo": {
+			"langs": 18,
+			"views": 35298,
+			"so": 297,
+			"links": null
+		},
+		"khtml": {
+			"langs": 28,
+			"views": 25662,
+			"so": null,
+			"links": null
+		},
+		"tkhtml": {
+			"langs": 3,
+			"views": 1176,
+			"so": null,
+			"links": null
+		},
+		"libweb": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"goanna": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"mariner": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"flow": {
+			"langs": 2,
+			"views": 7014,
+			"so": null,
+			"links": null
+		},
+		"trident": {
+			"langs": 24,
+			"views": 11730,
+			"so": 120,
+			"links": null
+		},
+		"edgehtml": {
+			"langs": 13,
+			"views": 11598,
+			"so": null,
+			"links": null
+		},
+		"presto": {
+			"langs": 18,
+			"views": 13158,
+			"so": null,
+			"links": null
+		},
+		"tasman": {
+			"langs": 12,
+			"views": 2046,
+			"so": null,
+			"links": null
+		},
+		"v8": {
+			"langs": 31,
+			"views": 51972,
+			"so": 3076,
+			"links": null
+		},
+		"spidermonkey": {
+			"langs": 16,
+			"views": 23562,
+			"so": 314,
+			"links": null
+		},
+		"javascriptcore": {
+			"langs": 5,
+			"views": 8232,
+			"so": 336,
+			"links": null
+		},
+		"chakra": {
+			"langs": 6,
+			"views": 6306,
+			"so": null,
+			"links": null
+		},
+		"chakra-ie": {
+			"langs": 8,
+			"views": 3372,
+			"so": null,
+			"links": null
+		},
+		"nashorn": {
+			"langs": 9,
+			"views": 5658,
+			"so": 720,
+			"links": null
+		},
+		"graaljs": {
+			"langs": 1,
+			"views": 24,
+			"so": 69,
+			"links": null
+		},
+		"jerryscript": {
+			"langs": 3,
+			"views": 1074,
+			"so": null,
+			"links": null
+		},
+		"kjs": {
+			"langs": 9,
+			"views": 522,
+			"so": null,
+			"links": null
+		},
+		"jscript": {
+			"langs": 27,
+			"views": 15822,
+			"so": 1175,
+			"links": null
+		},
+		"jscript-net": {
+			"langs": 9,
+			"views": 2994,
+			"so": 97,
+			"links": null
+		},
+		"carakan": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"qtscript": {
+			"langs": 6,
+			"views": 2610,
+			"so": null,
+			"links": null
+		},
+		"espruino": {
+			"langs": 2,
+			"views": 2634,
+			"so": null,
+			"links": null
+		},
+		"quickjs": {
+			"langs": 0,
+			"views": null,
+			"so": 15,
+			"links": null
+		},
+		"mujs": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hermes": {
+			"langs": null,
+			"views": null,
+			"so": 22,
+			"links": null
+		},
+		"duktape": {
+			"langs": null,
+			"views": null,
+			"so": 96,
+			"links": null
+		},
+		"xs": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"libjs": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"v4": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"escargot": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"otto": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"goja": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"boa-js": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"kiesel": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"engine262": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"mocha": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"linear-a": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"linear-b": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"futhark": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"epimetheus": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"narcissus": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"scriptease": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"gecko": {
+			"langs": 41,
+			"views": 81384,
+			"so": null,
+			"links": null
+		},
+		"rhino": {
+			"langs": 14,
+			"views": 7704,
+			"so": null,
+			"links": null
+		},
+		"tamarin": {
+			"langs": 9,
+			"views": 2112,
+			"so": null,
+			"links": null
+		},
+		"netsurf": {
+			"langs": 15,
+			"views": 24096,
+			"so": null,
+			"links": null
+		},
+		"netfront": {
+			"langs": 12,
+			"views": 7500,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,2490 @@
+{
+	"prompt": "s-games-console",
+	"revision": 2,
+	"answers": [
+		{
+			"id": "nintendo-switch",
+			"signals": {
+				"panel": 1,
+				"views": 0.988636,
+				"langs": 0.963068
+			},
+			"composite": 0.991578,
+			"rank": 0,
+			"share": 0.26533,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "playstation-5",
+			"signals": {
+				"panel": 0.994318,
+				"views": 1,
+				"langs": 0.954545
+			},
+			"composite": 0.990642,
+			"rank": 1,
+			"share": 0.129777,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "playstation-4",
+			"signals": {
+				"panel": 0.988636,
+				"views": 0.977273,
+				"langs": 0.991477
+			},
+			"composite": 0.987617,
+			"rank": 2,
+			"share": 0.081025,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "playstation-2",
+			"signals": {
+				"panel": 0.980114,
+				"views": 0.982955,
+				"langs": 0.977273
+			},
+			"composite": 0.981083,
+			"rank": 3,
+			"share": 0.056992,
+			"auto": 1,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "wii",
+			"signals": {
+				"panel": 0.980114,
+				"views": 0.9375,
+				"langs": 1
+			},
+			"composite": 0.980582,
+			"rank": 4,
+			"share": 0.043033,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "xbox-360",
+			"signals": {
+				"panel": 0.948864,
+				"views": 0.960227,
+				"langs": 0.991477
+			},
+			"composite": 0.971006,
+			"rank": 5,
+			"share": 0.034059,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "playstation-3",
+			"signals": {
+				"panel": 0.9375,
+				"views": 0.971591,
+				"langs": 0.982955
+			},
+			"composite": 0.965642,
+			"rank": 6,
+			"share": 0.027876,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "playstation",
+			"signals": {
+				"panel": 0.963068,
+				"views": 0.965909,
+				"langs": 0.963068
+			},
+			"composite": 0.964505,
+			"rank": 7,
+			"share": 0.023395,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "nes",
+			"signals": {
+				"panel": 0.963068,
+				"views": 0.948864,
+				"langs": 0.946023
+			},
+			"composite": 0.957336,
+			"rank": 8,
+			"share": 0.020022,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "xbox",
+			"signals": {
+				"panel": 0.971591,
+				"views": 0.875,
+				"langs": 0.946023
+			},
+			"composite": 0.947493,
+			"rank": 9,
+			"share": 0.017404,
+			"auto": 2,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "xbox-one",
+			"signals": {
+				"panel": 0.920455,
+				"views": 0.926136,
+				"langs": 0.971591
+			},
+			"composite": 0.945388,
+			"rank": 10,
+			"share": 0.015323,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nintendo-switch-2",
+			"signals": {
+				"panel": 0.909091,
+				"views": 0.994318,
+				"langs": 0.835227
+			},
+			"composite": 0.94004,
+			"rank": 11,
+			"share": 0.013635,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "nintendo-64",
+			"signals": {
+				"panel": 0.954545,
+				"views": 0.903409,
+				"langs": 0.920455
+			},
+			"composite": 0.938402,
+			"rank": 12,
+			"share": 0.012242,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "xbox-series-x-and-s",
+			"signals": {
+				"panel": 0.926136,
+				"views": 0.954545,
+				"langs": 0.857955
+			},
+			"composite": 0.929278,
+			"rank": 13,
+			"share": 0.011076,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "game-boy",
+			"signals": {
+				"panel": 0.943182,
+				"views": 0.909091,
+				"langs": 0.900568
+			},
+			"composite": 0.929144,
+			"rank": 14,
+			"share": 0.010089,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nintendo-ds",
+			"signals": {
+				"panel": 0.914773,
+				"views": 0.931818,
+				"langs": 0.934659
+			},
+			"composite": 0.927523,
+			"rank": 15,
+			"share": 0.009244,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "playstation-portable",
+			"signals": {
+				"panel": 0.894886,
+				"views": 0.943182,
+				"langs": 0.934659
+			},
+			"composite": 0.925869,
+			"rank": 16,
+			"share": 0.008513,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "snes",
+			"signals": {
+				"panel": 0.931818,
+				"views": 0.914773,
+				"langs": 0.911932
+			},
+			"composite": 0.925033,
+			"rank": 17,
+			"share": 0.007875,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gamecube",
+			"signals": {
+				"panel": 0.883523,
+				"views": 0.897727,
+				"langs": 0.926136
+			},
+			"composite": 0.90625,
+			"rank": 18,
+			"share": 0.007316,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "nintendo-3ds",
+			"signals": {
+				"panel": 0.894886,
+				"views": 0.920455,
+				"langs": 0.869318
+			},
+			"composite": 0.90361,
+			"rank": 19,
+			"share": 0.006821,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "game-boy-advance",
+			"signals": {
+				"panel": 0.883523,
+				"views": 0.892045,
+				"langs": 0.883523
+			},
+			"composite": 0.887834,
+			"rank": 20,
+			"share": 0.006381,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "wii-u",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.869318,
+				"langs": 0.911932
+			},
+			"composite": 0.885378,
+			"rank": 21,
+			"share": 0.005988,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sega-genesis",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.886364,
+				"langs": 0.892045
+			},
+			"composite": 0.879646,
+			"rank": 22,
+			"share": 0.005634,
+			"auto": 3,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "dreamcast",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.880682,
+				"langs": 0.869318
+			},
+			"composite": 0.871324,
+			"rank": 23,
+			"share": 0.005315,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "sega-saturn",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.857955,
+				"langs": 0.883523
+			},
+			"composite": 0.869836,
+			"rank": 24,
+			"share": 0.005025,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "playstation-vita",
+			"signals": {
+				"panel": 0.829545,
+				"views": 0.863636,
+				"langs": 0.900568
+			},
+			"composite": 0.869569,
+			"rank": 25,
+			"share": 0.004762,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "steam-deck",
+			"signals": {
+				"panel": 0.903409,
+				"views": 0.852273,
+				"langs": 0.727273
+			},
+			"composite": 0.86387,
+			"rank": 26,
+			"share": 0.004521,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "game-boy-color",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.835227,
+				"langs": 0.869318
+			},
+			"composite": 0.858556,
+			"rank": 27,
+			"share": 0.004301,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "atari-2600",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.840909,
+				"langs": 0.852273
+			},
+			"composite": 0.853509,
+			"rank": 28,
+			"share": 0.004098,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "virtual-boy",
+			"signals": {
+				"panel": 0.857955,
+				"views": 0.801136,
+				"langs": 0.784091
+			},
+			"composite": 0.834091,
+			"rank": 29,
+			"share": 0.003911,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "apple-tv",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.846591,
+				"langs": 0.846591
+			},
+			"composite": 0.813837,
+			"rank": 30,
+			"share": 0.003738,
+			"auto": 3,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "game-and-watch",
+			"signals": {
+				"panel": 0.803977,
+				"views": 0.806818,
+				"langs": 0.823864
+			},
+			"composite": 0.813803,
+			"rank": 31,
+			"share": 0.003578,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "game-gear",
+			"signals": {
+				"panel": 0.818182,
+				"views": 0.789773,
+				"langs": 0.8125
+			},
+			"composite": 0.811397,
+			"rank": 32,
+			"share": 0.00343,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "atari-jaguar",
+			"signals": {
+				"panel": 0.803977,
+				"views": 0.778409,
+				"langs": 0.818182
+			},
+			"composite": 0.805314,
+			"rank": 33,
+			"share": 0.003291,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "master-system",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.823864,
+				"langs": 0.835227
+			},
+			"composite": 0.803877,
+			"rank": 34,
+			"share": 0.003162,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "magnavox-odyssey",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.795455,
+				"langs": 0.835227
+			},
+			"composite": 0.798028,
+			"rank": 35,
+			"share": 0.003042,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "turbografx-16",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.818182,
+				"langs": 0.764205
+			},
+			"composite": 0.785896,
+			"rank": 36,
+			"share": 0.002929,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "snes-classic-edition",
+			"signals": {
+				"panel": 0.829545,
+				"views": 0.755682,
+				"langs": 0.642045
+			},
+			"composite": 0.783456,
+			"rank": 37,
+			"share": 0.002823,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "3do",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.772727,
+				"langs": 0.792614
+			},
+			"composite": 0.773546,
+			"rank": 38,
+			"share": 0.002723,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nes-classic-edition",
+			"signals": {
+				"panel": 0.829545,
+				"views": 0.670455,
+				"langs": 0.642045
+			},
+			"composite": 0.765909,
+			"rank": 39,
+			"share": 0.00263,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "amazon-fire-tv",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.8125,
+				"langs": 0.642045
+			},
+			"composite": 0.762901,
+			"rank": 40,
+			"share": 0.002541,
+			"auto": 4,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "neo-geo",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.784091,
+				"langs": 0.727273
+			},
+			"composite": 0.762567,
+			"rank": 41,
+			"share": 0.002458,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "intellivision",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.767045,
+				"langs": 0.764205
+			},
+			"composite": 0.760027,
+			"rank": 42,
+			"share": 0.002379,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "n-gage",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.698864,
+				"langs": 0.792614
+			},
+			"composite": 0.758339,
+			"rank": 43,
+			"share": 0.002305,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "atari-lynx",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.721591,
+				"langs": 0.778409
+			},
+			"composite": 0.756417,
+			"rank": 44,
+			"share": 0.002234,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "colecovision",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.75,
+				"langs": 0.764205
+			},
+			"composite": 0.755665,
+			"rank": 45,
+			"share": 0.002167,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "atari-7800",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.744318,
+				"langs": 0.801136
+			},
+			"composite": 0.750134,
+			"rank": 46,
+			"share": 0.002104,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "atari-5200",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.715909,
+				"langs": 0.806818
+			},
+			"composite": 0.746925,
+			"rank": 47,
+			"share": 0.002043,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "cd-i",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.732955,
+				"langs": 0.704545
+			},
+			"composite": 0.737216,
+			"rank": 48,
+			"share": 0.001985,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "ouya",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.727273,
+				"langs": 0.727273
+			},
+			"composite": 0.712299,
+			"rank": 49,
+			"share": 0.001931,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rog-ally",
+			"signals": {
+				"panel": 0.8125,
+				"views": 0.664773,
+				"langs": 0.369318
+			},
+			"composite": 0.709091,
+			"rank": 50,
+			"share": 0.001878,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "playstation-classic",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.681818,
+				"langs": 0.582386
+			},
+			"composite": 0.706568,
+			"rank": 51,
+			"share": 0.001828,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "nvidia-shield-tv",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.738636,
+				"langs": 0.448864
+			},
+			"composite": 0.696273,
+			"rank": 52,
+			"share": 0.001781,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "steam-machine",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.829545,
+				"langs": 0.161932
+			},
+			"composite": 0.692447,
+			"rank": 53,
+			"share": 0.001735,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "vectrex",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.613636,
+				"langs": 0.727273
+			},
+			"composite": 0.688904,
+			"rank": 54,
+			"share": 0.001692,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "genesis-mini",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.659091,
+				"langs": 0.488636
+			},
+			"composite": 0.686447,
+			"rank": 55,
+			"share": 0.00165,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pippin",
+			"signals": {
+				"panel": 0.619318,
+				"views": 0.704545,
+				"langs": 0.704545
+			},
+			"composite": 0.676471,
+			"rank": 56,
+			"share": 0.00161,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "wonderswan",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.761364,
+				"langs": 0.727273
+			},
+			"composite": 0.67246,
+			"rank": 57,
+			"share": 0.001571,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "playdate",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.647727,
+				"langs": 0.392045
+			},
+			"composite": 0.668199,
+			"rank": 58,
+			"share": 0.001535,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sg-1000",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.710227,
+				"langs": 0.75
+			},
+			"composite": 0.662266,
+			"rank": 59,
+			"share": 0.001499,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "sega-nomad",
+			"signals": {
+				"panel": 0.619318,
+				"views": 0.585227,
+				"langs": 0.704545
+			},
+			"composite": 0.651905,
+			"rank": 60,
+			"share": 0.001465,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "amiga-cd32",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.596591,
+				"langs": 0.764205
+			},
+			"composite": 0.645471,
+			"rank": 61,
+			"share": 0.001432,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "xperia-play",
+			"signals": {
+				"panel": 0.642045,
+				"views": 0.602273,
+				"langs": 0.582386
+			},
+			"composite": 0.624031,
+			"rank": 62,
+			"share": 0.001401,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "fairchild-channel-f",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.653409,
+				"langs": 0.690341
+			},
+			"composite": 0.622844,
+			"rank": 63,
+			"share": 0.001371,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "rog-xbox-ally",
+			"signals": {
+				"panel": 0.659091,
+				"views": 0.676136,
+				"langs": 0.28125
+			},
+			"composite": 0.605481,
+			"rank": 64,
+			"share": 0.001341,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "atari-vcs",
+			"signals": {
+				"panel": 0.642045,
+				"views": 0.579545,
+				"langs": 0.488636
+			},
+			"composite": 0.60391,
+			"rank": 65,
+			"share": 0.001313,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "color-tv-game",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.693182,
+				"langs": 0.744318
+			},
+			"composite": 0.601838,
+			"rank": 66,
+			"share": 0.001286,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "legion-go",
+			"signals": {
+				"panel": 0.747159,
+				"views": 0.551136,
+				"langs": 0.088068
+			},
+			"composite": 0.598245,
+			"rank": 67,
+			"share": 0.00126,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "gizmondo",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.522727,
+				"langs": 0.681818
+			},
+			"composite": 0.591979,
+			"rank": 68,
+			"share": 0.001235,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pokemon-mini",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.545455,
+				"langs": 0.670455
+			},
+			"composite": 0.591377,
+			"rank": 69,
+			"share": 0.00121,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "v-smile",
+			"signals": {
+				"panel": 0.659091,
+				"views": 0.590909,
+				"langs": 0.3125
+			},
+			"composite": 0.587968,
+			"rank": 70,
+			"share": 0.001187,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "odyssey-2",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.5625,
+				"langs": 0.642045
+			},
+			"composite": 0.581684,
+			"rank": 71,
+			"share": 0.001164,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "microvision",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.477273,
+				"langs": 0.670455
+			},
+			"composite": 0.57734,
+			"rank": 72,
+			"share": 0.001142,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "atari-flashback",
+			"signals": {
+				"panel": 0.659091,
+				"views": 0.465909,
+				"langs": 0.369318
+			},
+			"composite": 0.571591,
+			"rank": 73,
+			"share": 0.00112,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cdtv",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.403409,
+				"langs": 0.690341
+			},
+			"composite": 0.571374,
+			"rank": 74,
+			"share": 0.001099,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "playstation-tv",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.607955,
+				"langs": 0.582386
+			},
+			"composite": 0.570989,
+			"rank": 75,
+			"share": 0.001079,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sega-pico",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.625,
+				"langs": 0.522727
+			},
+			"composite": 0.569786,
+			"rank": 76,
+			"share": 0.00106,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pocketstation",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.630682,
+				"langs": 0.670455
+			},
+			"composite": 0.569619,
+			"rank": 77,
+			"share": 0.001041,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "leapster",
+			"signals": {
+				"panel": 0.681818,
+				"views": 0.539773,
+				"langs": 0.161932
+			},
+			"composite": 0.566945,
+			"rank": 78,
+			"share": 0.001023,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "evercade",
+			"signals": {
+				"panel": 0.619318,
+				"views": 0.636364,
+				"langs": 0.198864
+			},
+			"composite": 0.55869,
+			"rank": 79,
+			"share": 0.001005,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "game-com",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.619318,
+				"langs": 0.448864
+			},
+			"composite": 0.554746,
+			"rank": 80,
+			"share": 0.000988,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "neo-geo-pocket",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.573864,
+				"langs": 0.539773
+			},
+			"composite": 0.546725,
+			"rank": 81,
+			"share": 0.000971,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "coleco-telstar",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.454545,
+				"langs": 0.610795
+			},
+			"composite": 0.544936,
+			"rank": 82,
+			"share": 0.000955,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "dendy",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.556818,
+				"langs": 0.556818
+			},
+			"composite": 0.540909,
+			"rank": 83,
+			"share": 0.000939,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "analogue-pocket",
+			"signals": {
+				"panel": 0.619318,
+				"views": 0.505682,
+				"langs": 0.232955
+			},
+			"composite": 0.532286,
+			"rank": 84,
+			"share": 0.000924,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nex-playground",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.6875,
+				"langs": 0.088068
+			},
+			"composite": 0.529813,
+			"rank": 85,
+			"share": 0.000909,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "pc-fx",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.568182,
+				"langs": 0.642045
+			},
+			"composite": 0.528576,
+			"rank": 86,
+			"share": 0.000894,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ique-player",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.642045,
+				"langs": 0.610795
+			},
+			"composite": 0.524599,
+			"rank": 87,
+			"share": 0.00088,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "neo-geo-cd",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.517045,
+				"langs": 0.488636
+			},
+			"composite": 0.509559,
+			"rank": 88,
+			"share": 0.000866,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "turboexpress",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.528409,
+				"langs": 0.420455
+			},
+			"composite": 0.504078,
+			"rank": 89,
+			"share": 0.000853,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "zeebo",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.534091,
+				"langs": 0.642045
+			},
+			"composite": 0.489739,
+			"rank": 90,
+			"share": 0.00084,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "msi-claw",
+			"signals": {
+				"panel": 0.619318,
+				"views": 0.380682,
+				"langs": 0.127841
+			},
+			"composite": 0.489238,
+			"rank": 91,
+			"share": 0.000827,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nvidia-shield-portable",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.363636,
+				"langs": 0.488636
+			},
+			"composite": 0.475418,
+			"rank": 92,
+			"share": 0.000815,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "watara-supervision",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.386364,
+				"langs": 0.448864
+			},
+			"composite": 0.473546,
+			"rank": 93,
+			"share": 0.000803,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "commodore-64-games-system",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.4375,
+				"langs": 0.545455
+			},
+			"composite": 0.471758,
+			"rank": 94,
+			"share": 0.000791,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "fm-towns-marty",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.482955,
+				"langs": 0.610795
+			},
+			"composite": 0.464689,
+			"rank": 95,
+			"share": 0.00078,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gp2x",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.318182,
+				"langs": 0.642045
+			},
+			"composite": 0.463068,
+			"rank": 96,
+			"share": 0.000769,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "atari-xegs",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.511364,
+				"langs": 0.448864
+			},
+			"composite": 0.460829,
+			"rank": 97,
+			"share": 0.000758,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "home-pong",
+			"signals": {
+				"panel": 0.642045,
+				"views": 0.022727,
+				"langs": 0.258523
+			},
+			"composite": 0.45137,
+			"rank": 98,
+			"share": 0.000747,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "laseractive",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.488636,
+				"langs": 0.448864
+			},
+			"composite": 0.449332,
+			"rank": 99,
+			"share": 0.000737,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gx4000",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.375,
+				"langs": 0.582386
+			},
+			"composite": 0.447042,
+			"rank": 100,
+			"share": 0.000727,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "hyperscan",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.494318,
+				"langs": 0.488636
+			},
+			"composite": 0.443783,
+			"rank": 101,
+			"share": 0.000717,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "cybiko",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.392045,
+				"langs": 0.232955
+			},
+			"composite": 0.439154,
+			"rank": 102,
+			"share": 0.000707,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "nexus-player",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.221591,
+				"langs": 0.420455
+			},
+			"composite": 0.434943,
+			"rank": 103,
+			"share": 0.000698,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "atari-2600-plus",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.471591,
+				"langs": 0.045455
+			},
+			"composite": 0.424649,
+			"rank": 104,
+			"share": 0.000688,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pandora",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.25,
+				"langs": 0.522727
+			},
+			"composite": 0.422594,
+			"rank": 105,
+			"share": 0.000679,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "bally-astrocade",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.051136,
+				"langs": 0.522727
+			},
+			"composite": 0.420956,
+			"rank": 106,
+			"share": 0.00067,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "ayn-odin",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.409091,
+				"langs": 0.088068
+			},
+			"composite": 0.4188,
+			"rank": 107,
+			"share": 0.000662,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "polymega",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.420455,
+				"langs": 0.045455
+			},
+			"composite": 0.414121,
+			"rank": 108,
+			"share": 0.000653,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "casio-loopy",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.431818,
+				"langs": 0.582386
+			},
+			"composite": 0.394168,
+			"rank": 109,
+			"share": 0.000645,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "nuon",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.460227,
+				"langs": 0.28125
+			},
+			"composite": 0.39238,
+			"rank": 110,
+			"share": 0.000637,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "arcadia-2001",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.346591,
+				"langs": 0.610795
+			},
+			"composite": 0.389823,
+			"rank": 111,
+			"share": 0.000629,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "playdia",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.397727,
+				"langs": 0.582386
+			},
+			"composite": 0.387149,
+			"rank": 112,
+			"share": 0.000621,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gp32",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.357955,
+				"langs": 0.488636
+			},
+			"composite": 0.382186,
+			"rank": 113,
+			"share": 0.000614,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gpd-win",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.414773,
+				"langs": 0.258523
+			},
+			"composite": 0.380615,
+			"rank": 114,
+			"share": 0.000606,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "r-zone",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.443182,
+				"langs": 0.34375
+			},
+			"composite": 0.380013,
+			"rank": 115,
+			"share": 0.000599,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "logitech-g-cloud",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.232955,
+				"langs": 0.045455
+			},
+			"composite": 0.375518,
+			"rank": 116,
+			"share": 0.000592,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "rca-studio-ii",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.352273,
+				"langs": 0.556818
+			},
+			"composite": 0.365909,
+			"rank": 117,
+			"share": 0.000585,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "leaptv",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.136364,
+				"langs": 0.088068
+			},
+			"composite": 0.36265,
+			"rank": 118,
+			"share": 0.000578,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pegasus",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.448864,
+				"langs": 0.127841
+			},
+			"composite": 0.361364,
+			"rank": 119,
+			"share": 0.000571,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gp2x-wiz",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.164773,
+				"langs": 0.488636
+			},
+			"composite": 0.360194,
+			"rank": 120,
+			"share": 0.000565,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "gamestick",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.238636,
+				"langs": 0.392045
+			},
+			"composite": 0.359525,
+			"rank": 121,
+			"share": 0.000558,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "anbernic-rg35xxsp",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.147727,
+				"langs": 0.045455
+			},
+			"composite": 0.357971,
+			"rank": 122,
+			"share": 0.000552,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "tapwave-zodiac",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.329545,
+				"langs": 0.448864
+			},
+			"composite": 0.357854,
+			"rank": 123,
+			"share": 0.000546,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "supergrafx",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.5,
+				"langs": 0.392045
+			},
+			"composite": 0.352139,
+			"rank": 124,
+			"share": 0.00054,
+			"auto": 6,
+			"flags": [
+				"pick?"
+			],
+			"level": 6
+		},
+		{
+			"id": "neo-geo-x",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.426136,
+				"langs": 0.3125
+			},
+			"composite": 0.348463,
+			"rank": 125,
+			"share": 0.000534,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "ayaneo-2",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.090909,
+				"langs": 0.045455
+			},
+			"composite": 0.346273,
+			"rank": 126,
+			"share": 0.000528,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "pv-1000",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.255682,
+				"langs": 0.556818
+			},
+			"composite": 0.346023,
+			"rank": 127,
+			"share": 0.000522,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "neo-geo-mini",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.022727,
+				"langs": 0.088068
+			},
+			"composite": 0.339255,
+			"rank": 128,
+			"share": 0.000517,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "cassette-vision",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.284091,
+				"langs": 0.522727
+			},
+			"composite": 0.336029,
+			"rank": 129,
+			"share": 0.000511,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "chromecast-ultra",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.022727,
+				"langs": 0.011364
+			},
+			"composite": 0.326621,
+			"rank": 130,
+			"share": 0.000506,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "onlive-game-system",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.022727,
+				"langs": 0.011364
+			},
+			"composite": 0.326621,
+			"rank": 131,
+			"share": 0.0005,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "thec64",
+			"signals": {
+				"panel": 0.508523,
+				"views": 0.022727,
+				"langs": 0.011364
+			},
+			"composite": 0.326621,
+			"rank": 132,
+			"share": 0.000495,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "retroid-pocket-2",
+			"signals": {
+				"panel": 0.389205,
+				"views": 0.301136,
+				"langs": 0.088068
+			},
+			"composite": 0.321474,
+			"rank": 133,
+			"share": 0.00049,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "v-flash",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.369318,
+				"langs": 0.3125
+			},
+			"composite": 0.319719,
+			"rank": 134,
+			"share": 0.000485,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "dingoo-a320",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.193182,
+				"langs": 0.420455
+			},
+			"composite": 0.316578,
+			"rank": 135,
+			"share": 0.00048,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "adventure-vision",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.176136,
+				"langs": 0.522727
+			},
+			"composite": 0.313803,
+			"rank": 136,
+			"share": 0.000475,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "rdi-halcyon",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.272727,
+				"langs": 0.369318
+			},
+			"composite": 0.309191,
+			"rank": 137,
+			"share": 0.00047,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "arduboy",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.261364,
+				"langs": 0.198864
+			},
+			"composite": 0.302924,
+			"rank": 138,
+			"share": 0.000465,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "leapfrog-didj",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.289773,
+				"langs": 0.161932
+			},
+			"composite": 0.302691,
+			"rank": 139,
+			"share": 0.000461,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "super-acan",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.3125,
+				"langs": 0.40625
+			},
+			"composite": 0.287751,
+			"rank": 140,
+			"share": 0.000456,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "super-cassette-vision",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.340909,
+				"langs": 0.369318
+			},
+			"composite": 0.276437,
+			"rank": 141,
+			"share": 0.000452,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "interton-vc-4000",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.142045,
+				"langs": 0.448864
+			},
+			"composite": 0.27246,
+			"rank": 142,
+			"share": 0.000447,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "anbernic-rg351",
+			"signals": {
+				"panel": 0.34375,
+				"views": 0.153409,
+				"langs": 0.127841
+			},
+			"composite": 0.269001,
+			"rank": 143,
+			"share": 0.000443,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "apf-mp1000",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.210227,
+				"langs": 0.40625
+			},
+			"composite": 0.266695,
+			"rank": 144,
+			"share": 0.000439,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "action-max",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.306818,
+				"langs": 0.34375
+			},
+			"composite": 0.257537,
+			"rank": 145,
+			"share": 0.000435,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "mega-duck",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.323864,
+				"langs": 0.3125
+			},
+			"composite": 0.249933,
+			"rank": 146,
+			"share": 0.000431,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "vtech-socrates",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.335227,
+				"langs": 0.258523
+			},
+			"composite": 0.246791,
+			"rank": 147,
+			"share": 0.000426,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "game-pocket-computer",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.181818,
+				"langs": 0.369318
+			},
+			"composite": 0.243683,
+			"rank": 148,
+			"share": 0.000422,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gameking",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.198864,
+				"langs": 0.258523
+			},
+			"composite": 0.242497,
+			"rank": 149,
+			"share": 0.000419,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gamate",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.278409,
+				"langs": 0.3125
+			},
+			"composite": 0.237166,
+			"rank": 150,
+			"share": 0.000415,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "creativision",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.267045,
+				"langs": 0.3125
+			},
+			"composite": 0.234826,
+			"rank": 151,
+			"share": 0.000411,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "game-master",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.204545,
+				"langs": 0.198864
+			},
+			"composite": 0.230431,
+			"rank": 152,
+			"share": 0.000407,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "super-vision-8000",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.170455,
+				"langs": 0.34375
+			},
+			"composite": 0.229462,
+			"rank": 153,
+			"share": 0.000403,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "thumby",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.119318,
+				"langs": 0.088068
+			},
+			"composite": 0.22861,
+			"rank": 154,
+			"share": 0.0004,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gpd-xd",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.159091,
+				"langs": 0.232955
+			},
+			"composite": 0.226688,
+			"rank": 155,
+			"share": 0.000396,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "anbernic-rg552",
+			"signals": {
+				"panel": 0.301136,
+				"views": 0.068182,
+				"langs": 0.127841
+			},
+			"composite": 0.224632,
+			"rank": 156,
+			"share": 0.000393,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "videopac-g7400",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.295455,
+				"langs": 0.232955
+			},
+			"composite": 0.22246,
+			"rank": 157,
+			"share": 0.000389,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "entex-select-a-game",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.125,
+				"langs": 0.34375
+			},
+			"composite": 0.220104,
+			"rank": 158,
+			"share": 0.000386,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "game-wave",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.244318,
+				"langs": 0.28125
+			},
+			"composite": 0.215625,
+			"rank": 159,
+			"share": 0.000383,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "advanced-programmable-video-system",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.215909,
+				"langs": 0.28125
+			},
+			"composite": 0.209776,
+			"rank": 160,
+			"share": 0.000379,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mojo",
+			"signals": {
+				"panel": 0.247159,
+				"views": 0.082386,
+				"langs": 0.198864
+			},
+			"composite": 0.205281,
+			"rank": 161,
+			"share": 0.000376,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "caanoo",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.102273,
+				"langs": 0.3125
+			},
+			"composite": 0.200902,
+			"rank": 162,
+			"share": 0.000373,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "terebikko",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.227273,
+				"langs": 0.198864
+			},
+			"composite": 0.182353,
+			"rank": 163,
+			"share": 0.00037,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tv-boy",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.130682,
+				"langs": 0.232955
+			},
+			"composite": 0.169786,
+			"rank": 164,
+			"share": 0.000366,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "view-master-interactive-vision",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.1875,
+				"langs": 0.161932
+			},
+			"composite": 0.15615,
+			"rank": 165,
+			"share": 0.000363,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "gcw-zero",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.113636,
+				"langs": 0.198864
+			},
+			"composite": 0.150434,
+			"rank": 166,
+			"share": 0.00036,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "palmtex",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.096591,
+				"langs": 0.198864
+			},
+			"composite": 0.146925,
+			"rank": 167,
+			"share": 0.000357,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "digi-casse",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.082386,
+				"langs": 0.161932
+			},
+			"composite": 0.126838,
+			"rank": 168,
+			"share": 0.000354,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "design-master-senshi",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.056818,
+				"langs": 0.161932
+			},
+			"composite": 0.121574,
+			"rank": 169,
+			"share": 0.000351,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "video-challenger",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.107955,
+				"langs": 0.127841
+			},
+			"composite": 0.11626,
+			"rank": 170,
+			"share": 0.000349,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "video-information-system",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.022727,
+				"langs": 0.127841
+			},
+			"composite": 0.098713,
+			"rank": 171,
+			"share": 0.000346,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "game-gadget",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.073864,
+				"langs": 0.088068
+			},
+			"composite": 0.095872,
+			"rank": 172,
+			"share": 0.000343,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "tecno-pocket-go",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.0625,
+				"langs": 0.045455
+			},
+			"composite": 0.086514,
+			"rank": 173,
+			"share": 0.00034,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pece",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.022727,
+				"langs": 0.045455
+			},
+			"composite": 0.078326,
+			"rank": 174,
+			"share": 0.000338,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "advanced-pico-beena",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.022727,
+				"langs": 0.011364
+			},
+			"composite": 0.072711,
+			"rank": 175,
+			"share": 0.000335,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "cps-changer",
+			"signals": {
+				"panel": 0.105114,
+				"views": 0.022727,
+				"langs": 0.011364
+			},
+			"composite": 0.072711,
+			"rank": 176,
+			"share": 0.000332,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

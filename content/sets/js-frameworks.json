@@ -1,0 +1,1214 @@
+{
+	"id": "js-frameworks",
+	"title": "JavaScript frameworks and libraries",
+	"rule": "curated",
+	"scope": "A JavaScript framework or library for building web pages or web applications, past or present, that English Wikipedia's Comparison of JavaScript-based web frameworks or List of JavaScript libraries names as a front-end, widget, DOM, mobile-web or web-application tool, or that its own article calls one; not chart, test, build or utility libraries, runtimes or languages.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "react",
+			"label": "React",
+			"wikidata": "Q19399674",
+			"aliases": [
+				"React.js"
+			],
+			"explain": {
+				"hard": "Redraws a virtual DOM on every change and applies only the computed differences to the page, so you write as if everything re-renders"
+			},
+			"link": "https://en.wikipedia.org/wiki/React_(software)",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "React (software)",
+				"so": "reactjs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "angular",
+			"label": "Angular",
+			"wikidata": "Q28925578",
+			"aliases": [
+				"Angular 2"
+			],
+			"explain": {
+				"hard": "A complete rewrite by the AngularJS team in TypeScript, so it replaced the old framework instead of upgrading it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Angular_(web_framework)",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Angular (web framework)",
+				"so": "angular"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "angularjs",
+			"label": "AngularJS",
+			"wikidata": "Q2849803",
+			"aliases": [
+				"Angular 1"
+			],
+			"explain": {
+				"hard": "Google's original Angular, now discontinued, which structured single-page apps around client-side MVC and MVVM patterns"
+			},
+			"link": "https://en.wikipedia.org/wiki/AngularJS",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "AngularJS",
+				"so": "angularjs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "vue",
+			"label": "Vue.js",
+			"wikidata": "Q24589705",
+			"aliases": [
+				"Vue",
+				"Vuee"
+			],
+			"explain": {
+				"hard": "Built by Evan You around an incrementally adaptable design, so it can grow from a few widgets into a whole single-page app"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vue.js",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "Vue.js",
+				"so": "vue.js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "svelte",
+			"label": "Svelte",
+			"wikidata": "Q16863097",
+			"aliases": [
+				"Svelte.js",
+				"SvelteKit"
+			],
+			"explain": {
+				"hard": "Compiles components into code that edits the DOM directly, skipping the virtual DOM that React and Vue carry at run time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Svelte",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Svelte",
+				"so": "svelte"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "jquery",
+			"label": "jQuery",
+			"wikidata": "Q230036",
+			"aliases": [],
+			"explain": {
+				"hard": "Smoothed over DOM traversal, events and Ajax with one short API; as of October 2026, 65% of the top ten million sites used it"
+			},
+			"link": "https://en.wikipedia.org/wiki/JQuery",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "JQuery",
+				"so": "jquery"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "backbone",
+			"label": "Backbone.js",
+			"wikidata": "Q3736988",
+			"aliases": [
+				"Backbone"
+			],
+			"explain": {
+				"hard": "Gives single-page apps models and views that sync with a server over a REST JSON interface, and hard-depends only on Underscore.js"
+			},
+			"link": "https://en.wikipedia.org/wiki/Backbone.js",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Backbone.js",
+				"so": "backbone.js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ember",
+			"label": "Ember.js",
+			"wikidata": "Q13592527",
+			"aliases": [
+				"Ember"
+			],
+			"explain": {
+				"hard": "Built around a component-service pattern for scalable single-page apps; it was SproutCore 2.0 until renamed in December 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ember.js",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Ember.js",
+				"so": "ember.js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sproutcore",
+			"label": "SproutCore",
+			"wikidata": "Q2077440",
+			"aliases": [],
+			"explain": {
+				"hard": "Aimed at web apps that feel like desktop ones, all written in JavaScript; Ember.js is a notable fork of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/SproutCore",
+			"facts": {},
+			"lookup": {
+				"wiki": "SproutCore",
+				"so": "sproutcore"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "knockout",
+			"label": "Knockout",
+			"wikidata": "Q1100240",
+			"aliases": [
+				"Knockout.js"
+			],
+			"explain": {
+				"hard": "Steve Sanderson's standalone take on the MVVM pattern, binding data to the page through view models and templates"
+			},
+			"link": "https://en.wikipedia.org/wiki/Knockout_(web_framework)",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Knockout (web framework)",
+				"so": "knockout.js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mootools",
+			"label": "MooTools",
+			"wikidata": "Q279201",
+			"aliases": [],
+			"explain": {
+				"hard": "A compact, object-oriented framework under the MIT licence whose last stable release, 1.6.0, came in January 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/MooTools",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "MooTools",
+				"so": "mootools"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "prototype-js",
+			"label": "Prototype",
+			"wikidata": "Q746599",
+			"aliases": [
+				"Prototype.js",
+				"Prototype JavaScript Framework"
+			],
+			"explain": {
+				"hard": "Written by Sam Stephenson in 2005 as the Ajax support for Ruby on Rails, and shipped as the single file prototype.js"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prototype_JavaScript_Framework",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Prototype JavaScript Framework",
+				"so": "prototypejs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scriptaculous",
+			"label": "script.aculo.us",
+			"wikidata": "Q309509",
+			"aliases": [],
+			"explain": {
+				"hard": "An extension of Prototype whose pulsate effect makes an element blink"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prototype_JavaScript_Framework#The_$$()_function",
+			"facts": {},
+			"lookup": {
+				"so": "scriptaculous"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dojo",
+			"label": "Dojo",
+			"wikidata": "Q956343",
+			"aliases": [
+				"Dojo Toolkit"
+			],
+			"explain": {
+				"hard": "Started in 2004 by Alex Russell, Dylan Schiemann and others as a modular toolkit for Ajax-based sites and applications"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dojo_(web_framework)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Dojo (web framework)",
+				"so": "dojo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "extjs",
+			"label": "Ext JS",
+			"wikidata": "Q515393",
+			"aliases": [
+				"Sencha Ext JS"
+			],
+			"explain": {
+				"hard": "A component framework with ready-made grids and trees for desktop-style single-page apps, offered under a GPL or a proprietary licence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ext_JS",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Ext JS",
+				"so": "extjs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "qooxdoo",
+			"label": "qooxdoo",
+			"wikidata": "Q1277441",
+			"aliases": [],
+			"explain": {
+				"hard": "Ships its own GUI toolkit and client-server communication, and works with whatever server technology you already have"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qooxdoo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Qooxdoo",
+				"so": "qooxdoo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "enyo",
+			"label": "Enyo",
+			"wikidata": "Q5381465",
+			"aliases": [
+				"Enyo.js"
+			],
+			"explain": {
+				"hard": "Began at Palm, passed to HP, which released it under Apache 2.0, and was later sponsored by LG for TV and mobile apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Enyo_(software)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Enyo (software)",
+				"so": "enyo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gwt",
+			"label": "Google Web Toolkit",
+			"wikidata": "Q79578",
+			"aliases": [
+				"GWT"
+			],
+			"explain": {
+				"hard": "Lets you write a web front end in Java and compiles it to JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Web_Toolkit",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Google Web Toolkit",
+				"so": "gwt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "apache-royale",
+			"label": "Apache Royale",
+			"wikidata": "Q55560080",
+			"aliases": [
+				"Royale",
+				"FlexJS"
+			],
+			"explain": {
+				"hard": "Cross-compiles ActionScript 3 and MXML to JavaScript so Flex-style apps run without Flash; it was called FlexJS until 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Flex#Overview",
+			"facts": {},
+			"lookup": {
+				"wiki": "Apache Flex",
+				"so": "apache-royale"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "htmx",
+			"label": "htmx",
+			"wikidata": "Q109462071",
+			"aliases": [
+				"Htmx.js"
+			],
+			"explain": {
+				"hard": "Adds Ajax behaviour through custom HTML attributes, so a page can update itself without you writing JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/Htmx",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "Htmx",
+				"so": "htmx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "jqwidgets",
+			"label": "jQWidgets",
+			"wikidata": "Q22681953",
+			"aliases": [],
+			"explain": {
+				"hard": "A widget and theme toolkit built on jQuery, with MVVM support and accessibility markup built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/JQWidgets",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "JQWidgets"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "openui5",
+			"label": "OpenUI5",
+			"wikidata": "Q19599503",
+			"aliases": [
+				"UI5",
+				"SAPUI5"
+			],
+			"explain": {
+				"hard": "Began in 2009 as SAP's bid for one consistent look across its apps, freeing the UI from its backend; open sourced in December 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenUI5",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "OpenUI5"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webix",
+			"label": "Webix",
+			"wikidata": "Q18394734",
+			"aliases": [],
+			"explain": {
+				"hard": "A widget-based UI library and framework offered free under the GPL or paid under a commercial licence"
+			},
+			"link": "https://en.wikipedia.org/wiki/Webix",
+			"facts": {},
+			"lookup": {
+				"wiki": "Webix",
+				"so": "webix"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "zk",
+			"label": "ZK",
+			"wikidata": "Q2994520",
+			"aliases": [
+				"ZK Framework"
+			],
+			"explain": {
+				"hard": "A Java framework whose Ajax web interfaces need little hand-written programming from the developer"
+			},
+			"link": "https://en.wikipedia.org/wiki/ZK_(framework)",
+			"facts": {},
+			"lookup": {
+				"wiki": "ZK (framework)",
+				"so": "zk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "nextjs",
+			"label": "Next.js",
+			"wikidata": "Q56062435",
+			"aliases": [
+				"Next"
+			],
+			"explain": {
+				"hard": "Vercel's framework that adds server-side and static rendering to React apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Next.js",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Next.js",
+				"so": "next.js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "react-router",
+			"label": "React Router",
+			"wikidata": "Q125635483",
+			"aliases": [
+				"Remix"
+			],
+			"explain": {
+				"hard": "Merged with the Remix framework in version 7 (2024); Remix added server-side rendering and was pitched as a rival to Next.js"
+			},
+			"link": "https://en.wikipedia.org/wiki/React_Router",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "React Router",
+				"so": "react-router"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "polymer",
+			"label": "Polymer",
+			"wikidata": "Q21463129",
+			"aliases": [
+				"Polymer Project"
+			],
+			"explain": {
+				"hard": "Google's discontinued library for building web apps from Web Components, with LitElement as its announced successor"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polymer_(library)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Polymer (library)",
+				"so": "polymer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "jquery-ui",
+			"label": "jQuery UI",
+			"wikidata": "Q285960",
+			"aliases": [],
+			"explain": {
+				"hard": "A set of widgets, animated effects and themes built on top of jQuery"
+			},
+			"link": "https://en.wikipedia.org/wiki/JQuery_UI",
+			"facts": {},
+			"lookup": {
+				"wiki": "JQuery UI",
+				"so": "jquery-ui"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "jquery-mobile",
+			"label": "jQuery Mobile",
+			"wikidata": "Q1955464",
+			"aliases": [],
+			"explain": {
+				"hard": "A touch-first framework for phones and tablets from the jQuery project team, last stable in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/JQuery_Mobile",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "JQuery Mobile",
+				"so": "jquery-mobile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bootstrap",
+			"label": "Bootstrap",
+			"wikidata": "Q893195",
+			"aliases": [
+				"Twitter Bootstrap"
+			],
+			"explain": {
+				"hard": "A mobile-first CSS kit of ready-made forms, buttons and navigation, with optional JavaScript pieces"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bootstrap_(front-end_framework)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Bootstrap (front-end framework)",
+				"so": "twitter-bootstrap"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "foundation",
+			"label": "Foundation",
+			"wikidata": null,
+			"aliases": [
+				"ZURB Foundation"
+			],
+			"explain": {
+				"hard": "A responsive grid and UI kit begun at ZURB, and kept going by volunteers since 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Foundation_(framework)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Foundation (framework)",
+				"so": "zurb-foundation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "winjs",
+			"label": "WinJS",
+			"wikidata": "Q16689197",
+			"aliases": [
+				"Windows Library for JavaScript"
+			],
+			"explain": {
+				"hard": "Microsoft's library for building Windows Store apps in HTML5 and JavaScript; released under the Apache licence in April 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/WinJS",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "WinJS",
+				"so": "winjs"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "glow",
+			"label": "Glow",
+			"wikidata": "Q5572214",
+			"aliases": [
+				"BBC Glow"
+			],
+			"explain": {
+				"hard": "Made by the BBC, with development from 2007 and a public release under an Apache licence in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Glow_(JavaScript_library)",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Glow (JavaScript library)",
+				"so": "glow"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lively-kernel",
+			"label": "Lively Kernel",
+			"wikidata": "Q6658174",
+			"aliases": [],
+			"explain": {
+				"hard": "Dan Ingalls's web programming environment for desktop-style apps with direct manipulation, running in the browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lively_Kernel",
+			"facts": {},
+			"lookup": {
+				"wiki": "Lively Kernel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yui",
+			"label": "YUI",
+			"wikidata": "Q2300096",
+			"aliases": [
+				"Yahoo User Interface",
+				"YUI Library"
+			],
+			"explain": {
+				"hard": "Yahoo!'s library, begun in 2005 and used on the Yahoo! front page, since discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/YUI_Library",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "YUI Library",
+				"so": "yui"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "echo",
+			"label": "Echo",
+			"wikidata": null,
+			"aliases": [
+				"Echo3"
+			],
+			"explain": {
+				"hard": "NextApp's framework whose Echo3 version lets one codebase run as Java on the server or as JavaScript in the browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Echo_(framework)",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "Echo (framework)",
+				"so": "echo3"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "express",
+			"label": "Express.js",
+			"wikidata": "Q16878131",
+			"aliases": [
+				"Express"
+			],
+			"explain": {
+				"hard": "A back-end framework for Node.js web apps and APIs, which some people call the de facto standard there"
+			},
+			"link": "https://en.wikipedia.org/wiki/Express.js",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Express.js",
+				"so": "express"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "meteor",
+			"label": "Meteor",
+			"wikidata": "Q14246221",
+			"aliases": [
+				"MeteorJS"
+			],
+			"explain": {
+				"hard": "An isomorphic framework that propagates data changes to clients automatically by publish-subscribe, with JavaScript on server and client"
+			},
+			"link": "https://en.wikipedia.org/wiki/Meteor_(web_framework)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Meteor (web framework)",
+				"so": "meteor"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "nuxt",
+			"label": "Nuxt",
+			"wikidata": "Q55641291",
+			"aliases": [
+				"Nuxt.js"
+			],
+			"explain": {
+				"hard": "A full-stack framework built on Vue, Nitro and Vite, inspired by what Next.js does for React"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nuxt",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "Nuxt",
+				"so": "nuxt.js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mochikit",
+			"label": "MochiKit",
+			"wikidata": "Q3293988",
+			"aliases": [],
+			"explain": {
+				"hard": "A light-weight library by Bob Ippolito, first released in 2005, whose last release, 1.5, came in January 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/MochiKit",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "MochiKit",
+				"so": "mochikit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "spry",
+			"label": "Spry",
+			"wikidata": "Q2011281",
+			"aliases": [
+				"Spry framework",
+				"Adobe Spry"
+			],
+			"explain": {
+				"hard": "Adobe's Ajax framework aimed at web designers rather than developers, handed to the community in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Spry_framework",
+			"facts": {},
+			"lookup": {
+				"wiki": "Spry framework",
+				"so": "spry"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "jsrender",
+			"label": "JsRender/JsViews",
+			"wikidata": "Q59165018",
+			"aliases": [
+				"JsRender",
+				"JsViews"
+			],
+			"explain": {
+				"hard": "Pairs JsRender templates with JsViews data binding for single-page apps in the MVVM style"
+			},
+			"link": "https://en.wikipedia.org/wiki/JsRender/JsViews",
+			"facts": {},
+			"lookup": {
+				"wiki": "JsRender/JsViews",
+				"so": "jsrender"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sencha-touch",
+			"label": "Sencha Touch",
+			"wikidata": "Q886130",
+			"aliases": [],
+			"explain": {
+				"hard": "A UI library for the mobile web that lets web apps look and feel native on iOS, Android and more, final release 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sencha_Touch",
+			"facts": {},
+			"lookup": {
+				"wiki": "Sencha Touch",
+				"so": "sencha-touch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "preact",
+			"label": "Preact",
+			"wikidata": "Q117049316",
+			"aliases": [],
+			"explain": {
+				"hard": "A minimal alternative to React that stays compatible with it, while Svelte instead drops the virtual DOM by compiling components away"
+			},
+			"link": "https://en.wikipedia.org/wiki/JavaScript_library#Capabilities_and_Trade-offs_in_Modern_Frameworks",
+			"facts": {},
+			"lookup": {
+				"so": "preact"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "astro",
+			"label": "Astro",
+			"wikidata": "Q114769542",
+			"aliases": [],
+			"explain": {
+				"hard": "Sends static HTML by default and hydrates only the interactive parts, so pages lean less on client-side JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/Single-page_application#Capabilities_and_trade-offs_in_modern_frameworks",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fresh",
+			"label": "Fresh",
+			"wikidata": null,
+			"aliases": [],
+			"explain": {
+				"hard": "Pitched as a newer take on native web standards, it renders pages on the server and ships no runtime overhead to the browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/Single-page_application#Capabilities_and_trade-offs_in_modern_frameworks",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gatsby",
+			"label": "Gatsby",
+			"wikidata": "Q95972615",
+			"aliases": [
+				"GatsbyJS"
+			],
+			"explain": {
+				"hard": "Builds a React site into static pages ahead of time, pulling content in through GraphQL; its company was bought by Netlify in 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gatsby_(software)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Gatsby (software)",
+				"so": "gatsby"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "solid",
+			"label": "SolidJS",
+			"wikidata": "Q114159171",
+			"aliases": [
+				"Solid"
+			],
+			"explain": {
+				"hard": "A JavaScript framework that supports reactive programming, where a change to a value automatically propagates to whatever depends on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Solid_(disambiguation)#Computing",
+			"facts": {},
+			"lookup": {
+				"so": "solid-js"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mithril",
+			"label": "Mithril",
+			"wikidata": null,
+			"aliases": [
+				"Mithril.js"
+			],
+			"explain": {
+				"hard": "The forum software Flarum swapped Ember.js out for it in April 2015 and still runs on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flarum#History",
+			"facts": {},
+			"lookup": {
+				"so": "mithril.js"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lit",
+			"label": "Lit",
+			"wikidata": null,
+			"aliases": [
+				"Lit library"
+			],
+			"explain": {
+				"hard": "MDN Web Docs rebuilt its pages in August 2025 as web components written with it, replacing a React-based app"
+			},
+			"link": "https://en.wikipedia.org/wiki/MDN_Web_Docs#History",
+			"facts": {},
+			"lookup": {
+				"so": "lit"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "stencil",
+			"label": "Stencil",
+			"wikidata": null,
+			"aliases": [
+				"StencilJS"
+			],
+			"explain": {
+				"hard": "Ionic 4, from January 2019, was built with it as web components, so Ionic no longer ties you to one UI framework"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ionic_(mobile_app_framework)",
+			"facts": {},
+			"lookup": {
+				"so": "stenciljs"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "riot",
+			"label": "Riot.js",
+			"wikidata": null,
+			"aliases": [
+				"Riot"
+			],
+			"explain": {
+				"hard": "Makes custom elements at a higher level of abstraction than raw web components, which it builds on"
+			},
+			"link": "https://en.wikipedia.org/wiki/Web_Components#Libraries",
+			"facts": {},
+			"lookup": {
+				"so": "riot.js"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "inferno",
+			"label": "Inferno",
+			"wikidata": null,
+			"aliases": [
+				"Inferno.js"
+			],
+			"explain": {
+				"hard": "One of the eleven frameworks that the Speedometer browser benchmark builds its to-do app with"
+			},
+			"link": "https://en.wikipedia.org/wiki/List_of_web_browser_performance_tests#Speedometer",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "aurelia",
+			"label": "Aurelia",
+			"wikidata": null,
+			"aliases": [
+				"Aurelia framework"
+			],
+			"explain": {
+				"hard": "Follows the model-view-viewmodel pattern, where a view-model sits between your data and what the page shows"
+			},
+			"link": "https://en.wikipedia.org/wiki/Model–view–viewmodel",
+			"facts": {},
+			"lookup": {
+				"so": "aurelia"
+			},
+			"sources": [
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		}
+	],
+	"also": []
+}

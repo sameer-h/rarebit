@@ -1,0 +1,431 @@
+{
+	"id": "h-c-keyword",
+	"round": "hard",
+	"track": "languages",
+	"text": "Name a keyword of the C language",
+	"scope": "A keyword of the C standard as English Wikipedia's article on C syntax tables it, with the newer ones it lists as of today, and the two extensions it files with them; not a preprocessor directive, a library name or a keyword of another language.",
+	"set": "c-keywords",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"keyword",
+		"keywords",
+		"c",
+		"statement",
+		"operator",
+		"reserved",
+		"word",
+		"loop",
+		"specifier",
+		"qualifier",
+		"directive"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"c-long": [
+			"long long",
+			"long int"
+		],
+		"c-short": [
+			"short int"
+		]
+	},
+	"blocked": [],
+	"flags": [
+		"plain-names"
+	],
+	"invalid": [
+		{
+			"id": "preprocessor",
+			"forms": [
+				"define",
+				"include",
+				"ifdef",
+				"ifndef",
+				"undef",
+				"pragma",
+				"endif",
+				"embed",
+				"#define",
+				"#include",
+				"#if",
+				"#else",
+				"#ifdef",
+				"#ifndef",
+				"#endif",
+				"#elif",
+				"#pragma",
+				"#undef",
+				"#error",
+				"#warning",
+				"#line",
+				"#embed",
+				"#elifdef",
+				"#elifndef"
+			],
+			"reason": "Directives that the preprocessor handles before compilation, written with a leading #; they are not part of the language's own word list",
+			"duringPlay": true
+		},
+		{
+			"id": "library-functions",
+			"forms": [
+				"printf",
+				"scanf",
+				"malloc",
+				"calloc",
+				"realloc",
+				"free",
+				"puts",
+				"gets",
+				"strlen",
+				"strcpy",
+				"strcmp",
+				"memcpy",
+				"memset",
+				"exit",
+				"fopen",
+				"fclose",
+				"getchar",
+				"putchar",
+				"abs",
+				"rand",
+				"qsort",
+				"atoi"
+			],
+			"reason": "Library functions are declared in headers such as stdio.h, not built into the language; reserved words belong to the syntax itself",
+			"duringPlay": true
+		},
+		{
+			"id": "main",
+			"forms": [
+				"main",
+				"argc",
+				"argv"
+			],
+			"reason": "The program's entry point is an ordinary function name that the programmer writes, and argc and argv are conventional parameter names",
+			"duringPlay": true
+		},
+		{
+			"id": "header-macros",
+			"forms": [
+				"NULL",
+				"EOF",
+				"assert",
+				"errno",
+				"stdin",
+				"stdout",
+				"stderr",
+				"INT_MAX",
+				"CHAR_BIT",
+				"EXIT_SUCCESS",
+				"EXIT_FAILURE",
+				"offsetof",
+				"va_list",
+				"va_arg",
+				"va_start"
+			],
+			"reason": "Macros and names from the standard headers; the preprocessor expands them, and they are ordinary identifiers rather than reserved words",
+			"duringPlay": true
+		},
+		{
+			"id": "header-types",
+			"forms": [
+				"size_t",
+				"ssize_t",
+				"ptrdiff_t",
+				"wchar_t",
+				"int8_t",
+				"int16_t",
+				"int32_t",
+				"int64_t",
+				"uint8_t",
+				"uint16_t",
+				"uint32_t",
+				"uint64_t",
+				"intptr_t",
+				"uintptr_t",
+				"time_t",
+				"FILE",
+				"off_t"
+			],
+			"reason": "Type names from headers such as stddef.h and stdint.h that alias built-in types; ordinary identifiers, not reserved words",
+			"duringPlay": true
+		},
+		{
+			"id": "iso646",
+			"forms": [
+				"and",
+				"or",
+				"xor",
+				"bitand",
+				"bitor",
+				"compl",
+				"not_eq",
+				"and_eq",
+				"or_eq",
+				"xor_eq",
+				"not"
+			],
+			"reason": "Macros from the header iso646.h that spell operators such as ||, ^ and ~ in words; in C they are not keywords, unlike in C++",
+			"duringPlay": true
+		},
+		{
+			"id": "cpp-words",
+			"forms": [
+				"class",
+				"this",
+				"new",
+				"delete",
+				"public",
+				"private",
+				"protected",
+				"template",
+				"typename",
+				"namespace",
+				"virtual",
+				"friend",
+				"explicit",
+				"mutable",
+				"override",
+				"final",
+				"abstract",
+				"interface",
+				"extends",
+				"implements",
+				"super",
+				"self",
+				"cls"
+			],
+			"reason": "C++ and Java add words for classes, inheritance and access; C has structs and functions only, so none of these is reserved",
+			"duringPlay": true
+		},
+		{
+			"id": "exceptions",
+			"forms": [
+				"try",
+				"catch",
+				"throw",
+				"throws",
+				"finally",
+				"except",
+				"raise",
+				"rescue"
+			],
+			"reason": "C has no built-in exception handling; programs report errors through return values and status codes",
+			"duringPlay": true
+		},
+		{
+			"id": "string",
+			"forms": [
+				"string",
+				"str",
+				"String"
+			],
+			"reason": "C has no string type: a string is a run of characters ending in a zero byte, handled by library functions",
+			"duringPlay": true
+		},
+		{
+			"id": "other-types",
+			"forms": [
+				"integer",
+				"boolean",
+				"byte",
+				"decimal",
+				"real",
+				"number",
+				"text"
+			],
+			"reason": "Names for kinds of data in other languages; C spells its integer, floating and other types with its own words",
+			"duringPlay": true
+		},
+		{
+			"id": "function-words",
+			"forms": [
+				"function",
+				"func",
+				"fn",
+				"fun",
+				"def",
+				"sub",
+				"proc",
+				"procedure",
+				"method",
+				"lambda"
+			],
+			"reason": "Other languages use words like these to introduce a function; C declares one by its return type and name, with no introducing word",
+			"duringPlay": true
+		},
+		{
+			"id": "variable-words",
+			"forms": [
+				"var",
+				"let",
+				"dim",
+				"val",
+				"my",
+				"local",
+				"global"
+			],
+			"reason": "C declares a variable with its type, as in int x, so it needs no word like these",
+			"duringPlay": true
+		},
+		{
+			"id": "block-words",
+			"forms": [
+				"begin",
+				"end",
+				"then",
+				"fi",
+				"done",
+				"endfor",
+				"endwhile",
+				"foreach",
+				"loop",
+				"repeat",
+				"until",
+				"unless"
+			],
+			"reason": "Other languages mark blocks and loops with words like these; C uses braces for blocks and its own words for loops",
+			"duringPlay": true
+		},
+		{
+			"id": "else-forms",
+			"forms": [
+				"elseif",
+				"elsif",
+				"elif"
+			],
+			"reason": "Other languages spell a chained condition as one word; C writes it as two separate words, one after the other",
+			"duringPlay": true
+		},
+		{
+			"id": "import-words",
+			"forms": [
+				"import",
+				"using",
+				"require",
+				"use",
+				"package",
+				"module",
+				"export"
+			],
+			"reason": "C pulls in other code through the #include directive of its preprocessor, not through a reserved word",
+			"duringPlay": true
+		},
+		{
+			"id": "python-words",
+			"forms": [
+				"pass",
+				"none",
+				"async",
+				"await",
+				"yield",
+				"with",
+				"del",
+				"nonlocal"
+			],
+			"reason": "Words from other languages' keyword lists; C reserves none of them",
+			"duringPlay": true
+		},
+		{
+			"id": "null-words",
+			"forms": [
+				"nil",
+				"undefined"
+			],
+			"reason": "Other languages' words for an absent value; C writes a null pointer with a macro or a keyword of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "print-words",
+			"forms": [
+				"print",
+				"println",
+				"echo",
+				"write",
+				"writeln",
+				"cout",
+				"cin"
+			],
+			"reason": "C prints through library functions such as the ones in stdio.h, never through a built-in word",
+			"duringPlay": true
+		},
+		{
+			"id": "attributes",
+			"forms": [
+				"nodiscard",
+				"deprecated",
+				"fallthrough",
+				"maybe_unused",
+				"unsequenced",
+				"reproducible"
+			],
+			"reason": "Standard attributes, written in double square brackets, annotate code for the compiler; they are not reserved words",
+			"duringPlay": true
+		},
+		{
+			"id": "extensions",
+			"forms": [
+				"attribute",
+				"declspec",
+				"cdecl",
+				"stdcall",
+				"fastcall",
+				"forceinline"
+			],
+			"reason": "Compiler-specific extension words are reserved by their implementations, not by the C standard, whose own list is shorter",
+			"duringPlay": true
+		},
+		{
+			"id": "entry",
+			"forms": [
+				"entry"
+			],
+			"reason": "Reserved before C89 but never used; the second edition of K and R withdrew it, so it is an ordinary name now",
+			"duringPlay": true
+		},
+		{
+			"id": "noalias",
+			"forms": [
+				"noalias"
+			],
+			"reason": "A qualifier proposed to the X3J11 committee in 1987 and rejected, so it never became part of C",
+			"duringPlay": true
+		},
+		{
+			"id": "concepts",
+			"forms": [
+				"pointer",
+				"array",
+				"variable",
+				"macro",
+				"comment",
+				"identifier",
+				"expression",
+				"declaration",
+				"semicolon",
+				"struct tag"
+			],
+			"reason": "A concept of the language rather than a word it reserves; programs show such things through syntax and ordinary names",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"c-imaginary",
+		"c-nullptr",
+		"c-countof"
+	],
+	"picks": [
+		"c-sizeof",
+		"c-goto",
+		"c-typedef"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"crowd"
+	],
+	"status": "ready",
+	"revision": 1
+}

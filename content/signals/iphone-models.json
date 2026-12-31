@@ -1,0 +1,232 @@
+{
+	"set": "iphone-models",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"iphone-1st-generation": {
+			"langs": 52,
+			"views": 605256,
+			"so": null,
+			"links": null
+		},
+		"iphone-3g": {
+			"langs": 48,
+			"views": 170946,
+			"so": null,
+			"links": null
+		},
+		"iphone-3gs": {
+			"langs": 49,
+			"views": 150402,
+			"so": null,
+			"links": null
+		},
+		"iphone-4": {
+			"langs": 51,
+			"views": 230970,
+			"so": null,
+			"links": null
+		},
+		"iphone-4s": {
+			"langs": 55,
+			"views": 132492,
+			"so": null,
+			"links": null
+		},
+		"iphone-5": {
+			"langs": 64,
+			"views": 173592,
+			"so": null,
+			"links": null
+		},
+		"iphone-5c": {
+			"langs": 50,
+			"views": 87246,
+			"so": null,
+			"links": null
+		},
+		"iphone-5s": {
+			"langs": 56,
+			"views": 144546,
+			"so": null,
+			"links": null
+		},
+		"iphone-6": {
+			"langs": 52,
+			"views": 198648,
+			"so": null,
+			"links": null
+		},
+		"iphone-6s": {
+			"langs": 47,
+			"views": 138924,
+			"so": null,
+			"links": null
+		},
+		"iphone-se-1st-generation": {
+			"langs": 43,
+			"views": 192186,
+			"so": null,
+			"links": null
+		},
+		"iphone-7": {
+			"langs": 55,
+			"views": 195678,
+			"so": null,
+			"links": null
+		},
+		"iphone-8": {
+			"langs": 43,
+			"views": 213822,
+			"so": null,
+			"links": null
+		},
+		"iphone-x": {
+			"langs": 51,
+			"views": 248526,
+			"so": null,
+			"links": null
+		},
+		"iphone-xs": {
+			"langs": 38,
+			"views": 190464,
+			"so": null,
+			"links": null
+		},
+		"iphone-xr": {
+			"langs": 37,
+			"views": 246384,
+			"so": null,
+			"links": null
+		},
+		"iphone-11": {
+			"langs": 41,
+			"views": 310818,
+			"so": null,
+			"links": null
+		},
+		"iphone-11-pro": {
+			"langs": 36,
+			"views": 112422,
+			"so": null,
+			"links": null
+		},
+		"iphone-se-2nd-generation": {
+			"langs": 36,
+			"views": 245214,
+			"so": null,
+			"links": null
+		},
+		"iphone-12": {
+			"langs": 40,
+			"views": 271716,
+			"so": null,
+			"links": null
+		},
+		"iphone-12-pro": {
+			"langs": 34,
+			"views": 136458,
+			"so": null,
+			"links": null
+		},
+		"iphone-13": {
+			"langs": 37,
+			"views": 423318,
+			"so": null,
+			"links": null
+		},
+		"iphone-13-pro": {
+			"langs": 33,
+			"views": 239922,
+			"so": null,
+			"links": null
+		},
+		"iphone-se-3rd-generation": {
+			"langs": 30,
+			"views": 343188,
+			"so": null,
+			"links": null
+		},
+		"iphone-14": {
+			"langs": 38,
+			"views": 342648,
+			"so": null,
+			"links": null
+		},
+		"iphone-14-pro": {
+			"langs": 31,
+			"views": 247350,
+			"so": null,
+			"links": null
+		},
+		"iphone-15": {
+			"langs": 40,
+			"views": 393972,
+			"so": null,
+			"links": null
+		},
+		"iphone-15-pro": {
+			"langs": 33,
+			"views": 314676,
+			"so": null,
+			"links": null
+		},
+		"iphone-16": {
+			"langs": 35,
+			"views": 391734,
+			"so": null,
+			"links": null
+		},
+		"iphone-16-pro": {
+			"langs": 28,
+			"views": 347778,
+			"so": null,
+			"links": null
+		},
+		"iphone-16e": {
+			"langs": 26,
+			"views": 265446,
+			"so": null,
+			"links": null
+		},
+		"iphone-17": {
+			"langs": 38,
+			"views": 539316,
+			"so": null,
+			"links": null
+		},
+		"iphone-air": {
+			"langs": 31,
+			"views": 255336,
+			"so": null,
+			"links": null
+		},
+		"iphone-17-pro": {
+			"langs": 28,
+			"views": 597798,
+			"so": null,
+			"links": null
+		},
+		"iphone-17e": {
+			"langs": 18,
+			"views": 299658,
+			"so": null,
+			"links": null
+		},
+		"iphone-18-pro": {
+			"langs": 29,
+			"views": 756,
+			"so": null,
+			"links": null
+		},
+		"iphone-duo": {
+			"langs": 26,
+			"views": 0,
+			"so": null,
+			"links": null
+		}
+	}
+}

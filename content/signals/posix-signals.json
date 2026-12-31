@@ -1,0 +1,160 @@
+{
+	"set": "posix-signals",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"sigabrt": {
+			"langs": 6,
+			"views": 540,
+			"so": null
+		},
+		"sigalrm": {
+			"langs": 8,
+			"views": 276,
+			"so": null
+		},
+		"sigbus": {
+			"langs": 4,
+			"views": 570,
+			"so": null
+		},
+		"sigchld": {
+			"langs": 4,
+			"views": 378,
+			"so": null
+		},
+		"sigcont": {
+			"langs": 4,
+			"views": 222,
+			"so": null
+		},
+		"sigfpe": {
+			"langs": 5,
+			"views": 882,
+			"so": null
+		},
+		"sighup": {
+			"langs": 5,
+			"views": 11112,
+			"so": null
+		},
+		"sigill": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"sigint": {
+			"langs": 6,
+			"views": 1380,
+			"so": null
+		},
+		"sigkill": {
+			"langs": 10,
+			"views": 1158,
+			"so": null
+		},
+		"sigpipe": {
+			"langs": 4,
+			"views": 144,
+			"so": null
+		},
+		"sigquit": {
+			"langs": 5,
+			"views": 342,
+			"so": null
+		},
+		"sigsegv": {
+			"langs": 9,
+			"views": 3252,
+			"so": null
+		},
+		"sigstop": {
+			"langs": 5,
+			"views": 510,
+			"so": null
+		},
+		"sigsys": {
+			"langs": 3,
+			"views": 276,
+			"so": null
+		},
+		"sigterm": {
+			"langs": 8,
+			"views": 1842,
+			"so": null
+		},
+		"sigtrap": {
+			"langs": 3,
+			"views": 930,
+			"so": null
+		},
+		"sigtstp": {
+			"langs": 4,
+			"views": 792,
+			"so": null
+		},
+		"sigttin": {
+			"langs": 3,
+			"views": 198,
+			"so": null
+		},
+		"sigttou": {
+			"langs": 3,
+			"views": 126,
+			"so": null
+		},
+		"sigusr1": {
+			"langs": 4,
+			"views": 222,
+			"so": null
+		},
+		"sigusr2": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"sigurg": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"sigvtalrm": {
+			"langs": 3,
+			"views": 24,
+			"so": null
+		},
+		"sigxcpu": {
+			"langs": 3,
+			"views": 30,
+			"so": null
+		},
+		"sigxfsz": {
+			"langs": 2,
+			"views": 210,
+			"so": null
+		},
+		"sigwinch": {
+			"langs": 2,
+			"views": 186,
+			"so": null
+		},
+		"sigpoll": {
+			"langs": 3,
+			"views": 90,
+			"so": null
+		},
+		"sigprof": {
+			"langs": 3,
+			"views": 42,
+			"so": null
+		},
+		"sigrtmin": {
+			"langs": 2,
+			"views": 252,
+			"so": null
+		}
+	}
+}

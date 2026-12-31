@@ -1,0 +1,136 @@
+{
+	"id": "h-single-letter-language",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a programming language whose name is one letter",
+	"scope": "A programming language whose name is a single letter, by the title of its English Wikipedia article or its opening line; names with a sign or a second letter do not count.",
+	"set": "single-letter-languages",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"language",
+		"programming",
+		"lang"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"mumps": [
+			"M"
+		],
+		"language-h": [
+			"H"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "cplusplus",
+			"forms": [
+				"c++",
+				"cpp",
+				"c plus plus"
+			],
+			"reason": "Adds classes and templates on top of C; the signs make its name longer than one letter",
+			"duringPlay": true
+		},
+		{
+			"id": "csharp",
+			"forms": [
+				"c#",
+				"c sharp",
+				"csharp"
+			],
+			"reason": "Microsoft's language for .NET; the sign after the letter makes its name more than one letter",
+			"duringPlay": true
+		},
+		{
+			"id": "fsharp",
+			"forms": [
+				"f#",
+				"f sharp",
+				"fsharp"
+			],
+			"reason": "A functional-first language for .NET; the sign after the letter makes its name more than one letter",
+			"duringPlay": true
+		},
+		{
+			"id": "objective-c",
+			"forms": [
+				"objective-c",
+				"objective c",
+				"objc"
+			],
+			"reason": "Adds Smalltalk-style messaging to C; its name is a word and a letter, not one letter",
+			"duringPlay": true
+		},
+		{
+			"id": "a-plus",
+			"forms": [
+				"a+",
+				"a plus"
+			],
+			"reason": "An array language from Morgan Stanley's APL work; the plus sign makes its name more than one letter",
+			"duringPlay": true
+		},
+		{
+			"id": "two-letter-names",
+			"forms": [
+				"go",
+				"golang",
+				"io",
+				"oz"
+			],
+			"reason": "A real language, but its name has two letters, one more than this question allows",
+			"duringPlay": true
+		},
+		{
+			"id": "z-notation",
+			"forms": [
+				"z",
+				"z notation"
+			],
+			"reason": "A formal notation for specifying and modelling computer systems, not for writing programs that run",
+			"duringPlay": true
+		},
+		{
+			"id": "unlisted-letters",
+			"forms": [
+				"a",
+				"l",
+				"w",
+				"y",
+				"o",
+				"x"
+			],
+			"reason": "No programming language of this one-letter name has an article of its own on English Wikipedia, so the game cannot vouch for one",
+			"duringPlay": true
+		},
+		{
+			"id": "labview-g",
+			"forms": [
+				"g"
+			],
+			"reason": "G is the graphical language of LabVIEW, but it has no article of its own: the name leads to a page that points to G-code and to LabVIEW",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"e-verification-language"
+	],
+	"picks": [
+		"j-language",
+		"b"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

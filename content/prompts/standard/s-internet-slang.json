@@ -1,0 +1,187 @@
+{
+	"id": "s-internet-slang",
+	"round": "standard",
+	"track": "words",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name an internet slang abbreviation",
+	"scope": "A shortened form of a word or phrase, such as initials, that people type in chats, texts and forums and that English Wikipedia's articles on internet slang and SMS language name; an emoji, an emoticon or a slang word typed in full does not count.",
+	"set": "internet-slang",
+	"only": null,
+	"help": "Any short form people type in chats. An emoji or a smiley does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"l8r",
+		"lmgtfy",
+		"nsfl"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"abbreviation",
+		"abbreviations",
+		"acronym",
+		"acronyms",
+		"initialism",
+		"slang",
+		"internet",
+		"chat",
+		"text",
+		"texting",
+		"sms",
+		"shorthand",
+		"short",
+		"form",
+		"word",
+		"term",
+		"meaning"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "emoji-and-faces",
+			"forms": [
+				"emoji",
+				"emojis",
+				"emoticon",
+				"emoticons",
+				"smiley",
+				"smileys",
+				"kaomoji",
+				"heart emoji"
+			],
+			"reason": "Little pictures or faces made from symbols; they show a feeling, but they are not letters standing for words",
+			"duringPlay": true
+		},
+		{
+			"id": "words-in-full",
+			"forms": [
+				"rizz",
+				"yeet",
+				"bruh",
+				"skibidi",
+				"slay",
+				"noob",
+				"simp",
+				"vibe",
+				"lit",
+				"cringe",
+				"ghosting",
+				"trolling",
+				"lurker",
+				"newbie",
+				"bae",
+				"stan",
+				"pog",
+				"hashtag",
+				"selfie",
+				"meme",
+				"viral"
+			],
+			"reason": "Slang that is a word typed in full, not a shortened form of a word or phrase",
+			"duringPlay": true
+		},
+		{
+			"id": "leet",
+			"forms": [
+				"leet",
+				"1337",
+				"l33t",
+				"leetspeak"
+			],
+			"reason": "A way of swapping letters for numbers and symbols, not a short form of a phrase",
+			"duringPlay": true
+		},
+		{
+			"id": "jokes-and-cheers",
+			"forms": [
+				"haha",
+				"hehe",
+				"lulz",
+				"pwned",
+				"pwn",
+				"w00t",
+				"woot",
+				"teh",
+				"lolcat",
+				"lolcats",
+				"lolspeak"
+			],
+			"reason": "A laugh, cheer or playful misspelling; it is not a shortening of a phrase",
+			"duringPlay": true
+		},
+		{
+			"id": "other-abbreviations",
+			"forms": [
+				"html",
+				"http",
+				"cpu",
+				"usb",
+				"gps",
+				"pdf",
+				"ceo",
+				"usa",
+				"wifi",
+				"gpu",
+				"ram"
+			],
+			"reason": "A well-known abbreviation, but of a technology, job or place, not of chat or forum talk",
+			"duringPlay": true
+		},
+		{
+			"id": "kinds-of-answer",
+			"forms": [
+				"sms",
+				"txt",
+				"textese",
+				"text speak",
+				"txtspk",
+				"initialism",
+				"initialisms",
+				"slang",
+				"abbreviation",
+				"acronym",
+				"shorthand"
+			],
+			"reason": "These words name the kind of answer, or the medium; the answer wanted is one particular short form",
+			"duringPlay": true
+		},
+		{
+			"id": "chat-abbreviations-no-article",
+			"forms": [
+				"gtg",
+				"g2g",
+				"dm",
+				"ngl",
+				"fr",
+				"rn",
+				"lmk",
+				"hmu",
+				"atm",
+				"tbf",
+				"ofc",
+				"ez",
+				"wbu",
+				"hbu",
+				"gm",
+				"gn",
+				"eta",
+				"goat",
+				"bts",
+				"ily2",
+				"omfg"
+			],
+			"reason": "A real short form people type, but it is not one of the answers on this list",
+			"duringPlay": true
+		}
+	],
+	"flags": []
+}

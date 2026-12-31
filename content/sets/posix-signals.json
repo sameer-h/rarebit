@@ -1,0 +1,880 @@
+{
+	"id": "posix-signals",
+	"title": "POSIX signals",
+	"rule": "list",
+	"scope": "The signals the English Wikipedia article \"Signal (IPC)\" gives as POSIX signals as of 2026-12-18, in its table (27, SIGABRT to SIGWINCH) or in its text of the POSIX signals (SIGPOLL, SIGPROF and the real-time range SIGRTMIN to SIGRTMAX, counted as one answer), and no signal it lists as not specified by POSIX.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "sigabrt",
+			"label": "SIGABRT",
+			"wikidata": "Q1753282",
+			"aliases": [
+				"ABRT",
+				"abort",
+				"6",
+				"kill -ABRT",
+				"kill -6",
+				"IOT",
+				"SIGIOT",
+				"SIGABORT",
+				"SIGABT",
+				"kill -SIGABRT",
+				"kill -s ABRT",
+				"kill -s SIGABRT",
+				"kill -s 6",
+				"SIGABRT 6",
+				"6 SIGABRT",
+				"ABRT 6"
+			],
+			"explain": {
+				"hard": "What the C library's abort() raises on the calling process, though another process may send it as well"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigalrm",
+			"label": "SIGALRM",
+			"wikidata": "Q2392181",
+			"aliases": [
+				"ALRM",
+				"alarm",
+				"alarm clock",
+				"14",
+				"kill -ALRM",
+				"kill -14",
+				"kill -SIGALRM",
+				"kill -s ALRM",
+				"kill -s SIGALRM",
+				"kill -s 14",
+				"SIGALRM 14",
+				"14 SIGALRM",
+				"ALRM 14"
+			],
+			"explain": {
+				"hard": "Delivered when a wall-clock timer set with alarm or setitimer runs out; some systems also use it inside sleep"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigbus",
+			"label": "SIGBUS",
+			"wikidata": "Q4048753",
+			"aliases": [
+				"BUS",
+				"bus error",
+				"kill -BUS",
+				"SIGBU5",
+				"kill -SIGBUS",
+				"kill -s BUS",
+				"kill -s SIGBUS"
+			],
+			"explain": {
+				"hard": "Follows a bus error such as a misaligned memory access or an address with no physical memory behind it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigchld",
+			"label": "SIGCHLD",
+			"wikidata": "Q15076826",
+			"aliases": [
+				"CHLD",
+				"child",
+				"SIGCLD",
+				"CLD",
+				"child process",
+				"kill -CHLD",
+				"kill -SIGCHLD",
+				"kill -s CHLD",
+				"kill -s SIGCHLD"
+			],
+			"explain": {
+				"hard": "Sent to a parent when a child ends, stops or resumes; often used to clean up after a finished child without an explicit wait call"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigcont",
+			"label": "SIGCONT",
+			"wikidata": "Q4048757",
+			"aliases": [
+				"CONT",
+				"continue",
+				"resume",
+				"kill -CONT",
+				"SIGCONTINUE",
+				"SIGRESUME",
+				"kill -SIGCONT",
+				"kill -s CONT",
+				"kill -s SIGCONT"
+			],
+			"explain": {
+				"hard": "Restarts a process that a stop signal paused, and is an important part of how a shell does job control"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigfpe",
+			"label": "SIGFPE",
+			"wikidata": "Q4048755",
+			"aliases": [
+				"FPE",
+				"floating point exception",
+				"floating point error",
+				"division by zero",
+				"divide by zero",
+				"8",
+				"kill -FPE",
+				"kill -8",
+				"kill -SIGFPE",
+				"kill -s FPE",
+				"kill -s SIGFPE",
+				"kill -s 8",
+				"SIGFPE 8",
+				"8 SIGFPE",
+				"FPE 8",
+				"arithmetic exception",
+				"math error"
+			],
+			"explain": {
+				"hard": "Reports an exceptional condition in arithmetic hardware; despite the name it covers integer division by zero as well as floating point"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sighup",
+			"label": "SIGHUP",
+			"wikidata": "Q4048754",
+			"aliases": [
+				"HUP",
+				"hangup",
+				"1",
+				"kill -HUP",
+				"kill -1",
+				"SIGHANGUP",
+				"kill -SIGHUP",
+				"kill -s HUP",
+				"kill -s SIGHUP",
+				"kill -s 1",
+				"SIGHUP 1",
+				"1 SIGHUP",
+				"HUP 1"
+			],
+			"explain": {
+				"hard": "Began as a serial line drop notice and now means a terminal closed; many daemons take it as a cue to reload their configuration"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigill",
+			"label": "SIGILL",
+			"wikidata": null,
+			"aliases": [
+				"ILL",
+				"illegal instruction",
+				"4",
+				"kill -ILL",
+				"kill -4",
+				"SIGILLEGAL",
+				"kill -SIGILL",
+				"kill -s ILL",
+				"kill -s SIGILL",
+				"kill -s 4",
+				"SIGILL 4",
+				"4 SIGILL",
+				"ILL 4",
+				"illegal"
+			],
+			"explain": {
+				"hard": "Delivered to a program whose CPU meets an instruction it cannot run: garbled, unknown, or reserved for privileged mode"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigint",
+			"label": "SIGINT",
+			"wikidata": "Q1770007",
+			"aliases": [
+				"INT",
+				"interrupt",
+				"terminal interrupt",
+				"2",
+				"kill -INT",
+				"kill -2",
+				"SIGINTERRUPT",
+				"kill -SIGINT",
+				"kill -s INT",
+				"kill -s SIGINT",
+				"kill -s 2",
+				"SIGINT 2",
+				"2 SIGINT",
+				"INT 2"
+			],
+			"explain": {
+				"hard": "What Ctrl+C sends to the process running at the terminal; older Unixes used DEL instead, and some systems the break key"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigkill",
+			"label": "SIGKILL",
+			"wikidata": "Q1753577",
+			"aliases": [
+				"KILL",
+				"kill -9",
+				"9",
+				"kill -KILL",
+				"kill -SIGKILL",
+				"kill -s KILL",
+				"kill -s SIGKILL",
+				"kill -s 9",
+				"SIGKILL 9",
+				"9 SIGKILL"
+			],
+			"explain": {
+				"hard": "Ends a process on the spot and cannot be caught, blocked or ignored, so the target gets no chance to clean up"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigpipe",
+			"label": "SIGPIPE",
+			"wikidata": "Q3500997",
+			"aliases": [
+				"PIPE",
+				"broken pipe",
+				"13",
+				"kill -PIPE",
+				"kill -13",
+				"kill -SIGPIPE",
+				"kill -s PIPE",
+				"kill -s SIGPIPE",
+				"kill -s 13",
+				"SIGPIPE 13",
+				"13 SIGPIPE",
+				"PIPE 13"
+			],
+			"explain": {
+				"hard": "Raised against a process writing into a pipe that its reader has closed; by default that ends the writer, which suits shell pipelines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigquit",
+			"label": "SIGQUIT",
+			"wikidata": "Q4048762",
+			"aliases": [
+				"QUIT",
+				"3",
+				"kill -QUIT",
+				"kill -3",
+				"kill -SIGQUIT",
+				"kill -s QUIT",
+				"kill -s SIGQUIT",
+				"kill -s 3",
+				"SIGQUIT 3",
+				"3 SIGQUIT",
+				"QUIT 3"
+			],
+			"explain": {
+				"hard": "Sent by Ctrl+\\ when the user asks a process to quit; by default it ends the process and dumps core"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigsegv",
+			"label": "SIGSEGV",
+			"wikidata": "Q2996037",
+			"aliases": [
+				"SEGV",
+				"segfault",
+				"segmentation fault",
+				"segmentation violation",
+				"11",
+				"kill -SEGV",
+				"kill -11",
+				"SIGSEGFAULT",
+				"kill -SIGSEGV",
+				"kill -s SEGV",
+				"kill -s SIGSEGV",
+				"kill -s 11",
+				"SIGSEGV 11",
+				"11 SIGSEGV",
+				"SEGV 11"
+			],
+			"explain": {
+				"hard": "Sent when a process makes an invalid memory reference, the kernel's way of reporting a segmentation fault"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigstop",
+			"label": "SIGSTOP",
+			"wikidata": "Q1975258",
+			"aliases": [
+				"STOP",
+				"kill -STOP",
+				"kill -SIGSTOP",
+				"kill -s STOP",
+				"kill -s SIGSTOP"
+			],
+			"explain": {
+				"hard": "Suspends a process for later resumption and, like the kill signal, cannot be intercepted by a handler"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigsys",
+			"label": "SIGSYS",
+			"wikidata": "Q4048766",
+			"aliases": [
+				"SYS",
+				"bad system call",
+				"bad syscall",
+				"kill -SYS",
+				"SIGSYSCALL",
+				"kill -SIGSYS",
+				"kill -s SYS",
+				"kill -s SIGSYS"
+			],
+			"explain": {
+				"hard": "Reports a bad argument handed to a system call, which is rare in practice; on Linux it also flags seccomp rule violations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigterm",
+			"label": "SIGTERM",
+			"wikidata": "Q857371",
+			"aliases": [
+				"TERM",
+				"terminate",
+				"termination",
+				"15",
+				"kill -TERM",
+				"kill -15",
+				"SIGTERMINATE",
+				"kill -SIGTERM",
+				"kill -s TERM",
+				"kill -s SIGTERM",
+				"kill -s 15",
+				"SIGTERM 15",
+				"15 SIGTERM",
+				"TERM 15"
+			],
+			"explain": {
+				"hard": "The polite request to exit, and what the kill command sends by default; a program can catch it and save state first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigtrap",
+			"label": "SIGTRAP",
+			"wikidata": "Q4048767",
+			"aliases": [
+				"TRAP",
+				"breakpoint trap",
+				"5",
+				"kill -TRAP",
+				"kill -5",
+				"kill -SIGTRAP",
+				"kill -s TRAP",
+				"kill -s SIGTRAP",
+				"kill -s 5",
+				"SIGTRAP 5",
+				"5 SIGTRAP",
+				"TRAP 5"
+			],
+			"explain": {
+				"hard": "Sent when something a debugger asked to hear about happens, such as a function being reached or a variable changing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigtstp",
+			"label": "SIGTSTP",
+			"wikidata": "Q4048768",
+			"aliases": [
+				"TSTP",
+				"terminal stop",
+				"tstop",
+				"kill -TSTP",
+				"kill -SIGTSTP",
+				"kill -s TSTP",
+				"kill -s SIGTSTP"
+			],
+			"explain": {
+				"hard": "Sent by Ctrl+Z to suspend a process; unlike the unblockable stop signal, a program may handle or ignore it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigttin",
+			"label": "SIGTTIN",
+			"wikidata": "Q4048769",
+			"aliases": [
+				"TTIN",
+				"kill -TTIN",
+				"kill -SIGTTIN",
+				"kill -s TTIN",
+				"kill -s SIGTTIN",
+				"terminal input",
+				"background read"
+			],
+			"explain": {
+				"hard": "Sent to a background process that tries to read from its terminal; by default it stops the process"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigttou",
+			"label": "SIGTTOU",
+			"wikidata": "Q4048770",
+			"aliases": [
+				"TTOU",
+				"kill -TTOU",
+				"kill -SIGTTOU",
+				"kill -s TTOU",
+				"kill -s SIGTTOU",
+				"terminal output",
+				"background write"
+			],
+			"explain": {
+				"hard": "Sent to a background process that writes to its terminal; daemons with no controlling terminal should never get it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigusr1",
+			"label": "SIGUSR1",
+			"wikidata": "Q4048773",
+			"aliases": [
+				"USR1",
+				"user defined signal 1",
+				"user signal 1",
+				"user 1",
+				"kill -USR1",
+				"kill -SIGUSR1",
+				"kill -s USR1",
+				"kill -s SIGUSR1"
+			],
+			"explain": {
+				"hard": "One of two signals with no fixed meaning, so each program decides what it triggers; the default is to end the process"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigusr2",
+			"label": "SIGUSR2",
+			"wikidata": null,
+			"aliases": [
+				"USR2",
+				"user defined signal 2",
+				"user signal 2",
+				"user 2",
+				"kill -USR2",
+				"kill -SIGUSR2",
+				"kill -s USR2",
+				"kill -s SIGUSR2"
+			],
+			"explain": {
+				"hard": "The second user-defined signal, a spare channel beside its twin; unhandled, it also ends the process"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigurg",
+			"label": "SIGURG",
+			"wikidata": null,
+			"aliases": [
+				"URG",
+				"urgent data",
+				"out of band data",
+				"kill -URG",
+				"kill -SIGURG",
+				"kill -s URG",
+				"kill -s SIGURG",
+				"urgent"
+			],
+			"explain": {
+				"hard": "Tells a process that a socket holds urgent out-of-band data to read, yet its default action is to ignore it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigvtalrm",
+			"label": "SIGVTALRM",
+			"wikidata": "Q4048774",
+			"aliases": [
+				"VTALRM",
+				"virtual alarm",
+				"virtual timer",
+				"kill -VTALRM",
+				"kill -SIGVTALRM",
+				"kill -s VTALRM",
+				"kill -s SIGVTALRM"
+			],
+			"explain": {
+				"hard": "Fires when a timer counting only the CPU time the process itself has used runs out, not wall-clock time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigxcpu",
+			"label": "SIGXCPU",
+			"wikidata": "Q4048776",
+			"aliases": [
+				"XCPU",
+				"cpu limit exceeded",
+				"cpu time limit exceeded",
+				"kill -XCPU",
+				"kill -SIGXCPU",
+				"kill -s XCPU",
+				"kill -s SIGXCPU"
+			],
+			"explain": {
+				"hard": "Warns a process that it overran its CPU time limit, a chance to save results before the system ends it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigxfsz",
+			"label": "SIGXFSZ",
+			"wikidata": "Q4048780",
+			"aliases": [
+				"XFSZ",
+				"file size limit exceeded",
+				"kill -XFSZ",
+				"kill -SIGXFSZ",
+				"kill -s XFSZ",
+				"kill -s SIGXFSZ"
+			],
+			"explain": {
+				"hard": "Sent when a process grows a file beyond its maximum allowed size; by default it ends the process, and a core file may be written"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigwinch",
+			"label": "SIGWINCH",
+			"wikidata": "Q4048775",
+			"aliases": [
+				"WINCH",
+				"window change",
+				"window resize",
+				"window size change",
+				"kill -WINCH",
+				"kill -SIGWINCH",
+				"kill -s WINCH",
+				"kill -s SIGWINCH"
+			],
+			"explain": {
+				"hard": "Tells a program that its terminal window changed size; it is ignored unless the program installs a handler"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigpoll",
+			"label": "SIGPOLL",
+			"wikidata": "Q4048759",
+			"aliases": [
+				"POLL",
+				"kill -POLL",
+				"kill -SIGPOLL",
+				"kill -s POLL",
+				"kill -s SIGPOLL",
+				"pollable event"
+			],
+			"explain": {
+				"hard": "Announces an event on a file descriptor the kernel was asked to watch, sparing a program from polling it in a loop"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigprof",
+			"label": "SIGPROF",
+			"wikidata": "Q4048760",
+			"aliases": [
+				"PROF",
+				"profiling timer",
+				"kill -PROF",
+				"kill -SIGPROF",
+				"kill -s PROF",
+				"kill -s SIGPROF",
+				"profile",
+				"profiling"
+			],
+			"explain": {
+				"hard": "Fires when a profiling timer runs out; that timer ticks on CPU time spent by the program and by the kernel acting for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sigrtmin",
+			"label": "SIGRTMIN to SIGRTMAX",
+			"wikidata": "Q4048763",
+			"aliases": [
+				"SIGRTMIN",
+				"SIGRTMAX",
+				"RTMIN",
+				"RTMAX",
+				"real time signal",
+				"real time signals",
+				"SIGRTMIN+1",
+				"SIGRTMIN+2",
+				"SIGRTMIN+n",
+				"SIGRTMAX-1",
+				"SIGRTMAX-2",
+				"SIGRTMAX-n",
+				"SIGRTMIN+3",
+				"SIGRTMAX-3",
+				"SIGRTMIN+4",
+				"SIGRTMAX-4",
+				"SIGRTMIN+5",
+				"SIGRTMAX-5",
+				"SIGRTMIN+6",
+				"SIGRTMAX-6",
+				"SIGRTMIN+7",
+				"SIGRTMAX-7",
+				"SIGRTMIN+8",
+				"SIGRTMAX-8",
+				"SIGRTMIN+9",
+				"SIGRTMAX-9",
+				"SIGRTMIN+10",
+				"SIGRTMAX-10",
+				"SIGRTMIN+11",
+				"SIGRTMAX-11",
+				"SIGRTMIN+12",
+				"SIGRTMAX-12",
+				"SIGRTMIN+13",
+				"SIGRTMAX-13",
+				"SIGRTMIN+14",
+				"SIGRTMAX-14",
+				"SIGRTMIN+15",
+				"SIGRTMAX-15",
+				"SIGRTMIN+16",
+				"SIGRTMAX-16",
+				"SIGRTMIN+17",
+				"SIGRTMAX-17",
+				"SIGRTMIN+18",
+				"SIGRTMAX-18",
+				"SIGRTMIN+19",
+				"SIGRTMAX-19",
+				"SIGRTMIN+20",
+				"SIGRTMAX-20",
+				"SIGRTMIN+21",
+				"SIGRTMAX-21",
+				"SIGRTMIN+22",
+				"SIGRTMAX-22",
+				"SIGRTMIN+23",
+				"SIGRTMAX-23",
+				"SIGRTMIN+24",
+				"SIGRTMAX-24",
+				"SIGRTMIN+25",
+				"SIGRTMAX-25",
+				"SIGRTMIN+26",
+				"SIGRTMAX-26",
+				"SIGRTMIN+27",
+				"SIGRTMAX-27",
+				"SIGRTMIN+28",
+				"SIGRTMAX-28",
+				"SIGRTMIN+29",
+				"SIGRTMAX-29",
+				"SIGRTMIN+30",
+				"SIGRTMAX-30",
+				"SIGRTMIN+31",
+				"SIGRTMAX-31",
+				"SIGRTMIN+32",
+				"SIGRTMAX-32"
+			],
+			"explain": {
+				"hard": "A whole range of real-time signals running from a lowest to a highest, set aside for programs to give their own meanings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Signal_(IPC)#POSIX_signals",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

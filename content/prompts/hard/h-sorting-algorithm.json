@@ -1,0 +1,195 @@
+{
+	"id": "h-sorting-algorithm",
+	"round": "hard",
+	"track": "algorithms",
+	"text": "Name a sorting algorithm",
+	"scope": "A named, published algorithm whose purpose is to put a list of items in order, including joke sorts and variants with their own name.",
+	"set": "sorting-algorithms",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"sort",
+		"sorting",
+		"sorter",
+		"algorithm"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "topological-sort",
+			"forms": [
+				"topological sort",
+				"topological sorting",
+				"toposort"
+			],
+			"reason": "Orders the nodes of a directed acyclic graph so every edge points forward; it sorts by dependency, not by comparing values",
+			"duringPlay": true
+		},
+		{
+			"id": "binary-search",
+			"forms": [
+				"binary search",
+				"bisection search"
+			],
+			"reason": "A search that halves a sorted list to find one item; it needs the list already sorted and puts nothing in order",
+			"duringPlay": true
+		},
+		{
+			"id": "quickselect",
+			"forms": [
+				"quickselect",
+				"quick select",
+				"selection algorithm"
+			],
+			"reason": "Finds the k-th smallest item with quicksort-style partitioning and only partly orders the rest, so it is selection, not sorting",
+			"duringPlay": true
+		},
+		{
+			"id": "binary-search-tree",
+			"forms": [
+				"binary search tree",
+				"bst"
+			],
+			"reason": "A data structure that keeps keys in order for fast lookups; it can be used to sort, but the structure itself is not an algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "sorting-network",
+			"forms": [
+				"sorting network",
+				"comparator network"
+			],
+			"reason": "A fixed layout of wires and comparators that sorts a set number of values; it names a kind of device, and only a named design counts",
+			"duringPlay": true
+		},
+		{
+			"id": "comparison-sort",
+			"forms": [
+				"comparison sort",
+				"comparison sorting"
+			],
+			"reason": "A class of sorts that only compare pairs of items, with a proven n log n bound; it names a family, not one algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "fisher-yates-shuffle",
+			"forms": [
+				"fisher yates shuffle",
+				"fisher-yates",
+				"knuth shuffle"
+			],
+			"reason": "Randomly permutes a list in linear time, which is the opposite job: it puts a list out of order, not into it",
+			"duringPlay": true
+		},
+		{
+			"id": "dijkstra",
+			"forms": [
+				"dijkstra",
+				"dijkstra's algorithm"
+			],
+			"reason": "Finds the shortest paths from one source node to all others in a weighted graph, such as a road network; it orders no list of values",
+			"duringPlay": true
+		},
+		{
+			"id": "hash-table",
+			"forms": [
+				"hash table",
+				"hashing"
+			],
+			"reason": "A structure that finds values by hashing each key to a slot; lookup is fast, but items are not kept in key order",
+			"duringPlay": true
+		},
+		{
+			"id": "external-sorting",
+			"forms": [
+				"external sort",
+				"external sorting"
+			],
+			"reason": "A technique for data too big for memory: sort chunks, then merge them. It names a method, and a merge sort does the actual work",
+			"duringPlay": true
+		},
+		{
+			"id": "library-functions",
+			"forms": [
+				"std::sort",
+				"sorted()",
+				"Collections.sort",
+				"Arrays.sort",
+				"list.sort"
+			],
+			"reason": "Built-in calls that sort for you; each hides a real, named algorithm inside, and that algorithm is what the prompt asks for",
+			"duringPlay": true
+		},
+		{
+			"id": "graph-algorithms",
+			"forms": [
+				"dfs",
+				"bfs",
+				"depth first search",
+				"breadth first search",
+				"prim",
+				"kruskal",
+				"a*",
+				"bellman ford",
+				"floyd warshall"
+			],
+			"reason": "Graph algorithms walk edges between nodes to find paths or spanning trees; none puts a list of values in order",
+			"duringPlay": true
+		},
+		{
+			"id": "design-techniques",
+			"forms": [
+				"greedy",
+				"dynamic programming",
+				"divide and conquer",
+				"backtracking",
+				"recursion",
+				"knapsack"
+			],
+			"reason": "A design strategy, or a problem solved with one; merge sort uses divide and conquer, but a strategy is not a sorting algorithm",
+			"duringPlay": true
+		},
+		{
+			"id": "data-structures",
+			"forms": [
+				"linked list",
+				"binary tree",
+				"priority queue",
+				"stack",
+				"queue",
+				"array"
+			],
+			"reason": "A structure that holds items and does not sort by itself, though some sorts are built on one",
+			"duringPlay": true
+		},
+		{
+			"id": "linear-search",
+			"forms": [
+				"linear search",
+				"sequential search"
+			],
+			"reason": "Checks items one by one until one matches; it finds a value in a list but never rearranges the list",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"pdqsort",
+		"natural-merge-sort"
+	],
+	"picks": [
+		"bogosort"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

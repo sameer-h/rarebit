@@ -1,0 +1,2495 @@
+{
+	"id": "early-languages",
+	"title": "Programming languages that first appeared before 1975",
+	"rule": "curated",
+	"scope": "A programming language with an article of its own on English Wikipedia that first appeared in 1974 or earlier, by the year in the First appeared row of the article's fact box, or where it has none the year its text gives for the first implementation or first complete description, or only where the article is silent the year of the Timeline of programming languages or Wikidata; a dialect with a name of its own is its own answer, a numbered revision of one language is the same answer, an assembler, a machine code or a shell is not a language, and a text editor or other tool counts only where its article also calls it a programming language, as the articles on TECO, sed, JCL and G-code do.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "plankalkul",
+			"label": "Plankalkül",
+			"wikidata": "Q34280",
+			"aliases": [],
+			"explain": {
+				"hard": "Konrad Zuse designed it in 1942–45 as the first high-level language for a computer, but never ran it on his own machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plankalk%C3%BCl",
+			"facts": {
+				"year": 1948
+			},
+			"lookup": {
+				"wiki": "Plankalkül"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "short-code",
+			"label": "Short Code",
+			"wikidata": "Q2566011",
+			"aliases": [
+				"Brief Code",
+				"Short Order Code"
+			],
+			"explain": {
+				"hard": "Its statements stood for mathematical expressions, not machine instructions; John Mauchly first proposed it as Brief Code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Short_Code_(computer_language)",
+			"facts": {
+				"year": 1950
+			},
+			"lookup": {
+				"wiki": "Short Code (computer language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "autocode",
+			"label": "Autocode",
+			"wikidata": "Q4826226",
+			"aliases": [
+				"Glennie's Autocode",
+				"Mark 1 Autocode",
+				"Mercury Autocode"
+			],
+			"explain": {
+				"hard": "Alick Glennie's 1952 system for the Manchester Mark 1 began a family of autocodes at Manchester, Cambridge and London"
+			},
+			"link": "https://en.wikipedia.org/wiki/Autocode",
+			"facts": {
+				"year": 1952
+			},
+			"lookup": {
+				"wiki": "Autocode"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "speedcoding",
+			"label": "Speedcoding",
+			"wikidata": "Q7475416",
+			"aliases": [
+				"Speedcode",
+				"SpeedCo"
+			],
+			"explain": {
+				"hard": "John Backus built it for the IBM 701 so that programs could use floating-point numbers, the first high-level language for an IBM machine"
+			},
+			"link": "https://en.wikipedia.org/wiki/Speedcoding",
+			"facts": {
+				"year": 1953
+			},
+			"lookup": {
+				"wiki": "Speedcoding"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "superplan",
+			"label": "Superplan",
+			"wikidata": "Q28942263",
+			"aliases": [],
+			"explain": {
+				"hard": "Heinz Rutishauser developed it from 1949 to 1951; the name nods to Zuse's Rechenplan, his word for a single Plankalkül program"
+			},
+			"link": "https://en.wikipedia.org/wiki/Superplan",
+			"facts": {
+				"year": 1951
+			},
+			"lookup": {
+				"wiki": "Superplan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "laning-and-zierler-system",
+			"label": "Laning and Zierler system",
+			"wikidata": "Q6487099",
+			"aliases": [
+				"Laning and Zierler",
+				"Laning-Zierler"
+			],
+			"explain": {
+				"hard": "The first operating algebraic compiler: in 1952 it turned formulas in algebraic notation into machine code for MIT's Whirlwind"
+			},
+			"link": "https://en.wikipedia.org/wiki/Laning_and_Zierler_system",
+			"facts": {
+				"year": 1952,
+				"namedAfter": "J. Halcombe Laning and Neal Zierler"
+			},
+			"lookup": {
+				"wiki": "Laning and Zierler system"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "address-programming-language",
+			"label": "Address programming language",
+			"wikidata": "Q4057965",
+			"aliases": [
+				"Address language"
+			],
+			"explain": {
+				"hard": "Kateryna Yushchenko's Soviet language had indirect addressing, which other languages gained only later, as PL/I did in 1964"
+			},
+			"link": "https://en.wikipedia.org/wiki/Address_programming_language",
+			"facts": {
+				"year": 1955
+			},
+			"lookup": {
+				"wiki": "Address programming language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flow-matic",
+			"label": "FLOW-MATIC",
+			"wikidata": "Q1389173",
+			"aliases": [
+				"B-0"
+			],
+			"explain": {
+				"hard": "Grace Hopper's team gave it English-like statements for business data, and it helped shape COBOL"
+			},
+			"link": "https://en.wikipedia.org/wiki/FLOW-MATIC",
+			"facts": {
+				"year": 1955
+			},
+			"lookup": {
+				"wiki": "FLOW-MATIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "arith-matic",
+			"label": "ARITH-MATIC",
+			"wikidata": "Q4653791",
+			"aliases": [
+				"A-3"
+			],
+			"explain": {
+				"hard": "Hopper's A-2 grew into it under the name A-3, until UNIVAC's marketing staff renamed it"
+			},
+			"link": "https://en.wikipedia.org/wiki/ARITH-MATIC",
+			"facts": {
+				"year": 1955
+			},
+			"lookup": {
+				"wiki": "ARITH-MATIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ipl",
+			"label": "IPL",
+			"wikidata": "Q776372",
+			"aliases": [
+				"Information Processing Language",
+				"IPL-V"
+			],
+			"explain": {
+				"hard": "Newell, Shaw and Simon built its list processing; Lisp later displaced it with a simpler syntax and automatic garbage collection"
+			},
+			"link": "https://en.wikipedia.org/wiki/Information_Processing_Language",
+			"facts": {
+				"year": 1956
+			},
+			"lookup": {
+				"wiki": "Information Processing Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fortran",
+			"label": "Fortran",
+			"wikidata": "Q83303",
+			"aliases": [
+				"Fortran 4",
+				"Fortran 2",
+				"FORTRAN II",
+				"FORTRAN IV",
+				"FORTRAN 66",
+				"Formula Translation"
+			],
+			"explain": {
+				"hard": "Its first compiler, delivered in April 1957, made code efficient enough that assembly programmers accepted a high-level language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fortran",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "Fortran",
+				"so": "fortran"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "comtran",
+			"label": "COMTRAN",
+			"wikidata": "Q5013384",
+			"aliases": [
+				"Commercial Translator"
+			],
+			"explain": {
+				"hard": "Bob Bemer's 1957 IBM business counterpart to Fortran, the first language with a picture clause, which COBOL then took over"
+			},
+			"link": "https://en.wikipedia.org/wiki/COMTRAN",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "COMTRAN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "comit",
+			"label": "COMIT",
+			"wikidata": "Q1024000",
+			"aliases": [],
+			"explain": {
+				"hard": "Built by Victor Yngve for linguistics research, the first string processing language"
+			},
+			"link": "https://en.wikipedia.org/wiki/COMIT",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "COMIT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "george",
+			"label": "GEORGE",
+			"wikidata": "Q5513190",
+			"aliases": [
+				"General Order Generator"
+			],
+			"explain": {
+				"hard": "Charles Hamblin designed it around a stack and reverse Polish notation for arithmetic"
+			},
+			"link": "https://en.wikipedia.org/wiki/GEORGE_(programming_language)",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "GEORGE (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "math-matic",
+			"label": "MATH-MATIC",
+			"wikidata": "Q16947404",
+			"aliases": [
+				"AT-3"
+			],
+			"explain": {
+				"hard": "The marketing name of the AT-3 compiler that Charles Katz's team wrote under Grace Hopper for the UNIVAC I and II"
+			},
+			"link": "https://en.wikipedia.org/wiki/MATH-MATIC",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "MATH-MATIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lisp",
+			"label": "Lisp",
+			"wikidata": "Q132874",
+			"aliases": [
+				"Lisp 1.5",
+				"LISP 1",
+				"Lips",
+				"Lsip"
+			],
+			"explain": {
+				"hard": "Steve Russell compiled the eval in McCarthy's paper into IBM 704 code, to McCarthy's surprise, giving Lisp its first implementation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lisp_(programming_language)",
+			"facts": {
+				"year": 1960
+			},
+			"lookup": {
+				"wiki": "Lisp (programming language)",
+				"so": "lisp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "algol",
+			"label": "ALGOL",
+			"wikidata": "Q188436",
+			"aliases": [
+				"Algorithmic Language",
+				"Algoll"
+			],
+			"explain": {
+				"hard": "A family begun in 1958; plain Algol usually means ALGOL 60 and its dialects, not ALGOL 68"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALGOL",
+			"facts": {
+				"year": 1958
+			},
+			"lookup": {
+				"wiki": "ALGOL",
+				"so": "algol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "algol-58",
+			"label": "ALGOL 58",
+			"wikidata": "Q1094499",
+			"aliases": [
+				"IAL",
+				"International Algebraic Language"
+			],
+			"explain": {
+				"hard": "Originally named IAL, it came from a 1958 Zurich meeting of ACM and GAMM, and ALGOL 60 soon replaced it"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALGOL_58",
+			"facts": {
+				"year": 1958
+			},
+			"lookup": {
+				"wiki": "ALGOL 58"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neliac",
+			"label": "NELIAC",
+			"wikidata": "Q6953482",
+			"aliases": [],
+			"explain": {
+				"hard": "A dialect and compiler of ALGOL 58 from the US Navy Electronics Laboratory"
+			},
+			"link": "https://en.wikipedia.org/wiki/NELIAC",
+			"facts": {
+				"year": 1958
+			},
+			"lookup": {
+				"wiki": "NELIAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cobol",
+			"label": "COBOL",
+			"wikidata": "Q131140",
+			"aliases": [
+				"COBOL-60",
+				"COBOL 61",
+				"COBOL-68",
+				"COBOL 74",
+				"Common Business-Oriented Language",
+				"Cobal"
+			],
+			"explain": {
+				"hard": "A CODASYL committee began its design from FLOW-MATIC, as part of a US Defense Department push for a portable business language"
+			},
+			"link": "https://en.wikipedia.org/wiki/COBOL",
+			"facts": {
+				"year": 1960
+			},
+			"lookup": {
+				"wiki": "COBOL",
+				"so": "cobol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rpg",
+			"label": "RPG",
+			"wikidata": "Q840543",
+			"aliases": [
+				"IBM RPG",
+				"Report Program Generator",
+				"RPG II"
+			],
+			"explain": {
+				"hard": "Introduced for the IBM 1401 to ease the move from tabulating machines, and still the main language of IBM i"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_RPG",
+			"facts": {
+				"year": 1959
+			},
+			"lookup": {
+				"wiki": "IBM RPG"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mad",
+			"label": "MAD",
+			"wikidata": "Q4117854",
+			"aliases": [
+				"Michigan Algorithm Decoder"
+			],
+			"explain": {
+				"hard": "Michigan compiler language for the IBM 704, later carried to UNIVAC machines and the System/370"
+			},
+			"link": "https://en.wikipedia.org/wiki/MAD_(programming_language)",
+			"facts": {
+				"year": 1959
+			},
+			"lookup": {
+				"wiki": "MAD (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fact",
+			"label": "FACT",
+			"wikidata": "Q7474729",
+			"aliases": [
+				"Fully Automatic Compiling Technique"
+			],
+			"explain": {
+				"hard": "Honeywell's business language for its 800 series computers, partly designed on the pattern of Basic English"
+			},
+			"link": "https://en.wikipedia.org/wiki/FACT_(computer_language)",
+			"facts": {
+				"year": 1959
+			},
+			"lookup": {
+				"wiki": "FACT (computer language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apt",
+			"label": "APT",
+			"wikidata": "Q787227",
+			"aliases": [
+				"Automatically Programmed Tool"
+			],
+			"explain": {
+				"hard": "Douglas T. Ross led its design at MIT to calculate the tool paths that steer numerically controlled machine tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/APT_(programming_language)",
+			"facts": {
+				"year": 1956
+			},
+			"lookup": {
+				"wiki": "APT (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jovial",
+			"label": "JOVIAL",
+			"wikidata": "Q1277803",
+			"aliases": [],
+			"explain": {
+				"hard": "Jules Schwartz and a team at SDC based it on ALGOL 58 to write the electronics software of military aircraft"
+			},
+			"link": "https://en.wikipedia.org/wiki/JOVIAL",
+			"facts": {
+				"year": 1960,
+				"namedAfter": "Jules Schwartz"
+			},
+			"lookup": {
+				"wiki": "JOVIAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "algol-60",
+			"label": "ALGOL 60",
+			"wikidata": "Q1209759",
+			"aliases": [],
+			"explain": {
+				"hard": "Functions could be recursive and nested inside one another, a design that CPL, Simula, Pascal and C trace back to"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALGOL_60",
+			"facts": {
+				"year": 1960
+			},
+			"lookup": {
+				"wiki": "ALGOL 60"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gpss",
+			"label": "GPSS",
+			"wikidata": "Q1486554",
+			"aliases": [
+				"General Purpose Simulation System",
+				"Gordon Simulator"
+			],
+			"explain": {
+				"hard": "Geoffrey Gordon built it for IBM to model queues in teleprocessing systems, collecting statistics automatically"
+			},
+			"link": "https://en.wikipedia.org/wiki/GPSS",
+			"facts": {
+				"year": 1961
+			},
+			"lookup": {
+				"wiki": "GPSS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "slip",
+			"label": "SLIP",
+			"wikidata": "Q7390955",
+			"aliases": [
+				"Symmetric List Processor"
+			],
+			"explain": {
+				"hard": "Joseph Weizenbaum's list processor began as a Fortran extension and was later embedded in MAD and ALGOL"
+			},
+			"link": "https://en.wikipedia.org/wiki/SLIP_(programming_language)",
+			"facts": {
+				"year": 1960
+			},
+			"lookup": {
+				"wiki": "SLIP (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "teco",
+			"label": "TECO",
+			"wikidata": "Q1547448",
+			"aliases": [
+				"Text Editor and Corrector"
+			],
+			"explain": {
+				"hard": "Dan Murphy wrote it as an MIT student in 1962 for Digital machines; its editing commands double as a programming language"
+			},
+			"link": "https://en.wikipedia.org/wiki/TECO_(text_editor)",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "TECO (text editor)",
+				"so": "teco"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "snobol",
+			"label": "SNOBOL",
+			"wikidata": "Q522041",
+			"aliases": [
+				"SNOBOL3",
+				"SNOBOL4"
+			],
+			"explain": {
+				"hard": "SNOBOL4 made patterns a first-class data type, with operators to join and alternate them"
+			},
+			"link": "https://en.wikipedia.org/wiki/SNOBOL",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "SNOBOL",
+				"so": "snobol"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "simscript",
+			"label": "SIMSCRIPT",
+			"wikidata": "Q7390408",
+			"aliases": [],
+			"explain": {
+				"hard": "Harry Markowitz conceived it at RAND as an English-like simulation language, first built as a Fortran preprocessor"
+			},
+			"link": "https://en.wikipedia.org/wiki/SIMSCRIPT",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "SIMSCRIPT",
+				"so": "simscript"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "simula",
+			"label": "Simula",
+			"wikidata": "Q212569",
+			"aliases": [
+				"Simula I",
+				"Simula 67"
+			],
+			"explain": {
+				"hard": "Dahl and Nygaard made it for simulation; Simula 67 widened it into a general-purpose language"
+			},
+			"link": "https://en.wikipedia.org/wiki/Simula",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "Simula"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "language-h",
+			"label": "Language H",
+			"wikidata": "Q96386891",
+			"aliases": [
+				"H language"
+			],
+			"explain": {
+				"hard": "NCR based it on COBOL, and its first compiler ran on the National-Elliott 405M in August 1962"
+			},
+			"link": "https://en.wikipedia.org/wiki/Language_H",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "Language H"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "corc",
+			"label": "CORC",
+			"wikidata": "Q337922",
+			"aliases": [
+				"Cornell Computing Language"
+			],
+			"explain": {
+				"hard": "Conway and Maxwell built it at Cornell for students' maths problems; its compiler tried to bypass or correct faulty code"
+			},
+			"link": "https://en.wikipedia.org/wiki/CORC",
+			"facts": {
+				"year": 1962
+			},
+			"lookup": {
+				"wiki": "CORC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "formac",
+			"label": "FORMAC",
+			"wikidata": "Q5426889",
+			"aliases": [
+				"Formula Manipulation Compiler"
+			],
+			"explain": {
+				"hard": "Jean Sammet's team extended Fortran IV with a preprocessor so programs could manipulate formulas symbolically"
+			},
+			"link": "https://en.wikipedia.org/wiki/FORMAC",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "FORMAC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joss",
+			"label": "JOSS",
+			"wikidata": "Q974083",
+			"aliases": [
+				"JOHNNIAC Open Shop System"
+			],
+			"explain": {
+				"hard": "Put online in 1963 on RAND's JOHNNIAC, with line numbers serving as both edit commands and jump targets"
+			},
+			"link": "https://en.wikipedia.org/wiki/JOSS",
+			"facts": {
+				"year": 1963
+			},
+			"lookup": {
+				"wiki": "JOSS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cpl",
+			"label": "CPL",
+			"wikidata": "Q2347334",
+			"aliases": [
+				"Combined Programming Language"
+			],
+			"explain": {
+				"hard": "An early ancestor of C by way of BCPL and B; its first paper came in 1963, its first compiler around 1970"
+			},
+			"link": "https://en.wikipedia.org/wiki/CPL_(programming_language)",
+			"facts": {
+				"year": 1963
+			},
+			"lookup": {
+				"wiki": "CPL (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trac",
+			"label": "TRAC",
+			"wikidata": "Q2842324",
+			"aliases": [
+				"Text Reckoning And Compiling"
+			],
+			"explain": {
+				"hard": "Calvin Mooers designed it, and L. Peter Deutsch first ran it on the PDP-1; Ted Nelson recommended it as a first language"
+			},
+			"link": "https://en.wikipedia.org/wiki/TRAC_(programming_language)",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "TRAC (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coral",
+			"label": "CORAL",
+			"wikidata": "Q4117844",
+			"aliases": [
+				"CORAL 66"
+			],
+			"explain": {
+				"hard": "Developed at the Royal Radar Establishment, and chosen in 1971 by the UK Ministry of Defence for future military applications"
+			},
+			"link": "https://en.wikipedia.org/wiki/CORAL",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "CORAL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "p-double-prime",
+			"label": "P double prime",
+			"wikidata": "Q2072087",
+			"aliases": [
+				"P prime prime",
+				"P′′ language",
+				"P′′"
+			],
+			"explain": {
+				"hard": "Corrado Böhm's P′′, a tiny language for describing Turing machines, gave an early form of single-entry, single-exit structure"
+			},
+			"link": "https://en.wikipedia.org/wiki/P%E2%80%B2%E2%80%B2",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "P′′"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lyapas",
+			"label": "LYaPAS",
+			"wikidata": "Q6460486",
+			"aliases": [],
+			"explain": {
+				"hard": "Arkady Zakrevsky designed it for non-numeric programming on Soviet Ural computers; a new version, LYaPAS-M, appeared in 1974"
+			},
+			"link": "https://en.wikipedia.org/wiki/LYaPAS",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "LYaPAS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mimic",
+			"label": "MIMIC",
+			"wikidata": "Q6716125",
+			"aliases": [],
+			"explain": {
+				"hard": "A continuous-system simulation language of expression-oriented blocks that could embed Fortran-like algebra"
+			},
+			"link": "https://en.wikipedia.org/wiki/MIMIC",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "MIMIC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pl-i",
+			"label": "PL/I",
+			"wikidata": "Q223433",
+			"aliases": [
+				"PL/1"
+			],
+			"explain": {
+				"hard": "Built so one language could serve scientific and business programmers alike on IBM's System/360; IBM shipped its first compiler in 1966"
+			},
+			"link": "https://en.wikipedia.org/wiki/PL/I",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "PL/I",
+				"so": "pl-i"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "basic",
+			"label": "BASIC",
+			"wikidata": "Q42979",
+			"aliases": [
+				"Dartmouth BASIC",
+				"Bacis",
+				"Beginner's All-purpose Symbolic Instruction Code"
+			],
+			"explain": {
+				"hard": "Kemeny and Kurtz made it at Dartmouth, with a time-sharing system, so students outside the sciences could use computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/BASIC",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "BASIC",
+				"so": "basic"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ambit",
+			"label": "AMBIT",
+			"wikidata": "Q4652541",
+			"aliases": [],
+			"explain": {
+				"hard": "Carlos Christensen introduced it for symbolic computation, an early language built around pattern matching"
+			},
+			"link": "https://en.wikipedia.org/wiki/AMBIT",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "AMBIT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apl",
+			"label": "APL",
+			"wikidata": "Q296187",
+			"aliases": [
+				"APL360"
+			],
+			"explain": {
+				"hard": "Iverson's array notation appeared in a 1962 book and first ran as an interpreter in 1966; he won a Turing Award for it"
+			},
+			"link": "https://en.wikipedia.org/wiki/APL_(programming_language)",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "APL (programming language)",
+				"so": "apl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "euler",
+			"label": "Euler",
+			"wikidata": "Q907880",
+			"aliases": [],
+			"explain": {
+				"hard": "Niklaus Wirth and Helmut Weber made it as a simpler but more flexible generalisation of ALGOL 60, operational by 1965"
+			},
+			"link": "https://en.wikipedia.org/wiki/Euler_(programming_language)",
+			"facts": {
+				"year": 1965,
+				"namedAfter": "Leonhard Euler"
+			},
+			"lookup": {
+				"wiki": "Euler (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "atlas-autocode",
+			"label": "Atlas Autocode",
+			"wikidata": "Q4117415",
+			"aliases": [],
+			"explain": {
+				"hard": "Brooker and Morris's ALGOL-like language for the University of Manchester's Atlas computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atlas_Autocode",
+			"facts": {
+				"year": 1963
+			},
+			"lookup": {
+				"wiki": "Atlas Autocode"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "telcomp",
+			"label": "TELCOMP",
+			"wikidata": "Q7669982",
+			"aliases": [],
+			"explain": {
+				"hard": "BBN's conversational language based on JOSS, sold as a paid service from October 1965"
+			},
+			"link": "https://en.wikipedia.org/wiki/TELCOMP",
+			"facts": {
+				"year": 1965
+			},
+			"lookup": {
+				"wiki": "TELCOMP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "iswim",
+			"label": "ISWIM",
+			"wikidata": "Q1533797",
+			"aliases": [
+				"If you See What I Mean"
+			],
+			"explain": {
+				"hard": "Peter Landin's abstract language, first described in his 1966 paper The Next 700 Programming Languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/ISWIM",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "ISWIM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "algol-w",
+			"label": "ALGOL W",
+			"wikidata": "Q1538458",
+			"aliases": [],
+			"explain": {
+				"hard": "Wirth and Hoare added strings, bit strings, complex numbers and record references to ALGOL 60"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALGOL_W",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "ALGOL W"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mumps",
+			"label": "MUMPS",
+			"wikidata": "Q1882071",
+			"aliases": [
+				"M language"
+			],
+			"explain": {
+				"hard": "Built at Massachusetts General Hospital in 1966–67, with a key–value database inside the language"
+			},
+			"link": "https://en.wikipedia.org/wiki/MUMPS",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "MUMPS",
+				"so": "mumps"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "edinburgh-imp",
+			"label": "Edinburgh IMP",
+			"wikidata": "Q5338206",
+			"aliases": [
+				"IMP"
+			],
+			"explain": {
+				"hard": "Edinburgh built it as an extension of Atlas Autocode, mainly for writing system software"
+			},
+			"link": "https://en.wikipedia.org/wiki/Edinburgh_IMP",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "Edinburgh IMP"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pl360",
+			"label": "PL360",
+			"wikidata": "Q7119559",
+			"aliases": [],
+			"explain": {
+				"hard": "Wirth's ALGOL-like language for the IBM System/360 let programmers name exact registers and instructions"
+			},
+			"link": "https://en.wikipedia.org/wiki/PL360",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "PL360"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bcpl",
+			"label": "BCPL",
+			"wikidata": "Q810009",
+			"aliases": [],
+			"explain": {
+				"hard": "Martin Richards wanted a language whose compiler stays tiny, and first implemented it at Cambridge in 1967"
+			},
+			"link": "https://en.wikipedia.org/wiki/BCPL",
+			"facts": {
+				"year": 1967
+			},
+			"lookup": {
+				"wiki": "BCPL",
+				"so": "bcpl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xpl",
+			"label": "XPL",
+			"wikidata": "Q4021505",
+			"aliases": [],
+			"explain": {
+				"hard": "Meant for teaching compilers, with a parser generator and a one-pass compiler written in XPL itself"
+			},
+			"link": "https://en.wikipedia.org/wiki/XPL",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "XPL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "interlisp",
+			"label": "Interlisp",
+			"wikidata": "Q4386338",
+			"aliases": [],
+			"explain": {
+				"hard": "BBN began it in 1966 on a PDP-1; renamed Interlisp in 1973, it became a popular AI research tool with an integrated debugger"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interlisp",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "Interlisp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "absys",
+			"label": "Absys",
+			"wikidata": "Q4650409",
+			"aliases": [],
+			"explain": {
+				"hard": "Aberdeen's declarative language, the earliest implementation of logic programming, which anticipated Prolog's backtracking"
+			},
+			"link": "https://en.wikipedia.org/wiki/Absys",
+			"facts": {
+				"year": 1967
+			},
+			"lookup": {
+				"wiki": "Absys"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "logo",
+			"label": "Logo",
+			"wikidata": "Q201436",
+			"aliases": [],
+			"explain": {
+				"hard": "Feurzeig, Papert and Solomon designed it at BBN to teach programming ideas, and it became known for turtle graphics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Logo_(programming_language)",
+			"facts": {
+				"year": 1967
+			},
+			"lookup": {
+				"wiki": "Logo (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pal",
+			"label": "PAL",
+			"wikidata": "Q7375538",
+			"aliases": [
+				"Pedagogic Algorithmic Language"
+			],
+			"explain": {
+				"hard": "A classroom language from MIT, a direct descendant of ISWIM, made for studying how languages work"
+			},
+			"link": "https://en.wikipedia.org/wiki/PAL_(programming_language)",
+			"facts": {
+				"year": 1967
+			},
+			"lookup": {
+				"wiki": "PAL (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cms-2",
+			"label": "CMS-2",
+			"wikidata": "Q5012997",
+			"aliases": [],
+			"explain": {
+				"hard": "The US Navy used it for embedded systems, an early attempt at a standard high-level language for portable code"
+			},
+			"link": "https://en.wikipedia.org/wiki/CMS-2",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "CMS-2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "refal",
+			"label": "Refal",
+			"wikidata": "Q2626418",
+			"aliases": [],
+			"explain": {
+				"hard": "A functional language for rewriting symbols and strings; it began as a theory in 1966 and first ran in 1968"
+			},
+			"link": "https://en.wikipedia.org/wiki/Refal",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "Refal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "analitik",
+			"label": "Analitik",
+			"wikidata": "Q4064746",
+			"aliases": [
+				"Analytic"
+			],
+			"explain": {
+				"hard": "Ukrainian language with abstract data types, which can compute in any algebra and rewrite formulas symbolically"
+			},
+			"link": "https://en.wikipedia.org/wiki/Analitik",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "Analitik"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "focal",
+			"label": "FOCAL",
+			"wikidata": "Q1966202",
+			"aliases": [],
+			"explain": {
+				"hard": "An interactive interpreter based on JOSS, used on DEC PDP machines and revived on Soviet PDP-11 clones"
+			},
+			"link": "https://en.wikipedia.org/wiki/FOCAL_(programming_language)",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "FOCAL (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pilot",
+			"label": "PILOT",
+			"wikidata": "Q2044212",
+			"aliases": [
+				"Programmed Inquiry, Learning, or Teaching"
+			],
+			"explain": {
+				"hard": "Its keywords are single letters, such as T to type text and A to accept input, for computer-assisted instruction"
+			},
+			"link": "https://en.wikipedia.org/wiki/PILOT",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "PILOT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "algol-68",
+			"label": "ALGOL 68",
+			"wikidata": "Q2166735",
+			"aliases": [
+				"Algorithmic Language 1968"
+			],
+			"explain": {
+				"hard": "Meant as a wider successor to ALGOL 60, it was formally adopted by an IFIP group on 20 December 1968"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALGOL_68",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "ALGOL 68"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ttm",
+			"label": "TTM",
+			"wikidata": "Q7671956",
+			"aliases": [],
+			"explain": {
+				"hard": "Written at Caltech, a general-purpose language built around macro-style substitution on strings"
+			},
+			"link": "https://en.wikipedia.org/wiki/TTM_(programming_language)",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "TTM (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "b",
+			"label": "B",
+			"wikidata": "Q797302",
+			"aliases": [
+				"B language"
+			],
+			"explain": {
+				"hard": "Thompson set out to write Fortran on the PDP-7, ran short of memory, and ended up with a pared-down BCPL in a new syntax"
+			},
+			"link": "https://en.wikipedia.org/wiki/B_(programming_language)",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "B (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "setl",
+			"label": "SETL",
+			"wikidata": "Q2205923",
+			"aliases": [
+				"SET Language"
+			],
+			"explain": {
+				"hard": "Its values are sets in the mathematical sense; Jack Schwartz designed it with colleagues at NYU in the late 1960s"
+			},
+			"link": "https://en.wikipedia.org/wiki/SETL",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "SETL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "planner",
+			"label": "Planner",
+			"wikidata": "Q2349274",
+			"aliases": [
+				"Micro-Planner"
+			],
+			"explain": {
+				"hard": "Carl Hewitt's language read logical implications as procedures; subsets such as Micro-Planner were built first"
+			},
+			"link": "https://en.wikipedia.org/wiki/Planner_(programming_language)",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "Planner (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ppl",
+			"label": "PPL",
+			"wikidata": "Q7226597",
+			"aliases": [
+				"Polymorphic Programming Language"
+			],
+			"explain": {
+				"hard": "Thomas Standish built this extensible, interactive language at Harvard on a base like APL"
+			},
+			"link": "https://en.wikipedia.org/wiki/Polymorphic_Programming_Language",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "Polymorphic Programming Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tutor",
+			"label": "TUTOR",
+			"wikidata": "Q7672049",
+			"aliases": [
+				"PLATO Author Language"
+			],
+			"explain": {
+				"hard": "Paul Tenczar's lesson-writing language, with commands built to parse and judge a student's typed answers"
+			},
+			"link": "https://en.wikipedia.org/wiki/TUTOR",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "TUTOR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "basic-plus",
+			"label": "BASIC-PLUS",
+			"wikidata": "Q4834657",
+			"aliases": [],
+			"explain": {
+				"hard": "Its BASIC kept the Dartmouth CHANGE command, which turned a string into an array of character codes and back"
+			},
+			"link": "https://en.wikipedia.org/wiki/BASIC-PLUS",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "BASIC-PLUS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pop-2",
+			"label": "POP-2",
+			"wikidata": "Q7120003",
+			"aliases": [],
+			"explain": {
+				"hard": "Popplestone and Burstall drew on Lisp, ALGOL 60 and Landin's ideas at Edinburgh, building on POP-1"
+			},
+			"link": "https://en.wikipedia.org/wiki/POP-2",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "POP-2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bliss",
+			"label": "BLISS",
+			"wikidata": "Q2877155",
+			"aliases": [],
+			"explain": {
+				"hard": "A typeless, block-structured language built on expressions rather than statements, with no goto at all"
+			},
+			"link": "https://en.wikipedia.org/wiki/BLISS",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "BLISS"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dibol",
+			"label": "DIBOL",
+			"wikidata": "Q5205093",
+			"aliases": [
+				"Digital's Business Oriented Language"
+			],
+			"explain": {
+				"hard": "Business language with COBOL-style data and procedure divisions, but alphanumeric labels where Fortran uses numbers"
+			},
+			"link": "https://en.wikipedia.org/wiki/DIBOL",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "DIBOL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "forth",
+			"label": "Forth",
+			"wikidata": "Q275472",
+			"aliases": [],
+			"explain": {
+				"hard": "Programs are built from words, even variables and control flow, which pass parameters on a stack in reverse Polish style"
+			},
+			"link": "https://en.wikipedia.org/wiki/Forth_(programming_language)",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "Forth (programming language)",
+				"so": "forth"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pascal",
+			"label": "Pascal",
+			"wikidata": "Q81571",
+			"aliases": [],
+			"explain": {
+				"hard": "Niklaus Wirth's small 1970 language, named for Blaise Pascal, built to encourage structured programming and data structuring"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pascal_(programming_language)",
+			"facts": {
+				"year": 1970,
+				"namedAfter": "Blaise Pascal"
+			},
+			"lookup": {
+				"wiki": "Pascal (programming language)",
+				"so": "pascal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sail",
+			"label": "SAIL",
+			"wikidata": "Q2204794",
+			"aliases": [
+				"Stanford Artificial Intelligence Language"
+			],
+			"explain": {
+				"hard": "Swinehart and Sproull merged GOGOL syntax with LEAP features at the Stanford AI Lab, first releasing it in November 1969"
+			},
+			"link": "https://en.wikipedia.org/wiki/SAIL_(programming_language)",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "SAIL (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mdl",
+			"label": "MDL",
+			"wikidata": "Q6715155",
+			"aliases": [
+				"Muddle"
+			],
+			"explain": {
+				"hard": "A Lisp offshoot for MIT's Dynamic Modeling Group, started on a PDP-10 and later run on TENEX, TOPS-20 and BSD"
+			},
+			"link": "https://en.wikipedia.org/wiki/MDL_(programming_language)",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "MDL (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pl-11",
+			"label": "PL-11",
+			"wikidata": "Q7119550",
+			"aliases": [],
+			"explain": {
+				"hard": "CERN wrote this machine-oriented PDP-11 language in Fortran IV, in the manner of PL360"
+			},
+			"link": "https://en.wikipedia.org/wiki/PL-11",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "PL-11"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cdl",
+			"label": "Compiler Description Language",
+			"wikidata": "Q5156377",
+			"aliases": [
+				"CDL",
+				"CDL1"
+			],
+			"explain": {
+				"hard": "Built for writing compilers on affix grammars, and unusual in having no core of built-in primitives"
+			},
+			"link": "https://en.wikipedia.org/wiki/Compiler_Description_Language",
+			"facts": {
+				"year": 1971
+			},
+			"lookup": {
+				"wiki": "Compiler Description Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "c",
+			"label": "C",
+			"wikidata": "Q15777",
+			"aliases": [
+				"ANSI C",
+				"Kernighan and Ritchie C",
+				"C89",
+				"C90",
+				"C99"
+			],
+			"explain": {
+				"hard": "Ritchie built it as B's successor to write Unix utilities, and by Unix Version 4 in 1973 the kernel itself was re-implemented in it"
+			},
+			"link": "https://en.wikipedia.org/wiki/C_(programming_language)",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "C (programming language)",
+				"so": "c"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "pl-m",
+			"label": "PL/M",
+			"wikidata": "Q2160963",
+			"aliases": [
+				"PL/M-80"
+			],
+			"explain": {
+				"hard": "Gary Kildall conceived it in 1973 for Intel, first for the 8008 and then the 8080"
+			},
+			"link": "https://en.wikipedia.org/wiki/PL/M",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "PL/M"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sasl",
+			"label": "SASL",
+			"wikidata": "Q4048691",
+			"aliases": [
+				"St Andrews Static Language"
+			],
+			"explain": {
+				"hard": "David Turner's purely functional language at St Andrews, redesigned in 1976 as a lazy language"
+			},
+			"link": "https://en.wikipedia.org/wiki/SASL_(programming_language)",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "SASL (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rtl-2",
+			"label": "RTL/2",
+			"wikidata": "Q7277848",
+			"aliases": [
+				"Real-Time Language"
+			],
+			"explain": {
+				"hard": "J. G. P. Barnes made it at ICI for real-time work, and SPL International distributed it from 1974"
+			},
+			"link": "https://en.wikipedia.org/wiki/RTL/2",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "RTL/2"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smalltalk",
+			"label": "Smalltalk",
+			"wikidata": "Q235086",
+			"aliases": [
+				"Smalltalk-72"
+			],
+			"explain": {
+				"hard": "Alan Kay bet that message passing fit in a page of code; Dan Ingalls then wrote a first interpreter for a Data General Nova in 1972"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smalltalk",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "Smalltalk",
+				"so": "smalltalk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "prolog",
+			"label": "Prolog",
+			"wikidata": "Q163468",
+			"aliases": [],
+			"explain": {
+				"hard": "Colmerauer and Roussel made it around 1972; the name abbreviates 'Programmation en logique'"
+			},
+			"link": "https://en.wikipedia.org/wiki/Prolog",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "Prolog",
+				"so": "prolog"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "el-76",
+			"label": "El-76",
+			"wikidata": "Q52185779",
+			"aliases": [
+				"Эль-76"
+			],
+			"explain": {
+				"hard": "Boris Babayan and colleagues created it in 1972–73 for the Elbrus computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/El-76",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "El-76"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ml",
+			"label": "ML",
+			"wikidata": "Q860654",
+			"aliases": [
+				"Meta Language"
+			],
+			"explain": {
+				"hard": "Robin Milner began it in 1973 as the metalanguage of Edinburgh's LCF theorem prover"
+			},
+			"link": "https://en.wikipedia.org/wiki/ML_(programming_language)",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "ML (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cs-4",
+			"label": "CS-4",
+			"wikidata": "Q28126925",
+			"aliases": [],
+			"explain": {
+				"hard": "Intermetrics's language doubled as the interface to its operating system; its first manual appeared in December 1973"
+			},
+			"link": "https://en.wikipedia.org/wiki/CS-4_(programming_language)",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "CS-4 (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sed",
+			"label": "sed",
+			"wikidata": "Q305876",
+			"aliases": [
+				"Stream editor"
+			],
+			"explain": {
+				"hard": "Lee McMahon wrote it at Bell Labs in 1973–74, a compact scripting language for transforming text"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sed",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "Sed",
+				"so": "sed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "grass",
+			"label": "GRASS",
+			"wikidata": "Q3756259",
+			"aliases": [
+				"Graphics Symbiosis System"
+			],
+			"explain": {
+				"hard": "Tom DeFanti's BASIC-like language for 2D vector graphics animation came out of his 1974 PhD thesis"
+			},
+			"link": "https://en.wikipedia.org/wiki/GRASS_(programming_language)",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "GRASS (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elan",
+			"label": "ELAN",
+			"wikidata": "Q1275046",
+			"aliases": [],
+			"explain": {
+				"hard": "Koster and a group at TU Berlin made it as a BASIC alternative for teaching, approved for German secondary schools"
+			},
+			"link": "https://en.wikipedia.org/wiki/ELAN_(programming_language)",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "ELAN (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sql",
+			"label": "SQL",
+			"wikidata": "Q47607",
+			"aliases": [
+				"SEQUEL",
+				"Structured Query Language"
+			],
+			"explain": {
+				"hard": "IBM called it SEQUEL until a British company's trademark forced the vowels out"
+			},
+			"link": "https://en.wikipedia.org/wiki/SQL",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "SQL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "prose",
+			"label": "PROSE",
+			"wikidata": "Q17162806",
+			"aliases": [],
+			"explain": {
+				"hard": "A mathematical modelling language for Control Data supercomputers, successor to the SLANG/CUE of TRW Systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/PROSE_modeling_language",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "PROSE modeling language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sp-k",
+			"label": "SP/k",
+			"wikidata": "Q7392398",
+			"aliases": [],
+			"explain": {
+				"hard": "A teaching subset of PL/I by Holt, Wortman, Barnard and Cordy, used at over 40 universities"
+			},
+			"link": "https://en.wikipedia.org/wiki/SP/k",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "SP/k"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lil",
+			"label": "LIL",
+			"wikidata": "Q6650398",
+			"aliases": [
+				"Little Implementation Language"
+			],
+			"explain": {
+				"hard": "P. J. Plauger's early Unix system language, shipped in Fifth Edition Unix and gone by the Sixth"
+			},
+			"link": "https://en.wikipedia.org/wiki/Little_Implementation_Language",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "Little Implementation Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lis",
+			"label": "LIS",
+			"wikidata": "Q6458817",
+			"aliases": [],
+			"explain": {
+				"hard": "Jean Ichbiah designed this system implementation language before he went on to design Ada"
+			},
+			"link": "https://en.wikipedia.org/wiki/LIS_(programming_language)",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "LIS (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pl-b",
+			"label": "PL/B",
+			"wikidata": "Q2924087",
+			"aliases": [
+				"DATABUS",
+				"Programming Language for Business"
+			],
+			"explain": {
+				"hard": "Datapoint first called it DATABUS, and its small machines had too little memory for COBOL, hence this alternative"
+			},
+			"link": "https://en.wikipedia.org/wiki/Programming_Language_for_Business",
+			"facts": {
+				"year": 1972
+			},
+			"lookup": {
+				"wiki": "Programming Language for Business"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hal-s",
+			"label": "HAL/S",
+			"wikidata": "Q667290",
+			"aliases": [],
+			"explain": {
+				"hard": "Intermetrics designed it for NASA, and about 85% of the Space Shuttle's software was written in it"
+			},
+			"link": "https://en.wikipedia.org/wiki/HAL/S",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "HAL/S"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paf",
+			"label": "PAF",
+			"wikidata": "Q577967",
+			"aliases": [
+				"Programmation Automatique des Formules"
+			],
+			"explain": {
+				"hard": "Dimitri Starynkevitch made this Fortran-like language for the CAB 500, a small French drum computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Programmation_Automatique_des_Formules",
+			"facts": {
+				"year": 1957
+			},
+			"lookup": {
+				"wiki": "Programmation Automatique des Formules"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jcl",
+			"label": "JCL",
+			"wikidata": "Q1505372",
+			"aliases": [
+				"Job Control Language"
+			],
+			"explain": {
+				"hard": "A language for launching batch jobs on IBM mainframes, naming the programs to run and the files they use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Job_Control_Language",
+			"facts": {
+				"year": 1964
+			},
+			"lookup": {
+				"wiki": "Job Control Language",
+				"so": "jcl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tmg",
+			"label": "TMG",
+			"wikidata": "Q1754079",
+			"aliases": [
+				"Transmogrifier"
+			],
+			"explain": {
+				"hard": "Robert McClure's recursive descent compiler-compiler, with which EPL, a forerunner of PL/I, was built"
+			},
+			"link": "https://en.wikipedia.org/wiki/TMG_(language)",
+			"facts": {
+				"year": 1963
+			},
+			"lookup": {
+				"wiki": "TMG (language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "maclisp",
+			"label": "Maclisp",
+			"wikidata": "Q1882973",
+			"aliases": [],
+			"explain": {
+				"hard": "Named for MIT's Project MAC, it was a Lisp 1.5 offshoot that Richard Greenblatt first coded for the PDP-6"
+			},
+			"link": "https://en.wikipedia.org/wiki/Maclisp",
+			"facts": {
+				"year": 1966
+			},
+			"lookup": {
+				"wiki": "Maclisp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pl-c",
+			"label": "PL/C",
+			"wikidata": "Q7119554",
+			"aliases": [],
+			"explain": {
+				"hard": "Cornell built this teaching version of PL/I so its compiler would never fail to produce a program, however faulty the source"
+			},
+			"link": "https://en.wikipedia.org/wiki/PL/C",
+			"facts": {
+				"year": 1970
+			},
+			"lookup": {
+				"wiki": "PL/C"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "altran",
+			"label": "ALTRAN",
+			"wikidata": "Q4652452",
+			"aliases": [
+				"Algebraic Translator"
+			],
+			"explain": {
+				"hard": "Bell Labs made it for exact algebra on rational functions, a Fortran variant with an added algebraic type"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALTRAN",
+			"facts": {
+				"year": 1965
+			},
+			"lookup": {
+				"wiki": "ALTRAN"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cgol",
+			"label": "CGOL",
+			"wikidata": "Q5010978",
+			"aliases": [],
+			"explain": {
+				"hard": "Vaughan Pratt gave Maclisp an algebraic surface syntax, later ported to Common Lisp"
+			},
+			"link": "https://en.wikipedia.org/wiki/CGOL",
+			"facts": {
+				"year": 1973
+			},
+			"lookup": {
+				"wiki": "CGOL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "basic-8",
+			"label": "BASIC-8",
+			"wikidata": "Q108337194",
+			"aliases": [],
+			"explain": {
+				"hard": "Digital's first BASIC for the PDP-8, and its success encouraged BASIC-PLUS on the larger PDP-11"
+			},
+			"link": "https://en.wikipedia.org/wiki/BASIC-8",
+			"facts": {
+				"year": 1969
+			},
+			"lookup": {
+				"wiki": "BASIC-8"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "concurrent-pascal",
+			"label": "Concurrent Pascal",
+			"wikidata": "Q5159102",
+			"aliases": [],
+			"explain": {
+				"hard": "Per Brinch Hansen designed it for operating systems and monitors that run many tasks at once on shared memory"
+			},
+			"link": "https://en.wikipedia.org/wiki/Concurrent_Pascal",
+			"facts": {
+				"year": 1974
+			},
+			"lookup": {
+				"wiki": "Concurrent Pascal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "g-code",
+			"label": "G-code",
+			"wikidata": "Q620464",
+			"aliases": [
+				"RS-274"
+			],
+			"explain": {
+				"hard": "The language of CNC machine tools, now also of 3D printers, first standardised in the US as RS-274 in 1963"
+			},
+			"link": "https://en.wikipedia.org/wiki/G-code",
+			"facts": {
+				"year": 1963
+			},
+			"lookup": {
+				"wiki": "G-code"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tree-meta",
+			"label": "TREE-META",
+			"wikidata": "Q7671308",
+			"aliases": [],
+			"explain": {
+				"hard": "A compiler-compiler whose metalanguage resembles Backus–Naur form but adds directives that build and unparse trees"
+			},
+			"link": "https://en.wikipedia.org/wiki/TREE-META",
+			"facts": {
+				"year": 1968
+			},
+			"lookup": {
+				"wiki": "TREE-META"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alcor",
+			"label": "ALCOR",
+			"wikidata": "Q4652259",
+			"aliases": [],
+			"explain": {
+				"hard": "A joint specification for compiling a subset of ALGOL 60, drawn up by a consortium that had 60 members by 1966"
+			},
+			"link": "https://en.wikipedia.org/wiki/ALCOR",
+			"facts": {
+				"year": 1960
+			},
+			"lookup": {
+				"wiki": "ALCOR"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"intercal"
+	]
+}

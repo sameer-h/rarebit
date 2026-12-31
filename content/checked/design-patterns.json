@@ -1,0 +1,29 @@
+{
+	"set": "design-patterns",
+	"date": "2026-12-19",
+	"checked": {
+		"abstract-factory": "d7716030f97e",
+		"builder": "1955894ac946",
+		"factory-method": "3cf868693dfa",
+		"prototype": "945099880b26",
+		"singleton": "8c8016f1d4de",
+		"adapter": "755ac69e35af",
+		"bridge": "6f48388d8c26",
+		"composite": "8f0f738fb2ca",
+		"decorator": "76b5b81decb5",
+		"facade": "ea6bb44190d4",
+		"flyweight": "2c7bed9aac8b",
+		"proxy": "365a9e508eab",
+		"chain-of-responsibility": "41e4804ca6e4",
+		"command-pattern": "eb8fe3cc07d2",
+		"interpreter": "be1dc5aa36b5",
+		"iterator": "67016ba58d58",
+		"mediator": "3dcfa04fbd3b",
+		"memento": "231406d05f4b",
+		"observer": "d870e77ac19c",
+		"state": "55cbad600c84",
+		"strategy": "f04f1b3f6199",
+		"template-method": "0aebd7936c33",
+		"visitor": "11c634915f0e"
+	}
+}

@@ -1,0 +1,884 @@
+{
+	"id": "jvm-languages",
+	"title": "Programming languages that run on the Java virtual machine",
+	"rule": "curated",
+	"scope": "A programming language that English Wikipedia's List of JVM languages names as running on the Java virtual machine: the high-profile languages, the new languages it lists that have an article of their own, and the existing languages it lists with a JVM implementation (Jython and JRuby count as the languages they run); not a runtime, engine or library, and not a language it names without an article.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "kotlin",
+			"label": "Kotlin",
+			"wikidata": "Q3816639",
+			"aliases": [],
+			"explain": {
+				"hard": "Built by JetBrains to work smoothly beside Java code, with null-safety features that head off a whole family of runtime errors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kotlin",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Kotlin",
+				"so": "kotlin"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scala",
+			"label": "Scala",
+			"wikidata": "Q460584",
+			"aliases": [],
+			"explain": {
+				"hard": "Mixes object-oriented and functional styles on the JVM; Martin Odersky designed it at EPFL to answer criticisms of Java"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scala_(programming_language)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "Scala (programming language)",
+				"so": "scala"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "groovy",
+			"label": "Groovy",
+			"wikidata": "Q504453",
+			"aliases": [
+				"Apache Groovy"
+			],
+			"explain": {
+				"hard": "Keeps Java's syntax but adds dynamic typing and scripting, so it runs as a script or compiles to ordinary JVM bytecode"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_Groovy",
+			"facts": {
+				"year": 2003
+			},
+			"lookup": {
+				"wiki": "Apache Groovy",
+				"so": "groovy"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "clojure",
+			"label": "Clojure",
+			"wikidata": "Q51798",
+			"aliases": [],
+			"explain": {
+				"hard": "A Lisp that treats state as immutable values changing over time, which turns concurrency into managing changes between them"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clojure",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Clojure",
+				"so": "clojure"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ballerina",
+			"label": "Ballerina",
+			"wikidata": "Q51160183",
+			"aliases": [],
+			"explain": {
+				"hard": "WSO2's language for cloud and integration work, whose code has a direct graphical form as sequence diagrams"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ballerina_(programming_language)",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Ballerina (programming language)",
+				"so": "ballerina"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "beanshell",
+			"label": "BeanShell",
+			"wikidata": "Q812964",
+			"aliases": [],
+			"explain": {
+				"hard": "Runs plain Java source as a script, with extras such as loose types and method closures, from inside a Java program"
+			},
+			"link": "https://en.wikipedia.org/wiki/BeanShell",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "BeanShell",
+				"so": "beanshell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ceylon",
+			"label": "Ceylon",
+			"wikidata": "Q93482",
+			"aliases": [],
+			"explain": {
+				"hard": "Red Hat's language built around immutability and strong static types, which could also be compiled to JavaScript"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ceylon_(programming_language)",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Ceylon (programming language)",
+				"so": "ceylon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cfml",
+			"label": "ColdFusion Markup Language",
+			"wikidata": "Q2524362",
+			"aliases": [
+				"CFML",
+				"ColdFusion"
+			],
+			"explain": {
+				"hard": "A web scripting language served by engines such as Adobe ColdFusion and Lucee, on the JVM, .NET or Google App Engine"
+			},
+			"link": "https://en.wikipedia.org/wiki/ColdFusion_Markup_Language",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "ColdFusion Markup Language",
+				"so": "cfml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fantom",
+			"label": "Fantom",
+			"wikidata": "Q2699404",
+			"aliases": [],
+			"explain": {
+				"hard": "Formerly called Fan, it was designed to run on the JVM, .NET and JavaScript behind one standard library"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fantom_(programming_language)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Fantom (programming language)",
+				"so": "fantom"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "flix",
+			"label": "Flix",
+			"wikidata": "Q104901822",
+			"aliases": [],
+			"explain": {
+				"hard": "Compiles to JVM bytecode and emulates tail calls itself, since the JVM has no such instruction, so deep recursion stays safe"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flix_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Flix (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fortress",
+			"label": "Fortress",
+			"wikidata": "Q1439015",
+			"aliases": [],
+			"explain": {
+				"hard": "Sun's DARPA-funded experiment in high-performance computing, co-designed by Guy Steele and later discontinued"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fortress_(programming_language)",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Fortress (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "golo",
+			"label": "Golo",
+			"wikidata": "Q22681958",
+			"aliases": [],
+			"explain": {
+				"hard": "A small dynamic, weakly typed language that came out of research at INSA Lyon in 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Golo_(programming_language)",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Golo (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gosu",
+			"label": "Gosu",
+			"wikidata": "Q5587589",
+			"aliases": [],
+			"explain": {
+				"hard": "Began inside Guidewire in 2002 as GScript and was first released as open source in 2010"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gosu_(programming_language)",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Gosu (programming language)",
+				"so": "gosu"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "haxe",
+			"label": "Haxe",
+			"wikidata": "Q285886",
+			"aliases": [],
+			"explain": {
+				"hard": "Compiles one code base to many targets, JavaScript, C++, PHP, Python and the JVM among them, with a compiler written in OCaml"
+			},
+			"link": "https://en.wikipedia.org/wiki/Haxe",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Haxe",
+				"so": "haxe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "join-java",
+			"label": "Join Java",
+			"wikidata": "Q6268981",
+			"aliases": [],
+			"explain": {
+				"hard": "Extends Java with join patterns: a join method runs only once every one of its fragments has been called"
+			},
+			"link": "https://en.wikipedia.org/wiki/Join-pattern#Join_Java",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "joy",
+			"label": "Joy",
+			"wikidata": "Q1265107",
+			"aliases": [],
+			"explain": {
+				"hard": "Purely functional language built on composing functions rather than lambda calculus, made by Manfred von Thun in Melbourne"
+			},
+			"link": "https://en.wikipedia.org/wiki/Joy_(programming_language)",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Joy (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mirah",
+			"label": "Mirah",
+			"wikidata": "Q3858763",
+			"aliases": [],
+			"explain": {
+				"hard": "Ruby-like syntax compiled to plain JVM bytecode by Charles Oliver Nutter; its name is the Javanese word for the ruby gemstone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mirah_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mirah (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netlogo",
+			"label": "NetLogo",
+			"wikidata": "Q672307",
+			"aliases": [],
+			"explain": {
+				"hard": "Models crowds of simple agents for teaching and science; written in Scala and Java, it turns part of your program into JVM bytecode"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetLogo",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "NetLogo",
+				"so": "netlogo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "noop",
+			"label": "Noop",
+			"wikidata": "Q2502073",
+			"aliases": [],
+			"explain": {
+				"hard": "Two Google engineers' attempt to blend the best of old and new languages, first aimed at the JVM and shown at its 2009 language summit"
+			},
+			"link": "https://en.wikipedia.org/wiki/Noop",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Noop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pizza",
+			"label": "Pizza",
+			"wikidata": "Q10350148",
+			"aliases": [],
+			"explain": {
+				"hard": "A superset of Java 1.4 that added generics, function pointers and algebraic types before Java had generics"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pizza_(programming_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pizza (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pnuts",
+			"label": "Pnuts",
+			"wikidata": "Q4047113",
+			"aliases": [],
+			"explain": {
+				"hard": "Begun by Toyokazu Tomatsu in 1997 to test Java classes; its scripts compile to Java bytecode and can define Java classes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pnuts",
+			"facts": {
+				"year": 1997
+			},
+			"lookup": {
+				"wiki": "Pnuts"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "processing",
+			"label": "Processing",
+			"wikidata": "Q1053535",
+			"aliases": [],
+			"explain": {
+				"hard": "A sketching language for artists and designers whose sketches are secretly Java classes, translated to Java before compiling"
+			},
+			"link": "https://en.wikipedia.org/wiki/Processing",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Processing",
+				"so": "processing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rascal",
+			"label": "Rascal",
+			"wikidata": "Q7294734",
+			"aliases": [
+				"RascalMPL"
+			],
+			"explain": {
+				"hard": "A metaprogramming language for analysing, transforming and generating source code, with relational calculus and term rewriting built in"
+			},
+			"link": "https://en.wikipedia.org/wiki/RascalMPL",
+			"facts": {},
+			"lookup": {
+				"wiki": "RascalMPL"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "whiley",
+			"label": "Whiley",
+			"wikidata": "Q23653623",
+			"aliases": [],
+			"explain": {
+				"hard": "Lets you state preconditions, postconditions and loop invariants and checks programs against them, compiling for the JVM"
+			},
+			"link": "https://en.wikipedia.org/wiki/Whiley_(programming_language)",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Whiley (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "x10",
+			"label": "X10",
+			"wikidata": "Q1852616",
+			"aliases": [],
+			"explain": {
+				"hard": "From IBM's DARPA-funded PERCS project; data sits in places that host activities, and its type system is a form of dependent types"
+			},
+			"link": "https://en.wikipedia.org/wiki/X10_(programming_language)",
+			"facts": {
+				"year": 2004
+			},
+			"lookup": {
+				"wiki": "X10 (programming language)",
+				"so": "x10"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xtend",
+			"label": "Xtend",
+			"wikidata": "Q1691738",
+			"aliases": [],
+			"explain": {
+				"hard": "Java-rooted language that adds extension methods, operator overloading and type inference for a more concise syntax"
+			},
+			"link": "https://en.wikipedia.org/wiki/Xtend",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Xtend",
+				"so": "xtend"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ateji-px",
+			"label": "Ateji PX",
+			"wikidata": "Q2868806",
+			"aliases": [],
+			"explain": {
+				"hard": "Adds parallel-programming syntax to Java for multicore chips, GPUs, grids and the cloud; the project has since gone quiet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ateji_PX",
+			"facts": {},
+			"lookup": {
+				"wiki": "Ateji PX"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jython",
+			"label": "Jython",
+			"wikidata": "Q1053999",
+			"aliases": [],
+			"explain": {
+				"hard": "Runs Python on the JVM; it was named JPython until 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Jython",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Jython",
+				"so": "jython"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "jruby",
+			"label": "JRuby",
+			"wikidata": "Q605718",
+			"aliases": [],
+			"explain": {
+				"hard": "Ruby on the JVM, written largely in Java, with two-way access between Ruby and Java code and a compiler to JVM bytecode"
+			},
+			"link": "https://en.wikipedia.org/wiki/JRuby",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "JRuby",
+				"so": "jruby"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "oxygene",
+			"label": "Oxygene",
+			"wikidata": "Q910482",
+			"aliases": [],
+			"explain": {
+				"hard": "RemObjects' Delphi-style Object Pascal, compiled for .NET, Cocoa and the Java platform"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oxygene_(programming_language)",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Oxygene (programming language)",
+				"so": "oxygene"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ruby",
+			"label": "Ruby",
+			"wikidata": "Q161053",
+			"aliases": [],
+			"explain": {
+				"hard": "Treats everything as an object, even numbers; Matsumoto's language reaches the JVM through JRuby"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ruby_(programming_language)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Ruby (programming language)",
+				"so": "ruby"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "common-lisp",
+			"label": "Common Lisp",
+			"wikidata": "Q849146",
+			"aliases": [],
+			"explain": {
+				"hard": "The ANSI-standardized Lisp, which Armed Bear Common Lisp runs on the JVM with access to Java libraries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Common_Lisp",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Common Lisp",
+				"so": "common-lisp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scheme",
+			"label": "Scheme",
+			"wikidata": "Q187560",
+			"aliases": [],
+			"explain": {
+				"hard": "The Lisp dialect that chose lexical scope and required tail-call optimization; Bigloo can compile it to JVM bytecode"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scheme_(programming_language)",
+			"facts": {
+				"year": 1975
+			},
+			"lookup": {
+				"wiki": "Scheme (programming language)",
+				"so": "scheme"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ocaml",
+			"label": "OCaml",
+			"wikidata": "Q212587",
+			"aliases": [],
+			"explain": {
+				"hard": "The ML dialect with objects added, created in 1996 and managed by Inria, whose ideas later fed into F# and Scala"
+			},
+			"link": "https://en.wikipedia.org/wiki/OCaml",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "OCaml",
+				"so": "ocaml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "standard-ml",
+			"label": "Standard ML",
+			"wikidata": "Q597330",
+			"aliases": [
+				"SML"
+			],
+			"explain": {
+				"hard": "Functional language with type inference and a formal specification, popular for writing compilers and theorem provers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Standard_ML",
+			"facts": {
+				"year": 1983
+			},
+			"lookup": {
+				"wiki": "Standard ML",
+				"so": "sml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rexx",
+			"label": "Rexx",
+			"wikidata": "Q685820",
+			"aliases": [],
+			"explain": {
+				"hard": "IBM's scripting language by Mike Cowlishaw, seen as an ancestor of Tcl and Python; NetRexx is its JVM cousin"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rexx",
+			"facts": {
+				"year": 1979
+			},
+			"lookup": {
+				"wiki": "Rexx",
+				"so": "rexx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "netrexx",
+			"label": "NetRexx",
+			"wikidata": "Q6998311",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps Rexx's familiar syntax, where no word is reserved, but adds objects that match Java's own object model"
+			},
+			"link": "https://en.wikipedia.org/wiki/NetRexx",
+			"facts": {
+				"year": 1996
+			},
+			"lookup": {
+				"wiki": "NetRexx",
+				"so": "netrexx"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mercury",
+			"label": "Mercury",
+			"wikidata": "Q206040",
+			"aliases": [],
+			"explain": {
+				"hard": "A functional logic language from the University of Melbourne, released in 1995, with a Java back-end among its compile targets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mercury_(programming_language)",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Mercury (programming language)",
+				"so": "mercury"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "go",
+			"label": "Go",
+			"wikidata": "Q37227",
+			"aliases": [
+				"Golang"
+			],
+			"explain": {
+				"hard": "Designed at Google from 2007 by Griesemer, Pike and Thompson to speed up work on large codebases and multicore machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Go_(programming_language)",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Go (programming language)",
+				"so": "go"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "raku",
+			"label": "Raku",
+			"wikidata": "Q2052676",
+			"aliases": [
+				"Perl 6"
+			],
+			"explain": {
+				"hard": "The language once called Perl 6, renamed in 2019, which the Rakudo implementation can run on the JVM"
+			},
+			"link": "https://en.wikipedia.org/wiki/Raku_(programming_language)",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "Raku (programming language)",
+				"so": "raku"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		}
+	],
+	"also": [
+		"e-language",
+		"java",
+		"python",
+		"javascript",
+		"php-language",
+		"r-language",
+		"haskell",
+		"cobol",
+		"simula",
+		"pascal",
+		"smalltalk",
+		"prolog"
+	]
+}

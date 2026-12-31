@@ -1,0 +1,20 @@
+[
+	{ "wait": 1000 },
+	{ "type": "sleep sort" },
+	{ "enter": true },
+	{ "type": "djikstra" },
+	{ "enter": true },
+	{ "enter": true },
+	{ "type": "ccrypt" },
+	{ "enter": true },
+	{ "type": "sha257" },
+	{ "enter": true },
+	{ "wait": 40000 },
+	{ "type": "tuoch" },
+	{ "wait": 40000 },
+	{ "type": "stase" },
+	{ "enter": true },
+	{ "pick": "stage" },
+	{ "type": "rope" },
+	{ "enter": true }
+]

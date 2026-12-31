@@ -1,0 +1,130 @@
+{
+	"set": "debian-releases",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"buzz": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"rex": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"bo": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"hamm": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"slink": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"potato": {
+			"langs": 2,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"woody": {
+			"langs": 4,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"sarge": {
+			"langs": 4,
+			"views": 198,
+			"so": null,
+			"links": null
+		},
+		"etch": {
+			"langs": 2,
+			"views": 36,
+			"so": null,
+			"links": null
+		},
+		"lenny": {
+			"langs": 2,
+			"views": 24,
+			"so": null,
+			"links": null
+		},
+		"squeeze": {
+			"langs": 2,
+			"views": 66,
+			"so": null,
+			"links": null
+		},
+		"wheezy": {
+			"langs": 1,
+			"views": 120,
+			"so": null,
+			"links": null
+		},
+		"jessie": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"stretch": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"buster": {
+			"langs": 2,
+			"views": 222,
+			"so": null,
+			"links": null
+		},
+		"bullseye": {
+			"langs": 1,
+			"views": 180,
+			"so": null,
+			"links": null
+		},
+		"bookworm": {
+			"langs": 1,
+			"views": 2676,
+			"so": null,
+			"links": null
+		},
+		"trixie": {
+			"langs": 1,
+			"views": 360,
+			"so": null,
+			"links": null
+		},
+		"forky": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"sid": {
+			"langs": 1,
+			"views": 174,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,222 @@
+{
+	"id": "h-db-name",
+	"round": "hard",
+	"track": "constraints",
+	"text": "Name a database whose name ends in DB",
+	"scope": "A database system, service or named online database with its own English Wikipedia article, whose name ends in the letters DB in any case.",
+	"set": "db-databases",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"database"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "postgresql",
+			"forms": [
+				"postgresql",
+				"postgres",
+				"psql"
+			],
+			"reason": "An open-source relational database; real and well known, but its name ends in SQL, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "mysql",
+			"forms": [
+				"mysql",
+				"my sql"
+			],
+			"reason": "An open-source relational database from MySQL AB; real and widely used, but its name ends in SQL, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "sqlite",
+			"forms": [
+				"sqlite",
+				"sqlite3"
+			],
+			"reason": "A relational database engine that runs inside the application as a library; its name ends in lite, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "redis",
+			"forms": [
+				"redis"
+			],
+			"reason": "An in-memory key-value store used as a database, cache and message broker; its name has no DB in it",
+			"duringPlay": true
+		},
+		{
+			"id": "oracle-database",
+			"forms": [
+				"oracle",
+				"oracle database",
+				"oracle db",
+				"oracle 19c"
+			],
+			"reason": "Oracle's flagship relational database is named Oracle Database, spelled out in full, so its name does not end in the letters DB",
+			"duringPlay": true
+		},
+		{
+			"id": "sql-server",
+			"forms": [
+				"sql server",
+				"mssql",
+				"microsoft sql server",
+				"ms sql"
+			],
+			"reason": "Microsoft's relational database server; its name ends in Server, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "db2",
+			"forms": [
+				"db2",
+				"ibm db2",
+				"db 2",
+				"db/2"
+			],
+			"reason": "IBM's long-running family of database servers; its name ends in the digit 2, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "nosql-names",
+			"forms": [
+				"cassandra",
+				"hbase",
+				"neo4j",
+				"couchbase",
+				"firebase",
+				"bigtable",
+				"snowflake",
+				"elasticsearch",
+				"dbase",
+				"sybase"
+			],
+			"reason": "Real databases or data services, but none of their names ends in the letters DB",
+			"duringPlay": true
+		},
+		{
+			"id": "storage-engines",
+			"forms": [
+				"innodb",
+				"tokudb",
+				"xtradb",
+				"haildb",
+				"myisam"
+			],
+			"reason": "A storage engine that plugs into a MySQL-style server and stores its tables; it is a part of a database, not a database itself",
+			"duringPlay": true
+		},
+		{
+			"id": "enterprisedb",
+			"forms": [
+				"enterprisedb",
+				"edb"
+			],
+			"reason": "An American company that sells software and services built on PostgreSQL; it is a company, not a database",
+			"duringPlay": true
+		},
+		{
+			"id": "kdb",
+			"forms": [
+				"kdb",
+				"kdb+"
+			],
+			"reason": "A column-based time series database used in high-frequency trading; its name ends in a plus sign, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "database-apis",
+			"forms": [
+				"ole db",
+				"oledb",
+				"adodb",
+				"ado db",
+				"jdbc",
+				"odbc"
+			],
+			"reason": "A programming interface or library for reaching databases from code; it connects to databases and stores nothing itself",
+			"duringPlay": true
+		},
+		{
+			"id": "database-kinds",
+			"forms": [
+				"db",
+				"database",
+				"dbms",
+				"rdbms",
+				"sql",
+				"nosql",
+				"relational database",
+				"document database",
+				"graph database",
+				"key value store"
+			],
+			"reason": "A kind of database or a general term, not one particular system",
+			"duringPlay": true
+		},
+		{
+			"id": "db-without-article",
+			"forms": [
+				"surrealdb",
+				"surreal db",
+				"pouchdb",
+				"pouch db",
+				"faunadb",
+				"fauna db",
+				"edgedb",
+				"edge db",
+				"keydb",
+				"key db",
+				"nedb",
+				"immudb",
+				"dragonflydb",
+				"dragonfly db",
+				"singlestoredb",
+				"apsaradb"
+			],
+			"reason": "A real database ending in DB, but this list holds only those with an English Wikipedia article of their own, and it has none",
+			"duringPlay": true
+		},
+		{
+			"id": "h2",
+			"forms": [
+				"h2",
+				"h2db"
+			],
+			"reason": "A relational database written in Java that can run inside an application; real, but its name ends in 2, not in DB",
+			"duringPlay": true
+		},
+		{
+			"id": "clickhouse",
+			"forms": [
+				"clickhouse",
+				"clickhousedb"
+			],
+			"reason": "A column-oriented database built for fast analytical queries; real, but its name ends in house, not in DB",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"flockdb",
+		"oracle-rdb"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

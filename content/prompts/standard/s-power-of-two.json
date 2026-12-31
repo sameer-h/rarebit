@@ -1,0 +1,198 @@
+{
+	"id": "s-power-of-two",
+	"round": "standard",
+	"track": "how",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a power of two from 1 to 1,048,576",
+	"scope": "A whole-number power of two, 2 to the power n for n from 0 to 20, which is every number from 1 up to 1,048,576 that repeated doubling from 1 reaches; negative powers, larger powers and numbers one away from a power do not count.",
+	"set": "powers-of-two",
+	"only": null,
+	"help": "Any number that doubling reaches, up to about a million. Ten does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"two-32768",
+		"two-16384",
+		"two-1048576"
+	],
+	"picks": [
+		"two-2048",
+		"two-65536"
+	],
+	"overrides": [
+		{
+			"id": "two-256",
+			"level": 1,
+			"reason": "The simulated players typed it 35 times in 300 inputs, second only to 1,024 and more than 16 (11) and 2 (7), which sit on level 1 on page views alone"
+		}
+	],
+	"affixes": [
+		"number",
+		"numbers",
+		"power",
+		"powers",
+		"of",
+		"byte",
+		"bytes",
+		"bit",
+		"bits"
+	],
+	"typos": false,
+	"exact": [
+		"two-1",
+		"two-2",
+		"two-8"
+	],
+	"extra": {},
+	"blocked": [],
+	"flags": [],
+	"invalid": [
+		{
+			"id": "powers-of-ten",
+			"forms": [
+				"10",
+				"100",
+				"1000",
+				"10000",
+				"100000",
+				"1000000",
+				"1,000",
+				"1,000,000",
+				"million",
+				"thousand",
+				"googol",
+				"1 million"
+			],
+			"reason": "A power of ten: each step multiplies by ten, where this question wants each step to multiply by two",
+			"duringPlay": true
+		},
+		{
+			"id": "not-doubling",
+			"forms": [
+				"3",
+				"5",
+				"6",
+				"7",
+				"9",
+				"12",
+				"48",
+				"96",
+				"50",
+				"500",
+				"2000",
+				"5000",
+				"42",
+				"1204",
+				"5012",
+				"4069",
+				"8129"
+			],
+			"reason": "Repeated doubling never lands on this number, so it is not a power of two",
+			"duringPlay": true
+		},
+		{
+			"id": "one-short",
+			"forms": [
+				"255",
+				"127",
+				"511",
+				"1023",
+				"2047",
+				"4095",
+				"32767",
+				"65535",
+				"63",
+				"31",
+				"15"
+			],
+			"reason": "Just under a power of two: the biggest value that many bits can store, but not a power itself",
+			"duringPlay": true
+		},
+		{
+			"id": "too-big",
+			"forms": [
+				"2097152",
+				"4194304",
+				"8388608",
+				"16777216",
+				"4294967296",
+				"2^21",
+				"2^24",
+				"2^32",
+				"2^64"
+			],
+			"reason": "A genuine power of two, but above the top of this question's range of about a million",
+			"duringPlay": true
+		},
+		{
+			"id": "fractions",
+			"forms": [
+				"0.5",
+				"0.25",
+				"0.125",
+				"half",
+				"quarter"
+			],
+			"reason": "Halving gives a power of two with a negative exponent, a fraction below the range the question asks for",
+			"duringPlay": true
+		},
+		{
+			"id": "zero",
+			"forms": [
+				"0",
+				"zero"
+			],
+			"reason": "Doubling can never reach zero, so no power of two equals it",
+			"duringPlay": true
+		},
+		{
+			"id": "data-units",
+			"forms": [
+				"kilobyte",
+				"megabyte",
+				"kibibyte",
+				"mebibyte",
+				"kb",
+				"mb",
+				"kib",
+				"mib",
+				"gigabyte"
+			],
+			"reason": "A unit for an amount of data, which is built on these numbers; the question wants the number itself",
+			"duringPlay": true
+		},
+		{
+			"id": "storage-sizes",
+			"forms": [
+				"2gb",
+				"4gb",
+				"8gb",
+				"16gb",
+				"32gb",
+				"128gb",
+				"256gb",
+				"256 colors",
+				"1kb",
+				"1024kb"
+			],
+			"reason": "A size or a count of something, not the bare number: gigabytes and kilobytes are units, and the question wants the power of two on its own",
+			"duringPlay": true
+		},
+		{
+			"id": "k-shorthand",
+			"forms": [
+				"1k",
+				"4k",
+				"8k",
+				"16k"
+			],
+			"reason": "Shorthand that can mean a round thousand or a power of two, so on its own it is not a single number",
+			"duringPlay": true
+		}
+	]
+}

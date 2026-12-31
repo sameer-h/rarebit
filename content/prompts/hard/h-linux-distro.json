@@ -1,0 +1,208 @@
+{
+	"id": "h-linux-distro",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a Linux distribution",
+	"scope": "A Linux distribution that English Wikipedia's List of Linux distributions names, in a table or as the head of a section, and whose Wikidata item has an article in at least 17 language editions; Android-based systems do not count.",
+	"set": "linux-distributions",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"linux",
+		"gnu",
+		"os",
+		"distro",
+		"distribution",
+		"system"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"red-hat-enterprise-linux": [
+			"Red Hat"
+		],
+		"opensuse": [
+			"SUSE"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "linux-kernel",
+			"forms": [
+				"linux",
+				"gnu linux",
+				"gnu/linux",
+				"linux kernel",
+				"kernel"
+			],
+			"reason": "The kernel at the centre of every distribution; a distribution packs it with the software that turns it into a usable system",
+			"duringPlay": true
+		},
+		{
+			"id": "android-based",
+			"forms": [
+				"android",
+				"android x86",
+				"lineage",
+				"lineageos",
+				"cyanogenmod",
+				"grapheneos",
+				"calyxos",
+				"fire os",
+				"miui",
+				"harmonyos",
+				"oxygenos",
+				"coloros",
+				"emui"
+			],
+			"reason": "A system built on Android, which runs on a modified Linux kernel; this list does not count Android-based systems",
+			"duringPlay": true
+		},
+		{
+			"id": "non-linux-unix",
+			"forms": [
+				"freebsd",
+				"openbsd",
+				"netbsd",
+				"bsd",
+				"unix",
+				"solaris",
+				"illumos",
+				"hurd"
+			],
+			"reason": "A Unix or Unix-like system or kernel that is not Linux, so it is no Linux distribution",
+			"duringPlay": true
+		},
+		{
+			"id": "other-os",
+			"forms": [
+				"windows",
+				"macos",
+				"mac",
+				"ios",
+				"windows subsystem for linux",
+				"wsl"
+			],
+			"reason": "A different operating system, or a layer for running one; none of them is a Linux distribution",
+			"duringPlay": true
+		},
+		{
+			"id": "desktop-environments",
+			"forms": [
+				"gnome",
+				"kde",
+				"plasma",
+				"kde plasma",
+				"xfce",
+				"cinnamon",
+				"lxde",
+				"lxqt",
+				"enlightenment"
+			],
+			"reason": "A desktop environment: the windows, panels and menus that run on top of a distribution, not a distribution itself",
+			"duringPlay": true
+		},
+		{
+			"id": "package-managers",
+			"forms": [
+				"apt",
+				"apt-get",
+				"dpkg",
+				"rpm",
+				"yum",
+				"dnf",
+				"pacman",
+				"snap",
+				"flatpak",
+				"appimage",
+				"portage",
+				"emerge",
+				"zypper"
+			],
+			"reason": "Installs and updates software on a distribution; many distributions ship one, but it is not a distribution",
+			"duringPlay": true
+		},
+		{
+			"id": "system-software",
+			"forms": [
+				"systemd",
+				"bash",
+				"zsh",
+				"grub",
+				"busybox",
+				"openrc"
+			],
+			"reason": "Software found inside many distributions, such as an init system, a shell or a boot loader; it is not a distribution",
+			"duringPlay": true
+		},
+		{
+			"id": "containers-and-vms",
+			"forms": [
+				"docker",
+				"kubernetes",
+				"virtualbox",
+				"vmware",
+				"kvm",
+				"qemu"
+			],
+			"reason": "Software for running containers or virtual machines on top of an existing system; images for it use a distribution, but it is not one",
+			"duringPlay": true
+		},
+		{
+			"id": "release-codenames",
+			"forms": [
+				"buster",
+				"bookworm",
+				"bullseye",
+				"sid",
+				"trixie",
+				"jessie",
+				"stretch",
+				"noble numbat",
+				"jammy jellyfish",
+				"focal fossa",
+				"bionic beaver",
+				"warty warthog"
+			],
+			"reason": "A codename for one release of a distribution, not a distribution itself",
+			"duringPlay": true
+		},
+		{
+			"id": "canonical",
+			"forms": [
+				"canonical",
+				"canonical ltd"
+			],
+			"reason": "A company that makes and supports a Linux distribution; the company is not itself one",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"devuan",
+		"whonix",
+		"yellow-dog-linux"
+	],
+	"picks": [
+		"raspberry-pi-os"
+	],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready",
+	"shown": {
+		"gentoo": {
+			"label": "Gentoo Linux"
+		},
+		"puppy": {
+			"label": "Puppy Linux"
+		}
+	}
+}

@@ -1,0 +1,526 @@
+{
+	"prompt": "h-python-keyword",
+	"revision": 2,
+	"answers": [
+		{
+			"id": "python-def",
+			"signals": {
+				"panel": 0.974359,
+				"crowd": 1
+			},
+			"composite": 0.990335,
+			"rank": 0,
+			"share": 0.238454,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "python-if",
+			"signals": {
+				"panel": 1,
+				"crowd": 0.858974
+			},
+			"composite": 0.954438,
+			"rank": 1,
+			"share": 0.129177,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "python-class",
+			"signals": {
+				"panel": 0.948718,
+				"crowd": 0.948718
+			},
+			"composite": 0.948718,
+			"rank": 2,
+			"share": 0.086265,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "python-import",
+			"signals": {
+				"panel": 0.897436,
+				"crowd": 0.974359
+			},
+			"composite": 0.945365,
+			"rank": 3,
+			"share": 0.063806,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "python-lambda",
+			"signals": {
+				"panel": 0.820513,
+				"crowd": 0.923077
+			},
+			"composite": 0.884418,
+			"rank": 4,
+			"share": 0.050151,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-return",
+			"signals": {
+				"panel": 0.846154,
+				"crowd": 0.858974
+			},
+			"composite": 0.854142,
+			"rank": 5,
+			"share": 0.041041,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-for",
+			"signals": {
+				"panel": 0.923077,
+				"crowd": 0.679487
+			},
+			"composite": 0.844379,
+			"rank": 6,
+			"share": 0.034565,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-while",
+			"signals": {
+				"panel": 0.871795,
+				"crowd": 0.75641
+			},
+			"composite": 0.834517,
+			"rank": 7,
+			"share": 0.029745,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-true",
+			"signals": {
+				"panel": 0.794872,
+				"crowd": 0.807692
+			},
+			"composite": 0.80286,
+			"rank": 8,
+			"share": 0.026028,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-none",
+			"signals": {
+				"panel": 0.769231,
+				"crowd": 0.807692
+			},
+			"composite": 0.793195,
+			"rank": 9,
+			"share": 0.023083,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-false",
+			"signals": {
+				"panel": 0.653846,
+				"crowd": 0.75641
+			},
+			"composite": 0.717751,
+			"rank": 10,
+			"share": 0.020696,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-yield",
+			"signals": {
+				"panel": 0.384615,
+				"crowd": 0.897436
+			},
+			"composite": 0.704142,
+			"rank": 11,
+			"share": 0.018725,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "python-pass",
+			"signals": {
+				"panel": 0.615385,
+				"crowd": 0.679487
+			},
+			"composite": 0.655325,
+			"rank": 12,
+			"share": 0.017073,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-elif",
+			"signals": {
+				"panel": 0.692308,
+				"crowd": 0.551282
+			},
+			"composite": 0.646746,
+			"rank": 13,
+			"share": 0.01567,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-else",
+			"signals": {
+				"panel": 0.74359,
+				"crowd": 0.397436
+			},
+			"composite": 0.631755,
+			"rank": 14,
+			"share": 0.014465,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-break",
+			"signals": {
+				"panel": 0.653846,
+				"crowd": 0.551282
+			},
+			"composite": 0.62071,
+			"rank": 15,
+			"share": 0.013419,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-try",
+			"signals": {
+				"panel": 0.717949,
+				"crowd": 0.397436
+			},
+			"composite": 0.614398,
+			"rank": 16,
+			"share": 0.012505,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-continue",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.679487
+			},
+			"composite": 0.611834,
+			"rank": 17,
+			"share": 0.011698,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-except",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.679487
+			},
+			"composite": 0.611834,
+			"rank": 18,
+			"share": 0.010982,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-is",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.397436
+			},
+			"composite": 0.466864,
+			"rank": 19,
+			"share": 0.010342,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-async",
+			"signals": {
+				"panel": 0.294872,
+				"crowd": 0.551282
+			},
+			"composite": 0.454635,
+			"rank": 20,
+			"share": 0.009768,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-with",
+			"signals": {
+				"panel": 0.294872,
+				"crowd": 0.551282
+			},
+			"composite": 0.454635,
+			"rank": 21,
+			"share": 0.009249,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "python-from",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.25641
+			},
+			"composite": 0.421302,
+			"rank": 22,
+			"share": 0.008779,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-in",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.25641
+			},
+			"composite": 0.421302,
+			"rank": 23,
+			"share": 0.008351,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-not",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.25641
+			},
+			"composite": 0.421302,
+			"rank": 24,
+			"share": 0.007959,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-global",
+			"signals": {
+				"panel": 0.179487,
+				"crowd": 0.551282
+			},
+			"composite": 0.411144,
+			"rank": 25,
+			"share": 0.0076,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-and",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.153846
+			},
+			"composite": 0.388166,
+			"rank": 26,
+			"share": 0.00727,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-or",
+			"signals": {
+				"panel": 0.5,
+				"crowd": 0.153846
+			},
+			"composite": 0.388166,
+			"rank": 27,
+			"share": 0.006965,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-nonlocal",
+			"signals": {
+				"panel": 0.076923,
+				"crowd": 0.551282
+			},
+			"composite": 0.372485,
+			"rank": 28,
+			"share": 0.006682,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "python-assert",
+			"signals": {
+				"panel": 0.294872,
+				"crowd": 0.397436
+			},
+			"composite": 0.358777,
+			"rank": 29,
+			"share": 0.00642,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "python-await",
+			"signals": {
+				"panel": 0.294872,
+				"crowd": 0.397436
+			},
+			"composite": 0.358777,
+			"rank": 30,
+			"share": 0.006176,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "python-finally",
+			"signals": {
+				"panel": 0.179487,
+				"crowd": 0.397436
+			},
+			"composite": 0.315286,
+			"rank": 31,
+			"share": 0.005949,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "python-raise",
+			"signals": {
+				"panel": 0.294872,
+				"crowd": 0.25641
+			},
+			"composite": 0.282446,
+			"rank": 32,
+			"share": 0.005737,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "python-as",
+			"signals": {
+				"panel": 0.294872,
+				"crowd": 0.153846
+			},
+			"composite": 0.24931,
+			"rank": 33,
+			"share": 0.005538,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "python-del",
+			"signals": {
+				"panel": 0.179487,
+				"crowd": 0.25641
+			},
+			"composite": 0.227416,
+			"rank": 34,
+			"share": 0.005351,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "python-match",
+			"signals": {
+				"panel": 0.128205,
+				"crowd": 0.076923
+			},
+			"composite": 0.111637,
+			"rank": 35,
+			"share": 0.005176,
+			"auto": 6,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "python-case",
+			"signals": {
+				"panel": 0.076923,
+				"crowd": 0.076923
+			},
+			"composite": 0.076923,
+			"rank": 36,
+			"share": 0.00501,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "python-type",
+			"signals": {
+				"panel": 0.076923,
+				"crowd": 0.076923
+			},
+			"composite": 0.076923,
+			"rank": 37,
+			"share": 0.004855,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "python-underscore",
+			"signals": {
+				"panel": 0.025641,
+				"crowd": 0.012821
+			},
+			"composite": 0.021499,
+			"rank": 38,
+			"share": 0.004708,
+			"auto": 7,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "python-lazy",
+			"signals": {
+				"panel": 0,
+				"crowd": 0.012821
+			},
+			"composite": 0.007988,
+			"rank": 39,
+			"share": 0.004568,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,400 @@
+{
+	"set": "wireless-technologies",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"wi-fi": {
+			"langs": 108,
+			"views": 768072,
+			"so": null,
+			"links": null
+		},
+		"bluetooth": {
+			"langs": 99,
+			"views": 672516,
+			"so": null,
+			"links": null
+		},
+		"bluetooth-low-energy": {
+			"langs": 26,
+			"views": 98994,
+			"so": null,
+			"links": null
+		},
+		"nfc": {
+			"langs": 54,
+			"views": 143802,
+			"so": null,
+			"links": null
+		},
+		"rfid": {
+			"langs": 62,
+			"views": 157872,
+			"so": null,
+			"links": null
+		},
+		"gps": {
+			"langs": 121,
+			"views": 458202,
+			"so": null,
+			"links": null
+		},
+		"glonass": {
+			"langs": 52,
+			"views": 110274,
+			"so": null,
+			"links": null
+		},
+		"galileo": {
+			"langs": 55,
+			"views": 48840,
+			"so": null,
+			"links": null
+		},
+		"beidou": {
+			"langs": 42,
+			"views": 98400,
+			"so": null,
+			"links": null
+		},
+		"navic": {
+			"langs": 30,
+			"views": 3126,
+			"so": null,
+			"links": null
+		},
+		"qzss": {
+			"langs": 22,
+			"views": 58170,
+			"so": null,
+			"links": null
+		},
+		"1g": {
+			"langs": 44,
+			"views": 47676,
+			"so": null,
+			"links": null
+		},
+		"2g": {
+			"langs": 54,
+			"views": 87504,
+			"so": null,
+			"links": null
+		},
+		"3g": {
+			"langs": 72,
+			"views": 97302,
+			"so": null,
+			"links": null
+		},
+		"4g": {
+			"langs": 74,
+			"views": 112962,
+			"so": null,
+			"links": null
+		},
+		"5g": {
+			"langs": 71,
+			"views": 354312,
+			"so": null,
+			"links": null
+		},
+		"gsm": {
+			"langs": 80,
+			"views": 162540,
+			"so": null,
+			"links": null
+		},
+		"gprs": {
+			"langs": 56,
+			"views": 50466,
+			"so": null,
+			"links": null
+		},
+		"edge-gsm": {
+			"langs": 41,
+			"views": 24042,
+			"so": null,
+			"links": null
+		},
+		"umts": {
+			"langs": 50,
+			"views": 34140,
+			"so": null,
+			"links": null
+		},
+		"hspa": {
+			"langs": 27,
+			"views": 16512,
+			"so": null,
+			"links": null
+		},
+		"lte": {
+			"langs": 56,
+			"views": 143934,
+			"so": null,
+			"links": null
+		},
+		"lte-m": {
+			"langs": 7,
+			"views": 17130,
+			"so": null,
+			"links": null
+		},
+		"nb-iot": {
+			"langs": 13,
+			"views": 27096,
+			"so": null,
+			"links": null
+		},
+		"cdma": {
+			"langs": 37,
+			"views": 49230,
+			"so": null,
+			"links": null
+		},
+		"cdma2000": {
+			"langs": 21,
+			"views": 18666,
+			"so": null,
+			"links": null
+		},
+		"ev-do": {
+			"langs": 20,
+			"views": 6948,
+			"so": null,
+			"links": null
+		},
+		"wimax": {
+			"langs": 56,
+			"views": 38262,
+			"so": null,
+			"links": null
+		},
+		"zigbee": {
+			"langs": 30,
+			"views": 113292,
+			"so": null,
+			"links": null
+		},
+		"z-wave": {
+			"langs": 23,
+			"views": 34620,
+			"so": null,
+			"links": null
+		},
+		"thread": {
+			"langs": 14,
+			"views": 77130,
+			"so": null,
+			"links": null
+		},
+		"uwb": {
+			"langs": 27,
+			"views": 67074,
+			"so": null,
+			"links": null
+		},
+		"irda": {
+			"langs": 32,
+			"views": 20376,
+			"so": null,
+			"links": null
+		},
+		"infrared": {
+			"langs": 2,
+			"views": 7074,
+			"so": null,
+			"links": null
+		},
+		"li-fi": {
+			"langs": 49,
+			"views": 48348,
+			"so": null,
+			"links": null
+		},
+		"lora": {
+			"langs": 27,
+			"views": 259944,
+			"so": null,
+			"links": null
+		},
+		"sigfox": {
+			"langs": 12,
+			"views": 10410,
+			"so": null,
+			"links": null
+		},
+		"wi-fi-direct": {
+			"langs": 18,
+			"views": 41400,
+			"so": null,
+			"links": null
+		},
+		"wi-fi-6": {
+			"langs": 26,
+			"views": 186984,
+			"so": null,
+			"links": null
+		},
+		"wi-fi-7": {
+			"langs": 22,
+			"views": 322344,
+			"so": null,
+			"links": null
+		},
+		"wi-fi-5": {
+			"langs": 19,
+			"views": 14778,
+			"so": null,
+			"links": null
+		},
+		"wi-fi-4": {
+			"langs": 17,
+			"views": 3984,
+			"so": null,
+			"links": null
+		},
+		"802-11g": {
+			"langs": 12,
+			"views": 16590,
+			"so": null,
+			"links": null
+		},
+		"802-11b": {
+			"langs": 11,
+			"views": 16320,
+			"so": null,
+			"links": null
+		},
+		"802-11a": {
+			"langs": 9,
+			"views": 14106,
+			"so": null,
+			"links": null
+		},
+		"wigig": {
+			"langs": 10,
+			"views": 15684,
+			"so": null,
+			"links": null
+		},
+		"wi-fi-halow": {
+			"langs": 10,
+			"views": 49110,
+			"so": null,
+			"links": null
+		},
+		"miracast": {
+			"langs": 18,
+			"views": 52386,
+			"so": null,
+			"links": null
+		},
+		"airplay": {
+			"langs": 23,
+			"views": 67446,
+			"so": null,
+			"links": null
+		},
+		"google-cast": {
+			"langs": 13,
+			"views": 23520,
+			"so": null,
+			"links": null
+		},
+		"wireless-usb": {
+			"langs": 20,
+			"views": 11550,
+			"so": null,
+			"links": null
+		},
+		"ant-plus": {
+			"langs": 7,
+			"views": 15132,
+			"so": null,
+			"links": null
+		},
+		"dect": {
+			"langs": 21,
+			"views": 28236,
+			"so": null,
+			"links": null
+		},
+		"qi": {
+			"langs": 19,
+			"views": 93870,
+			"so": null,
+			"links": null
+		},
+		"radio": {
+			"langs": 163,
+			"views": 224688,
+			"so": null,
+			"links": null
+		},
+		"fm-radio": {
+			"langs": 39,
+			"views": 134328,
+			"so": null,
+			"links": null
+		},
+		"am-radio": {
+			"langs": 22,
+			"views": 97626,
+			"so": null,
+			"links": null
+		},
+		"dab": {
+			"langs": 39,
+			"views": 83676,
+			"so": null,
+			"links": null
+		},
+		"hd-radio": {
+			"langs": 12,
+			"views": 47082,
+			"so": null,
+			"links": null
+		},
+		"nearlink": {
+			"langs": 6,
+			"views": 13206,
+			"so": null,
+			"links": null
+		},
+		"enocean": {
+			"langs": 12,
+			"views": 5124,
+			"so": null,
+			"links": null
+		},
+		"cellular-network": {
+			"langs": 52,
+			"views": 105306,
+			"so": null,
+			"links": null
+		},
+		"auracast": {
+			"langs": 4,
+			"views": 27036,
+			"so": null,
+			"links": null
+		},
+		"felica": {
+			"langs": 11,
+			"views": 26868,
+			"so": null,
+			"links": null
+		},
+		"volte": {
+			"langs": 28,
+			"views": 60036,
+			"so": null,
+			"links": null
+		}
+	}
+}

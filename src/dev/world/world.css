@@ -1,0 +1,25 @@
+.gal.world--wide {
+	max-width: calc(var(--px) * 212);
+	margin-left: auto;
+}
+
+.world-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: calc(var(--px) * 6);
+	margin-bottom: calc(var(--px) * 8);
+}
+
+.world-readout {
+	margin-bottom: calc(var(--px) * 6);
+}
+
+.gal .world-readout__line {
+	color: var(--soft);
+	margin: 0;
+}
+
+.gal .world-line {
+	color: var(--soft);
+}

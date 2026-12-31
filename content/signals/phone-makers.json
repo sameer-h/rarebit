@@ -1,0 +1,628 @@
+{
+	"set": "phone-makers",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"condor-electronics": {
+			"langs": 4,
+			"views": 8730,
+			"so": null,
+			"links": null
+		},
+		"symphony": {
+			"langs": 2,
+			"views": 9750,
+			"so": null,
+			"links": null
+		},
+		"walton": {
+			"langs": 5,
+			"views": 29646,
+			"so": null,
+			"links": null
+		},
+		"coolpad": {
+			"langs": 14,
+			"views": 10722,
+			"so": null,
+			"links": null
+		},
+		"cubot": {
+			"langs": 7,
+			"views": 7578,
+			"so": null,
+			"links": null
+		},
+		"honor": {
+			"langs": 36,
+			"views": 180534,
+			"so": null,
+			"links": null
+		},
+		"infinix": {
+			"langs": 24,
+			"views": 144330,
+			"so": null,
+			"links": null
+		},
+		"itel": {
+			"langs": 17,
+			"views": 56454,
+			"so": null,
+			"links": null
+		},
+		"nubia": {
+			"langs": 11,
+			"views": 66840,
+			"so": null,
+			"links": null
+		},
+		"oneplus": {
+			"langs": 48,
+			"views": 382086,
+			"so": null,
+			"links": null
+		},
+		"oppo": {
+			"langs": 63,
+			"views": 308658,
+			"so": null,
+			"links": null
+		},
+		"oukitel": {
+			"langs": 8,
+			"views": 15522,
+			"so": null,
+			"links": null
+		},
+		"realme": {
+			"langs": 49,
+			"views": 162444,
+			"so": null,
+			"links": null
+		},
+		"redmi": {
+			"langs": 32,
+			"views": 88482,
+			"so": null,
+			"links": null
+		},
+		"poco": {
+			"langs": 21,
+			"views": 109770,
+			"so": null,
+			"links": null
+		},
+		"tcl": {
+			"langs": 34,
+			"views": 347784,
+			"so": null,
+			"links": null
+		},
+		"tecno": {
+			"langs": 25,
+			"views": 117816,
+			"so": null,
+			"links": null
+		},
+		"ulefone": {
+			"langs": 8,
+			"views": 4272,
+			"so": null,
+			"links": null
+		},
+		"umidigi": {
+			"langs": 8,
+			"views": 9720,
+			"so": null,
+			"links": null
+		},
+		"unihertz": {
+			"langs": 8,
+			"views": 30336,
+			"so": null,
+			"links": null
+		},
+		"vivo-electronics": {
+			"langs": 47,
+			"views": 209634,
+			"so": null,
+			"links": null
+		},
+		"zte": {
+			"langs": 49,
+			"views": 81720,
+			"so": null,
+			"links": null
+		},
+		"gionee": {
+			"langs": 16,
+			"views": 26874,
+			"so": null,
+			"links": null
+		},
+		"leeco": {
+			"langs": 17,
+			"views": 14070,
+			"so": null,
+			"links": null
+		},
+		"konka": {
+			"langs": 13,
+			"views": 9294,
+			"so": null,
+			"links": null
+		},
+		"meitu": {
+			"langs": 10,
+			"views": 8406,
+			"so": null,
+			"links": null
+		},
+		"meizu": {
+			"langs": 37,
+			"views": 29478,
+			"so": null,
+			"links": null
+		},
+		"ningbo-bird": {
+			"langs": 7,
+			"views": 2844,
+			"so": null,
+			"links": null
+		},
+		"smartisan": {
+			"langs": 6,
+			"views": 5514,
+			"so": null,
+			"links": null
+		},
+		"haier": {
+			"langs": 33,
+			"views": 229554,
+			"so": null,
+			"links": null
+		},
+		"transsion": {
+			"langs": 23,
+			"views": 66294,
+			"so": null,
+			"links": null
+		},
+		"evolveo": {
+			"langs": 2,
+			"views": 1686,
+			"so": null,
+			"links": null
+		},
+		"jolla": {
+			"langs": 25,
+			"views": 30624,
+			"so": null,
+			"links": null
+		},
+		"hmd": {
+			"langs": 33,
+			"views": 164106,
+			"so": null,
+			"links": null
+		},
+		"nokia": {
+			"langs": 106,
+			"views": 657888,
+			"so": null,
+			"links": null
+		},
+		"archos": {
+			"langs": 18,
+			"views": 9726,
+			"so": null,
+			"links": null
+		},
+		"alcatel": {
+			"langs": 20,
+			"views": 63126,
+			"so": null,
+			"links": null
+		},
+		"medion": {
+			"langs": 17,
+			"views": 16062,
+			"so": null,
+			"links": null
+		},
+		"shift-gmbh": {
+			"langs": 3,
+			"views": 2088,
+			"so": null,
+			"links": null
+		},
+		"benq-mobile": {
+			"langs": 12,
+			"views": 7302,
+			"so": null,
+			"links": null
+		},
+		"vertu": {
+			"langs": 27,
+			"views": 79170,
+			"so": null,
+			"links": null
+		},
+		"lenovo": {
+			"langs": 81,
+			"views": 495432,
+			"so": null,
+			"links": null
+		},
+		"lava": {
+			"langs": 9,
+			"views": 59394,
+			"so": null,
+			"links": null
+		},
+		"karbonn": {
+			"langs": 5,
+			"views": 26112,
+			"so": null,
+			"links": null
+		},
+		"micromax": {
+			"langs": 19,
+			"views": 98682,
+			"so": null,
+			"links": null
+		},
+		"intex": {
+			"langs": 4,
+			"views": 33798,
+			"so": null,
+			"links": null
+		},
+		"celkon": {
+			"langs": 3,
+			"views": 4890,
+			"so": null,
+			"links": null
+		},
+		"yu": {
+			"langs": 1,
+			"views": 12552,
+			"so": null,
+			"links": null
+		},
+		"xolo": {
+			"langs": 4,
+			"views": 18726,
+			"so": null,
+			"links": null
+		},
+		"kyocera": {
+			"langs": 33,
+			"views": 69096,
+			"so": null,
+			"links": null
+		},
+		"casio": {
+			"langs": 56,
+			"views": 231558,
+			"so": null,
+			"links": null
+		},
+		"lanix": {
+			"langs": 4,
+			"views": 3408,
+			"so": null,
+			"links": null
+		},
+		"fairphone": {
+			"langs": 25,
+			"views": 145518,
+			"so": null,
+			"links": null
+		},
+		"qmobile": {
+			"langs": 6,
+			"views": 8202,
+			"so": null,
+			"links": null
+		},
+		"cherry-mobile": {
+			"langs": 6,
+			"views": 11706,
+			"so": null,
+			"links": null
+		},
+		"allview": {
+			"langs": 4,
+			"views": 3996,
+			"so": null,
+			"links": null
+		},
+		"texet": {
+			"langs": 2,
+			"views": 1392,
+			"so": null,
+			"links": null
+		},
+		"lg": {
+			"langs": 52,
+			"views": 180174,
+			"so": null,
+			"links": null
+		},
+		"doro": {
+			"langs": 10,
+			"views": 8184,
+			"so": null,
+			"links": null
+		},
+		"sony-ericsson": {
+			"langs": 64,
+			"views": 81810,
+			"so": null,
+			"links": null
+		},
+		"ericsson": {
+			"langs": 59,
+			"views": 185598,
+			"so": null,
+			"links": null
+		},
+		"acer": {
+			"langs": 60,
+			"views": 157110,
+			"so": null,
+			"links": null
+		},
+		"asus": {
+			"langs": 71,
+			"views": 251304,
+			"so": null,
+			"links": null
+		},
+		"htc": {
+			"langs": 66,
+			"views": 162858,
+			"so": null,
+			"links": null
+		},
+		"nothing": {
+			"langs": 30,
+			"views": 551076,
+			"so": null,
+			"links": null
+		},
+		"bullitt": {
+			"langs": 2,
+			"views": 4950,
+			"so": null,
+			"links": null
+		},
+		"wileyfox": {
+			"langs": 6,
+			"views": 6072,
+			"so": null,
+			"links": null
+		},
+		"kazam": {
+			"langs": 5,
+			"views": 2136,
+			"so": null,
+			"links": null
+		},
+		"blu": {
+			"langs": 12,
+			"views": 16788,
+			"so": null,
+			"links": null
+		},
+		"purism": {
+			"langs": 5,
+			"views": 22326,
+			"so": null,
+			"links": null
+		},
+		"essential": {
+			"langs": 11,
+			"views": 19674,
+			"so": null,
+			"links": null
+		},
+		"palm": {
+			"langs": 29,
+			"views": 87156,
+			"so": null,
+			"links": null
+		},
+		"blackberry-limited": {
+			"langs": 43,
+			"views": 438192,
+			"so": null,
+			"links": null
+		},
+		"vinsmart": {
+			"langs": 4,
+			"views": 6348,
+			"so": null,
+			"links": null
+		},
+		"sendo": {
+			"langs": 8,
+			"views": 4002,
+			"so": null,
+			"links": null
+		},
+		"sagem": {
+			"langs": 23,
+			"views": 19602,
+			"so": null,
+			"links": null
+		},
+		"pantech": {
+			"langs": 20,
+			"views": 9174,
+			"so": null,
+			"links": null
+		},
+		"razer": {
+			"langs": 37,
+			"views": 102528,
+			"so": null,
+			"links": null
+		},
+		"nextbit": {
+			"langs": 2,
+			"views": 8862,
+			"so": null,
+			"links": null
+		},
+		"handspring": {
+			"langs": 9,
+			"views": 7848,
+			"so": null,
+			"links": null
+		},
+		"wiko": {
+			"langs": 16,
+			"views": 9120,
+			"so": null,
+			"links": null
+		},
+		"lyf": {
+			"langs": 5,
+			"views": 19284,
+			"so": null,
+			"links": null
+		},
+		"pine64": {
+			"langs": 13,
+			"views": 15708,
+			"so": null,
+			"links": null
+		},
+		"light-phone": {
+			"langs": 5,
+			"views": 16992,
+			"so": null,
+			"links": null
+		},
+		"dell": {
+			"langs": 77,
+			"views": 318870,
+			"so": null,
+			"links": null
+		},
+		"amazon": {
+			"langs": 117,
+			"views": 2090010,
+			"so": null,
+			"links": null
+		},
+		"apple": {
+			"langs": 159,
+			"views": 2039688,
+			"so": null,
+			"links": null
+		},
+		"fujitsu": {
+			"langs": 52,
+			"views": 136896,
+			"so": null,
+			"links": null
+		},
+		"google": {
+			"langs": 189,
+			"views": 7327896,
+			"so": null,
+			"links": null
+		},
+		"hitachi": {
+			"langs": 60,
+			"views": 297720,
+			"so": null,
+			"links": null
+		},
+		"huawei": {
+			"langs": 93,
+			"views": 389856,
+			"so": null,
+			"links": null
+		},
+		"iqoo": {
+			"langs": 11,
+			"views": 115926,
+			"so": null,
+			"links": null
+		},
+		"microsoft": {
+			"langs": 167,
+			"views": 1835292,
+			"so": null,
+			"links": null
+		},
+		"motorola": {
+			"langs": 76,
+			"views": 513906,
+			"so": null,
+			"links": null
+		},
+		"nec": {
+			"langs": 52,
+			"views": 154530,
+			"so": null,
+			"links": null
+		},
+		"panasonic": {
+			"langs": 78,
+			"views": 514164,
+			"so": null,
+			"links": null
+		},
+		"samsung": {
+			"langs": 62,
+			"views": 412326,
+			"so": null,
+			"links": null
+		},
+		"sanyo": {
+			"langs": 41,
+			"views": 95862,
+			"so": null,
+			"links": null
+		},
+		"sharp": {
+			"langs": 58,
+			"views": 149976,
+			"so": null,
+			"links": null
+		},
+		"siemens": {
+			"langs": 75,
+			"views": 481272,
+			"so": null,
+			"links": null
+		},
+		"sony": {
+			"langs": 108,
+			"views": 837240,
+			"so": null,
+			"links": null
+		},
+		"toshiba": {
+			"langs": 73,
+			"views": 197634,
+			"so": null,
+			"links": null
+		},
+		"xiaomi": {
+			"langs": 87,
+			"views": 459102,
+			"so": null,
+			"links": null
+		}
+	}
+}

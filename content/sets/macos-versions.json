@@ -1,0 +1,381 @@
+{
+	"id": "macos-versions",
+	"title": "Mac operating system releases",
+	"rule": "curated",
+	"scope": "A release of Apple's Mac operating system that English Wikipedia's macOS version history table names, from Mac OS X Server 1.0 (Hera) to the newest, plus the Public Beta that the same article's navigation box lists with them; a version number typed alone (10.5, 14) reaches its release. Classic Mac OS, other Apple systems, apps and features, and codenames never released are not answers.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "macos-hera",
+			"label": "Hera",
+			"wikidata": "Q580984",
+			"aliases": [
+				"Mac OS X Server 1.0",
+				"Server 1.0",
+				"Mac OS X Server"
+			],
+			"explain": {
+				"standard": "A server-only forerunner built on NeXT's technology, on sale two years before the Mac version for everyone"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Server_1.0",
+			"facts": {
+				"year": 1999
+			},
+			"lookup": {
+				"wiki": "Mac OS X Server 1.0"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-public-beta",
+			"label": "Public Beta",
+			"wikidata": "Q1350156",
+			"aliases": [
+				"Kodiak",
+				"Mac OS X Public Beta",
+				"Mac OS X Beta"
+			],
+			"explain": {
+				"standard": "A $29.95 trial version released months early, giving the public its first look at the Aqua interface"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mac_OS_X_Public_Beta",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Mac OS X Public Beta"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-mavericks",
+			"label": "Mavericks",
+			"wikidata": "Q13426234",
+			"aliases": [
+				"10.9"
+			],
+			"explain": {
+				"standard": "The first free upgrade since 10.1 and the first named after a place in California, a theme Apple kept up for years"
+			},
+			"link": "https://en.wikipedia.org/wiki/OS_X_Mavericks",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "OS X Mavericks"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-yosemite",
+			"label": "Yosemite",
+			"wikidata": "Q17107792",
+			"aliases": [
+				"10.10"
+			],
+			"explain": {
+				"standard": "Swapped the glossy textured look for flat design, and Handoff let you pick up work or phone calls from an iPhone"
+			},
+			"link": "https://en.wikipedia.org/wiki/OS_X_Yosemite",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "OS X Yosemite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-el-capitan",
+			"label": "El Capitan",
+			"wikidata": "Q20056454",
+			"aliases": [
+				"10.11"
+			],
+			"explain": {
+				"standard": "Named for a rock face in Yosemite National Park; it was the last release to carry the name OS X"
+			},
+			"link": "https://en.wikipedia.org/wiki/OS_X_El_Capitan",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "OS X El Capitan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-sierra",
+			"label": "Sierra",
+			"wikidata": "Q22095865",
+			"aliases": [
+				"10.12"
+			],
+			"explain": {
+				"standard": "Brought Siri to the Mac, and arrived under the new macOS name, chosen to match iOS, watchOS and tvOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Sierra",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "MacOS Sierra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-high-sierra",
+			"label": "High Sierra",
+			"wikidata": "Q30134996",
+			"aliases": [
+				"10.13"
+			],
+			"explain": {
+				"standard": "A tune-up release whose main change was a new file system, APFS, designed for flash storage"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_High_Sierra",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "MacOS High Sierra"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-mojave",
+			"label": "Mojave",
+			"wikidata": "Q54807273",
+			"aliases": [
+				"10.14"
+			],
+			"explain": {
+				"standard": "Turned the whole screen to a dark colour scheme, and was the last release that could still run 32-bit apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Mojave",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "MacOS Mojave"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-catalina",
+			"label": "Catalina",
+			"wikidata": "Q64351129",
+			"aliases": [
+				"10.15"
+			],
+			"explain": {
+				"standard": "Split iTunes into separate Music, Podcasts and TV apps; it was also the last release with a version number starting 10"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Catalina",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "MacOS Catalina"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-big-sur",
+			"label": "Big Sur",
+			"wikidata": "Q96583789",
+			"aliases": [
+				"11"
+			],
+			"explain": {
+				"standard": "Moved the version number from 10 to 11 and was the first release for Macs running Apple's own processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Big_Sur",
+			"facts": {
+				"year": 2020
+			},
+			"lookup": {
+				"wiki": "MacOS Big Sur"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-monterey",
+			"label": "Monterey",
+			"wikidata": "Q107140155",
+			"aliases": [
+				"12"
+			],
+			"explain": {
+				"standard": "Brought Shortcuts automation to the Mac, plus groundwork for one keyboard and mouse to control Macs and iPads"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Monterey",
+			"facts": {
+				"year": 2021
+			},
+			"lookup": {
+				"wiki": "MacOS Monterey"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-ventura",
+			"label": "Ventura",
+			"wikidata": "Q112257668",
+			"aliases": [
+				"13"
+			],
+			"explain": {
+				"standard": "Introduced Stage Manager, an alternative way to juggle open windows alongside Mission Control"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Ventura",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "MacOS Ventura"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-sonoma",
+			"label": "Sonoma",
+			"wikidata": "Q119104560",
+			"aliases": [
+				"14"
+			],
+			"explain": {
+				"standard": "Let widgets sit anywhere on the desktop and added a Game Mode that gives games more processing and graphics power"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Sonoma",
+			"facts": {
+				"year": 2023
+			},
+			"lookup": {
+				"wiki": "MacOS Sonoma"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-sequoia",
+			"label": "Sequoia",
+			"wikidata": "Q126486559",
+			"aliases": [
+				"15"
+			],
+			"explain": {
+				"standard": "Added iPhone Mirroring, which shows a phone's screen and apps in a window on the Mac"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Sequoia",
+			"facts": {
+				"year": 2024
+			},
+			"lookup": {
+				"wiki": "MacOS Sequoia"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-tahoe",
+			"label": "Tahoe",
+			"wikidata": "Q134778562",
+			"aliases": [
+				"26"
+			],
+			"explain": {
+				"standard": "Took on the Liquid Glass look to match iOS 26, and was the last release that supports Intel-based Macs"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Tahoe",
+			"facts": {
+				"year": 2025
+			},
+			"lookup": {
+				"wiki": "MacOS Tahoe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "macos-golden-gate",
+			"label": "Golden Gate",
+			"wikidata": "Q139601515",
+			"aliases": [
+				"27"
+			],
+			"explain": {
+				"standard": "The first release to run only on Macs with Apple's own chips, and the last with full Rosetta 2 support"
+			},
+			"link": "https://en.wikipedia.org/wiki/MacOS_Golden_Gate",
+			"facts": {
+				"year": 2026
+			},
+			"lookup": {
+				"wiki": "MacOS Golden Gate"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"cheetah",
+		"puma",
+		"jaguar",
+		"panther",
+		"tiger",
+		"leopard",
+		"snow-leopard",
+		"lion",
+		"mountain-lion"
+	]
+}

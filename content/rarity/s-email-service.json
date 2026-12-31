@@ -1,0 +1,1261 @@
+{
+	"prompt": "s-email-service",
+	"revision": 1,
+	"answers": [
+		{
+			"id": "gmail",
+			"signals": {
+				"panel": 1,
+				"views": 1,
+				"langs": 1,
+				"crowd": 1
+			},
+			"composite": 1,
+			"rank": 0,
+			"share": 0.279765,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "microsoft-outlook",
+			"signals": {
+				"panel": 0.987805,
+				"views": 0.963415,
+				"langs": 0.97561,
+				"crowd": 0.987805
+			},
+			"composite": 0.982609,
+			"rank": 1,
+			"share": 0.136838,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "yahoo-mail",
+			"signals": {
+				"panel": 0.97561,
+				"views": 0.97561,
+				"langs": 0.939024,
+				"crowd": 0.97561
+			},
+			"composite": 0.971156,
+			"rank": 2,
+			"share": 0.085433,
+			"auto": 1,
+			"flags": [],
+			"level": 1
+		},
+		{
+			"id": "outlook-com",
+			"signals": {
+				"panel": 0.95122,
+				"views": 0.987805,
+				"langs": 0.95122,
+				"crowd": 0.963415
+			},
+			"composite": 0.969989,
+			"rank": 3,
+			"share": 0.060093,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "proton-mail",
+			"signals": {
+				"panel": 0.939024,
+				"views": 0.939024,
+				"langs": 0.926829,
+				"crowd": 0.95122
+			},
+			"composite": 0.943425,
+			"rank": 4,
+			"share": 0.045375,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "thunderbird",
+			"signals": {
+				"panel": 0.914634,
+				"views": 0.914634,
+				"langs": 0.987805,
+				"crowd": 0.902439
+			},
+			"composite": 0.943266,
+			"rank": 5,
+			"share": 0.035912,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "icloud",
+			"signals": {
+				"panel": 0.902439,
+				"views": 0.95122,
+				"langs": 0.963415,
+				"crowd": 0.926829
+			},
+			"composite": 0.940032,
+			"rank": 6,
+			"share": 0.029392,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "apple-mail",
+			"signals": {
+				"panel": 0.963415,
+				"views": 0.829268,
+				"langs": 0.847561,
+				"crowd": 0.914634
+			},
+			"composite": 0.919989,
+			"rank": 7,
+			"share": 0.024668,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "aol-mail",
+			"signals": {
+				"panel": 0.926829,
+				"views": 0.926829,
+				"langs": 0.713415,
+				"crowd": 0.939024
+			},
+			"composite": 0.906734,
+			"rank": 8,
+			"share": 0.021111,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "outlook-express",
+			"signals": {
+				"panel": 0.890244,
+				"views": 0.780488,
+				"langs": 0.902439,
+				"crowd": 0.79878
+			},
+			"composite": 0.861983,
+			"rank": 9,
+			"share": 0.018351,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "tuta",
+			"signals": {
+				"panel": 0.652439,
+				"views": 0.902439,
+				"langs": 0.878049,
+				"crowd": 0.884146
+			},
+			"composite": 0.83526,
+			"rank": 10,
+			"share": 0.016156,
+			"auto": 2,
+			"flags": [],
+			"level": 2
+		},
+		{
+			"id": "eudora",
+			"signals": {
+				"panel": 0.865854,
+				"views": 0.707317,
+				"langs": 0.768293,
+				"crowd": 0.79878
+			},
+			"composite": 0.817603,
+			"rank": 11,
+			"share": 0.014376,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mail-com",
+			"signals": {
+				"panel": 0.853659,
+				"views": 0.853659,
+				"langs": 0.603659,
+				"crowd": 0.79878
+			},
+			"composite": 0.813203,
+			"rank": 12,
+			"share": 0.012908,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "fastmail",
+			"signals": {
+				"panel": 0.841463,
+				"views": 0.792683,
+				"langs": 0.402439,
+				"crowd": 0.884146
+			},
+			"composite": 0.801193,
+			"rank": 13,
+			"share": 0.011679,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "gmx-mail",
+			"signals": {
+				"panel": 0.817073,
+				"views": 0.841463,
+				"langs": 0.560976,
+				"crowd": 0.79878
+			},
+			"composite": 0.793584,
+			"rank": 14,
+			"share": 0.010638,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "yandex-mail",
+			"signals": {
+				"panel": 0.762195,
+				"views": 0.810976,
+				"langs": 0.689024,
+				"crowd": 0.79878
+			},
+			"composite": 0.782025,
+			"rank": 15,
+			"share": 0.009746,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "inbox-by-gmail",
+			"signals": {
+				"panel": 0.817073,
+				"views": 0.878049,
+				"langs": 0.79878,
+				"crowd": 0.359756
+			},
+			"composite": 0.758908,
+			"rank": 16,
+			"share": 0.008976,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mobileme",
+			"signals": {
+				"panel": 0.817073,
+				"views": 0.768293,
+				"langs": 0.878049,
+				"crowd": 0.359756
+			},
+			"composite": 0.751856,
+			"rank": 17,
+			"share": 0.008304,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "windows-mail",
+			"signals": {
+				"panel": 0.878049,
+				"views": 0.439024,
+				"langs": 0.445122,
+				"crowd": 0.79878
+			},
+			"composite": 0.744062,
+			"rank": 18,
+			"share": 0.007714,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hcl-notes",
+			"signals": {
+				"panel": 0.713415,
+				"views": 0.865854,
+				"langs": 0.878049,
+				"crowd": 0.359756
+			},
+			"composite": 0.741463,
+			"rank": 19,
+			"share": 0.007192,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "windows-live-mail",
+			"signals": {
+				"panel": 0.762195,
+				"views": 0.695122,
+				"langs": 0.847561,
+				"crowd": 0.359756
+			},
+			"composite": 0.714502,
+			"rank": 20,
+			"share": 0.006728,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "hey",
+			"signals": {
+				"panel": 0.762195,
+				"views": 0.597561,
+				"langs": 0.286585,
+				"crowd": 0.79878
+			},
+			"composite": 0.696898,
+			"rank": 21,
+			"share": 0.006313,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rediff",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.890244,
+				"langs": 0.823171,
+				"crowd": 0.359756
+			},
+			"composite": 0.694645,
+			"rank": 22,
+			"share": 0.005941,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "superhuman",
+			"signals": {
+				"panel": 0.762195,
+				"views": 0.731707,
+				"langs": 0.079268,
+				"crowd": 0.79878
+			},
+			"composite": 0.692073,
+			"rank": 23,
+			"share": 0.005604,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "rocketmail",
+			"signals": {
+				"panel": 0.762195,
+				"views": 0.810976,
+				"langs": 0.560976,
+				"crowd": 0.359756
+			},
+			"composite": 0.686267,
+			"rank": 24,
+			"share": 0.005299,
+			"auto": 3,
+			"flags": [
+				"pick?"
+			],
+			"level": 3
+		},
+		{
+			"id": "evolution",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.658537,
+				"langs": 0.914634,
+				"crowd": 0.359756
+			},
+			"composite": 0.677837,
+			"rank": 25,
+			"share": 0.005021,
+			"auto": 3,
+			"flags": [],
+			"level": 3
+		},
+		{
+			"id": "mailbox-app",
+			"signals": {
+				"panel": 0.652439,
+				"views": 0.329268,
+				"langs": 0.445122,
+				"crowd": 0.79878
+			},
+			"composite": 0.648648,
+			"rank": 26,
+			"share": 0.004767,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "microsoft-mail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.487805,
+				"langs": 0.445122,
+				"crowd": 0.79878
+			},
+			"composite": 0.640111,
+			"rank": 27,
+			"share": 0.004535,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "roundcube",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.719512,
+				"langs": 0.780488,
+				"crowd": 0.359756
+			},
+			"composite": 0.630541,
+			"rank": 28,
+			"share": 0.004321,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "hushmail",
+			"signals": {
+				"panel": 0.762195,
+				"views": 0.52439,
+				"langs": 0.512195,
+				"crowd": 0.359756
+			},
+			"composite": 0.622084,
+			"rank": 29,
+			"share": 0.004124,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mutt",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.609756,
+				"langs": 0.79878,
+				"crowd": 0.359756
+			},
+			"composite": 0.621554,
+			"rank": 30,
+			"share": 0.003942,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "lavabit",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.743902,
+				"langs": 0.75,
+				"crowd": 0.359756
+			},
+			"composite": 0.621394,
+			"rank": 31,
+			"share": 0.003773,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "pine-email-client",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.646341,
+				"langs": 0.731707,
+				"crowd": 0.359756
+			},
+			"composite": 0.598834,
+			"rank": 32,
+			"share": 0.003616,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "airmail",
+			"signals": {
+				"panel": 0.713415,
+				"views": 0.085366,
+				"langs": 0.20122,
+				"crowd": 0.79878
+			},
+			"composite": 0.596686,
+			"rank": 33,
+			"share": 0.00347,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "postbox",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.243902,
+				"langs": 0.20122,
+				"crowd": 0.79878
+			},
+			"composite": 0.573303,
+			"rank": 34,
+			"share": 0.003334,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "k9-mail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.573171,
+				"langs": 0.689024,
+				"crowd": 0.359756
+			},
+			"composite": 0.569698,
+			"rank": 35,
+			"share": 0.003207,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mailbird",
+			"signals": {
+				"panel": 0.689024,
+				"views": 0.512195,
+				"langs": 0.359756,
+				"crowd": 0.359756
+			},
+			"composite": 0.561903,
+			"rank": 36,
+			"share": 0.003088,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "entourage",
+			"signals": {
+				"panel": 0.652439,
+				"views": 0.378049,
+				"langs": 0.658537,
+				"crowd": 0.359756
+			},
+			"composite": 0.559809,
+			"rank": 37,
+			"share": 0.002976,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "bat",
+			"signals": {
+				"panel": 0.292683,
+				"views": 0.756098,
+				"langs": 0.658537,
+				"crowd": 0.359756
+			},
+			"composite": 0.559014,
+			"rank": 38,
+			"share": 0.002871,
+			"auto": 4,
+			"flags": [
+				"pick?"
+			],
+			"level": 4
+		},
+		{
+			"id": "kmail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.121951,
+				"langs": 0.823171,
+				"crowd": 0.359756
+			},
+			"composite": 0.557609,
+			"rank": 39,
+			"share": 0.002773,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "mailfence",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.634146,
+				"langs": 0.713415,
+				"crowd": 0.359756
+			},
+			"composite": 0.552147,
+			"rank": 40,
+			"share": 0.00268,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "alpine",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.682927,
+				"langs": 0.658537,
+				"crowd": 0.359756
+			},
+			"composite": 0.543743,
+			"rank": 41,
+			"share": 0.002592,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "claws-mail",
+			"signals": {
+				"panel": 0.292683,
+				"views": 0.585366,
+				"langs": 0.75,
+				"crowd": 0.359756
+			},
+			"composite": 0.542338,
+			"rank": 42,
+			"share": 0.002509,
+			"auto": 4,
+			"flags": [],
+			"level": 4
+		},
+		{
+			"id": "groupwise",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.54878,
+				"langs": 0.603659,
+				"crowd": 0.359756
+			},
+			"composite": 0.529984,
+			"rank": 43,
+			"share": 0.00243,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "posteo",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.670732,
+				"langs": 0.512195,
+				"crowd": 0.359756
+			},
+			"composite": 0.520414,
+			"rank": 44,
+			"share": 0.002356,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "foxmail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.5,
+				"langs": 0.585366,
+				"crowd": 0.359756
+			},
+			"composite": 0.514846,
+			"rank": 45,
+			"share": 0.002285,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "em-client",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.560976,
+				"langs": 0.512195,
+				"crowd": 0.359756
+			},
+			"composite": 0.5079,
+			"rank": 46,
+			"share": 0.002218,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "netscape-mail",
+			"signals": {
+				"panel": 0.689024,
+				"views": 0.207317,
+				"langs": 0.286585,
+				"crowd": 0.359756
+			},
+			"composite": 0.506601,
+			"rank": 47,
+			"share": 0.002154,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "guerrilla-mail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.621951,
+				"langs": 0.20122,
+				"crowd": 0.359756
+			},
+			"composite": 0.497614,
+			"rank": 48,
+			"share": 0.002094,
+			"auto": 5,
+			"flags": [
+				"pick?"
+			],
+			"level": 5
+		},
+		{
+			"id": "squirrelmail",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.45122,
+				"langs": 0.628049,
+				"crowd": 0.359756
+			},
+			"composite": 0.488309,
+			"rank": 49,
+			"share": 0.002036,
+			"auto": 5,
+			"flags": [],
+			"level": 8
+		},
+		{
+			"id": "incredimail",
+			"signals": {
+				"panel": 0.652439,
+				"views": 0.006098,
+				"langs": 0.445122,
+				"crowd": 0.359756
+			},
+			"composite": 0.475398,
+			"rank": 50,
+			"share": 0.001981,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "spike",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.47561,
+				"langs": 0.20122,
+				"crowd": 0.359756
+			},
+			"composite": 0.444247,
+			"rank": 51,
+			"share": 0.001928,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "pegasus-mail",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.463415,
+				"langs": 0.512195,
+				"crowd": 0.359756
+			},
+			"composite": 0.441304,
+			"rank": 52,
+			"share": 0.001878,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "canary-mail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.414634,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.420122,
+			"rank": 53,
+			"share": 0.00183,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sylpheed",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.402439,
+				"langs": 0.628049,
+				"crowd": 0.359756
+			},
+			"composite": 0.414077,
+			"rank": 54,
+			"share": 0.001784,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "gnus",
+			"signals": {
+				"panel": 0.207317,
+				"views": 0.390244,
+				"langs": 0.560976,
+				"crowd": 0.359756
+			},
+			"composite": 0.412142,
+			"rank": 55,
+			"share": 0.00174,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "elm",
+			"signals": {
+				"panel": 0.292683,
+				"views": 0.365854,
+				"langs": 0.512195,
+				"crowd": 0.359756
+			},
+			"composite": 0.408643,
+			"rank": 56,
+			"share": 0.001697,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "sparrow",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.317073,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.405276,
+			"rank": 57,
+			"share": 0.001657,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "geary",
+			"signals": {
+				"panel": 0.243902,
+				"views": 0.536585,
+				"langs": 0.286585,
+				"crowd": 0.359756
+			},
+			"composite": 0.402598,
+			"rank": 58,
+			"share": 0.001618,
+			"auto": 5,
+			"flags": [],
+			"level": 5
+		},
+		{
+			"id": "tor-mail",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.426829,
+				"langs": 0.20122,
+				"crowd": 0.359756
+			},
+			"composite": 0.372269,
+			"rank": 59,
+			"share": 0.001581,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "startmail",
+			"signals": {
+				"panel": 0.518293,
+				"views": 0.006098,
+				"langs": 0,
+				"crowd": 0.359756
+			},
+			"composite": 0.348303,
+			"rank": 60,
+			"share": 0.001545,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mailo",
+			"signals": {
+				"panel": 0.292683,
+				"views": 0.292683,
+				"langs": 0.359756,
+				"crowd": 0.359756
+			},
+			"composite": 0.333218,
+			"rank": 61,
+			"share": 0.00151,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mailx",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.280488,
+				"langs": 0.445122,
+				"crowd": 0.359756
+			},
+			"composite": 0.318372,
+			"rank": 62,
+			"share": 0.001477,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mailbox-org",
+			"signals": {
+				"panel": 0.292683,
+				"views": 0.304878,
+				"langs": 0.20122,
+				"crowd": 0.359756
+			},
+			"composite": 0.315774,
+			"rank": 63,
+			"share": 0.001445,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "becky",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.195122,
+				"langs": 0.445122,
+				"crowd": 0.359756
+			},
+			"composite": 0.305382,
+			"rank": 64,
+			"share": 0.001414,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "windows-messaging",
+			"signals": {
+				"panel": 0.243902,
+				"views": 0.170732,
+				"langs": 0.286585,
+				"crowd": 0.359756
+			},
+			"composite": 0.293876,
+			"rank": 65,
+			"share": 0.001385,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mh",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.353659,
+				"langs": 0.286585,
+				"crowd": 0.359756
+			},
+			"composite": 0.284597,
+			"rank": 66,
+			"share": 0.001356,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "mailpile",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.256098,
+				"langs": 0.359756,
+				"crowd": 0.359756
+			},
+			"composite": 0.278659,
+			"rank": 67,
+			"share": 0.001328,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "polymail",
+			"signals": {
+				"panel": 0.365854,
+				"views": 0.02439,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.27789,
+			"rank": 68,
+			"share": 0.001302,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "postpet",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.341463,
+				"langs": 0.20122,
+				"crowd": 0.359756
+			},
+			"composite": 0.272349,
+			"rank": 69,
+			"share": 0.001276,
+			"auto": 6,
+			"flags": [],
+			"level": 6
+		},
+		{
+			"id": "nylas-mail",
+			"signals": {
+				"panel": 0.243902,
+				"views": 0.182927,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.270493,
+			"rank": 70,
+			"share": 0.001251,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "balsa",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.219512,
+				"langs": 0.286585,
+				"crowd": 0.359756
+			},
+			"composite": 0.264183,
+			"rank": 71,
+			"share": 0.001227,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "hiri",
+			"signals": {
+				"panel": 0.207317,
+				"views": 0.158537,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.257874,
+			"rank": 72,
+			"share": 0.001204,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "trojita",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.231707,
+				"langs": 0.20122,
+				"crowd": 0.359756
+			},
+			"composite": 0.255647,
+			"rank": 73,
+			"share": 0.001181,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "mulberry",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.097561,
+				"langs": 0.359756,
+				"crowd": 0.359756
+			},
+			"composite": 0.254533,
+			"rank": 74,
+			"share": 0.001159,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "oddpost",
+			"signals": {
+				"panel": 0.207317,
+				"views": 0.134146,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.254162,
+			"rank": 75,
+			"share": 0.001138,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "pocomail",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.060976,
+				"langs": 0.359756,
+				"crowd": 0.359756
+			},
+			"composite": 0.248966,
+			"rank": 76,
+			"share": 0.001118,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "kolab-now",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.268293,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.246368,
+			"rank": 77,
+			"share": 0.001098,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "yam",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.036585,
+				"langs": 0.359756,
+				"crowd": 0.359756
+			},
+			"composite": 0.245255,
+			"rank": 78,
+			"share": 0.001078,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "claris-emailer",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.146341,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.22781,
+			"rank": 79,
+			"share": 0.00106,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "blitzmail",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.109756,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.222243,
+			"rank": 80,
+			"share": 0.001042,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "turnpike",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.073171,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.216676,
+			"rank": 81,
+			"share": 0.001024,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		},
+		{
+			"id": "courier",
+			"signals": {
+				"panel": 0.091463,
+				"views": 0.04878,
+				"langs": 0.079268,
+				"crowd": 0.359756
+			},
+			"composite": 0.212964,
+			"rank": 82,
+			"share": 0.001007,
+			"auto": 7,
+			"flags": [],
+			"level": 7
+		}
+	]
+}

@@ -1,0 +1,178 @@
+{
+	"set": "unix-shells",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"bash": {
+			"langs": 50,
+			"views": 258198,
+			"so": 156531,
+			"links": null
+		},
+		"c-shell": {
+			"langs": 24,
+			"views": 28818,
+			"so": null,
+			"links": null
+		},
+		"tcsh": {
+			"langs": 20,
+			"views": 21228,
+			"so": 725,
+			"links": null
+		},
+		"korn-shell": {
+			"langs": 21,
+			"views": 45222,
+			"so": 2766,
+			"links": null
+		},
+		"almquist-shell": {
+			"langs": 13,
+			"views": 23838,
+			"so": null,
+			"links": null
+		},
+		"dash": {
+			"langs": 13,
+			"views": 4518,
+			"so": null,
+			"links": null
+		},
+		"thompson-shell": {
+			"langs": 13,
+			"views": 7974,
+			"so": null,
+			"links": null
+		},
+		"pwb-shell": {
+			"langs": 3,
+			"views": 2034,
+			"so": null,
+			"links": null
+		},
+		"rc-shell": {
+			"langs": 8,
+			"views": 7812,
+			"so": null,
+			"links": null
+		},
+		"scsh": {
+			"langs": 2,
+			"views": 2598,
+			"so": null,
+			"links": null
+		},
+		"hamilton-c-shell": {
+			"langs": 3,
+			"views": 2976,
+			"so": null,
+			"links": null
+		},
+		"stand-alone-shell": {
+			"langs": 4,
+			"views": 1218,
+			"so": null,
+			"links": null
+		},
+		"restricted-shell": {
+			"langs": 2,
+			"views": 2856,
+			"so": null,
+			"links": null
+		},
+		"wish": {
+			"langs": 7,
+			"views": 2472,
+			"so": null,
+			"links": null
+		},
+		"qshell": {
+			"langs": 2,
+			"views": 1116,
+			"so": null,
+			"links": null
+		},
+		"powershell": {
+			"langs": 36,
+			"views": 148710,
+			"so": 119072,
+			"links": null
+		},
+		"es-shell": {
+			"langs": 2,
+			"views": 582,
+			"so": null,
+			"links": null
+		},
+		"nushell": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"xonsh": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"oil-shell": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"mksh": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"pdksh": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"yash": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"ion-shell": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"eshell": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"zsh": {
+			"langs": 27,
+			"views": 69318,
+			"so": 6212,
+			"links": null
+		},
+		"bourne-shell": {
+			"langs": 28,
+			"views": 56550,
+			"so": null,
+			"links": null
+		},
+		"fish-shell": {
+			"langs": 16,
+			"views": 21846,
+			"so": null,
+			"links": null
+		}
+	}
+}

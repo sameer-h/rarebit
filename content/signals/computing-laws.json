@@ -1,0 +1,196 @@
+{
+	"set": "computing-laws",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"moores-law": {
+			"langs": 63,
+			"views": 404526,
+			"so": null,
+			"links": null
+		},
+		"moores-second-law": {
+			"langs": 7,
+			"views": 4464,
+			"so": null,
+			"links": null
+		},
+		"amdahls-law": {
+			"langs": 29,
+			"views": 149820,
+			"so": null,
+			"links": null
+		},
+		"gustafsons-law": {
+			"langs": 17,
+			"views": 17898,
+			"so": null,
+			"links": null
+		},
+		"dennard-scaling": {
+			"langs": 9,
+			"views": 29082,
+			"so": null,
+			"links": null
+		},
+		"huangs-law": {
+			"langs": 7,
+			"views": 37596,
+			"so": null,
+			"links": null
+		},
+		"bells-law": {
+			"langs": 3,
+			"views": 2280,
+			"so": null,
+			"links": null
+		},
+		"wirths-law": {
+			"langs": 17,
+			"views": 31674,
+			"so": null,
+			"links": null
+		},
+		"andy-and-bills-law": {
+			"langs": 3,
+			"views": 12144,
+			"so": null,
+			"links": null
+		},
+		"metcalfes-law": {
+			"langs": 30,
+			"views": 35262,
+			"so": null,
+			"links": null
+		},
+		"reeds-law": {
+			"langs": 10,
+			"views": 5934,
+			"so": null,
+			"links": null
+		},
+		"robustness-principle": {
+			"langs": 10,
+			"views": 48510,
+			"so": null,
+			"links": null
+		},
+		"kerckhoffss-principle": {
+			"langs": 27,
+			"views": 60684,
+			"so": null,
+			"links": null
+		},
+		"brooks-law": {
+			"langs": 15,
+			"views": 74580,
+			"so": null,
+			"links": null
+		},
+		"conways-law": {
+			"langs": 17,
+			"views": 197106,
+			"so": null,
+			"links": null
+		},
+		"linuss-law": {
+			"langs": 24,
+			"views": 43488,
+			"so": null,
+			"links": null
+		},
+		"greenspuns-tenth-rule": {
+			"langs": 5,
+			"views": 24870,
+			"so": null,
+			"links": null
+		},
+		"liskov-substitution-principle": {
+			"langs": 20,
+			"views": 93096,
+			"so": null,
+			"links": null
+		},
+		"teslers-law": {
+			"langs": 2,
+			"views": 10104,
+			"so": null,
+			"links": null
+		},
+		"lehmans-laws": {
+			"langs": 6,
+			"views": 11238,
+			"so": null,
+			"links": null
+		},
+		"mooerss-law": {
+			"langs": 2,
+			"views": 1122,
+			"so": null,
+			"links": null
+		},
+		"fittss-law": {
+			"langs": 24,
+			"views": 42342,
+			"so": null,
+			"links": null
+		},
+		"church-turing-thesis": {
+			"langs": 37,
+			"views": 61338,
+			"so": null,
+			"links": null
+		},
+		"godwins-law": {
+			"langs": 49,
+			"views": 152898,
+			"so": null,
+			"links": null
+		},
+		"landauers-principle": {
+			"langs": 19,
+			"views": 69786,
+			"so": null,
+			"links": null
+		},
+		"galls-law": {
+			"langs": 3,
+			"views": 1632,
+			"so": null,
+			"links": null
+		},
+		"zawinskis-law": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"joys-law": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"de-morgans-laws": {
+			"langs": 50,
+			"views": 156798,
+			"so": null,
+			"links": null
+		},
+		"koomeys-law": {
+			"langs": 7,
+			"views": 7434,
+			"so": null,
+			"links": null
+		},
+		"kryders-law": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

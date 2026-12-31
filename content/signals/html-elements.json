@@ -1,0 +1,850 @@
+{
+	"set": "html-elements",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"html-html": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-head": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-body": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-base": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-basefont": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-isindex": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-link": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-meta": {
+			"langs": 19,
+			"views": 17892,
+			"so": null,
+			"links": null
+		},
+		"html-object": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-script": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-style": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-title": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-p": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-h1": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-h2": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-h3": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-h4": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-h5": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-h6": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-dl": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-dt": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-dd": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-ol": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-ul": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-li": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-dir": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-address": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-article": {
+			"langs": 2,
+			"views": 1500,
+			"so": null,
+			"links": null
+		},
+		"html-aside": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-blockquote": {
+			"langs": 1,
+			"views": 1506,
+			"so": 78,
+			"links": null
+		},
+		"html-center": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-del": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-div": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-figure": {
+			"langs": 0,
+			"views": null,
+			"so": 1541,
+			"links": null
+		},
+		"html-figcaption": {
+			"langs": 0,
+			"views": null,
+			"so": 23,
+			"links": null
+		},
+		"html-footer": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-header": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-hr": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-ins": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-main": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-menu": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-nav": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-noscript": {
+			"langs": 0,
+			"views": null,
+			"so": 285,
+			"links": null
+		},
+		"html-pre": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-section": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-a": {
+			"langs": 2,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-abbr": {
+			"langs": 0,
+			"views": null,
+			"so": 35,
+			"links": null
+		},
+		"html-acronym": {
+			"langs": null,
+			"views": null,
+			"so": 107,
+			"links": null
+		},
+		"html-dfn": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-em": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-strong": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-code": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-kbd": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-samp": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-var": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-b": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-i": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-u": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-small": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-s": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-big": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-strike": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-tt": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-font": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-span": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-br": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-bdi": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-bdo": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-cite": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-data": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-mark": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-q": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-rb": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-rp": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-rt": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-rtc": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-ruby": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-sub": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-sup": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-template": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-time": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-wbr": {
+			"langs": 0,
+			"views": null,
+			"so": 15,
+			"links": null
+		},
+		"html-applet": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-area": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-audio": {
+			"langs": 8,
+			"views": 8172,
+			"so": null,
+			"links": null
+		},
+		"html-canvas": {
+			"langs": 23,
+			"views": 14154,
+			"so": 35984,
+			"links": null
+		},
+		"html-embed": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-img": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-map": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-param": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-picture": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-source": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-track": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-video": {
+			"langs": 17,
+			"views": 9666,
+			"so": null,
+			"links": null
+		},
+		"html-form": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-button": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-datalist": {
+			"langs": 0,
+			"views": null,
+			"so": 971,
+			"links": null
+		},
+		"html-fieldset": {
+			"langs": 0,
+			"views": null,
+			"so": 518,
+			"links": null
+		},
+		"html-input": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-keygen": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-label": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-legend": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-meter": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-option": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-optgroup": {
+			"langs": 0,
+			"views": null,
+			"so": 259,
+			"links": null
+		},
+		"html-output": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-progress": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-select": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-textarea": {
+			"langs": 0,
+			"views": null,
+			"so": 6396,
+			"links": null
+		},
+		"html-table": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-tr": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-th": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-td": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-colgroup": {
+			"langs": 0,
+			"views": null,
+			"so": 33,
+			"links": null
+		},
+		"html-col": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-caption": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-thead": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-tbody": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-tfoot": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-frameset": {
+			"langs": 1,
+			"views": null,
+			"so": 418,
+			"links": null
+		},
+		"html-frame": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-noframes": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-iframe": {
+			"langs": 8,
+			"views": null,
+			"so": 32521,
+			"links": null
+		},
+		"html-listing": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-plaintext": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-xmp": {
+			"langs": null,
+			"views": null,
+			"so": 254,
+			"links": null
+		},
+		"html-nextid": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-blink": {
+			"langs": 2,
+			"views": 17724,
+			"so": 256,
+			"links": null
+		},
+		"html-layer": {
+			"langs": 2,
+			"views": 600,
+			"so": null,
+			"links": null
+		},
+		"html-marquee": {
+			"langs": 4,
+			"views": 10008,
+			"so": 771,
+			"links": null
+		},
+		"html-nobr": {
+			"langs": null,
+			"views": null,
+			"so": 2,
+			"links": null
+		},
+		"html-noembed": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-details": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-summary": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-hgroup": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-slot": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-svg": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-math": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-dialog": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"html-search": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

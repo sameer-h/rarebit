@@ -1,0 +1,51 @@
+/* Review index. Lengths are calc(var(--px) * N), colours are tokens. */
+.review {
+	box-sizing: border-box;
+	max-width: calc(var(--px) * 420);
+	margin: 0 auto;
+	padding: calc(var(--px) * 8);
+	display: flex;
+	flex-direction: column;
+	gap: calc(var(--px) * 10);
+}
+
+.review p {
+	margin: 0;
+}
+
+.review-h1 {
+	margin: 0;
+	font: inherit;
+	font-size: calc(var(--px) * 22);
+	line-height: calc(var(--px) * 28);
+}
+
+.review-lead {
+	color: var(--soft);
+	text-wrap: balance;
+}
+
+.review-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	flex-direction: column;
+	gap: calc(var(--px) * 8);
+}
+
+.review-link {
+	display: inline-flex;
+	align-items: center;
+	min-height: calc(var(--px) * 30);
+	color: var(--accent);
+}
+
+.review-link:focus-visible {
+	outline: calc(var(--px) * 1) solid var(--accent);
+	outline-offset: calc(var(--px) * 2);
+}
+
+.review .review-about {
+	color: var(--dim);
+}

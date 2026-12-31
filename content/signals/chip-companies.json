@@ -1,0 +1,1228 @@
+{
+	"set": "chip-companies",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"intel": {
+			"langs": 97,
+			"views": 501126,
+			"so": null,
+			"links": null
+		},
+		"amd": {
+			"langs": 76,
+			"views": 509940,
+			"so": null,
+			"links": null
+		},
+		"nvidia": {
+			"langs": 84,
+			"views": 2119326,
+			"so": null,
+			"links": null
+		},
+		"qualcomm": {
+			"langs": 55,
+			"views": 363492,
+			"so": null,
+			"links": null
+		},
+		"broadcom": {
+			"langs": 27,
+			"views": 383508,
+			"so": null,
+			"links": null
+		},
+		"texas-instruments": {
+			"langs": 54,
+			"views": 291438,
+			"so": null,
+			"links": null
+		},
+		"micron": {
+			"langs": 32,
+			"views": 506310,
+			"so": null,
+			"links": null
+		},
+		"analog-devices": {
+			"langs": 19,
+			"views": 95022,
+			"so": null,
+			"links": null
+		},
+		"microchip": {
+			"langs": 22,
+			"views": 72822,
+			"so": null,
+			"links": null
+		},
+		"marvell": {
+			"langs": 24,
+			"views": 132924,
+			"so": null,
+			"links": null
+		},
+		"cirrus-logic": {
+			"langs": 14,
+			"views": 29376,
+			"so": null,
+			"links": null
+		},
+		"skyworks": {
+			"langs": 7,
+			"views": 31926,
+			"so": null,
+			"links": null
+		},
+		"qorvo": {
+			"langs": 8,
+			"views": 28464,
+			"so": null,
+			"links": null
+		},
+		"silicon-labs": {
+			"langs": 10,
+			"views": 28344,
+			"so": null,
+			"links": null
+		},
+		"lattice": {
+			"langs": 12,
+			"views": 23064,
+			"so": null,
+			"links": null
+		},
+		"xilinx": {
+			"langs": 31,
+			"views": 71898,
+			"so": null,
+			"links": null
+		},
+		"altera": {
+			"langs": 23,
+			"views": 53502,
+			"so": null,
+			"links": null
+		},
+		"onsemi": {
+			"langs": 16,
+			"views": 51012,
+			"so": null,
+			"links": null
+		},
+		"fairchild": {
+			"langs": 27,
+			"views": 110304,
+			"so": null,
+			"links": null
+		},
+		"national-semiconductor": {
+			"langs": 27,
+			"views": 37122,
+			"so": null,
+			"links": null
+		},
+		"motorola": {
+			"langs": 76,
+			"views": 513906,
+			"so": null,
+			"links": null
+		},
+		"freescale": {
+			"langs": 31,
+			"views": 50592,
+			"so": null,
+			"links": null
+		},
+		"zilog": {
+			"langs": 23,
+			"views": 30078,
+			"so": null,
+			"links": null
+		},
+		"mos-technology": {
+			"langs": 27,
+			"views": 31950,
+			"so": null,
+			"links": null
+		},
+		"cyrix": {
+			"langs": 26,
+			"views": 31806,
+			"so": null,
+			"links": null
+		},
+		"transmeta": {
+			"langs": 20,
+			"views": 18534,
+			"so": null,
+			"links": null
+		},
+		"cerebras": {
+			"langs": 13,
+			"views": 115920,
+			"so": null,
+			"links": null
+		},
+		"groq": {
+			"langs": 13,
+			"views": 162978,
+			"so": null,
+			"links": null
+		},
+		"sifive": {
+			"langs": 7,
+			"views": 17826,
+			"so": null,
+			"links": null
+		},
+		"globalfoundries": {
+			"langs": 21,
+			"views": 129696,
+			"so": null,
+			"links": null
+		},
+		"wolfspeed": {
+			"langs": 13,
+			"views": 30750,
+			"so": null,
+			"links": null
+		},
+		"maxim": {
+			"langs": 14,
+			"views": 20250,
+			"so": null,
+			"links": null
+		},
+		"linear-technology": {
+			"langs": 8,
+			"views": 12654,
+			"so": null,
+			"links": null
+		},
+		"atmel": {
+			"langs": 29,
+			"views": 21252,
+			"so": null,
+			"links": null
+		},
+		"cypress": {
+			"langs": 15,
+			"views": 22086,
+			"so": null,
+			"links": null
+		},
+		"lsi-logic": {
+			"langs": 14,
+			"views": 23346,
+			"so": null,
+			"links": null
+		},
+		"rambus": {
+			"langs": 17,
+			"views": 27102,
+			"so": null,
+			"links": null
+		},
+		"mips": {
+			"langs": 18,
+			"views": 24804,
+			"so": null,
+			"links": null
+		},
+		"3dfx": {
+			"langs": 29,
+			"views": 79776,
+			"so": null,
+			"links": null
+		},
+		"s3-graphics": {
+			"langs": 17,
+			"views": 24444,
+			"so": null,
+			"links": null
+		},
+		"sandisk": {
+			"langs": 36,
+			"views": 221556,
+			"so": null,
+			"links": null
+		},
+		"western-digital": {
+			"langs": 45,
+			"views": 135678,
+			"so": null,
+			"links": null
+		},
+		"seagate": {
+			"langs": 41,
+			"views": 102114,
+			"so": null,
+			"links": null
+		},
+		"cisco": {
+			"langs": 68,
+			"views": 369384,
+			"so": null,
+			"links": null
+		},
+		"ampere": {
+			"langs": 10,
+			"views": 37356,
+			"so": null,
+			"links": null
+		},
+		"ambarella": {
+			"langs": 1,
+			"views": 17706,
+			"so": null,
+			"links": null
+		},
+		"synaptics": {
+			"langs": 11,
+			"views": 25290,
+			"so": null,
+			"links": null
+		},
+		"semtech": {
+			"langs": 6,
+			"views": 20064,
+			"so": null,
+			"links": null
+		},
+		"signetics": {
+			"langs": 14,
+			"views": 10146,
+			"so": null,
+			"links": null
+		},
+		"mostek": {
+			"langs": 11,
+			"views": 8028,
+			"so": null,
+			"links": null
+		},
+		"vlsi-technology": {
+			"langs": 5,
+			"views": 14868,
+			"so": null,
+			"links": null
+		},
+		"apple": {
+			"langs": 159,
+			"views": 2039688,
+			"so": null,
+			"links": null
+		},
+		"google": {
+			"langs": 189,
+			"views": 7327896,
+			"so": null,
+			"links": null
+		},
+		"ibm": {
+			"langs": 103,
+			"views": 870966,
+			"so": null,
+			"links": null
+		},
+		"sun-microsystems": {
+			"langs": 71,
+			"views": 321024,
+			"so": null,
+			"links": null
+		},
+		"dec": {
+			"langs": 39,
+			"views": 126930,
+			"so": null,
+			"links": null
+		},
+		"sambanova": {
+			"langs": 1,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"amlogic": {
+			"langs": 9,
+			"views": 26532,
+			"so": null,
+			"links": null
+		},
+		"ceva": {
+			"langs": 5,
+			"views": 8574,
+			"so": null,
+			"links": null
+		},
+		"nexgen": {
+			"langs": 22,
+			"views": 9636,
+			"so": null,
+			"links": null
+		},
+		"centaur": {
+			"langs": 9,
+			"views": 9840,
+			"so": null,
+			"links": null
+		},
+		"chips-and-technologies": {
+			"langs": 8,
+			"views": 6576,
+			"so": null,
+			"links": null
+		},
+		"atheros": {
+			"langs": 10,
+			"views": 10446,
+			"so": null,
+			"links": null
+		},
+		"conexant": {
+			"langs": 9,
+			"views": 12018,
+			"so": null,
+			"links": null
+		},
+		"agere": {
+			"langs": 6,
+			"views": 6750,
+			"so": null,
+			"links": null
+		},
+		"tseng-labs": {
+			"langs": 10,
+			"views": 5334,
+			"so": null,
+			"links": null
+		},
+		"western-design-center": {
+			"langs": 11,
+			"views": 8406,
+			"so": null,
+			"links": null
+		},
+		"tsmc": {
+			"langs": 55,
+			"views": 615354,
+			"so": null,
+			"links": null
+		},
+		"umc": {
+			"langs": 23,
+			"views": 37338,
+			"so": null,
+			"links": null
+		},
+		"mediatek": {
+			"langs": 37,
+			"views": 146418,
+			"so": null,
+			"links": null
+		},
+		"realtek": {
+			"langs": 27,
+			"views": 42042,
+			"so": null,
+			"links": null
+		},
+		"winbond": {
+			"langs": 11,
+			"views": 15012,
+			"so": null,
+			"links": null
+		},
+		"macronix": {
+			"langs": 5,
+			"views": 9600,
+			"so": null,
+			"links": null
+		},
+		"powerchip": {
+			"langs": 10,
+			"views": 13410,
+			"so": null,
+			"links": null
+		},
+		"vanguard": {
+			"langs": 6,
+			"views": 10284,
+			"so": null,
+			"links": null
+		},
+		"via": {
+			"langs": 31,
+			"views": 31548,
+			"so": null,
+			"links": null
+		},
+		"himax": {
+			"langs": 4,
+			"views": 4590,
+			"so": null,
+			"links": null
+		},
+		"phison": {
+			"langs": 9,
+			"views": 13494,
+			"so": null,
+			"links": null
+		},
+		"silicon-motion": {
+			"langs": 4,
+			"views": 11214,
+			"so": null,
+			"links": null
+		},
+		"sis": {
+			"langs": 18,
+			"views": 12240,
+			"so": null,
+			"links": null
+		},
+		"etron": {
+			"langs": 2,
+			"views": 1776,
+			"so": null,
+			"links": null
+		},
+		"guc": {
+			"langs": 3,
+			"views": 4356,
+			"so": null,
+			"links": null
+		},
+		"nuvoton": {
+			"langs": 17,
+			"views": 8490,
+			"so": null,
+			"links": null
+		},
+		"smic": {
+			"langs": 22,
+			"views": 69876,
+			"so": null,
+			"links": null
+		},
+		"hua-hong": {
+			"langs": 8,
+			"views": 15102,
+			"so": null,
+			"links": null
+		},
+		"hisilicon": {
+			"langs": 23,
+			"views": 57246,
+			"so": null,
+			"links": null
+		},
+		"unisoc": {
+			"langs": 18,
+			"views": 35346,
+			"so": null,
+			"links": null
+		},
+		"rockchip": {
+			"langs": 17,
+			"views": 37986,
+			"so": null,
+			"links": null
+		},
+		"allwinner": {
+			"langs": 17,
+			"views": 21564,
+			"so": null,
+			"links": null
+		},
+		"ymtc": {
+			"langs": 14,
+			"views": 42642,
+			"so": null,
+			"links": null
+		},
+		"cxmt": {
+			"langs": 15,
+			"views": 103140,
+			"so": null,
+			"links": null
+		},
+		"cambricon": {
+			"langs": 9,
+			"views": 22074,
+			"so": null,
+			"links": null
+		},
+		"espressif": {
+			"langs": 10,
+			"views": 42882,
+			"so": null,
+			"links": null
+		},
+		"gigadevice": {
+			"langs": 6,
+			"views": 11910,
+			"so": null,
+			"links": null
+		},
+		"hygon": {
+			"langs": 6,
+			"views": 11214,
+			"so": null,
+			"links": null
+		},
+		"zhaoxin": {
+			"langs": 9,
+			"views": 25206,
+			"so": null,
+			"links": null
+		},
+		"loongson": {
+			"langs": 16,
+			"views": 39408,
+			"so": null,
+			"links": null
+		},
+		"moore-threads": {
+			"langs": 8,
+			"views": 21060,
+			"so": null,
+			"links": null
+		},
+		"biren": {
+			"langs": 4,
+			"views": 11418,
+			"so": null,
+			"links": null
+		},
+		"t-head": {
+			"langs": 3,
+			"views": 5394,
+			"so": null,
+			"links": null
+		},
+		"horizon-robotics": {
+			"langs": 7,
+			"views": 15732,
+			"so": null,
+			"links": null
+		},
+		"montage": {
+			"langs": 5,
+			"views": 6630,
+			"so": null,
+			"links": null
+		},
+		"tsinghua-unigroup": {
+			"langs": 8,
+			"views": 12492,
+			"so": null,
+			"links": null
+		},
+		"huawei": {
+			"langs": 93,
+			"views": 389856,
+			"so": null,
+			"links": null
+		},
+		"xiaomi": {
+			"langs": 87,
+			"views": 459102,
+			"so": null,
+			"links": null
+		},
+		"samsung": {
+			"langs": 62,
+			"views": 412326,
+			"so": null,
+			"links": null
+		},
+		"sk-hynix": {
+			"langs": 36,
+			"views": 297102,
+			"so": null,
+			"links": null
+		},
+		"db-hitek": {
+			"langs": 3,
+			"views": 4980,
+			"so": null,
+			"links": null
+		},
+		"telechips": {
+			"langs": 5,
+			"views": 4266,
+			"so": null,
+			"links": null
+		},
+		"rebellions": {
+			"langs": 2,
+			"views": 6078,
+			"so": null,
+			"links": null
+		},
+		"toshiba": {
+			"langs": 73,
+			"views": 197634,
+			"so": null,
+			"links": null
+		},
+		"kioxia": {
+			"langs": 18,
+			"views": 83310,
+			"so": null,
+			"links": null
+		},
+		"renesas": {
+			"langs": 26,
+			"views": 58896,
+			"so": null,
+			"links": null
+		},
+		"sony": {
+			"langs": 108,
+			"views": 837240,
+			"so": null,
+			"links": null
+		},
+		"fujitsu": {
+			"langs": 52,
+			"views": 136896,
+			"so": null,
+			"links": null
+		},
+		"nec": {
+			"langs": 52,
+			"views": 154530,
+			"so": null,
+			"links": null
+		},
+		"mitsubishi-electric": {
+			"langs": 31,
+			"views": 68970,
+			"so": null,
+			"links": null
+		},
+		"panasonic": {
+			"langs": 78,
+			"views": 514164,
+			"so": null,
+			"links": null
+		},
+		"rohm": {
+			"langs": 16,
+			"views": 16704,
+			"so": null,
+			"links": null
+		},
+		"hitachi": {
+			"langs": 60,
+			"views": 297720,
+			"so": null,
+			"links": null
+		},
+		"socionext": {
+			"langs": 7,
+			"views": 6294,
+			"so": null,
+			"links": null
+		},
+		"rapidus": {
+			"langs": 9,
+			"views": 41742,
+			"so": null,
+			"links": null
+		},
+		"elpida": {
+			"langs": 15,
+			"views": 11322,
+			"so": null,
+			"links": null
+		},
+		"oki": {
+			"langs": 21,
+			"views": 16752,
+			"so": null,
+			"links": null
+		},
+		"pezy": {
+			"langs": 3,
+			"views": 942,
+			"so": null,
+			"links": null
+		},
+		"infineon": {
+			"langs": 32,
+			"views": 118860,
+			"so": null,
+			"links": null
+		},
+		"stmicroelectronics": {
+			"langs": 37,
+			"views": 154950,
+			"so": null,
+			"links": null
+		},
+		"nxp": {
+			"langs": 31,
+			"views": 131142,
+			"so": null,
+			"links": null
+		},
+		"nordic-semiconductor": {
+			"langs": 16,
+			"views": 29598,
+			"so": null,
+			"links": null
+		},
+		"arm": {
+			"langs": 37,
+			"views": 243906,
+			"so": null,
+			"links": null
+		},
+		"imagination": {
+			"langs": 16,
+			"views": 28200,
+			"so": null,
+			"links": null
+		},
+		"graphcore": {
+			"langs": 4,
+			"views": 27996,
+			"so": null,
+			"links": null
+		},
+		"inmos": {
+			"langs": 4,
+			"views": 4992,
+			"so": null,
+			"links": null
+		},
+		"acorn": {
+			"langs": 22,
+			"views": 86616,
+			"so": null,
+			"links": null
+		},
+		"dialog-semiconductor": {
+			"langs": 7,
+			"views": 8112,
+			"so": null,
+			"links": null
+		},
+		"csr": {
+			"langs": 6,
+			"views": 7950,
+			"so": null,
+			"links": null
+		},
+		"raspberry-pi": {
+			"langs": 2,
+			"views": 22764,
+			"so": null,
+			"links": null
+		},
+		"xmos": {
+			"langs": 6,
+			"views": 6714,
+			"so": null,
+			"links": null
+		},
+		"elmos": {
+			"langs": 6,
+			"views": 5106,
+			"so": null,
+			"links": null
+		},
+		"ams-osram": {
+			"langs": 11,
+			"views": 19806,
+			"so": null,
+			"links": null
+		},
+		"x-fab": {
+			"langs": 6,
+			"views": 14130,
+			"so": null,
+			"links": null
+		},
+		"qimonda": {
+			"langs": 17,
+			"views": 17724,
+			"so": null,
+			"links": null
+		},
+		"philips": {
+			"langs": 76,
+			"views": 474246,
+			"so": null,
+			"links": null
+		},
+		"siemens": {
+			"langs": 75,
+			"views": 481272,
+			"so": null,
+			"links": null
+		},
+		"plessey": {
+			"langs": 8,
+			"views": 22704,
+			"so": null,
+			"links": null
+		},
+		"nexperia": {
+			"langs": 12,
+			"views": 49944,
+			"so": null,
+			"links": null
+		},
+		"zarlink": {
+			"langs": 3,
+			"views": 2298,
+			"so": null,
+			"links": null
+		},
+		"mikron": {
+			"langs": 4,
+			"views": 9522,
+			"so": null,
+			"links": null
+		},
+		"angstrem": {
+			"langs": 6,
+			"views": 4614,
+			"so": null,
+			"links": null
+		},
+		"mcst": {
+			"langs": 8,
+			"views": 5814,
+			"so": null,
+			"links": null
+		},
+		"axelera": {
+			"langs": 2,
+			"views": 13500,
+			"so": null,
+			"links": null
+		},
+		"tower": {
+			"langs": 11,
+			"views": 33660,
+			"so": null,
+			"links": null
+		},
+		"valens": {
+			"langs": 3,
+			"views": 3882,
+			"so": null,
+			"links": null
+		},
+		"vayyar": {
+			"langs": 2,
+			"views": 2274,
+			"so": null,
+			"links": null
+		},
+		"ati": {
+			"langs": 45,
+			"views": 84294,
+			"so": null,
+			"links": null
+		},
+		"chartered": {
+			"langs": 4,
+			"views": 6252,
+			"so": null,
+			"links": null
+		},
+		"silterra": {
+			"langs": 2,
+			"views": 6798,
+			"so": null,
+			"links": null
+		},
+		"ceitec": {
+			"langs": 4,
+			"views": 2250,
+			"so": null,
+			"links": null
+		},
+		"parse": {
+			"langs": 2,
+			"views": 966,
+			"so": null,
+			"links": null
+		},
+		"spansion": {
+			"langs": 10,
+			"views": 6978,
+			"so": null,
+			"links": null
+		},
+		"intersil": {
+			"langs": 9,
+			"views": 9504,
+			"so": null,
+			"links": null
+		},
+		"cavium": {
+			"langs": 8,
+			"views": 9132,
+			"so": null,
+			"links": null
+		},
+		"dallas-semiconductor": {
+			"langs": 9,
+			"views": 5166,
+			"so": null,
+			"links": null
+		},
+		"microsemi": {
+			"langs": 5,
+			"views": 12690,
+			"so": null,
+			"links": null
+		},
+		"diodes-incorporated": {
+			"langs": 4,
+			"views": 14982,
+			"so": null,
+			"links": null
+		},
+		"power-integrations": {
+			"langs": 4,
+			"views": 3360,
+			"so": null,
+			"links": null
+		},
+		"monolithic-power": {
+			"langs": 5,
+			"views": 30414,
+			"so": null,
+			"links": null
+		},
+		"tilera": {
+			"langs": 6,
+			"views": 3444,
+			"so": null,
+			"links": null
+		},
+		"burr-brown": {
+			"langs": 3,
+			"views": 8592,
+			"so": null,
+			"links": null
+		},
+		"ixys": {
+			"langs": 4,
+			"views": 4188,
+			"so": null,
+			"links": null
+		},
+		"trident-microsystems": {
+			"langs": 11,
+			"views": 7704,
+			"so": null,
+			"links": null
+		},
+		"oak-technology": {
+			"langs": 4,
+			"views": 3252,
+			"so": null,
+			"links": null
+		},
+		"rendition": {
+			"langs": 6,
+			"views": 4830,
+			"so": null,
+			"links": null
+		},
+		"weitek": {
+			"langs": 9,
+			"views": 4920,
+			"so": null,
+			"links": null
+		},
+		"neomagic": {
+			"langs": 5,
+			"views": 3108,
+			"so": null,
+			"links": null
+		},
+		"general-instrument": {
+			"langs": 15,
+			"views": 20088,
+			"so": null,
+			"links": null
+		},
+		"omnivision": {
+			"langs": 3,
+			"views": 19470,
+			"so": null,
+			"links": null
+		},
+		"mellanox": {
+			"langs": 10,
+			"views": 48000,
+			"so": null,
+			"links": null
+		},
+		"mobileye": {
+			"langs": 15,
+			"views": 53478,
+			"so": null,
+			"links": null
+		},
+		"hailo": {
+			"langs": 2,
+			"views": 16470,
+			"so": null,
+			"links": null
+		},
+		"kalray": {
+			"langs": 2,
+			"views": 3636,
+			"so": null,
+			"links": null
+		},
+		"brainchip": {
+			"langs": 1,
+			"views": 8796,
+			"so": null,
+			"links": null
+		},
+		"wolfson": {
+			"langs": 6,
+			"views": 7056,
+			"so": null,
+			"links": null
+		},
+		"black-sesame": {
+			"langs": 3,
+			"views": 4752,
+			"so": null,
+			"links": null
+		},
+		"alchip": {
+			"langs": 2,
+			"views": 7938,
+			"so": null,
+			"links": null
+		},
+		"asmedia": {
+			"langs": 3,
+			"views": 4770,
+			"so": null,
+			"links": null
+		},
+		"andes": {
+			"langs": 3,
+			"views": 4164,
+			"so": null,
+			"links": null
+		},
+		"mosel-vitelic": {
+			"langs": 1,
+			"views": 1596,
+			"so": null,
+			"links": null
+		},
+		"u-blox": {
+			"langs": 7,
+			"views": 13668,
+			"so": null,
+			"links": null
+		},
+		"em-microelectronic": {
+			"langs": 3,
+			"views": 3804,
+			"so": null,
+			"links": null
+		},
+		"thine": {
+			"langs": 2,
+			"views": 1170,
+			"so": null,
+			"links": null
+		},
+		"epson": {
+			"langs": 35,
+			"views": 92376,
+			"so": null,
+			"links": null
+		},
+		"sanyo": {
+			"langs": 41,
+			"views": 95862,
+			"so": null,
+			"links": null
+		},
+		"sharp": {
+			"langs": 58,
+			"views": 149976,
+			"so": null,
+			"links": null
+		},
+		"ampleon": {
+			"langs": 2,
+			"views": 4668,
+			"so": null,
+			"links": null
+		},
+		"iptronics": {
+			"langs": 1,
+			"views": 918,
+			"so": null,
+			"links": null
+		},
+		"bosch": {
+			"langs": 65,
+			"views": 292692,
+			"so": null,
+			"links": null
+		},
+		"microsoft": {
+			"langs": 167,
+			"views": 1835292,
+			"so": null,
+			"links": null
+		},
+		"amazon": {
+			"langs": 117,
+			"views": 2090010,
+			"so": null,
+			"links": null
+		},
+		"meta-platforms": {
+			"langs": 84,
+			"views": 1278114,
+			"so": null,
+			"links": null
+		},
+		"tesla": {
+			"langs": 107,
+			"views": 1234452,
+			"so": null,
+			"links": null
+		},
+		"hewlett-packard": {
+			"langs": 82,
+			"views": 369378,
+			"so": null,
+			"links": null
+		},
+		"annapurna-labs": {
+			"langs": 7,
+			"views": 69744,
+			"so": null,
+			"links": null
+		}
+	}
+}

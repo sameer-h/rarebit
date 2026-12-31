@@ -1,0 +1,616 @@
+{
+	"set": "search-engines",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"google-search": {
+			"langs": 104,
+			"views": 2725560,
+			"so": null,
+			"links": null
+		},
+		"bing": {
+			"langs": 79,
+			"views": 434892,
+			"so": null,
+			"links": null
+		},
+		"yahoo-search": {
+			"langs": 22,
+			"views": 41406,
+			"so": null,
+			"links": null
+		},
+		"duckduckgo-search": {
+			"langs": 63,
+			"views": 2403486,
+			"so": null,
+			"links": null
+		},
+		"baidu": {
+			"langs": 71,
+			"views": 284310,
+			"so": null,
+			"links": null
+		},
+		"yandex": {
+			"langs": 16,
+			"views": 160506,
+			"so": null,
+			"links": null
+		},
+		"ask": {
+			"langs": 26,
+			"views": 169188,
+			"so": null,
+			"links": null
+		},
+		"ecosia": {
+			"langs": 40,
+			"views": 221754,
+			"so": null,
+			"links": null
+		},
+		"brave-search": {
+			"langs": 36,
+			"views": 151596,
+			"so": null,
+			"links": null
+		},
+		"qwant": {
+			"langs": 27,
+			"views": 102672,
+			"so": null,
+			"links": null
+		},
+		"startpage": {
+			"langs": 27,
+			"views": 150264,
+			"so": null,
+			"links": null
+		},
+		"kagi": {
+			"langs": 10,
+			"views": 63000,
+			"so": null,
+			"links": null
+		},
+		"mojeek": {
+			"langs": 9,
+			"views": 49494,
+			"so": null,
+			"links": null
+		},
+		"swisscows": {
+			"langs": 9,
+			"views": 18960,
+			"so": null,
+			"links": null
+		},
+		"you-com": {
+			"langs": 19,
+			"views": 36354,
+			"so": null,
+			"links": null
+		},
+		"yep": {
+			"langs": 1,
+			"views": 12654,
+			"so": null,
+			"links": null
+		},
+		"perplexity": {
+			"langs": 48,
+			"views": 1058472,
+			"so": null,
+			"links": null
+		},
+		"sogou": {
+			"langs": 7,
+			"views": 19584,
+			"so": null,
+			"links": null
+		},
+		"naver": {
+			"langs": 29,
+			"views": 116436,
+			"so": null,
+			"links": null
+		},
+		"seznam": {
+			"langs": 12,
+			"views": 19038,
+			"so": null,
+			"links": null
+		},
+		"youdao": {
+			"langs": 5,
+			"views": 10284,
+			"so": null,
+			"links": null
+		},
+		"shenma": {
+			"langs": 2,
+			"views": 1722,
+			"so": null,
+			"links": null
+		},
+		"soso": {
+			"langs": 9,
+			"views": 1896,
+			"so": null,
+			"links": null
+		},
+		"panguso": {
+			"langs": 3,
+			"views": 396,
+			"so": null,
+			"links": null
+		},
+		"petal-search": {
+			"langs": 7,
+			"views": 19722,
+			"so": null,
+			"links": null
+		},
+		"goo": {
+			"langs": 8,
+			"views": 23316,
+			"so": null,
+			"links": null
+		},
+		"rambler": {
+			"langs": 20,
+			"views": 16416,
+			"so": null,
+			"links": null
+		},
+		"search-ch": {
+			"langs": 4,
+			"views": 4074,
+			"so": null,
+			"links": null
+		},
+		"najdi-si": {
+			"langs": 3,
+			"views": 1686,
+			"so": null,
+			"links": null
+		},
+		"leit-is": {
+			"langs": 1,
+			"views": 2190,
+			"so": null,
+			"links": null
+		},
+		"egerin": {
+			"langs": 5,
+			"views": 2382,
+			"so": null,
+			"links": null
+		},
+		"parsijoo": {
+			"langs": 3,
+			"views": 4572,
+			"so": null,
+			"links": null
+		},
+		"pipilika": {
+			"langs": 2,
+			"views": 8196,
+			"so": null,
+			"links": null
+		},
+		"sesam": {
+			"langs": 6,
+			"views": 1020,
+			"so": null,
+			"links": null
+		},
+		"fireball": {
+			"langs": 2,
+			"views": 6558,
+			"so": null,
+			"links": null
+		},
+		"guruji": {
+			"langs": 1,
+			"views": 0,
+			"so": null,
+			"links": null
+		},
+		"sputnik": {
+			"langs": 3,
+			"views": 2958,
+			"so": null,
+			"links": null
+		},
+		"lycos": {
+			"langs": 23,
+			"views": 51678,
+			"so": null,
+			"links": null
+		},
+		"altavista": {
+			"langs": 32,
+			"views": 97530,
+			"so": null,
+			"links": null
+		},
+		"alltheweb": {
+			"langs": 13,
+			"views": 3978,
+			"so": null,
+			"links": null
+		},
+		"infoseek": {
+			"langs": 5,
+			"views": 10962,
+			"so": null,
+			"links": null
+		},
+		"hotbot": {
+			"langs": 12,
+			"views": 17922,
+			"so": null,
+			"links": null
+		},
+		"webcrawler": {
+			"langs": 13,
+			"views": 34662,
+			"so": null,
+			"links": null
+		},
+		"excite": {
+			"langs": 16,
+			"views": 42858,
+			"so": null,
+			"links": null
+		},
+		"exalead": {
+			"langs": 8,
+			"views": 13902,
+			"so": null,
+			"links": null
+		},
+		"dogpile": {
+			"langs": 7,
+			"views": 92424,
+			"so": null,
+			"links": null
+		},
+		"metacrawler": {
+			"langs": 5,
+			"views": 24378,
+			"so": null,
+			"links": null
+		},
+		"info-com": {
+			"langs": 1,
+			"views": 5094,
+			"so": null,
+			"links": null
+		},
+		"metager": {
+			"langs": 9,
+			"views": 10212,
+			"so": null,
+			"links": null
+		},
+		"searxng": {
+			"langs": 3,
+			"views": 106842,
+			"so": null,
+			"links": null
+		},
+		"searx": {
+			"langs": 12,
+			"views": 52218,
+			"so": null,
+			"links": null
+		},
+		"yippy": {
+			"langs": 1,
+			"views": 5538,
+			"so": null,
+			"links": null
+		},
+		"kartoo": {
+			"langs": 4,
+			"views": 1380,
+			"so": null,
+			"links": null
+		},
+		"teoma": {
+			"langs": 11,
+			"views": 4218,
+			"so": null,
+			"links": null
+		},
+		"aliweb": {
+			"langs": 8,
+			"views": 4026,
+			"so": null,
+			"links": null
+		},
+		"jumpstation": {
+			"langs": 3,
+			"views": 4050,
+			"so": null,
+			"links": null
+		},
+		"web-worm": {
+			"langs": 2,
+			"views": 6240,
+			"so": null,
+			"links": null
+		},
+		"w3catalog": {
+			"langs": 4,
+			"views": 3366,
+			"so": null,
+			"links": null
+		},
+		"archie": {
+			"langs": 15,
+			"views": 15732,
+			"so": null,
+			"links": null
+		},
+		"veronica": {
+			"langs": 8,
+			"views": 5592,
+			"so": null,
+			"links": null
+		},
+		"blekko": {
+			"langs": 7,
+			"views": 3612,
+			"so": null,
+			"links": null
+		},
+		"cuil": {
+			"langs": 24,
+			"views": 5238,
+			"so": null,
+			"links": null
+		},
+		"gigablast": {
+			"langs": 8,
+			"views": 8304,
+			"so": null,
+			"links": null
+		},
+		"neeva": {
+			"langs": 2,
+			"views": 10542,
+			"so": null,
+			"links": null
+		},
+		"hakia": {
+			"langs": 3,
+			"views": 660,
+			"so": null,
+			"links": null
+		},
+		"searchme": {
+			"langs": 3,
+			"views": 1530,
+			"so": null,
+			"links": null
+		},
+		"wikia-search": {
+			"langs": 11,
+			"views": 8574,
+			"so": null,
+			"links": null
+		},
+		"volunia": {
+			"langs": 2,
+			"views": 1548,
+			"so": null,
+			"links": null
+		},
+		"lexxe": {
+			"langs": 3,
+			"views": 954,
+			"so": null,
+			"links": null
+		},
+		"blackle": {
+			"langs": 12,
+			"views": 4788,
+			"so": null,
+			"links": null
+		},
+		"kiddle": {
+			"langs": 8,
+			"views": 29394,
+			"so": null,
+			"links": null
+		},
+		"kidrex": {
+			"langs": 4,
+			"views": 7278,
+			"so": null,
+			"links": null
+		},
+		"million-short": {
+			"langs": 1,
+			"views": 2262,
+			"so": null,
+			"links": null
+		},
+		"forestle": {
+			"langs": 5,
+			"views": 822,
+			"so": null,
+			"links": null
+		},
+		"ecocho": {
+			"langs": 5,
+			"views": 354,
+			"so": null,
+			"links": null
+		},
+		"cliqz": {
+			"langs": 3,
+			"views": 5604,
+			"so": null,
+			"links": null
+		},
+		"presearch": {
+			"langs": 1,
+			"views": 21582,
+			"so": null,
+			"links": null
+		},
+		"yacy": {
+			"langs": 21,
+			"views": 17994,
+			"so": null,
+			"links": null
+		},
+		"marginalia": {
+			"langs": 2,
+			"views": 6474,
+			"so": null,
+			"links": null
+		},
+		"yahoo-japan": {
+			"langs": 19,
+			"views": 58230,
+			"so": null,
+			"links": null
+		},
+		"walla": {
+			"langs": 11,
+			"views": 4980,
+			"so": null,
+			"links": null
+		},
+		"nate": {
+			"langs": 15,
+			"views": 5862,
+			"so": null,
+			"links": null
+		},
+		"daum": {
+			"langs": 21,
+			"views": 16314,
+			"so": null,
+			"links": null
+		},
+		"rediff": {
+			"langs": 21,
+			"views": 97338,
+			"so": null,
+			"links": null
+		},
+		"aol-search": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"go-com": {
+			"langs": 5,
+			"views": 13866,
+			"so": null,
+			"links": null
+		},
+		"empas": {
+			"langs": 9,
+			"views": 1386,
+			"so": null,
+			"links": null
+		},
+		"yooz": {
+			"langs": 3,
+			"views": 1734,
+			"so": null,
+			"links": null
+		},
+		"yongzin": {
+			"langs": 3,
+			"views": 1392,
+			"so": null,
+			"links": null
+		},
+		"ahmia": {
+			"langs": 9,
+			"views": 119478,
+			"so": null,
+			"links": null
+		},
+		"wisenut": {
+			"langs": 1,
+			"views": 582,
+			"so": null,
+			"links": null
+		},
+		"viewzi": {
+			"langs": 1,
+			"views": 894,
+			"so": null,
+			"links": null
+		},
+		"ms-dewey": {
+			"langs": 3,
+			"views": 5646,
+			"so": null,
+			"links": null
+		},
+		"leapfish": {
+			"langs": 1,
+			"views": 930,
+			"so": null,
+			"links": null
+		},
+		"accoona": {
+			"langs": 5,
+			"views": 2862,
+			"so": null,
+			"links": null
+		},
+		"a9": {
+			"langs": 11,
+			"views": 11370,
+			"so": null,
+			"links": null
+		},
+		"inktomi": {
+			"langs": 7,
+			"views": 7476,
+			"so": null,
+			"links": null
+		},
+		"northern-light": {
+			"langs": 2,
+			"views": 2988,
+			"so": null,
+			"links": null
+		},
+		"coc-coc-search": {
+			"langs": 8,
+			"views": 22170,
+			"so": null,
+			"links": null
+		},
+		"360-search": {
+			"langs": 14,
+			"views": 21762,
+			"so": null,
+			"links": null
+		},
+		"genspark": {
+			"langs": 2,
+			"views": 1146,
+			"so": null,
+			"links": null
+		}
+	}
+}

@@ -1,0 +1,11 @@
+node_modules
+dist
+src/generated
+.review
+.npm-cache
+content/cache
+content/work
+content/**/*.lock
+public/favicon.svg
+public/share.png
+.wrangler

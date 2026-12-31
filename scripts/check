@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+cd "$(dirname "$0")/.."
+[ -d node_modules ] || npm ci
+node tools/generate.ts
+./node_modules/.bin/biome check .
+./node_modules/.bin/tsc --noEmit
+node --test "tests/**/*.test.ts"
+[ "$1" = "--fast" ] && exit 0
+./node_modules/.bin/vite build
+node tools/smoke.ts

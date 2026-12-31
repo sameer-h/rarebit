@@ -1,0 +1,1215 @@
+{
+	"id": "markup-languages",
+	"title": "Markup languages",
+	"rule": "curated",
+	"scope": "A named, published markup language: a notation for annotating text or data with tags or plain-text marks, as English Wikipedia's lists of markup languages name them (document, lightweight, XML-based and other kinds) or as its own article calls it one; a programming language, a style sheet language, a plain data format and a file format are not members, and YAML comes in through its own name, which says markup language.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "html",
+			"label": "HTML",
+			"wikidata": "Q8811",
+			"aliases": [
+				"HyperText Markup Language",
+				"HTML5",
+				"hmtl",
+				"htlm"
+			],
+			"explain": {
+				"hard": "The language browsers render for web pages, usually paired with CSS for looks and JavaScript for behaviour"
+			},
+			"link": "https://en.wikipedia.org/wiki/HTML",
+			"facts": {},
+			"lookup": {
+				"wiki": "HTML",
+				"so": "html"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xml",
+			"label": "XML",
+			"wikidata": "Q2115",
+			"aliases": [
+				"Extensible Markup Language",
+				"xlm"
+			],
+			"explain": {
+				"hard": "Its 1.0 specification came out in 1998 as a free, open standard for documents that both people and programs can read"
+			},
+			"link": "https://en.wikipedia.org/wiki/XML",
+			"facts": {},
+			"lookup": {
+				"wiki": "XML",
+				"so": "xml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "markdown",
+			"label": "Markdown",
+			"wikidata": "Q1193600",
+			"aliases": [],
+			"explain": {
+				"hard": "John Gruber created it in 2004 so plain-text punctuation could stand for formatting; README files and chat tools now use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Markdown",
+			"facts": {},
+			"lookup": {
+				"wiki": "Markdown",
+				"so": "markdown"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "latex",
+			"label": "LaTeX",
+			"wikidata": "Q5310",
+			"aliases": [
+				"LaTeX2e"
+			],
+			"explain": {
+				"hard": "Ready-made commands on top of TeX, so authors tag chapters, footnotes and bibliographies and leave the layout to TeX"
+			},
+			"link": "https://en.wikipedia.org/wiki/LaTeX",
+			"facts": {},
+			"lookup": {
+				"wiki": "LaTeX",
+				"so": "latex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tex",
+			"label": "TeX",
+			"wikidata": "Q5301",
+			"aliases": [],
+			"explain": {
+				"hard": "Knuth's typesetting program, first released in 1978 and popular for complex mathematical formulae; LaTeX and ConTeXt are built on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/TeX",
+			"facts": {},
+			"lookup": {
+				"wiki": "TeX",
+				"so": "tex"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sgml",
+			"label": "SGML",
+			"wikidata": "Q207819",
+			"aliases": [
+				"Standard Generalized Markup Language"
+			],
+			"explain": {
+				"hard": "An ISO standard of 1986 for defining markup languages; XML is a restricted subset of it, and HTML was designed as an application of it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Standard_Generalized_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Standard Generalized Markup Language",
+				"so": "sgml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xhtml",
+			"label": "XHTML",
+			"wikidata": "Q166074",
+			"aliases": [
+				"Extensible HyperText Markup Language"
+			],
+			"explain": {
+				"hard": "HTML rewritten under XML's syntax rules, so that it counts as one more XML-based language"
+			},
+			"link": "https://en.wikipedia.org/wiki/XHTML",
+			"facts": {},
+			"lookup": {
+				"wiki": "XHTML",
+				"so": "xhtml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mathml",
+			"label": "MathML",
+			"wikidata": "Q823982",
+			"aliases": [
+				"Mathematical Markup Language"
+			],
+			"explain": {
+				"hard": "Describes both the look and the meaning of mathematical notation; part of HTML5 and an ISO standard since 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/MathML",
+			"facts": {},
+			"lookup": {
+				"wiki": "MathML",
+				"so": "mathml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "kml",
+			"label": "KML",
+			"wikidata": "Q79587",
+			"aliases": [
+				"Keyhole Markup Language",
+				"KMZ"
+			],
+			"explain": {
+				"hard": "Made for Keyhole's Earth viewer, which became Google Earth, to annotate maps; an Open Geospatial Consortium standard since 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyhole_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Keyhole Markup Language",
+				"so": "kml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "x3d",
+			"label": "X3D",
+			"wikidata": "Q930428",
+			"aliases": [
+				"Extensible 3D"
+			],
+			"explain": {
+				"hard": "Royalty-free ISO standards for declaring 3D scenes, covering file formats, programming interfaces and run-time behaviour"
+			},
+			"link": "https://en.wikipedia.org/wiki/X3D",
+			"facts": {},
+			"lookup": {
+				"wiki": "X3D",
+				"so": "x3d"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "asciidoc",
+			"label": "AsciiDoc",
+			"wikidata": "Q723030",
+			"aliases": [],
+			"explain": {
+				"hard": "Stuart Rackham wrote it in 2002 as a less laborious way to produce DocBook than typing its XML by hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/AsciiDoc",
+			"facts": {},
+			"lookup": {
+				"wiki": "AsciiDoc",
+				"so": "asciidoc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "restructuredtext",
+			"label": "reStructuredText",
+			"wikidata": "Q287315",
+			"aliases": [
+				"reST",
+				"RST"
+			],
+			"explain": {
+				"hard": "Plain-text markup behind Python's official documentation and the Linux kernel docs, with more structure than Markdown"
+			},
+			"link": "https://en.wikipedia.org/wiki/ReStructuredText",
+			"facts": {},
+			"lookup": {
+				"wiki": "ReStructuredText",
+				"so": "restructuredtext"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "textile",
+			"label": "Textile",
+			"wikidata": "Q1315657",
+			"aliases": [],
+			"explain": {
+				"hard": "Converts plain text with simple punctuation into structured HTML, for articles and forum posts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Textile_(markup_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Textile (markup language)",
+				"so": "textile"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "docbook",
+			"label": "DocBook",
+			"wikidata": "Q796483",
+			"aliases": [],
+			"explain": {
+				"hard": "Semantic markup meant first for hardware and software manuals, though any kind of documentation can use it"
+			},
+			"link": "https://en.wikipedia.org/wiki/DocBook",
+			"facts": {},
+			"lookup": {
+				"wiki": "DocBook",
+				"so": "docbook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dita",
+			"label": "DITA",
+			"wikidata": "Q1166919",
+			"aliases": [
+				"Darwin Information Typing Architecture"
+			],
+			"explain": {
+				"hard": "Defines document types for topic-based writing plus ways to combine and constrain them; the OASIS DITA committee maintains it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture",
+			"facts": {},
+			"lookup": {
+				"wiki": "Darwin Information Typing Architecture",
+				"so": "dita"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tei",
+			"label": "TEI",
+			"wikidata": "Q780920",
+			"aliases": [
+				"Text Encoding Initiative"
+			],
+			"explain": {
+				"hard": "A technical standard for encoding texts, kept by a digital-humanities community that has worked since the 1980s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Text_Encoding_Initiative",
+			"facts": {},
+			"lookup": {
+				"wiki": "Text Encoding Initiative",
+				"so": "tei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "texinfo",
+			"label": "Texinfo",
+			"wikidata": "Q1426129",
+			"aliases": [
+				"GNU Texinfo"
+			],
+			"explain": {
+				"hard": "The GNU Project's syntax for writing one source file that yields both on-line and printed documentation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Texinfo",
+			"facts": {},
+			"lookup": {
+				"wiki": "Texinfo",
+				"so": "texinfo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "troff",
+			"label": "troff",
+			"wikidata": "Q307306",
+			"aliases": [
+				"typesetter roff"
+			],
+			"explain": {
+				"hard": "Bell Labs' document processor for Unix, grown out of the original roff along with its sibling nroff"
+			},
+			"link": "https://en.wikipedia.org/wiki/Troff",
+			"facts": {},
+			"lookup": {
+				"wiki": "Troff",
+				"so": "troff"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "context",
+			"label": "ConTeXt",
+			"wikidata": "Q1123462",
+			"aliases": [],
+			"explain": {
+				"hard": "Named around 1996 by Hans Hagen to mean text with TeX; this macro package was used only inside the Dutch firm Pragma ADE until then"
+			},
+			"link": "https://en.wikipedia.org/wiki/ConTeXt",
+			"facts": {},
+			"lookup": {
+				"wiki": "ConTeXt"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "typst",
+			"label": "Typst",
+			"wikidata": "Q117858460",
+			"aliases": [],
+			"explain": {
+				"hard": "An open-source typesetting system with its own markup language, designed as an alternative to LaTeX; compiler under Apache 2.0"
+			},
+			"link": "https://en.wikipedia.org/wiki/Typst",
+			"facts": {},
+			"lookup": {
+				"wiki": "Typst",
+				"so": "typst"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bbcode",
+			"label": "BBCode",
+			"wikidata": "Q617770",
+			"aliases": [],
+			"explain": {
+				"hard": "Square-bracket tags that forum software turns into HTML before showing a post; it dates from 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/BBCode",
+			"facts": {},
+			"lookup": {
+				"wiki": "BBCode",
+				"so": "bbcode"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "org-mode",
+			"label": "Org mode",
+			"wikidata": "Q307228",
+			"aliases": [],
+			"explain": {
+				"hard": "An Emacs editing mode whose plain-text marks show hierarchy levels, used for notes, planning and writing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Org-mode",
+			"facts": {},
+			"lookup": {
+				"wiki": "Org-mode",
+				"so": "org-mode"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "creole",
+			"label": "Creole",
+			"wikidata": "Q641388",
+			"aliases": [],
+			"explain": {
+				"hard": "Aimed to be the common markup of wikis, so that content could move between different wiki engines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Creole_(markup)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Creole (markup)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pod",
+			"label": "POD",
+			"wikidata": "Q1935864",
+			"aliases": [
+				"Plain Old Documentation"
+			],
+			"explain": {
+				"hard": "The markup Perl programmers use to document the language, its modules and their own programs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plain_Old_Documentation",
+			"facts": {},
+			"lookup": {
+				"wiki": "Plain Old Documentation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "voicexml",
+			"label": "VoiceXML",
+			"wikidata": "Q776038",
+			"aliases": [
+				"VXML"
+			],
+			"explain": {
+				"hard": "Scripts spoken dialogs for phone systems such as banking lines, read by a voice browser much as a web browser reads HTML"
+			},
+			"link": "https://en.wikipedia.org/wiki/VoiceXML",
+			"facts": {},
+			"lookup": {
+				"wiki": "VoiceXML",
+				"so": "voicexml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "smil-markup",
+			"label": "SMIL",
+			"wikidata": "Q1072180",
+			"aliases": [
+				"Synchronized Multimedia Integration Language"
+			],
+			"explain": {
+				"hard": "A W3C XML-based language for multimedia presentations; SMIL 1.0 appeared in June 1998 and many MMS messaging applications include it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Synchronized_Multimedia_Integration_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Synchronized Multimedia Integration Language",
+				"so": "smil"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xaml",
+			"label": "XAML",
+			"wikidata": "Q258778",
+			"aliases": [
+				"Extensible Application Markup Language"
+			],
+			"explain": {
+				"hard": "Microsoft's XML-based language for initialising objects declaratively; in WPF and UWP it defines the user-interface elements"
+			},
+			"link": "https://en.wikipedia.org/wiki/Extensible_Application_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Extensible Application Markup Language",
+				"so": "xaml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xul",
+			"label": "XUL",
+			"wikidata": "Q726218",
+			"aliases": [
+				"XML User Interface Language"
+			],
+			"explain": {
+				"hard": "Mozilla's XML dialect for writing user interfaces the way one writes web pages; only Mozilla's code, through its Gecko engine, can render it"
+			},
+			"link": "https://en.wikipedia.org/wiki/XUL",
+			"facts": {},
+			"lookup": {
+				"wiki": "XUL",
+				"so": "xul"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "wml",
+			"label": "WML",
+			"wikidata": "Q268201",
+			"aliases": [
+				"Wireless Markup Language"
+			],
+			"explain": {
+				"hard": "XML-based pages for WAP mobile phones; WML 1.1 dates from 1998, and WAP 2.0 later settled on XHTML Mobile Profile instead"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wireless_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wireless Markup Language",
+				"so": "wml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "hdml",
+			"label": "HDML",
+			"wikidata": "Q1430000",
+			"aliases": [
+				"Handheld Device Markup Language"
+			],
+			"explain": {
+				"hard": "An early HTML-like language for the small screens of handhelds and phones that is now obsolete"
+			},
+			"link": "https://en.wikipedia.org/wiki/Handheld_Device_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Handheld Device Markup Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cml",
+			"label": "CML",
+			"wikidata": "Q1069211",
+			"aliases": [
+				"Chemical Markup Language"
+			],
+			"explain": {
+				"hard": "Said to be the first domain-specific language built strictly on XML, it stores molecules, reactions and spectra"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chemical_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chemical Markup Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "musicxml",
+			"label": "MusicXML",
+			"wikidata": "Q653301",
+			"aliases": [],
+			"explain": {
+				"hard": "An open, fully documented format for Western musical notation that anyone may use freely, under a W3C community agreement"
+			},
+			"link": "https://en.wikipedia.org/wiki/MusicXML",
+			"facts": {},
+			"lookup": {
+				"wiki": "MusicXML",
+				"so": "musicxml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mei",
+			"label": "MEI",
+			"wikidata": "Q6941507",
+			"aliases": [
+				"Music Encoding Initiative"
+			],
+			"explain": {
+				"hard": "An open-source system for encoding musical documents in machine-readable form, modelled on the text scholars' TEI"
+			},
+			"link": "https://en.wikipedia.org/wiki/Music_Encoding_Initiative",
+			"facts": {},
+			"lookup": {
+				"wiki": "Music Encoding Initiative"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "abc-notation",
+			"label": "ABC notation",
+			"wikidata": "Q287067",
+			"aliases": [
+				"ABC"
+			],
+			"explain": {
+				"hard": "Writes notes and rests as plain ASCII letters, so any text editor can create a tune and software can turn it into MIDI"
+			},
+			"link": "https://en.wikipedia.org/wiki/ABC_notation",
+			"facts": {},
+			"lookup": {
+				"wiki": "ABC notation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sbml",
+			"label": "SBML",
+			"wikidata": "Q452197",
+			"aliases": [
+				"Systems Biology Markup Language"
+			],
+			"explain": {
+				"hard": "An XML format for storing and sharing computational models of biological processes, from metabolic networks to cell signalling"
+			},
+			"link": "https://en.wikipedia.org/wiki/SBML",
+			"facts": {},
+			"lookup": {
+				"wiki": "SBML",
+				"so": "sbml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "xbrl",
+			"label": "XBRL",
+			"wikidata": "Q959950",
+			"aliases": [
+				"eXtensible Business Reporting Language"
+			],
+			"explain": {
+				"hard": "A framework for exchanging business reports; it began on XML and now also carries reports as JSON and CSV"
+			},
+			"link": "https://en.wikipedia.org/wiki/XBRL",
+			"facts": {},
+			"lookup": {
+				"wiki": "XBRL",
+				"so": "xbrl"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "fpml",
+			"label": "FpML",
+			"wikidata": "Q1306880",
+			"aliases": [
+				"Financial Product Markup Language",
+				"Financial products Markup Language"
+			],
+			"explain": {
+				"hard": "An XML standard that lets businesses trade over-the-counter financial derivatives with each other online"
+			},
+			"link": "https://en.wikipedia.org/wiki/FpML",
+			"facts": {},
+			"lookup": {
+				"wiki": "FpML",
+				"so": "fpml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "inkml",
+			"label": "InkML",
+			"wikidata": "Q1328134",
+			"aliases": [],
+			"explain": {
+				"hard": "Records what an electronic pen or stylus writes as \"ink\" data; the W3C published the recommendation in September 2011"
+			},
+			"link": "https://en.wikipedia.org/wiki/InkML",
+			"facts": {},
+			"lookup": {
+				"wiki": "InkML"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fountain",
+			"label": "Fountain",
+			"wikidata": "Q17090226",
+			"aliases": [],
+			"explain": {
+				"hard": "Lets a screenwriter produce a properly formatted screenplay in any plain text editor on any device"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fountain_(markup_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Fountain (markup language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "scribe",
+			"label": "Scribe",
+			"wikidata": "Q17152598",
+			"aliases": [
+				"Scribe markup language"
+			],
+			"explain": {
+				"hard": "Brian Reid's word processing system, which for the first time cleanly separated a document's presentation from its content"
+			},
+			"link": "https://en.wikipedia.org/wiki/Scribe_(markup_language)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Scribe (markup language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibm-gml",
+			"label": "IBM Generalized Markup Language",
+			"wikidata": "Q164388",
+			"aliases": [
+				"Generalized Markup Language"
+			],
+			"explain": {
+				"hard": "Macros that gave IBM's SCRIPT text formatter intent-based tags, with a starter set shipped in its Document Composition Facility"
+			},
+			"link": "https://en.wikipedia.org/wiki/IBM_Generalized_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "IBM Generalized Markup Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hytime",
+			"label": "HyTime",
+			"wikidata": "Q1799609",
+			"aliases": [],
+			"explain": {
+				"hard": "An SGML application, named for hypermedia and time, whose extra element types let authors build hypertext and multimedia works"
+			},
+			"link": "https://en.wikipedia.org/wiki/HyTime",
+			"facts": {},
+			"lookup": {
+				"wiki": "HyTime"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jats",
+			"label": "JATS",
+			"wikidata": "Q17060731",
+			"aliases": [
+				"Journal Article Tag Suite"
+			],
+			"explain": {
+				"hard": "A NISO standard for describing scientific articles published online, approved by ANSI as Z39.96-2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Journal_Article_Tag_Suite",
+			"facts": {},
+			"lookup": {
+				"wiki": "Journal Article Tag Suite"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ead",
+			"label": "EAD",
+			"wikidata": "Q1340077",
+			"aliases": [
+				"Encoded Archival Description"
+			],
+			"explain": {
+				"hard": "A standard for encoding what archives say about their records, so that descriptions can be shared in machine-readable form"
+			},
+			"link": "https://en.wikipedia.org/wiki/Encoded_Archival_Description",
+			"facts": {},
+			"lookup": {
+				"wiki": "Encoded Archival Description"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rss",
+			"label": "RSS",
+			"wikidata": "Q45432",
+			"aliases": [
+				"Really Simple Syndication"
+			],
+			"explain": {
+				"hard": "Feeds that let a news aggregator watch many sites for new content so that nobody has to check each one by hand"
+			},
+			"link": "https://en.wikipedia.org/wiki/RSS",
+			"facts": {},
+			"lookup": {
+				"wiki": "RSS",
+				"so": "rss"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "atom",
+			"label": "Atom",
+			"wikidata": "Q267956",
+			"aliases": [
+				"Atom feed",
+				"Atom Syndication Format"
+			],
+			"explain": {
+				"hard": "An XML language for web feeds, paired in the same family of standards with a separate HTTP protocol for publishing"
+			},
+			"link": "https://en.wikipedia.org/wiki/Atom_(web_standard)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Atom (web standard)",
+				"so": "atom-feed"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ssml",
+			"label": "SSML",
+			"wikidata": "Q1971947",
+			"aliases": [
+				"Speech Synthesis Markup Language"
+			],
+			"explain": {
+				"hard": "A W3C XML language for steering speech synthesis, often embedded in VoiceXML scripts or used alone for audio books"
+			},
+			"link": "https://en.wikipedia.org/wiki/Speech_Synthesis_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Speech Synthesis Markup Language",
+				"so": "ssml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "geography-markup-language",
+			"label": "Geography Markup Language",
+			"wikidata": "Q926165",
+			"aliases": [],
+			"explain": {
+				"hard": "The Open Geospatial Consortium's XML grammar for geographical features, also used to exchange geographic data over the Internet"
+			},
+			"link": "https://en.wikipedia.org/wiki/Geography_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Geography Markup Language",
+				"so": "gml"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "setext",
+			"label": "Setext",
+			"wikidata": "Q4263410",
+			"aliases": [],
+			"explain": {
+				"hard": "Marks up e-newsletters, Usenet posts and e-mails in a way that stays readable with no software to process it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Setext",
+			"facts": {},
+			"lookup": {
+				"wiki": "Setext"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "openmath",
+			"label": "OpenMath",
+			"wikidata": "Q1465300",
+			"aliases": [],
+			"explain": {
+				"hard": "Specifies what mathematical formulae mean, and can complement MathML, which mainly concerns how formulae are presented"
+			},
+			"link": "https://en.wikipedia.org/wiki/OpenMath",
+			"facts": {},
+			"lookup": {
+				"wiki": "OpenMath"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "omdoc",
+			"label": "OMDoc",
+			"wikidata": "Q268086",
+			"aliases": [],
+			"explain": {
+				"hard": "A semantic format for whole mathematical documents, reaching beyond the formulae alone that MathML and OpenMath cover"
+			},
+			"link": "https://en.wikipedia.org/wiki/OMDoc",
+			"facts": {},
+			"lookup": {
+				"wiki": "OMDoc"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xsl-fo",
+			"label": "XSL-FO",
+			"wikidata": "Q32087",
+			"aliases": [
+				"XSL Formatting Objects"
+			],
+			"explain": {
+				"hard": "Formats XML documents for output, mostly to produce PDFs; CSS3 has largely superseded it, though legacy systems keep it going"
+			},
+			"link": "https://en.wikipedia.org/wiki/XSL_Formatting_Objects",
+			"facts": {},
+			"lookup": {
+				"wiki": "XSL Formatting Objects"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vhml",
+			"label": "VHML",
+			"wikidata": "Q7934976",
+			"aliases": [
+				"Virtual Human Markup Language"
+			],
+			"explain": {
+				"hard": "Animates human bodies and faces, and covers text to speech and multimedia, in human-computer interaction"
+			},
+			"link": "https://en.wikipedia.org/wiki/Virtual_Human_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Virtual Human Markup Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rtml",
+			"label": "RTML",
+			"wikidata": "Q85796561",
+			"aliases": [
+				"Remote Telescope Markup Language"
+			],
+			"explain": {
+				"hard": "An XML dialect that tells remote or robotic telescopes what to observe, with coordinates and exposure time"
+			},
+			"link": "https://en.wikipedia.org/wiki/Remote_Telescope_Markup_Language",
+			"facts": {},
+			"lookup": {
+				"wiki": "Remote Telescope Markup Language"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wikitext",
+			"label": "Wikitext",
+			"wikidata": "Q6521720",
+			"aliases": [
+				"Wiki markup",
+				"Wikicode"
+			],
+			"explain": {
+				"hard": "The markup MediaWiki uses to format pages, which also lets some HTML elements through for presentation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Help:Wikitext",
+			"facts": {},
+			"lookup": {
+				"wiki": "Help:Wikitext"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "opml",
+			"label": "OPML",
+			"wikidata": "Q836370",
+			"aliases": [
+				"Outline Processor Markup Language"
+			],
+			"explain": {
+				"hard": "An XML outline format that began as UserLand's file format for its Radio UserLand outliner; mostly used to swap lists of web feeds"
+			},
+			"link": "https://en.wikipedia.org/wiki/OPML",
+			"facts": {},
+			"lookup": {
+				"wiki": "OPML"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "xforms",
+			"label": "XForms",
+			"wikidata": "Q757829",
+			"aliases": [],
+			"explain": {
+				"hard": "Designed as the next generation of web forms, and made a W3C Recommendation in 2003"
+			},
+			"link": "https://en.wikipedia.org/wiki/XForms",
+			"facts": {},
+			"lookup": {
+				"wiki": "XForms"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gemtext",
+			"label": "Gemtext",
+			"wikidata": null,
+			"aliases": [
+				"Gemini markup"
+			],
+			"explain": {
+				"hard": "The Gemini protocol's page format: the first three characters of each line say if it is a headline, list item, quote or link"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gemini_(protocol)#Gemtext_format",
+			"facts": {},
+			"lookup": {},
+			"sources": [
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"yaml-language",
+		"svg"
+	]
+}

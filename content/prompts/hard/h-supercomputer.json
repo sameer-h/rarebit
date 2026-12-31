@@ -1,0 +1,167 @@
+{
+	"id": "h-supercomputer",
+	"round": "hard",
+	"track": "people",
+	"text": "Name a supercomputer that has topped the TOP500 list",
+	"scope": "A machine that ranked first on at least one TOP500 list from June 1993 on, as English Wikipedia's TOP500 article names the systems ranked No. 1.",
+	"set": "top-supercomputers",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"supercomputer",
+		"computer",
+		"system"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "near-top-systems",
+			"forms": [
+				"aurora",
+				"sierra",
+				"lumi",
+				"leonardo",
+				"eagle",
+				"perlmutter",
+				"trinity",
+				"mira",
+				"cielo",
+				"pleiades",
+				"blue waters",
+				"stampede",
+				"piz daint"
+			],
+			"reason": "A well-known large system, but not one of the machines the list's article names as ranked first",
+			"duringPlay": true
+		},
+		{
+			"id": "pre-top500-machines",
+			"forms": [
+				"cray 1",
+				"cray-1",
+				"cray 2",
+				"cray x-mp",
+				"cdc 6600",
+				"eniac",
+				"illiac iv",
+				"deep thought",
+				"cray y-mp",
+				"y-mp",
+				"colossus"
+			],
+			"reason": "A machine built before the TOP500 list began in 1993, and not among the machines the list's article names as ranked first",
+			"duringPlay": true
+		},
+		{
+			"id": "deep-blue",
+			"forms": [
+				"deep blue"
+			],
+			"reason": "An IBM chess machine that beat a world champion in 1997; it placed 259th on a TOP500 list, never first",
+			"duringPlay": true
+		},
+		{
+			"id": "watson",
+			"forms": [
+				"watson",
+				"ibm watson"
+			],
+			"reason": "IBM's question-answering system, known for winning a quiz show in 2011; it was built to answer questions, not to top a speed ranking",
+			"duringPlay": true
+		},
+		{
+			"id": "blue-gene-p",
+			"forms": [
+				"blue gene p",
+				"blue gene/p",
+				"blue gene q",
+				"blue gene/q",
+				"bg/p",
+				"bg/q"
+			],
+			"reason": "Later generations of IBM's supercomputer line; a system built on one counts only if it was itself ranked first",
+			"duringPlay": true
+		},
+		{
+			"id": "makers",
+			"forms": [
+				"cray",
+				"ibm",
+				"nec",
+				"fujitsu",
+				"hitachi",
+				"intel",
+				"hpe",
+				"hewlett packard enterprise",
+				"nudt",
+				"huawei",
+				"thinking machines",
+				"nvidia",
+				"amd",
+				"big blue"
+			],
+			"reason": "A company or institute that builds or supplies supercomputers; the question wants one machine by its own name",
+			"duringPlay": true
+		},
+		{
+			"id": "benchmarks-and-lists",
+			"forms": [
+				"top500",
+				"linpack",
+				"green500",
+				"graph500",
+				"hpcg",
+				"mlperf",
+				"flops",
+				"exascale",
+				"petascale"
+			],
+			"reason": "A ranking, a benchmark or a measure of speed used to compare supercomputers; none of them is a machine",
+			"duringPlay": true
+		},
+		{
+			"id": "other-named-systems",
+			"forms": [
+				"tianhe-3",
+				"tianhe 3",
+				"sunway oceanlite",
+				"oceanlite",
+				"selene",
+				"eos",
+				"hopper",
+				"jupiter"
+			],
+			"reason": "A real system or machine name, but not one of the machines the list's article names as ranked first",
+			"duringPlay": true
+		},
+		{
+			"id": "fictional-computers",
+			"forms": [
+				"hal 9000",
+				"hal",
+				"skynet",
+				"jarvis"
+			],
+			"reason": "A computer from fiction, not a real machine that was ranked on a list",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"asci-white",
+		"cp-pacs"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

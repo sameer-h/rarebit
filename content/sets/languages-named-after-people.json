@@ -1,0 +1,681 @@
+{
+	"id": "languages-named-after-people",
+	"title": "Programming languages named after people",
+	"rule": "curated",
+	"scope": "A programming language whose name, by its own English Wikipedia article or by the item for it in Wikidata, honours one particular real person, or a figure of legend said to have lived, as a surname, a full name, a first name or a login, or is built from the surnames or first letters of its makers' names; a shell or a scripting or coordination language counts, but a language named for a character from fiction, a god, a place, a moon, a thing, a group, a work, or something that itself honours a person, or given a name chosen with no one in mind, does not, nor does a data or markup format.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-18",
+	"reviewBy": "2027-12-18",
+	"entities": [
+		{
+			"id": "ada-language",
+			"label": "Ada",
+			"wikidata": "Q154755",
+			"aliases": [
+				"Ada Lovelace",
+				"Ada 83",
+				"Ada 95",
+				"Ada 2005",
+				"Ada 2012",
+				"Ada 2022",
+				"Augusta Ada King",
+				"Countess of Lovelace",
+				"Ada Byron"
+			],
+			"explain": {
+				"hard": "Honours Ada Lovelace, whom some credit as the first computer programmer; made for the US Defense Department to replace over 450 languages"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ada_(programming_language)",
+			"facts": {
+				"namedAfter": "Ada Lovelace"
+			},
+			"lookup": {
+				"wiki": "Ada (programming language)",
+				"so": "ada"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "haskell",
+			"label": "Haskell",
+			"wikidata": "Q34010",
+			"aliases": [
+				"Haskell 98",
+				"Haskell 2010",
+				"Hasskel"
+			],
+			"explain": {
+				"hard": "Honours the logician Haskell Curry; a committee built this purely functional, lazily evaluated language, first appearing in 1990"
+			},
+			"link": "https://en.wikipedia.org/wiki/Haskell",
+			"facts": {
+				"namedAfter": "Haskell Curry"
+			},
+			"lookup": {
+				"wiki": "Haskell",
+				"so": "haskell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "erlang-language",
+			"label": "Erlang",
+			"wikidata": "Q334879",
+			"aliases": [
+				"Erlang/OTP",
+				"Agner Erlang",
+				"A. K. Erlang",
+				"Agner Krarup Erlang"
+			],
+			"explain": {
+				"hard": "Presumed to honour the Danish engineer A. K. Erlang and to double as Ericsson Language; first appeared in 1986 for telephone switches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Erlang_(programming_language)",
+			"facts": {
+				"namedAfter": "Agner Krarup Erlang"
+			},
+			"lookup": {
+				"wiki": "Erlang (programming language)",
+				"so": "erlang"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "godel-language",
+			"label": "Gödel",
+			"wikidata": "Q3294091",
+			"aliases": [
+				"Kurt Gödel",
+				"Goedel",
+				"Kurt Goedel"
+			],
+			"explain": {
+				"hard": "Honours the logician Kurt Gödel; a strongly typed declarative language for logic programming, by John Lloyd and Patricia Hill in 1992"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gödel_(programming_language)",
+			"facts": {
+				"namedAfter": "Kurt Gödel"
+			},
+			"lookup": {
+				"wiki": "Gödel (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "turing-language",
+			"label": "Turing",
+			"wikidata": "Q490481",
+			"aliases": [
+				"Alan Turing",
+				"Classic Turing",
+				"Object-Oriented Turing",
+				"Turing+"
+			],
+			"explain": {
+				"hard": "Honours Alan Turing; Ric Holt and James Cordy's 1982 teaching language, widely used in Ontario high schools"
+			},
+			"link": "https://en.wikipedia.org/wiki/Turing_(programming_language)",
+			"facts": {
+				"namedAfter": "Alan Turing"
+			},
+			"lookup": {
+				"wiki": "Turing (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "babbage-language",
+			"label": "Babbage",
+			"wikidata": "Q4837581",
+			"aliases": [
+				"Charles Babbage"
+			],
+			"explain": {
+				"hard": "Honours the English computing pioneer Charles Babbage; the high-level assembly language of the GEC 4000 minicomputers, from 1971"
+			},
+			"link": "https://en.wikipedia.org/wiki/GEC_4000_series#Babbage",
+			"facts": {
+				"namedAfter": "Charles Babbage"
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "eiffel-language",
+			"label": "Eiffel",
+			"wikidata": "Q732089",
+			"aliases": [
+				"Gustave Eiffel"
+			],
+			"explain": {
+				"hard": "Bertrand Meyer conceived it in 1985 around principles such as design by contract; ECMA approved a standard for it in 2005"
+			},
+			"link": "https://en.wikipedia.org/wiki/Eiffel_(programming_language)",
+			"facts": {
+				"namedAfter": "Gustave Eiffel"
+			},
+			"lookup": {
+				"wiki": "Eiffel (programming language)",
+				"so": "eiffel"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "occam",
+			"label": "Occam",
+			"wikidata": "Q838062",
+			"aliases": [
+				"Ockham",
+				"Occam 2",
+				"Occam 2.1",
+				"William of Ockham",
+				"William of Occam"
+			],
+			"explain": {
+				"hard": "Honours William of Ockham, of the razor; David May's 1983 language built on communicating sequential processes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Occam_(programming_language)",
+			"facts": {
+				"namedAfter": "William of Ockham"
+			},
+			"lookup": {
+				"wiki": "Occam (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "curry-language",
+			"label": "Curry",
+			"wikidata": "Q2368856",
+			"aliases": [],
+			"explain": {
+				"hard": "Blends functional and logic programming, with built-in search, on a Haskell-like base; first appeared in 1995"
+			},
+			"link": "https://en.wikipedia.org/wiki/Curry_(programming_language)",
+			"facts": {
+				"namedAfter": "Haskell Curry"
+			},
+			"lookup": {
+				"wiki": "Curry (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "brook",
+			"label": "Brook",
+			"wikidata": "Q4354155",
+			"aliases": [
+				"BrookGPU"
+			],
+			"explain": {
+				"hard": "Stanford's stream-programming language for general computing on graphics chips, an early and influential attempt"
+			},
+			"link": "https://en.wikipedia.org/wiki/BrookGPU",
+			"facts": {
+				"namedAfter": "Haskell Curry"
+			},
+			"lookup": {
+				"wiki": "BrookGPU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "escher-language",
+			"label": "Escher",
+			"wikidata": "Q5397186",
+			"aliases": [
+				"M. C. Escher"
+			],
+			"explain": {
+				"hard": "Named for M. C. Escher, called a master of endless loops; J. W. Lloyd's mid-1990s language joining functional and logic programming"
+			},
+			"link": "https://en.wikipedia.org/wiki/Escher_(programming_language)",
+			"facts": {
+				"namedAfter": "M. C. Escher"
+			},
+			"lookup": {
+				"wiki": "Escher (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nyquist-language",
+			"label": "Nyquist",
+			"wikidata": "Q1788197",
+			"aliases": [
+				"Harry Nyquist"
+			],
+			"explain": {
+				"hard": "Named for Harry Nyquist; Roger Dannenberg's Lisp-based language for sound synthesis, built on XLISP"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nyquist_(programming_language)",
+			"facts": {
+				"namedAfter": "Harry Nyquist"
+			},
+			"lookup": {
+				"wiki": "Nyquist (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hope-language",
+			"label": "Hope",
+			"wikidata": "Q4040754",
+			"aliases": [
+				"Thomas Hope",
+				"Sir Thomas Hope"
+			],
+			"explain": {
+				"hard": "Named for Sir Thomas Hope, a Scottish agricultural reformer who gave his name to the square housing Edinburgh's AI department"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hope_(programming_language)",
+			"facts": {
+				"namedAfter": "Sir Thomas Hope"
+			},
+			"lookup": {
+				"wiki": "Hope (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gnu-octave",
+			"label": "GNU Octave",
+			"wikidata": "Q223679",
+			"aliases": [
+				"Octave",
+				"Octave Levenspiel"
+			],
+			"explain": {
+				"hard": "Named for Octave Levenspiel, a former teacher of its lead author, known for quick rough sums; mostly MATLAB-compatible"
+			},
+			"link": "https://en.wikipedia.org/wiki/GNU_Octave",
+			"facts": {
+				"namedAfter": "Octave Levenspiel"
+			},
+			"lookup": {
+				"wiki": "GNU Octave",
+				"so": "octave"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "stan-language",
+			"label": "Stan",
+			"wikidata": "Q17085079",
+			"aliases": [
+				"Stanislaw Ulam"
+			],
+			"explain": {
+				"hard": "Honours Stanislaw Ulam, an early figure in the Monte Carlo method; a language for writing Bayesian statistical models"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stan_(software)",
+			"facts": {
+				"namedAfter": "Stanisław Ulam"
+			},
+			"lookup": {
+				"wiki": "Stan (software)",
+				"so": "stan"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "karel",
+			"label": "Karel",
+			"wikidata": "Q204693",
+			"aliases": [
+				"Karel the Robot",
+				"Karel Čapek"
+			],
+			"explain": {
+				"hard": "Named for Karel Čapek, the Czech writer who gave the world the word robot; Richard Pattis's 1981 beginners' language from Karel the Robot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Karel_(programming_language)",
+			"facts": {
+				"namedAfter": "Karel Čapek"
+			},
+			"lookup": {
+				"wiki": "Karel (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "max-language",
+			"label": "Max",
+			"wikidata": "Q1707206",
+			"aliases": [
+				"Max/MSP",
+				"Max/MSP/Jitter",
+				"Max Mathews"
+			],
+			"explain": {
+				"hard": "Named for the composer Max Mathews; a visual language that composers and performers use, maintained by Cycling '74"
+			},
+			"link": "https://en.wikipedia.org/wiki/Max_(programming_language)",
+			"facts": {
+				"namedAfter": "Max Mathews"
+			},
+			"lookup": {
+				"wiki": "Max (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wolfram-language",
+			"label": "Wolfram Language",
+			"wikidata": "Q15241057",
+			"aliases": [
+				"Wolfram",
+				"Mathematica",
+				"Mathematica language",
+				"Stephen Wolfram"
+			],
+			"explain": {
+				"hard": "The symbolic, rule-based language that was part of Mathematica from its first version in 1988"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wolfram_Language",
+			"facts": {
+				"namedAfter": "Stephen Wolfram"
+			},
+			"lookup": {
+				"wiki": "Wolfram Language",
+				"so": "wolfram-mathematica"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "awk",
+			"label": "AWK",
+			"wikidata": "Q213970",
+			"aliases": [
+				"gawk",
+				"nawk",
+				"mawk",
+				"Alfred Aho",
+				"Peter Weinberger",
+				"Brian Kernighan",
+				"Kernighan",
+				"Weinberger"
+			],
+			"explain": {
+				"hard": "Built from the surnames of its three authors at Bell Labs, Aho, Weinberger and Kernighan, and pronounced like the bird, the auk"
+			},
+			"link": "https://en.wikipedia.org/wiki/AWK",
+			"facts": {
+				"namedAfter": "Alfred Aho, Peter Weinberger and Brian Kernighan"
+			},
+			"lookup": {
+				"wiki": "AWK",
+				"so": "awk"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "r-language",
+			"label": "R",
+			"wikidata": "Q206904",
+			"aliases": [
+				"Ross Ihaka",
+				"Robert Gentleman"
+			],
+			"explain": {
+				"hard": "Takes the first letter of both creators' first names, Ross Ihaka and Robert Gentleman of Auckland, and nods to its predecessor S"
+			},
+			"link": "https://en.wikipedia.org/wiki/R_(programming_language)",
+			"facts": {
+				"namedAfter": "Ross Ihaka and Robert Gentleman"
+			},
+			"lookup": {
+				"wiki": "R (programming language)",
+				"so": "r"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "zsh",
+			"label": "Zsh",
+			"wikidata": "Q227308",
+			"aliases": [
+				"Z shell",
+				"Zhong Shao"
+			],
+			"explain": {
+				"hard": "Derives its name from Zhong Shao, a Princeton teaching assistant whose login was zsh; Paul Falstad wrote it in 1990"
+			},
+			"link": "https://en.wikipedia.org/wiki/Z_shell",
+			"facts": {
+				"namedAfter": "Zhong Shao"
+			},
+			"lookup": {
+				"wiki": "Z shell",
+				"so": "zsh"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "bourne-shell",
+			"label": "Bourne shell",
+			"wikidata": "Q844595",
+			"aliases": [
+				"Bourne",
+				"Stephen Bourne",
+				"Steve Bourne",
+				"sh",
+				"Bourne sh"
+			],
+			"explain": {
+				"hard": "Written at Bell Labs from 1976 and shipped as the default shell of Version 7 Unix; the base of POSIX sh syntax"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bourne_shell",
+			"facts": {
+				"namedAfter": "Stephen Bourne"
+			},
+			"lookup": {
+				"wiki": "Bourne shell"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cangjie",
+			"label": "Cangjie",
+			"wikidata": "Q127766413",
+			"aliases": [
+				"CangjieLang"
+			],
+			"explain": {
+				"hard": "Named for Cangjie, the legendary inventor of Chinese characters; Huawei's language, first released in 2024 for HarmonyOS apps"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cangjie_(programming_language)",
+			"facts": {
+				"namedAfter": "Cangjie"
+			},
+			"lookup": {
+				"wiki": "Cangjie (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "linda-language",
+			"label": "Linda",
+			"wikidata": "Q1461865",
+			"aliases": [
+				"Linda Lovelace"
+			],
+			"explain": {
+				"hard": "Gelernter's 1979 coordination model for parallel programs, named after the film actress Linda Lovelace; Ada honours another Lovelace"
+			},
+			"link": "https://en.wikipedia.org/wiki/Linda_(coordination_language)",
+			"facts": {
+				"namedAfter": "Linda Lovelace"
+			},
+			"lookup": {
+				"wiki": "Linda (coordination language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hume",
+			"label": "Hume",
+			"wikidata": "Q5940583",
+			"aliases": [
+				"David Hume"
+			],
+			"explain": {
+				"hard": "A nod to the philosopher David Hume, and an acronym for Higher-order Unified Meta-Environment; made for real-time embedded systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hume_(programming_language)",
+			"facts": {
+				"namedAfter": "David Hume"
+			},
+			"lookup": {
+				"wiki": "Hume (programming language)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "franz-lisp",
+			"label": "Franz Lisp",
+			"wikidata": "Q5492884",
+			"aliases": [
+				"Franz",
+				"Liszt",
+				"Franz Liszt"
+			],
+			"explain": {
+				"hard": "Its name puns on Franz Liszt, the composer and pianist, and its compiler was called Liszt to complete the joke"
+			},
+			"link": "https://en.wikipedia.org/wiki/Franz_Lisp",
+			"facts": {
+				"namedAfter": "Franz Liszt"
+			},
+			"lookup": {
+				"wiki": "Franz Lisp"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "coq",
+			"label": "Coq",
+			"wikidata": "Q1131652",
+			"aliases": [
+				"Rocq",
+				"Rocq Prover",
+				"Thierry Coquand",
+				"Coquand"
+			],
+			"explain": {
+				"hard": "Its old name plays on Thierry Coquand's surname and on the French word for rooster; the prover was renamed Rocq in 2025"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rocq",
+			"facts": {
+				"namedAfter": "Thierry Coquand"
+			},
+			"lookup": {
+				"wiki": "Rocq"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"shakespeare",
+		"pascal",
+		"euler",
+		"piet",
+		"jovial",
+		"laning-and-zierler-system"
+	]
+}

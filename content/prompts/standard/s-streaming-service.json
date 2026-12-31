@@ -1,0 +1,228 @@
+{
+	"id": "s-streaming-service",
+	"round": "standard",
+	"track": "web",
+	"revision": 1,
+	"status": "ready",
+	"text": "Name a video or music streaming service",
+	"scope": "A service that streams video or music over the internet to the public, past or present, in any country, which has its own English Wikipedia article and is named in Wikipedia's list of streaming media services, its video on demand navigation box or its comparison of on-demand music streaming services, or whose own article calls it a streaming service; apps that only give a pay-TV customer a channel's live feed, video calls, game streaming, podcast and audiobook apps, music players, stores that only sell downloads, social networks and the devices that play streams do not count.",
+	"set": "streaming-services",
+	"only": null,
+	"help": "A site or app that streams video or music. A TV channel on its own does not count.",
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"crowd"
+	],
+	"eggs": [
+		"grooveshark",
+		"mixer",
+		"rdio"
+	],
+	"picks": [],
+	"overrides": [],
+	"affixes": [
+		"streaming",
+		"service",
+		"app",
+		"platform",
+		"website"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {
+		"youtube-music": [
+			"YT Music"
+		],
+		"iheartradio": [
+			"I Heart Radio"
+		],
+		"iplayer": [
+			"BBC I Player"
+		],
+		"youtube": [
+			"YT",
+			"You Tube",
+			"Youtube.com"
+		],
+		"iqiyi": [
+			"Aiqiyi"
+		],
+		"iflix": [
+			"WeTV iflix"
+		],
+		"amazon-prime-video": [
+			"Amazon"
+		],
+		"peacock": [
+			"Peacock Premium"
+		]
+	},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "tv-channels",
+			"forms": [
+				"cnn",
+				"bbc",
+				"bbc one",
+				"nbc",
+				"abc",
+				"cbs",
+				"fox",
+				"sky",
+				"sky tv",
+				"cable tv",
+				"television",
+				"tv"
+			],
+			"reason": "A TV channel or network shows programmes on a schedule; some run a streaming app of their own, but the channel itself is not a service",
+			"duringPlay": true
+		},
+		{
+			"id": "social-networks",
+			"forms": [
+				"tiktok",
+				"instagram",
+				"facebook",
+				"snapchat",
+				"twitter",
+				"x",
+				"reddit",
+				"vk",
+				"pinterest"
+			],
+			"reason": "A social network where people post and share; video is one part of it, not a streaming service on its own",
+			"duringPlay": true
+		},
+		{
+			"id": "video-hosts",
+			"forms": [
+				"vimeo",
+				"imgur",
+				"streamable",
+				"wistia"
+			],
+			"reason": "Sites for uploading, hosting and embedding your own videos or clips; they sell hosting, not a catalogue to watch",
+			"duringPlay": true
+		},
+		{
+			"id": "playing-devices",
+			"forms": [
+				"roku",
+				"fire tv",
+				"firestick",
+				"fire stick",
+				"chromecast",
+				"smart tv",
+				"kodi",
+				"android tv",
+				"google tv",
+				"tivo",
+				"apple tv box"
+			],
+			"reason": "A device or program that plays streams from services; it is the player that shows the picture, not a service",
+			"duringPlay": true
+		},
+		{
+			"id": "stores",
+			"forms": [
+				"itunes",
+				"itunes store",
+				"google play",
+				"play store",
+				"app store",
+				"steam",
+				"vudu",
+				"fandango"
+			],
+			"reason": "A store where you buy or rent single titles, apps or games; it is a shop, not a catalogue you stream",
+			"duringPlay": true
+		},
+		{
+			"id": "spoken-audio",
+			"forms": [
+				"audible",
+				"podcast",
+				"podcasts",
+				"apple podcasts",
+				"pocket casts",
+				"audiobook",
+				"audiobooks",
+				"radio",
+				"fm radio"
+			],
+			"reason": "Podcasts, audiobooks and radio are spoken or broadcast audio; this question is about services for video or music",
+			"duringPlay": true
+		},
+		{
+			"id": "file-sharing",
+			"forms": [
+				"bittorrent",
+				"torrent",
+				"torrents",
+				"limewire",
+				"kazaa",
+				"pirate bay",
+				"the pirate bay",
+				"utorrent"
+			],
+			"reason": "A way to copy files between users' computers; it moves whole files to you rather than streaming them from a service",
+			"duringPlay": true
+		},
+		{
+			"id": "game-streaming",
+			"forms": [
+				"stadia",
+				"google stadia",
+				"geforce now",
+				"xbox cloud gaming",
+				"game pass",
+				"xbox game pass",
+				"playstation now",
+				"ps now"
+			],
+			"reason": "Streams or lends video games rather than films, shows or music, so it is not a video or music service",
+			"duringPlay": true
+		},
+		{
+			"id": "calls",
+			"forms": [
+				"zoom",
+				"skype",
+				"teams",
+				"facetime",
+				"discord",
+				"google meet",
+				"webex"
+			],
+			"reason": "Live calls and chat between people, not a catalogue of shows or music played to an audience",
+			"duringPlay": true
+		},
+		{
+			"id": "music-players",
+			"forms": [
+				"winamp",
+				"vlc",
+				"windows media player",
+				"foobar",
+				"foobar2000",
+				"itunes app",
+				"media player",
+				"mp3"
+			],
+			"reason": "Software that plays files already on your computer; it is the player, not a service that streams to you",
+			"duringPlay": true
+		}
+	],
+	"flags": [],
+	"shown": {
+		"iplayer": {
+			"label": "BBC iPlayer"
+		},
+		"peacock": {
+			"line": "NBCUniversal service of its TV shows and films, previewed for Comcast cable customers in April 2020 and launched in July"
+		}
+	}
+}

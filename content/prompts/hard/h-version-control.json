@@ -1,0 +1,208 @@
+{
+	"id": "h-version-control",
+	"round": "hard",
+	"track": "systems",
+	"text": "Name a version control system",
+	"scope": "Named, published software whose own job is to record and manage the history of changes to files, centralised or distributed, free or proprietary, current or discontinued, together with the larger configuration-management and lifecycle suites that the list of version-control software counts among them.",
+	"set": "version-control-systems",
+	"only": null,
+	"help": null,
+	"affixes": [
+		"version",
+		"control",
+		"vcs",
+		"scm",
+		"system",
+		"software",
+		"tool",
+		"client"
+	],
+	"typos": true,
+	"exact": [],
+	"extra": {},
+	"blocked": [],
+	"invalid": [
+		{
+			"id": "hosting-services",
+			"forms": [
+				"github",
+				"gitlab",
+				"bitbucket",
+				"sourceforge",
+				"codeberg",
+				"gitea",
+				"forgejo",
+				"gitee",
+				"launchpad",
+				"codeplex",
+				"google code",
+				"azure devops",
+				"assembla",
+				"github.com",
+				"gitlab.com",
+				"azure devops services",
+				"gitlab server",
+				"bitbucket server",
+				"github enterprise",
+				"git hosting",
+				"azure repos",
+				"visual studio team services",
+				"vsts"
+			],
+			"reason": "A service that hosts shared repositories, with issues and reviews; a separate tool underneath records the changes",
+			"duringPlay": true
+		},
+		{
+			"id": "front-ends",
+			"forms": [
+				"tortoisesvn",
+				"tortoisegit",
+				"tortoisehg",
+				"tortoisecvs",
+				"sourcetree",
+				"gitkraken",
+				"github desktop",
+				"git gui",
+				"gitk",
+				"smartgit",
+				"sublime merge",
+				"p4v",
+				"p4 visual client",
+				"tortoise",
+				"svn tortoise",
+				"git bash",
+				"magit",
+				"lazygit",
+				"tig",
+				"cogito",
+				"viewvc"
+			],
+			"reason": "A front end, graphical or in a terminal, that drives a version control tool underneath; it keeps no history of its own",
+			"duringPlay": true
+		},
+		{
+			"id": "code-review",
+			"forms": [
+				"gerrit",
+				"phabricator",
+				"review board",
+				"crucible",
+				"pull request",
+				"merge request"
+			],
+			"reason": "A place to discuss and approve changes before they are merged; it works alongside a version control tool, which is what records the history",
+			"duringPlay": true
+		},
+		{
+			"id": "file-sync",
+			"forms": [
+				"dropbox",
+				"google drive",
+				"onedrive",
+				"icloud",
+				"time machine",
+				"rsync",
+				"syncthing",
+				"backup",
+				"backups"
+			],
+			"reason": "Copies or syncs files, and may keep old copies; it has no commits, branches or merges to track how a project changed",
+			"duringPlay": true
+		},
+		{
+			"id": "large-file-add-ons",
+			"forms": [
+				"git lfs",
+				"git annex",
+				"git-annex",
+				"dvc"
+			],
+			"reason": "An add-on that handles large files or datasets for another tool; it is not a stand-alone way of recording history",
+			"duringPlay": true
+		},
+		{
+			"id": "build-and-deploy",
+			"forms": [
+				"make",
+				"maven",
+				"gradle",
+				"npm",
+				"docker",
+				"jenkins",
+				"ansible",
+				"puppet",
+				"chef",
+				"terraform"
+			],
+			"reason": "A build, package or deployment tool; it works from files that version control holds but does not record their history",
+			"duringPlay": true
+		},
+		{
+			"id": "document-history",
+			"forms": [
+				"mediawiki",
+				"wikipedia",
+				"google docs",
+				"track changes",
+				"word track changes"
+			],
+			"reason": "Edit history kept inside one application for its own pages or documents; it is not a tool for tracking changes to any set of files",
+			"duringPlay": true
+		},
+		{
+			"id": "concepts",
+			"forms": [
+				"commit",
+				"branch",
+				"merge",
+				"diff",
+				"patch",
+				"repo",
+				"repository",
+				"rebase",
+				"fork",
+				"clone",
+				"stash",
+				"tag",
+				"semver",
+				"semantic versioning",
+				"dvcs",
+				"source control",
+				"revision control",
+				"version control",
+				"versioning",
+				"vcs",
+				"scm",
+				"git commit",
+				"git push",
+				"git pull",
+				"git clone",
+				"git merge",
+				"git rebase",
+				"git branch",
+				"svn commit",
+				"svn update",
+				"svn checkout",
+				"monorepo",
+				"gitflow",
+				"git flow"
+			],
+			"reason": "A concept, an operation or the category itself; it names no particular system that records history",
+			"duringPlay": true
+		}
+	],
+	"eggs": [
+		"pijul"
+	],
+	"picks": [],
+	"overrides": [],
+	"signals": [
+		"panel",
+		"views",
+		"langs",
+		"so"
+	],
+	"flags": [],
+	"revision": 1,
+	"status": "ready"
+}

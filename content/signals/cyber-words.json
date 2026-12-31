@@ -1,0 +1,298 @@
+{
+	"set": "cyber-words",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"cyberspace": {
+			"langs": 53,
+			"views": 51738,
+			"so": null,
+			"links": null
+		},
+		"cyberpunk": {
+			"langs": 65,
+			"views": 521910,
+			"so": null,
+			"links": null
+		},
+		"cyberbullying": {
+			"langs": 63,
+			"views": 105744,
+			"so": null,
+			"links": null
+		},
+		"cybercrime": {
+			"langs": 62,
+			"views": 144660,
+			"so": null,
+			"links": null
+		},
+		"cyberattack": {
+			"langs": 45,
+			"views": 66576,
+			"so": null,
+			"links": null
+		},
+		"cyberwarfare": {
+			"langs": 58,
+			"views": 60798,
+			"so": null,
+			"links": null
+		},
+		"cyberterrorism": {
+			"langs": 35,
+			"views": 20028,
+			"so": null,
+			"links": null
+		},
+		"cyberstalking": {
+			"langs": 28,
+			"views": 34872,
+			"so": null,
+			"links": null
+		},
+		"cybersex": {
+			"langs": 42,
+			"views": 91224,
+			"so": null,
+			"links": null
+		},
+		"cybersquatting": {
+			"langs": 29,
+			"views": 39300,
+			"so": null,
+			"links": null
+		},
+		"cybernetics": {
+			"langs": 84,
+			"views": 256194,
+			"so": null,
+			"links": null
+		},
+		"cyberman": {
+			"langs": 24,
+			"views": 62124,
+			"so": null,
+			"links": null
+		},
+		"cybertruck": {
+			"langs": 47,
+			"views": 422538,
+			"so": null,
+			"links": null
+		},
+		"cyber-shot": {
+			"langs": 22,
+			"views": 32976,
+			"so": null,
+			"links": null
+		},
+		"cybersecurity": {
+			"langs": 80,
+			"views": 230244,
+			"so": null,
+			"links": null
+		},
+		"cybercafe": {
+			"langs": 45,
+			"views": 51450,
+			"so": null,
+			"links": null
+		},
+		"cyberlocker": {
+			"langs": 22,
+			"views": 12804,
+			"so": null,
+			"links": null
+		},
+		"cyberlaw": {
+			"langs": 31,
+			"views": 7530,
+			"so": null,
+			"links": null
+		},
+		"cyberlibertarianism": {
+			"langs": 10,
+			"views": 17556,
+			"so": null,
+			"links": null
+		},
+		"cyberdog": {
+			"langs": 9,
+			"views": 7722,
+			"so": null,
+			"links": null
+		},
+		"cyberduck": {
+			"langs": 11,
+			"views": 13086,
+			"so": null,
+			"links": null
+		},
+		"cyberdeck": {
+			"langs": 4,
+			"views": 56364,
+			"so": null,
+			"links": null
+		},
+		"cyberware": {
+			"langs": 3,
+			"views": 16800,
+			"so": null,
+			"links": null
+		},
+		"cyberflashing": {
+			"langs": 4,
+			"views": 19212,
+			"so": null,
+			"links": null
+		},
+		"cyberchondria": {
+			"langs": 20,
+			"views": 11862,
+			"so": null,
+			"links": null
+		},
+		"cyberpsychology": {
+			"langs": 20,
+			"views": 10446,
+			"so": null,
+			"links": null
+		},
+		"cyberfeminism": {
+			"langs": 28,
+			"views": 27894,
+			"so": null,
+			"links": null
+		},
+		"cyberethics": {
+			"langs": 12,
+			"views": 7014,
+			"so": null,
+			"links": null
+		},
+		"cyberinfrastructure": {
+			"langs": 6,
+			"views": 1422,
+			"so": null,
+			"links": null
+		},
+		"cybergoth": {
+			"langs": 14,
+			"views": 41622,
+			"so": null,
+			"links": null
+		},
+		"cyberdelic": {
+			"langs": 5,
+			"views": 13056,
+			"so": null,
+			"links": null
+		},
+		"cyberjaya": {
+			"langs": 24,
+			"views": 31782,
+			"so": null,
+			"links": null
+		},
+		"cybertext": {
+			"langs": 6,
+			"views": 10320,
+			"so": null,
+			"links": null
+		},
+		"cyberocracy": {
+			"langs": 9,
+			"views": 8052,
+			"so": null,
+			"links": null
+		},
+		"cyberlink": {
+			"langs": 15,
+			"views": 10716,
+			"so": null,
+			"links": null
+		},
+		"cyberark": {
+			"langs": 5,
+			"views": 66906,
+			"so": null,
+			"links": null
+		},
+		"cyberagent": {
+			"langs": 9,
+			"views": 66762,
+			"so": null,
+			"links": null
+		},
+		"cybereason": {
+			"langs": 6,
+			"views": 9354,
+			"so": null,
+			"links": null
+		},
+		"cyberconnect2": {
+			"langs": 17,
+			"views": 73764,
+			"so": null,
+			"links": null
+		},
+		"cybersource": {
+			"langs": 2,
+			"views": 8736,
+			"so": null,
+			"links": null
+		},
+		"cyberchase": {
+			"langs": 21,
+			"views": 198210,
+			"so": null,
+			"links": null
+		},
+		"cyberball": {
+			"langs": 8,
+			"views": 11040,
+			"so": null,
+			"links": null
+		},
+		"cybermorph": {
+			"langs": 8,
+			"views": 12204,
+			"so": null,
+			"links": null
+		},
+		"cybernoid": {
+			"langs": 7,
+			"views": 3540,
+			"so": null,
+			"links": null
+		},
+		"cybergeddon": {
+			"langs": 7,
+			"views": 1410,
+			"so": null,
+			"links": null
+		},
+		"cyberport": {
+			"langs": 7,
+			"views": 9768,
+			"so": null,
+			"links": null
+		},
+		"cyberdyne": {
+			"langs": 3,
+			"views": 14130,
+			"so": null,
+			"links": null
+		},
+		"cyberweapon": {
+			"langs": 11,
+			"views": 8802,
+			"so": null,
+			"links": null
+		}
+	}
+}

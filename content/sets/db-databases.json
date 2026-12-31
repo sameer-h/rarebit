@@ -1,0 +1,1258 @@
+{
+	"id": "db-databases",
+	"title": "Databases whose names end in DB",
+	"rule": "curated",
+	"scope": "A database system, database service or named online database that has its own English Wikipedia article (or, for IndieDB, a section of its parent's), whose name ends in the letters DB in any case: so MongoDB, Berkeley DB and IMDb count, but PostgreSQL, Redis and Oracle Database do not, and neither do storage engines, drivers or companies.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en",
+		"stackoverflow"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "mongodb",
+			"label": "MongoDB",
+			"wikidata": "Q1165204",
+			"aliases": [
+				"Mongo"
+			],
+			"explain": {
+				"hard": "Stores JSON-like documents with optional schemas; its managed cloud service, Atlas, runs on all three big public clouds"
+			},
+			"link": "https://en.wikipedia.org/wiki/MongoDB",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "MongoDB",
+				"so": "mongodb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "dynamodb",
+			"label": "Amazon DynamoDB",
+			"wikidata": "Q15731832",
+			"aliases": [
+				"DynamoDB"
+			],
+			"explain": {
+				"hard": "Amazon's managed cloud service for key-value and document data, launched in January 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_DynamoDB",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "Amazon DynamoDB",
+				"so": "amazon-dynamodb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rocksdb",
+			"label": "RocksDB",
+			"wikidata": "Q22908356",
+			"aliases": [],
+			"explain": {
+				"hard": "Started at Facebook as a fork of LevelDB, tuned for many-core CPUs and SSDs; it uses a log-structured merge-tree to organise its data"
+			},
+			"link": "https://en.wikipedia.org/wiki/RocksDB",
+			"facts": {
+				"year": 2012
+			},
+			"lookup": {
+				"wiki": "RocksDB",
+				"so": "rocksdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "leveldb",
+			"label": "LevelDB",
+			"wikidata": "Q630473",
+			"aliases": [],
+			"explain": {
+				"hard": "Written at Google by Jeff Dean and Sanjay Ghemawat with Bigtable as the model; a small on-disk library for key-value pairs"
+			},
+			"link": "https://en.wikipedia.org/wiki/LevelDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "LevelDB",
+				"so": "leveldb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "duckdb",
+			"label": "DuckDB",
+			"wikidata": "Q111343643",
+			"aliases": [],
+			"explain": {
+				"hard": "Embedded and column-oriented, built for analytical queries over tables with billions of rows rather than for transaction processing"
+			},
+			"link": "https://en.wikipedia.org/wiki/DuckDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "DuckDB",
+				"so": "duckdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "couchdb",
+			"label": "Apache CouchDB",
+			"wikidata": "Q1136882",
+			"aliases": [
+				"CouchDB"
+			],
+			"explain": {
+				"hard": "A document database written in Erlang, first released in 2005 and an Apache Software Foundation project since 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apache_CouchDB",
+			"facts": {
+				"year": 2005
+			},
+			"lookup": {
+				"wiki": "Apache CouchDB",
+				"so": "couchdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "mariadb",
+			"label": "MariaDB",
+			"wikidata": "Q787177",
+			"aliases": [],
+			"explain": {
+				"hard": "Forked from MySQL in 2009 by its original developers after Oracle's acquisition of Sun Microsystems"
+			},
+			"link": "https://en.wikipedia.org/wiki/MariaDB",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "MariaDB",
+				"so": "mariadb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cockroachdb",
+			"label": "CockroachDB",
+			"wikidata": "Q98731903",
+			"aliases": [],
+			"explain": {
+				"hard": "A distributed SQL database from Cockroach Labs, written in Go and first released in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/CockroachDB",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "CockroachDB",
+				"so": "cockroachdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "arangodb",
+			"label": "ArangoDB",
+			"wikidata": "Q20072115",
+			"aliases": [],
+			"explain": {
+				"hard": "Multi-model: keeps graphs, JSON documents and key-value pairs in one core, all queried through its own language, AQL"
+			},
+			"link": "https://en.wikipedia.org/wiki/ArangoDB",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "ArangoDB",
+				"so": "arangodb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "orientdb",
+			"label": "OrientDB",
+			"wikidata": "Q808716",
+			"aliases": [],
+			"explain": {
+				"hard": "A Java multi-model database where records link directly to each other as in a graph, plus a SQL dialect with graph-walking extensions"
+			},
+			"link": "https://en.wikipedia.org/wiki/OrientDB",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "OrientDB",
+				"so": "orientdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "rethinkdb",
+			"label": "RethinkDB",
+			"wikidata": "Q20890659",
+			"aliases": [],
+			"explain": {
+				"hard": "Built to push real-time query updates to apps; in 2016 its company said it had not built a sustainable business and ended commercial support"
+			},
+			"link": "https://en.wikipedia.org/wiki/RethinkDB",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "RethinkDB",
+				"so": "rethinkdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "ravendb",
+			"label": "RavenDB",
+			"wikidata": "Q97280779",
+			"aliases": [],
+			"explain": {
+				"hard": "A document database written in C# on its own Voron storage engine, created by Oren Eini, who also goes by Ayende Rahien"
+			},
+			"link": "https://en.wikipedia.org/wiki/RavenDB",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "RavenDB",
+				"so": "ravendb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "foundationdb",
+			"label": "FoundationDB",
+			"wikidata": "Q14346046",
+			"aliases": [],
+			"explain": {
+				"hard": "A small ordered key-value core with transactions across machines; other data models are added on top as separate layers"
+			},
+			"link": "https://en.wikipedia.org/wiki/FoundationDB",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "FoundationDB",
+				"so": "foundationdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "influxdb",
+			"label": "InfluxDB",
+			"wikidata": "Q28127110",
+			"aliases": [],
+			"explain": {
+				"hard": "Stores timestamped data such as operations metrics and IoT sensor readings, and can ingest data from Graphite"
+			},
+			"link": "https://en.wikipedia.org/wiki/InfluxDB",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "InfluxDB",
+				"so": "influxdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "timescaledb",
+			"label": "TimescaleDB",
+			"wikidata": "Q111012643",
+			"aliases": [],
+			"explain": {
+				"hard": "A time series database that is really an extension of PostgreSQL, so ordinary SQL queries still work on it"
+			},
+			"link": "https://en.wikipedia.org/wiki/TimescaleDB",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "TimescaleDB",
+				"so": "timescaledb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "scylladb",
+			"label": "ScyllaDB",
+			"wikidata": "Q28957065",
+			"aliases": [],
+			"explain": {
+				"hard": "A C++ rewrite of Cassandra that speaks Cassandra's protocols for lower latency, and also implements the DynamoDB API"
+			},
+			"link": "https://en.wikipedia.org/wiki/ScyllaDB",
+			"facts": {
+				"year": 2015
+			},
+			"lookup": {
+				"wiki": "ScyllaDB",
+				"so": "scylla"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "yugabytedb",
+			"label": "YugabyteDB",
+			"wikidata": "Q97187861",
+			"aliases": [],
+			"explain": {
+				"hard": "A distributed SQL database with transactions, aimed at applications built for the cloud; written in C++ and first released in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/YugabyteDB",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "YugabyteDB",
+				"so": "yugabytedb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "tidb",
+			"label": "TiDB",
+			"wikidata": "Q56375088",
+			"aliases": [],
+			"explain": {
+				"hard": "A MySQL-compatible NewSQL database whose designers took ideas from two Google papers, on Spanner and on F1"
+			},
+			"link": "https://en.wikipedia.org/wiki/TiDB",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "TiDB",
+				"so": "tidb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "voltdb",
+			"label": "VoltDB",
+			"wikidata": "Q3884002",
+			"aliases": [
+				"Volt Active Data"
+			],
+			"explain": {
+				"hard": "An in-memory database that grew out of H-Store, an experimental system from university researchers including Michael Stonebraker"
+			},
+			"link": "https://en.wikipedia.org/wiki/VoltDB",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "VoltDB",
+				"so": "voltdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "monetdb",
+			"label": "MonetDB",
+			"wikidata": "Q6898976",
+			"aliases": [],
+			"explain": {
+				"hard": "A column-oriented database from the CWI research institute in the Netherlands, aimed at queries over tables with billions of rows"
+			},
+			"link": "https://en.wikipedia.org/wiki/MonetDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "MonetDB",
+				"so": "monetdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "hsqldb",
+			"label": "HSQLDB",
+			"wikidata": "Q669257",
+			"aliases": [
+				"HyperSQL",
+				"HyperSQL DataBase"
+			],
+			"explain": {
+				"hard": "A small Java database with in-memory and disk tables that runs embedded or as a server; the name stands for HyperSQL DataBase"
+			},
+			"link": "https://en.wikipedia.org/wiki/HSQLDB",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "HSQLDB",
+				"so": "hsqldb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "cosmos-db",
+			"label": "Cosmos DB",
+			"wikidata": "Q20707889",
+			"aliases": [
+				"Azure Cosmos DB"
+			],
+			"explain": {
+				"hard": "Microsoft's globally distributed cloud database, a NoSQL and vector store with APIs partly compatible with MongoDB and Cassandra"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cosmos_DB",
+			"facts": {
+				"year": 2017
+			},
+			"lookup": {
+				"wiki": "Cosmos DB",
+				"so": "azure-cosmosdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "simpledb",
+			"label": "Amazon SimpleDB",
+			"wikidata": "Q2656963",
+			"aliases": [
+				"SimpleDB"
+			],
+			"explain": {
+				"hard": "An early Amazon web service database written in Erlang and announced in December 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_SimpleDB",
+			"facts": {
+				"year": 2007
+			},
+			"lookup": {
+				"wiki": "Amazon SimpleDB",
+				"so": "amazon-simpledb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "documentdb",
+			"label": "Amazon DocumentDB",
+			"wikidata": "Q60787643",
+			"aliases": [
+				"DocumentDB"
+			],
+			"explain": {
+				"hard": "Amazon's managed document database for JSON data, partly compatible with the MongoDB 3.6 and 4.0 interfaces"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_DocumentDB",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "Amazon DocumentDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "berkeley-db",
+			"label": "Berkeley DB",
+			"wikidata": "Q820854",
+			"aliases": [
+				"BDB"
+			],
+			"explain": {
+				"hard": "An embedded key-value library that began at UC Berkeley as a faster rewrite of the Unix dbm package, later sold by Sleepycat and Oracle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Berkeley_DB",
+			"facts": {},
+			"lookup": {
+				"wiki": "Berkeley DB",
+				"so": "berkeley-db"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sqream-db",
+			"label": "SQream DB",
+			"wikidata": "Q20988755",
+			"aliases": [],
+			"explain": {
+				"hard": "Runs SQL analytics on Nvidia graphics processors, a way to chew through big data on GPUs"
+			},
+			"link": "https://en.wikipedia.org/wiki/SQream_DB",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "SQream DB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gaussdb",
+			"label": "GaussDB",
+			"wikidata": "Q116948174",
+			"aliases": [],
+			"explain": {
+				"hard": "Huawei's distributed relational database, launched in May 2019 and marketed as AI-native"
+			},
+			"link": "https://en.wikipedia.org/wiki/GaussDB",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "GaussDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cratedb",
+			"label": "CrateDB",
+			"wikidata": "Q18387805",
+			"aliases": [],
+			"explain": {
+				"hard": "A distributed SQL database that also holds searchable documents, built partly from Lucene and Elasticsearch components"
+			},
+			"link": "https://en.wikipedia.org/wiki/CrateDB",
+			"facts": {
+				"year": 2013
+			},
+			"lookup": {
+				"wiki": "CrateDB",
+				"so": "cratedb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "questdb",
+			"label": "QuestDB",
+			"wikidata": "Q141274128",
+			"aliases": [],
+			"explain": {
+				"hard": "A column-oriented time series database tuned to swallow timestamped data at a very high rate, queried in SQL"
+			},
+			"link": "https://en.wikipedia.org/wiki/QuestDB",
+			"facts": {
+				"year": 2018
+			},
+			"lookup": {
+				"wiki": "QuestDB",
+				"so": "questdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "terminusdb",
+			"label": "TerminusDB",
+			"wikidata": "Q88903913",
+			"aliases": [],
+			"explain": {
+				"hard": "A knowledge graph database that tracks revisions the way Git does, written in Rust and Prolog"
+			},
+			"link": "https://en.wikipedia.org/wiki/TerminusDB",
+			"facts": {
+				"year": 2019
+			},
+			"lookup": {
+				"wiki": "TerminusDB",
+				"so": "terminusdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "typedb",
+			"label": "TypeDB",
+			"wikidata": "Q42266763",
+			"aliases": [],
+			"explain": {
+				"hard": "Models data with a user-defined type system whose types and subtyping act as its schema; version 3.0 in 2024 was rewritten from Java to Rust"
+			},
+			"link": "https://en.wikipedia.org/wiki/TypeDB",
+			"facts": {
+				"year": 2016
+			},
+			"lookup": {
+				"wiki": "TypeDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flockdb",
+			"label": "FlockDB",
+			"wikidata": "Q5459952",
+			"aliases": [],
+			"explain": {
+				"hard": "Twitter's graph store for follows and favourites, built for fast set operations rather than multi-hop traversal"
+			},
+			"link": "https://en.wikipedia.org/wiki/FlockDB",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "FlockDB",
+				"so": "flockdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "memcachedb",
+			"label": "MemcacheDB",
+			"wikidata": "Q10858569",
+			"aliases": [],
+			"explain": {
+				"hard": "A persistent variant of memcached that keeps its data in a key-value store based on Berkeley DB"
+			},
+			"link": "https://en.wikipedia.org/wiki/MemcacheDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "MemcacheDB",
+				"so": "memcachedb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "lmdb",
+			"label": "LMDB",
+			"wikidata": "Q20725152",
+			"aliases": [
+				"Lightning Memory-Mapped Database"
+			],
+			"explain": {
+				"hard": "An embedded key-value store written in C by Howard Chu, small enough to fit in 64 KB"
+			},
+			"link": "https://en.wikipedia.org/wiki/Lightning_Memory-Mapped_Database",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Lightning Memory-Mapped Database",
+				"so": "lmdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "objectdb",
+			"label": "ObjectDB",
+			"wikidata": "Q7075024",
+			"aliases": [],
+			"explain": {
+				"hard": "An object database for Java that can run in client-server mode or embedded in the application"
+			},
+			"link": "https://en.wikipedia.org/wiki/ObjectDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "ObjectDB",
+				"so": "objectdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "objectivity-db",
+			"label": "Objectivity/DB",
+			"wikidata": "Q7075088",
+			"aliases": [],
+			"explain": {
+				"hard": "Keeps the objects of C++, C#, Java and Python programs as they are, with no conversion into the rows and columns of a relational database"
+			},
+			"link": "https://en.wikipedia.org/wiki/Objectivity/DB",
+			"facts": {},
+			"lookup": {
+				"wiki": "Objectivity/DB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "extremedb",
+			"label": "eXtremeDB",
+			"wikidata": "Q5324736",
+			"aliases": [],
+			"explain": {
+				"hard": "An ACID-compliant embedded database with an in-memory design, aimed at embedded devices and real-time operating systems"
+			},
+			"link": "https://en.wikipedia.org/wiki/EXtremeDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "EXtremeDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "infinitydb",
+			"label": "InfinityDB",
+			"wikidata": "Q18816987",
+			"aliases": [],
+			"explain": {
+				"hard": "An all-Java embedded database that exposes a concurrent navigable map and rests on a lockless B-tree design"
+			},
+			"link": "https://en.wikipedia.org/wiki/InfinityDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "InfinityDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "soliddb",
+			"label": "solidDB",
+			"wikidata": "Q7557804",
+			"aliases": [],
+			"explain": {
+				"hard": "A relational database that lives in memory yet stays persistent, built for the speed real-time applications demand"
+			},
+			"link": "https://en.wikipedia.org/wiki/SolidDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "SolidDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexusdb",
+			"label": "NexusDB",
+			"wikidata": "Q12040856",
+			"aliases": [],
+			"explain": {
+				"hard": "A database engine for Delphi and C++ Builder, made as the successor to TurboPower's FlashFiler"
+			},
+			"link": "https://en.wikipedia.org/wiki/NexusDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "NexusDB",
+				"so": "nexusdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "nuodb",
+			"label": "NuoDB",
+			"wikidata": "Q7069934",
+			"aliases": [],
+			"explain": {
+				"hard": "A distributed SQL database built for the cloud, from a Cambridge, Massachusetts company founded in 2008"
+			},
+			"link": "https://en.wikipedia.org/wiki/NuoDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "NuoDB",
+				"so": "nuodb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "maxdb",
+			"label": "MaxDB",
+			"wikidata": "Q2143312",
+			"aliases": [],
+			"explain": {
+				"hard": "SAP's relational database aimed at large SAP installations, and shipped by MySQL AB between 2003 and 2007"
+			},
+			"link": "https://en.wikipedia.org/wiki/MaxDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "MaxDB",
+				"so": "maxdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "sones-graphdb",
+			"label": "Sones GraphDB",
+			"wikidata": "Q2301321",
+			"aliases": [],
+			"explain": {
+				"hard": "A German graph database available from 2010 to 2012, ending when its maker sones GmbH was declared bankrupt"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sones_GraphDB",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {
+				"wiki": "Sones GraphDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chromadb",
+			"label": "ChromaDB",
+			"wikidata": "Q129164544",
+			"aliases": [
+				"Chroma"
+			],
+			"explain": {
+				"hard": "An open-source vector database aimed at applications built on large language models, first released in 2022"
+			},
+			"link": "https://en.wikipedia.org/wiki/ChromaDB",
+			"facts": {
+				"year": 2022
+			},
+			"lookup": {
+				"wiki": "ChromaDB",
+				"so": "chromadb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "indexeddb",
+			"label": "IndexedDB",
+			"wikidata": "Q125176",
+			"aliases": [],
+			"explain": {
+				"hard": "A browser API, standardised by the W3C, that lets a web page keep a NoSQL database of objects inside the browser"
+			},
+			"link": "https://en.wikipedia.org/wiki/IndexedDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "IndexedDB",
+				"so": "indexeddb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "imdb",
+			"label": "IMDb",
+			"wikidata": "Q37312",
+			"aliases": [
+				"Internet Movie Database"
+			],
+			"explain": {
+				"hard": "An online database of films, series and games with cast lists, trivia and ratings, founded by Col Needham in 1990"
+			},
+			"link": "https://en.wikipedia.org/wiki/IMDb",
+			"facts": {
+				"year": 1990
+			},
+			"lookup": {
+				"wiki": "IMDb",
+				"so": "imdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "igdb",
+			"label": "IGDB",
+			"wikidata": "Q20056333",
+			"aliases": [
+				"Internet Game Database"
+			],
+			"explain": {
+				"hard": "A video game database launched in 2014 that Twitch bought in 2019 to help with search and discovery"
+			},
+			"link": "https://en.wikipedia.org/wiki/IGDB",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "IGDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "moddb",
+			"label": "ModDB",
+			"wikidata": "Q2983178",
+			"aliases": [],
+			"explain": {
+				"hard": "A site for video game modifications, founded in 2002 by Scott Reismanis"
+			},
+			"link": "https://en.wikipedia.org/wiki/ModDB",
+			"facts": {
+				"year": 2002
+			},
+			"lookup": {
+				"wiki": "ModDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "indiedb",
+			"label": "IndieDB",
+			"wikidata": "Q60188888",
+			"aliases": [],
+			"explain": {
+				"hard": "The 2010 spin-off of ModDB, a site covering indie games and their news"
+			},
+			"link": "https://en.wikipedia.org/wiki/ModDB#IndieDB",
+			"facts": {
+				"year": 2010
+			},
+			"lookup": {},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cddb",
+			"label": "CDDB",
+			"wikidata": "Q4465222",
+			"aliases": [
+				"Compact Disc Database"
+			],
+			"explain": {
+				"hard": "Looks up an audio CD's artist and track list from an ID computed from the disc itself; its name is a trademark of Gracenote"
+			},
+			"link": "https://en.wikipedia.org/wiki/CDDB",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "CDDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freedb",
+			"label": "Freedb",
+			"wikidata": "Q284801",
+			"aliases": [],
+			"explain": {
+				"hard": "User-submitted CD track listings, launched in 2001 on CDDB's model after CDDB turned proprietary; every entry was licensed under the GPL"
+			},
+			"link": "https://en.wikipedia.org/wiki/Freedb",
+			"facts": {
+				"year": 2001
+			},
+			"lookup": {
+				"wiki": "Freedb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ibdb",
+			"label": "IBDB",
+			"wikidata": "Q31964",
+			"aliases": [
+				"Internet Broadway Database"
+			],
+			"explain": {
+				"hard": "An online database of Broadway productions and their personnel, conceived by Karen Hauser in 1996"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Broadway_Database",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet Broadway Database"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "isfdb",
+			"label": "ISFDB",
+			"wikidata": "Q2629164",
+			"aliases": [
+				"Internet Speculative Fiction Database"
+			],
+			"explain": {
+				"hard": "A volunteer-run bibliography of science fiction, fantasy and horror, open to moderated editing by its users"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_Speculative_Fiction_Database",
+			"facts": {
+				"year": 1995
+			},
+			"lookup": {
+				"wiki": "Internet Speculative Fiction Database"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "oracle-rdb",
+			"label": "Oracle Rdb",
+			"wikidata": "Q4048047",
+			"aliases": [
+				"Rdb"
+			],
+			"explain": {
+				"hard": "A relational database for OpenVMS, first shipped by Digital Equipment Corporation in 1984 under the name VAX Rdb/VMS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Oracle_Rdb",
+			"facts": {
+				"year": 1984
+			},
+			"lookup": {
+				"wiki": "Oracle Rdb",
+				"so": "oracle-rdb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "infinidb",
+			"label": "InfiniDB",
+			"wikidata": "Q5023936",
+			"aliases": [],
+			"explain": {
+				"hard": "A columnar analytics database from a Frisco, Texas company that stopped trading in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/InfiniDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "InfiniDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "luciddb",
+			"label": "LucidDB",
+			"wikidata": "Q6696903",
+			"aliases": [],
+			"explain": {
+				"hard": "An open-source column store for data warehouses, using bitmap indexing and page-level multiversioning"
+			},
+			"link": "https://en.wikipedia.org/wiki/LucidDB",
+			"facts": {},
+			"lookup": {
+				"wiki": "LucidDB"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zodb",
+			"label": "ZODB",
+			"wikidata": "Q220399",
+			"aliases": [
+				"Zope Object Database"
+			],
+			"explain": {
+				"hard": "Stores Python objects transparently and persistently; it ships inside the Zope web server but also works on its own"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zope_Object_Database",
+			"facts": {},
+			"lookup": {
+				"wiki": "Zope Object Database",
+				"so": "zodb"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en",
+				"stackoverflow"
+			]
+		},
+		{
+			"id": "gundb",
+			"label": "GunDB",
+			"wikidata": "Q130755109",
+			"aliases": [
+				"GUN",
+				"gun.js",
+				"Graph Universe Node"
+			],
+			"explain": {
+				"hard": "An offline-first graph database in JavaScript, aimed at the browser, whose browser and runtime peers replicate through a custom CRDT"
+			},
+			"link": "https://en.wikipedia.org/wiki/GUN_(graph_database)",
+			"facts": {
+				"year": 2014
+			},
+			"lookup": {
+				"wiki": "GUN (graph database)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [],
+	"apart": {}
+}

@@ -1,0 +1,466 @@
+{
+	"set": "dns-record-types",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"dns-a": {
+			"langs": 4,
+			"views": 2124,
+			"so": null,
+			"links": null
+		},
+		"dns-aaaa": {
+			"langs": 3,
+			"views": 2286,
+			"so": null,
+			"links": null
+		},
+		"dns-afsdb": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-apl": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-caa": {
+			"langs": 2,
+			"views": 576,
+			"so": null,
+			"links": null
+		},
+		"dns-cdnskey": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-cds": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-cert": {
+			"langs": 1,
+			"views": 162,
+			"so": null,
+			"links": null
+		},
+		"dns-cname": {
+			"langs": 12,
+			"views": 61692,
+			"so": null,
+			"links": null
+		},
+		"dns-csync": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-dhcid": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-dlv": {
+			"langs": 1,
+			"views": 24,
+			"so": null,
+			"links": null
+		},
+		"dns-dname": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-dnskey": {
+			"langs": 2,
+			"views": 84,
+			"so": null,
+			"links": null
+		},
+		"dns-ds": {
+			"langs": 2,
+			"views": 96,
+			"so": null,
+			"links": null
+		},
+		"dns-eui48": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-eui64": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-hinfo": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-hip": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-https": {
+			"langs": 2,
+			"views": 312,
+			"so": null,
+			"links": null
+		},
+		"dns-ipseckey": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-key": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-kx": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-loc": {
+			"langs": 4,
+			"views": 2592,
+			"so": null,
+			"links": null
+		},
+		"dns-mx": {
+			"langs": 17,
+			"views": 19314,
+			"so": null,
+			"links": null
+		},
+		"dns-naptr": {
+			"langs": 4,
+			"views": 5436,
+			"so": null,
+			"links": null
+		},
+		"dns-ns": {
+			"langs": 3,
+			"views": 516,
+			"so": null,
+			"links": null
+		},
+		"dns-nsec": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-nsec3": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-nsec3param": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-openpgpkey": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-ptr": {
+			"langs": 2,
+			"views": 2088,
+			"so": null,
+			"links": null
+		},
+		"dns-rp": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-rrsig": {
+			"langs": 2,
+			"views": 84,
+			"so": null,
+			"links": null
+		},
+		"dns-sig": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-smimea": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-soa": {
+			"langs": 8,
+			"views": 21198,
+			"so": null,
+			"links": null
+		},
+		"dns-srv": {
+			"langs": 9,
+			"views": 29874,
+			"so": null,
+			"links": null
+		},
+		"dns-sshfp": {
+			"langs": 4,
+			"views": 6324,
+			"so": null,
+			"links": null
+		},
+		"dns-svcb": {
+			"langs": 1,
+			"views": 150,
+			"so": null,
+			"links": null
+		},
+		"dns-ta": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-tkey": {
+			"langs": 1,
+			"views": 528,
+			"so": null,
+			"links": null
+		},
+		"dns-tlsa": {
+			"langs": 2,
+			"views": 54,
+			"so": null,
+			"links": null
+		},
+		"dns-tsig": {
+			"langs": 5,
+			"views": 4656,
+			"so": null,
+			"links": null
+		},
+		"dns-txt": {
+			"langs": 6,
+			"views": 18870,
+			"so": null,
+			"links": null
+		},
+		"dns-uri": {
+			"langs": 2,
+			"views": 1512,
+			"so": null,
+			"links": null
+		},
+		"dns-zonemd": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-opt": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-alias": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-md": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-mf": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-mb": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-mg": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-mr": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-minfo": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-wks": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-null": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-a6": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-nxt": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-x25": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-isdn": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-rt": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-nsap": {
+			"langs": 1,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-nsap-ptr": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-px": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-eid": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-atma": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-sink": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-gpos": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-uinfo": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-spf": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-ninfo": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-rkey": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-talink": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-nid": {
+			"langs": 0,
+			"views": null,
+			"so": null,
+			"links": null
+		},
+		"dns-doa": {
+			"langs": null,
+			"views": null,
+			"so": null,
+			"links": null
+		}
+	}
+}

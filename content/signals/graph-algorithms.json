@@ -1,0 +1,570 @@
+{
+	"set": "graph-algorithms",
+	"window": {
+		"from": "2025-12",
+		"to": "2026-11"
+	},
+	"fetched": "2026-12-19",
+	"entities": {
+		"breadth-first-search": {
+			"langs": 41,
+			"views": 142350,
+			"so": 2255
+		},
+		"depth-first-search": {
+			"langs": 40,
+			"views": 114354,
+			"so": 2631
+		},
+		"iterative-deepening-dfs": {
+			"langs": 14,
+			"views": 14112,
+			"so": 81
+		},
+		"bidirectional-search": {
+			"langs": 12,
+			"views": 6306,
+			"so": 9
+		},
+		"best-first-search": {
+			"langs": 16,
+			"views": 13944,
+			"so": 13
+		},
+		"uniform-cost-search": {
+			"langs": 7,
+			"views": 1380,
+			"so": 11
+		},
+		"beam-search": {
+			"langs": 14,
+			"views": 42330,
+			"so": 40
+		},
+		"lexicographic-bfs": {
+			"langs": 7,
+			"views": 2466,
+			"so": null
+		},
+		"flood-fill": {
+			"langs": 17,
+			"views": 35472,
+			"so": 477
+		},
+		"a-star": {
+			"langs": 32,
+			"views": 252366,
+			"so": 1200
+		},
+		"ida-star": {
+			"langs": 6,
+			"views": 9222,
+			"so": null
+		},
+		"d-star": {
+			"langs": 11,
+			"views": 10410,
+			"so": 21
+		},
+		"lpa-star": {
+			"langs": 2,
+			"views": 2862,
+			"so": null
+		},
+		"sma-star": {
+			"langs": 9,
+			"views": 1974,
+			"so": null
+		},
+		"theta-star": {
+			"langs": 2,
+			"views": 5274,
+			"so": null
+		},
+		"fringe-search": {
+			"langs": 6,
+			"views": 1716,
+			"so": null
+		},
+		"jump-point-search": {
+			"langs": 6,
+			"views": 7230,
+			"so": null
+		},
+		"b-star": {
+			"langs": 6,
+			"views": 3120,
+			"so": null
+		},
+		"anytime-a-star": {
+			"langs": 1,
+			"views": 2076,
+			"so": null
+		},
+		"dijkstra": {
+			"langs": 53,
+			"views": 480426,
+			"so": 1919
+		},
+		"bellman-ford": {
+			"langs": 29,
+			"views": 72744,
+			"so": 219
+		},
+		"floyd-warshall": {
+			"langs": 23,
+			"views": 54696,
+			"so": 209
+		},
+		"johnson": {
+			"langs": 16,
+			"views": 12576,
+			"so": null
+		},
+		"seidel": {
+			"langs": 1,
+			"views": 1356,
+			"so": null
+		},
+		"yen": {
+			"langs": 2,
+			"views": 6840,
+			"so": null
+		},
+		"suurballe": {
+			"langs": 3,
+			"views": 3132,
+			"so": null
+		},
+		"contraction-hierarchies": {
+			"langs": 3,
+			"views": 10938,
+			"so": null
+		},
+		"transit-node-routing": {
+			"langs": 1,
+			"views": 918,
+			"so": null
+		},
+		"hub-labels": {
+			"langs": 1,
+			"views": 810,
+			"so": null
+		},
+		"kruskal": {
+			"langs": 30,
+			"views": 61212,
+			"so": 220
+		},
+		"prim": {
+			"langs": 32,
+			"views": 56862,
+			"so": 208
+		},
+		"boruvka": {
+			"langs": 17,
+			"views": 15174,
+			"so": null
+		},
+		"reverse-delete": {
+			"langs": 7,
+			"views": 2586,
+			"so": null
+		},
+		"chu-liu-edmonds": {
+			"langs": 10,
+			"views": 9618,
+			"so": null
+		},
+		"karger-klein-tarjan": {
+			"langs": 3,
+			"views": 2454,
+			"so": null
+		},
+		"ford-fulkerson": {
+			"langs": 20,
+			"views": 34734,
+			"so": 107
+		},
+		"edmonds-karp": {
+			"langs": 17,
+			"views": 19890,
+			"so": 37
+		},
+		"dinic": {
+			"langs": 14,
+			"views": 11460,
+			"so": null
+		},
+		"push-relabel": {
+			"langs": 11,
+			"views": 6678,
+			"so": null
+		},
+		"network-simplex": {
+			"langs": 3,
+			"views": 4524,
+			"so": null
+		},
+		"out-of-kilter": {
+			"langs": 3,
+			"views": 594,
+			"so": null
+		},
+		"stoer-wagner": {
+			"langs": 6,
+			"views": 3042,
+			"so": null
+		},
+		"karger": {
+			"langs": 9,
+			"views": 8544,
+			"so": null
+		},
+		"karger-stein": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"hungarian": {
+			"langs": 21,
+			"views": 88098,
+			"so": 104
+		},
+		"hopcroft-karp": {
+			"langs": 12,
+			"views": 14214,
+			"so": null
+		},
+		"blossom": {
+			"langs": 9,
+			"views": 15960,
+			"so": null
+		},
+		"gale-shapley": {
+			"langs": 9,
+			"views": 71706,
+			"so": null
+		},
+		"greedy-coloring": {
+			"langs": 9,
+			"views": 6054,
+			"so": null
+		},
+		"welsh-powell": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"dsatur": {
+			"langs": 2,
+			"views": 3708,
+			"so": null
+		},
+		"rlf": {
+			"langs": 1,
+			"views": 1002,
+			"so": null
+		},
+		"misra-gries": {
+			"langs": 3,
+			"views": 684,
+			"so": null
+		},
+		"chaitin": {
+			"langs": 2,
+			"views": 2394,
+			"so": null
+		},
+		"tarjan-scc": {
+			"langs": 13,
+			"views": 34302,
+			"so": 57
+		},
+		"kosaraju": {
+			"langs": 12,
+			"views": 27912,
+			"so": null
+		},
+		"path-based-scc": {
+			"langs": 4,
+			"views": 1836,
+			"so": null
+		},
+		"tarjan-lca": {
+			"langs": 7,
+			"views": 2436,
+			"so": 60
+		},
+		"tarjan-bridges": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"lengauer-tarjan": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"rocha-thatte": {
+			"langs": 1,
+			"views": 378,
+			"so": null
+		},
+		"boyer-myrvold": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"hopcroft-tarjan-planarity": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"topological-sorting": {
+			"langs": 22,
+			"views": 126432,
+			"so": 323
+		},
+		"kahn": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"cuthill-mckee": {
+			"langs": 9,
+			"views": 6168,
+			"so": null
+		},
+		"havel-hakimi": {
+			"langs": 7,
+			"views": 8814,
+			"so": null
+		},
+		"kleitman-wang": {
+			"langs": 1,
+			"views": 438,
+			"so": null
+		},
+		"prufer": {
+			"langs": 19,
+			"views": 11610,
+			"so": null
+		},
+		"heavy-light": {
+			"langs": 1,
+			"views": 2082,
+			"so": null
+		},
+		"hierholzer": {
+			"langs": 1,
+			"views": null,
+			"so": null
+		},
+		"fleury": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bron-kerbosch": {
+			"langs": 6,
+			"views": 7542,
+			"so": null
+		},
+		"maxcliquedyn": {
+			"langs": 1,
+			"views": 570,
+			"so": null
+		},
+		"weisfeiler-leman": {
+			"langs": 1,
+			"views": 14178,
+			"so": null
+		},
+		"colour-refinement": {
+			"langs": 1,
+			"views": 2004,
+			"so": null
+		},
+		"kernighan-lin": {
+			"langs": 6,
+			"views": 5700,
+			"so": null
+		},
+		"simpath": {
+			"langs": 1,
+			"views": 612,
+			"so": null
+		},
+		"force-directed": {
+			"langs": 7,
+			"views": 30132,
+			"so": 12
+		},
+		"fruchterman-reingold": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"kamada-kawai": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"layered-drawing": {
+			"langs": 5,
+			"views": 23634,
+			"so": null
+		},
+		"spectral-layout": {
+			"langs": 1,
+			"views": 1482,
+			"so": null
+		},
+		"tutte-embedding": {
+			"langs": 4,
+			"views": 4170,
+			"so": null
+		},
+		"stress-majorization": {
+			"langs": 3,
+			"views": 1860,
+			"so": null
+		},
+		"coffman-graham": {
+			"langs": 2,
+			"views": 2922,
+			"so": null
+		},
+		"pagerank": {
+			"langs": 44,
+			"views": 218916,
+			"so": 347
+		},
+		"hits": {
+			"langs": 15,
+			"views": 7818,
+			"so": null
+		},
+		"girvan-newman": {
+			"langs": 6,
+			"views": 5898,
+			"so": null
+		},
+		"louvain": {
+			"langs": 6,
+			"views": 41514,
+			"so": null
+		},
+		"leiden": {
+			"langs": 3,
+			"views": 31116,
+			"so": 5
+		},
+		"brandes": {
+			"langs": 2,
+			"views": 3240,
+			"so": null
+		},
+		"christofides": {
+			"langs": 16,
+			"views": 14808,
+			"so": null
+		},
+		"nearest-neighbour": {
+			"langs": 14,
+			"views": 12738,
+			"so": null
+		},
+		"held-karp": {
+			"langs": 2,
+			"views": 14922,
+			"so": null
+		},
+		"two-opt": {
+			"langs": 5,
+			"views": 15732,
+			"so": null
+		},
+		"lin-kernighan": {
+			"langs": 2,
+			"views": 8172,
+			"so": null
+		},
+		"warnsdorff": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"bipartiteness-test": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"node2vec": {
+			"langs": 2,
+			"views": 2964,
+			"so": null
+		},
+		"depth-limited-search": {
+			"langs": 11,
+			"views": 606,
+			"so": null
+		},
+		"spfa": {
+			"langs": 4,
+			"views": 780,
+			"so": null
+		},
+		"ullmann": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"vf2": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"label-propagation": {
+			"langs": 1,
+			"views": 4392,
+			"so": null
+		},
+		"lee": {
+			"langs": 7,
+			"views": 2910,
+			"so": null
+		},
+		"gomory-hu": {
+			"langs": 3,
+			"views": 5742,
+			"so": null
+		},
+		"dial": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"k-core": {
+			"langs": null,
+			"views": null,
+			"so": null
+		},
+		"pre-order": {
+			"langs": 2,
+			"views": 210,
+			"so": null
+		},
+		"in-order": {
+			"langs": 2,
+			"views": 306,
+			"so": null
+		},
+		"post-order": {
+			"langs": 2,
+			"views": 318,
+			"so": null
+		}
+	}
+}

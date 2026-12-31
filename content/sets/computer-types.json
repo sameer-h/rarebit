@@ -1,0 +1,1218 @@
+{
+	"id": "computer-types",
+	"title": "Types of computer",
+	"rule": "curated",
+	"scope": "A kind of computer by size, form or use, counted when English Wikipedia's article on classes of computers, or the list of types by size, form factor and purpose in its Computer article, names it, or when its own article calls it a computer of some kind (consoles, phones and tablets included); a brand, a model, a single named machine, a part, an operating system and a way of computing do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "supercomputer",
+			"label": "Supercomputer",
+			"wikidata": "Q121117",
+			"aliases": [],
+			"explain": {
+				"standard": "Built to throw the most computing power at one huge problem, such as a detailed weather simulation no ordinary computer could handle"
+			},
+			"link": "https://en.wikipedia.org/wiki/Supercomputer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Supercomputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mainframe",
+			"label": "Mainframe",
+			"wikidata": "Q177234",
+			"aliases": [
+				"Big iron",
+				"Maxicomputer"
+			],
+			"explain": {
+				"standard": "The big central computer large organisations use for bulk jobs such as censuses and processing masses of transactions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mainframe_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mainframe computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minicomputer",
+			"label": "Minicomputer",
+			"wikidata": "Q185131",
+			"aliases": [
+				"Midrange computer"
+			],
+			"explain": {
+				"standard": "Mid-1960s machines far smaller and cheaper than mainframes; the PDP-8 sold 50,000 and inspired a whole industry of rivals"
+			},
+			"link": "https://en.wikipedia.org/wiki/Minicomputer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Minicomputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "superminicomputer",
+			"label": "Superminicomputer",
+			"wikidata": "Q205450",
+			"aliases": [
+				"Supermini"
+			],
+			"explain": {
+				"standard": "A souped-up minicomputer of the late 1970s that handled data in bigger 32-bit chunks than the 16-bit minis before it"
+			},
+			"link": "https://en.wikipedia.org/wiki/Superminicomputer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Superminicomputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "server",
+			"label": "Server",
+			"wikidata": "Q44127",
+			"aliases": [
+				"Rack server",
+				"Rackmount server",
+				"Tower server",
+				"Rackmount computer"
+			],
+			"explain": {
+				"standard": "A computer whose job is to serve other computers on a network, which are known as its clients"
+			},
+			"link": "https://en.wikipedia.org/wiki/Server_(computing)",
+			"facts": {},
+			"lookup": {
+				"wiki": "Server (computing)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "web-server",
+			"label": "Web server",
+			"wikidata": "Q11288",
+			"aliases": [],
+			"explain": {
+				"standard": "Answers a browser's request for a page by sending the page back, or an error message when it cannot"
+			},
+			"link": "https://en.wikipedia.org/wiki/Web_server",
+			"facts": {},
+			"lookup": {
+				"wiki": "Web server"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "file-server",
+			"label": "File server",
+			"wikidata": "Q513349",
+			"aliases": [
+				"NAS"
+			],
+			"explain": {
+				"standard": "Keeps files in one shared place on a network, so the workstations connected to it can all store and open them"
+			},
+			"link": "https://en.wikipedia.org/wiki/File_server",
+			"facts": {},
+			"lookup": {
+				"wiki": "File server"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "database-server",
+			"label": "Database server",
+			"wikidata": "Q76320",
+			"aliases": [
+				"DB server"
+			],
+			"explain": {
+				"standard": "Runs database software so that other programs and computers can store and look up data through the network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Database_server",
+			"facts": {},
+			"lookup": {
+				"wiki": "Database server"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "terminal-server",
+			"label": "Terminal server",
+			"wikidata": "Q745602",
+			"aliases": [],
+			"explain": {
+				"standard": "Links equipment with old-style serial ports to a local network so it can be reached from other computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Terminal_server",
+			"facts": {},
+			"lookup": {
+				"wiki": "Terminal server"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blade-server",
+			"label": "Blade server",
+			"wikidata": "Q595710",
+			"aliases": [],
+			"explain": {
+				"standard": "A server stripped of extras and made modular to save space and power while keeping everything a computer needs"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blade_server",
+			"facts": {},
+			"lookup": {
+				"wiki": "Blade server"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "personal-computer",
+			"label": "Personal computer",
+			"wikidata": "Q16338",
+			"aliases": [
+				"PC",
+				"Home PC"
+			],
+			"explain": {
+				"standard": "Built for one person's use, such as writing, browsing and gaming, rather than shared by many people at once"
+			},
+			"link": "https://en.wikipedia.org/wiki/Personal_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Personal computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "workstation",
+			"label": "Workstation",
+			"wikidata": "Q192525",
+			"aliases": [],
+			"explain": {
+				"standard": "A powerful computer for one person doing technical or scientific work, usually wired into a local network"
+			},
+			"link": "https://en.wikipedia.org/wiki/Workstation",
+			"facts": {},
+			"lookup": {
+				"wiki": "Workstation"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microcomputer",
+			"label": "Microcomputer",
+			"wikidata": "Q32738",
+			"aliases": [],
+			"explain": {
+				"standard": "A computer built around a one-chip processor; the Altair 8800 of 1975, a box of lights and switches, was arguably the most famous early one"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microcomputer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microcomputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "home-computer",
+			"label": "Home computer",
+			"wikidata": "Q473708",
+			"aliases": [],
+			"explain": {
+				"standard": "Sold from 1977 and common in the 1980s as an affordable machine for one non-technical user at home"
+			},
+			"link": "https://en.wikipedia.org/wiki/Home_computer",
+			"facts": {
+				"year": 1977
+			},
+			"lookup": {
+				"wiki": "Home computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "desktop-computer",
+			"label": "Desktop computer",
+			"wikidata": "Q56155",
+			"aliases": [
+				"Tower",
+				"Tower PC",
+				"Desktop PC"
+			],
+			"explain": {
+				"standard": "Made to stay in one place on or near a desk, usually with a separate screen linked to the main case by cables or wireless"
+			},
+			"link": "https://en.wikipedia.org/wiki/Desktop_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Desktop computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "all-in-one",
+			"label": "All-in-one computer",
+			"wikidata": "Q1258213",
+			"aliases": [
+				"All-in-one PC",
+				"AIO"
+			],
+			"explain": {
+				"standard": "Puts the screen, speakers and main parts in a single unit, so it takes less room and needs fewer cables"
+			},
+			"link": "https://en.wikipedia.org/wiki/All-in-one_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "All-in-one computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mini-pc",
+			"label": "Mini PC",
+			"wikidata": "Q185330",
+			"aliases": [
+				"Nettop"
+			],
+			"explain": {
+				"standard": "A small, cheap, low-power desktop meant for basic jobs such as browsing the web and playing video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mini_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Mini PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "home-theater-pc",
+			"label": "Home theater PC",
+			"wikidata": "Q185185",
+			"aliases": [
+				"HTPC",
+				"Media center computer",
+				"Media center PC",
+				"Home theatre PC"
+			],
+			"explain": {
+				"standard": "A PC wired to the living-room TV to play video, photos and music, and sometimes to record programmes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Home_theater_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Home theater PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "keyboard-computer",
+			"label": "Keyboard computer",
+			"wikidata": "Q6398225",
+			"aliases": [
+				"Computer keyboard PC"
+			],
+			"explain": {
+				"standard": "A whole PC except the screen, packed into the same case as the keyboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Keyboard_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Keyboard computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gaming-computer",
+			"label": "Gaming computer",
+			"wikidata": "Q185270",
+			"aliases": [
+				"Gaming PC",
+				"Gaming laptop",
+				"Gaming rig"
+			],
+			"explain": {
+				"standard": "A PC built around a powerful graphics card, a fast processor and quick memory to play demanding games"
+			},
+			"link": "https://en.wikipedia.org/wiki/Gaming_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Gaming computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "multimedia-computer",
+			"label": "Multimedia computer",
+			"wikidata": "Q6934790",
+			"aliases": [
+				"Multimedia PC"
+			],
+			"explain": {
+				"standard": "Tuned for sound, pictures and video; PCs were slow to gain these abilities until the Multimedia PC standards of the early 1990s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Multimedia_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Multimedia computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "portable-computer",
+			"label": "Portable computer",
+			"wikidata": "Q1820120",
+			"aliases": [
+				"Portable PC"
+			],
+			"explain": {
+				"standard": "Made to be carried, with the screen and keyboard attached to the main case and sharing one power plug"
+			},
+			"link": "https://en.wikipedia.org/wiki/Portable_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Portable computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "thin-client",
+			"label": "Thin client",
+			"wikidata": "Q918090",
+			"aliases": [
+				"Network computer",
+				"Zero client"
+			],
+			"explain": {
+				"standard": "A simple, low-power computer that mostly shows a desktop that is really running on a distant server"
+			},
+			"link": "https://en.wikipedia.org/wiki/Thin_client",
+			"facts": {},
+			"lookup": {
+				"wiki": "Thin client"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "internet-appliance",
+			"label": "Internet appliance",
+			"wikidata": "Q2084051",
+			"aliases": [
+				"Web appliance"
+			],
+			"explain": {
+				"standard": "A 1990s gadget whose main job was easy web and email access; the idea has since fallen out of use"
+			},
+			"link": "https://en.wikipedia.org/wiki/Internet_appliance",
+			"facts": {},
+			"lookup": {
+				"wiki": "Internet appliance"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "laptop",
+			"label": "Laptop",
+			"wikidata": "Q3962",
+			"aliases": [
+				"Notebook"
+			],
+			"explain": {
+				"standard": "A portable PC in a clamshell shape, with the screen in the lid and the keyboard in the base"
+			},
+			"link": "https://en.wikipedia.org/wiki/Laptop",
+			"facts": {},
+			"lookup": {
+				"wiki": "Laptop"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "rugged-computer",
+			"label": "Rugged computer",
+			"wikidata": "Q10885285",
+			"aliases": [
+				"Ruggedized computer",
+				"Rugged laptop"
+			],
+			"explain": {
+				"standard": "Designed to keep working reliably through strong vibration, extreme temperatures, wet and dust"
+			},
+			"link": "https://en.wikipedia.org/wiki/Rugged_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Rugged computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ultrabook",
+			"label": "Ultrabook",
+			"wikidata": "Q2477770",
+			"aliases": [],
+			"explain": {
+				"standard": "A premium thin-and-light laptop class launched in 2011, whose name is an Intel trademark"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ultrabook",
+			"facts": {
+				"year": 2011
+			},
+			"lookup": {
+				"wiki": "Ultrabook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "chromebook",
+			"label": "Chromebook",
+			"wikidata": "Q861508",
+			"aliases": [],
+			"explain": {
+				"standard": "A laptop that runs one of Google's own operating systems rather than Windows or macOS"
+			},
+			"link": "https://en.wikipedia.org/wiki/Chromebook",
+			"facts": {},
+			"lookup": {
+				"wiki": "Chromebook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "subnotebook",
+			"label": "Subnotebook",
+			"wikidata": "Q1115655",
+			"aliases": [
+				"Ultraportable",
+				"Mini notebook",
+				"Mini laptop"
+			],
+			"explain": {
+				"standard": "A laptop smaller and lighter than a normal notebook, also sold as an ultraportable"
+			},
+			"link": "https://en.wikipedia.org/wiki/Subnotebook",
+			"facts": {},
+			"lookup": {
+				"wiki": "Subnotebook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smartbook",
+			"label": "Smartbook",
+			"wikidata": "Q1352071",
+			"aliases": [],
+			"explain": {
+				"standard": "A short-lived 2009 to 2010 cross between a smartphone and a netbook, pitched on all-day battery life"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smartbook",
+			"facts": {
+				"year": 2009
+			},
+			"lookup": {
+				"wiki": "Smartbook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "netbook",
+			"label": "Netbook",
+			"wikidata": "Q178470",
+			"aliases": [],
+			"explain": {
+				"standard": "A small, cheap laptop that sold in the years around 2010, made mostly for getting online"
+			},
+			"link": "https://en.wikipedia.org/wiki/Netbook",
+			"facts": {},
+			"lookup": {
+				"wiki": "Netbook"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "tablet",
+			"label": "Tablet",
+			"wikidata": "Q155972",
+			"aliases": [
+				"Tablet PC",
+				"Slate"
+			],
+			"explain": {
+				"standard": "A thin, flat touchscreen computer with a rechargeable battery, used by finger or stylus instead of a mouse and keyboard"
+			},
+			"link": "https://en.wikipedia.org/wiki/Tablet_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Tablet computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smartphone",
+			"label": "Smartphone",
+			"wikidata": "Q22645",
+			"aliases": [
+				"Phone",
+				"Cell phone",
+				"Mobile phone"
+			],
+			"explain": {
+				"standard": "A phone with a touchscreen and enough computing power to run apps, browse the web and play video"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smartphone",
+			"facts": {},
+			"lookup": {
+				"wiki": "Smartphone"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ultra-mobile-pc",
+			"label": "Ultra-mobile PC",
+			"wikidata": "Q621681",
+			"aliases": [
+				"UMPC",
+				"Ultra mobile personal computer"
+			],
+			"explain": {
+				"standard": "A small touchscreen PC, smaller than a subnotebook, laid out as a standard in 2006 by Microsoft and Intel"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ultra-mobile_PC",
+			"facts": {
+				"year": 2006
+			},
+			"lookup": {
+				"wiki": "Ultra-mobile PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pocket-pc",
+			"label": "Pocket PC",
+			"wikidata": "Q29758",
+			"aliases": [],
+			"explain": {
+				"standard": "Microsoft's name, from 2000, for pocket-sized organiser computers that ran Windows Mobile"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pocket_PC",
+			"facts": {
+				"year": 2000
+			},
+			"lookup": {
+				"wiki": "Pocket PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "handheld-pc",
+			"label": "Handheld PC",
+			"wikidata": "Q1211386",
+			"aliases": [
+				"Handheld computer"
+			],
+			"explain": {
+				"standard": "A small clamshell computer with a laptop-style keyboard; palmtops and PDAs were close cousins"
+			},
+			"link": "https://en.wikipedia.org/wiki/Handheld_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Handheld PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pocket-computer",
+			"label": "Pocket computer",
+			"wikidata": "Q206190",
+			"aliases": [],
+			"explain": {
+				"standard": "Small enough to stash in a pocket, with a short display and a calculator-style keypad"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pocket_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Pocket computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "palmtop-pc",
+			"label": "Palmtop PC",
+			"wikidata": "Q10615499",
+			"aliases": [
+				"Palmtop"
+			],
+			"explain": {
+				"standard": "An obsolete clamshell computer about the size of a pocket calculator, with its own keyboard and screen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Palmtop_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Palmtop PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pda",
+			"label": "Personal digital assistant",
+			"wikidata": "Q162768",
+			"aliases": [
+				"PDA"
+			],
+			"explain": {
+				"standard": "A handheld organiser of the 1990s and 2000s that smartphones and tablets mostly replaced by the early 2010s"
+			},
+			"link": "https://en.wikipedia.org/wiki/Personal_digital_assistant",
+			"facts": {},
+			"lookup": {
+				"wiki": "Personal digital assistant"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wearable-computer",
+			"label": "Wearable computer",
+			"wikidata": "Q1334829",
+			"aliases": [
+				"Body-borne computer"
+			],
+			"explain": {
+				"standard": "Any computer you wear, and the term can stretch to cover even ordinary wristwatches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wearable_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Wearable computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smartwatch",
+			"label": "Smartwatch",
+			"wikidata": "Q5362345",
+			"aliases": [],
+			"explain": {
+				"standard": "A wristwatch-style wearable that mostly relies on apps on a connected phone for its core functions"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smartwatch",
+			"facts": {},
+			"lookup": {
+				"wiki": "Smartwatch"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "smartglasses",
+			"label": "Smartglasses",
+			"wikidata": "Q15978715",
+			"aliases": [],
+			"explain": {
+				"standard": "Head-worn computers, many of which add information alongside what the wearer sees"
+			},
+			"link": "https://en.wikipedia.org/wiki/Smartglasses",
+			"facts": {},
+			"lookup": {
+				"wiki": "Smartglasses"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "single-board-computer",
+			"label": "Single-board computer",
+			"wikidata": "Q944780",
+			"aliases": [
+				"SBC"
+			],
+			"explain": {
+				"standard": "A complete computer on one circuit board, often used for teaching, for demonstrations or to control other equipment"
+			},
+			"link": "https://en.wikipedia.org/wiki/Single-board_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Single-board computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plug-computer",
+			"label": "Plug computer",
+			"wikidata": "Q1766402",
+			"aliases": [],
+			"explain": {
+				"standard": "A compact computer whose case holds the wall plug itself, so it plugs straight into the socket"
+			},
+			"link": "https://en.wikipedia.org/wiki/Plug_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Plug computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stick-pc",
+			"label": "Stick PC",
+			"wikidata": "Q3359592",
+			"aliases": [
+				"PC on a stick",
+				"Computer stick"
+			],
+			"explain": {
+				"standard": "A computer the size of a stick that plugs straight into a TV's HDMI port"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stick_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Stick PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "plc",
+			"label": "Programmable logic controller",
+			"wikidata": "Q188674",
+			"aliases": [
+				"PLC",
+				"Programmable controller"
+			],
+			"explain": {
+				"standard": "A toughened industrial computer that runs assembly lines, machines and robots"
+			},
+			"link": "https://en.wikipedia.org/wiki/Programmable_logic_controller",
+			"facts": {},
+			"lookup": {
+				"wiki": "Programmable logic controller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microcontroller",
+			"label": "Microcontroller",
+			"wikidata": "Q165678",
+			"aliases": [
+				"MCU",
+				"Microcontroller unit"
+			],
+			"explain": {
+				"standard": "A tiny computer on a single chip, with its own memory, found inside engine controls, remote controls, toys and power tools"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microcontroller",
+			"facts": {},
+			"lookup": {
+				"wiki": "Microcontroller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "embedded-computer",
+			"label": "Embedded computer",
+			"wikidata": "Q193040",
+			"aliases": [
+				"Embedded system"
+			],
+			"explain": {
+				"standard": "A computer hidden inside a larger machine, such as a washing machine, where it has one dedicated function"
+			},
+			"link": "https://en.wikipedia.org/wiki/Embedded_system",
+			"facts": {},
+			"lookup": {
+				"wiki": "Embedded system"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "information-appliance",
+			"label": "Information appliance",
+			"wikidata": "Q1067263",
+			"aliases": [],
+			"explain": {
+				"standard": "A gadget built to do one easy task such as playing music or taking photos, rather than everything"
+			},
+			"link": "https://en.wikipedia.org/wiki/Information_appliance",
+			"facts": {},
+			"lookup": {
+				"wiki": "Information appliance"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "video-game-console",
+			"label": "Video game console",
+			"wikidata": "Q8076",
+			"aliases": [
+				"Game console",
+				"Games console",
+				"Gaming console",
+				"Console"
+			],
+			"explain": {
+				"standard": "A computer built just for play, connected to a TV or with its own screen and used with a controller"
+			},
+			"link": "https://en.wikipedia.org/wiki/Video_game_console",
+			"facts": {},
+			"lookup": {
+				"wiki": "Video game console"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "handheld-game-console",
+			"label": "Handheld game console",
+			"wikidata": "Q941818",
+			"aliases": [
+				"Handheld console",
+				"Portable console"
+			],
+			"explain": {
+				"standard": "A console with screen, controls and speakers all in one unit that you can carry around"
+			},
+			"link": "https://en.wikipedia.org/wiki/Handheld_game_console",
+			"facts": {},
+			"lookup": {
+				"wiki": "Handheld game console"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "programmable-calculator",
+			"label": "Programmable calculator",
+			"wikidata": "Q493179",
+			"aliases": [],
+			"explain": {
+				"standard": "A calculator that can run a stored list of steps; most could in theory compute anything a full computer can"
+			},
+			"link": "https://en.wikipedia.org/wiki/Programmable_calculator",
+			"facts": {},
+			"lookup": {
+				"wiki": "Programmable calculator"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "carputer",
+			"label": "Carputer",
+			"wikidata": "Q1035246",
+			"aliases": [
+				"In-car computer",
+				"Car computer"
+			],
+			"explain": {
+				"standard": "A computer made for cars, compact and low-power; the first, from Clarion, appeared in December 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/Carputer",
+			"facts": {
+				"year": 1998
+			},
+			"lookup": {
+				"wiki": "Carputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "analog-computer",
+			"label": "Analog computer",
+			"wikidata": "Q63759",
+			"aliases": [
+				"Analogue computer"
+			],
+			"explain": {
+				"standard": "Models a problem with physical quantities such as voltage, motion or fluid pressure instead of with numbers"
+			},
+			"link": "https://en.wikipedia.org/wiki/Analog_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Analog computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "hybrid-computer",
+			"label": "Hybrid computer",
+			"wikidata": "Q1341206",
+			"aliases": [],
+			"explain": {
+				"standard": "Mixes two kinds: a digital part to control the job and an analog part to solve hard equations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Hybrid_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Hybrid computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "quantum-computer",
+			"label": "Quantum computer",
+			"wikidata": "Q17995793",
+			"aliases": [
+				"Quantum computing"
+			],
+			"explain": {
+				"standard": "Processes information using quantum states, and may finish some calculations far faster than an ordinary computer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Quantum_computing",
+			"facts": {},
+			"lookup": {
+				"wiki": "Quantum computing"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "public-computer",
+			"label": "Public computer",
+			"wikidata": "Q3407457",
+			"aliases": [
+				"Library computer",
+				"Kiosk"
+			],
+			"explain": {
+				"standard": "Sits in a library, school or other public place and is locked down so visitors cannot install software or change settings"
+			},
+			"link": "https://en.wikipedia.org/wiki/Public_computer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Public computer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "panel-pc",
+			"label": "Panel PC",
+			"wikidata": "Q1118405",
+			"aliases": [
+				"Panel computer",
+				"Touch panel PC"
+			],
+			"explain": {
+				"standard": "An industrial computer built into its own monitor, so the whole thing mounts like a display"
+			},
+			"link": "https://en.wikipedia.org/wiki/Panel_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Panel PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "industrial-pc",
+			"label": "Industrial PC",
+			"wikidata": "Q263945",
+			"aliases": [
+				"Industrial computer"
+			],
+			"explain": {
+				"standard": "A computer for factories, built to higher dependability standards than consumer machines"
+			},
+			"link": "https://en.wikipedia.org/wiki/Industrial_PC",
+			"facts": {},
+			"lookup": {
+				"wiki": "Industrial PC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "minisupercomputer",
+			"label": "Minisupercomputer",
+			"wikidata": "Q2071634",
+			"aliases": [],
+			"explain": {
+				"standard": "A short-lived mid-1980s class of cheaper machines for departments, mixing vector processing with a few processors"
+			},
+			"link": "https://en.wikipedia.org/wiki/Minisupercomputer",
+			"facts": {},
+			"lookup": {
+				"wiki": "Minisupercomputer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": []
+}

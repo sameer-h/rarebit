@@ -1,0 +1,2268 @@
+{
+	"id": "payment-services",
+	"title": "Online payment services",
+	"rule": "curated",
+	"scope": "A service is an answer if its own English Wikipedia article calls it a payment service, digital wallet, mobile payment system, payment gateway or processor, or money-transfer service that people or businesses use to pay or get paid, or if English Wikipedia's list of online payment service providers names it and its own article agrees, whether or not it still runs; banks and neobanks, card networks and card brands, cryptocurrencies and crypto exchanges, terminal makers, the back-office networks between banks and companies that only own such a service do not count.",
+	"sources": [
+		"wikidata",
+		"wikipedia-en"
+	],
+	"asOf": "2026-12-19",
+	"reviewBy": "2027-12-19",
+	"entities": [
+		{
+			"id": "paypal",
+			"label": "PayPal",
+			"wikidata": "Q483959",
+			"aliases": [],
+			"explain": {
+				"standard": "Formed in 2000 when Confinity and X.com merged; eBay bought it in 2002, when more than 70 percent of eBay auctions already accepted it"
+			},
+			"link": "https://en.wikipedia.org/wiki/PayPal",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "PayPal"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-pay",
+			"label": "Apple Pay",
+			"wikidata": "Q18010990",
+			"aliases": [
+				"Apple Cash"
+			],
+			"explain": {
+				"standard": "Lets an iPhone or Apple Watch stand in for a bank card at a contactless till, using a secure chip inside the device"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Pay",
+			"facts": {
+				"year": 2014,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "apple-wallet",
+			"label": "Apple Wallet",
+			"wikidata": "Q603337",
+			"aliases": [
+				"Passbook"
+			],
+			"explain": {
+				"standard": "The iPhone app that holds boarding passes, tickets and ID cards alongside the bank cards used with Apple Pay"
+			},
+			"link": "https://en.wikipedia.org/wiki/Apple_Wallet",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Apple Wallet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-pay",
+			"label": "Google Pay",
+			"wikidata": "Q19834616",
+			"aliases": [
+				"GPay",
+				"Android Pay"
+			],
+			"explain": {
+				"standard": "Has gone by three names since 2011, Google Wallet, then Android Pay, then Google Pay, and now also works on the web in Chrome"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Pay_(payment_method)",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Google Pay (payment method)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-wallet",
+			"label": "Google Wallet",
+			"wikidata": "Q111988573",
+			"aliases": [],
+			"explain": {
+				"standard": "Google's 2022 wallet app, which took over from Google Pay in the United States and later reached iPhones too"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Wallet",
+			"facts": {
+				"year": 2022,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Google Wallet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samsung-pay",
+			"label": "Samsung Pay",
+			"wikidata": "Q22328294",
+			"aliases": [],
+			"explain": {
+				"standard": "Built on technology from LoopPay, a start-up Samsung bought in 2015, and able to pay at card terminals that had no contactless reader"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samsung_Pay",
+			"facts": {
+				"year": 2015,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Samsung Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "samsung-wallet",
+			"label": "Samsung Wallet",
+			"wikidata": "Q112939330",
+			"aliases": [],
+			"explain": {
+				"standard": "Merged Samsung Pay and Samsung Pass into one app, which runs on Samsung's own Galaxy phones and watches"
+			},
+			"link": "https://en.wikipedia.org/wiki/Samsung_Wallet",
+			"facts": {
+				"year": 2022,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Samsung Wallet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "venmo",
+			"label": "Venmo",
+			"wikidata": "Q24839341",
+			"aliases": [],
+			"explain": {
+				"standard": "Built for splitting bills with friends, and doubles as a small social network where public payments appear with emoji"
+			},
+			"link": "https://en.wikipedia.org/wiki/Venmo",
+			"facts": {
+				"year": 2009,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Venmo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cash-app",
+			"label": "Cash App",
+			"wikidata": "Q55633750",
+			"aliases": [
+				"Square Cash"
+			],
+			"explain": {
+				"standard": "Started as Square Cash, and now also lets people buy stocks and bitcoin and file their taxes"
+			},
+			"link": "https://en.wikipedia.org/wiki/Cash_App",
+			"facts": {
+				"year": 2013,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Cash App"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "zelle",
+			"label": "Zelle",
+			"wikidata": "Q22907300",
+			"aliases": [
+				"clearXchange"
+			],
+			"explain": {
+				"standard": "Moves money from one bank account to another within minutes, through the app or website of a participating bank"
+			},
+			"link": "https://en.wikipedia.org/wiki/Zelle",
+			"facts": {
+				"year": 2016,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Zelle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "stripe",
+			"label": "Stripe",
+			"wikidata": "Q7624104",
+			"aliases": [
+				"Stripe Inc"
+			],
+			"explain": {
+				"standard": "Gives websites and apps ready-made code for taking card payments; its founders are Patrick and John Collison"
+			},
+			"link": "https://en.wikipedia.org/wiki/Stripe,_LLC",
+			"facts": {
+				"year": 2009,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Stripe, LLC"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "square-payments",
+			"label": "Square",
+			"wikidata": "Q110933691",
+			"aliases": [],
+			"explain": {
+				"standard": "A till system for shops that takes card payments and also handles bookings, stock and staff shifts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Square_(financial_services)",
+			"facts": {
+				"year": 2009,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Square (financial services)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "amazon-pay",
+			"label": "Amazon Pay",
+			"wikidata": "Q4740864",
+			"aliases": [
+				"Amazon Payments"
+			],
+			"explain": {
+				"standard": "Lets shoppers check out on other companies' websites with their Amazon login and saved details"
+			},
+			"link": "https://en.wikipedia.org/wiki/Amazon_Pay",
+			"facts": {
+				"year": 2007,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Amazon Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "alipay",
+			"label": "Alipay",
+			"wikidata": "Q493556",
+			"aliases": [
+				"Zhifubao",
+				"支付宝"
+			],
+			"explain": {
+				"standard": "Set up in Hangzhou in 2004 by Alibaba and its founder Jack Ma, and later moved its headquarters to Shanghai"
+			},
+			"link": "https://en.wikipedia.org/wiki/Alipay",
+			"facts": {
+				"year": 2004,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "Alipay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wechat-pay",
+			"label": "WeChat Pay",
+			"wikidata": "Q59426035",
+			"aliases": [
+				"Weixin Pay",
+				"WeChat Wallet"
+			],
+			"explain": {
+				"standard": "A payment feature inside the WeChat chat app, developed by Tencent and operated by Tenpay"
+			},
+			"link": "https://en.wikipedia.org/wiki/WeChat_Pay",
+			"facts": {
+				"year": 2013,
+				"country": "CN"
+			},
+			"lookup": {
+				"wiki": "WeChat Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "shop-pay",
+			"label": "Shop Pay",
+			"wikidata": "Q131418262",
+			"aliases": [
+				"Shopify Pay"
+			],
+			"explain": {
+				"standard": "A one-click checkout from Shopify that remembers a shopper's shipping and billing details across many online stores"
+			},
+			"link": "https://en.wikipedia.org/wiki/Shop_Pay",
+			"facts": {
+				"year": 2017,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Shop Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "klarna",
+			"label": "Klarna",
+			"wikidata": "Q1165072",
+			"aliases": [],
+			"explain": {
+				"standard": "Swedish firm from Stockholm whose products let shoppers spread the cost of a purchase over several payments"
+			},
+			"link": "https://en.wikipedia.org/wiki/Klarna",
+			"facts": {
+				"year": 2005,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Klarna"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "afterpay",
+			"label": "Afterpay",
+			"wikidata": "Q55639119",
+			"aliases": [],
+			"explain": {
+				"standard": "Australian pay-later service whose founders are Nick Molnar and Anthony Eisen"
+			},
+			"link": "https://en.wikipedia.org/wiki/Afterpay",
+			"facts": {
+				"year": 2014,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "Afterpay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sezzle",
+			"label": "Sezzle",
+			"wikidata": "Q85800542",
+			"aliases": [],
+			"explain": {
+				"standard": "Offers interest-free instalment plans at selected online stores, from a base in Minneapolis"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sezzle",
+			"facts": {
+				"year": 2016,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Sezzle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "affirm",
+			"label": "Affirm",
+			"wikidata": "Q65085822",
+			"aliases": [],
+			"explain": {
+				"standard": "A point-of-sale lender for pay-over-time purchases, whose founder Max Levchin also co-founded PayPal"
+			},
+			"link": "https://en.wikipedia.org/wiki/Affirm_Holdings",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Affirm Holdings"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "adyen",
+			"label": "Adyen",
+			"wikidata": "Q4686934",
+			"aliases": [],
+			"explain": {
+				"standard": "Amsterdam company that handles online, app and in-store payments for businesses, founded in 2006"
+			},
+			"link": "https://en.wikipedia.org/wiki/Adyen",
+			"facts": {
+				"year": 2006,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "Adyen"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "braintree",
+			"label": "Braintree",
+			"wikidata": "Q4955939",
+			"aliases": [
+				"Braintree Payments"
+			],
+			"explain": {
+				"standard": "Supplied payment systems to online companies' sites and apps, and was bought by PayPal in September 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Braintree_(company)",
+			"facts": {
+				"year": 2007,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Braintree (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "authorize-net",
+			"label": "Authorize.Net",
+			"wikidata": "Q4034612",
+			"aliases": [],
+			"explain": {
+				"standard": "A payment gateway started in American Fork, Utah, that lets a website accept credit card and electronic cheque payments"
+			},
+			"link": "https://en.wikipedia.org/wiki/Authorize.Net",
+			"facts": {
+				"year": 1996,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Authorize.Net"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "skrill",
+			"label": "Skrill",
+			"wikidata": "Q311277",
+			"aliases": [
+				"Moneybookers"
+			],
+			"explain": {
+				"standard": "A digital wallet whose balance can pay merchants or other users, or be converted into cryptocurrency"
+			},
+			"link": "https://en.wikipedia.org/wiki/Skrill",
+			"facts": {
+				"year": 2001,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Skrill"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "neteller",
+			"label": "Neteller",
+			"wikidata": "Q1978592",
+			"aliases": [],
+			"explain": {
+				"standard": "Born in Canada in 1999 and based on the Isle of Man from 2004; used to fund trading and gambling accounts"
+			},
+			"link": "https://en.wikipedia.org/wiki/Neteller",
+			"facts": {
+				"year": 1999,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Neteller"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paysafecard",
+			"label": "paysafecard",
+			"wikidata": "Q580428",
+			"aliases": [],
+			"explain": {
+				"standard": "A prepaid voucher system for paying online without giving out personal financial details"
+			},
+			"link": "https://en.wikipedia.org/wiki/PaysafeCard",
+			"facts": {
+				"year": 2000,
+				"country": "AT"
+			},
+			"lookup": {
+				"wiki": "PaysafeCard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "payoneer",
+			"label": "Payoneer",
+			"wikidata": "Q7156870",
+			"aliases": [],
+			"explain": {
+				"standard": "Online money transfer and payment service, founded by Yuval Tal, that also offers customers working capital"
+			},
+			"link": "https://en.wikipedia.org/wiki/Payoneer",
+			"facts": {
+				"year": 2005,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Payoneer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wise",
+			"label": "Wise",
+			"wikidata": "Q7833987",
+			"aliases": [
+				"TransferWise"
+			],
+			"explain": {
+				"standard": "Started as TransferWise in 2011, founded by Taavet Hinrikus and Kristo Käärmann for sending money across borders"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wise_(company)",
+			"facts": {
+				"year": 2011,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Wise (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "worldremit",
+			"label": "WorldRemit",
+			"wikidata": "Q22909828",
+			"aliases": [],
+			"explain": {
+				"standard": "Digital remittance firm founded in 2010 that sends money abroad in more than 70 currencies"
+			},
+			"link": "https://en.wikipedia.org/wiki/WorldRemit",
+			"facts": {
+				"year": 2010,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "WorldRemit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "remitly",
+			"label": "Remitly",
+			"wikidata": "Q65073425",
+			"aliases": [],
+			"explain": {
+				"standard": "Seattle service for sending money to over 170 countries, founded in 2011 and listed on Nasdaq in September 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Remitly",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Remitly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ofx",
+			"label": "OFX",
+			"wikidata": "Q7116403",
+			"aliases": [
+				"OzForex"
+			],
+			"explain": {
+				"standard": "Sydney firm that sells international payments and foreign exchange, and is listed on the Australian stock exchange"
+			},
+			"link": "https://en.wikipedia.org/wiki/OFX_(company)",
+			"facts": {
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "OFX (company)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "webmoney",
+			"label": "WebMoney",
+			"wikidata": "Q2344958",
+			"aliases": [],
+			"explain": {
+				"standard": "Online settlement system set up in Moscow in 1998, reporting 45 million registered accounts by early 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/WebMoney",
+			"facts": {
+				"year": 1998,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "WebMoney"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "qiwi",
+			"label": "Qiwi",
+			"wikidata": "Q4047736",
+			"aliases": [
+				"QIWI Wallet"
+			],
+			"explain": {
+				"standard": "Russian payment firm whose group also ran QIWI Bank and the CONTACT money transfer system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Qiwi",
+			"facts": {
+				"year": 2007,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Qiwi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "yoomoney",
+			"label": "YooMoney",
+			"wikidata": "Q4537973",
+			"aliases": [
+				"Yandex Money",
+				"ЮMoney"
+			],
+			"explain": {
+				"standard": "Russian e-commerce payment system that was called Yandex.Money until it was renamed"
+			},
+			"link": "https://en.wikipedia.org/wiki/YooMoney",
+			"facts": {
+				"year": 2002,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "YooMoney"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paytm",
+			"label": "Paytm",
+			"wikidata": "Q19757718",
+			"aliases": [],
+			"explain": {
+				"standard": "Indian firm founded by Vijay Shekhar Sharma, known for QR code payments in shops and its Soundbox device"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paytm",
+			"facts": {
+				"year": 2010,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Paytm"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "phonepe",
+			"label": "PhonePe",
+			"wikidata": "Q30324297",
+			"aliases": [],
+			"explain": {
+				"standard": "An Indian app built on the Unified Payments Interface, which went live for the app in August 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/PhonePe",
+			"facts": {
+				"year": 2015,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "PhonePe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bhim",
+			"label": "BHIM",
+			"wikidata": "Q28102528",
+			"aliases": [
+				"BHIM UPI"
+			],
+			"explain": {
+				"standard": "Payment app released on 30 December 2016 by India's NPCI to push cashless payments straight through banks"
+			},
+			"link": "https://en.wikipedia.org/wiki/BHIM",
+			"facts": {
+				"year": 2016,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "BHIM"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mobikwik",
+			"label": "MobiKwik",
+			"wikidata": "Q18390821",
+			"aliases": [],
+			"explain": {
+				"standard": "Mobile-phone payment system and digital wallet from Gurugram, founded in 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/MobiKwik",
+			"facts": {
+				"year": 2009,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "MobiKwik"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "freecharge",
+			"label": "Freecharge",
+			"wikidata": "Q17053129",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets users pay electricity, gas and phone bills and top up mobile, broadband and metro cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Freecharge",
+			"facts": {
+				"year": 2010,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Freecharge"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "m-pesa",
+			"label": "M-Pesa",
+			"wikidata": "Q252382",
+			"aliases": [],
+			"explain": {
+				"standard": "Phone-based money transfer launched by Safaricom and Vodafone in Kenya, later spreading to Tanzania, Egypt and others"
+			},
+			"link": "https://en.wikipedia.org/wiki/M-PESA",
+			"facts": {
+				"year": 2007,
+				"country": "KE"
+			},
+			"lookup": {
+				"wiki": "M-PESA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bkash",
+			"label": "bKash",
+			"wikidata": "Q16346003",
+			"aliases": [],
+			"explain": {
+				"standard": "Bangladeshi mobile financial service that began as a venture between BRAC Bank and Money in Motion"
+			},
+			"link": "https://en.wikipedia.org/wiki/BKash",
+			"facts": {
+				"year": 2011,
+				"country": "BD"
+			},
+			"lookup": {
+				"wiki": "BKash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nagad",
+			"label": "Nagad",
+			"wikidata": "Q63293923",
+			"aliases": [],
+			"explain": {
+				"standard": "Bangladeshi mobile money service that operates under the authority of the country's Post Office, started in 2019"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nagad",
+			"facts": {
+				"year": 2019,
+				"country": "BD"
+			},
+			"lookup": {
+				"wiki": "Nagad"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "easypaisa",
+			"label": "Easypaisa",
+			"wikidata": "Q65089529",
+			"aliases": [],
+			"explain": {
+				"standard": "Pakistani mobile wallet and branchless banking service from Karachi, which started in October 2009"
+			},
+			"link": "https://en.wikipedia.org/wiki/Easypaisa",
+			"facts": {
+				"year": 2009,
+				"country": "PK"
+			},
+			"lookup": {
+				"wiki": "Easypaisa"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "jazzcash",
+			"label": "JazzCash",
+			"wikidata": "Q65090336",
+			"aliases": [
+				"MobiCash"
+			],
+			"explain": {
+				"standard": "Pakistani mobile wallet that launched as MobiCash from Mobilink in 2012 and was renamed in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/JazzCash",
+			"facts": {
+				"year": 2012,
+				"country": "PK"
+			},
+			"lookup": {
+				"wiki": "JazzCash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gcash",
+			"label": "GCash",
+			"wikidata": "Q107299057",
+			"aliases": [],
+			"explain": {
+				"standard": "Philippine mobile wallet run by Mynt through its subsidiary G-Xchange"
+			},
+			"link": "https://en.wikipedia.org/wiki/GCash",
+			"facts": {
+				"country": "PH"
+			},
+			"lookup": {
+				"wiki": "GCash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "kakao-pay",
+			"label": "Kakao Pay",
+			"wikidata": "Q47490015",
+			"aliases": [],
+			"explain": {
+				"standard": "A wallet from the Korean messaging firm Kakao, paying by contactless NFC or QR code"
+			},
+			"link": "https://en.wikipedia.org/wiki/Kakao_Pay",
+			"facts": {
+				"year": 2014,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "Kakao Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "naver-pay",
+			"label": "Naver Pay",
+			"wikidata": "Q24861593",
+			"aliases": [
+				"Npay"
+			],
+			"explain": {
+				"standard": "Korean payment service launched in 2015, after Line Pay from Naver's Japanese subsidiary in 2014"
+			},
+			"link": "https://en.wikipedia.org/wiki/NAVER_Pay",
+			"facts": {
+				"year": 2015,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "NAVER Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paypay",
+			"label": "PayPay",
+			"wikidata": "Q138665460",
+			"aliases": [],
+			"explain": {
+				"standard": "Japanese payment app created in 2018 by SoftBank and Yahoo Japan together"
+			},
+			"link": "https://en.wikipedia.org/wiki/PayPay",
+			"facts": {
+				"year": 2018,
+				"country": "JP"
+			},
+			"lookup": {
+				"wiki": "PayPay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "twint",
+			"label": "TWINT",
+			"wikidata": "Q24650488",
+			"aliases": [],
+			"explain": {
+				"standard": "Swiss payment app developed from 2014 and rolled out across the whole country in 2017"
+			},
+			"link": "https://en.wikipedia.org/wiki/TWINT",
+			"facts": {
+				"year": 2014,
+				"country": "CH"
+			},
+			"lookup": {
+				"wiki": "TWINT"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "swish",
+			"label": "Swish",
+			"wikidata": "Q7658819",
+			"aliases": [],
+			"explain": {
+				"standard": "Sweden's phone payment system, launched by six large banks working with the central bank"
+			},
+			"link": "https://en.wikipedia.org/wiki/Swish_(payment)",
+			"facts": {
+				"year": 2012,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Swish (payment)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "vipps",
+			"label": "Vipps",
+			"wikidata": "Q21750286",
+			"aliases": [],
+			"explain": {
+				"standard": "Norwegian payment app that passed a million users within months of its 2015 release, open to customers of any Norwegian bank"
+			},
+			"link": "https://en.wikipedia.org/wiki/Vipps",
+			"facts": {
+				"year": 2015,
+				"country": "NO"
+			},
+			"lookup": {
+				"wiki": "Vipps"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mobilepay",
+			"label": "MobilePay",
+			"wikidata": "Q16324144",
+			"aliases": [],
+			"explain": {
+				"standard": "Introduced by Danske Bank in 2013 for Denmark and Finland, and later used by every bank in Denmark"
+			},
+			"link": "https://en.wikipedia.org/wiki/MobilePay",
+			"facts": {
+				"year": 2013,
+				"country": "DK"
+			},
+			"lookup": {
+				"wiki": "MobilePay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bizum",
+			"label": "Bizum",
+			"wikidata": "Q66106225",
+			"aliases": [],
+			"explain": {
+				"standard": "Payment service started in 2016 as a project of the Spanish banking system"
+			},
+			"link": "https://en.wikipedia.org/wiki/Bizum",
+			"facts": {
+				"year": 2016,
+				"country": "ES"
+			},
+			"lookup": {
+				"wiki": "Bizum"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "blik",
+			"label": "BLIK",
+			"wikidata": "Q56342689",
+			"aliases": [],
+			"explain": {
+				"standard": "Poland's phone payment system, run by Polski Standard Płatności and live since February 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Blik",
+			"facts": {
+				"year": 2015,
+				"country": "PL"
+			},
+			"lookup": {
+				"wiki": "Blik"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wero",
+			"label": "Wero",
+			"wikidata": "Q126889122",
+			"aliases": [],
+			"explain": {
+				"standard": "European wallet from the European Payments Initiative, first live in Germany in July 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wero",
+			"facts": {
+				"year": 2024,
+				"country": "BE"
+			},
+			"lookup": {
+				"wiki": "Wero"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "payconiq",
+			"label": "Payconiq",
+			"wikidata": "Q30666440",
+			"aliases": [],
+			"explain": {
+				"standard": "Mobile payment app that began as an ING incubator project and launched in Belgium in 2015, later joined by the banks KBC and Belfius"
+			},
+			"link": "https://en.wikipedia.org/wiki/Payconiq",
+			"facts": {
+				"year": 2015,
+				"country": "LU"
+			},
+			"lookup": {
+				"wiki": "Payconiq"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paym",
+			"label": "Paym",
+			"wikidata": "Q17020299",
+			"aliases": [],
+			"explain": {
+				"standard": "British banks' scheme that let people receive money using just a mobile phone number, closed in March 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paym",
+			"facts": {
+				"year": 2014,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Paym"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pingit",
+			"label": "Pingit",
+			"wikidata": "Q4859974",
+			"aliases": [
+				"Barclays Pingit"
+			],
+			"explain": {
+				"standard": "Barclays' phone payment service, which sent money between people from 2012 until Barclays closed it in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pingit",
+			"facts": {
+				"year": 2012,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Pingit"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "touch-n-go-ewallet",
+			"label": "Touch 'n Go eWallet",
+			"wikidata": "Q94692473",
+			"aliases": [
+				"Touch n Go",
+				"TNG eWallet"
+			],
+			"explain": {
+				"standard": "Malaysian wallet launched in 2017 together with Ant Financial, paying by QR code at over 280,000 points"
+			},
+			"link": "https://en.wikipedia.org/wiki/Touch_'n_Go_eWallet",
+			"facts": {
+				"year": 2017,
+				"country": "MY"
+			},
+			"lookup": {
+				"wiki": "Touch 'n Go eWallet"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "truemoney",
+			"label": "TrueMoney",
+			"wikidata": "Q20984369",
+			"aliases": [],
+			"explain": {
+				"standard": "Payment brand from Thailand's True Corporation, with a wallet, a cash card and kiosks, offering e-payment services across Southeast Asia"
+			},
+			"link": "https://en.wikipedia.org/wiki/TrueMoney",
+			"facts": {
+				"year": 2003,
+				"country": "TH"
+			},
+			"lookup": {
+				"wiki": "TrueMoney"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paynow",
+			"label": "PayNow",
+			"wikidata": "Q113685751",
+			"aliases": [],
+			"explain": {
+				"standard": "Singapore's near-instant bank-to-bank transfer system, developed by the Association of Banks in Singapore"
+			},
+			"link": "https://en.wikipedia.org/wiki/PayNow",
+			"facts": {
+				"country": "SG"
+			},
+			"lookup": {
+				"wiki": "PayNow"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "payme",
+			"label": "PayMe",
+			"wikidata": "Q55629302",
+			"aliases": [],
+			"explain": {
+				"standard": "HSBC's phone payment app for Hong Kong, which needs a local phone number and a local bank"
+			},
+			"link": "https://en.wikipedia.org/wiki/PayMe",
+			"facts": {
+				"year": 2017,
+				"country": "HK"
+			},
+			"lookup": {
+				"wiki": "PayMe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sberpay",
+			"label": "SberPay",
+			"wikidata": "Q120281616",
+			"aliases": [],
+			"explain": {
+				"standard": "Russian contactless phone payment service built to work with Mir cards over NFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/SberPay",
+			"facts": {
+				"year": 2020,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "SberPay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "mir-pay",
+			"label": "Mir Pay",
+			"wikidata": "Q59874194",
+			"aliases": [],
+			"explain": {
+				"standard": "Russian contactless phone payment app, made only for Android, released in March 2019 by the country's National Payment Card System"
+			},
+			"link": "https://en.wikipedia.org/wiki/Mir_Pay",
+			"facts": {
+				"year": 2019,
+				"country": "RU"
+			},
+			"lookup": {
+				"wiki": "Mir Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "orange-money",
+			"label": "Orange Money",
+			"wikidata": "Q16668220",
+			"aliases": [],
+			"explain": {
+				"standard": "Mobile-phone money service of the telecom firm Orange, used across its African affiliates to move money and buy airtime"
+			},
+			"link": "https://en.wikipedia.org/wiki/Orange_Money",
+			"facts": {
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Orange Money"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "boku",
+			"label": "Boku",
+			"wikidata": "Q4836201",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets businesses collect online payments by charging the customer's phone bill, as well as through mobile wallets"
+			},
+			"link": "https://en.wikipedia.org/wiki/Boku,_Inc.",
+			"facts": {
+				"year": 2009,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Boku, Inc."
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paymentwall",
+			"label": "Paymentwall",
+			"wikidata": "Q17074363",
+			"aliases": [],
+			"explain": {
+				"standard": "Payment provider for games, software, travel and online shops, founded in 2010 in San Francisco"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paymentwall",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Paymentwall"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "dwolla",
+			"label": "Dwolla",
+			"wikidata": "Q5318305",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in Iowa and open only in the United States, it connects businesses to bank-to-bank transfer networks"
+			},
+			"link": "https://en.wikipedia.org/wiki/Dwolla",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Dwolla"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wepay",
+			"label": "WePay",
+			"wikidata": "Q7977212",
+			"aliases": [],
+			"explain": {
+				"standard": "Founded in Boston in 2008 to give crowdfunding sites, marketplaces and software platforms a built-in way to take payments"
+			},
+			"link": "https://en.wikipedia.org/wiki/WePay",
+			"facts": {
+				"year": 2008,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "WePay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "checkout-com",
+			"label": "Checkout.com",
+			"wikidata": "Q110815500",
+			"aliases": [
+				"Opus Payments"
+			],
+			"explain": {
+				"standard": "London payments company, once called Opus Payments, that processes payments for big clients in online shopping, tech and media"
+			},
+			"link": "https://en.wikipedia.org/wiki/Checkout.com",
+			"facts": {
+				"year": 2009,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Checkout.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "worldline",
+			"label": "Worldline",
+			"wikidata": "Q2869596",
+			"aliases": [],
+			"explain": {
+				"standard": "French payment processor whose history goes back to 1972"
+			},
+			"link": "https://en.wikipedia.org/wiki/Worldline_SA",
+			"facts": {
+				"year": 1972,
+				"country": "FR"
+			},
+			"lookup": {
+				"wiki": "Worldline SA"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nexi",
+			"label": "Nexi",
+			"wikidata": "Q3803598",
+			"aliases": [],
+			"explain": {
+				"standard": "Italian payments company that began in 1939 as the Central Institute of the Popular Banks of Italy"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nexi",
+			"facts": {
+				"year": 1939,
+				"country": "IT"
+			},
+			"lookup": {
+				"wiki": "Nexi"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "nuvei",
+			"label": "Nuvei",
+			"wikidata": "Q47508523",
+			"aliases": [
+				"Pivotal Payments"
+			],
+			"explain": {
+				"standard": "Montreal payment processor, formerly Pivotal Payments, which listed in Toronto in 2020 and on Nasdaq in 2021"
+			},
+			"link": "https://en.wikipedia.org/wiki/Nuvei",
+			"facts": {
+				"year": 2003,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Nuvei"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paysafe",
+			"label": "Paysafe",
+			"wikidata": "Q1977666",
+			"aliases": [
+				"Paysafe Group"
+			],
+			"explain": {
+				"standard": "Online payments group based in the UK, behind Neteller, Skrill and paysafecard, with particular experience in online entertainment"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paysafe",
+			"facts": {
+				"year": 1996,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Paysafe"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "trustly",
+			"label": "Trustly",
+			"wikidata": "Q18449475",
+			"aliases": [],
+			"explain": {
+				"standard": "Swedish firm built on open banking, letting customers pay straight from their bank accounts instead of with cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/Trustly",
+			"facts": {
+				"year": 2008,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Trustly"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "payu",
+			"label": "PayU",
+			"wikidata": "Q55641405",
+			"aliases": [],
+			"explain": {
+				"standard": "Dutch payment provider for online merchants, founded in 2002 and based in Hoofddorp"
+			},
+			"link": "https://en.wikipedia.org/wiki/PayU",
+			"facts": {
+				"year": 2002,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "PayU"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paystack",
+			"label": "Paystack",
+			"wikidata": "Q108335326",
+			"aliases": [],
+			"explain": {
+				"standard": "Nigerian payment processor founded in 2015 by two software engineers, which went through Y Combinator in 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paystack",
+			"facts": {
+				"year": 2015,
+				"country": "NG"
+			},
+			"lookup": {
+				"wiki": "Paystack"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flutterwave",
+			"label": "Flutterwave",
+			"wikidata": "Q106253762",
+			"aliases": [],
+			"explain": {
+				"standard": "Payment infrastructure for merchants and other payment providers, headquartered in San Francisco and operating across many African countries"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flutterwave",
+			"facts": {
+				"year": 2016,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Flutterwave"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "fortumo",
+			"label": "Fortumo",
+			"wikidata": "Q15113520",
+			"aliases": [],
+			"explain": {
+				"standard": "Mobile payments company from Tartu, Estonia, that was later folded into Boku"
+			},
+			"link": "https://en.wikipedia.org/wiki/Fortumo",
+			"facts": {
+				"year": 2007,
+				"country": "EE"
+			},
+			"lookup": {
+				"wiki": "Fortumo"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "elavon",
+			"label": "Elavon",
+			"wikidata": "Q5353627",
+			"aliases": [
+				"Nova Corporation"
+			],
+			"explain": {
+				"standard": "American card processor, once called NOVA, handling payments for over a million merchant locations"
+			},
+			"link": "https://en.wikipedia.org/wiki/Elavon",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Elavon"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "global-payments",
+			"label": "Global Payments",
+			"wikidata": "Q5570544",
+			"aliases": [],
+			"explain": {
+				"standard": "Atlanta company that processes credit, debit and contactless payments, begun as a subsidiary of National Data Corporation"
+			},
+			"link": "https://en.wikipedia.org/wiki/Global_Payments",
+			"facts": {
+				"year": 2000,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Global Payments"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "first-data",
+			"label": "First Data",
+			"wikidata": "Q906406",
+			"aliases": [],
+			"explain": {
+				"standard": "Atlanta firm, founded in Omaha, whose STAR Network carried debit card payments at tills, cash machines and online"
+			},
+			"link": "https://en.wikipedia.org/wiki/First_Data",
+			"facts": {
+				"year": 1971,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "First Data"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "sage-pay",
+			"label": "Sage Pay",
+			"wikidata": "Q65090150",
+			"aliases": [
+				"Protx",
+				"Opayo"
+			],
+			"explain": {
+				"standard": "Payment service from the Sage Group, originally called Protx, that served small and medium businesses in the UK and elsewhere until 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Sage_Pay",
+			"facts": {
+				"year": 2006,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Sage Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "google-checkout",
+			"label": "Google Checkout",
+			"wikidata": "Q1048294",
+			"aliases": [],
+			"explain": {
+				"standard": "Google's online payment service that opened in the US in June 2006, its web checkout retired in November 2013"
+			},
+			"link": "https://en.wikipedia.org/wiki/Google_Checkout",
+			"facts": {
+				"year": 2006,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Google Checkout"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "billpoint",
+			"label": "Billpoint",
+			"wikidata": "Q4912029",
+			"aliases": [],
+			"explain": {
+				"standard": "Let people send money to each other; started in 1998, and the online auction site eBay bought it in 1999"
+			},
+			"link": "https://en.wikipedia.org/wiki/Billpoint",
+			"facts": {
+				"year": 1998,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Billpoint"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "microsoft-pay",
+			"label": "Microsoft Pay",
+			"wikidata": "Q24807477",
+			"aliases": [],
+			"explain": {
+				"standard": "Microsoft's phone wallet that also worked on PCs through the Edge browser, and has since been retired"
+			},
+			"link": "https://en.wikipedia.org/wiki/Microsoft_Pay",
+			"facts": {
+				"year": 2016,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Microsoft Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "lg-pay",
+			"label": "LG Pay",
+			"wikidata": "Q30536503",
+			"aliases": [],
+			"explain": {
+				"standard": "LG's phone wallet, which added a wireless magnetic signal so it worked even on card terminals without NFC"
+			},
+			"link": "https://en.wikipedia.org/wiki/LG_Pay",
+			"facts": {
+				"year": 2017,
+				"country": "KR"
+			},
+			"lookup": {
+				"wiki": "LG Pay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "softcard",
+			"label": "Softcard",
+			"wikidata": "Q17058876",
+			"aliases": [
+				"Isis Wallet"
+			],
+			"explain": {
+				"standard": "A phone payment venture of three big American carriers, first called Isis Wallet, which closed in 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Softcard",
+			"facts": {
+				"year": 2010,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Softcard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "clinkle",
+			"label": "Clinkle",
+			"wikidata": "Q13565474",
+			"aliases": [],
+			"explain": {
+				"standard": "Start-up that tried to pay with ultrasonic sounds from phones, but dropped the idea after technical problems"
+			},
+			"link": "https://en.wikipedia.org/wiki/Clinkle",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Clinkle"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flooz",
+			"label": "Flooz.com",
+			"wikidata": "Q5460203",
+			"aliases": [
+				"Flooz"
+			],
+			"explain": {
+				"standard": "A dot-com currency for web shops, advertised on television by Whoopi Goldberg, which shut in 2001"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flooz.com",
+			"facts": {
+				"year": 1999,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Flooz.com"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "digicash",
+			"label": "DigiCash",
+			"wikidata": "Q1274293",
+			"aliases": [
+				"eCash"
+			],
+			"explain": {
+				"standard": "Founded by David Chaum, it used cryptography to make electronic payments anonymous, and went bankrupt in 1998"
+			},
+			"link": "https://en.wikipedia.org/wiki/DigiCash",
+			"facts": {
+				"year": 1989,
+				"country": "NL"
+			},
+			"lookup": {
+				"wiki": "DigiCash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "cybercash",
+			"label": "CyberCash",
+			"wikidata": "Q5197675",
+			"aliases": [],
+			"explain": {
+				"standard": "Early internet payment service from Reston, Virginia, that gave shoppers wallet software and let shops take cards"
+			},
+			"link": "https://en.wikipedia.org/wiki/CyberCash",
+			"facts": {
+				"year": 1994,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "CyberCash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "ukash",
+			"label": "Ukash",
+			"wikidata": "Q2474332",
+			"aliases": [],
+			"explain": {
+				"standard": "Swapped cash for a code that could be spent online, until its vouchers expired in October 2015"
+			},
+			"link": "https://en.wikipedia.org/wiki/Ukash",
+			"facts": {
+				"year": 2005,
+				"country": "GB"
+			},
+			"lookup": {
+				"wiki": "Ukash"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "wirecard",
+			"label": "Wirecard",
+			"wikidata": "Q587325",
+			"aliases": [],
+			"explain": {
+				"standard": "German processor of online card payments and risk checks that collapsed into insolvency in 2020"
+			},
+			"link": "https://en.wikipedia.org/wiki/Wirecard",
+			"facts": {
+				"year": 1999,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Wirecard"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "flattr",
+			"label": "Flattr",
+			"wikidata": "Q1427443",
+			"aliases": [],
+			"explain": {
+				"standard": "Swedish microdonation service where subscribers paid a monthly sum to favourite sites and creators, closed in 2023"
+			},
+			"link": "https://en.wikipedia.org/wiki/Flattr",
+			"facts": {
+				"year": 2010,
+				"country": "SE"
+			},
+			"lookup": {
+				"wiki": "Flattr"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "bitpay",
+			"label": "BitPay",
+			"wikidata": "Q17001443",
+			"aliases": [],
+			"explain": {
+				"standard": "Lets online merchants accept bitcoin at checkout, and offers a crypto wallet for phones and computers"
+			},
+			"link": "https://en.wikipedia.org/wiki/BitPay",
+			"facts": {
+				"year": 2011,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "BitPay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "paze",
+			"label": "Paze",
+			"wikidata": "Q130641569",
+			"aliases": [],
+			"explain": {
+				"standard": "US banks' joint online wallet, letting shoppers pay without giving the shop their card number"
+			},
+			"link": "https://en.wikipedia.org/wiki/Paze",
+			"facts": {
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Paze"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "gopay",
+			"label": "GoPay",
+			"wikidata": "Q66424312",
+			"aliases": [],
+			"explain": {
+				"standard": "Indonesian wallet that grew out of the internal payment system of the Gojek ride-hailing app"
+			},
+			"link": "https://en.wikipedia.org/wiki/GoPay",
+			"facts": {
+				"year": 2016,
+				"country": "ID"
+			},
+			"lookup": {
+				"wiki": "GoPay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "interac-e-transfer",
+			"label": "Interac e-Transfer",
+			"wikidata": "Q6045156",
+			"aliases": [
+				"Interac Email Money Transfer"
+			],
+			"explain": {
+				"standard": "Canadian service for sending money between bank accounts, first named Interac Email Money Transfer"
+			},
+			"link": "https://en.wikipedia.org/wiki/Interac_e-Transfer",
+			"facts": {
+				"year": 2003,
+				"country": "CA"
+			},
+			"lookup": {
+				"wiki": "Interac e-Transfer"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "poli-payments",
+			"label": "POLi Payments",
+			"wikidata": "Q5062744",
+			"aliases": [
+				"POLi"
+			],
+			"explain": {
+				"standard": "Melbourne company behind POLi, a way to pay online from a bank account in Australia and New Zealand"
+			},
+			"link": "https://en.wikipedia.org/wiki/POLi_Payments",
+			"facts": {
+				"year": 2006,
+				"country": "AU"
+			},
+			"lookup": {
+				"wiki": "POLi Payments"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "giropay",
+			"label": "Giropay",
+			"wikidata": "Q290518",
+			"aliases": [],
+			"explain": {
+				"standard": "German payment method that sent money straight from a bank account, launched in 2006 and closed at the end of 2024"
+			},
+			"link": "https://en.wikipedia.org/wiki/Giropay",
+			"facts": {
+				"year": 2006,
+				"country": "DE"
+			},
+			"lookup": {
+				"wiki": "Giropay"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "upi",
+			"label": "UPI",
+			"wikidata": "Q24949969",
+			"aliases": [
+				"Unified Payments Interface"
+			],
+			"explain": {
+				"standard": "Indian system that moves money between bank accounts instantly using only a short ID, introduced in April 2016"
+			},
+			"link": "https://en.wikipedia.org/wiki/Unified_Payments_Interface",
+			"facts": {
+				"year": 2016,
+				"country": "IN"
+			},
+			"lookup": {
+				"wiki": "Unified Payments Interface"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "pix",
+			"label": "Pix",
+			"wikidata": "Q86741580",
+			"aliases": [],
+			"explain": {
+				"standard": "Brazil's instant transfer platform, made by the central bank, that works at any hour including holidays"
+			},
+			"link": "https://en.wikipedia.org/wiki/Pix_(payment_system)",
+			"facts": {
+				"year": 2020,
+				"country": "BR"
+			},
+			"lookup": {
+				"wiki": "Pix (payment system)"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		},
+		{
+			"id": "currentc",
+			"label": "CurrentC",
+			"wikidata": "Q6818364",
+			"aliases": [
+				"MCX",
+				"Merchant Customer Exchange"
+			],
+			"explain": {
+				"standard": "Phone payment system planned by a group of American retailers, announced in August 2012"
+			},
+			"link": "https://en.wikipedia.org/wiki/Merchant_Customer_Exchange",
+			"facts": {
+				"year": 2012,
+				"country": "US"
+			},
+			"lookup": {
+				"wiki": "Merchant Customer Exchange"
+			},
+			"sources": [
+				"wikidata",
+				"wikipedia-en"
+			]
+		}
+	],
+	"also": [
+		"ideal"
+	]
+}
