@@ -25,7 +25,9 @@ export const strings = {
 		hint: (first: string, letters: number): string =>
 			`Hint: starts with ${first}, ${letters} letters`,
 		explained: (reason: string, back: string): string =>
-			back === '' ? reason : `${reason} ${back} s back.`,
+			back === ''
+				? reason
+				: `${reason}${/[.!?]$/.test(reason) ? '' : '.'} ${back} s back.`,
 		result: (label: string, bits: number): string =>
 			`${label}: ${bits} of 8 bits`,
 		corrected: (typed: string, label: string, bits: number): string =>
@@ -68,7 +70,7 @@ export const strings = {
 		},
 		sources: {
 			heading: 'Sources',
-			text: 'Each list of answers is built from these sources. A second pass checks lines against the articles they link to: every answer people are likely to give, and at least a fifth of the rest. The lines themselves are written for this game.',
+			text: 'Each list of answers is built from these sources. A second pass checks lines against the pages they link to: every answer people are likely to give, and at least a fifth of the rest. The lines themselves are written for this game.',
 			credit: 'Type: Departure Mono by Helena Zhang, SIL Open Font License.',
 		},
 		made: {

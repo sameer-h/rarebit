@@ -11,7 +11,7 @@ case "${1:-}" in
 esac
 export RAREBIT_PUBLIC=1
 export RAREBIT_CONTENT=real
-export RAREBIT_DAYS="${RAREBIT_DAYS:-21}"
+export RAREBIT_DAYS="${RAREBIT_DAYS:-60}"
 export RAREBIT_ORIGIN="${RAREBIT_ORIGIN:-https://rarebit.zebooce.workers.dev}"
 node tools/generate.ts
 ./node_modules/.bin/vite build

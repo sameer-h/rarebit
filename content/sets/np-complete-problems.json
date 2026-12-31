@@ -865,7 +865,7 @@
 				"SCS"
 			],
 			"explain": {
-				"hard": "Seeks the shortest string that has each input string as a subsequence; easy for two strings, NP-complete over many"
+				"hard": "Seeks the shortest string that has each input string as a subsequence; easy for two strings, NP-hard over many"
 			},
 			"link": "https://en.wikipedia.org/wiki/Shortest_common_supersequence",
 			"facts": {},

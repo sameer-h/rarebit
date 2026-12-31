@@ -54,6 +54,32 @@ for (const row of table.rows)
 		assert.deepEqual(ids(v), row.ids);
 	});
 
+test('a plus that joins two keys is not read as part of either name', () => {
+	const match = createMatcher(
+		compilePrompt({
+			id: 'keys',
+			answers: [
+				{ id: 'zoom', label: 'Ctrl+Plus', aliases: ['ctrl +'], bits: 3 },
+				{ id: 'copy', label: 'Ctrl+C', aliases: ['ctrl c'], bits: 1 },
+				{ id: 'settings', label: 'Cmd+Comma', bits: 4 },
+				{ id: 'disney', label: 'Disney+', bits: 2 },
+				{ id: 'java', label: 'Java', bits: 1 },
+			],
+		}).prompt,
+	);
+	const got = (input: string) => {
+		const v = match(input);
+		return `${v.kind} ${ids(v)?.join(' ') ?? ''}`.trim();
+	};
+	assert.equal(got('ctrl+f9'), 'reject');
+	assert.equal(got('ctrl + f9'), 'reject');
+	assert.equal(got('ctrl +'), 'accept zoom');
+	assert.equal(got('ctrl++'), 'accept zoom');
+	assert.equal(got('cmd+,'), 'accept settings');
+	assert.equal(got('disney+ app'), 'confirm disney');
+	assert.equal(got('java+disney+'), 'ambiguous disney java');
+});
+
 test('each rule answers for itself', () => {
 	assert.equal(how('sorting', 'quick'), 'accept exact');
 	assert.equal(how('sorting', 'the quicksort'), 'accept stripped');

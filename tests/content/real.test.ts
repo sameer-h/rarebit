@@ -89,6 +89,28 @@ test('the dates already played keep the questions they were played with', () => 
 	);
 });
 
+test('no answer is the jackpot of two questions less than a week apart', () => {
+	const { tree } = loadTree('content');
+	const batches = tree.days?.batches ?? [];
+	const eggs = new Map(tree.prompts.map((p) => [p.id, p.eggs]));
+	const first = parseDayKey(batches[0]?.from ?? '') ?? Number.NaN;
+	const last = parseDayKey(batches.at(-1)?.from ?? '') ?? Number.NaN;
+	const turn = batches.reduce((sum, b) => sum + b.days.length, 0);
+	const seen = new Map<string, { at: number; prompt: string }>();
+	const repeats = new Set<string>();
+	for (let at = first; at < last + turn + 7; at++) {
+		const day = dayOf({ batches }, dayKey(at));
+		for (const prompt of [...day.standard, ...day.hard])
+			for (const egg of eggs.get(prompt) ?? []) {
+				const before = seen.get(egg);
+				if (before !== undefined && at - before.at < 7)
+					repeats.add(`${egg}: ${before.prompt}, then ${prompt}`);
+				seen.set(egg, { at, prompt });
+			}
+	}
+	assert.deepEqual([...repeats], []);
+});
+
 const DAILY_LIMIT = 200 * 1024;
 
 test('every real day plays: its files are valid, small, and judge every answer as the list says', async () => {

@@ -37,8 +37,13 @@ export function About() {
 					<Section {...about.sources}>
 						<ul className="game-about__list">
 							{sources.map((source) => (
-								<li key={source.url}>
-									<a href={source.url}>{source.name}</a>, {source.licence}
+								<li key={source.name}>
+									{source.url === null ? (
+										source.name
+									) : (
+										<a href={source.url}>{source.name}</a>
+									)}
+									, {source.licence}
 								</li>
 							))}
 						</ul>

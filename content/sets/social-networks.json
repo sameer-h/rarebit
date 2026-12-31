@@ -45,7 +45,9 @@
 				"standard": "Built around sharing photos and short videos, with filters to edit them and hashtags and location tags to organise them"
 			},
 			"link": "https://en.wikipedia.org/wiki/Instagram",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "Instagram"
 			},
@@ -146,7 +148,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/LinkedIn",
 			"facts": {
-				"year": 2003
+				"year": 2003,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "LinkedIn"
@@ -308,7 +311,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Bebo",
 			"facts": {
-				"year": 2005
+				"year": 2005,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Bebo"
@@ -429,7 +433,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/YouTube",
 			"facts": {
-				"year": 2005
+				"year": 2005,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "YouTube"
@@ -451,7 +456,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/WhatsApp",
 			"facts": {
-				"year": 2009
+				"year": 2009,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "WhatsApp"
@@ -799,7 +805,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Mixi",
 			"facts": {
-				"year": 1999
+				"year": 1999,
+				"country": "JP"
 			},
 			"lookup": {
 				"wiki": "Mixi"
@@ -1040,7 +1047,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Jaiku",
 			"facts": {
-				"year": 2006
+				"year": 2006,
+				"country": "FI"
 			},
 			"lookup": {
 				"wiki": "Jaiku"
@@ -1059,7 +1067,9 @@
 				"standard": "Pulled updates from social sites, blogs and feeds into one stream you could follow in a single place"
 			},
 			"link": "https://en.wikipedia.org/wiki/FriendFeed",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "FriendFeed"
 			},
@@ -1505,7 +1515,9 @@
 				"standard": "Microsoft's network for private chat inside a company, formerly known as Yammer"
 			},
 			"link": "https://en.wikipedia.org/wiki/Viva_Engage",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "Viva Engage"
 			},
@@ -1623,7 +1635,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/ShareChat",
 			"facts": {
-				"year": 2015
+				"year": 2015,
+				"country": "IN"
 			},
 			"lookup": {
 				"wiki": "ShareChat"

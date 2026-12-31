@@ -159,6 +159,12 @@ test('a build can publish up to 60 days ahead and says which variable refused', 
 		assert.throws(() => daysAhead({ RAREBIT_DAYS: bad }), /RAREBIT_DAYS/, bad);
 });
 
+test('an upload carries as many days of questions as a build may hold', () => {
+	const script = readFileSync('scripts/deploy', 'utf8');
+	const days = script.match(/RAREBIT_DAYS="\$\{RAREBIT_DAYS:-(\d+)\}"/)?.[1];
+	assert.equal(daysAhead({ RAREBIT_DAYS: days }), 60);
+});
+
 test('the About page and the Home link are written in the source', () => {
 	const about = readFileSync('src/ui/game/About.tsx', 'utf8');
 	for (const part of [
@@ -169,6 +175,11 @@ test('the About page and the Home link are written in the source', () => {
 		'href="/"',
 	])
 		assert.ok(about.includes(part) || part === 'game-scroll', part);
+	assert.match(
+		about,
+		/source\.url === null \? \(\s*source\.name\s*\) : \(\s*<a href=\{source\.url\}>/,
+	);
+	assert.ok(about.includes('key={source.name}'));
 	const shell = readFileSync('src/ui/game/Shell.tsx', 'utf8');
 	assert.ok(shell.includes('props.scroll'));
 	const home = readFileSync('src/ui/game/Home.tsx', 'utf8');

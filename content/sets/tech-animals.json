@@ -310,7 +310,7 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Cobra_(programming_language)",
 			"facts": {
-				"year": 2008
+				"year": 2006
 			},
 			"lookup": {
 				"wiki": "Cobra (programming language)"
@@ -444,7 +444,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Llama_(language_model)",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Llama (language model)"
@@ -467,7 +468,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Stanford_Alpaca",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Stanford Alpaca"
@@ -490,7 +492,9 @@
 				"standard": "A chatbot trained by the LMSYS group starting from Meta's model, with a free online demo for non-commercial use"
 			},
 			"link": "https://en.wikipedia.org/wiki/Vicuna_LLM",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "Vicuna LLM"
 			},
@@ -513,7 +517,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Chinchilla_(language_model)",
 			"facts": {
-				"year": 2022
+				"year": 2022,
+				"country": "GB"
 			},
 			"lookup": {
 				"wiki": "Chinchilla (language model)"
@@ -1263,7 +1268,9 @@
 				"standard": "A popular Mac and iPhone email app that Google bought in 2012 and then stopped developing"
 			},
 			"link": "https://en.wikipedia.org/wiki/Sparrow_(email_client)",
-			"facts": {},
+			"facts": {
+				"country": "FR"
+			},
 			"lookup": {
 				"wiki": "Sparrow (email client)"
 			},
@@ -2023,7 +2030,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/POODLE",
 			"facts": {
-				"year": 2014
+				"year": 2014,
+				"country": "UN"
 			},
 			"lookup": {
 				"wiki": "POODLE"
@@ -2069,7 +2077,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Aardvark_(search_engine)",
 			"facts": {
-				"year": 2008
+				"year": 2008,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Aardvark (search engine)"
@@ -2396,7 +2405,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Husky_(computer)",
 			"facts": {
-				"year": 1981
+				"year": 1981,
+				"country": "GB"
 			},
 			"lookup": {
 				"wiki": "Husky (computer)"
@@ -3806,7 +3816,9 @@
 				"standard": "A web statistics program that Google bought in 2005 and turned into Google Analytics; an urchin is a spiny sea creature"
 			},
 			"link": "https://en.wikipedia.org/wiki/Urchin_(software)",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "Urchin (software)"
 			},

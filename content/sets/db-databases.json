@@ -287,7 +287,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/FoundationDB",
 			"facts": {
-				"year": 2013
+				"year": 2013,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "FoundationDB",
@@ -990,7 +991,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/IMDb",
 			"facts": {
-				"year": 1990
+				"year": 1990,
+				"country": "GB"
 			},
 			"lookup": {
 				"wiki": "IMDb",
@@ -1014,7 +1016,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/IGDB",
 			"facts": {
-				"year": 2014
+				"year": 2014,
+				"country": "SE"
 			},
 			"lookup": {
 				"wiki": "IGDB"

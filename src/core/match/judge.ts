@@ -105,7 +105,7 @@ export function createMatcher(
 	return (raw: string): Verdict => {
 		const text = raw.trim();
 		if (chars(text) > MAX_INPUT) return { kind: 'reject', why: 'too-long' };
-		const { tokens, key } = normalise(text);
+		const { tokens, key, joins } = normalise(text);
 		if (tokens.length === 0) return { kind: 'reject', why: 'empty' };
 
 		const exact = answerKeys.get(key);
@@ -164,9 +164,11 @@ export function createMatcher(
 			answer: number;
 		}[] = [];
 		for (let start = 0; start < tokens.length; start++) {
+			if (joins.includes(start)) continue;
 			let joined = '';
 			for (let end = start; end < tokens.length; end++) {
 				joined += tokens[end] ?? '';
+				if (joins.includes(end)) continue;
 				const owner = authored.get(joined);
 				if (owner !== undefined)
 					spans.push({ start, end, size: chars(joined), answer: owner });

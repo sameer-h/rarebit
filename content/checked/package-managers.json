@@ -1,6 +1,6 @@
 {
 	"set": "package-managers",
-	"date": "2026-12-19",
+	"date": "2026-12-31",
 	"checked": {
 		"dpkg": "cd47e26d4fe5",
 		"apt-tool": "d0c0f54c8228",
@@ -64,7 +64,7 @@
 		"leiningen": "445ff9301cb4",
 		"luarocks": "823621ea1292",
 		"maven": "0ee5ddd3dad7",
-		"npm": "a4d7b84e466b",
+		"npm": "57844909ab0c",
 		"rubygems": "7ed61ac9fe7d",
 		"sbt": "67dea2111145",
 		"vcpkg": "e0d4ef757222",

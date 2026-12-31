@@ -1,6 +1,6 @@
 {
 	"set": "language-creators",
-	"date": "2026-12-19",
+	"date": "2026-12-31",
 	"checked": {
 		"guido-van-rossum": "bdb7aafc0725",
 		"bjarne-stroustrup": "99a6afd3d85f",
@@ -35,7 +35,7 @@
 		"alain-colmerauer": "60f4b12d3c35",
 		"chuck-moore": "bca622a1a90b",
 		"seymour-papert": "75db72f46682",
-		"wally-feurzeig": "4395ecf28528",
+		"wally-feurzeig": "ff3842bdab03",
 		"cynthia-solomon": "496f425e1105",
 		"guy-steele": "f29ae0d4f787",
 		"gerald-sussman": "9a101d7f2c28",

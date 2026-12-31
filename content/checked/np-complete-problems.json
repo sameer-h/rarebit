@@ -1,6 +1,6 @@
 {
 	"set": "np-complete-problems",
-	"date": "2026-12-19",
+	"date": "2026-12-31",
 	"checked": {
 		"sat": "6ee5e1478209",
 		"tsp": "431183966520",
@@ -43,6 +43,7 @@
 		"bottleneck-tsp": "0254a711bb0f",
 		"masyu": "bea7c4456582",
 		"edge-matching": "ea7ea9fe2f92",
-		"max-sat": "d90ec0cc47ac"
+		"max-sat": "d90ec0cc47ac",
+		"shortest-common-supersequence": "d68ccd3bca66"
 	}
 }

@@ -68,7 +68,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Claude_(AI)",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Claude (AI)"
@@ -117,7 +118,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Grok_(chatbot)",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Grok (chatbot)"
@@ -159,7 +161,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/DeepSeek_(AI)",
 			"facts": {
-				"year": 2025
+				"year": 2025,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "DeepSeek (AI)"
@@ -203,7 +206,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Doubao",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "Doubao"
@@ -227,7 +231,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Baidu_Ernie",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "Baidu Ernie"
@@ -250,7 +255,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Kimi_(AI)",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "Kimi (AI)"
@@ -273,7 +279,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Qwen",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "Qwen"
@@ -297,7 +304,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/GLM_(AI)",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "GLM (AI)"
@@ -319,7 +327,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/GigaChat",
 			"facts": {
-				"year": 2023
+				"year": 2023,
+				"country": "RU"
 			},
 			"lookup": {
 				"wiki": "GigaChat"
@@ -537,7 +546,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Siri",
 			"facts": {
-				"year": 2011
+				"year": 2011,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Siri"

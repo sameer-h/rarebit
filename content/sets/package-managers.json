@@ -1276,7 +1276,9 @@
 				"hard": "Ships with Node.js and talks to a public registry of JavaScript packages, with paid private ones beside them"
 			},
 			"link": "https://en.wikipedia.org/wiki/Npm",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "Npm",
 				"so": "npm"

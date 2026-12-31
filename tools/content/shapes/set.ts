@@ -36,7 +36,7 @@ export function source(c: Ctx, v: unknown, at: string): Source {
 	return {
 		id: idOf(c, o.id, sub(at, 'id')),
 		name: str(c, o.name, sub(at, 'name')),
-		url: https(c, o.url, sub(at, 'url')),
+		url: o.url === null ? null : https(c, o.url, sub(at, 'url')),
 		licence: str(c, o.licence, sub(at, 'licence')),
 		attribution: anyStr(c, o.attribution, sub(at, 'attribution')),
 		version: str(c, o.version, sub(at, 'version')),

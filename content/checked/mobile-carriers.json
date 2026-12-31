@@ -1,6 +1,6 @@
 {
 	"set": "mobile-carriers",
-	"date": "2026-12-19",
+	"date": "2026-12-31",
 	"checked": {
 		"china-mobile": "e3c9a674306f",
 		"bharti-airtel": "12c110a1ca2c",
@@ -64,7 +64,7 @@
 		"telekom-srbija": "2ccc9929eade",
 		"hrvatski-telekom": "972eb0be6cc3",
 		"magyar-telekom": "bc297388a789",
-		"telekom-slovenije": "5d48bcc9c21a",
+		"telekom-slovenije": "e52175c391bb",
 		"cosmote": "915f33ac4a78",
 		"vivacom": "89622766e4b5",
 		"cyta": "60434e95ff8a",

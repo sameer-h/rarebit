@@ -141,11 +141,11 @@ generators.push(() => {
 	const sources = (
 		JSON.parse(
 			readFileSync(new URL('../content/sources.json', import.meta.url), 'utf8'),
-		) as { name: string; url: string; licence: string }[]
+		) as { name: string; url: string | null; licence: string }[]
 	).map(({ name, url, licence }) => ({ name, url, licence }));
 	writeFileSync(
 		new URL('../src/generated/sources.ts', import.meta.url),
-		`export const sources: { name: string; url: string; licence: string }[] = ${JSON.stringify(sources, null, '\t')};\n`,
+		`export const sources: { name: string; url: string | null; licence: string }[] = ${JSON.stringify(sources, null, '\t')};\n`,
 	);
 });
 

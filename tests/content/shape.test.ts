@@ -619,6 +619,15 @@ test('a faulty source is left out and the others stay', () => {
 	);
 });
 
+test('a source that is many sites has no address of its own', () => {
+	const files = edit(sampleFiles(), SOURCES, (v) => {
+		v[0].url = null;
+	});
+	const { tree, problems } = shape(files);
+	assert.deepEqual(problems, []);
+	assert.equal(tree.sources[0]?.url, null);
+});
+
 test('a fault in a set leaves the prompt alone', () => {
 	const { tree } = shape(
 		edit(sampleFiles(), SETS, (v) => {

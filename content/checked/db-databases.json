@@ -1,6 +1,6 @@
 {
 	"set": "db-databases",
-	"date": "2026-12-19",
+	"date": "2026-12-31",
 	"checked": {
 		"mongodb": "5d69208eab4f",
 		"dynamodb": "dc8fdee86289",
@@ -14,7 +14,7 @@
 		"orientdb": "7b9ca7e29f35",
 		"rethinkdb": "8521dee47184",
 		"ravendb": "7f9dcea760cb",
-		"foundationdb": "9012310889b9",
+		"foundationdb": "949a97ca76b3",
 		"influxdb": "7d269af474c3",
 		"timescaledb": "609fab1230fc",
 		"scylladb": "3f7336be0e1a",
@@ -47,8 +47,8 @@
 		"sones-graphdb": "2ca4131218d8",
 		"chromadb": "a579e1c03b43",
 		"indexeddb": "8bb65c55be85",
-		"imdb": "098bccfb9291",
-		"igdb": "a7528060f6a6",
+		"imdb": "0310d2db5775",
+		"igdb": "bc4166d7b7cf",
 		"moddb": "9d797868f3b0",
 		"indiedb": "94f745c4187e",
 		"cddb": "427616cf73ac",

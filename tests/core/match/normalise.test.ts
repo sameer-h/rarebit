@@ -70,11 +70,62 @@ test('plus, sharp, and, star are words, and every other symbol is a space', () =
 		'quicksort',
 	]);
 });
+test('a symbol pressed with a modifier key is named', () => {
+	const named: [string, string][] = [
+		['cmd+,', 'cmd plus comma'],
+		['Cmd + ,', 'cmd plus comma'],
+		['cmd ,', 'cmd comma'],
+		['ctrl-,', 'ctrl comma'],
+		['Ctrl+/', 'ctrl plus slash'],
+		['cmd+`', 'cmd plus backtick'],
+		['win+.', 'win plus period'],
+		['Win+;', 'win plus semicolon'],
+		['ctrl+[', 'ctrl plus left bracket'],
+		['ctrl + ]', 'ctrl plus right bracket'],
+		['ctrl+-', 'ctrl plus minus'],
+		['ctrl -', 'ctrl minus'],
+		['ctrl+=', 'ctrl plus equals'],
+		['ctrl+\\', 'ctrl plus backslash'],
+		["ctrl+'", 'ctrl plus quote'],
+		['cmd+shift+?', 'cmd plus shift plus question mark'],
+	];
+	for (const [typed, read] of named)
+		assert.equal(tokens(typed).join(' '), read, typed);
+	assert.equal(key('cmd+,'), key('Cmd+Comma'));
+	assert.deepEqual(tokens('ctrl++'), ['ctrl', 'plus', 'plus']);
+});
+test('a symbol that is not pressed with a modifier key is a space as before', () => {
+	const plain: [string, string][] = [
+		['ctrl+c.', 'ctrl plus c'],
+		['shift.', 'shift'],
+		['Disney+!', 'disney plus'],
+		['google+ .', 'google plus'],
+		['mission controls /', 'mission controls'],
+		['ctrl+/ thing', 'ctrl plus thing'],
+	];
+	for (const [typed, read] of plain)
+		assert.equal(tokens(typed).join(' '), read, typed);
+});
+test('a plus between two words is told apart from one that ends a name', () => {
+	const joins = (s: string) => normalise(s).joins;
+	assert.deepEqual(joins('ctrl+f9'), [1]);
+	assert.deepEqual(joins('ctrl + shift + f9'), [1, 3]);
+	assert.deepEqual(joins('ctrl +f9'), [1]);
+	assert.deepEqual(joins('disney+ app'), []);
+	assert.deepEqual(joins('C++'), []);
+	assert.deepEqual(joins('c++17'), []);
+	assert.deepEqual(joins('ctrl plus f9'), []);
+	assert.deepEqual(joins('ctrl+,'), [1]);
+});
 test('articles survive, and text with no letter or digit is empty', () => {
 	assert.deepEqual(tokens('a star'), ['a', 'star']);
 	assert.deepEqual(tokens('the quicksort'), ['the', 'quicksort']);
 	for (const s of ['', '   ', '!!!', '-', '.', '\u{1F40D}'])
-		assert.deepEqual(normalise(s), { tokens: [], key: '' }, JSON.stringify(s));
+		assert.deepEqual(
+			normalise(s),
+			{ tokens: [], key: '', joins: [] },
+			JSON.stringify(s),
+		);
 });
 test('normalising the result again changes nothing, and a key holds no space', () => {
 	const unit = fc.constantFrom(..."aB1 .-+#&*'’–_/()é²".split(''));

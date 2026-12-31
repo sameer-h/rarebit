@@ -437,7 +437,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Bilibili",
 			"facts": {
-				"year": 2009
+				"year": 2009,
+				"country": "CN"
 			},
 			"lookup": {
 				"wiki": "Bilibili"
@@ -1141,7 +1142,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Twitch_(service)",
 			"facts": {
-				"year": 2011
+				"year": 2011,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Twitch (service)"
@@ -1183,7 +1185,9 @@
 				"standard": "A French video platform that was among the first to support 720p HD"
 			},
 			"link": "https://en.wikipedia.org/wiki/Dailymotion",
-			"facts": {},
+			"facts": {
+				"country": "FR"
+			},
 			"lookup": {
 				"wiki": "Dailymotion"
 			},
@@ -1225,7 +1229,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Mixer_(service)",
 			"facts": {
-				"year": 2016
+				"year": 2016,
+				"country": "US"
 			},
 			"lookup": {
 				"wiki": "Mixer (service)"
@@ -1406,7 +1411,9 @@
 				"standard": "Offers a free tier paid for by ads next to paid plans, and was founded in Sweden in April 2006"
 			},
 			"link": "https://en.wikipedia.org/wiki/Spotify",
-			"facts": {},
+			"facts": {
+				"country": "SE"
+			},
 			"lookup": {
 				"wiki": "Spotify"
 			},
@@ -1501,7 +1508,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Deezer",
 			"facts": {
-				"year": 2007
+				"year": 2007,
+				"country": "FR"
 			},
 			"lookup": {
 				"wiki": "Deezer"
@@ -1541,7 +1549,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/SoundCloud",
 			"facts": {
-				"year": 2007
+				"year": 2007,
+				"country": "DE"
 			},
 			"lookup": {
 				"wiki": "SoundCloud"
@@ -1764,7 +1773,8 @@
 			},
 			"link": "https://en.wikipedia.org/wiki/Last.fm",
 			"facts": {
-				"year": 2002
+				"year": 2002,
+				"country": "GB"
 			},
 			"lookup": {
 				"wiki": "Last.fm"
@@ -1960,7 +1970,9 @@
 				"standard": "Free music streaming and playlist suggestions for people in the US and Canada, built around curated playlists"
 			},
 			"link": "https://en.wikipedia.org/wiki/Songza",
-			"facts": {},
+			"facts": {
+				"country": "US"
+			},
 			"lookup": {
 				"wiki": "Songza"
 			},

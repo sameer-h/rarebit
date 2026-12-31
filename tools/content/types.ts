@@ -27,7 +27,7 @@ export const SIGNALS: readonly SignalName[] = [
 export interface Source {
 	id: string;
 	name: string;
-	url: string;
+	url: string | null;
 	licence: string;
 	attribution: string;
 	version: string;

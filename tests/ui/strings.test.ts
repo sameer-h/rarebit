@@ -30,6 +30,8 @@ test('the wording the screens need', () => {
 	assert.equal(strings.home.done(31, 48, 24), '31 / 48 · 24-bit colour');
 	assert.equal(strings.play.explained('No.', ''), 'No.');
 	assert.equal(strings.play.explained('No.', '3'), 'No. 3 s back.');
+	assert.equal(strings.play.explained('It runs', '3'), 'It runs. 3 s back.');
+	assert.equal(strings.play.explained('It runs', ''), 'It runs');
 });
 
 test('no button or label is longer than 28 characters', () => {
