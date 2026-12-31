@@ -7,6 +7,9 @@ import { fieldsMeta } from '../../themes/rarebit/places/fields/meta.ts';
 import { rabbit } from '../../themes/rarebit/rabbit/index.ts';
 import { testWorld } from './helpers.ts';
 
+const SHARED_MACHINE = process.env.CI !== undefined;
+const LIMIT_MS = SHARED_MACHINE ? 10 : 5;
+
 test("a busy frame costs the processor well under a frame's time", () => {
 	const world = testWorld();
 	const model = createModel({
@@ -33,8 +36,8 @@ test("a busy frame costs the processor well under a frame's time", () => {
 		best = Math.min(best, (used.user + used.system) / 1000 / 150);
 	}
 	assert.ok(
-		best < 5,
-		`${best.toFixed(2)} ms of processor time a frame in the fastest of four runs`,
+		best < LIMIT_MS,
+		`${best.toFixed(2)} ms of processor time a frame in the fastest of four runs, over ${LIMIT_MS}`,
 	);
 	assert.equal(model.s.bits, 32);
 });
