@@ -312,7 +312,9 @@ export function openSave(
 				}
 			}
 			const mark = `${round}:${record.day}`;
-			if (base.some((r) => r.day === record.day) && !wrote.has(mark)) {
+			const kept = base.find((r) => r.day === record.day);
+			const cutShort = kept?.closed === true && !record.closed;
+			if (kept !== undefined && !wrote.has(mark) && !cutShort) {
 				histories[round] = base;
 				return;
 			}

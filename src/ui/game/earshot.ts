@@ -1,4 +1,4 @@
-import type { SeenDoc, SeenWin } from './seen.ts';
+import { inUse, type SeenDoc, type SeenWin } from './seen.ts';
 
 export const NEAR_S = 0.3;
 export const FAR_S = 3;
@@ -23,8 +23,9 @@ export function keepHearing(
 ): void {
 	const here = () => {
 		if (doc.visibilityState === 'hidden') return;
-		line?.postMessage('here');
 		engine()?.lookAhead(NEAR_S);
+		if (line !== null && !inUse(doc, phone)) return;
+		line?.postMessage('here');
 		engine()?.onVisible();
 	};
 	const away = () => {

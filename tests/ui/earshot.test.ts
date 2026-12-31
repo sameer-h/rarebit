@@ -9,13 +9,16 @@ function page(
 		phone?: boolean;
 		line?: boolean;
 		engine?: boolean;
+		focus?: boolean;
 	} = {},
 ) {
 	const on = new Map<string, () => void>();
 	const calls: string[] = [];
 	const sent: string[] = [];
+	let focused = opts.focus ?? true;
 	const doc: SeenDoc = {
 		visibilityState: opts.state ?? 'visible',
+		hasFocus: () => focused,
 		addEventListener: (type, fn) => on.set(type, fn),
 		removeEventListener: () => {},
 	};
@@ -41,7 +44,11 @@ function page(
 		doc.visibilityState = state;
 		on.get('visibilitychange')?.();
 	};
-	return { calls, sent, line, show, focus: () => on.get('focus')?.() };
+	const focus = () => {
+		focused = true;
+		on.get('focus')?.();
+	};
+	return { calls, sent, line, show, focus };
 }
 
 const taken = (list: string[]) => list.splice(0);
@@ -92,6 +99,26 @@ test('only the page looked at last sounds: it says so, and the others go quiet',
 		'two windows side by side: a press in one brings its sound back',
 	);
 	assert.equal(taken(p.sent).length, 1);
+});
+
+test('a window that only comes into view neither sounds nor hushes the one in use', () => {
+	const p = page({ state: 'hidden', focus: false });
+	p.line.onmessage?.();
+	taken(p.calls);
+	p.show('visible');
+	assert.deepEqual(p.sent, []);
+	assert.deepEqual(taken(p.calls), [`ahead ${NEAR_S}`]);
+	p.focus();
+	assert.equal(p.sent.length, 1);
+	assert.ok(taken(p.calls).includes('sound'));
+	const phone = page({ state: 'hidden', focus: false, phone: true });
+	phone.show('visible');
+	assert.equal(phone.sent.length, 1, 'on a phone the page in view is in use');
+	const alone = page({ focus: false, line: false });
+	taken(alone.calls);
+	alone.show('hidden');
+	alone.show('visible');
+	assert.ok(taken(alone.calls).includes('sound'), 'it went quiet by itself');
 });
 
 test('a page opened behind another says nothing until it is seen, and one with no sound yet still says it is there', () => {

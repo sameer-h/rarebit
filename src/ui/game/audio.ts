@@ -3,6 +3,7 @@ import type { Settings } from '../../core/save.ts';
 import type { SoundAct } from '../../game/sound.ts';
 import { groove, presets, startPreset } from '../../theme.ts';
 import { keepHearing, type Sounding } from './earshot.ts';
+import { onPhone } from './seen.ts';
 
 export interface GameAudio {
 	unlock(): void;
@@ -92,8 +93,6 @@ export function getAudio(): GameAudio {
 	return audio;
 }
 
-const PHONE = '(pointer: coarse)';
-
 export function shareSound(): void {
 	quietly(() =>
 		keepHearing(
@@ -102,7 +101,7 @@ export function shareSound(): void {
 			typeof BroadcastChannel === 'undefined'
 				? null
 				: new BroadcastChannel('rb.sound'),
-			() => window.matchMedia(PHONE).matches,
+			onPhone,
 			() => audio?.engine() ?? null,
 		),
 	);

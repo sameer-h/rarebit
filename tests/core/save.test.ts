@@ -438,6 +438,21 @@ test('the first record of a day stands when two saves share a store', () => {
 	assert.deepEqual(b.history('standard'), [record(5, [1, 1])]);
 });
 
+test('a finished round replaces the record it was closed with, and never the other way round', () => {
+	const store = memoryStore();
+	const stored = () =>
+		JSON.parse(store.data.get('rb.history.standard') ?? '[]');
+	const cut = record(5, [3, 2, 0], { closed: true });
+	const whole = record(5, [3, 2, 4]);
+	const tab = openSave(store);
+	openSave(store).addDay('standard', cut);
+	tab.addDay('standard', whole);
+	assert.deepEqual(stored(), [whole]);
+	assert.deepEqual(tab.history('standard'), [whole]);
+	openSave(store).addDay('standard', cut);
+	assert.deepEqual(stored(), [whole]);
+});
+
 test('a save that opened earlier adds to what is stored, not to its own copy', () => {
 	const store = memoryStore();
 	const a = openSave(store);

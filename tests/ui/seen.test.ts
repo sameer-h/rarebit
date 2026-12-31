@@ -21,6 +21,7 @@ function fakes(state: string) {
 	});
 	const d: SeenDoc & { visibilityState: string } = {
 		visibilityState: state,
+		hasFocus: () => true,
 		...reg(doc),
 	};
 	const w: SeenWin = reg(win);

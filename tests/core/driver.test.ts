@@ -414,6 +414,28 @@ test('resume leaves a round in play alone', async () => {
 	assert.deepEqual(save.history('hard'), []);
 });
 
+test('a round played past midnight keeps its score when another page opens before it ends', async () => {
+	const { clock, store, driver } = setup();
+	await driver.start(DAY, false, infos);
+	clock.advance(5000);
+	await driver.send({ type: 'typed', draft: 'python' });
+	await driver.send({ type: 'submit' });
+	const home = createDriver({
+		round: 'hard',
+		clock: fakeClock(),
+		judge,
+		save: openSave(store),
+	});
+	assert.equal(await home.resume(DAY + 1), 'closed');
+	assert.equal(openSave(store).history('hard')[0]?.closed, true);
+	await driver.send({ type: 'next' });
+	await driver.send({ type: 'typed', draft: 'tuoch' });
+	clock.advance(40_000);
+	await driver.send({ type: 'tick' });
+	await driver.send({ type: 'next' });
+	assert.deepEqual(openSave(store).history('hard'), [finished]);
+});
+
 test('a round in play is dropped when its day already has a record', async () => {
 	const { store, save, driver } = setup();
 	await driver.start(DAY, false, infos);

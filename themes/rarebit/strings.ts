@@ -68,7 +68,7 @@ export const strings = {
 		},
 		sources: {
 			heading: 'Sources',
-			text: "Each list of answers is built from these sources, and a second pass checks every answer's line against the article it links to. The lines themselves are written for this game.",
+			text: 'Each list of answers is built from these sources. A second pass checks lines against the articles they link to: every answer people are likely to give, and at least a fifth of the rest. The lines themselves are written for this game.',
 			credit: 'Type: Departure Mono by Helena Zhang, SIL Open Font License.',
 		},
 		made: {

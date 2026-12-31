@@ -7,6 +7,8 @@ import type { Clock } from '../../ports/clock.ts';
 import { browserClock, browserDaily, browserStore } from './browser.ts';
 import { gameContent } from './dailyRoot.ts';
 import { claim, fenced, holds, ownerKey } from './owner.ts';
+import { onPhone } from './seen.ts';
+import { keepFresh, takeTurns } from './turns.ts';
 
 let game: Game | null = null;
 let clock: Clock | null = null;
@@ -29,59 +31,52 @@ function make(): Game {
 	const raw = browserStore();
 	const round = owned;
 	const holding = () => round === null || !claimed || holds(raw, round, pageId);
-	let left = false;
-	const leave = () => {
-		if (left) return;
-		left = true;
-		window.location.replace('/');
-	};
+	const reload = () => window.location.reload();
+	const lost =
+		round === null
+			? () => {}
+			: takeTurns({
+					doc: document,
+					win: window,
+					phone: onPhone,
+					holding,
+					age: () => performance.now(),
+					later: (run, ms) => window.setTimeout(run, ms),
+					reload,
+					home: () => window.location.replace('/'),
+				});
 	const made = createGame({
-		store:
-			round === null
-				? raw
-				: fenced(raw, roundKeys(round), holding, () => {
-						if (document.visibilityState === 'visible') leave();
-					}),
+		store: round === null ? raw : fenced(raw, roundKeys(round), holding, lost),
 		clock: getClock(),
 		content: gameContent(browserDaily()),
 		today: () => dayIndex(new Date()),
 	});
-	void made.open();
-	const mark = (): string | null => {
-		try {
-			return ROUNDS.flatMap(roundKeys)
-				.map((key) => raw.getItem(key) ?? '')
-				.join('\n');
-		} catch {
-			return null;
-		}
-	};
-	let remembered: string | null = null;
-	if (round !== null) {
-		window.addEventListener('storage', (e) => {
-			if (
-				e.key === ownerKey(round) &&
-				e.newValue !== null &&
-				e.newValue !== pageId &&
-				document.visibilityState === 'visible'
-			)
-				leave();
+	const opened = made.open();
+	if (round === null)
+		keepFresh({
+			doc: document,
+			win: window,
+			opened,
+			mark: () => {
+				try {
+					return ROUNDS.flatMap(roundKeys)
+						.map((key) => raw.getItem(key) ?? '')
+						.join('\n');
+				} catch {
+					return null;
+				}
+			},
+			reload,
 		});
-	}
+	else
+		window.addEventListener('storage', (e) => {
+			if (e.key === ownerKey(round)) lost();
+		});
 	document.addEventListener('visibilitychange', () => {
-		if (document.visibilityState === 'hidden') {
-			if (round === null) remembered = mark();
-			return;
-		}
-		if (
-			made.stale() ||
-			!holding() ||
-			(round === null && remembered !== null && mark() !== remembered)
-		)
-			window.location.reload();
+		if (document.visibilityState !== 'hidden' && made.stale()) reload();
 	});
 	window.addEventListener('pageshow', (e) => {
-		if (e.persisted) window.location.reload();
+		if (e.persisted) reload();
 	});
 	return made;
 }

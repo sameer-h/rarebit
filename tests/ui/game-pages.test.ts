@@ -291,8 +291,11 @@ test('the game never waits for sound, and sound starts only from a press', () =>
 	])
 		assert.ok(audio.includes(part), part);
 	assert.doesNotMatch(audio, /await[^;\n]*unlock\(/);
-	for (const part of ['keepHearing(', 'BroadcastChannel', '(pointer: coarse)'])
+	for (const part of ['keepHearing(', 'BroadcastChannel', 'onPhone,'])
 		assert.ok(audio.includes(part), part);
+	assert.ok(
+		readFileSync('src/ui/game/seen.ts', 'utf8').includes('(pointer: coarse)'),
+	);
 	assert.ok(
 		readFileSync('src/pages/round.tsx', 'utf8').includes('shareSound()'),
 		'every page of the game listens for the others',
@@ -604,11 +607,16 @@ test('a round page claims its round when first seen, a displaced page leaves, an
 	const own = mount.indexOf('ownRound(round)');
 	assert.ok(seen !== -1 && own > seen);
 	assert.ok(mount.indexOf('mountGamePage(', own) > own);
-	assert.ok(
-		readFileSync('src/ui/game/useGame.ts', 'utf8').includes(
-			"window.location.replace('/')",
-		),
-	);
+	const hook = readFileSync('src/ui/game/useGame.ts', 'utf8');
+	for (const part of [
+		'takeTurns({',
+		'keepFresh({',
+		'phone: onPhone,',
+		'fenced(raw, roundKeys(round), holding, lost)',
+		'if (e.key === ownerKey(round)) lost();',
+		"window.location.replace('/')",
+	])
+		assert.ok(hook.includes(part), part);
 	const walk = (dir: string): string[] =>
 		readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
 			e.isDirectory() ? walk(`${dir}/${e.name}`) : [`${dir}/${e.name}`],

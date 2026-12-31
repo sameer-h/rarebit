@@ -29,7 +29,7 @@ Nothing you type leaves your browser, so rarity has to be estimated. It comes fr
 
 ## Answers
 
-All 84 questions in this repo have been played. They accept 6,346 answers in total, and each answer has a line about it that was checked against the page it links to. Questions that are still to come stay out of here so they don't get spoiled.
+All 84 questions in this repo have been played. They accept 6,346 answers in total, each with a line about it. A second check against the linked page has covered 5,549 of those lines, including every answer people are likely to give. Questions that are still to come stay out of here so they don't get spoiled.
 
 `A*`, `a star` and `A-star` count as the same answer. If you make a typo and there's time left, the game asks before it corrects you, because a lot of real names are one letter apart. Say Chrome when it asked for a search engine, and it tells you what a browser is instead.
 
